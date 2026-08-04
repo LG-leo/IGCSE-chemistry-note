@@ -15,7 +15,7 @@ This note fully covers all 12 topics of the Cambridge IGCSE Chemistry 0620 sylla
 | **Topic 2** | Atoms, Elements and Compounds | Atomic structure, electron configuration, isotopes, ionic and covalent bonding, giant structures, metallic bonding |
 | **Topic 3** | Stoichiometry | Relative mass, the mole and Avogadro constant, molar gas volume, solution concentration, titration, empirical and molecular formulae, yield and purity |
 | **Topic 4** | Electrochemistry | Principles of electrolysis, product prediction, electroplating, hydrogen-oxygen fuel cells |
-| **Topic 5** | Chemical Energetics | Exothermic and endothermic reactions, activation energy, bond energy and enthalpy change, Hess's law, calorimetry |
+| **Topic 5** | Chemical Energetics | Exothermic and endothermic reactions, activation energy, bond energy and enthalpy changes |
 | **Topic 6** | Chemical Reactions | Rate of reaction and collision theory, reversible reactions and chemical equilibrium, Le Chatelier's principle, redox and oxidation number |
 | **Topic 7** | Acids, Bases and Salts | Acid-base theory, strong and weak acids, pH scale, classification of oxides, preparation of salts, water of crystallisation |
 | **Topic 8** | The Periodic Table | Periodic table structure, alkali metals, halogens, transition elements, noble gases |
@@ -237,12 +237,6 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 4. **Liquid → Solid transition (freezing)**: Temperature constant (plateau), particles arrange into a crystal lattice, releasing potential energy
 5. **Solid cooling**: Temperature drops linearly
 
-### 1.3.3 Supercooling
-
-In actual cooling processes, a liquid may remain **below its melting point** without freezing—this is called **supercooling**. The reason is that freezing requires **nucleation**—the formation of the first tiny ordered crystalline regions requires significant energy to establish surfaces. In a supercooled liquid, once a nucleus forms, freezing rapidly releases a large amount of latent heat, causing the temperature to **briefly rise** back to the melting point.
-
----
-
 ## 1.4 Deep Principles of Gas Volume, Temperature, and Pressure
 
 ### 1.4.1 Microscopic Mechanism
@@ -260,85 +254,11 @@ According to **kinetic particle theory**, the macroscopic properties of gases ar
 - Volume is forced to decrease → particle separation decreases → number density (particles per unit volume) increases
 - If temperature is constant, average particle kinetic energy remains unchanged, but collision frequency increases due to higher number density, thus balancing external pressure
 
-### 1.4.2 Ideal Gas Law
-
-These relationships are precisely described by the **Ideal Gas Equation of State**:
-
-$$PV = nRT$$
-
-This is one of the most important formulas in chemistry. Its physical meaning can be understood from the following perspectives:
-
-**Boyle's Law (constant $n, T$)**:
-$$P \propto \frac{1}{V} \quad \text{i.e.} \quad P_1V_1 = P_2V_2$$
-
-At constant temperature, for a fixed amount of gas, pressure is **inversely proportional** to volume. Microscopic explanation: halving the volume doubles the number density of particles → collision frequency doubles → pressure doubles.
-
-**Charles's Law (constant $n, P$)**:
-$$V \propto T \quad \text{i.e.} \quad \frac{V_1}{T_1} = \frac{V_2}{T_2}$$
-
-At constant pressure, for a fixed amount of gas, volume is proportional to **absolute temperature**. Microscopic explanation: doubling the temperature doubles the average particle kinetic energy → particle velocity increases to $\sqrt{2}$ times → to maintain constant pressure, volume must increase.
-
-**Gay-Lussac's Law (constant $n, V$)**:
-$$P \propto T \quad \text{i.e.} \quad \frac{P_1}{T_1} = \frac{P_2}{T_2}$$
-
-At constant volume, for a fixed amount of gas, pressure is proportional to absolute temperature.
-
-**Avogadro's Law (constant $P, T$)**:
-$$V \propto n$$
-
-At the same temperature and pressure, equal volumes of any gas contain the **same number** of particles.
-
-### 1.4.3 The Concept of Absolute Zero
-
-If Charles's Law is extrapolated backward to the point where $V = 0$, the corresponding temperature is approximately $-273.15 \,^\circ\text{C}$, i.e., $0 \text{ K}$. This is **absolute zero**—the temperature at which particle thermal kinetic energy theoretically drops to zero.
-
-At absolute zero, particles are in their **ground state**, and all thermal motion ceases (quantum mechanics does have zero-point energy, but this is a quantum effect not discussed in the classical scope).
-
-### 1.4.4 Ideal Gas vs. Real Gas
-
-An **ideal gas** is a mathematical model based on the following assumptions:
-1. Particle volume is negligible (treated as point masses)
-2. There are no interparticle forces (neither attractive nor repulsive)
-3. Collisions between particles and with container walls are **perfectly elastic**
-4. Particle motion is completely random, obeying Newtonian mechanics
-
-**Real gases** approach ideal gas behavior only under **high temperature and low pressure** conditions. Under **low temperature and high pressure** conditions:
-- Particle separation decreases → particle volume becomes non-negligible → actual volume exceeds ideal gas predictions
-- Interparticle attractive forces become significant → particles are attracted to each other, reducing collision force on walls → actual pressure is less than ideal gas predictions
-
-The van der Waals equation modifies the ideal gas equation:
-
-$$\left(P + \frac{an^2}{V^2}\right)(V - nb) = nRT$$
-
-Where $a$ corrects for interparticle attractive forces, and $b$ corrects for particle volume.
-
----
-
 ## 1.5 Deep Principles of Diffusion
 
 ### 1.5.1 The Nature of Diffusion
 
 Diffusion is the spontaneous migration of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable—this is an **entropy-increasing process**.
-
-### 1.5.2 Fick's Laws of Diffusion
-
-The macroscopic behavior of diffusion is described by Fick's laws.
-
-**Fick's First Law** (steady-state diffusion):
-
-$$J = -D \frac{dC}{dx}$$
-
-Where:
-- $J$ = diffusion flux (amount of substance passing through unit area per unit time)
-- $D$ = diffusion coefficient (depends on substance and conditions)
-- $\frac{dC}{dx}$ = concentration gradient
-- The negative sign indicates diffusion occurs in the direction of decreasing concentration
-
-**Fick's Second Law** (non-steady-state diffusion):
-
-$$\frac{\partial C}{\partial t} = D \frac{\partial^2 C}{\partial x^2}$$
-
-This describes how concentration changes over time and space.
 
 ### 1.5.3 Deep Derivation of Graham's Law of Diffusion
 
@@ -481,28 +401,6 @@ Where $P$ is the saturated vapor pressure, $\Delta H_{vap}$ is the enthalpy of v
 
 ---
 
-# IV. Deep Analysis of Real Gas vs. Ideal Gas Deviations
-
-## 4.1 Compressibility Factor
-
-To quantify the deviation of real gases from ideal gases, the **compressibility factor $Z$** is introduced:
-
-$$Z = \frac{PV}{nRT}$$
-
-- Ideal gas: $Z = 1$
-- $Z < 1$: Actual volume is less than ideal gas prediction (attractive forces dominate)
-- $Z > 1$: Actual volume is greater than ideal gas prediction (repulsive forces dominate)
-
-## 4.2 Critical Phenomena
-
-Every gas has a **critical temperature ($T_c$)**; above this temperature, no amount of pressure can liquefy the gas. The pressure corresponding to the critical temperature is the **critical pressure ($P_c$)** , and the volume is the **critical volume ($V_c$)** .
-
-**Physical meaning of the critical point**: Above the critical point, the boundary between liquid and gas disappears, and the substance exists in a **supercritical fluid** state, possessing both the dissolving power of a liquid and the diffusivity of a gas.
-
-Relationship between critical temperature and intermolecular forces: Stronger intermolecular forces → higher critical temperature (easier to liquefy).
-
----
-
 # V. Deeper Physical Concepts About States
 
 ## 5.1 Classification of Phase Transitions
@@ -512,7 +410,7 @@ According to **Paul Ehrenfest's** classification, phase transitions can be divid
 **First-order Phase Transitions**:
 - Accompanied by **latent heat** (enthalpy change) absorption or release
 - Volume undergoes **abrupt change**
-- Entropy undergoes **abrupt change**
+- Degree of disorder undergoes **abrupt change**
 - Examples: melting, boiling, freezing, condensation, sublimation, deposition
 - At the phase transition temperature, two phases coexist
 
@@ -543,38 +441,6 @@ Most substances contract in volume (increase in density) when they freeze, but w
 **Microscopic explanation**: In water molecules, the highly electronegative oxygen atom forms **hydrogen bonds** with hydrogen atoms. In the crystal lattice structure of ice, each water molecule connects through hydrogen bonds to four neighboring water molecules, forming an open hexagonal lattice with extensive empty space between molecules. When ice melts, some hydrogen bonds break, allowing molecules to pack more closely together, so liquid water is denser than ice.
 
 **Ecological significance**: The property that ice floats on water means that after the surface freezes, the water beneath the ice layer can remain at about 4°C, providing a survival environment for aquatic organisms. If water contracted and sank when freezing like most other substances, lakes and oceans would freeze from the bottom up, and aquatic ecosystems would cease to exist.
-
----
-
-# VI. In-depth Discussion of Diffusion
-
-## 6.1 Diffusion and Entropy
-
-Diffusion is a **spontaneous irreversible process**, driven by **entropy increase**. When a gas diffuses into a larger space, the entropy of the system increases because particles can distribute across more microscopic states.
-
-The relationship between entropy change and diffusion:
-
-$$\Delta S = nR \ln \frac{V_2}{V_1}$$
-
-Where $V_2 > V_1$, therefore $\Delta S > 0$.
-
-## 6.2 Random Walk Model of Diffusion
-
-At the microscopic level, the motion of a single particle can be described using the **random walk** model. Each time a particle collides, it changes direction. The **mean square displacement** is proportional to the square root of time:
-
-$$\langle x^2 \rangle = 2Dt$$
-
-Where $D$ is the diffusion coefficient and $t$ is time.
-
-This means: to diffuse twice the distance requires **four times** the time. This is why diffusion is a slow process at the macroscopic scale.
-
-## 6.3 Extended Biological Significance of Diffusion
-
-**Single-celled organisms** (such as bacteria, amoebas): Relying solely on diffusion is sufficient for nutrient uptake and waste elimination because the cell size is extremely small (~10 μm), and diffusion can complete material transport within milliseconds.
-
-**Multicellular organisms**: As body size increases, diffusion cannot cover the entire body, so specialized **circulatory systems** and **respiratory systems** evolved to reduce diffusion distances and increase the efficiency of material exchange.
-
-**Key parameter**: Diffusion time is proportional to the square of distance, so doubling the transport distance requires quadruple the diffusion time—this is one of the fundamental physical constraints determining the size limits of living organisms.
 
 ---
 
@@ -1300,27 +1166,6 @@ $$V \propto n \quad (\text{constant } T, P)$$
 
 which is a direct manifestation of **Avogadro's Law**.
 
-**Deeper Understanding via the Ideal Gas Equation**:
-
-A more general relationship is the ideal gas equation:
-
-$$PV = nRT$$
-
-where:
-- $P$ = pressure (Pa)
-- $V$ = volume (m³ or dm³)
-- $n$ = amount of substance (mol)
-- $R$ = molar gas constant (8.31 J·mol⁻¹·K⁻¹)
-- $T$ = absolute temperature (K)
-
-At r.t.p., substituting $V = 24 \text{ dm}^3/\text{mol}$ into this equation allows us to back-calculate the value of $R$. This equation links **four macroscopic observable quantities** into a single mathematical relationship.
-
-**Volume unit conversion**:
-
-$$1 \text{ dm}^3 = 1000 \text{ cm}^3$$
-
-$$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
-
 ### 3.3.5 Concentration of Solutions: Three Expressions and Their Relationships
 
 Concentration describes "how much solute is contained in a given amount of solvent." There are three common ways to express it:
@@ -1668,13 +1513,10 @@ This definition embodies three key elements:
 
 ### 1.2 The Fundamental Difference Between Electrolysis and Non-Spontaneous Chemical Reactions
 
-In ordinary chemical reactions, the transformation of substances is driven spontaneously by **thermodynamic driving forces** (i.e., a negative change in Gibbs free energy, $\Delta G < 0$). The reactions driven by electrolysis, however, are **non-spontaneous reactions**.
 
-$$\Delta G = \Delta H - T\Delta S$$
 
 For non-spontaneous electrochemical reactions:
 
-$$\Delta G > 0$$
 
 This means that without external energy input, the reaction **will not occur**. Electrolysis works precisely by injecting **electrical energy** to overcome this thermodynamic barrier, forcing the reaction to proceed in the "unnatural" direction.
 
@@ -1771,7 +1613,7 @@ $$\boxed{\text{Power Supply} \xrightarrow{\text{drives}} \text{Electrons flow fr
 
 ### 3.1 Cathode Product Rules
 
-Reduction occurs at the cathode. Which ions gain electrons depends on their **tendency to gain electrons**, i.e., their **Standard Electrode Potentials ($E^\ominus$)** .
+Which ions gain electrons depends on their **position in the Reactivity Series** (less reactive metal cations gain electrons more easily),
 
 **General rule**:
 
@@ -1851,378 +1693,6 @@ This means that in any aqueous solution, trace amounts of $\text{H}^+$ and $\tex
 
 ### 5.2 The Core Theory of Discharge Priority — Standard Electrode Potentials
 
-Whether a reaction can occur at an electrode depends on the **Standard Electrode Potential ($E^\ominus$)** of that reaction.
-
-Standard electrode potentials are measured by comparison with the **Standard Hydrogen Electrode (SHE)**. SHE is defined as:
-
-$$2\text{H}^+(aq) + 2e^- \rightleftharpoons \text{H}_2(g) \quad E^\ominus = 0.00 \text{ V}$$
-
-For any electrode reaction:
-
-$$\text{Ox} + ne^- \rightleftharpoons \text{Red}$$
-
-The **more positive (greater)** the $E^\ominus$ value, the more easily that substance is reduced (the higher its priority for discharge at the cathode).
-
-The **more negative (smaller)** the $E^\ominus$ value, the more easily that substance is oxidised (the higher its priority for discharge at the anode).
-
-### 5.3 Principles of Cathode Discharge Order
-
-At the cathode, various cations compete to gain electrons. **Whoever gains electrons more easily discharges first**.
-
-A qualitative analysis can be derived from the **Reactivity Series**:
-
-$$\text{The more reactive the metal, the more difficult it is for its cation to gain electrons}$$
-
-This is because highly reactive metals (such as K, Na) easily lose electrons to form cations; the reverse process — the cation re-gaining electrons — is correspondingly **extremely difficult**.
-
-Therefore, the order of discharge at the cathode is:
-
-$$\boxed{\text{Ag}^+ > \text{Cu}^{2+} > \text{H}^+ > \text{Fe}^{2+} > \text{Zn}^{2+} > \text{Mg}^{2+} > \text{Na}^+ > \text{K}^+}$$
-
-**Key conclusions**:
-
-- If the electrolyte contains $\text{H}^+$ (from acidity or water self-ionisation), and the metal cation is **below H in the Reactivity Series** (such as $\text{Cu}^{2+}, \text{Ag}^+$), then the metal cation discharges first at the cathode, depositing as metal.
-- If the metal cation is **at or above H in the Reactivity Series** (such as $\text{Na}^+, \text{Ca}^{2+}, \text{K}^+, \text{Mg}^{2+}, \text{Al}^{3+}$), then $\text{H}^+$ discharges first at the cathode, evolving hydrogen gas, while the metal cations **remain in solution**.
-
-### 5.4 Principles of Anode Discharge Order
-
-At the anode, various anions compete to lose electrons. **Whoever loses electrons more easily discharges first**.
-
-For oxygen-containing anions (such as $\text{SO}_4^{2-}, \text{NO}_3^-$), these ions have very **stable** structures and are extremely difficult to oxidise. Therefore, in aqueous solution, $\text{OH}^-$ ions will be oxidised before them:
-
-$$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
-
-**Anode discharge order**:
-
-$$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{oxygen-containing anions (SO}_4^{2-}, \text{NO}_3^- \text{, etc.)}}$$
-
-**Key conclusions**:
-
-- Halide ions ($\text{Cl}^-, \text{Br}^-, \text{I}^-$) discharge before $\text{OH}^-$, producing the corresponding halogen element.
-- Oxygen-containing anions ($\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$, etc.) find it very difficult to discharge, so $\text{OH}^-$ discharges instead, evolving oxygen gas.
-
-### 5.5 The Concentration Effect — A Subtle but Important Refinement
-
-**For the discharge of halide ions, concentration is a critical variable**.
-
-In **high concentration (concentrated solution)** chlorides, the concentration of $\text{Cl}^-$ is high enough for it to discharge before $\text{OH}^-$.
-
-But in **low concentration (dilute solution)** chlorides, the concentration of $\text{OH}^-$ becomes competitive relative to $\text{Cl}^-$, and $\text{OH}^-$ may discharge preferentially.
-
-The principle behind this is described by the **Nernst Equation**, which expresses the deviation of actual potential from standard potential:
-
-$$E = E^\ominus + \frac{RT}{nF}\ln\frac{[\text{Ox}]}{[\text{Red}]}$$
-
-where:
-- $E$ = actual electrode potential
-- $E^\ominus$ = standard electrode potential
-- $R$ = gas constant (8.314 J·mol⁻¹·K⁻¹)
-- $T$ = absolute temperature (K)
-- $n$ = number of electrons transferred
-- $F$ = Faraday constant (96,485 C·mol⁻¹)
-- $[\text{Ox}]/[\text{Red}]$ = concentration ratio of oxidised to reduced forms
-
-When $\text{Cl}^-$ concentration is very high, the $E$ value of the $\text{Cl}_2/\text{Cl}^-$ half-reaction becomes more positive, making it discharge preferentially.
-
----
-
-## VI. Deep Theoretical Analysis of Representative Electrolytic Systems
-
-### 6.1 Theoretical Analysis of Molten PbBr₂ Electrolysis
-
-**Electrolyte**: Pure molten $\text{PbBr}_2$
-
-**Ions present**: $\text{Pb}^{2+}$ (cation) and $\text{Br}^-$ (anion)
-
-**Cathode reaction** — $\text{Pb}^{2+}$ gains electrons and is reduced to lead metal:
-
-$$\text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l)$$
-
-**Observation**: A **silvery-grey molten lead** appears at the cathode (liquid lead, as the reaction temperature exceeds lead's melting point).
-
-**Anode reaction** — $\text{Br}^-$ loses electrons and is oxidised to bromine molecules:
-
-$$2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^-$$
-
-**Observation**: A **red-brown toxic gas** (bromine vapour) evolves at the anode.
-
-**Overall reaction equation**:
-
-$$\text{PbBr}_2(l) \xrightarrow{\text{electrolysis}} \text{Pb}(l) + \text{Br}_2(g)$$
-
-This is a classic case of **non-competitive** electrolysis — the products are completely predictable.
-
-### 6.2 Theoretical Analysis of Concentrated NaCl Aqueous Solution Electrolysis
-
-**Electrolyte**: Concentrated $\text{NaCl}(aq)$
-
-**Ions present**:
-- From NaCl: $\text{Na}^+$, $\text{Cl}^-$
-- From water: $\text{H}^+$, $\text{OH}^-$
-
-**Cathode competition**: $\text{Na}^+$ vs $\text{H}^+$
-
-According to the Reactivity Series, Na is far above H, so $\text{Na}^+$ gains electrons with extreme difficulty, while $\text{H}^+$ discharges preferentially.
-
-**Actual cathode reaction**:
-
-$$2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
-
-**Observation**: **Colourless, odourless bubbles** (hydrogen gas) appear at the cathode.
-
-**Anode competition**: $\text{Cl}^-$ vs $\text{OH}^-$
-
-In concentrated solution, $\text{Cl}^-$ concentration is far higher than $\text{OH}^-$ (since the $\text{OH}^-$ concentration from water self-ionisation is only $10^{-7}$ mol/dm³), so $\text{Cl}^-$ discharges preferentially.
-
-**Actual anode reaction**:
-
-$$2\text{Cl}^-(aq) \rightarrow \text{Cl}_2(g) + 2e^-$$
-
-**Observation**: **Yellow-green, pungent bubbles** (chlorine gas) evolve at the anode.
-
-**Remaining solution**: $\text{Na}^+$ and $\text{OH}^-$ remain in solution, forming **sodium hydroxide (NaOH)** solution.
-
-**Overall reaction**:
-
-$$2\text{NaCl}(aq) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} \text{H}_2(g) + \text{Cl}_2(g) + 2\text{NaOH}(aq)$$
-
-### 6.3 Theoretical Analysis of Dilute H₂SO₄ Aqueous Solution Electrolysis
-
-**Electrolyte**: Dilute $\text{H}_2\text{SO}_4(aq)$
-
-**Ions present**:
-- From H₂SO₄: $\text{H}^+$, $\text{SO}_4^{2-}$
-- From water: $\text{H}^+$, $\text{OH}^-$
-
-**Cathode reaction**: $\text{H}^+$ gains electrons and is reduced to hydrogen gas:
-
-$$2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
-
-**Anode reaction**: $\text{SO}_4^{2-}$ is an oxygen-containing anion, extremely stable, and will not discharge. Therefore, $\text{OH}^-$ discharges preferentially:
-
-$$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
-
-**Observation**: Hydrogen bubbles evolve at the cathode, oxygen bubbles at the anode. The gas volume ratio is $2:1$ ($\text{H}_2:\text{O}_2$), consistent with the composition of water.
-
-**Overall reaction**:
-
-$$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \text{O}_2(g)$$
-
-It is noteworthy that in this overall equation, **$\text{H}_2\text{SO}_4$ is not actually consumed** — it merely serves to **enhance the conductivity of the solution** (pure water has extremely low ion concentration and conducts electricity very poorly).
-
-### 6.4 Theoretical Analysis of CuSO₄ Aqueous Solution Electrolysis (Inert Electrodes)
-
-**Electrolyte**: $\text{CuSO}_4(aq)$
-
-**Ions present**:
-- From CuSO₄: $\text{Cu}^{2+}$, $\text{SO}_4^{2-}$
-- From water: $\text{H}^+$, $\text{OH}^-$
-
-**Cathode competition**: $\text{Cu}^{2+}$ vs $\text{H}^+$
-
-Cu is below H in the Reactivity Series, so $\text{Cu}^{2+}$ gains electrons more easily than $\text{H}^+$ and discharges preferentially.
-
-**Actual cathode reaction**:
-
-$$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
-
-**Observation**: **Reddish-brown copper metal** deposits on the cathode surface; the blue colour of the solution gradually fades.
-
-**Anode competition**: $\text{SO}_4^{2-}$ vs $\text{OH}^-$
-
-$\text{SO}_4^{2-}$ is an oxygen-containing anion, extremely stable; $\text{OH}^-$ discharges preferentially.
-
-**Actual anode reaction**:
-
-$$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
-
-**Observation**: **Colourless bubbles** (oxygen) evolve at the anode.
-
-**Overall reaction**:
-
-$$2\text{CuSO}_4(aq) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{Cu}(s) + \text{O}_2(g) + 2\text{H}_2\text{SO}_4(aq)$$
-
-Note: $\text{H}_2\text{SO}_4$ gradually forms in the solution, causing the solution to become increasingly acidic.
-
----
-
-## VII. The Core Difference Between Active and Inert Electrodes
-
-### 7.1 Inert Electrodes
-
-Inert electrodes **do not participate in the chemical reaction**; they merely provide a surface for electron exchange. Typical materials:
-
-- **Graphite/Carbon**: Layered structure, conductive, chemically inert, inexpensive
-- **Platinum**: Precious metal, extremely stable, reusable, but high cost
-
-With inert electrodes, the anode products come from the **anions of the electrolyte** or **$\text{OH}^-$ from water**.
-
-### 7.2 Active Electrodes — Using Copper Electrodes as an Example
-
-Active electrodes **themselves participate in the chemical reaction**. The most typical example is the electrolysis of $\text{CuSO}_4$ solution using **copper electrodes**.
-
-**Electrode changes**:
-
-**Cathode**: Same as with inert electrodes — $\text{Cu}^{2+}$ gains electrons and deposits copper:
-
-$$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
-
-The cathode mass **increases**.
-
-**Anode**: The copper electrode itself undergoes **oxidation**, rather than the anions in the solution:
-
-$$\text{Cu}(s) \rightarrow \text{Cu}^{2+}(aq) + 2e^-$$
-
-The anode mass **decreases** (copper gradually dissolves into the solution).
-
-**Core principle**:
-
-When an active metal (such as Cu) is used as the anode, the tendency of the metal itself to lose electrons is **far greater than** the tendency of the anions to discharge. Therefore, the anode metal **actively dissolves** into the solution, forming ions.
-
-$$E^\ominus_{\text{Cu}^{2+}/\text{Cu}} = +0.34 \text{ V} \ll E^\ominus_{\text{O}_2/\text{OH}^-} \approx +0.40 \text{ V (in alkaline)}$$
-
-Cu has a more negative oxidation potential and is more easily oxidised.
-
-**Important conclusion**: When active electrodes are used, the **metal electrode itself at the anode is consumed**, while the concentration of metal ions in the solution **remains constant** (because the $\text{Cu}^{2+}$ dissolving from the anode precisely replenishes the $\text{Cu}^{2+}$ deposited at the cathode). This phenomenon is called the **electrode dissolution-deposition equilibrium** and forms the basis of electroplating.
-
----
-
-## VIII. Complete Theory of Electroplating
-
-### 8.1 Purpose and Principle of Electroplating
-
-**Electroplating** is the process of using electrolysis to deposit a **thin layer of another metal** onto the surface of a metal object.
-
-**Purposes**:
-1. **Improve appearance** (e.g., gold or silver plating for aesthetics)
-2. **Enhance corrosion resistance** (e.g., chromium or zinc plating to protect the base metal from oxidation)
-3. **Increase wear resistance** (e.g., chromium plating for surface hardness)
-
-### 8.2 Construction of an Electroplating Cell
-
-An electroplating cell is a **specialised electrolytic cell**, designed with a highly targeted application of the active electrode principle:
-
-| Component | Material | Function |
-|-----------|----------|----------|
-| Cathode | **Object to be plated** (e.g., iron spoon, steel product) | Plating metal deposits on its surface |
-| Anode | **Plating metal** (pure metal, e.g., Ag, Cr, Ni) | Continuously dissolves, replenishing metal ions in solution |
-| Electrolyte | **Soluble salt solution of the plating metal** | Provides cations of the plating metal |
-
-### 8.3 Microscopic Process of Electroplating
-
-**Anode process** (plating metal dissolution):
-
-$$\text{M}(s) \rightarrow \text{M}^{n+}(aq) + ne^-$$
-
-Atoms of the plating metal at the anode lose electrons and enter the solution as cations.
-
-**Cathode process** (plating metal deposition):
-
-$$\text{M}^{n+}(aq) + ne^- \rightarrow \text{M}(s)$$
-
-The $\text{M}^{n+}$ ions in the solution gain electrons at the surface of the object being plated, are reduced back to metal atoms, and are uniformly deposited to form the coating layer.
-
-**Key kinetic factors**:
-
-- **Current Density**: The amount of current per unit area, affecting the uniformity and density of the coating
-- **Temperature**: Affects ion diffusion rate and solution conductivity
-- **Electrolyte Concentration**: Affects deposition rate
-- **Agitation**: Ensures uniform ion concentration and prevents local depletion
-
-### 8.4 Quality Control in Electroplating
-
-**Faraday's Laws of Electrolysis** quantitatively describe the electroplating process:
-
-**Faraday's First Law**: The mass of substance deposited or dissolved at an electrode is directly proportional to the quantity of electricity passed.
-
-$$m \propto Q$$
-
-$$\boxed{m = \frac{Q \times M}{n \times F}}$$
-
-where:
-- $m$ = mass deposited/dissolved (g)
-- $Q$ = quantity of electricity passed (Coulombs) = $I \times t$ (current × time)
-- $M$ = molar mass (g/mol)
-- $n$ = number of electrons transferred per metal ion
-- $F$ = Faraday constant (96,485 C·mol⁻¹)
-
-**Faraday's Second Law**: When the same quantity of electricity is passed through different electrolytes, the masses of substances deposited are proportional to their **electrochemical equivalents** ($M/n$).
-
-$$m_1 : m_2 = \frac{M_1}{n_1} : \frac{M_2}{n_2}$$
-
----
-
-## IX. Deep Connections Between Electrode Reactions and Redox
-
-### 9.1 Oxidation and Reduction in Electrolysis
-
-The reactions at each electrode in electrolysis correspond precisely to redox concepts:
-
-| | Anode (+) | Cathode (-) |
-|---|---|---|
-| **Reaction type** | **Oxidation** | **Reduction** |
-| **Electron behaviour** | Lose electrons | Gain electrons |
-| **Oxidation number change** | Oxidation number **increases** | Oxidation number **decreases** |
-
-### 9.2 Conjugate Redox Pairs
-
-Each half-reaction involves a **conjugate redox pair**:
-
-$$\text{Ox} + ne^- \rightleftharpoons \text{Red}$$
-
-For example:
-
-$$\text{Cu}^{2+} + 2e^- \rightleftharpoons \text{Cu}$$
-$$\text{--- Redox pair: Cu}^{2+} \text{ (Oxidised form)}, \text{Cu} \text{ (Reduced form)}$$
-
-$$2\text{Cl}^- \rightleftharpoons \text{Cl}_2 + 2e^-$$
-$$\text{--- Redox pair: Cl}_2 \text{ (Oxidised form)}, \text{Cl}^- \text{ (Reduced form)}$$
-
-### 9.3 Potential Relationships in an Electrolytic Cell
-
-In an electrolytic cell, the applied voltage must **overcome** the **back EMF** of the cell:
-
-$$V_{\text{applied}} > E_{\text{decomposition}}$$
-
-The decomposition voltage is determined by the standard electrode potentials of the cathode and anode half-reactions:
-
-$$E_{\text{decomposition}} = E_{\text{anode}} - E_{\text{cathode}}$$
-
-Additionally, **overpotential** must be considered — the extra voltage required due to activation energy barriers and mass transport resistance:
-
-$$V_{\text{applied}} = E_{\text{decomposition}} + \eta_{\text{anode}} + \eta_{\text{cathode}} + IR$$
-
-where $\eta$ is the overpotential and $IR$ is the ohmic drop caused by the solution resistance.
-
----
-
-# Part 2: Hydrogen-Oxygen Fuel Cells
-
----
-
-## I. The Fundamental Principle of Fuel Cells — Direct Conversion from Chemical Energy to Electrical Energy
-
-### 1.1 Fuel Cells vs. Electrolytic Cells: A Reversible Relationship
-
-Electrolytic cells and fuel cells are **inverse processes** in terms of energy conversion:
-
-$$\text{Electrolytic Cell: } \text{Electrical Energy} \rightarrow \text{Chemical Energy}$$
-
-$$\text{Fuel Cell: } \text{Chemical Energy} \rightarrow \text{Electrical Energy}$$
-
-This symmetry can be represented as:
-
-$$\text{H}_2\text{O}(l) \xrightarrow[\text{Fuel Cell}]{\text{Electrolysis}} \text{H}_2(g) + \frac{1}{2}\text{O}_2(g)$$
-
-### 1.2 A Fuel Cell is Not a "Battery" — It Does Not Store Energy
-
-This is a crucial conceptual distinction:
-
-- **Ordinary Battery (Voltaic/Galvanic Cell)**: Stores chemical substances internally; its chemical energy is **limited** and must be recharged or discarded when depleted
-- **Fuel Cell**: Requires a **continuous supply** of fuel (hydrogen) and oxidant (oxygen); as long as the supply continues, the electrical output does not stop
-
-Therefore, a fuel cell is more akin to an **energy conversion device** than an energy storage device.
-
 ### 1.3 The Overall Reaction of a Hydrogen-Oxygen Fuel Cell
 
 The **overall reaction** of a hydrogen-oxygen fuel cell is remarkably simple — it is essentially the **reverse of the electrolysis of water**, carried out in a controlled manner:
@@ -2234,40 +1704,6 @@ But behind this seemingly simple overall reaction, inside the fuel cell it is se
 ### 1.4 Thermodynamic Driving Force of the Reaction
 
 The reaction between hydrogen and oxygen has a very negative Gibbs free energy change:
-
-$$\Delta G^\ominus = -237 \text{ kJ/mol (per mole of H}_2\text{O)}$$
-
-This means the reaction is **strongly spontaneous**. In a fuel cell, this thermodynamic driving force is not released as thermal energy but is captured as **electrical energy**.
-
-The theoretical maximum efficiency is limited by thermodynamics:
-
-$$\eta_{\text{max}} = \frac{\Delta G}{\Delta H} \times 100\% = \frac{-237}{-286} \times 100\% \approx 83\%$$
-
-This means the theoretical efficiency of a fuel cell is far higher than that of an internal combustion engine (Carnot efficiency is typically $\leq 40\%$).
-
----
-
-## II. Detailed Reaction Mechanism of a Hydrogen-Oxygen Fuel Cell
-
-### 2.1 Alkaline Electrolyte Fuel Cell
-
-Under alkaline conditions, the electrolyte is a $\text{KOH}$ or $\text{NaOH}$ solution:
-
-**Anode reaction (hydrogen oxidation)**:
-
-$$2\text{H}_2(g) + 4\text{OH}^-(aq) \rightarrow 4\text{H}_2\text{O}(l) + 4e^-$$
-
-**Cathode reaction (oxygen reduction)**:
-
-$$\text{O}_2(g) + 2\text{H}_2\text{O}(l) + 4e^- \rightarrow 4\text{OH}^-(aq)$$
-
-**Overall reaction**:
-
-$$2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)$$
-
-**Electron path**: Electrons produced at the anode flow through the external circuit to the cathode, driving the load (such as an electric motor).
-
-**Ion path**: $\text{OH}^-$ ions migrate through the electrolyte from the cathode to the anode, completing the internal circuit.
 
 ### 2.2 Acidic Electrolyte / Proton Exchange Membrane (PEM) Fuel Cell
 
@@ -2376,37 +1812,11 @@ Despite the challenges, hydrogen-oxygen fuel cells have found practical applicat
 | Property | Electrolytic Cell | Fuel Cell |
 |----------|------------------|-----------|
 | **Energy conversion** | Electrical → Chemical | Chemical → Electrical |
-| **Reaction spontaneity** | Non-spontaneous ($\Delta G > 0$) | Spontaneous ($\Delta G < 0$) |
+| **Reaction spontaneity** | Non-spontaneous | Spontaneous |
 | **Electrode polarities** | Anode (+), Cathode (-) | Anode (-), Cathode (+) |
 | **Anode reaction** | Oxidation (anion discharge) | Oxidation (fuel oxidation) |
 | **Cathode reaction** | Reduction (cation discharge) | Reduction (oxygen reduction) |
 | **External power source** | Required | Not required (it is itself a power source) |
-
-### 4.2 Unified Framework of Standard Electrode Potentials
-
-Whether for electrolytic cells or fuel cells, all electrode reactions can be understood and predicted using standard electrode potentials.
-
-**Electrolytic cell**: The applied voltage must overcome the $E^\ominus$ difference of the electrolysis reaction.
-
-$$V_{\text{applied}} > E^\ominus_{\text{cathode}} - E^\ominus_{\text{anode}}$$
-
-**Fuel cell**: The output voltage of the cell equals the difference in $E^\ominus$ between the two electrodes (minus losses such as overpotential).
-
-$$V_{\text{cell}} = E^\ominus_{\text{cathode}} - E^\ominus_{\text{anode}} - \text{losses}$$
-
-For a hydrogen-oxygen fuel cell:
-
-$$E^\ominus_{\text{cathode}} = E^\ominus_{\text{O}_2/\text{H}_2\text{O}} = +1.23 \text{ V}$$
-
-$$E^\ominus_{\text{anode}} = E^\ominus_{\text{H}^+/\text{H}_2} = 0.00 \text{ V}$$
-
-Theoretical maximum voltage:
-
-$$E^\ominus_{\text{cell}} = 1.23 \text{ V} - 0.00 \text{ V} = 1.23 \text{ V}$$
-
-Due to various losses in actual operation (activation overpotential, ohmic overpotential, concentration overpotential), the actual output voltage is typically around 0.6-0.8 V. Therefore, in practical applications, multiple fuel cells are usually **connected in series** to form a stack to achieve higher voltage.
-
----
 
 ## V. Core Summary of Electrolysis and Electrochemistry
 
@@ -2418,7 +1828,7 @@ $$\boxed{\text{Electrochemistry Core} \rightarrow \text{Electron transfer betwee
 
 1. **The essence of electrolysis**: Electrical energy drives non-spontaneous chemical reactions to achieve material decomposition
 2. **Three stages of charge transfer**: Electron flow in the external circuit → Electron gain and loss at electrode interfaces → Ion migration within the electrolyte
-3. **Determinants of discharge order**: Standard electrode potentials ($E^\ominus$), Reactivity Series, ion concentration (Nernst Equation)
+3. **Determinants of discharge order**: Reactivity Series, ion concentration
 4. **The role of electrode materials**: Inert electrodes only provide the interface; active electrodes participate in reactions (anode dissolution)
 5. **Fuel cells**: The inverse of electrolysis — chemical energy is directly converted to electrical energy, with water as the only product
 
@@ -2885,7 +2295,7 @@ $$\text{Reactants} \xrightarrow{\text{Step 1: Break all bonds}} \text{Individual
 - Step 1 enthalpy change $\Delta H_1 = +\sum E(\text{bonds broken})$ (endothermic)
 - Step 2 enthalpy change $\Delta H_2 = -\sum E(\text{bonds formed})$ (exothermic)
 
-According to **Hess's Law**, the total enthalpy change of the reaction equals the sum of the enthalpy changes of each step:
+Since enthalpy is a state function (path-independent),
 
 $$\Delta H = \Delta H_1 + \Delta H_2 = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 
@@ -2917,9 +2327,9 @@ $\Delta H < 0$, so this reaction is **exothermic**.
 
 Whether a reaction can occur spontaneously depends on the **competition** between two factors:
 1. **Enthalpy factor**: Systems tend to form products with stronger (more stable, lower energy) bonds
-2. **Entropy factor**: Systems tend toward increased disorder (entropy increase)
+2. **Kinetic factor**: Reactions must overcome the activation energy barrier
 
-Although the IGCSE syllabus does not require the concept of entropy, understanding the relationship between bond energies and reaction spontaneity is valuable for deeper insight.
+Bond energy directly determines the energy change of a reaction and is the core basis for judging whether a reaction is exothermic or endothermic.
 
 An exothermic reaction ($\Delta H < 0$) means that the total bond energy of the products is **greater** than that of the reactants — i.e., the bonds in the products are **stronger and more stable**. This explains why many exothermic reactions — such as combustion — can proceed spontaneously.
 
@@ -2955,62 +2365,6 @@ $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l) \quad \Delt
 The combination of $\text{H}^+$ and $\text{OH}^-$ to form water involves strong electrostatic attraction, releasing a significant amount of energy. For neutralisation between a strong acid and a strong base, the enthalpy of neutralisation is almost a **constant** (approximately $-57$ kJ/mol), because **regardless of which acid and base are involved, the net ionic reaction is identical**.
 
 The absolute value of the enthalpy of neutralisation for weak acids with strong bases (or strong acids with weak bases) is usually less than 57 kJ/mol, because the partial ionisation process of the weak acid/base is itself **endothermic** and consumes some energy.
-
----
-
-## 5.7 Hess's Law — The Independence of Energy Pathways
-
-### 5.7.1 Formal Statement of Hess's Law
-
-**Hess's Law** states: **The total enthalpy change of a chemical reaction depends only on the initial state of the reactants and the final state of the products, and is independent of the intermediate pathway taken.**
-
-$$\Delta H_{\text{total}} = \Delta H_1 + \Delta H_2 + \Delta H_3 + \cdots$$
-
-This principle is essentially a direct application of the **Law of Conservation of Energy** in chemistry: energy is a state function, and the pathway does not affect the total change.
-
-### 5.7.2 Diagrammatic Understanding of Hess's Law
-
-```
-                    Pathway A
-        Reactants ────────────→ Products
-            │                      ↑
-            │                      │
-            │  Pathway B₁          │  Pathway B₂
-            │                      │
-            └────→ Intermediates ──┘
-```
-
-Regardless of whether the reaction follows Pathway A (a direct one-step reaction) or Pathway B (a multi-step reaction via intermediates), the total enthalpy change is exactly the same:
-
-$$\Delta H_{\text{A}} = \Delta H_{\text{B}_1} + \Delta H_{\text{B}_2}$$
-
-### 5.7.3 The Value of Hess's Law
-
-Hess's Law is powerful because many chemical reactions cannot have their enthalpy changes directly measured in the laboratory, for reasons including:
-
-1. **Reactions are too slow** to complete within a reasonable time
-2. **Side reactions occur**, making it difficult to isolate pure products
-3. **Extreme reaction conditions** (e.g., high temperature and pressure) make accurate calorimetry difficult
-4. **Reactions do not go to completion**, preventing 100% conversion
-
-In these cases, the enthalpy change of the target reaction can be calculated indirectly through the **algebraic combination** of known, directly measurable reaction enthalpies.
-
-### 5.7.4 Algebraic Operations with Thermochemical Equations
-
-When performing Hess's Law calculations, thermochemical equations can be manipulated like algebraic equations:
-
-1. **If a reaction is reversed**, the sign of $\Delta H$ is reversed
-   $$\text{A} \rightarrow \text{B}, \Delta H = +X$$
-   $$\text{B} \rightarrow \text{A}, \Delta H = -X$$
-
-2. **If a reaction is multiplied by a coefficient $n$** , $\Delta H$ is also multiplied by $n$
-   $$\text{A} \rightarrow \text{B}, \Delta H = +X$$
-   $$n\text{A} \rightarrow n\text{B}, \Delta H = +nX$$
-
-3. **If multiple reactions are added together**, their enthalpy changes are also added
-   $$\text{A} \rightarrow \text{B}, \Delta H_1$$
-   $$\text{B} \rightarrow \text{C}, \Delta H_2$$
-   $$\text{A} \rightarrow \text{C}, \Delta H_{\text{total}} = \Delta H_1 + \Delta H_2$$
 
 ---
 
@@ -3096,54 +2450,6 @@ For example:
 - H—F (electronegativity difference = 1.78): bond energy 565 kJ/mol (significantly larger)
 
 This is because the H—F bond has not only a covalent component but also a significant electrostatic (ionic) attractive component.
-
----
-
-## 5.10 The Deeper Physical Picture of Internal Energy and Enthalpy
-
-### 5.10.1 Composition of Internal Energy
-
-The **Internal Energy ($U$)** of a system consists of the sum of the kinetic and potential energies of all microscopic particles within the system:
-
-$$U = U_{\text{kinetic}} + U_{\text{potential}}$$
-
-Where:
-
-**Kinetic energy component**:
-- Translational kinetic energy of molecules (linear motion)
-- Rotational kinetic energy of molecules (rotation)
-- Vibrational kinetic energy of molecules (atomic vibrations along bonds)
-- Kinetic energy of electrons
-
-**Potential energy component**:
-- Chemical bond potential energy (covalent, ionic, metallic bonds, etc.)
-- Intermolecular force potential energy (van der Waals forces, hydrogen bonds, etc.)
-- Electron-nucleus electrostatic potential energy
-- Electron-electron repulsion potential energy
-
-### 5.10.2 The Relationship Between Enthalpy Change and Internal Energy Change
-
-$$\Delta H = \Delta U + \Delta (PV)$$
-
-For chemical reactions at constant pressure ($P$ is constant):
-
-$$\Delta H = \Delta U + P\Delta V$$
-
-In most reactions involving **liquids and solids**, $\Delta V$ is very small and $P\Delta V$ is negligible, therefore:
-
-$$\Delta H \approx \Delta U$$
-
-However, for **reactions involving gases**, the volume change can be significant. For example:
-
-$$2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)$$
-
-3 moles of gas → liquid (volume decreases sharply), $\Delta V < 0$, so there is a measurable difference between $\Delta H$ and $\Delta U$.
-
-### 5.10.3 Why Do Chemists Use Enthalpy Instead of Internal Energy?
-
-1. **Experimental convenience**: Most chemical reactions are carried out in open containers (constant pressure), directly measuring constant-pressure heat $q_p$
-2. **Practical significance**: Industrial processes are mostly conducted at constant pressure; enthalpy change directly reflects actual energy changes
-3. **Data comparability**: Standard enthalpy changes provide a unified comparison baseline
 
 ---
 
@@ -3520,7 +2826,7 @@ Define the change in the number of gas molecules: $$\Delta n_g = (c+d) - (a+b)$$
 - If $\Delta n_g > 0$: the forward reaction **increases the number of gas molecules**
 - If $\Delta n_g = 0$: the number of gas molecules does not change
 
-**When pressure is increased**: the system shifts toward the direction with **fewer gas molecules** to reduce the pressure — because according to the ideal gas law $PV = nRT$, under conditions of volume compression, reducing the number of molecules lowers the pressure.
+**When pressure is increased**: the system shifts toward the direction with **fewer gas molecules** to reduce the pressure — under compression, decreasing the number of molecules lowers the pressure.
 
 **When pressure is decreased**: the system shifts toward the direction with **more gas molecules** — increasing volume gives more molecules space to move.
 
@@ -4098,7 +3404,7 @@ $$\text{2H}^+(aq) + \text{CaCO}_3(s) \rightarrow \text{Ca}^{2+}(aq) + \text{H}_2
 
 $$\text{2H}^+(aq) + \text{CO}_3^{2-}(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g) \quad \text{(for soluble carbonates)}$$
 
-The driving force of the carbonate-acid reaction: the $\text{H}_2\text{CO}_3$ formed is extremely unstable and immediately decomposes into $\text{H}_2\text{O}$ and $\text{CO}_2$ (which escapes as a gas), increasing the entropy of the reaction and making it thermodynamically highly favourable.
+The carbonate-acid reaction proceeds rapidly because the $\text{H}_2\text{CO}_3$ formed is extremely unstable and
 
 ### 7.5.4 Acid + Metal (Reactive Metals)
 
@@ -4131,9 +3437,8 @@ By **Le Chatelier's Principle**:
 - In acidic solution (high $[\text{H}^+]$): the equilibrium shifts left, dominated by $\text{HIn}$ (acid colour)
 - In alkaline solution (low $[\text{H}^+]$): the equilibrium shifts right, dominated by $\text{In}^-$ (base colour)
 
-**Colour-change interval**: the indicator does not change colour at one exact pH value but gradually over a **pH range**. Generally, the human eye perceives the colour change when the ratio $[\text{HIn}] : [\text{In}^-]$ is roughly between 10:1 and 1:10. According to the Henderson-Hasselbalch equation:
+**Colour-change interval**: the indicator does not change colour at one exact pH value but gradually over a **range about 2 pH units wide**
 
-$$\text{pH} = \text{p}K_a + \log\frac{[\text{In}^-]}{[\text{HIn}]}$$
 
 The colour-change interval is approximately $\text{p}K_a \pm 1$ (2 pH units wide).
 
@@ -4585,19 +3890,6 @@ $$\text{X}_2 + 2\text{Y}^- \rightarrow 2\text{X}^- + \text{Y}_2$$
 where X is more reactive than Y (higher up in the group).
 
 From a thermodynamic perspective, this reflects differences in **Redox Potential**:
-- More reactive halogens (stronger oxidizing agents) have higher **Standard Electrode Potentials ($E^\ominus$)** , making them more readily reduced
-- A more reactive halogen can displace a less reactive halogen from its salt solution
-
-Standard electrode potential half-reactions:
-
-$$\text{X}_2 + 2e^- \rightarrow 2\text{X}^- \quad E^\ominus$$
-
-$E^\ominus$ values: $\text{F}_2/\text{F}^- (+2.87\text{V}) > \text{Cl}_2/\text{Cl}^- (+1.36\text{V}) > \text{Br}_2/\text{Br}^- (+1.07\text{V}) > \text{I}_2/\text{I}^- (+0.54\text{V})$
-
-Higher $E^\ominus$ values mean stronger oxidizing ability.
-
----
-
 ## 8.4 Transition Elements
 
 ### 8.4.1 Electron Configuration Characteristics of Transition Elements
@@ -4924,7 +4216,7 @@ $$\text{M}(s) + 2\text{H}^+(aq) \rightarrow \text{M}^{2+}(aq) + \text{H}_2(g)$$
 
 (For +1 metals: $2\text{M} + 2\text{H}^+ \rightarrow 2\text{M}^+ + \text{H}_2$)
 
-Whether this reaction can occur and how vigorously it proceeds depends entirely on the metal's **tendency to lose electrons and form cations** (i.e., its standard electrode potential).
+Whether this reaction can occur depends entirely on the metal's position in the Reactivity Series
 
 From a thermodynamic perspective, the driving force comes from the combination of two half-reactions:
 
@@ -4932,7 +4224,7 @@ From a thermodynamic perspective, the driving force comes from the combination o
 
 **Reduction half-reaction** ($\text{H}^+$ is reduced): $$2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
 
-The reaction can only proceed if the metal is a stronger reducing agent than hydrogen (i.e., the metal's standard electrode potential is lower than that of hydrogen). This is the fundamental reason why **metals above hydrogen in the reactivity series react with acids to release hydrogen gas, while metals below hydrogen (Cu, Ag, Au) do not**.
+The reaction can only proceed if the metal is above hydrogen in the Reactivity Series
 
 ### 9.2.2 Reactions with Water and Steam
 
@@ -5030,21 +4322,6 @@ $$\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \text{Zn
 It is notable that **carbon (C)** and **hydrogen (H)** are also included. Carbon is not a metal but serves as an important **reducing agent** in metal extraction; hydrogen provides the reference line for determining whether a metal can react with acids.
 
 ### 9.4.2 The Quantitative Foundation of the Reactivity Series — Standard Electrode Potentials
-
-The essence of the reactivity series is the ranking of metals by their **Standard Electrode Potentials ($E^\ominus$)** from negative to positive:
-
-$$E^\ominus(\text{M}^{n+}/\text{M})$$
-
-The standard electrode potential measures a metal's tendency to lose electrons and become cations. This quantity is determined by measuring the electromotive force of a galvanic cell formed between the metal and a standard hydrogen electrode ($E^\ominus = 0.00$ V).
-
-For the metal M half-reaction:
-
-$$\text{M}^{n+}(aq) + ne^- \rightarrow \text{M}(s) \quad E^\ominus$$
-
-- Large negative $E^\ominus$ (e.g., $\text{K}^+/\text{K}$ at −2.93 V): The metal loses electrons very readily and is a strong reducing agent
-- Large positive $E^\ominus$ (e.g., $\text{Au}^{3+}/\text{Au}$ at +1.50 V): The metal loses electrons with great difficulty and is inert
-
-**The reactivity series is essentially the ranking of $E^\ominus$ values.** The most reactive metal (K) has the most negative $E^\ominus$, and the least reactive metal (Au) has the most positive $E^\ominus$.
 
 ### 9.4.3 Microscopic Factors Influencing Metal Reactivity
 
@@ -5272,11 +4549,11 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 
 ### 9.6.4 The Thermodynamic Link Between Metal Extraction and the Reactivity Series
 
-Carbon ($\text{C}$) and hydrogen ($\text{H}_2$) can serve as reducing agents, but their ability to reduce metals is limited. This limitation can be understood using the **Ellingham Diagram**, which plots the Gibbs free energy change ($\Delta G$) of various metal oxidation reactions as a function of temperature.
+Carbon and hydrogen can serve as reducing agents, but their ability to reduce metal oxides depends on the Reactivity Series:
 
 According to thermodynamics:
-- Only reduction reactions with $\Delta G < 0$ can occur spontaneously
-- The $\Delta G$ for carbon's combination with oxygen becomes increasingly negative at high temperatures, allowing carbon to reduce metals below it in the reactivity series
+Carbon is a strong reducing agent at high temperatures
+Carbon's strong affinity for oxygen at high temperatures enables it to reduce metal oxides
 - Carbon cannot reduce metals above it (such as Al, Mg, Na) because those metals bind oxygen more tightly than carbon does
 
 **General Principle**: In the reactivity series, **any substance can reduce the metals below it from their compounds**. Carbon's position in the series allows it to reduce Zn, Fe, Cu, and other moderately to weakly reactive metals, but not the highly reactive metals above Al.
@@ -5758,39 +5035,6 @@ $$4\text{NO}_2 + 2\text{H}_2\text{O} + \text{O}_2 \rightarrow 4\text{HNO}_3$$
 
 Nitric acid falls with rain as a component of **acid rain**. Acid rain can have a pH as low as 3–4, causing severe damage to buildings (erosion of marble and limestone), soil (acidification, leaching of nutrients), forests (leaf damage), and water bodies (fish death).
 
-**Effect 2: Photochemical Smog**
-
-Under intense **ultraviolet** light, $\text{NO}_x$ reacts with volatile organic compounds to produce **ozone ($\text{O}_3$)** and other harmful photochemical oxidants, forming a pale blue haze known as **photochemical smog**, which irritates the eyes and respiratory tract.
-
-**Effect 3: Respiratory Problems**
-
-$\text{NO}_2$ itself is an irritant gas that can trigger or worsen asthma, bronchitis, and other respiratory diseases.
-
----
-
-#### (5) Sulfur Dioxide ($\text{SO}_2$)
-
-**Formation Mechanism — Combustion of Sulfur-Containing Fuels**
-
-Coal and oil naturally contain sulfur (in the form of organic sulfur or inorganic sulfide compounds). These sulfur compounds are oxidised during combustion:
-
-$$\text{S} + \text{O}_2 \rightarrow \text{SO}_2$$
-
-For example, the combustion of $\text{FeS}_2$ (pyrite / iron disulfide, a common impurity in coal):
-
-$$4\text{FeS}_2 + 11\text{O}_2 \rightarrow 2\text{Fe}_2\text{O}_3 + 8\text{SO}_2$$
-
-**Environmental Effect — Acid Rain**
-
-$\text{SO}_2$ is the primary source of acid rain. $\text{SO}_2$ is converted to **sulfuric acid** in the atmosphere through reaction with oxygen and water:
-
-$$2\text{SO}_2 + \text{O}_2 \rightarrow 2\text{SO}_3$$
-$$\text{SO}_3 + \text{H}_2\text{O} \rightarrow \text{H}_2\text{SO}_4$$
-
-Sulfuric acid is a strong acid, making acid rain extremely corrosive.
-
----
-
 ### 10.3.3 Detailed Mechanism of the Greenhouse Effect
 
 The Supplement section of the syllabus requires understanding the **specific mechanism** by which greenhouse gases cause global warming:
@@ -5913,88 +5157,6 @@ This is a **highly endothermic** reaction, with energy supplied by sunlight.
 
 ---
 
-## 10.4 The Chemistry of the Carbon Cycle and the Ozone Layer
-
-### 10.4.1 The Chemical Essence of the Global Carbon Cycle
-
-The carbon cycle is one of the most important biogeochemical cycles on Earth. Carbon continuously flows between the atmosphere, biosphere, hydrosphere, and lithosphere, and the core chemical reactions are the balance between **photosynthesis** and **respiration/combustion**:
-
-**Photosynthesis** (carbon fixation — removing $\text{CO}_2$ from the atmosphere):
-
-$$6\text{CO}_2(g) + 6\text{H}_2\text{O}(l) \xrightarrow{\text{light energy, chlorophyll}} \text{C}_6\text{H}_{12}\text{O}_6(s) + 6\text{O}_2(g)$$
-
-**Respiration** (carbon release — emitting $\text{CO}_2$ to the atmosphere):
-
-$$\text{C}_6\text{H}_{12}\text{O}_6(s) + 6\text{O}_2(g) \rightarrow 6\text{CO}_2(g) + 6\text{H}_2\text{O}(l)$$
-
-**Combustion** (carbon release — carbon in fossil fuels is oxidised):
-
-$$\text{C}_n\text{H}_{2n+2} + \frac{3n+1}{2}\text{O}_2 \rightarrow n\text{CO}_2 + (n+1)\text{H}_2\text{O}$$
-
-Before the Industrial Revolution, photosynthesis and respiration/combustion were roughly in balance. Human activities (large-scale burning of fossil fuels, deforestation reducing photosynthesis) have broken this balance, causing atmospheric $\text{CO}_2$ concentration to rise from about 280 ppm pre-industrial to more than 420 ppm today.
-
-### 10.4.2 Chemical Processes in the Water Cycle
-
-The water cycle involves not only physical changes (evaporation, condensation, precipitation) but also important chemical processes:
-
-**Rock weathering**: $\text{CO}_2$ in rainwater dissolves to form carbonic acid, which slowly erodes rocks:
-
-$$\text{CO}_2 + \text{H}_2\text{O} \rightleftharpoons \text{H}_2\text{CO}_3$$
-
-$$\text{H}_2\text{CO}_3 + \text{CaSiO}_3 \rightarrow \text{CaCO}_3 + \text{SiO}_2 + \text{H}_2\text{O}$$
-
-This weathering process is an important regulatory mechanism of Earth's long-term carbon cycle.
-
-### 10.4.3 Stratospheric Ozone and UV Protection
-
-**Ozone ($\text{O}_3$)** forms the **ozone layer** in the stratosphere (about 15–35 km altitude), absorbing most of the harmful ultraviolet radiation (UV-B and UV-C) from the Sun.
-
-**The natural balance of ozone formation and destruction**:
-
-Oxygen molecules are split into oxygen atoms by ultraviolet light ($\lambda < 240 \text{ nm}$):
-
-$$\text{O}_2 \xrightarrow{UV} 2\text{O} \cdot$$
-
-Oxygen atoms combine with oxygen molecules to form ozone:
-
-$$\text{O} \cdot + \text{O}_2 \rightarrow \text{O}_3$$
-
-Ozone absorbs ultraviolet light ($\lambda < 320 \text{ nm}$) and decomposes:
-
-$$\text{O}_3 \xrightarrow{UV} \text{O}_2 + \text{O} \cdot$$
-
-$$\text{O} \cdot + \text{O}_3 \rightarrow 2\text{O}_2$$
-
-These four steps constitute the **Chapman cycle** of ozone — ozone maintains a dynamic equilibrium between formation and destruction.
-
-**Catalytic mechanism of ozone depletion**:
-
-Chlorofluorocarbons (CFCs) released into the atmosphere decompose under UV light to produce chlorine radicals:
-
-$$\text{CCl}_2\text{F}_2 \xrightarrow{UV} \text{CClF}_2 \cdot + \text{Cl} \cdot$$
-
-Chlorine radicals catalyse ozone decomposition:
-
-$$\text{Cl} \cdot + \text{O}_3 \rightarrow \text{ClO} \cdot + \text{O}_2$$
-
-$$\text{ClO} \cdot + \text{O} \cdot \rightarrow \text{Cl} \cdot + \text{O}_2$$
-
-In the two steps above, $\text{Cl} \cdot$ is consumed in the first step and regenerated in the second. Therefore **one chlorine radical can catalytically destroy hundreds or thousands of ozone molecules** without being consumed itself. This is why even small amounts of CFCs cause serious damage to the ozone layer.
-
-### 10.4.4 The Chemical Mechanism of Photochemical Smog
-
-**Photochemical smog** is a mixture of secondary pollutants, usually forming in hot, sunny weather. Its formation involves complex photochemical reactions between $\text{NO}_x$ and volatile organic compounds (VOCs) in sunlight:
-
-1. $\text{NO}_2$ absorbs UV light and decomposes: $$\text{NO}_2 \xrightarrow{UV} \text{NO} + \text{O} \cdot$$
-2. Oxygen atoms combine with $\text{O}_2$ to form ozone: $$\text{O} \cdot + \text{O}_2 \rightarrow \text{O}_3$$
-3. Ozone reacts with NO, consuming ozone: $$\text{O}_3 + \text{NO} \rightarrow \text{NO}_2 + \text{O}_2$$
-4. The presence of VOCs interferes with step 3, allowing ozone to accumulate to harmful concentrations
-5. The resulting ozone, peroxyacetyl nitrate (PAN), and other strongly irritating substances constitute photochemical smog
-
-Characteristics of photochemical smog: the air takes on a pale blue or yellowish-brown tinge, strongly irritates the eyes and respiratory tract, and reduces visibility.
-
----
-
 ## ★ Topic 10 Summary of Core Ideas
 
 The core of environmental chemistry is applying chemical principles to understand material cycles in Earth's systems and the impact of human activities:
@@ -6010,7 +5172,6 @@ The core of environmental chemistry is applying chemical principles to understan
 | **Response strategies** | How to reduce pollution? | Catalytic converters (vehicle exhaust), flue-gas desulphurisation (power plants), low-sulfur fuels, afforestation, renewable energy |
 | **Carbon cycle** | How does carbon flow between spheres? | Photosynthesis fixes $\text{CO}_2$; respiration/combustion release $\text{CO}_2$; rock weathering regulates over the long term |
 | **Ozone layer** | How is it depleted? | CFC → $\text{Cl} \cdot$ radical → catalytic decomposition of $\text{O}_3$; one radical destroys thousands of molecules |
-| **Photochemical smog** | How does it form? | $\text{NO}_2$ + UV → $\text{O}_3$ + PAN and other secondary pollutants; VOCs accelerate accumulation |
 
 ---
 
@@ -6418,7 +5579,7 @@ Carboxylic acids react with carbonates to form **carboxylate salts**, **carbon d
 $$2\text{CH}_3\text{COOH} + \text{Na}_2\text{CO}_3 \rightarrow 2\text{CH}_3\text{COONa} + \text{CO}_2 + \text{H}_2\text{O}$$
 $$2\text{CH}_3\text{COOH} + \text{CaCO}_3 \rightarrow (\text{CH}_3\text{COO})_2\text{Ca} + \text{CO}_2 + \text{H}_2\text{O}$$
 
-This demonstrates that carboxylic acids are **stronger acids than carbonic acid** (carbonic acid $pK_{a1} \approx 6.37$, ethanoic acid $pK_a \approx 4.76$).
+This demonstrates that carboxylic acids are **stronger acids than carbonic acid** (acetic acid reacts with carbonates to release CO₂).
 
 ### 11.9.3 Formation of Ethanoic Acid
 
@@ -6609,7 +5770,6 @@ The most important products of cracking are **alkenes**, the basic raw materials
 |------|---------|
 | Ethene ($\text{C}_2\text{H}_4$) | Manufacture of polyethene, ethanol, ethane-1,2-diol, etc. |
 | Propene ($\text{C}_3\text{H}_6$) | Manufacture of polypropene, propanol, acrylonitrile, etc. |
-| Butadiene ($\text{C}_4\text{H}_6$) | Manufacture of synthetic rubber |
 
 ---
 
@@ -6647,18 +5807,6 @@ $$[\text{C}_6\text{H}_{10}\text{O}_5]_n + n\text{H}_2\text{O} \xrightarrow{\text
 
 Starch gives a **blue-black colour** with iodine ($\text{I}_2$) solution — its **characteristic identification test**.
 
-### 11.14.2 Natural Rubber — Polyisoprene
-
-**Natural rubber** is chemically **cis-1,4-polyisoprene**:
-
-$$\text{Isoprene monomer: } \text{CH}_2=\text{C}(\text{CH}_3)-\text{CH}=\text{CH}_2$$
-
-$$\text{Polymer: } [-\text{CH}_2-\text{C}(\text{CH}_3)=\text{CH}-\text{CH}_2-]_n$$
-
-**Vulcanisation** — heating rubber with sulfur — creates cross-links between polymer chains, strengthening the rubber and increasing its durability.
-
----
-
 ## ★ Topic 11 Summary of Core Ideas
 
 The knowledge system of organic chemistry can be summarised by the following framework:
@@ -6675,7 +5823,7 @@ The knowledge system of organic chemistry can be summarised by the following fra
 | **Carboxylic acids** | Contain –COOH group | Weak acidity, esterification to form esters |
 | **Esters** | Fruity smell | Products of condensation reactions; can be hydrolysed |
 | **Polymers** | Addition vs condensation polymerisation | Polyethene (addition, no by-product) vs nylon/polyester (condensation, water by-product) |
-| **Natural polymers** | Proteins, starch, rubber | Amino acids → polyamides (proteins); glucose → polysaccharides (starch); isoprene → rubber |
+| **Natural polymers** | Proteins, starch |
 
 ---
 
@@ -6837,9 +5985,7 @@ Measuring cylinders are used for approximate volume measurements. Their design i
 **Gas Syringe**:
 A gas syringe is a specialised instrument for measuring **gas volumes**. Its core structure is a sealed glass barrel with a plunger. When gas enters the syringe through tubing, it pushes the plunger outward, and the volume is read from the scale. The greatest advantage of the gas syringe is that it allows **real-time monitoring** of gas production within a **closed system**, making it suitable for reaction rate studies. Typical capacities are $100\,\text{cm}^3$ or $50\,\text{cm}^3$, with a scale division of $1\,\text{cm}^3$.
 
-When using a gas syringe, **temperature effects** must be considered. According to the ideal gas law:
 
-$$PV = nRT$$
 
 If the temperature changes during the experiment, even if the amount of substance $n$ remains constant, the volume $V$ will change due to variations in $T$. Therefore, when comparing volume readings at different times, the temperature must be kept constant, or a temperature correction must be applied.
 
@@ -7049,7 +6195,7 @@ When a substance dissolves in a solvent, and the solvent acts as the **mobile ph
 
 $$\text{Solute}_{\text{(mobile phase)}} \rightleftharpoons \text{Solute}_{\text{(stationary phase)}}$$
 
-This equilibrium obeys **Nernst's Distribution Law**:
+This equilibrium obeys the **partition law** (also known as the distribution law):
 
 $$K = \frac{[\text{Solute}]_{\text{stationary phase}}}{[\text{Solute}]_{\text{mobile phase}}}$$
 
@@ -7129,12 +6275,6 @@ The ultimate goal of separating a mixture is to **purify** the target component 
 **Using a suitable solvent**:
 This is the most fundamental and commonly used separation method. Its principle is based on the **"like dissolves like"** rule — polar solutes dissolve in polar solvents, and non-polar solutes dissolve in non-polar solvents. In a mixture, if only one component is soluble in a particular solvent, it can be selectively extracted from the mixture.
 
-The thermodynamic driving force for extraction is the **Gibbs free energy of mixing**:
-
-$$\Delta G_{\text{mix}} = \Delta H_{\text{mix}} - T\Delta S_{\text{mix}}$$
-
-When $\Delta G_{\text{mix}} < 0$, the dissolution process can occur spontaneously. $\Delta H_{\text{mix}}$ includes the interaction energies between solute and solvent, while $\Delta S_{\text{mix}}$ reflects the increase in entropy as the solute disperses within the solvent.
-
 ### 12.4.3 Filtration
 
 Filtration is a technique for solid-liquid separation based on **differences in particle size**. Its core principle relies on the **sieving effect of a porous medium** — filter paper (or filter membrane) contains numerous micron-sized pores through which liquid (and solutes dissolved within it) can pass freely, while solid particles are retained because their size exceeds the pore diameter.
@@ -7159,7 +6299,6 @@ Crystallisation can only occur from a **supersaturated solution**. Supersaturati
 **Nucleation**:
 The first step of crystallisation is the formation of a **nucleus** — solute molecules randomly collide and aggregate in solution to form extremely small ordered assemblies. Nucleation must overcome an **energy barrier**, because the newly formed solid-liquid interface requires additional surface energy. The magnitude of this energy barrier is described by the **Gibbs-Thomson relation**:
 
-$$\Delta G_{\text{nucleation}} = \frac{16\pi\gamma^3 V_m^2}{3(kT\ln S)^2}$$
 
 Where $\gamma$ is the interfacial tension, $V_m$ is the molar volume, and $S$ is the supersaturation ratio. The greater the supersaturation, the lower the energy barrier, and the faster the nucleation rate.
 
@@ -7711,7 +6850,7 @@ Any topic involving **mass, moles, concentration, gas volume, yield, or purity**
 
 | Combination | Topics involved | Approach |
 |------|---------|------|
-| Electrolysis + stoichiometry | 4.1 + 3.3 | Given current and time, use charge ($Q = It$) and the Faraday constant to calculate the mass of metal deposited or gas volume |
+| Electrolysis + stoichiometry | 4.1 + 3.3 | Calculate product amounts from the electron-transfer ratio in the electrode reaction |
 | Titration + purity calculation | 7.1/12.2 + 3.3 | Use titration data to calculate percentage purity; core formula $c_A V_A / a = c_B V_B / b$ |
 | Bond energy + heat of combustion | 5.1 + 3.3 | Calculate enthalpy of combustion from bond energies using $\Delta H = \sum E(\text{broken}) - \sum E(\text{formed})$ |
 | Yield + reversible reactions | 3.3 + 6.3 | With Haber or Contact process equilibrium yields, calculate actual output or optimise conditions |
@@ -7993,14 +7132,6 @@ $$\text{Percentage Composition} = \frac{\text{Total } A_r \text{ of element in f
 $$\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 
 $$q = mc\Delta T \quad \text{(basic calorimetry formula)}$$
-
-### A.7 Ideal gas
-
-$$PV = nRT \quad (R = 8.31 \text{ J·mol}^{-1}\text{·K}^{-1})$$
-
-$$P_1V_1 = P_2V_2 \quad \text{(Boyle)}$$
-
-$$\frac{V_1}{T_1} = \frac{V_2}{T_2} \quad \text{(Charles)}$$
 
 ### A.8 Diffusion (Graham's law)
 
