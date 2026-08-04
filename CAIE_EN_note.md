@@ -1,3 +1,35 @@
+# Cambridge IGCSE Chemistry 0620 — Deep Principles Notes (Complete Extended Edition)
+
+- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources.
+- Check out my other notes: https://github.com/LG-leo?tab=repositories
+
+---
+
+# 📋 Syllabus Overview — Complete Framework
+
+This note fully covers all 12 topics of the Cambridge IGCSE Chemistry 0620 syllabus. The complete knowledge framework is as follows:
+
+| Topic | Content | Core Concepts |
+|-----|---------|---------|
+| **Topic 1** | States of Matter | Three-state particle model, state changes and energy, gas laws, diffusion and Graham's law |
+| **Topic 2** | Atoms, Elements and Compounds | Atomic structure, electron configuration, isotopes, ionic and covalent bonding, giant structures, metallic bonding |
+| **Topic 3** | Stoichiometry | Relative mass, the mole and Avogadro constant, molar gas volume, solution concentration, titration, empirical and molecular formulae, yield and purity |
+| **Topic 4** | Electrochemistry | Principles of electrolysis, product prediction, electroplating, hydrogen-oxygen fuel cells |
+| **Topic 5** | Chemical Energetics | Exothermic and endothermic reactions, activation energy, bond energy and enthalpy change, Hess's law, calorimetry |
+| **Topic 6** | Chemical Reactions | Rate of reaction and collision theory, reversible reactions and chemical equilibrium, Le Chatelier's principle, redox and oxidation number |
+| **Topic 7** | Acids, Bases and Salts | Acid-base theory, strong and weak acids, pH scale, classification of oxides, preparation of salts, water of crystallisation |
+| **Topic 8** | The Periodic Table | Periodic table structure, alkali metals, halogens, transition elements, noble gases |
+| **Topic 9** | Metals | Metallic bonding, reactivity series, alloys, corrosion and protection, extraction of metals |
+| **Topic 10** | Chemistry of the Environment | Water quality and testing, air pollutants, greenhouse effect, fertilisers, photosynthesis |
+| **Topic 11** | Organic Chemistry | Homologous series, structural isomerism, fractional distillation of petroleum, alkane substitution, alkene addition, ethanol, carboxylic acids and esters, polymers |
+| **Topic 12** | Experimental Techniques | Chromatography, ion identification (anions/cations + flame tests), gas identification |
+
+---
+
+> **How to use this note**: written in a "no examples, principles-first, deep-level" style, this note focuses on the **essential meaning, logical derivation, scope of application, and internal connections** of each concept. It is recommended to study section by section against the syllabus, first grasping the framework of each chapter, then going deeper into the microscopic principles.
+
+---
+
 # TOPIC 1: States of Matter — Deep Comprehensive Principles
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -1530,6 +1562,90 @@ The essence of stoichiometry is not memorising formulas; it is understanding tha
 **The above is a comprehensive, in-depth treatment of all content in Topic 3 (Stoichiometry), from chemical formulae to the mole concept, from gas volumes to solution concentrations, from empirical formulae to yield and purity — covering every core concept in both the Core and Supplement syllabuses.**
 ---
 ---
+## Appendix: Key Experimental Procedures for Stoichiometry
+
+### A. Determining the Empirical Formula — Synthesis of Magnesium Oxide
+
+**Aim**: determine the empirical formula of magnesium oxide from the mass change before and after burning magnesium in air, and understand the application of the law of conservation of mass.
+
+**Reaction**: $2\text{Mg}(s) + \text{O}_2(g) \rightarrow 2\text{MgO}(s)$
+
+**Apparatus**: crucible (or evaporating dish), pipeclay triangle, tripod, Bunsen burner, balance, crucible tongs
+
+**Detailed procedure**:
+
+| Step | Operation | Record/observation |
+|------|------|---------|
+| 1 | Weigh the empty crucible with clean tongs: mass $m_1$ | e.g. 20.00 g |
+| 2 | Coil a ~10 cm strip of magnesium ribbon into a spiral, place in the crucible, weigh total $m_2$ | $m_{\text{Mg}} = m_2 - m_1$ |
+| 3 | Place the crucible on the pipeclay triangle and heat strongly with the Bunsen burner | Magnesium burns with a **blinding white light** |
+| 4 | Hold the crucible lid with tongs and half-cover the mouth (leaving a gap for air) | Prevents magnesium oxide powder from escaping |
+| 5 | After the magnesium has fully burnt (no more glow), continue heating for 2 minutes | Ensures complete reaction |
+| 6 | Cool to room temperature and weigh total $m_3$ | $m_{\text{MgO}} = m_3 - m_1$ |
+
+**Sample data and calculation**:
+
+| Measurement | Data |
+|--------|------|
+| Mass of empty crucible $m_1$ | 20.00 g |
+| Mass of crucible + magnesium $m_2$ | 20.36 g |
+| Mass of magnesium $m_{\text{Mg}} = m_2 - m_1$ | 0.36 g |
+| Mass of crucible + magnesium oxide $m_3$ | 20.60 g |
+| Mass of magnesium oxide $m_{\text{MgO}} = m_3 - m_1$ | 0.60 g |
+| Mass of oxygen $m_{\text{O}} = m_{\text{MgO}} - m_{\text{Mg}}$ | 0.24 g |
+
+**Deriving the empirical formula**:
+
+$$n_{\text{Mg}} = \frac{0.36}{24} = 0.015 \text{ mol}$$
+
+$$n_{\text{O}} = \frac{0.24}{16} = 0.015 \text{ mol}$$
+
+$$\text{Mole ratio Mg : O} = 0.015 : 0.015 = 1 : 1$$
+
+$$\text{Empirical formula} = \text{MgO}$$
+
+**Error analysis**:
+
+| Source of error | Effect | Improvement |
+|---------|------|---------|
+| Oxide layer on the magnesium not removed | $m_{\text{Mg}}$ too large (measuring MgO rather than Mg) | Rub the ribbon with sandpaper until shiny |
+| Some magnesium oxide smoke escapes | $m_{\text{MgO}}$ too small | Cover the crucible in good time but leave a gap |
+| Magnesium reacts with $\text{N}_2$ in air to form $\text{Mg}_3\text{N}_2$ | Mass of oxygen too small, Mg:O ratio too high | Burning in a stream of oxygen avoids this |
+| Incomplete reaction | Magnesium not fully oxidised | Cool, reheat, and reweigh to constant mass (multiple cycles) |
+
+### B. Determining the Water of Crystallisation in Hydrated Copper(II) Sulfate
+
+**Aim**: calculate the value of $x$ in $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ from the mass change on heating.
+
+**Reaction**: $\text{CuSO}_4 \cdot x\text{H}_2\text{O}(s) \xrightarrow{\Delta} \text{CuSO}_4(s) + x\text{H}_2\text{O}(g)$
+
+**Apparatus**: crucible, pipeclay triangle, Bunsen burner, balance, desiccator
+
+**Procedure**:
+1. Weigh the empty crucible: $m_1$
+2. Add about 3–5 g of blue $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ crystals and weigh total $m_2$
+3. Heat gently with a small flame (blue crystals → white powder), guarding against splashing
+4. Once completely white, cool in a desiccator to room temperature (prevents anhydrous $\text{CuSO}_4$ absorbing moisture from the air)
+5. Weigh total $m_3$
+6. Repeat heat-cool-weigh cycles until **constant mass** (two weighings differing by no more than 0.01 g)
+
+**Calculation**:
+- $m_{\text{crystals}} = m_2 - m_1$
+- $m_{\text{anhydrous CuSO}_4} = m_3 - m_1$
+- $m_{\text{H}_2\text{O}} = m_{\text{crystals}} - m_{\text{anhydrous CuSO}_4}$
+- $x = \frac{n_{\text{H}_2\text{O}}}{n_{\text{CuSO}_4}} = \frac{m_{\text{H}_2\text{O}}/18}{m_{\text{anhydrous CuSO}_4}/159.5}$
+
+**Common errors**:
+- Insufficient heating — water of crystallisation not fully driven off → $m_{\text{anhydrous}}$ too large → $x$ too small
+- Not cooled in a desiccator — anhydrous $\text{CuSO}_4$ absorbs moisture from the air → $m_{\text{anhydrous}}$ too large → $x$ too small
+- Heating too strongly causes $\text{CuSO}_4$ to decompose (forming CuO and $\text{SO}_3$) → $m_{\text{anhydrous}}$ too small → $x$ too large
+
+### C. Determining the Oxygen Content of Water — Electrolysis Experiment
+
+See the electrolysis-of-water experiment in Topic 4 (not repeated here).
+
+---
+
 # Topic 4: Electrochemistry — Deep Principles Expansion (No Examples, Pure Theoretical Depth)
 
 ---
@@ -2320,6 +2436,133 @@ $$
 These four types of electrochemical devices form a complete electrochemical system. They share the same fundamental physicochemical principles — **electron transfer at the solid-liquid interface** — differing only in their direction of application and form of energy conversion.
 ---
 ---
+## Appendix: Key Experimental Procedures for Electrochemistry
+
+### A. Electrolysis of Copper(II) Sulfate Solution
+
+**Aim**: observe the changes at the anode and cathode during the electrolysis of $\text{CuSO}_4$ solution and verify the discharge-order rules.
+
+**Apparatus**: DC power supply, wires, graphite electrodes (inert) ×2, 250 mL beaker, $\text{CuSO}_4(aq)$ (about 0.5 mol/dm³), crocodile clips
+
+**Procedure and observations**:
+
+| Step | Operation | Observation | Principle |
+|------|------|------|------|
+| 1 | Insert the two graphite electrodes into the $\text{CuSO}_4$ solution and switch on the DC supply (about 6 V) | A **red solid** gradually appears on the cathode; **bubbles** appear at the anode | $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}(s)$ (cathode reduction); $4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + 4e^-$ (anode oxidation) |
+| 2 | After electrolysing for a while, switch off and remove the cathode | The cathode is coated with a **purple-red layer of copper** | The deposition of copper proves $\text{Cu}^{2+}$ is reduced at the cathode |
+| 3 | Hold a damp starch-iodide paper near the anode | The paper **turns blue** ($\text{I}^-$ oxidised to $\text{I}_2$ by $\text{O}_3/\text{O}_2$) | Confirms the anode produces oxygen (an oxidising gas) |
+| 4 | Observe the colour of the solution | The blue colour **fades gradually** | $\text{Cu}^{2+}$ concentration falls as it is deposited |
+
+**Cross-check**: if a copper electrode (active) replaces the graphite anode, the copper anode dissolves into the solution ($\text{Cu} \rightarrow \text{Cu}^{2+} + 2e^-$), replenishing the consumed $\text{Cu}^{2+}$, so the solution colour stays constant — this is the principle of **copper refining** and **electroplating**.
+
+### B. Electrolysis of Water (Dilute Sulfuric Acid)
+
+**Aim**: verify that water is composed of hydrogen and oxygen (mass ratio H:O = 1:8).
+
+**Apparatus**: Hoffman voltameter (or substitute: DC supply, graphite electrodes, trough of dilute $\text{H}_2\text{SO}_4$, two inverted test tubes filled with solution)
+
+**Key steps**:
+1. Add a little dilute $\text{H}_2\text{SO}_4$ (or $\text{NaOH}$) to the water — pure water conducts almost no electricity; the electrolyte enhances conductivity
+2. Switch on the DC supply (about 6–12 V) and observe bubbling at both electrodes
+3. Cathode (negative): about **twice** the volume of bubbles as the anode — the gas is $\text{H}_2$
+4. Anode (positive): about half the volume of the cathode — the gas is $\text{O}_2$
+
+**Gas tests**:
+- Hold a lighted splint at the gas collected at the cathode → **squeaky pop** (hydrogen)
+- Hold a glowing splint at the gas collected at the anode → **relights** (oxygen)
+
+**Explanation of the 2:1 volume ratio**: the water molecule is $\text{H}_2\text{O}$; every 2 water molecules electrolysed produce 2 $\text{H}_2$ molecules and 1 $\text{O}_2$ molecule:
+
+$$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
+
+**Common sources of error**:
+- Oxygen is slightly more soluble in water than hydrogen, so the collected $\text{O}_2$ volume is slightly below the theoretical value
+- The anode may produce a little $\text{CO}_2$ (if carbon electrodes are used, carbon can be oxidised by $\text{O}_2$)
+- If $\text{NaCl}$ is used instead of $\text{H}_2\text{SO}_4$ to enhance conductivity, the anode produces $\text{Cl}_2$ rather than $\text{O}_2$
+
+### C. Electrolysis of Molten Lead(II) Bromide (Demonstration)
+
+**Aim**: demonstrate the electrolysis of a molten ionic compound and verify that ions can move freely and conduct electricity in the molten state.
+
+**Apparatus**: crucible, heater (or Bunsen burner), graphite electrodes ×2, DC supply, wires, solid $\text{PbBr}_2$
+
+**Key points**:
+1. Heat solid $\text{PbBr}_2$ in a crucible until it melts (melting point about 373°C)
+2. Insert the graphite electrodes into the molten $\text{PbBr}_2$ and switch on the DC supply
+3. Cathode (negative): **silvery-grey droplets** appear (lead is dense and sinks to the bottom)
+4. Anode (positive): a **red-brown gas** is produced (bromine vapour, toxic! — must be done in a fume cupboard)
+
+**Safety note**: this experiment involves toxic bromine vapour and high temperatures and is usually a teacher demonstration. Bromine is strongly pungent and corrosive — a fume cupboard is essential.
+
+$$ \text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l) \quad \text{(cathode)} $$
+
+$$ 2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^- \quad \text{(anode)} $$
+
+### D. Simple Voltaic Cell Experiment — Converting Chemical Energy into Electrical Energy
+
+**Aim**: build a simple Zn–Cu voltaic cell to observe chemical energy being converted into electrical energy and understand the link between redox reactions and the production of current.
+
+**Apparatus**: zinc strip, copper strip, $\text{CuSO}_4$ solution (0.5 mol/dm³), $\text{ZnSO}_4$ solution (0.5 mol/dm³), salt bridge (filter paper soaked in $\text{KNO}_3$ or $\text{KCl}$ solution), wires, sensitive ammeter (or small LED), two 100 mL beakers
+
+**Detailed procedure**:
+
+| Step | Operation | Observation |
+|------|------|---------|
+| 1 | Add about 50 cm³ of $\text{CuSO}_4$ solution to one beaker and $\text{ZnSO}_4$ solution to the other | Blue solution ($\text{Cu}^{2+}$) and colourless solution ($\text{Zn}^{2+}$) |
+| 2 | Insert the zinc strip into the $\text{ZnSO}_4$ solution and the copper strip into the $\text{CuSO}_4$ solution | — |
+| 3 | Connect the zinc and copper strips to the terminals of the ammeter with wires | — |
+| 4 | Observe the ammeter needle | The needle **deflects** — a current is flowing |
+| 5 | Dip the two ends of the salt bridge (filter paper soaked in $\text{KNO}_3$) into the two beakers | The deflection increases |
+| 6 | Continue observing for 10–15 minutes | The zinc strip gradually **thins** (dissolves); a **red solid** (deposited copper) appears on the copper strip; the blue $\text{CuSO}_4$ solution **fades gradually** |
+
+**Analysis of the principles**:
+
+**Negative electrode (Anode — Zn strip)**: **oxidation** occurs, zinc loses electrons:
+
+$$\text{Zn}(s) \rightarrow \text{Zn}^{2+}(aq) + 2e^-$$
+
+**Positive electrode (Cathode — Cu strip)**: **reduction** occurs, copper ions gain electrons:
+
+$$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
+
+**Overall reaction**: $\text{Zn}(s) + \text{Cu}^{2+}(aq) \rightarrow \text{Zn}^{2+}(aq) + \text{Cu}(s)$
+
+**Direction of electron flow**: Zn → wire → Cu (external circuit)
+**Direction of conventional current**: Cu → wire → Zn (opposite to electron flow)
+**Ion migration in the salt bridge**: anions ($\text{NO}_3^-$) migrate towards the $\text{ZnSO}_4$ solution; cations ($\text{K}^+$) migrate towards the $\text{CuSO}_4$ solution
+
+**Functions of the salt bridge**:
+1. **Maintain electrical neutrality**: as Zn dissolves to $\text{Zn}^{2+}$, the $\text{ZnSO}_4$ solution gains excess positive charge; as $\text{Cu}^{2+}$ deposits as Cu, the $\text{CuSO}_4$ solution gains excess negative charge. Without the salt bridge, the charge build-up would stop further electron transfer
+2. **Complete the circuit**: provides an ion-migration pathway so the internal circuit conducts
+3. **Prevent mixing**: avoids direct mixing of the $\text{CuSO}_4$ and $\text{ZnSO}_4$ solutions
+
+**Voltaic cell vs electrolytic cell**:
+
+| Feature | Voltaic Cell | Electrolytic Cell |
+|------|---------------------|-------------------------|
+| Energy conversion | **Chemical → electrical** | **Electrical → chemical** |
+| Reaction type | **Spontaneous** redox | **Non-spontaneous** (driven by an external supply) |
+| Electrode naming | Negative electrode (oxidation), positive electrode (reduction) | Anode (oxidation), cathode (reduction) |
+| Applications | Batteries, fuel cells | Electroplating, metal extraction, electrolysis |
+
+### E. Fruit Battery — A Simple Alternative Voltaic Cell
+
+**Aim**: use an everyday fruit as the electrolyte to build a simple cell and understand the basic principle of a voltaic cell.
+
+**Materials**: 1 lemon (or apple/potato), 1 zinc strip (a galvanised iron nail also works), 1 copper strip (or a copper coin), 2 wires, a small LED (or a digital clock)
+
+**Procedure**:
+1. Roll and soften the lemon (breaks the internal cell walls, releasing the fruit-juice electrolyte)
+2. Insert the zinc and copper strips about 2 cm apart in the lemon
+3. Connect the zinc and copper strips to the two ends of the LED with wires
+4. Observe whether the LED lights up (if too dim, connect several lemons in series)
+
+**Principle**: citric acid in the lemon juice acts as the electrolyte; Zn and Cu form two electrodes of different activity, making a voltaic cell.
+
+**Extension**: try different metal pairs (Zn–Fe, Fe–Cu, Mg–Cu) and observe the difference in LED brightness — the brighter the LED, the greater the cell voltage, i.e. the larger the reactivity difference between the two metals.
+
+---
+
 # Topic 5: Chemical Energetics — Deep Extended Edition
 
 ---
@@ -2971,6 +3214,85 @@ Understanding chemical energetics requires grasping the following three levels:
 These three levels are interconnected and build upon each other, together forming the complete theoretical system of chemical energetics. Mastering the logical relationships between them is the key to genuinely understanding chemical dynamics.
 ---
 ---
+## Appendix: Key Experimental Procedures for Chemical Energetics
+
+### A. Measuring the Enthalpy Change of Neutralisation
+
+**Aim**: measure the heat of neutralisation of a strong acid (HCl) with a strong base (NaOH).
+
+**Principle**: measure the temperature change of the solution before and after the reaction and use $q = mc\Delta T$ to calculate the heat released, then find the enthalpy change per mole of water formed.
+
+**Apparatus**: polystyrene cup (insulated/foam cup) + cardboard lid (as a simple calorimeter), thermometer (readable to 0.1°C or 0.2°C), measuring cylinders (50 cm³) ×2, stirring rod
+
+**Detailed procedure**:
+
+1. **Prepare the calorimeter**: place the polystyrene cup inside a 250 mL beaker (for stability), cover with the cardboard lid, insert the thermometer through the centre and the stirring rod through a side hole
+2. **Measure the initial temperature**: measure 25.0 cm³ of 1.0 mol/dm³ $\text{NaOH}$ solution into the calorimeter; measure 25.0 cm³ of 1.0 mol/dm³ $\text{HCl}$ separately; record both temperatures (they should be equal or nearly so), take the average as the initial temperature $T_1$
+3. **React and measure**: pour the HCl quickly into the calorimeter, close the lid immediately, stir gently, and record the **maximum** temperature $T_2$
+4. **Data and calculation**:
+
+   | Measurement | Data |
+   |---------|------|
+   | Volume of $\text{NaOH}$ | $V_{\text{base}} = 25.0 \text{ cm}^3$ |
+   | Volume of $\text{HCl}$ | $V_{\text{acid}} = 25.0 \text{ cm}^3$ |
+   | Total volume of solution | $V_{\text{total}} = 50.0 \text{ cm}^3$ |
+   | Total mass of solution (assuming density $\approx 1.0 \text{ g/cm}^3$) | $m = 50.0 \text{ g}$ |
+   | Initial temperature $T_1$ | e.g. 20.0°C |
+   | Maximum temperature $T_2$ | e.g. 33.5°C |
+   | Temperature change $\Delta T = T_2 - T_1$ | $13.5^\circ\text{C}$ |
+   | Specific heat capacity (assuming solution ≈ water) | $c = 4.18 \text{ J/g·°C}$ |
+
+   Heat: $q = mc\Delta T = 50.0 \times 4.18 \times 13.5 = 2821.5 \text{ J} \approx 2.82 \text{ kJ}$
+
+   Amount of water: $n = cV = 1.0 \times \frac{25.0}{1000} = 0.025 \text{ mol}$
+
+   Enthalpy of neutralisation: $\Delta H_n = -\frac{q}{n} = -\frac{2.82}{0.025} = -113 \text{ kJ/mol}$
+
+**Error analysis** (the experimental value is usually smaller in magnitude than the theoretical $-57.3 \text{ kJ/mol}$ — i.e. the absolute value comes out too large):
+
+| Source of error | Effect | Improvement |
+|---------|------|---------|
+| Heat lost to the surroundings | Measured $\Delta T$ too small | Better insulation, faster working, shorter open time |
+| Limited thermometer precision | Reading error in $\Delta T$ | Use a thermometer with $0.1^\circ\text{C}$ divisions |
+| Density approximated as 1 | Small error in mass | Accept the approximation (standard IGCSE practice) |
+| The calorimeter itself absorbs heat | Neglected heat capacity causes error | Calibrate the heat capacity of the calorimeter |
+
+### B. Measuring the Enthalpy of Combustion (Spirit Burner Method)
+
+**Aim**: determine the enthalpy of combustion of ethanol.
+
+**Apparatus**: metal can (or copper calorimeter), thermometer, spirit burner (containing the ethanol to be tested), balance, measuring cylinder, tripod, gauze
+
+**Procedure**:
+1. Weigh the initial mass of spirit burner + ethanol: $m_1$
+2. Measure a certain volume of water (e.g. 100 cm³) into the metal can and record its initial temperature $T_1$
+3. Light the burner and heat the water, stirring continuously, until the temperature rises by about 20–30°C
+4. Extinguish the burner and record the maximum temperature of the water $T_2$
+5. Immediately weigh the burner + remaining ethanol: $m_2$
+
+**Calculation**:
+- Heat absorbed by the water: $q = mc\Delta T$
+- Mass of ethanol burned: $\Delta m = m_1 - m_2$
+- Amount of ethanol: $n = \Delta m / M(\text{C}_2\text{H}_5\text{OH})$
+- Enthalpy of combustion: $\Delta_c H = -\frac{q}{n}$
+
+**Sources of error**: a large amount of heat is lost to the air (the experimental value is typically only 30–50% of the theoretical value); the alcohol may burn incompletely; some heat heats the metal can itself rather than the water.
+
+### C. Measuring the Heat of a Displacement Reaction
+
+**Aim**: measure the heat released when zinc displaces copper from copper(II) sulfate solution, and understand the energetic basis of the reactivity differences between metals.
+
+$$\text{Zn}(s) + \text{CuSO}_4(aq) \rightarrow \text{ZnSO}_4(aq) + \text{Cu}(s)$$
+
+**Procedure**:
+1. Measure 25.0 cm³ of $\text{CuSO}_4$ solution (about 0.5 mol/dm³) into the polystyrene-cup calorimeter and record the temperature
+2. Add excess zinc powder (to ensure the $\text{CuSO}_4$ reacts completely), close the lid immediately, and stir
+3. Record the maximum temperature
+
+**Observations**: the blue $\text{CuSO}_4$ solution gradually fades ($\text{Cu}^{2+}$ displaced by $\text{Zn}^{2+}$); red copper deposits on the zinc powder; the temperature rises noticeably (exothermic reaction).
+
+---
+
 # TOPIC 6 — Chemical Reactions (Deep Expansion)
 
 ---
@@ -3639,6 +3961,368 @@ The **universality** of this ionic equation lies in the fact that regardless of 
 
 ---
 
+## 7.4 Acid-Base Titration — The Art of Precise Quantification
+
+### 7.4.1 The Core Principle of Titration
+
+Titration is the most fundamental **quantitative analysis technique** in analytical chemistry. Its core idea: using a **standard solution of known concentration (the titrant)**, and by **precisely measuring volumes**, a **complete chemical reaction** is carried out with the **solution of unknown concentration (the analyte)**, from which the concentration of the analyte is calculated.
+
+The four key elements of titration:
+1. **Standard solution**: a reagent whose concentration is precisely known
+2. **Burette**: a glass volumetric instrument for precisely measuring the volume of titrant added (precision up to $\pm 0.05\text{ cm}^3$)
+3. **Indicator**: undergoes a distinct colour change near the end of the reaction
+4. **Conical flask**: the reaction vessel, convenient for swirling to mix
+
+### 7.4.2 End-Point vs Equivalence Point
+
+These two concepts are often confused but are fundamentally different:
+
+- **Equivalence Point**: the **theoretical** point of complete reaction — where the amounts of acid and base exactly satisfy the stoichiometric ratio in the chemical equation. This is determined by the stoichiometry of the reaction itself; there is no "error" involved.
+- **End-Point**: the **experimentally observed** colour-change point — where the indicator changes colour and the operator stops the titration. There is a small difference between the end-point and the equivalence point (called the **titration error**).
+
+Ideally, the end-point should be **as close as possible** to the equivalence point. Choosing a suitable indicator is precisely about making the end-point pH range coincide with the equivalence-point pH.
+
+### 7.4.3 Principles of Indicator Selection
+
+Indicator selection depends on the **titration type**, because different types of titration have different pH values at the equivalence point.
+
+**Strong acid – strong base titration** (e.g. HCl + NaOH):
+- Equivalence-point pH = 7 (neutral)
+- Near the equivalence point the pH undergoes a **dramatic jump** (e.g. from pH 4 to pH 10 with only a tiny amount of titrant)
+- Suitable indicators: **methyl orange** (range pH 3.1–4.4) or **phenolphthalein** (range pH 8.2–10.0) — both change colour within the pH jump
+
+**Strong acid – weak base titration** (e.g. HCl + NH₃):
+- Equivalence-point pH < 7 (acidic, because the ammonium salt $\text{NH}_4^+$ formed hydrolyses)
+- Use an indicator that changes colour in the acidic range: **methyl orange** (pH 3.1–4.4)
+- Phenolphthalein is unsuitable (colourless under acidic conditions, cannot indicate an acidic equivalence point)
+
+**Weak acid – strong base titration** (e.g. CH₃COOH + NaOH):
+- Equivalence-point pH > 7 (alkaline, because the ethanoate $\text{CH}_3\text{COO}^-$ formed hydrolyses)
+- Use an indicator that changes colour in the alkaline range: **phenolphthalein** (pH 8.2–10.0)
+- Methyl orange is unsuitable (it changes colour in the acidic range, when the weak acid is still far from fully neutralised)
+
+### 7.4.4 Technical Principles of Titration Procedure
+
+**Reading the burette**: the burette has a reversed scale (the 0 mark is at the top), and the liquid surface forms a meniscus. When reading, the eye must be level with the **lowest point of the meniscus** to avoid **parallax error**.
+
+**Half-drop operation**: near the end-point, use the "half-drop" technique — carefully rotate the stopcock so that half a drop hangs at the burette tip without falling, then touch the inner wall of the conical flask so it enters the reaction system. This is crucial in reactions where the colour change is extremely sensitive.
+
+**End-point confirmation**: the end-point is reached when the solution in the conical flask shows a **persistent colour change after swirling** (usually pink or yellow depending on the indicator), and one more half-drop noticeably deepens the colour. Before the accurate titrations, a **rough titration** should first be performed to find the approximate end-point volume, followed by 2–3 **accurate titrations**.
+
+### 7.4.5 The Stoichiometric Basis of Titration Calculations
+
+For the reaction $a\text{Acid} + b\text{Base} \rightarrow \text{products}$:
+
+At the equivalence point:
+
+$$\frac{n_{\text{acid}}}{a} = \frac{n_{\text{base}}}{b}$$
+
+Substituting $n = cV$:
+
+$$\frac{c_{\text{acid}} V_{\text{acid}}}{a} = \frac{c_{\text{base}} V_{\text{base}}}{b}$$
+
+This is the **underlying formula** of all titration calculations. Volumes must be in $\text{dm}^3$:
+
+$$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
+
+### 7.4.6 The Complete Procedure of an Acid-Base Titration
+
+**Preparation stage**:
+1. **Rinsing**: rinse the burette with tap water, then with deionised water 2–3 times, and finally with the solution to be used 2–3 times (to ensure no residual water dilutes the solution)
+2. **Filling**: fill the burette with titrant above the zero mark, open the stopcock to expel the air bubble at the tip, and adjust the meniscus to the zero mark
+3. **Measuring the analyte**: use a pipette to accurately transfer a fixed volume of the analyte (e.g. 25.0 cm³) into the conical flask, and add 2–3 drops of indicator
+
+**Titration stage**:
+4. **Rough titration**: add titrant quickly while swirling the conical flask constantly, watching the colour change. When the colour starts to change transiently, slow down
+5. **Accurate titration**: add drop by drop, swirling thoroughly after each drop. Near the end-point, switch to **half-drop operation** — touch the hanging half-drop at the burette tip against the inner wall of the conical flask, then rinse the wall with a little deionised water from the wash bottle
+6. **End-point judgement**: the end-point is reached when the solution shows a **persistent, non-fading** colour change; record the burette reading
+
+**Repetition stage**:
+7. Repeat the accurate titration 2–3 times and calculate the **mean** volume of titrant used (discarding anomalous values that deviate excessively from the mean)
+
+**Common errors and their effects**:
+
+| Operational error | Effect on the calculated result |
+|---------|---------------|
+| Burette not rinsed with the titrant | Titrant diluted → volume used too large → calculated concentration **too high** |
+| Conical flask rinsed with the analyte | Analyte amount too large → volume used too large → calculated concentration **too high** |
+| Air bubble at burette tip not expelled | Bubble occupies volume → reading too large → calculated concentration **too high** |
+| Too much indicator added | The indicator itself is a weak acid/base and consumes a little titrant → error |
+| Eye above/below the meniscus when reading | Volume read too small/too large |
+
+### 7.4.7 Titration (pH) Curves
+
+A titration curve is a graph of **solution pH against the volume of titrant added** — the most important graphical tool in titration analysis. It converts the "acid-base neutralisation" process into a readable curve that directly determines **indicator selection**.
+
+**Basic shape of the curve**:
+- **Horizontal axis**: volume of titrant added (cm³)
+- **Vertical axis**: pH of the solution
+
+Near the equivalence point, the pH undergoes a **sharp change** (the **sharp jump / break**). The steeper and wider the vertical portion of the jump, the easier the indicator selection becomes.
+
+**Three typical titration curves** (Extended focus):
+
+| Titration type | pH at equivalence point | Break range | Suitable indicator |
+|---------|----------|---------|-----------|
+| Strong acid + strong base | pH = 7 | approx. pH 4–10 (wide) | methyl orange or phenolphthalein |
+| Strong base titrating weak acid (e.g. NaOH + CH₃COOH) | pH > 7 (approx. 8–9) | alkaline region (approx. pH 7–11) | only phenolphthalein (range 8.2–10.0) |
+| Strong acid titrating weak base (e.g. HCl + NH₃) | pH < 7 (approx. 5–6) | acidic region (approx. pH 3–7) | only methyl orange (range 3.1–4.4) |
+
+**Core principle of indicator selection**: the indicator's **colour-change range must fall completely within the sharp break range**. If the two ranges are misaligned, the end-point colour change will be unclear or impossible to judge.
+
+**Link to AO2**: Titration curve questions are regulars in Papers 3/4 — given a pH curve, you may be asked to: identify the titration type (from the equivalence-point pH and the starting pH), read the equivalence-point volume, and select an indicator from the break range. This belongs to category 2️⃣ ("graphs/curves") of the AO2 framework.
+
+---
+
+## 7.5 Overview of the Important Ionic Equations of Acid-Base Reactions
+
+Understanding the **universality** of the following ionic equations is the key to mastering acid-base chemistry. Regardless of the specific cations or anions in the reactants (as long as they are soluble), the net ionic reaction is exactly the same.
+
+### 7.5.1 Neutralisation (Strong Acid + Strong Base)
+
+$$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
+
+This is the simplest and most important ionic equation in chemistry. Mixing any strong acid (providing $\text{H}^+$) with any strong base (providing $\text{OH}^-$), the net reaction is the combination of proton and hydroxide ion.
+
+### 7.5.2 Acid + Metal Oxide
+
+$$\text{2H}^+(aq) + \text{CuO}(s) \rightarrow \text{Cu}^{2+}(aq) + \text{H}_2\text{O}(l)$$
+
+Metal oxides (basic oxides) are insoluble in water but react with the $\text{H}^+$ in acids. The $\text{O}^{2-}$ ion in the metal oxide accepts two $\text{H}^+$, forming water molecules. Note: $\text{CuO}$ is a solid and **cannot be split into ions** in the ionic equation (it keeps its chemical formula form).
+
+For soluble basic oxides (e.g. $\text{Na}_2\text{O}$), the oxide first reacts with water to form $\text{OH}^-$, and the subsequent neutralisation still returns to $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$.
+
+### 7.5.3 Acid + Metal Carbonate
+
+$$\text{2H}^+(aq) + \text{CaCO}_3(s) \rightarrow \text{Ca}^{2+}(aq) + \text{H}_2\text{O}(l) + \text{CO}_2(g)$$
+
+$$\text{2H}^+(aq) + \text{CO}_3^{2-}(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g) \quad \text{(for soluble carbonates)}$$
+
+The driving force of the carbonate-acid reaction: the $\text{H}_2\text{CO}_3$ formed is extremely unstable and immediately decomposes into $\text{H}_2\text{O}$ and $\text{CO}_2$ (which escapes as a gas), increasing the entropy of the reaction and making it thermodynamically highly favourable.
+
+### 7.5.4 Acid + Metal (Reactive Metals)
+
+$$\text{Mg}(s) + 2\text{H}^+(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{H}_2(g)$$
+
+This is a **redox reaction**, not acid-base neutralisation! The metal atoms lose electrons and are oxidised; $\text{H}^+$ gains electrons and is reduced. Only metals **above hydrogen** in the reactivity series can undergo this reaction.
+
+### 7.5.5 Base + Ammonium Salt (Ammonia Production)
+
+$$\text{NH}_4^+(aq) + \text{OH}^-(aq) \rightarrow \text{NH}_3(g) + \text{H}_2\text{O}(l)$$
+
+This is the **characteristic test reaction for ammonium salts** — heating any soluble base (providing $\text{OH}^-$) with any ammonium salt (providing $\text{NH}_4^+$) produces ammonia gas. Heating is necessary because:
+1. It speeds up the reaction rate
+2. It lowers the solubility of $\text{NH}_3$ in water, driving it out
+
+The ammonia produced has a **characteristic pungent smell** and turns **damp red litmus paper blue**.
+
+---
+
+## 7.6 The Chemical Principle and Colour-Change Mechanism of Acid-Base Indicators
+
+### 7.6.1 The General Principle of Indicators
+
+All acid-base indicators are **weak organic acids** (or weak organic bases) whose molecular form ($\text{HIn}$) and ionic form ($\text{In}^-$) have **different colours**. The colour of the indicator depends on the $\text{H}^+$ concentration in the solution:
+
+$$\text{HIn}(aq) \rightleftharpoons \text{H}^+(aq) + \text{In}^-(aq)$$
+$$\text{Colour 1 (acid form)} \quad \quad \quad \text{Colour 2 (base form)}$$
+
+By **Le Chatelier's Principle**:
+- In acidic solution (high $[\text{H}^+]$): the equilibrium shifts left, dominated by $\text{HIn}$ (acid colour)
+- In alkaline solution (low $[\text{H}^+]$): the equilibrium shifts right, dominated by $\text{In}^-$ (base colour)
+
+**Colour-change interval**: the indicator does not change colour at one exact pH value but gradually over a **pH range**. Generally, the human eye perceives the colour change when the ratio $[\text{HIn}] : [\text{In}^-]$ is roughly between 10:1 and 1:10. According to the Henderson-Hasselbalch equation:
+
+$$\text{pH} = \text{p}K_a + \log\frac{[\text{In}^-]}{[\text{HIn}]}$$
+
+The colour-change interval is approximately $\text{p}K_a \pm 1$ (2 pH units wide).
+
+### 7.6.2 Detailed Characteristics of Common Indicators
+
+**Methyl Orange**:
+- Chemical nature: an azo dye, a weak base (its sodium salt ionises in aqueous solution)
+- Acid colour: **red** (pH < 3.1)
+- Base colour: **yellow** (pH > 4.4)
+- Colour-change interval: pH 3.1 – 4.4
+- Suitable titrations: strong acid – weak base, strong acid – strong base
+- Note: in alkaline solution it is yellow, not orange — the name "methyl orange" comes from its transitional colour (orange) near neutrality, not the stable colour at either end
+
+**Phenolphthalein**:
+- Chemical nature: a triphenylmethane compound, a weak acid
+- Acid colour: **colourless** (pH < 8.2)
+- Base colour: **pink / magenta** (pH > 10.0)
+- Colour-change interval: pH 8.2 – 10.0
+- Suitable titrations: weak acid – strong base, strong acid – strong base
+- In strongly alkaline conditions (pH > 12), the pink colour slowly fades due to a further structural change — the phenolphthalein molecule forms a colourless triply charged anion in concentrated alkali
+
+**Litmus**:
+- Natural source: a mixture extracted from lichens
+- Acid colour: **red** (pH < 5)
+- Base colour: **blue** (pH > 8)
+- Colour-change interval: about pH 5 – 8
+- Mainly used for qualitative detection (acidic or basic), not for precise quantitative titration
+
+**Thymolphthalein**:
+- Acid colour: colourless (pH < 9.3)
+- Base colour: blue (pH > 10.5)
+- Suitable titration: weak acid – strong base (when the weak acid is very weak, the equivalence-point pH is higher and phenolphthalein's colour change may be insufficiently distinct)
+
+### 7.6.3 Universal Indicator
+
+The universal indicator is not a single compound but a **carefully formulated mixture of several indicators**. Its design principle is based on **cooperative colour change** — each component indicator changes colour successively in a different pH interval, producing an overall continuous colour gradient from red to purple. A typical universal indicator formulation includes methyl orange, methyl red, bromothymol blue, phenolphthalein, etc.
+
+The advantage of the universal indicator is that it provides **semi-quantitative pH information** — by comparing with a standard colour chart, the pH can be estimated to about 0.5 of a unit.
+
+---
+
+## ★ Topic 7 Summary of Core Ideas
+
+A complete cognitive framework for acid-base-salt chemistry:
+
+| Level | Core question | Core answer |
+|------|---------|---------|
+| **Acid-base definitions** | What is an acid? What is a base? | Arrhenius: $\text{H}^+$ donor / $\text{OH}^-$ donor; Brønsted-Lowry: proton donor / proton acceptor |
+| **Strong vs weak** | How do strong and weak acids differ? | Degree of ionisation: complete vs partial; determines $[\text{H}^+]$, conductivity, and reaction rate |
+| **pH scale** | What does pH mean? | $-\log[\text{H}^+]$; a logarithmic scale compressing the $10^{-14}$ concentration span into 0–14 |
+| **Classification of oxides** | How are oxides classified? | Acidic (non-metals), basic (metals), amphoteric (transition zone), neutral (e.g. CO, NO) |
+| **Preparation of salts** | How do you prepare a target salt? | Depends on solubility: soluble salts use acid + excess solid or titration; insoluble salts use precipitation |
+| **Titration analysis** | How do you determine concentration quantitatively? | $c_A V_A / a = c_B V_B / b$; indicator selection depends on equivalence-point pH |
+| **Indicator principle** | Why do indicators change colour? | $\text{HIn} \rightleftharpoons \text{H}^+ + \text{In}^-$, acid and base forms have different colours |
+
+---
+
+## Appendix: Key Experimental Procedures for Acids, Bases and Salts
+
+### A. Preparation of Copper(II) Sulfate Crystals (Acid + Excess Insoluble Base)
+
+**Aim**: prepare copper(II) sulfate crystals by reacting sulfuric acid with copper(II) oxide, practising filtration, evaporation and crystallisation.
+
+**Reaction**: $\text{CuO}(s) + \text{H}_2\text{SO}_4(aq) \rightarrow \text{CuSO}_4(aq) + \text{H}_2\text{O}(l)$
+
+**Apparatus**: beaker (250 mL), stirring rod, Bunsen burner, tripod, gauze, funnel, filter paper, evaporating dish, watch glass
+
+**Detailed steps**:
+
+| Step | Operation | Observation | Principle |
+|------|------|------|---------|
+| 1 | Measure about 50 cm³ of 1.0 mol/dm³ $\text{H}_2\text{SO}_4$ into a beaker and heat to about 60°C (do not boil) | Colourless solution | Heating speeds up the reaction but avoids evaporating the acid |
+| 2 | Add black $\text{CuO}$ powder in small portions, stirring with a glass rod | Black solid dissolves; solution gradually turns **blue** | $\text{CuO} + 2\text{H}^+ \rightarrow \text{Cu}^{2+} + \text{H}_2\text{O}$ |
+| 3 | Keep adding $\text{CuO}$ until no more dissolves (some solid remains) | Excess black solid at the bottom of the beaker | Ensures all $\text{H}_2\text{SO}_4$ is used up |
+| 4 | Separate the mixture by **filtration** | Filtrate is blue $\text{CuSO}_4$ solution; residue is excess $\text{CuO}$ | Excess $\text{CuO}$ is insoluble and removed by filtration |
+| 5 | Pour the filtrate into an evaporating dish and evaporate over a water bath (or gentle heat) | Blue solution becomes more concentrated | Heating evaporates water, increasing $\text{CuSO}_4$ concentration |
+| 6 | Stop heating when a **crystalline film** appears on the surface; allow to cool naturally | Blue crystals form | Cooling lowers solubility; $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ crystallises |
+| 7 | Filter off the crystals, wash with a little cold water, dry on filter paper | Blue crystals | Removes impurities adhering to the surface |
+
+**Key operational principles**:
+
+**Why use excess $\text{CuO}$ rather than excess $\text{H}_2\text{SO}_4$?**
+Because $\text{CuO}$ is an insoluble solid — excess can be removed by filtration. If the acid were in excess, $\text{CuSO}_4$ and $\text{H}_2\text{SO}_4$ could not be separated and the product would be impure.
+
+**Why must it not be heated to boiling?**
+Too high a temperature may concentrate/decompose the $\text{H}_2\text{SO}_4$ or produce acid fumes; $\text{CuSO}_4$ may partially decompose at very high temperatures.
+
+**Why crystallise by cooling rather than evaporating to dryness?**
+$\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ loses its water of crystallisation on complete drying, becoming white anhydrous $\text{CuSO}_4$, and impurities would also crystallise out.
+
+### B. Preparation of Silver Chloride Precipitate (Precipitation Method)
+
+**Aim**: prepare the insoluble salt $\text{AgCl}$ by precipitation, practising precipitation, washing and filtration.
+
+**Reaction**: $\text{AgNO}_3(aq) + \text{NaCl}(aq) \rightarrow \text{AgCl}(s) + \text{NaNO}_3(aq)$
+
+**Apparatus**: test tube (or beaker), stirring rod, funnel, filter paper, wash bottle
+
+**Steps**:
+1. Measure 10 cm³ of 0.1 mol/dm³ $\text{AgNO}_3$ solution into a test tube
+2. Add 0.1 mol/dm³ $\text{NaCl}$ solution dropwise, stirring continuously
+3. Observe a **white curdy precipitate** forming ($\text{AgCl}$)
+4. Continue adding $\text{NaCl}$ until no more precipitate forms (ensure all $\text{Ag}^+$ is precipitated)
+5. Filter to separate the precipitate
+6. Wash the precipitate 2–3 times with deionised water (removing $\text{Na}^+$ and $\text{NO}_3^-$ impurities)
+7. Dry in the dark ($\text{AgCl}$ decomposes in light)
+
+**Key points**:
+- $\text{AgNO}_3$ must not touch the skin (it leaves black stains — $\text{Ag}^+$ is reduced to $\text{Ag}$)
+- $\text{AgCl}$ decomposes in light to silver and chlorine ($2\text{AgCl} \rightarrow 2\text{Ag} + \text{Cl}_2$), so it should be stored in the dark
+- When washing precipitates use the **"little and often"** principle — more efficient than fewer washes with large volumes
+
+### C. Purification of Crude Salt
+
+**Aim**: purify sodium chloride from crude salt (containing sand and other impurities) by dissolution, filtration, and evaporation-crystallisation, practising basic separation operations.
+
+**Apparatus**: beaker, stirring rod, funnel, filter paper, retort stand (with ring), evaporating dish, Bunsen burner, tripod, gauze
+
+**Detailed steps**:
+
+| Step | Operation | Principle |
+|------|------|------|
+| 1 | Put a little crude salt in a beaker, add about 30 cm³ of water, stir with a glass rod | Dissolves the $\text{NaCl}$ — exploiting its water solubility (about 36 g/100 mL water) |
+| 2 | After settling, **decant** the clear upper layer into another beaker (or filter directly) | Lets large sand particles settle, reducing the filtration load |
+| 3 | Assemble the filtration apparatus and filter the suspension | Filtrate is $\text{NaCl}$ solution; residue is insoluble matter such as sand |
+| 4 | Pour the filtrate into an evaporating dish and heat to evaporate | Water evaporates, $\text{NaCl}$ concentration increases |
+| 5 | When most of the water has evaporated and much solid appears, stop heating and dry with residual heat | Prevents $\text{NaCl}$ spitting (overheating causes splashing) |
+| 6 | Transfer the $\text{NaCl}$ obtained to a desiccator to cool and store | Pure white $\text{NaCl}$ solid |
+
+**The "one-touch, two-low, three-against" rules of filtration**:
+- **One touch**: filter paper pressed against the inner wall of the funnel (moisten with a little water to expel air bubbles)
+- **Two lows**: filter paper edge below the funnel rim; liquid level below the filter paper edge
+- **Three against**: beaker spout against the glass rod; glass rod tip against the triple-layer of filter paper; funnel stem against the inner wall of the beaker
+
+**Reasons for a low yield**:
+- Some solution lost during filtration
+- $\text{NaCl}$ spitting during evaporation
+- Residue left when transferring crystals
+- Some $\text{NaCl}$ retained on the filter paper (if washed with cold water)
+
+### D. Determining the Concentration of $\text{NaOH}$ Solution by Titration
+
+**Aim**: standardise an $\text{NaOH}$ solution of unknown concentration with $\text{HCl}$ of known concentration, mastering the titration technique.
+
+**Reaction**: $\text{HCl}(aq) + \text{NaOH}(aq) \rightarrow \text{NaCl}(aq) + \text{H}_2\text{O}(l)$
+
+**Apparatus**: burette (50 cm³, acid-type) + conical flask (250 cm³) + pipette (25.00 cm³) + pipette filler + white tile
+
+**Detailed steps**:
+
+**(1) Preparation**
+
+1. **Rinse the burette**: first with tap water, then 2–3 times with deionised water, finally 2–3 times with the $\text{HCl}$ solution to be used (about 5 cm³ each time, rotating to wet the whole inner wall, draining from the tip)
+2. **Fill and expel air**: fill the burette with $\text{HCl}$ above the 0 mark, open the stopcock to expel the air bubble at the tip, adjust the meniscus to 0.00 cm³
+3. **Transfer the $\text{NaOH}$ solution**: use the pipette to accurately transfer 25.00 cm³ of $\text{NaOH}$ solution into the conical flask
+4. **Add indicator**: add 2–3 drops of phenolphthalein to the conical flask — the solution turns **pink**
+
+**(2) Titration process**
+
+5. Place the conical flask under the burette on a white tile (for easier observation of the colour change)
+6. Control the burette stopcock with the left hand (adding $\text{HCl}$ dropwise), swirl the conical flask with the right hand (to mix the solution thoroughly)
+7. Near the end-point (pink fades but recovers immediately on swirling), switch to **half-drop operation** — rotate the stopcock slowly so half a drop hangs at the tip, touch it against the inner wall of the conical flask
+8. When the colour changes from pink to just **colourless** (no fading within 30 s of swirling), record the burette reading
+
+**(3) Parallel experiments**
+
+9. Repeat the titration 2–3 times and take the mean volume (readings agreeing within 0.10 cm³)
+10. Calculate the $\text{NaOH}$ concentration: $c_{\text{base}} = \frac{c_{\text{acid}} V_{\text{acid}}}{V_{\text{base}}}$
+
+**Common error analysis**:
+
+| Operational error | Effect on $V_{\text{acid}}$ | Effect on $c_{\text{base}}$ |
+|---------|------------------------|-------------------------|
+| Burette not rinsed with $\text{HCl}$ | $V_{\text{acid}}$ too large | $c_{\text{base}}$ too large |
+| Conical flask rinsed with $\text{NaOH}$ | $V_{\text{acid}}$ too large | $c_{\text{base}}$ too large |
+| Air bubble at burette tip not expelled | $V_{\text{acid}}$ too large | $c_{\text{base}}$ too large |
+| End-point judged too early (pink not fully gone) | $V_{\text{acid}}$ too small | $c_{\text{base}}$ too small |
+| End-point judged too late (excess added) | $V_{\text{acid}}$ too large | $c_{\text{base}}$ too large |
+| Eye above the meniscus when reading | $V_{\text{acid}}$ too small | $c_{\text{base}}$ too small |
+| Eye below the meniscus when reading | $V_{\text{acid}}$ too large | $c_{\text{base}}$ too large |
+
+**Practical tips**:
+- The white tile provides a **white background** for observing subtle colour changes
+- Swirl the conical flask with **steady rotation** to avoid splashing
+- **Near the end-point, rinse the inner wall of the conical flask with the wash bottle** — adhering droplets may not have been mixed in
+- When reading the burette, keep the eye level with the **lowest point of the meniscus**
+
+---
+
 > **Comprehensive Summary of Both Topics**:
 > 
 > **Topic 6 (Chemical Reactions)** is essentially understood through three dimensions: (1) **Physical vs chemical changes** — judging whether matter has changed at the molecular level; (2) **Reaction rate** — from collision theory, how temperature, concentration, pressure, surface area, and catalysts affect particle behavior at the microscopic level; (3) **Reversibility and equilibrium** — Le Chatelier's Principle as a thermodynamic intuition guiding us to predict how condition changes affect equilibrium, with the Haber and Contact processes providing a window into the strategic trade-off between rate and equilibrium in industrial chemistry; (4) **Redox** — from oxygen gain/loss to electron transfer to oxidation numbers, this triple progressive definition is a master key for understanding "who gets oxidised and who gets reduced" in the chemical world.
@@ -4028,6 +4712,148 @@ can, under specific conditions (with strongly electronegative elements like F, O
 Unlike most gaseous non-metallic elements (e.g., $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$) which exist as diatomic molecules, noble gases exist as **monatomic gases**.
 
 The reason: Noble gases already have a stable electron configuration, so atoms do not form covalent bonds with each other (since covalent bond formation requires electron sharing to achieve an octet for both atoms—they already have one). Only extremely weak **London Dispersion Forces** exist between noble gas atoms, so they exist as single atoms and can be liquefied only at very low temperatures.
+
+---
+
+## 8.6 Group VII Halogens — In-Depth Analysis of Reaction Types
+
+### 8.6.1 Displacement Reactions Between Halogens — Direct Evidence of Oxidising Power
+
+**Halogen displacement reactions** are high-frequency exam content. A halogen can **displace** the halogen below it from its halide solution, because the halogen above is the stronger oxidising agent (more readily gains electrons).
+
+General equation:
+
+$$\text{X}_2(aq) + 2\text{Y}^-(aq) \rightarrow 2\text{X}^-(aq) + \text{Y}_2(aq)$$
+
+where X lies above Y in the Periodic Table (i.e. X is more reactive than Y).
+
+**Specific reaction examples**:
+
+Chlorine displaces bromide:
+
+$$\text{Cl}_2(aq) + 2\text{Br}^-(aq) \rightarrow 2\text{Cl}^-(aq) + \text{Br}_2(aq)$$
+
+Observation: the colourless solution turns **orange-yellow / brownish-yellow** (the colour of bromine water).
+
+Chlorine displaces iodide:
+
+$$\text{Cl}_2(aq) + 2\text{I}^-(aq) \rightarrow 2\text{Cl}^-(aq) + \text{I}_2(aq)$$
+
+Observation: the colourless solution turns **brownish-yellow / brown** (the colour of iodine solution).
+
+Bromine displaces iodide:
+
+$$\text{Br}_2(aq) + 2\text{I}^-(aq) \rightarrow 2\text{Br}^-(aq) + \text{I}_2(aq)$$
+
+Observation: orange-yellow bromine water turns **dark brown** (the colour of iodine).
+
+**Reactions that cannot occur**: iodine cannot displace bromide from potassium bromide or chloride from potassium chloride, because iodine is a weaker oxidising agent than bromine and chlorine.
+
+**Half-equations (ion-electron equations)**:
+
+Oxidation half-equation (on the oxidised Y⁻): $$2\text{Y}^- \rightarrow \text{Y}_2 + 2e^-$$
+
+Reduction half-equation (on the reduced X₂): $$\text{X}_2 + 2e^- \rightarrow 2\text{X}^-$$
+
+Overall: $$\text{X}_2 + 2\text{Y}^- \rightarrow 2\text{X}^- + \text{Y}_2$$
+
+### 8.6.2 Reactions of Halogens with Hydrogen — Quantitative Evidence of Decreasing Reactivity
+
+General equation for halogen-hydrogen reactions:
+
+$$\text{X}_2(g) + \text{H}_2(g) \rightarrow 2\text{HX}(g)$$
+
+The vigour and conditions of the reaction reflect the reactivity of the halogen:
+
+| Halogen | Reaction conditions | Observation |
+|------|---------|---------|
+| $\text{F}_2$ | **Explodes in the dark at low temperature** | Extremely violent — explodes instantly even at very low temperatures |
+| $\text{Cl}_2$ | Light or heating (~200°C) | Violent reaction on irradiation or ignition of the mixture; the flame burns continuously |
+| $\text{Br}_2$ | Sustained heating (~300°C) | Slow reaction, reversible, low yield |
+| $\text{I}_2$ | Sustained high temperature, catalyst needed | Reversible reaction, equilibrium strongly shifted left, little product |
+
+The **hydrogen halides** formed are all colourless pungent gases, readily soluble in water to form **hydrohalic acids**:
+- HF (hydrofluoric acid) — weak acid (but can etch glass, because $\text{F}^-$ forms the soluble $\text{SiF}_6^{2-}$ with $\text{Si}^{4+}$)
+- HCl (hydrochloric acid) — strong acid
+- HBr (hydrobromic acid) — strong acid
+- HI (hydroiodic acid) — strong acid
+
+**Acidity of the hydrohalic acids increases downward**: HF is a weak acid; HCl, HBr, and HI are strong acids, with HI the strongest. This is because the H–X bond energy decreases downward (the HF bond energy is very large, the HI bond energy much smaller), so HI dissociates to give $\text{H}^+$ more easily.
+
+### 8.6.3 Reactions of Halogens with Metals
+
+Halogens react with metals to form **halides** (metal halides):
+
+$$2\text{M} + n\text{X}_2 \rightarrow 2\text{MX}_n$$
+
+where $n$ depends on the common valency of the metal (Na: $n=1$; Mg: $n=2$; Al: $n=3$).
+
+These reactions are usually very vigorous, especially between reactive metals (alkali metals, alkaline earth metals) and halogens on heating or ignition. The products are all **ionic compounds** (white or pale-coloured crystals) with high melting and boiling points.
+
+**An important contrast**: anhydrous $\text{AlCl}_3$ is an exception — although composed of the reactive metal Al and the non-metal Cl, it is a covalent compound under anhydrous conditions (melting point 192.4°C, sublimes), not a typical ionic compound. This is because the charge/radius ratio of $\text{Al}^{3+}$ is extremely large, giving the Al–Cl bond significant covalent character.
+
+### 8.6.4 Uses of Halogen Compounds
+
+| Compound | Formula | Main uses |
+|--------|--------|---------|
+| Sodium chloride | $\text{NaCl}$ | Table salt, chlor-alkali industry raw material |
+| Hydrochloric acid | $\text{HCl}$ | Important industrial acid; steel pickling, food processing |
+| Sodium hypochlorite | $\text{NaClO}$ | Disinfectant, bleach (bleaching principle: oxidising power) |
+| Tetrafluoroethene | $\text{C}_2\text{F}_4$ | Monomer of polytetrafluoroethene (PTFE/Teflon) |
+| Silver bromide | $\text{AgBr}$ | Photosensitive material (decomposes in light) |
+| Tincture of iodine | $\text{I}_2$ in alcohol | Disinfectant |
+| Potassium iodide | $\text{KI}$ | Iodine supplement (iodised salt) |
+
+---
+
+## 8.7 Oxides and Chlorides of Period 3 Elements — An Applied Example of Periodic Trends
+
+### 8.7.1 Period 3 Oxides
+
+From Na → Cl, the **acid-base character** of the oxides changes regularly — a direct manifestation of periodic trends:
+
+| Element | Oxide | pH of aqueous product | Acid-base character | Bond type |
+|------|--------|-----------------|--------|------|
+| Na | $\text{Na}_2\text{O}$ | > 7 (strongly basic) | Basic oxide | Ionic |
+| Mg | $\text{MgO}$ | > 7 (weakly basic) | Basic oxide | Ionic |
+| Al | $\text{Al}_2\text{O}_3$ | ≈ 7 (amphoteric) | **Amphoteric oxide** | Transition between ionic and covalent |
+| Si | $\text{SiO}_2$ | < 7 (weakly acidic) | **Acidic oxide** | Giant covalent structure |
+| P | $\text{P}_4\text{O}_{10}$ | < 7 (acidic) | Acidic oxide | Covalent (molecular) |
+| S | $\text{SO}_3$ | < 7 (strongly acidic) | Acidic oxide | Covalent (molecular) |
+| Cl | $\text{Cl}_2\text{O}_7$ | < 7 (strongly acidic) | Acidic oxide | Covalent (molecular) |
+
+**Trend**: from left to right, the acidity of the oxides **increases gradually** (basicity decreases). Metal oxides are basic, non-metal oxides are acidic, and $\text{Al}_2\text{O}_3$ sits in the transition position, behaving amphoterically.
+
+### 8.7.2 Period 3 Chlorides
+
+| Element | Chloride | State (r.t.p.) | Conductivity (molten) | Bond type |
+|------|--------|--------------|------------|------|
+| Na | $\text{NaCl}$ | Solid | Conducts | Ionic |
+| Mg | $\text{MgCl}_2$ | Solid | Conducts | Ionic |
+| Al | $\text{AlCl}_3$ | Solid (but low melting point) | Does not conduct (molten) | Predominantly covalent |
+| Si | $\text{SiCl}_4$ | Liquid | Does not conduct | Covalent |
+| P | $\text{PCl}_3$ / $\text{PCl}_5$ | Liquid/solid | Does not conduct | Covalent |
+| S | $\text{S}_2\text{Cl}_2$ | Liquid | Does not conduct | Covalent |
+| Cl | $\text{Cl}_2$ (element, not a chloride) | Gas | Does not conduct | Covalent |
+
+**Trend**: from left to right, the chlorides change from ionic to covalent. This transition reflects the gradual shift from metal to non-metal — ionic chlorides conduct when molten (free-moving ions), covalent chlorides do not conduct.
+
+---
+
+## ★ Topic 8 Summary of Core Ideas
+
+The deep logic of the Periodic Table can be summarised at the following levels:
+
+| Level | Core principle | Specific manifestation |
+|------|---------|---------|
+| **Electron configuration** | Electrons fill shells/energy levels around the nucleus | Number of shells = period number; number of outer-shell electrons = group number |
+| **Periodic trends** | Left to right: increasing effective nuclear charge | Atomic radius↓, ionisation energy↑, electronegativity↑, metallic character↓ |
+| **Group trends** | Top to bottom: additional electron shell | Atomic radius↑, ionisation energy↓, metallic character↑ (non-metallic character↓) |
+| **Alkali metals (I)** | 1 valence electron, easily lost | Strong reducing agents, violent reaction with water, reactivity increases downward |
+| **Halogens (VII)** | 7 valence electrons, easily gained | Strong oxidising agents, displacement reactions, reactivity decreases downward |
+| **Transition elements** | d electrons participate in bonding | Coloured compounds, variable oxidation states, catalytic activity, high melting points |
+| **Noble gases (VIII)** | Full electron shells | Extremely stable, monatomic gases, limited chemical reactivity |
+| **Application** | Position → property prediction | Metal/non-metal, valency, bond type, reaction type |
 
 ---
 
@@ -4457,10 +5283,222 @@ According to thermodynamics:
 
 ---
 
+## 9.7 The Thermite Reaction — An Extreme Case of Metal Reducing Metal
+
+The **Thermite Reaction** is a highly practical redox reaction that exploits aluminium's strong reducing power to reduce other metal oxides:
+
+$$\text{Fe}_2\text{O}_3(s) + 2\text{Al}(s) \rightarrow 2\text{Fe}(l) + \text{Al}_2\text{O}_3(s) \quad \Delta H = -848 \text{ kJ/mol}$$
+
+Key features of this reaction:
+
+**Extreme exothermicity**: the heat released is enormous — the temperature can rise to about **2500°C**, sufficient to melt the iron produced. This is why thermite is used for **on-site welding of railway rails** — the liquid iron produced flows into the gaps between rail joints and forms a strong weld on cooling.
+
+**Reaction mechanism**: aluminium lies above iron in the reactivity series, so aluminium can "take" the oxygen from $\text{Fe}_2\text{O}_3$, reducing iron out. This process is essentially a direct application of the principle described in 9.6.4.
+
+**Other thermite variants**:
+
+$$\text{Cr}_2\text{O}_3 + 2\text{Al} \rightarrow 2\text{Cr} + \text{Al}_2\text{O}_3$$
+
+$$\text{3MnO}_2 + 4\text{Al} \rightarrow 3\text{Mn} + 2\text{Al}_2\text{O}_3$$
+
+These reactions can also be used to prepare certain pure metals (such as Cr, Mn).
+
+**Ignition of the thermite reaction**: since the reactants are all solids and the reaction has a high activation energy, a **magnesium ribbon** is usually used as the igniter (magnesium burns vigorously in air, producing enough heat to start the thermite reaction).
+
+---
+
+## 9.8 Recycling of Metal Resources and Sustainability
+
+### 9.8.1 The Chemical Principle and Significance of Metal Recycling
+
+Recycling metals is not just a resource-management issue but also an energy-efficiency issue of deep chemical significance.
+
+**Recycling aluminium vs extracting aluminium from ore**:
+- Extracting aluminium from bauxite (electrolysis) — requires **13–15 kWh/kg** of electrical energy
+- Recycling aluminium (re-melting) — only about **0.7 kWh/kg** (about 5% of the former)
+- Fundamental reason for the energy saving: recycling only breaks metallic bonds (melting), whereas extraction must break ionic bonds (the strong ionic bonds in $\text{Al}_2\text{O}_3$) and reduce $\text{Al}^{3+}$
+
+**Recycling iron/steel**:
+- Making iron from iron ore: requires high-temperature reduction, with large amounts of carbon and energy consumption
+- Recycling scrap steel: re-melting in an electric arc furnace, significantly lower energy use
+- Every tonne of steel recycled saves roughly 1.5 tonnes of iron ore, 0.5 tonnes of coke, and 70% of the energy
+
+### 9.8.2 Environmental Benefits of Recycling Metals
+
+1. **Reduced mining**: less destruction of land and ecosystems
+2. **Energy saving and carbon reduction**: as above, recycling uses far less energy than extraction from ore
+3. **Less waste**: metals do not decompose in landfill sites and occupy land; recycling extends the life of landfill sites
+4. **Resource preservation**: metals are **non-renewable resources**; rich ores in the crust are increasingly depleted, making recycling a strategic resource guarantee
+
+### 9.8.3 The Chemical Challenges of Recycling Metals
+
+**Separation difficulties**: many metal products are alloys (mixtures), and recycling may require separating different metals. Partial separation can be achieved using **differences in physical properties** (density, magnetism, melting point):
+- **Magnetic separation**: ferromagnetic metals (Fe, Ni, Co) can be separated with a magnet
+- **Density sorting**: using density differences to float-sort metals in a liquid medium
+- **Melting point differences**: certain low-melting-point metals can be melted out first
+
+**Oxidation problems**: recycled metal surfaces may already carry an oxide layer that must be removed. For aluminium, the protective $\text{Al}_2\text{O}_3$ film on the surface needs treatment during re-melting (a flux is usually added to float it off).
+
+---
+
+## 9.9 Reactions of Metals with Water — Quantitative Comparison via the Reactivity Series
+
+The reaction of metals with water is an important criterion for testing the reactivity of metals:
+
+### 9.9.1 Very Reactive Metals (K, Na, Ca) — Violent Reaction with Water at Room Temperature
+
+$$\text{2K}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{KOH}(aq) + \text{H}_2(g)$$
+
+Reaction features: violently exothermic; the heat is enough to ignite the hydrogen produced (for K and above).
+
+$$\text{Ca}(s) + 2\text{H}_2\text{O}(l) \rightarrow \text{Ca(OH)}_2(aq) + \text{H}_2(g)$$
+
+Calcium reacts more gently than sodium (less heat released, no melting) but far more vigorously than magnesium. The $\text{Ca(OH)}_2$ produced is slightly soluble, making the solution first turn milky/cloudy.
+
+### 9.9.2 Moderately Reactive Metals (Mg, Zn) — Need Hot Water or Steam
+
+Magnesium reacts with cold water very slowly (protected by a surface $\text{MgO}$ film), but reacts noticeably faster with **hot water**:
+
+$$\text{Mg}(s) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{hot water}} \text{Mg(OH)}_2(aq) + \text{H}_2(g)$$
+
+With **steam**:
+
+$$\text{Mg}(s) + \text{H}_2\text{O}(g) \rightarrow \text{MgO}(s) + \text{H}_2(g)$$
+
+Zinc reacts with steam at a higher temperature:
+
+$$\text{Zn}(s) + \text{H}_2\text{O}(g) \rightarrow \text{ZnO}(s) + \text{H}_2(g)$$
+
+### 9.9.3 Less Reactive Metals (Fe and Below) — No Direct Reaction with Water
+
+Iron does not react with pure water at room temperature and pressure (rusting requires both $\text{O}_2$ and $\text{H}_2\text{O}$). Copper, silver, and gold **do not react with water at all**, even with steam at high temperature.
+
+---
+
 > **Conclusion**: The central thread running through Topic 8 and Topic 9 is that **electrons (especially the behavior of valence electrons) govern everything**. An element's position in the periodic table is determined by its electron configuration; its chemical properties are determined by the ease with which it loses or gains electrons; the essence of metallic bonding is electron delocalization; the reactivity series reflects a metal's tendency to lose electrons; corrosion is the flow of electrons; and extraction is about applying external energy to reclaim electrons. Mastering this thread transforms the periodic table and metal chemistry from scattered pieces of knowledge into a logically self-consistent framework.
 > ---
 > ---
-> # TOPIC 10: Chemistry of the Environment (In-Depth Expansion)
+
+## Appendix: Key Experimental Procedures for Metals and Electrochemistry
+
+### A. Comparing Metal Activity — Displacement Reactions Between Metals
+
+**Aim**: establish an experimental basis for the metal activity order through displacement reactions between metals and salt solutions.
+
+**Principle**: in the reactivity series, a metal higher up can **displace** a metal lower down from its salt solution. The extent and rate of the reaction reflect the difference in reactivity between the metals.
+
+**Apparatus**: 6 test tubes, tweezers, sandpaper, $\text{CuSO}_4$ solution, $\text{FeSO}_4$ solution, $\text{ZnSO}_4$ solution, $\text{AgNO}_3$ solution, zinc strip, iron strip, copper strip, silver strip
+
+**Detailed steps and observations**:
+
+| Experiment | Operation | Observation | Conclusion (reactivity comparison) |
+|------|------|------|----------------|
+| 1 | Put a zinc strip into $\text{CuSO}_4$ solution | **Red solid** appears on the zinc surface; blue solution fades | Zn > Cu (Zn displaces Cu) |
+| 2 | Put an iron strip into $\text{CuSO}_4$ solution | Red solid appears on the iron surface; solution fades | Fe > Cu (Fe displaces Cu) |
+| 3 | Put a copper strip into $\text{FeSO}_4$ solution | **No visible change** (no red solid, solution colour unchanged) | Cu < Fe (Cu cannot displace Fe) |
+| 4 | Put a copper strip into $\text{AgNO}_3$ solution | **Silvery-white solid** appears on the copper surface; solution gradually turns blue | Cu > Ag (Cu displaces Ag; $\text{Cu}^{2+}$ formed turns the solution blue) |
+| 5 | Put a zinc strip into $\text{FeSO}_4$ solution | Grey-black solid appears on the zinc surface | Zn > Fe (Zn displaces Fe) |
+| 6 | Put a zinc strip into $\text{AgNO}_3$ solution | Much silvery-white solid appears on the zinc surface (silver tree) | Zn > Ag (Zn displaces Ag, vigorous reaction) |
+
+**Reactivity series built from the observations**:
+
+$$ \text{Zn} > \text{Fe} > \text{Cu} > \text{Ag} $$
+
+**Writing ionic equations** (using experiment 1 as an example):
+
+Molecular equation: $\text{Zn}(s) + \text{CuSO}_4(aq) \rightarrow \text{ZnSO}_4(aq) + \text{Cu}(s)$
+
+Ionic equation: $\text{Zn}(s) + \text{Cu}^{2+}(aq) \rightarrow \text{Zn}^{2+}(aq) + \text{Cu}(s)$
+
+**Exam tip**: experiment 4 (Cu + $\text{AgNO}_3$) appears frequently in exams — note that the solution colour change (colourless → blue) signals $\text{Cu}^{2+}$ entering the solution.
+
+### B. Investigating the Conditions for Rusting
+
+**Aim**: use controlled variables to verify that rusting requires **both** oxygen and water.
+
+**Design**: take three rust-free iron nails and place them in three different environments; observe for about one week.
+
+| Experiment | Conditions | Setup | Expected observation |
+|------|------|---------|---------|
+| Tube 1 | Nail + water + air | Nail half immersed in water, half exposed to air | **Much rust** (rusting is worst at the water-air boundary) |
+| Tube 2 | Nail + water (no air) | Boiled water to remove dissolved air, oil layer on top (to exclude air), nail fully immersed | **Almost no rust** (no oxygen) |
+| Tube 3 | Nail + air (no water) | Anhydrous calcium chloride (drying agent) in the tube, nail suspended in dry air | **No rust** (no water) |
+
+**Conclusion**:
+
+Rusting requires **both** conditions to be met simultaneously:
+1. **Water** ($\text{H}_2\text{O}$) present
+2. **Oxygen** ($\text{O}_2$) present
+
+**The clever use of controls**:
+- The oil layer in tube 2 — prevents atmospheric oxygen dissolving into the water
+- Anhydrous $\text{CaCl}_2$ in tube 3 — absorbs water vapour from the air
+
+**Extended observation**: why is rusting worst at the water-air boundary of the nail? Because this location has **both** ample oxygen (from the air) and ample moisture (from the water), with the shortest diffusion path for $\text{O}_2$. Rust ($\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$) is porous and loose — it cannot protect the inner iron, so the nail keeps rusting until completely corroded.
+
+### C. Comparing the Vigour of Metal-Acid Reactions
+
+**Aim**: verify the reactivity series by comparing how vigorously different metals react with dilute acid.
+
+**General equations**: $\text{M}(s) + 2\text{H}^+(aq) \rightarrow \text{M}^{2+}(aq) + \text{H}_2(g)$ (divalent metals)
+$2\text{M}(s) + 2\text{H}^+(aq) \rightarrow 2\text{M}^+(aq) + \text{H}_2(g)$ (monovalent metals)
+
+**Procedure**: take four test tubes, add 5 cm³ of dilute $\text{HCl}$ (about 1.0 mol/dm³) to each, add equal amounts (about 1 cm long) of magnesium ribbon, zinc granules, iron strip, and copper strip respectively; observe the rate of bubble production.
+
+**Record**:
+
+| Metal | Observation | Rate order | Ionic equation |
+|------|---------|---------|---------|
+| Mg | Vigorous reaction, many bubbles, tube becomes hot | 1 (fastest) | $\text{Mg} + 2\text{H}^+ \rightarrow \text{Mg}^{2+} + \text{H}_2$ |
+| Zn | Moderate rate, steady bubbles | 2 | $\text{Zn} + 2\text{H}^+ \rightarrow \text{Zn}^{2+} + \text{H}_2$ |
+| Fe | Slow, few bubbles, noticeable only on heating | 3 | $\text{Fe} + 2\text{H}^+ \rightarrow \text{Fe}^{2+} + \text{H}_2$ |
+| Cu | **No bubbles**, no reaction | 4 (no reaction) | Cu is below H; cannot displace hydrogen from acid |
+
+**Supplementary experiment — aluminium's surface oxide film**:
+
+Polish an aluminium strip with sandpaper until shiny, then put it into dilute $\text{HCl}$; observe:
+- At first no visible change ($\text{Al}_2\text{O}_3$ film protects)
+- After a while bubbles begin to appear (oxide film dissolves, aluminium exposed)
+- Reaction rate gradually increases
+
+$$ \text{Al}_2\text{O}_3 + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2\text{O} $$
+$$ 2\text{Al} + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2 $$
+
+### D. Demonstration: Alkali Metals Reacting with Water
+
+**Aim**: observe the vigour of Li, Na, K with water, verifying that reactivity increases downward.
+
+**Safety warning**: this experiment involves violent reactions between reactive metals and water. Alkali metals must be stored under paraffin oil; use tweezers to take them out and blot dry the oil with filter paper. The pieces must not be too large (rice-grain size is enough). **Must be carried out behind a safety screen**.
+
+**Apparatus**: 3 troughs (or large beakers), water, tweezers, knife, filter paper, phenolphthalein indicator, glass plate (or watch glass, as a cover)
+
+**Steps and observations**:
+
+**Li (lithium)**:
+1. Take a small piece of lithium with tweezers; blot dry the oil with filter paper
+2. Put it into a trough of water
+3. Observe: lithium **floats on the water** (density 0.53 g/cm³ < water), reacts slowly, bubbles produced, the piece moves on the surface but does not melt, the liquid turns pink (after adding phenolphthalein)
+
+**Na (sodium)**:
+1. Cut off a rice-grain-sized piece of sodium; blot dry the oil
+2. Put it into water
+3. Observe: sodium **melts into a ball** (the reaction heat is enough to melt sodium, m.p. 97.8°C), darts around rapidly on the surface, hissing, many bubbles, the liquid turns pink
+
+**K (potassium)**:
+1. Cut off a rice-grain-sized piece of potassium
+2. Put it into water
+3. Observe: potassium reacts **extremely violently**, immediately catches fire with a **lilac flame** (characteristic flame colour of potassium), sometimes with a small explosion, the liquid turns pink
+
+**Conclusion**:
+- Vigour of alkali metals with water: $\text{Li} < \text{Na} < \text{K}$
+- All alkali metals react with water to give an **alkali** ($\text{MOH}$) and **hydrogen** ($\text{H}_2$)
+- Reason reactivity increases downward: atomic radius increases → the outer-shell electron is more easily lost
+
+**Ionic equation**: $2\text{M}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{M}^+(aq) + 2\text{OH}^-(aq) + \text{H}_2(g)$
+
+---
+
+# TOPIC 10: Chemistry of the Environment (In-Depth Expansion)
 
 ---
 
@@ -4872,6 +5910,107 @@ From an energy perspective:
 $$6\text{CO}_2 + 6\text{H}_2\text{O} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2 \quad \Delta H = +2800 \text{ kJ/mol}$$
 
 This is a **highly endothermic** reaction, with energy supplied by sunlight.
+
+---
+
+## 10.4 The Chemistry of the Carbon Cycle and the Ozone Layer
+
+### 10.4.1 The Chemical Essence of the Global Carbon Cycle
+
+The carbon cycle is one of the most important biogeochemical cycles on Earth. Carbon continuously flows between the atmosphere, biosphere, hydrosphere, and lithosphere, and the core chemical reactions are the balance between **photosynthesis** and **respiration/combustion**:
+
+**Photosynthesis** (carbon fixation — removing $\text{CO}_2$ from the atmosphere):
+
+$$6\text{CO}_2(g) + 6\text{H}_2\text{O}(l) \xrightarrow{\text{light energy, chlorophyll}} \text{C}_6\text{H}_{12}\text{O}_6(s) + 6\text{O}_2(g)$$
+
+**Respiration** (carbon release — emitting $\text{CO}_2$ to the atmosphere):
+
+$$\text{C}_6\text{H}_{12}\text{O}_6(s) + 6\text{O}_2(g) \rightarrow 6\text{CO}_2(g) + 6\text{H}_2\text{O}(l)$$
+
+**Combustion** (carbon release — carbon in fossil fuels is oxidised):
+
+$$\text{C}_n\text{H}_{2n+2} + \frac{3n+1}{2}\text{O}_2 \rightarrow n\text{CO}_2 + (n+1)\text{H}_2\text{O}$$
+
+Before the Industrial Revolution, photosynthesis and respiration/combustion were roughly in balance. Human activities (large-scale burning of fossil fuels, deforestation reducing photosynthesis) have broken this balance, causing atmospheric $\text{CO}_2$ concentration to rise from about 280 ppm pre-industrial to more than 420 ppm today.
+
+### 10.4.2 Chemical Processes in the Water Cycle
+
+The water cycle involves not only physical changes (evaporation, condensation, precipitation) but also important chemical processes:
+
+**Rock weathering**: $\text{CO}_2$ in rainwater dissolves to form carbonic acid, which slowly erodes rocks:
+
+$$\text{CO}_2 + \text{H}_2\text{O} \rightleftharpoons \text{H}_2\text{CO}_3$$
+
+$$\text{H}_2\text{CO}_3 + \text{CaSiO}_3 \rightarrow \text{CaCO}_3 + \text{SiO}_2 + \text{H}_2\text{O}$$
+
+This weathering process is an important regulatory mechanism of Earth's long-term carbon cycle.
+
+### 10.4.3 Stratospheric Ozone and UV Protection
+
+**Ozone ($\text{O}_3$)** forms the **ozone layer** in the stratosphere (about 15–35 km altitude), absorbing most of the harmful ultraviolet radiation (UV-B and UV-C) from the Sun.
+
+**The natural balance of ozone formation and destruction**:
+
+Oxygen molecules are split into oxygen atoms by ultraviolet light ($\lambda < 240 \text{ nm}$):
+
+$$\text{O}_2 \xrightarrow{UV} 2\text{O} \cdot$$
+
+Oxygen atoms combine with oxygen molecules to form ozone:
+
+$$\text{O} \cdot + \text{O}_2 \rightarrow \text{O}_3$$
+
+Ozone absorbs ultraviolet light ($\lambda < 320 \text{ nm}$) and decomposes:
+
+$$\text{O}_3 \xrightarrow{UV} \text{O}_2 + \text{O} \cdot$$
+
+$$\text{O} \cdot + \text{O}_3 \rightarrow 2\text{O}_2$$
+
+These four steps constitute the **Chapman cycle** of ozone — ozone maintains a dynamic equilibrium between formation and destruction.
+
+**Catalytic mechanism of ozone depletion**:
+
+Chlorofluorocarbons (CFCs) released into the atmosphere decompose under UV light to produce chlorine radicals:
+
+$$\text{CCl}_2\text{F}_2 \xrightarrow{UV} \text{CClF}_2 \cdot + \text{Cl} \cdot$$
+
+Chlorine radicals catalyse ozone decomposition:
+
+$$\text{Cl} \cdot + \text{O}_3 \rightarrow \text{ClO} \cdot + \text{O}_2$$
+
+$$\text{ClO} \cdot + \text{O} \cdot \rightarrow \text{Cl} \cdot + \text{O}_2$$
+
+In the two steps above, $\text{Cl} \cdot$ is consumed in the first step and regenerated in the second. Therefore **one chlorine radical can catalytically destroy hundreds or thousands of ozone molecules** without being consumed itself. This is why even small amounts of CFCs cause serious damage to the ozone layer.
+
+### 10.4.4 The Chemical Mechanism of Photochemical Smog
+
+**Photochemical smog** is a mixture of secondary pollutants, usually forming in hot, sunny weather. Its formation involves complex photochemical reactions between $\text{NO}_x$ and volatile organic compounds (VOCs) in sunlight:
+
+1. $\text{NO}_2$ absorbs UV light and decomposes: $$\text{NO}_2 \xrightarrow{UV} \text{NO} + \text{O} \cdot$$
+2. Oxygen atoms combine with $\text{O}_2$ to form ozone: $$\text{O} \cdot + \text{O}_2 \rightarrow \text{O}_3$$
+3. Ozone reacts with NO, consuming ozone: $$\text{O}_3 + \text{NO} \rightarrow \text{NO}_2 + \text{O}_2$$
+4. The presence of VOCs interferes with step 3, allowing ozone to accumulate to harmful concentrations
+5. The resulting ozone, peroxyacetyl nitrate (PAN), and other strongly irritating substances constitute photochemical smog
+
+Characteristics of photochemical smog: the air takes on a pale blue or yellowish-brown tinge, strongly irritates the eyes and respiratory tract, and reduces visibility.
+
+---
+
+## ★ Topic 10 Summary of Core Ideas
+
+The core of environmental chemistry is applying chemical principles to understand material cycles in Earth's systems and the impact of human activities:
+
+| Dimension | Core question | Core answer |
+|------|---------|---------|
+| **Chemistry of water** | Where does water's special nature come from? | Polar molecule + hydrogen bonds → high specific heat capacity, ice floats on water, strong dissolving power |
+| **Purity of water** | How to detect and ensure water quality? | Chemical tests ($\text{CuSO}_4$/$\text{CoCl}_2$ colour changes) + physical tests (melting/boiling points) + multi-step treatment processes |
+| **Composition of air** | What is clean air? | $\text{N}_2$ 78% + $\text{O}_2$ 21% + Ar 0.9% + $\text{CO}_2$ 0.04% |
+| **Sources of pollutants** | Where does each pollutant come from? | Complete combustion → $\text{CO}_2$; incomplete combustion → CO + particulates; hot engines → $\text{NO}_x$; sulfur-containing fuels → $\text{SO}_2$; biological decomposition → $\text{CH}_4$ |
+| **Greenhouse effect** | How do greenhouse gases warm the planet? | Short-wave radiation penetrates → surface absorbs → re-emits long-wave infrared → greenhouse gases absorb and re-radiate some back to the surface |
+| **Acid rain** | How does acid rain form? | $\text{SO}_2 \rightarrow \text{H}_2\text{SO}_4$; $\text{NO}_2 \rightarrow \text{HNO}_3$ |
+| **Response strategies** | How to reduce pollution? | Catalytic converters (vehicle exhaust), flue-gas desulphurisation (power plants), low-sulfur fuels, afforestation, renewable energy |
+| **Carbon cycle** | How does carbon flow between spheres? | Photosynthesis fixes $\text{CO}_2$; respiration/combustion release $\text{CO}_2$; rock weathering regulates over the long term |
+| **Ozone layer** | How is it depleted? | CFC → $\text{Cl} \cdot$ radical → catalytic decomposition of $\text{O}_3$; one radical destroys thousands of molecules |
+| **Photochemical smog** | How does it form? | $\text{NO}_2$ + UV → $\text{O}_3$ + PAN and other secondary pollutants; VOCs accelerate accumulation |
 
 ---
 
@@ -5423,6 +6562,221 @@ This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found i
 > **Conclusion**: Topic 10 (Chemistry of the Environment) reveals the intricate web of interactions between chemistry, human activities, and Earth's ecosystems. From the microscopic level (how greenhouse gas molecules absorb infrared radiation) to the macroscopic level (how acid rain damages forests and lakes), chemistry provides the key tools for understanding environmental problems and finding solutions. Topic 11 (Organic Chemistry) showcases the boundless versatility of the carbon element — from the simplest methane to complex protein macromolecules, from fossil fuels to renewable biomass resources. The framework of organic chemistry helps us understand the chemical nature of both biological substances and synthetic materials, while also providing the theoretical foundation for developing sustainable materials and technologies.
 ---
 ---
+## 11.11 Cracking — Turning Long Chains into Short Chains
+
+### 11.11.1 The Purpose of Cracking
+
+**Cracking** is the process of **breaking long-chain hydrocarbons** (usually above C₁₆, of relatively low economic value) from petroleum fractionation into **shorter-chain hydrocarbons** (such as petrol C₅–C₁₂, diesel C₁₂–C₁₆, products of higher economic value) at high temperatures.
+
+Cracking is not merely **chain shortening** — more importantly, it **simultaneously produces alkenes**, which are **key raw materials** for manufacturing polymers, alcohols, and other fine chemicals in the chemical industry.
+
+### 11.11.2 Thermal Cracking
+
+**Conditions**: high temperature (about 700–900°C), high pressure (about 7000 kPa), no catalyst
+
+**Chemical essence**: at high temperatures, C—C single bonds break to form highly reactive **free radicals**, which then rearrange through chain reactions into shorter-chain hydrocarbons.
+
+$$\text{R}-\text{CH}_2-\text{CH}_2-\text{R}' \xrightarrow{\Delta} \text{R}-\text{CH}_2\cdot + \cdot\text{CH}_2-\text{R}'$$
+
+The molecular fragments then continue to undergo bond breaking and rearrangement, eventually producing a mixture of various short-chain hydrocarbons.
+
+**Product characteristics of thermal cracking**:
+- Products are **mainly alkenes** (e.g. ethene, propene, butadiene)
+- Short-chain alkanes and hydrogen are also produced
+- The product distribution is broad, with relatively low controllability
+
+**Typical reaction example**:
+
+$$\text{C}_{16}\text{H}_{34} \xrightarrow{\Delta} \text{C}_8\text{H}_{18} + \text{C}_8\text{H}_{16}$$
+
+### 11.11.3 Catalytic Cracking
+
+**Conditions**: lower temperature (about 500°C), lower pressure, using a **zeolite** catalyst
+
+**Chemical essence**: catalytic cracking proceeds via a carbocation intermediate mechanism on the zeolite catalyst. The acidic sites on the catalyst surface promote the breaking of C—C bonds.
+
+**Product characteristics of catalytic cracking**:
+- A higher proportion of the petrol fraction (C₅–C₁₂)
+- Higher alkene content, but with more branched-chain hydrocarbons than thermal cracking
+- Petrol with a **higher octane number** (because of the high branched-chain content)
+- Milder reaction conditions and higher energy efficiency
+
+### 11.11.4 Uses of Cracking Products
+
+The most important products of cracking are **alkenes**, the basic raw materials of the chemical industry:
+
+| Alkene | Main uses |
+|------|---------|
+| Ethene ($\text{C}_2\text{H}_4$) | Manufacture of polyethene, ethanol, ethane-1,2-diol, etc. |
+| Propene ($\text{C}_3\text{H}_6$) | Manufacture of polypropene, propanol, acrylonitrile, etc. |
+| Butadiene ($\text{C}_4\text{H}_6$) | Manufacture of synthetic rubber |
+
+---
+
+## 11.12 Multi-Substitution Products
+
+The substitution reaction of methane with chlorine under UV light does not stop at $\text{CH}_3\text{Cl}$. The products proceed successively: $\text{CH}_3\text{Cl}$ (chloromethane) → $\text{CH}_2\text{Cl}_2$ (dichloromethane) → $\text{CHCl}_3$ (trichloromethane/chloroform) → $\text{CCl}_4$ (tetrachloromethane). The reaction conditions (chlorine ratio and light intensity) affect the relative proportions of the products.
+
+---
+
+## 11.13 Catalytic Hydrogenation and Hydration
+
+**Catalytic hydrogenation**:
+
+$$\text{C}_2\text{H}_4 + \text{H}_2 \xrightarrow{\text{Ni, 150°C}} \text{C}_2\text{H}_6$$
+
+Hydrogenation requires a metal catalyst (Ni, Pt, Pd). Hydrogenation converts **unsaturated compounds into saturated compounds**.
+
+**Hydration**:
+
+$$\text{C}_2\text{H}_4 + \text{H}_2\text{O} \xrightarrow{\text{conc. H}_3\text{PO}_4, 300°C, 7 \text{ MPa}} \text{C}_2\text{H}_5\text{OH}$$
+
+This is another industrial method for producing ethanol (ethene hydration), which — unlike fermentation — does not consume food crops.
+
+---
+
+## 11.14 Carbohydrates and Natural Polymers
+
+### 11.14.1 The Chemical Essence of Carbohydrates
+
+**Carbohydrates** have the general formula $\text{C}_n(\text{H}_2\text{O})_m$. The most important monosaccharide is **glucose**: $\text{C}_6\text{H}_{12}\text{O}_6$.
+
+**Starch**: a natural polymer formed by the condensation polymerisation of many glucose units. Starch can be hydrolysed (with acid or enzyme catalysis) back to glucose:
+
+$$[\text{C}_6\text{H}_{10}\text{O}_5]_n + n\text{H}_2\text{O} \xrightarrow{\text{H}^+, \Delta} n\text{C}_6\text{H}_{12}\text{O}_6$$
+
+Starch gives a **blue-black colour** with iodine ($\text{I}_2$) solution — its **characteristic identification test**.
+
+### 11.14.2 Natural Rubber — Polyisoprene
+
+**Natural rubber** is chemically **cis-1,4-polyisoprene**:
+
+$$\text{Isoprene monomer: } \text{CH}_2=\text{C}(\text{CH}_3)-\text{CH}=\text{CH}_2$$
+
+$$\text{Polymer: } [-\text{CH}_2-\text{C}(\text{CH}_3)=\text{CH}-\text{CH}_2-]_n$$
+
+**Vulcanisation** — heating rubber with sulfur — creates cross-links between polymer chains, strengthening the rubber and increasing its durability.
+
+---
+
+## ★ Topic 11 Summary of Core Ideas
+
+The knowledge system of organic chemistry can be summarised by the following framework:
+
+| Level | Core concept | Specific content |
+|------|---------|---------|
+| **Foundation** | Carbon's bonding characteristics | 4 covalent bonds, self-linkage ability → virtually unlimited variety |
+| **Classification** | Homologous series | Alkanes → alkenes → alcohols → carboxylic acids; each series has a different general formula and functional group |
+| **Structure** | Structural isomerism | Same molecular formula, different connectivity → different properties |
+| **Petrochemistry** | Fractional distillation + cracking | Separation by boiling point differences → thermal/catalytic breaking of long chains into short chains + alkenes |
+| **Alkanes** | Saturated, substitution | Substitution (UV light); main use as fuels |
+| **Alkenes** | Unsaturated, addition | C=C double bond opens for addition; produces alcohols/polymers etc. |
+| **Alcohols** | Contain –OH group | Fermentation to ethanol, oxidation to carboxylic acids, esterification |
+| **Carboxylic acids** | Contain –COOH group | Weak acidity, esterification to form esters |
+| **Esters** | Fruity smell | Products of condensation reactions; can be hydrolysed |
+| **Polymers** | Addition vs condensation polymerisation | Polyethene (addition, no by-product) vs nylon/polyester (condensation, water by-product) |
+| **Natural polymers** | Proteins, starch, rubber | Amino acids → polyamides (proteins); glucose → polysaccharides (starch); isoprene → rubber |
+
+---
+
+## Appendix: Key Experimental Procedures for Organic Chemistry
+
+### A. Distinguishing Alkanes from Alkenes — The Bromine Water Test
+
+**Aim**: use the bromine water decolourisation reaction to distinguish alkanes from alkenes and understand the characteristic reaction of the unsaturated bond.
+
+**Apparatus**: test tubes ×2, dropping pipette, bromine water (or $\text{Br}_2$ in $\text{CCl}_4$)
+
+**Reaction**: alkenes undergo **addition** with $\text{Br}_2$, decolourising bromine water; alkanes do not react with $\text{Br}_2$ in the absence of light.
+
+**Procedure**:
+
+| Step | Operation | Observation |
+|------|------|------|
+| 1 | Place 2 cm³ of cyclohexane ($\text{C}_6\text{H}_{12}$, alkane) in one test tube and 2 cm³ of cyclohexene ($\text{C}_6\text{H}_{10}$, alkene) in another | Both are colourless liquids |
+| 2 | Add 2–3 drops of bromine water (orange-brown) to each tube and shake | Cyclohexane: **two layers**; upper (organic) layer stays colourless or pale orange, lower (aqueous) layer orange-brown **does not fade** |
+| 3 | Observe and compare the colour changes | Cyclohexene: the orange-brown colour of the bromine water **fades immediately**; after shaking the liquid becomes colourless and clear |
+
+**Principle**:
+- The C=C double bond of the alkene opens and bromine atoms add across the double bond, forming a colourless dibromoalkane: $\text{C}_6\text{H}_{10} + \text{Br}_2 \rightarrow \text{C}_6\text{H}_{10}\text{Br}_2$
+- Alkanes do not undergo addition with bromine water, so its colour is unchanged
+
+**Note**: if an alkane + bromine water mixture is exposed to **UV light** for a long time, a substitution reaction occurs ($\text{C}_6\text{H}_{12} + \text{Br}_2 \xrightarrow{UV} \text{C}_6\text{H}_{11}\text{Br} + \text{HBr}$) and the bromine water slowly fades. But at room temperature away from light this reaction is extremely slow, in sharp contrast to the immediate reaction of alkenes.
+
+### B. Oxidation of Ethanol — Formation of Ethanal and Ethanoic Acid
+
+**Aim**: observe the copper-catalysed oxidation of ethanol and verify that primary alcohols can be oxidised to aldehydes and acids.
+
+**Apparatus**: test tube, copper wire, Bunsen burner, ethanol, litmus paper
+
+**Procedure**:
+1. Coil one end of the copper wire into a spiral and heat it red-hot with a Bunsen burner
+2. Quickly plunge the red-hot wire into a test tube containing about 2 cm³ of ethanol (do not touch the liquid surface)
+3. Observe: the black $\text{CuO}$ on the wire surface turns **bright reddish-purple** in the ethanol vapour
+4. Repeat the heat-and-insert operation several times; smell the liquid in the tube (a pungent smell — ethanal)
+5. Test a small amount of the resulting liquid with damp litmus paper — it turns red (acidic — ethanoic acid has formed)
+
+**Reaction principles**:
+
+Step 1 (heating): $2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$ (black)
+
+Step 2 (oxidation): $\text{CH}_3\text{CH}_2\text{OH} + \text{CuO} \rightarrow \text{CH}_3\text{CHO} + \text{Cu} + \text{H}_2\text{O}$
+
+Overall: $2\text{CH}_3\text{CH}_2\text{OH} + \text{O}_2 \xrightarrow{\text{Cu, }\Delta} 2\text{CH}_3\text{CHO} + 2\text{H}_2\text{O}$
+
+Further oxidation (by $\text{O}_2$ in air): $\text{CH}_3\text{CHO} \xrightarrow{\text{O}_2} \text{CH}_3\text{COOH}$
+
+### C. Esterification Experiment — Preparation of Ethyl Ethanoate
+
+**Aim**: prepare ethyl ethanoate by the esterification of ethanol with ethanoic acid and observe the fruity smell of the ester.
+
+**Reaction**: $\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \rightleftharpoons \text{CH}_3\text{COOC}_2\text{H}_5 + \text{H}_2\text{O}$
+
+**Apparatus**: test tube, Bunsen burner, clamp stand, delivery tube, saturated $\text{Na}_2\text{CO}_3$ solution
+
+**Detailed procedure**:
+
+| Step | Operation | Purpose |
+|------|------|------|
+| 1 | Add 3 cm³ ethanol, 2 cm³ glacial ethanoic acid, and 1 cm³ concentrated $\text{H}_2\text{SO}_4$ to a test tube and mix | Conc. $\text{H}_2\text{SO}_4$ acts as **catalyst** and **dehydrating agent** (absorbs the water formed, shifting the equilibrium to the right) |
+| 2 | Set up a reflux apparatus (delivery tube from the test tube, its end dipping into a tube of saturated $\text{Na}_2\text{CO}_3$ solution) | To cool the ester vapour and condense it to a liquid |
+| 3 | Heat the mixture gently for 3–5 minutes | Supplies activation energy, speeds up the reaction |
+| 4 | Observe the surface of the liquid in the receiving tube | **Oily droplets** appear (ethyl ethanoate is less dense than water and floats on the surface) |
+| 5 | Smell the receiving liquid carefully (never inhale directly from the tube mouth!) | A **fruity smell** (characteristic of ethyl ethanoate) |
+
+**Key points**:
+
+**Why use saturated $\text{Na}_2\text{CO}_3$ solution as the receiver?**
+- Neutralises unreacted ethanoic acid (removes the acidic smell so the ester can be smelled)
+- Dissolves ethanol (ethanol is very soluble in water and even more so in sodium carbonate solution)
+- Increases the density difference between ester and water, making the ester layer easier to separate
+- Reduces the solubility of the ester in water (salting-out effect)
+
+**Why does concentrated $\text{H}_2\text{SO}_4$ act as both catalyst and dehydrating agent?**
+- Catalyst: provides $\text{H}^+$ to activate the carboxyl group
+- Dehydrating agent: absorbs the water formed, shifting the equilibrium towards the ester (Le Chatelier's principle)
+
+**Why heat gently?**
+- Ethanol has a low boiling point (78°C); strong heating would vaporise large amounts of ethanol and ethanoic acid
+- Gentle heating keeps the reactants in the liquid phase in good contact
+
+### D. Hydrolysis of Starch and the Iodine Test
+
+**Aim**: verify that starch hydrolyses to glucose under acid catalysis, using iodine solution to monitor the progress.
+
+**Reaction**: $(\text{C}_6\text{H}_{10}\text{O}_5)_n + n\text{H}_2\text{O} \xrightarrow{\text{H}^+, \Delta} n\text{C}_6\text{H}_{12}\text{O}_6$
+
+**Procedure**:
+1. Add about 0.5 g starch and 5 cm³ water to a test tube to make a starch suspension
+2. Add a few drops of dilute $\text{HCl}$ (catalyst) and boil for 2–3 minutes
+3. Cool with water, then neutralise with $\text{NaOH}$ solution (because the subsequent Fehling's or Benedict's test must be carried out under alkaline conditions)
+4. Take a sample and add iodine solution: if the iodine **does not turn blue** (or only very pale blue), the starch has been hydrolysed into small molecules
+5. Take another sample, add Fehling's (or Benedict's) reagent and heat — a **brick-red precipitate** appears, confirming the formation of glucose
+
+**Explanation of observations**: starch turning blue-black with iodine is a characteristic test (iodine molecules fit into the helical structure of starch). During hydrolysis, the long-chain starch is broken into short-chain dextrins (turn red with iodine) → maltose → glucose (no colour with iodine).
+
+---
+
 # Topic 12: Experimental Techniques and Chemical Analysis — In-Depth Principles
 
 ---
@@ -5527,6 +6881,51 @@ $$\text{Solubility} = \frac{\text{mass of solute (g)}}{\text{100 g solvent}} \qu
 
 **Filtrate**: The clear liquid or solution that has **passed through a filter**. The filtrate contains all particles capable of passing through the pores of the filter paper — i.e., the solvent and all soluble solutes.
 
+### 12.1.8 Designing Data Tables and Handling Anomalous Results
+
+**Basic rules for data tables** (Paper 5/6 directly asks you to "design a table"):
+- **Column headings must include both the physical quantity and its unit**, with the unit written after a slash: e.g. `Volume of gas / cm³`, `Mass / g`, `Time / s`
+- The **first column is usually the independent variable** (the quantity the experimenter changes); subsequent columns are dependent variables (quantities measured)
+- Repeated readings of the dependent variable should be **listed in separate rows** (e.g. Reading 1, 2, 3), with a final column left for the **Mean**
+- The number of decimal places must match the precision of the apparatus (e.g. a burette is read to 0.05 cm³ or 0.10 cm³, never 0.123 cm³)
+
+**Means and anomalous results**:
+- The purpose of repeating measurements is to **reduce random errors**; taking the mean is the most common technique
+- **Anomalous result (outlier)**: a reading clearly inconsistent with the rest, usually caused by operator error (misreading the scale, missing a reagent, shaking the apparatus)
+- Handling: **record it honestly in the table** (never falsify it), **exclude it when calculating the mean**, and state in your answer that "this value was judged anomalous and discarded"
+- Simple criterion: a value whose deviation from the mean clearly exceeds the scatter of the remaining data, or one that falls outside a physically reasonable range
+
+**Consistency of significant figures**: values in the same column should have the same number of significant figures (e.g. 24.0, 23.9, 24.1) — never mix 24 with 23.95.
+
+### 12.1.9 Percentage Error and Uncertainty
+
+**Uncertainty**: every measuring instrument has a precision limit; the smallest scale division determines the **maximum possible error** of one reading. Common instrument precisions (frequently examined):
+
+| Instrument | Uncertainty per reading | Notes |
+|------|----------------|------|
+| Measuring cylinder | ±0.5 cm³ | rough measure |
+| Burette | ±0.05 cm³ | read twice (initial + final), total uncertainty ±0.10 cm³ |
+| Pipette | ±0.06 cm³ | single graduation, high precision |
+| Thermometer | ±0.5 °C | depends on the scale interval |
+| Digital balance | ±0.01 g or ±0.001 g | depends on range and precision |
+
+**Percentage error formula**:
+
+$$\text{Percentage error} = \frac{\text{uncertainty}}{\text{measured value}} \times 100\%$$
+
+**Example**: measuring 25.0 cm³ with a ±0.5 cm³ measuring cylinder gives a percentage error of 0.5/25.0 × 100% = 2.0%. Using a ±0.06 cm³ pipette instead reduces the error to 0.24%.
+
+**Ways to reduce percentage error**:
+1. **Measure larger volumes/masses** (the denominator of the error increases) — e.g. use a 25.0 cm³ pipette instead of a 10.0 cm³ one
+2. **Choose more precise apparatus** (the numerator of the error decreases)
+3. **Repeat measurements and take the mean** (reduces random error, not systematic error)
+4. **Heat to constant mass** (ensures the reaction/drying is complete, avoiding weighing errors)
+5. **Use a data logger and data sensors** (automatic recording, eliminating human reading errors)
+
+**Systematic vs random errors** (echoing 12.1.6):
+- **Systematic error**: caused by uncalibrated instruments, flawed methods, or impure reagents; the result is **always too high or always too low**; repeating measurements cannot eliminate it
+- **Random error**: caused by reading and small environmental fluctuations; direction is random; **taking the mean reduces it**
+
 ---
 
 ## 12.2 Acid-Base Titrations
@@ -5615,6 +7014,28 @@ $$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
 
 Where $c$ is concentration (mol/dm³) and $V$ is volume (dm³). This relationship is the mathematical heart of all volumetric analysis, linking a measurable physical quantity (volume) to a quantity that cannot be directly measured (concentration).
 
+### 12.2.7 Titration (pH) Curves
+
+A titration curve is a graph of **solution pH against the volume of titrant added** — the most important graphical tool in titration analysis. It converts the "acid-base neutralisation" process into a readable curve that directly determines **indicator selection**.
+
+**Basic shape of the curve**:
+- **Horizontal axis**: volume of titrant added (cm³)
+- **Vertical axis**: pH of the solution
+
+Near the equivalence point, the pH undergoes a **sharp change** (the **sharp jump / break**). The steeper and wider the vertical portion of the jump, the easier the indicator selection becomes.
+
+**Three typical titration curves** (Extended focus):
+
+| Titration type | pH at equivalence point | Break range | Suitable indicator |
+|---------|----------|---------|-----------|
+| Strong acid + strong base | pH = 7 | approx. pH 4–10 (wide) | methyl orange or phenolphthalein |
+| Strong base titrating weak acid (e.g. NaOH + CH₃COOH) | pH > 7 (approx. 8–9) | alkaline region (approx. pH 7–11) | only phenolphthalein (range 8.2–10.0) |
+| Strong acid titrating weak base (e.g. HCl + NH₃) | pH < 7 (approx. 5–6) | acidic region (approx. pH 3–7) | only methyl orange (range 3.1–4.4) |
+
+**Core principle of indicator selection**: the indicator's **colour-change range must fall completely within the sharp break range**. If the two ranges are misaligned, the end-point colour change will be unclear or impossible to judge.
+
+**Link to AO2**: Titration curve questions are regulars in Papers 3/4 — given a pH curve, you may be asked to: identify the titration type (from the equivalence-point pH and the starting pH), read the equivalence-point volume, and select an indicator from the break range. This belongs to category 2️⃣ ("graphs/curves") of the AO2 framework.
+
 ---
 
 ## 12.3 Chromatography
@@ -5699,7 +7120,9 @@ Paper chromatography is merely an introductory form of chromatography. The broad
 
 ### 12.4.1 Physicochemical Basis of Separation Methods
 
-The ultimate goal of separating a mixture is to **purify** the target component from other substances. The essence of all separation methods is to exploit **differences in physical properties** among the components of a mixture by applying some driving force to achieve spatial separation. These physical properties include: **solubility**, **boiling point**, **particle size**, **density**, **polarity**, **volatility**, and **electrical charge**, among others.
+The ultimate goal of separating a mixture is to **purify** the target component from other substances. The essence of all separation methods is to exploit **differences in physical properties** among the components of a mixture by applying some driving force to achieve spatial separation. These physical properties include: **solubility**, **boiling point**, **particle size**, **density**, **polarity**, **volatility**, **magnetism**, and **electrical charge**, among others.
+
+**Magnetic Separation**: a method that exploits **differences in magnetism** between components. Iron, nickel, and cobalt (and their alloys) are ferromagnetic and are attracted by a magnet, whereas other common substances (sand, salt, plastic) are not. Typical application: separating iron filings from sand (e.g. the "sand + salt + iron filings" question in AO2 category 1️⃣6️⃣) — first use a **magnet** to remove the iron filings (physical separation), then dissolve the salt in water and **filter** (sand remains as the residue), and finally recover the salt by **evaporation/crystallisation**. Note that magnetic separation is a **physical method** — it does not change chemical properties; if the question asks you to "confirm a substance is iron", you must additionally use a chemical test (e.g. reaction with dilute acid producing hydrogen).
 
 ### 12.4.2 Dissolution and Extraction
 
@@ -5807,6 +7230,12 @@ At standard atmospheric pressure, pure water boils at $100^\circ\text{C}$. If th
 The purpose of qualitative analysis is to determine **which** ions or molecules are present in a sample, not their quantities. Its methodological foundation is **characteristic chemical reactions** — each ion (or gas), when reacted with a specific reagent, produces a product with **unique observable features**. These features can be: **the colour of a precipitate**, **the release of a gas**, **a colour change**, or **a flame colour**.
 
 A well-designed qualitative analysis scheme typically employs **logical elimination** — first using group reagents to classify ions into broad categories, then within each category using specific reagents to confirm each ion individually. This systematic analytical strategy originates from the classical qualitative analysis scheme developed by Fresenius.
+
+**Exam technique: the qualitative analysis notes table**:
+Paper 6 (Alternative to Practical) **provides a complete qualitative analysis notes table** with the paper, listing the tests, reagents, and expected observations for all cations, anions, and gases. This means:
+- The **procedures for ion/gas tests do not need to be memorised** — you can consult the table during the exam
+- But you must be able to **read and apply the table**: questions give "reagent + observation" and ask you to deduce the ion, or give "unknown + observation" and ask you to design the next test
+- The answer format is a fixed three-step structure: **add reagent → observation → conclusion**. Observations must be specific (colour, gas evolved, solubility of precipitate) — never write just "a reaction occurred"
 
 ### 12.5.2 Chemical Principles of Anion Identification
 
@@ -6059,3 +7488,812 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 ---
 
 > **Concluding Remarks**: Topic 12 (Experimental Techniques and Chemical Analysis) is the most practically oriented section of the entire IGCSE Chemistry syllabus and the one most closely connected to everyday laboratory chemistry. From the most fundamental principles of measurement, through precise titration analysis, to systematic ion identification schemes, every technique is underpinned by profound physicochemical principles — **partition equilibrium** (the essence of $R_f$ values), **precipitation-dissolution equilibrium** (the basis of ion identification), **acid-base proton transfer** (the soul of titration and indicators), and **atomic energy level transitions** (the physical origin of flame tests). Understanding the internal logic of these principles is far more important than rote memorisation of operational procedures — it equips you, when faced with any unknown sample, to design a reliable identification scheme starting from first principles.
+
+---
+
+## Appendix: Comprehensive Experimental Guide
+
+### A. Common Glassware in School Chemistry and Their Uses
+
+| Apparatus | Description | Main uses | Usage points |
+|---------|---------|---------|---------|
+| Test tube | Long thin glass tube | Reaction vessel for small amounts of reagents | Liquid not more than 1/3 full; when heating, never point the mouth at anyone |
+| Beaker | Cylindrical, with spout | Dissolving, mixing, heating larger amounts of liquid | Use a gauze mat when heating; when stirring, the glass rod must not strike the walls |
+| Conical flask | Conical, flat bottom | Titration reaction vessel, mixing by swirling | Can be heated (on a gauze mat); dedicated titration vessel |
+| Round-bottom flask | Spherical, round bottom | Reflux, distillation | Heat on a gauze mat or water bath; never over a naked flame directly |
+| Measuring cylinder | Cylindrical measuring vessel | Measuring liquid volumes | Must not be heated; read with the eye level with the bottom of the meniscus |
+| Burette | Long, with a stopcock | Accurate addition of measured volumes (precision 0.05 cm³) | Rinse before use; expel air bubbles; estimate readings to 0.01 cm³ |
+| Pipette | Long, bulb in the middle | Accurate measurement of a fixed volume of liquid | Fill with a pipette filler; never blow out the last drop |
+| Volumetric flask | Pear-shaped, narrow neck | Preparing solutions of exact concentration | When making up to the mark, the eye must be level with the graduation line; mix well after making up |
+| Funnel | Conical | Filtration, transferring liquids | When filtering: paper flush to the funnel, liquid below the paper rim, stem against the beaker wall |
+| Separating funnel | Pear-shaped, with stopcock | Separating two immiscible liquids | Check the stopcock before use; run off the lower layer through the tap |
+| Evaporating dish | Flat, shallow porcelain | Evaporating and concentrating solutions | Stir with a glass rod while heating to prevent splashing; stop heating when nearly dry |
+| Crucible | Small cup-shaped porcelain | Heating solids to high temperatures | Use with a pipeclay triangle; handle with crucible tongs |
+| Condenser | Double-walled glass tube | Cooling vapour during distillation | Cooling water enters at the bottom and leaves at the top (counter-current) |
+| Drying tube | Tubular, containing desiccant | Drying gases | Desiccant granules should be of suitable size; gas flow should not be too fast |
+| Watch glass | Round, convex glass | Covering vessels, weighing small amounts of solid | Must not be heated |
+
+### B. Laboratory Safety Rules (High-Frequency Exam Points)
+
+| Safety matter | Specific requirement | Chemical principle/reason |
+|---------|---------|-------------|
+| Heating a test tube | Point the mouth **away from people**; preheat before concentrating the heat | A liquid may bump and squirt out, injuring people |
+| Using a spirit burner | Extinguish with the **cap**, never blow it out | Blowing may drive the flame into the burner and cause an explosion |
+| Flammable liquids | Keep away from naked flames; heat in a water bath | Vapours of ethanol, diethyl ether, etc. ignite on contact with flame |
+| Concentrated acid/alkali | When diluting concentrated acid, **add acid to water** (slowly, with stirring) | Large amounts of heat are released; "acid into water" prevents local overheating and boiling over |
+| Toxic gases | Work in a fume cupboard | $\text{Cl}_2$, $\text{SO}_2$, $\text{H}_2\text{S}$, CO, $\text{Br}_2$ are all toxic |
+| Chemical labelling | All reagent bottles must be labelled with name and concentration | Prevents accidents from misuse |
+| Flammable gases | Test for purity before use | $\text{H}_2$, $\text{CH}_4$ etc. form explosive mixtures with air |
+| Heavy metal salts | Avoid direct contact; wash hands afterwards | $\text{Pb}^{2+}$, $\text{Hg}^{2+}$, $\text{Cd}^{2+}$ etc. are toxic |
+| Waste liquid disposal | Never pour down the sink; collect for separate disposal | Corrodes pipes, pollutes the environment, may cause dangerous reactions |
+
+### C. Presenting Experimental Results — Significant Figures and Errors
+
+**Significant figures**:
+
+In chemical experimental data, significant figures reflect the **precision** of a measurement. Rules include:
+
+- All **non-zero digits** are significant (1234 → 4 s.f.)
+- **Zeros between digits** are significant (1002 → 4 s.f.)
+- **Trailing zeros after a decimal point** are significant (1.200 → 4 s.f.)
+- **Leading zeros** are not counted (0.0012 → 2 s.f.)
+- **Scientific notation** makes significant figures explicit ($1.20 \times 10^3$ → 3 s.f.)
+
+**Rules for significant figures in calculations**:
+- **Addition/subtraction**: limited by the value with the fewest decimal places — $12.5 + 1.23 = 13.7$
+- **Multiplication/division**: limited by the value with the fewest significant figures — $12.5 \times 1.2 = 15$ (not 15.0)
+
+**Accuracy and precision**:
+- **Accuracy**: how close the measured value is to the true value — determined by **systematic error**
+- **Precision**: how consistent repeated measurements are with each other — determined by **random error**
+
+**Classification of errors**:
+
+| Error type | Source | Characteristic | Remedy |
+|---------|------|------|---------|
+| **Systematic error** | Uncalibrated apparatus, flawed method | One-directional deviation (always too high or too low) | Calibrate apparatus, improve the method |
+| **Random error** | Operator judgement fluctuations, slight environmental changes | Magnitude and direction unpredictable | Repeat and take the mean |
+
+### D. Standard Answer Templates for Common Exam Questions
+
+**Q: Why must a measuring cylinder not be rinsed with the liquid to be measured?**
+A: *The measuring cylinder is designed as "measure-in" — the scale already allows for liquid remaining on the walls. Rinsing makes the liquid adhering to the walls exceed the design amount, so the volume measured is too large.*
+
+**Q: Why must a burette be rinsed with the solution to be used before a titration?**
+A: *Without rinsing, the water remaining on the walls would dilute the titrant, so more titrant is used and the calculated concentration comes out too high.*
+
+**Q: Why must the liquid level be kept below the rim of the filter paper during filtration?**
+A: *If the liquid rises above the filter paper rim, it can flow directly down the gap between the paper and the funnel (bypassing the filter paper), making the filtrate cloudy.*
+
+**Q: Why must the water not be evaporated completely during evaporation crystallisation?**
+A: *Once most of the water has evaporated, the residual water can be driven off by the remaining heat. If heating continues until completely dry, crystals may splatter from overheating, and impurities may also crystallise out.*
+
+**Q: Why must a volumetric flask not be heated directly when making up a solution?**
+A: *The volumetric flask is a precision measuring vessel; heating causes the glass to expand and deform, making its volume inaccurate. If the solute needs heating to dissolve, dissolve it first in a beaker, cool to room temperature, then transfer to the volumetric flask.*
+
+### E. Preparation and Collection of Gases
+
+**E.1 Choosing a gas-generation apparatus**
+
+In school chemistry, gases are usually prepared with a **Kipp's apparatus** or a **simple gas-generation set** (conical flask + separating funnel + delivery tube + rubber stopper).
+
+| Reaction state | Example | Generation apparatus |
+|---------|------|---------|
+| Solid + liquid (no heating) | $\text{CaCO}_3 + \text{HCl} \rightarrow \text{CO}_2$ | Conical flask + separating funnel |
+| Solid + liquid (may be heated) | $\text{MnO}_2 + \text{HCl} \rightarrow \text{Cl}_2$ | Round-bottom flask + separating funnel + burner |
+| Solid + solid (heating) | $\text{KClO}_3 + \text{MnO}_2 \xrightarrow{\Delta} \text{O}_2$ | Test tube + burner (solid-heating apparatus) |
+| Liquid + liquid (heating) | $\text{C}_2\text{H}_5\text{OH} + \text{H}_2\text{SO}_4 \xrightarrow{\Delta} \text{C}_2\text{H}_4$ | Round-bottom flask + burner + thermometer |
+
+**E.2 Methods of collecting gases**
+
+**Method 1: Collection over water**
+
+Suitable for gases **sparingly soluble or insoluble in water**: $\text{O}_2$, $\text{H}_2$, CO, $\text{CH}_4$, NO (but NO is rapidly oxidised to $\text{NO}_2$ by $\text{O}_2$, so care is still needed).
+
+**Apparatus**: a trough + a gas jar filled with water (covered with a glass plate and inverted into the water) → the delivery tube is placed under the mouth of the jar → gas entering the jar displaces the water.
+
+**Judging when full**: when bubbles escape from the mouth of the jar, the gas has filled it. Slide a glass plate over the mouth under the water, then remove the jar and stand it upright (gas denser than air) or keep it inverted (gas less dense than air).
+
+**Advantages**: the collected gas is **high purity** (free of air); the rate of bubbling shows the rate of gas production.
+
+**Disadvantages**: the gas must be insoluble in water and not react with it; the gas is damp (contains water vapour).
+
+**Method 2: Upward delivery**
+
+Suitable for gases **denser than air**: $\text{CO}_2$, $\text{Cl}_2$, $\text{SO}_2$, HCl, $\text{O}_2$.
+
+**Apparatus**: gas jar upright → delivery tube reaching the bottom (gas enters at the bottom and pushes the air out at the top).
+
+**Tests for fullness**:
+- $\text{CO}_2$: hold a burning splint at the mouth — **the splint is extinguished**
+- $\text{O}_2$: hold a glowing splint at the mouth — **the splint relights**
+- $\text{Cl}_2$: hold a damp starch-iodide paper at the mouth — **the paper turns blue**
+
+**Advantages**: simple operation; the gas is dry.
+
+**Disadvantages**: purity is lower than with over-water collection (air is not completely displaced); toxic gases such as $\text{Cl}_2$, $\text{SO}_2$, HCl must be handled in a fume cupboard with waste-gas treatment.
+
+**Method 3: Downward delivery**
+
+Suitable for gases **less dense than air**: $\text{H}_2$, $\text{NH}_3$, $\text{CH}_4$.
+
+**Apparatus**: gas jar inverted → delivery tube reaching the bottom (gas enters at the bottom and pushes the air out downwards).
+
+**Tests for fullness**:
+- $\text{H}_2$: hold a lighted splint at the mouth — **a squeaky pop**
+- $\text{NH}_3$: hold a damp red litmus paper at the mouth — **it turns blue**
+
+**E.3 Quick reference: laboratory preparation and collection of common gases**
+
+| Gas | Laboratory preparation reaction | Collection method | Test for fullness/identification |
+|------|-------------|---------|---------|
+| $\text{O}_2$ | $2\text{H}_2\text{O}_2 \xrightarrow{\text{MnO}_2} 2\text{H}_2\text{O} + \text{O}_2$ or $2\text{KMnO}_4 \xrightarrow{\Delta} \text{K}_2\text{MnO}_4 + \text{MnO}_2 + \text{O}_2$ | Over water or upward delivery | Glowing splint relights |
+| $\text{H}_2$ | $\text{Zn} + \text{H}_2\text{SO}_4 \rightarrow \text{ZnSO}_4 + \text{H}_2$ | Over water or downward delivery | Lighted splint: squeaky pop |
+| $\text{CO}_2$ | $\text{CaCO}_3 + 2\text{HCl} \rightarrow \text{CaCl}_2 + \text{H}_2\text{O} + \text{CO}_2$ | Upward delivery | Limewater turns milky |
+| $\text{NH}_3$ | $2\text{NH}_4\text{Cl} + \text{Ca(OH)}_2 \xrightarrow{\Delta} \text{CaCl}_2 + 2\text{H}_2\text{O} + 2\text{NH}_3$ | Downward delivery | Damp red litmus turns blue |
+| $\text{Cl}_2$ | $\text{MnO}_2 + 4\text{HCl} \xrightarrow{\Delta} \text{MnCl}_2 + 2\text{H}_2\text{O} + \text{Cl}_2$ | Upward delivery | Starch-iodide paper turns blue |
+| $\text{SO}_2$ | $\text{Na}_2\text{SO}_3 + \text{H}_2\text{SO}_4 \rightarrow \text{Na}_2\text{SO}_4 + \text{H}_2\text{O} + \text{SO}_2$ | Upward delivery | Purple $\text{KMnO}_4$ decolourised |
+
+### F. Detailed Procedure for Chromatography
+
+**F.1 Principles of paper chromatography**
+
+**Chromatography** is a separation technique based on **partition equilibrium**. Its core principle: different substances have different partition coefficients between the **stationary phase** and the **mobile phase**, so they migrate at different rates during the flow, achieving separation.
+
+In paper chromatography:
+- **Stationary phase**: water molecules adsorbed on the cellulose of the filter paper
+- **Mobile phase**: an organic solvent or water (the **developing solvent**)
+- **Partition equilibrium**: the solute dissolves in the mobile phase and moves with it, continuously establishing partition equilibrium with the water fixed on the paper
+
+**F.2 Detailed procedure for paper chromatography**
+
+**Aim**: separate a mixture of coloured substances (e.g. inks, food colourings, plant pigments) and calculate the $R_f$ value of each component.
+
+**Apparatus**: chromatography tank (or a large test tube + rubber stopper), chromatography paper (or ordinary filter paper), capillary tube, developing solvent, scissors, ruler, pencil
+
+**Detailed procedure**:
+
+| Step | Operation | Explanation |
+|------|------|---------|
+| 1 | Cut a strip of filter paper about 10 cm long and 6 cm wide | The width should allow it to fit in the tank/tube without touching the walls |
+| 2 | Draw a light **baseline (start line)** in **pencil** about 1.5 cm from the bottom edge | Must be pencil — ink would dissolve in the developing solvent and interfere with the results |
+| 3 | Spot the samples on the baseline with a **capillary tube**, spacing them about 1 cm apart | Each spot no more than 2–3 mm across; can be dried with a hairdryer and spotted repeatedly to increase concentration |
+| 4 | Add developing solvent to the bottom of the tank (level below the baseline) | The solvent level must be **below the baseline**, otherwise the samples dissolve directly into the solvent |
+| 5 | Suspend the paper in the tank (lower end dipping into the solvent) | The paper must not touch the tank walls; the solvent rises by capillary action |
+| 6 | Cover the tank (seal it) and leave to stand | The solvent vapour saturates the air inside the tank |
+| 7 | Remove the paper when the solvent has risen to about 1 cm from the top | Immediately mark the **solvent front** with a pencil |
+| 8 | Dry the paper in a ventilated place | Allows the solvent to evaporate and fixes the spots |
+| 9 | Circle the centre of each coloured spot in pencil and calculate the $R_f$ value | $R_f = \frac{\text{distance from spot centre to baseline}}{\text{distance from solvent front to baseline}}$ |
+
+**F.3 Key operational principles**
+
+**Why must the baseline be drawn in pencil?**
+Ink and ballpoint pigments dissolve in the developing solvent, producing extra spots on the chromatogram that interfere with the analysis. Pencil carbon dissolves in no solvent and has no effect on the results.
+
+**Why must the solvent level be below the baseline?**
+If the sample spots are immersed directly in the solvent, the components dissolve and diffuse in the solvent rather than being separated by the chromatographic process, so the spots spread and blur and separation fails.
+
+**Why must the tank be sealed?**
+Sealing saturates the air inside the tank with solvent vapour, preventing the solvent from evaporating too quickly from the paper surface, which would make the solvent front uneven (the edges rise faster than the centre, giving a curved front).
+
+**F.4 The meaning of the $R_f$ value and factors affecting it**
+
+The $R_f$ value (retention factor) is a **characteristic value** of a substance under fixed conditions, used to **identify unknown substances**.
+
+$$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled by solvent front}}$$
+
+**Factors affecting the $R_f$ value** (note: the $R_f$ value is not absolute! Different conditions give different data):
+- **Composition of the developing solvent** (different polarity/ratios give different $R_f$ values)
+- **Temperature** (temperature affects the partition coefficient)
+- **Type of filter paper** (different brands differ in water content and thickness)
+- **pH** (for ionisable substances such as acid-base indicators, pH affects their charge state and hence their partitioning behaviour)
+
+**F.5 Applications of chromatography**
+
+- **Qualitative analysis**: compare the chromatogram of an unknown with that of a known standard; if the $R_f$ values match, they may be the same substance
+- **Purity testing**: a pure substance gives only one spot; multiple spots indicate impurities
+- **Separation and purification**: preparative chromatography can separate mixture components for further analysis
+- **Food/pharmaceutical analysis**: detecting additives in food, impurities in medicines
+
+**Example**: if the chromatogram of a mixture separates into three spots of different colours with $R_f$ values 0.25, 0.50 and 0.75, the mixture contains at least three different components.
+
+---
+
+# AO2 Cross-Topic Combination Framework: A Guide to Common Exam Question Types
+
+> AO2 (Handling information and problem-solving) is a heavily weighted assessment dimension in the IGCSE Chemistry examination. Structured questions very often **combine knowledge points from multiple topics**. The "bridges" below classify every possible cross-topic combination, helping you quickly identify the links between exam points when facing a synoptic question.
+
+---
+
+## 1️⃣ Combinations Linked by "Calculation"
+
+Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
+
+| Combination | Topics involved | Approach |
+|------|---------|------|
+| Electrolysis + stoichiometry | 4.1 + 3.3 | Given current and time, use charge ($Q = It$) and the Faraday constant to calculate the mass of metal deposited or gas volume |
+| Titration + purity calculation | 7.1/12.2 + 3.3 | Use titration data to calculate percentage purity; core formula $c_A V_A / a = c_B V_B / b$ |
+| Bond energy + heat of combustion | 5.1 + 3.3 | Calculate enthalpy of combustion from bond energies using $\Delta H = \sum E(\text{broken}) - \sum E(\text{formed})$ |
+| Yield + reversible reactions | 3.3 + 6.3 | With Haber or Contact process equilibrium yields, calculate actual output or optimise conditions |
+| Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
+| Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
+
+---
+
+## 2️⃣ Combinations Linked by "Graphs/Curves"
+
+Any experiment producing **data over time or conditions** can combine with **graph analysis (slope, trend, extrapolation)**.
+
+| Combination | Topics involved | Approach |
+|------|---------|------|
+| Heating curve + particle theory | 1.1 + 1.2 | Explain the plateau (constant temperature): heat is used to overcome intermolecular forces, not to increase kinetic energy |
+| Rate curve + collision theory | 6.2 + 6.1 | Compare rate curves at different temperatures/concentrations; explain slope differences with collision theory |
+| Titration curve + indicator selection | 7.1 + 12.2 | Choose a suitable indicator (phenolphthalein/methyl orange) from the pH break range on the titration curve |
+| Solubility curve + crystallisation method | 3.3 + 7.3 | Choose cooling crystallisation or evaporation crystallisation from the solubility-temperature trend |
+| Cooling curve + supercooling | 1.3 + 5.1 | Identify the "V"-shaped dip-and-recover feature of supercooling |
+
+---
+
+## 3️⃣ Combinations Linked by "Experimental Design/Evaluation"
+
+Any two different experimental methods can be compared for **advantages/disadvantages** or used to design **control experiments**.
+
+| Combination | Topics involved | Comparison points |
+|------|---------|---------|
+| Methods of measuring reaction rate | 6.2 + 12.1 | Gas syringe vs balance (mass loss) vs turbidity/photometry — precision, suitability, apparatus requirements |
+| Methods of preparing salts | 7.3 + 12.2/12.4 | Titration (accurate but needs indicator) vs excess solid (simple but needs filtration) vs precipitation (for insoluble salts) |
+| Testing purity of water | 10.1 + 12.5 | Boiling point vs chromatography vs ion tests — different sensitivity and applicability |
+| Designing a gas identification scheme | 12.5 | Design a sequence: limewater for CO₂, damp red litmus for NH₃, glowing splint for O₂ |
+| Comparing catalyst effectiveness | 6.2 | Design experiments comparing MnO₂, FeCl₃, Fe₂O₃ in catalysing H₂O₂ decomposition |
+
+---
+
+## 4️⃣ Combinations Linked by "Industrial/Environmental Decisions"
+
+Comparisons and decisions involving **cost, efficiency, pollution, and sustainability**.
+
+| Combination | Topics involved | Comparison dimensions |
+|------|---------|------|
+| Hydrogen production methods | 4.1 + 11.3 + 10.3 | Electrolysis of water (high energy, zero carbon) vs steam methane reforming (cheap but CO₂ emissions) vs photolysis (sustainable but inefficient) |
+| Plastic recycling options | 11.8 + 10.3 | Incineration (simple but CO₂) vs mechanical recycling (needs sorting, quality loss) vs chemical depolymerisation (energy-intensive but recovers monomers) |
+| Rust prevention methods | 4.1 + 9.5 + 9.3 | Electroplating (aesthetic but complex) vs sacrificial protection (reliable but needs a more reactive metal) vs alloying (permanent but changes material properties) |
+| Fuel selection | 4.2 + 11.3 + 11.6 | Hydrogen (zero carbon but hard to store) vs petrol (high energy density but polluting) vs bioethanol (renewable but competes with food) |
+
+---
+
+## 5️⃣ Combinations Linked by "Structure-Property-Use"
+
+Given a structure diagram → deduce properties → match uses.
+
+| Combination | Reasoning chain |
+|------|--------|
+| Graphite | Layered structure + delocalised electrons within layers → conducts electricity, layers slide easily → electrodes, lubricant |
+| Diamond | Giant covalent network + strong C-C bonds → very hard, high melting point → cutting tools, abrasives |
+| Alloy | Different-sized atoms → disrupt regular arrangement → sliding hindered → greater hardness |
+| Polymer | Repeating unit structure → contains ester/amide bonds? → biodegradable (hydrolysis)? |
+| Silicon dioxide | Giant covalent structure → very hard, high melting point, non-conductor → refractory material, optical fibre |
+| Ionic compound | Giant lattice + ionic bonds → high melting/boiling point, non-conductor when solid, conductor when molten → electrolyte |
+
+---
+
+## 6️⃣ Combinations Linked by the "Ion Test Logic Tree"
+
+Given a series of test results on an unknown → deduce the components → write ionic equations.
+
+| Test result chain | Deduced conclusion |
+|-----------|---------|
+| Flame test **yellow** (Na⁺) + AgNO₃ gives **white precipitate** (Cl⁻) + acid produces gas that turns limewater **milky** (CO₃²⁻) | Mixture contains NaCl and Na₂CO₃ |
+| NaOH gives **white precipitate** that **dissolves in excess NaOH** (amphoteric) + no characteristic flame colour + precipitate insoluble in ammonia | Al³⁺ (because Zn²⁺ would dissolve in ammonia) |
+| NaOH gives **red-brown precipitate** (Fe³⁺) + yellow flame (Na⁺) | Possibly Fe³⁺ and Na⁺ (e.g. FeCl₃ + NaCl mixture) |
+| Acid produces gas turning limewater milky + Ba(NO₃)₂ gives white precipitate (insoluble in acid) | Contains CO₃²⁻ and SO₄²⁻ (e.g. Na₂CO₃ + Na₂SO₄) |
+
+---
+
+## 7️⃣ Combinations Linked by "Position in the Periodic Table"
+
+Given the behaviour of an unknown element, use its position to predict other properties.
+
+| Prediction task | Reasoning process |
+|---------|---------|
+| Predict Fr (francium) with water | Fr in Group I, Period 7 → most reactive alkali metal → reacts with water more violently than K, possibly explosively |
+| Predict At (astatine) state and reactions | At in Group VII, Period 6 → least reactive halogen → solid, reacts with H₂ with great difficulty |
+| Predict Be (beryllium) oxide nature | Be in Group II, Period 2 → diagonal similarity with Al → BeO should be amphoteric |
+| Judge whether an element is a transition element | Located in the d-block (middle of Periods 4–6) → partially filled d orbitals → transition element |
+
+---
+
+## 8️⃣ Combinations Linked by "Comparing Energy Changes"
+
+Compare the heat released by different reactions, linked to reaction type (combustion, neutralisation, displacement).
+
+| Comparison | Principle analysis |
+|---------|---------|
+| Heat of neutralisation: strong + strong vs weak + strong | Strong-strong: H⁺ + OH⁻ → H₂O, ΔH ≈ −57 kJ/mol; weak acid (e.g. CH₃COOH) partially ionises and absorbs heat, so net heat released is smaller |
+| Heat of combustion: methane vs ethanol vs hydrogen | Bond energy calculations: CH₄ (−890 kJ/mol) vs C₂H₅OH (−1367 kJ/mol) vs H₂ (−286 kJ/mol); compare energy density per unit mass |
+| Heat released by metal displacement | Zn + CuSO₄ is exothermic → the greater the reactivity difference, the more heat (Mg + CuSO₄ > Zn + CuSO₄ > Fe + CuSO₄) |
+
+---
+
+## 9️⃣ Combinations Linked by "Redox Identification and Balancing"
+
+Any reaction involving electron transfer may require identifying oxidising/reducing agents, assigning oxidation numbers, or writing half-equations.
+
+| Combination | Topics involved | Requirement |
+|------|---------|------|
+| Metal displacement + redox | 9.4 + 6.4 | Zn + Cu²⁺ → Zn²⁺ + Cu: Zn is oxidised (reducing agent), Cu²⁺ is reduced (oxidising agent) |
+| Electrolysis + redox | 4.1 + 6.4 | Anode oxidation (2Cl⁻ → Cl₂ + 2e⁻), cathode reduction (Cu²⁺ + 2e⁻ → Cu) |
+| Fuel cell + redox | 4.2 + 6.4 | Anode (oxidation): H₂ → 2H⁺ + 2e⁻; cathode (reduction): ½O₂ + 2H⁺ + 2e⁻ → H₂O |
+| Halogen displacement + redox | 8.3 + 6.4 | Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂: Cl₂ is the oxidising agent (oxidation number 0 → −1, reduced) |
+| Metal corrosion + redox | 9.5 + 6.4 | Rusting: Fe → Fe²⁺ + 2e⁻ (oxidation), O₂ + 2H₂O + 4e⁻ → 4OH⁻ (reduction) |
+
+---
+
+## 🔟 Combinations Linked by "Organic Functional Group Reactions"
+
+Given an organic molecule → predict reaction types → link to experimental observations or industrial applications.
+
+| Given molecule | Possible reactions | Experimental observation/industrial significance |
+|---------|-------------|----------------|
+| Propene (C₃H₆) | Addition with Br₂ (decolourises bromine water) + polymerises to polypropene + hydration to propan-2-ol | Bromine water decolourisation is characteristic of alkenes; polypropene used for plastics |
+| Ethanol (C₂H₅OH) | Oxidised to ethanal/ethanoic acid + esterification + combustion | Oxidation: Cu catalysis (black CuO → reddish-purple Cu); esterification: fruity smell |
+| Ethanoic acid (CH₃COOH) | Reacts with metals (acidic) + esterifies with alcohols + neutralisation | Litmus turns red; with ethanol and conc. H₂SO₄ gives ethyl ethanoate |
+| Ethene (C₂H₄) | Addition polymerisation to polyethene + hydration to ethanol + decolourises bromine water/KMnO₄ | Polyethene is the highest-volume plastic; ethene hydration produces ethanol |
+| Glucose (C₆H₁₂O₆) | Fermentation to ethanol + oxidation | Fermentation: yeast + 25–35°C + anaerobic conditions → ethanol + CO₂ |
+
+---
+
+## 1️⃣1️⃣ Combinations Linked by "Designing Data Tables and Processing Data"
+
+Any experiment with repeated measurements can require **designing a data table** and **processing the data**.
+
+| Experiment | Table design requirements | Data processing |
+|------|------------|---------|
+| Effect of temperature on reaction rate | Column headings with quantity + unit (Time/s, Temperature/°C, Volume/cm³) | Calculate mean, discard anomalous results |
+| Titration repeated readings | Record 3 readings in separate rows + a Mean column | Mean used in calculation; anomalous values flagged and discarded |
+| Cooling curve data | Two columns: time vs temperature | Plot curve, identify plateaus |
+| Water of crystallisation determination | Columns for successive masses | Constant-mass judgement, calculate differences |
+
+---
+
+## 1️⃣2️⃣ Combinations Linked by "Error Analysis and Experimental Improvement"
+
+A Paper 5/6 high-frequency area: calculate percentage error, identify systematic/random errors, suggest improvements.
+
+| Problem | Analysis | Improvement |
+|------|------|---------|
+| Measured enthalpy of combustion too low | Heat lost to surroundings (systematic error) | Add insulation/heat shield, reduce heat capacity |
+| Error in water of crystallisation | Not heated to constant mass | Repeat heating until successive masses differ by < 0.01 g |
+| Volume reading error | Low precision of measuring cylinder | Use pipette/burette instead |
+| Rate measurement error | Human timing error | Use a data logger/sensors |
+| Incomplete gas collection | Gas dissolves in water | Use a gas that does not dissolve, use water displacement/gas syringe |
+
+---
+
+## 1️⃣3️⃣ Combinations Linked by "Safety and Risk Assessment"
+
+Given an experimental plan → identify hazards → give precautions.
+
+| Procedure | Hazard | Precaution |
+|---------|--------|-----------|
+| Heating concentrated acid/alkali | Splashing burns | Wear safety goggles, add acid to water |
+| Producing Cl₂/SO₂/H₂S gases | Toxic gases | Work in a fume cupboard |
+| Using H₂/CH₄ | Flammable/explosive | Test purity first, keep away from naked flames |
+| Alkali metals with water | Violent exothermic reaction, splashing | Use small amounts, observe from a distance, safety screen |
+| Heating liquids | Bumping and splashing | Add anti-bumping granules, point the tube away from people |
+
+---
+
+## 1️⃣4️⃣ Combinations Linked by "Converting Information Forms and Describing Trends"
+
+The first AO2 requirement: **translate information from one form to another** (text ↔ table ↔ graph).
+
+| Conversion | Example | Key mark points |
+|---------|------|-----------|
+| Data table → graph | Plot rate experiment data | Axes labelled with units, points, line of best fit |
+| Graph → verbal trend | Describe and explain the curve | First "as X increases, Y increases/decreases", then explain why |
+| Text → table | Organise experimental steps into a data table | Independent variable first, units standardised |
+| Graph → conclusion | Read plateau/intersection/turning point from a curve | Quote specific values |
+
+---
+
+## 1️⃣5️⃣ Combinations Linked by "Completing Multi-Step Industrial Flow Chains"
+
+Flow-chart completion: raw material → intermediate → product, with conditions for each step.
+
+| Industrial chain | Product and conditions at each step |
+|--------|--------------|
+| Bauxite → alumina → aluminium (9.6) | Electrolysis of molten alumina (cryolite added to lower the melting point and reduce energy cost) |
+| Crude oil → fractional distillation → cracking → polymers (11.3/11.8) | Product and conditions for each step |
+| Ammonia → nitric acid / fertilisers (10.2/10.3) | Haber process linked to Contact process, multi-step catalytic oxidation |
+| Air → fractional distillation of liquid air → N₂/O₂ | Fractional distillation of liquid air (boiling point differences) |
+
+---
+
+## 1️⃣6️⃣ Combinations Linked by "Distinguishing Physical vs Chemical Properties"
+
+Given a mixture → separate by physical methods first → confirm by chemical tests.
+
+| Mixture | Physical separation steps | Chemical confirmation |
+|--------|------------|---------|
+| Sand + salt + iron filings | Magnet removes iron → dissolve salt in water → filter (sand as residue) → evaporate to recover salt | Iron with dilute acid gives H₂; salt gives yellow flame (Na⁺) |
+| Ethanol + water | Fractional distillation (boiling point difference) | Burns with a blue flame; turns acidified K₂Cr₂O₇ green |
+| Copper + zinc powders | Magnet (if iron present) or density | With dilute acid: Zn gives gas, Cu does not react |
+| Oil + water | Separating funnel (density/immiscibility) | Flammability test |
+
+---
+
+## 🔄 Worked Example: An AO2 Thinking Workflow
+
+When facing a synoptic cross-topic question, break it down as follows:
+
+**Step 1: Identify the "entities" in the question**
+- Find the substances, reactions, data, and diagrams involved
+- Judge which Topics these entities belong to
+
+**Step 2: Identify the "link words"**
+- "Calculate" → Topic 3 (stoichiometry)
+- "Explain" → Topic 1.2 (particle theory) or Topic 6.1 (collision theory)
+- "Design an experiment" → Topic 12 (experimental techniques)
+- "Compare" → Topic 8 (periodic trends) or Topic 9 (reactivity series)
+- "Predict" → Topic 8 (position determines properties)
+
+**Step 3: Determine the "bridge type"**
+- Judge which of the 16 combination frameworks above applies (or which several)
+- Recall the standard answers and equations linked to that bridge type
+
+**Step 4: Structure the answer**
+- State the core principle first (e.g. Le Chatelier's principle, collision theory, redox definitions)
+- Then the specific analysis (using the data or phenomena in the question)
+- Finally the conclusion (calculation result, deduction, or chosen option)
+
+---
+
+> **How to use this section**: These cross-topic combination frameworks are not only common exam forms but also the best way to weave isolated knowledge points into a complete knowledge network. When studying each topic, actively think about which other topics it can combine with; over time you will develop "chemical thinking" — the ability to instantly recognise the internal links between exam points in any question you meet.
+
+---
+
+# 📚 Appendix: IGCSE Chemistry 0620 Quick-Reference Handbook
+
+---
+
+## A. Essential Formula Sheet
+
+### A.1 Amount of substance and mass
+
+$$n = \frac{m}{M} \quad \text{(mol = g ÷ g/mol)}$$
+
+$$N = n \times N_A \quad (N_A = 6.02 \times 10^{23} \text{ mol}^{-1})$$
+
+### A.2 Gas volume (r.t.p.)
+
+$$V = n \times 24 \text{ dm}^3\text{mol}^{-1}$$
+
+$$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
+
+### A.3 Concentration of solutions
+
+$$c = \frac{n}{V} \quad \text{(mol/dm}^3 = \text{mol ÷ dm}^3\text{)}$$
+
+$$c_{\text{g/dm}^3} = c_{\text{mol/dm}^3} \times M$$
+
+### A.4 Titration
+
+$$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
+
+### A.5 Yield and purity
+
+$$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}} \times 100\%$$
+
+$$\text{Percentage Purity} = \frac{\text{Mass of Pure Substance}}{\text{Total Mass of Sample}} \times 100\%$$
+
+$$\text{Percentage Composition} = \frac{\text{Total } A_r \text{ of element in formula}}{M_r \text{ of compound}} \times 100\%$$
+
+### A.6 Chemical energetics
+
+$$\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
+
+$$q = mc\Delta T \quad \text{(basic calorimetry formula)}$$
+
+### A.7 Ideal gas
+
+$$PV = nRT \quad (R = 8.31 \text{ J·mol}^{-1}\text{·K}^{-1})$$
+
+$$P_1V_1 = P_2V_2 \quad \text{(Boyle)}$$
+
+$$\frac{V_1}{T_1} = \frac{V_2}{T_2} \quad \text{(Charles)}$$
+
+### A.8 Diffusion (Graham's law)
+
+$$\frac{\text{Rate}_1}{\text{Rate}_2} = \sqrt{\frac{M_{r2}}{M_{r1}}}$$
+
+### A.9 Empirical and molecular formulae
+
+$$n = \frac{M_r(\text{molecular formula})}{M_r(\text{empirical formula})}$$
+
+$$\text{Molecular Formula} = (\text{Empirical Formula})_n$$
+
+### A.10 Chromatography
+
+$$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled by solvent front}}$$
+
+---
+
+## B. Standard Answers for High-Frequency Questions
+
+### B.1 State changes
+
+| Question | Standard answer |
+|------|---------|
+| Why does temperature stay constant during melting/boiling? | Energy is used to **overcome intermolecular forces**, not to increase kinetic energy. |
+| Why is evaporation a cooling process? | The **fastest particles** escape from the surface, lowering the **average kinetic energy** of the remaining liquid. |
+| Why are gases compressible? | Gas particles are **far apart** with large spaces between them. |
+| Why does gas pressure increase with temperature? | Particles move faster → collide with walls **more frequently and more forcefully**. |
+| Why does ice float on water? | Ice has an **open lattice structure** with hydrogen bonds, making it **less dense** than liquid water. |
+
+### B.2 Judging melting/boiling points
+
+| Type of substance | Standard answer |
+|---------|---------|
+| Ionic compounds have high melting/boiling points | **Strong electrostatic attraction** between oppositely charged ions in a **giant ionic lattice** requires lots of energy to overcome. |
+| Metals have high melting/boiling points | **Strong electrostatic attraction** between positive metal ions and **delocalised electrons** (metallic bonding). |
+| Simple molecules have low melting/boiling points | Only **weak intermolecular forces** (van der Waals) between molecules — easily overcome. |
+| Giant covalent structures have extremely high melting/boiling points | Many **strong covalent bonds** throughout the entire structure must be broken. |
+
+### B.3 Chemical bonding and structure
+
+| Question | Standard answer |
+|------|---------|
+| Why do ionic compounds not conduct when solid? | Ions are held in **fixed positions** in the lattice and **cannot move**. |
+| Why do ionic compounds conduct when molten/in solution? | Ions are **free to move** and carry charge. |
+| Why do metals conduct? | **Delocalised electrons** can move freely through the metal lattice. |
+| Why does graphite conduct (along the layers)? | Each carbon has one **delocalised electron** that can move freely between the layers. |
+| Why does diamond not conduct? | All outer-shell electrons are **localised in covalent bonds** — no free-moving charge carriers. |
+| Why are metals malleable/ductile? | Layers of positive ions can **slide over each other** without breaking the metallic bond — delocalised electrons continue to hold ions together. |
+| Why are ionic compounds brittle? | When layers slide, ions of **same charge** align → **repulsion** → crystal shatters. |
+
+### B.4 Rate of reaction and equilibrium
+
+| Question | Standard answer |
+|------|---------|
+| How does temperature affect rate? | Higher temperature → more particles have energy **≥ activation energy** → greater proportion of **effective/successful collisions**. |
+| How does concentration affect rate? | Higher concentration → more particles per unit volume → **collision frequency increases**. |
+| How does a catalyst work? | Provides an **alternative reaction pathway** with **lower activation energy**. |
+| Why does the Haber process use 450°C rather than lower? | **Compromise**: lower temperature gives higher yield but rate is too slow; 450°C gives a **reasonable rate** with acceptable yield. |
+| Why does the Haber process use high pressure? | Forward reaction produces **fewer gas molecules** (4→2) → high pressure shifts equilibrium **to the right**, increasing yield. |
+| Does a catalyst affect the equilibrium position? | **No** — catalyst speeds up both forward and reverse reactions **equally**; equilibrium position is unchanged. |
+
+### B.5 Redox
+
+| Question | Standard answer |
+|------|---------|
+| What is oxidation? (electron definition) | **Loss of electrons**. |
+| What is reduction? (electron definition) | **Gain of electrons**. |
+| What is an oxidising agent? | A substance that **oxidises** another substance and is itself **reduced** (gains electrons). |
+| What is a reducing agent? | A substance that **reduces** another substance and is itself **oxidised** (loses electrons). |
+
+### B.6 Acids, bases and salts
+
+| Question | Standard answer |
+|------|---------|
+| Difference between strong and weak acids | Strong acid **fully ionises** in water; weak acid **partially ionises**. |
+| Ionic equation for neutralisation | $\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$ |
+| Choosing a method to prepare a salt | Soluble salt: acid + excess insoluble base/carbonate/metal. Insoluble salt: **precipitation**. |
+| Why is the indicator removed before crystallising the salt? | The indicator is itself an acid/base — would **contaminate** the pure salt. |
+
+### B.7 Periodic table trends
+
+| Question | Standard answer |
+|------|---------|
+| Why does reactivity increase down Group I? | Atomic radius **increases** → outer electron is **further from nucleus** → **easier to lose**. |
+| Why does reactivity decrease down Group VII? | Atomic radius **increases** → nucleus attracts an additional electron **less strongly** → **harder to gain**. |
+| Halogen displacement reactions | A **more reactive** halogen displaces a **less reactive** halogen from its compound. |
+
+### B.8 Metals
+
+| Question | Standard answer |
+|------|---------|
+| Why are alloys harder than pure metals? | Different-sized atoms **disrupt** the regular arrangement of layers → layers **cannot slide easily**. |
+| Conditions for rusting | Both **oxygen** AND **water** must be present. |
+| Principle of sacrificial protection | A **more reactive** metal (e.g. Zn) corrodes **in preference** to iron — it loses electrons more readily. |
+| Why can aluminium not be extracted by carbon reduction? | Aluminium is **more reactive than carbon** — carbon cannot reduce aluminium oxide. |
+
+### B.9 Organic chemistry
+
+| Question | Standard answer |
+|------|---------|
+| How to distinguish alkanes from alkenes? | Add **bromine water**: alkane → no change (stays orange/brown); alkene → **decolourises** (addition reaction). |
+| Saturated vs unsaturated | Saturated: all C–C **single bonds**; Unsaturated: contains C=C **double bond(s)**. |
+| Purpose of cracking | Break long-chain alkanes into **shorter, more useful** alkanes and alkenes. |
+| Conditions for addition polymerisation | Monomer must contain a C=C **double bond**; high pressure and catalyst. |
+| Feature of condensation polymerisation | Two different functional groups react, **eliminating a small molecule** (e.g. water) each time a link forms. |
+
+### B.10 Environmental chemistry
+
+| Question | Standard answer |
+|------|---------|
+| Mechanism of the greenhouse effect | Greenhouse gases absorb **infrared radiation** emitted by Earth and re-radiate some back → less heat escapes to space. |
+| Causes of acid rain | $\text{SO}_2$ and $\text{NO}_x$ dissolve in rainwater, forming $\text{H}_2\text{SO}_4$ and $\text{HNO}_3$. |
+| Role of a catalytic converter | Converts CO → $\text{CO}_2$, $\text{NO}_x$ → $\text{N}_2$, unburnt hydrocarbons → $\text{CO}_2 + \text{H}_2\text{O}$. |
+| Photosynthesis equation | $6\text{CO}_2 + 6\text{H}_2\text{O} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2$ |
+
+---
+
+## C. Essential Chemical Equations
+
+### C.1 Acids, bases and salt preparation
+
+| Reaction type | Equation |
+|---------|--------|
+| Neutralisation (ionic) | $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$ |
+| Acid + metal | $\text{Mg} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$ |
+| Acid + metal oxide | $\text{CuO} + 2\text{HCl} \rightarrow \text{CuCl}_2 + \text{H}_2\text{O}$ |
+| Acid + carbonate | $\text{CaCO}_3 + 2\text{HCl} \rightarrow \text{CaCl}_2 + \text{H}_2\text{O} + \text{CO}_2$ |
+| Alkali + ammonium salt | $\text{NH}_4\text{Cl} + \text{NaOH} \rightarrow \text{NaCl} + \text{H}_2\text{O} + \text{NH}_3$ |
+
+### C.2 Gas tests
+
+| Gas | Test | Positive result |
+|------|---------|---------|
+| $\text{H}_2$ | Lighted splint | Squeaky pop |
+| $\text{O}_2$ | Glowing splint | Relights |
+| $\text{CO}_2$ | Limewater | Turns milky |
+| $\text{NH}_3$ | Damp red litmus paper | Turns blue |
+| $\text{Cl}_2$ | Damp litmus paper | Turns red then bleaches |
+| $\text{SO}_2$ | Acidified $\text{KMnO}_4$ | Purple decolourised |
+
+### C.3 Important industrial reactions
+
+| Process | Core reaction | Conditions |
+|------|---------|------|
+| Haber process | $\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3$ | 450°C, 200 atm, Fe catalyst |
+| Contact process | $2\text{SO}_2 + \text{O}_2 \rightleftharpoons 2\text{SO}_3$ | 450°C, 2 atm, $\text{V}_2\text{O}_5$ catalyst |
+| Blast furnace (iron) | $\text{Fe}_2\text{O}_3 + 3\text{CO} \rightarrow 2\text{Fe} + 3\text{CO}_2$ | High temperature (~1900°C) |
+| Slag formation | $\text{CaO} + \text{SiO}_2 \rightarrow \text{CaSiO}_3$ | High temperature |
+| Aluminium extraction (cathode) | $\text{Al}^{3+} + 3e^- \rightarrow \text{Al}$ | Molten $\text{Na}_3\text{AlF}_6$ |
+| Aluminium extraction (anode) | $2\text{O}^{2-} \rightarrow \text{O}_2 + 4e^-$ | Carbon anode consumed |
+
+### C.4 Key organic reactions
+
+| Reaction type | Example equation | Conditions |
+|---------|-----------|------|
+| Alkane substitution | $\text{CH}_4 + \text{Cl}_2 \rightarrow \text{CH}_3\text{Cl} + \text{HCl}$ | UV light |
+| Alkene + bromine | $\text{C}_2\text{H}_4 + \text{Br}_2 \rightarrow \text{C}_2\text{H}_4\text{Br}_2$ | Room temperature |
+| Alkene hydrogenation | $\text{C}_2\text{H}_4 + \text{H}_2 \rightarrow \text{C}_2\text{H}_6$ | Ni catalyst, high temperature |
+| Alkene hydration | $\text{C}_2\text{H}_4 + \text{H}_2\text{O} \rightarrow \text{C}_2\text{H}_5\text{OH}$ | Acid catalyst |
+| Fermentation | $\text{C}_6\text{H}_{12}\text{O}_6 \rightarrow 2\text{C}_2\text{H}_5\text{OH} + 2\text{CO}_2$ | Yeast, 25–35°C, anaerobic |
+| Esterification | $\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \rightleftharpoons \text{CH}_3\text{COOC}_2\text{H}_5 + \text{H}_2\text{O}$ | Conc. $\text{H}_2\text{SO}_4$ catalyst |
+| Addition polymerisation | $n\text{CH}_2\!=\!\text{CH}_2 \rightarrow [-\text{CH}_2\!-\!\text{CH}_2-]_n$ | High pressure, catalyst |
+
+### C.5 Combustion reactions
+
+| Fuel | Complete combustion equation |
+|------|--------------|
+| Methane | $\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$ |
+| Ethanol | $\text{C}_2\text{H}_5\text{OH} + 3\text{O}_2 \rightarrow 2\text{CO}_2 + 3\text{H}_2\text{O}$ |
+| Hydrogen | $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$ |
+
+---
+
+## D. Ion Identification Quick Reference
+
+### D.1 Anions
+
+| Ion | Reagent | Observation | Notes |
+|------|------|------|---------|
+| $\text{CO}_3^{2-}$ | Dilute acid + limewater | Bubbles + limewater turns milky | "Milky then clear" may occur |
+| $\text{Cl}^-$ | Dilute $\text{HNO}_3$ + $\text{AgNO}_3$ | **White** precipitate | Dissolves in dilute ammonia |
+| $\text{Br}^-$ | Dilute $\text{HNO}_3$ + $\text{AgNO}_3$ | **Cream** precipitate | Partly soluble in concentrated ammonia |
+| $\text{I}^-$ | Dilute $\text{HNO}_3$ + $\text{AgNO}_3$ | **Yellow** precipitate | Insoluble in ammonia |
+| $\text{SO}_4^{2-}$ | Dilute $\text{HNO}_3$ + $\text{Ba}(\text{NO}_3)_2$ | **White** precipitate | Insoluble in dilute acid |
+| $\text{NO}_3^-$ | Al foil + $\text{NaOH}$, heat | $\text{NH}_3$ gas | Damp red litmus turns blue |
+| $\text{SO}_3^{2-}$ | Acidified $\text{KMnO}_4$ | Purple **decolourised** | Uses the reducing power of $\text{SO}_3^{2-}$ |
+
+### D.2 Cations (with NaOH)
+
+| Ion | With small amount of NaOH | With excess NaOH | Precipitate colour |
+|------|-----------|-----------|---------|
+| $\text{Al}^{3+}$ | White precipitate | **Dissolves** (colourless) | White, gelatinous |
+| $\text{NH}_4^+$ | $\text{NH}_3$ gas (on heating) | — | No precipitate (gas) |
+| $\text{Ca}^{2+}$ | White precipitate | Insoluble | White (needs high concentration) |
+| $\text{Cu}^{2+}$ | Blue precipitate | Insoluble | **Blue** |
+| $\text{Fe}^{2+}$ | Green precipitate | Insoluble | **Dirty green** (turns brown in air) |
+| $\text{Fe}^{3+}$ | Red-brown precipitate | Insoluble | **Red-brown** |
+| $\text{Zn}^{2+}$ | White precipitate | **Dissolves** (colourless) | White |
+
+### D.3 Flame tests
+
+| Ion | Flame colour | Mnemonic |
+|------|---------|---------|
+| $\text{Li}^+$ | **Crimson** | Li = red |
+| $\text{Na}^+$ | **Yellow** | Na = sodium lamp = yellow |
+| $\text{K}^+$ | **Lilac** | K = purple (view through cobalt glass) |
+| $\text{Ca}^{2+}$ | **Brick red** | Ca = brick |
+| $\text{Ba}^{2+}$ | **Apple green** | Ba = green |
+| $\text{Cu}^{2+}$ | **Blue-green** | Cu = blue-green |
+
+---
+
+## E. The Reactivity Series (Complete)
+
+$$\boxed{\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \text{Zn} > \text{Fe} > \text{H} > \text{Cu} > \text{Ag} > \text{Au}}$$
+
+**Key deductions**:
+- Metals **above** H react with acids to displace hydrogen
+- Metals **above** C cannot be extracted by carbon reduction (electrolysis is needed)
+- Metals **below** C can be extracted by carbon reduction
+- **Any substance can displace the metals below it in the series from their compounds**
+
+---
+
+## F. Solubility Rules (Salt Preparation Guide)
+
+| Anion | Rule | Exceptions (insoluble/sparingly soluble) |
+|--------|------|-----------------|
+| All $\text{Na}^+, \text{K}^+, \text{NH}_4^+$ salts | **All soluble** | None |
+| Nitrates ($\text{NO}_3^-$) | **All soluble** | None |
+| Chlorides ($\text{Cl}^-$) | Soluble | $\text{AgCl}$, $\text{PbCl}_2$ |
+| Sulfates ($\text{SO}_4^{2-}$) | Soluble | $\text{BaSO}_4$, $\text{CaSO}_4$, $\text{PbSO}_4$ |
+| Carbonates ($\text{CO}_3^{2-}$) | **Insoluble** | $\text{Na}_2\text{CO}_3$, $\text{K}_2\text{CO}_3$, $(\text{NH}_4)_2\text{CO}_3$ |
+| Hydroxides ($\text{OH}^-$) | **Insoluble** | $\text{NaOH}$, $\text{KOH}$, $\text{NH}_4\text{OH}$ ($\text{Ca(OH)}_2$ sparingly soluble) |
+
+**Choosing a salt preparation method**:
+- **Soluble salt** → acid + excess insoluble base/carbonate/metal, or titration
+- **Insoluble salt** → precipitation (mix two soluble salt solutions)
+
+---
+
+## G. Homologous Series Quick Reference
+
+| Series | General formula | Functional group | Characteristic reaction |
+|--------|------|--------|---------|
+| Alkanes | $\text{C}_n\text{H}_{2n+2}$ | None (C–C single bonds) | Combustion, substitution (UV light) |
+| Alkenes | $\text{C}_n\text{H}_{2n}$ | C=C double bond | Addition (with $\text{Br}_2/\text{H}_2/\text{H}_2\text{O}$), polymerisation |
+| Alcohols | $\text{C}_n\text{H}_{2n+1}\text{OH}$ | –OH hydroxyl | Combustion, oxidation, esterification |
+| Carboxylic acids | $\text{C}_n\text{H}_{2n+1}\text{COOH}$ | –COOH carboxyl | Weak acidity, esterification, neutralisation |
+
+**Distinguishing alkanes from alkenes**: add **bromine water** → alkene **decolourises** it (addition); alkane does **not** decolourise it.
+
+---
+
+## H. Quick Guide to Electrolysis Products
+
+### H.1 Molten-state electrolysis
+
+| Electrolyte | Cathode product | Anode product |
+|--------|---------|---------|
+| Molten NaCl | Na (sodium metal) | $\text{Cl}_2$ (chlorine) |
+| Molten $\text{PbBr}_2$ | Pb (lead metal) | $\text{Br}_2$ (bromine) |
+| Molten $\text{Al}_2\text{O}_3$ | Al (aluminium metal) | $\text{O}_2$ (oxygen) |
+
+### H.2 Aqueous electrolysis — cathode discharge order
+
+$$\boxed{\text{Ag}^+ > \text{Cu}^{2+} > \text{H}^+ > \text{Fe}^{2+} > \text{Zn}^{2+} > \text{Mg}^{2+} > \text{Na}^+ > \text{K}^+}$$
+
+- If the cation is **below** H in the series (e.g. $\text{Cu}^{2+}$) → the metal is deposited
+- If the cation is **above/at** H (e.g. $\text{Na}^+$) → $\text{H}_2$ is evolved
+
+### H.3 Aqueous electrolysis — anode discharge order
+
+$$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-} > \text{NO}_3^-}$$
+
+- If halide ions are present in sufficient concentration → the halogen is produced
+- If no halide ions, or for sulfates/nitrates → $\text{O}_2$ is evolved
+
+---
+
+## I. Colour Change Quick Reference
+
+| Substance/process | Colour change |
+|-----------|---------|
+| Anhydrous $\text{CuSO}_4$ + water | White → **blue** |
+| Anhydrous $\text{CoCl}_2$ + water | Blue → **pink** |
+| $\text{Cl}_2$ bleaching litmus paper | Red → **white** (turns red first, then bleaches) |
+| $\text{SO}_2$ + acidified $\text{KMnO}_4$ | **Purple → colourless** |
+| Bromine water + alkene | **Orange-brown → colourless** |
+| Potassium iodide + oxidising agent | **Colourless → brown/yellow** |
+| $\text{Fe}^{2+} \rightarrow \text{Fe}^{3+}$ oxidation | Pale green → yellow/red-brown |
+| $\text{CrO}_4^{2-} \rightarrow \text{Cr}_2\text{O}_7^{2-}$ | Yellow → orange |
+
+---
+
+> **How to use this appendix**: after systematically studying all 12 topics of this note, use this appendix as a quick-revision tool in the 1–2 days before the exam. All content maps directly onto the high-frequency exam points of IGCSE Chemistry 0620. Good luck! 🍀
