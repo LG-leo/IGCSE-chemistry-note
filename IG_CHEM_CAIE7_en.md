@@ -133,6 +133,23 @@ In pure water, $[\text{H}^+] = [\text{OH}^-] = 1.0 \times 10^{-7} \text{ mol/dm}
 - pH 7: $[\text{H}^+] = 10^{-7} \text{ mol/dm}^3$ (neutral water)
 - pH 14: $[\text{H}^+] = 10^{-14} \text{ mol/dm}^3$ ($[\text{OH}^-] = 1 \text{ mol/dm}^3$, e.g., 1M strong alkali)
 
+### 7.1.7 The pH Meter — An Instrument for Precise pH Measurement (high-frequency exam content)
+
+**Principle**: a pH meter uses a pair of electrodes (a glass measuring electrode + a reference electrode) immersed in the solution; the resulting **potential difference** depends on $[\text{H}^+]$ and is converted electronically into a direct pH reading.
+
+**Advantages over indicators** (frequently compared in Papers 1/2):
+- **Precise**: reads to two decimal places (indicators only distinguish whole pH units)
+- **Continuous readings**: can record pH throughout a titration, allowing a pH curve to be plotted directly
+- **Does not consume the sample**: indicators react with the solution; the pH meter is a physical measurement
+- **Works with coloured/turbid solutions**: indicator colour changes are hard to see in such solutions; the pH meter is unaffected
+
+**Key points of use**:
+- **Calibrate** with standard buffer solutions before use (typically pH 4.01 / 7.00 / 10.01)
+- Rinse the electrode with deionised water, dry it, then immerse it in the test solution
+- Record the reading once it has stabilised
+
+**Exam answer template** (when asked "how to measure pH precisely"): "Use a pH meter; calibrate it with a standard buffer solution first, then immerse the electrode in the test solution and read the stable value."
+
 ---
 
 ## 7.2 Classification of Oxides — A Manifestation of Elemental Properties

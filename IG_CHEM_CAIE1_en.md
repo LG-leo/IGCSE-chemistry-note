@@ -360,6 +360,32 @@ The kinetic energy of liquid particles is sufficient to partially overcome attra
 
 The kinetic energy of gas particles far exceeds interparticle attractive forces, allowing particles to move freely to any corner of the container. The **continuous collisions** of particles against the container walls produce **gas pressure**.
 
+### 2.4 Brownian Motion — Direct Evidence for the Existence and Motion of Particles
+
+**Definition**: The irregular, ceaseless random motion of tiny particles (such as pollen grains or smoke particles) suspended in a liquid or gas, first observed by the British botanist Robert Brown (1827).
+
+**How to observe it**:
+- Observe pollen grains or ink particles suspended in water under a microscope
+- Alternatively, observe smoke particles in air (in a dark room, with strong illumination, viewed through a microscope)
+
+**Microscopic explanation** (core of the exam):
+- Molecules of liquids/gases are in ceaseless random motion
+- A suspended particle is continually bombarded from all directions by surrounding molecules
+- When, at a given instant, bombardment from one direction prevails (the particle is very small, so collisions from each direction are few and the imbalance is significant), the particle shifts slightly
+- The direction of motion keeps changing → macroscopic random motion
+
+**Relation to particle size**:
+- The smaller the particle, the more pronounced the Brownian motion (fewer molecules bombarding it, so the imbalance is more likely)
+- The larger the particle, the less noticeable the motion (many collisions average out)
+
+**Relation to temperature**:
+- Higher temperature → more vigorous molecular motion → stronger impacts → more vigorous Brownian motion
+
+**Exam significance** (high frequency in Papers 1/2):
+- Brownian motion **proves**: molecules/atoms really exist and are in ceaseless random motion
+- It does **not** prove: the size of molecules or the existence of gaps between molecules (other experiments provide that evidence)
+- Relation to diffusion: diffusion is the **macroscopic result** of particle motion; Brownian motion is the **microscopic evidence** — together they support the kinetic particle theory
+
 ---
 
 # III. Deep Thermodynamic Analysis of Evaporation and Boiling

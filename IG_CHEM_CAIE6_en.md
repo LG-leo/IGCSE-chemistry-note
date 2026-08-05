@@ -161,6 +161,17 @@ The fundamental idea of rate measurement is to track **the change in concentrati
 - Curve becoming **horizontal** indicates the reaction has finished
 - Comparing curves under different conditions: steeper slope = faster rate; shorter time to reach horizontal = faster completion of the reaction
 
+### 6.2.3.1 Comparison Table of Rate-Measuring Methods (high-frequency exam content)
+
+| Method | Quantity measured | Suitable reactions | Apparatus | Advantages | Limitations |
+|---|---|---|---|---|---|
+| **Mass loss method** | Decrease in system mass | Reactions with gas escaping (Mg + acid, CaCO₃ + acid) | Electronic balance + cotton wool | Simple and intuitive; continuous readings | Difficult to read when gas escapes quickly; affected by air buoyancy |
+| **Gas volume method** | Increase in gas volume | Reactions producing gas that is sparingly soluble in water (Mg + acid) | Gas syringe / displacement of water | Highly accurate; V–t curve can be plotted | Gas must be sparingly soluble in water |
+| **Turbidity/colour method** | Precipitate formation or colour change | Sodium thiosulfate + acid (sulfur precipitate); iodine + starch (decolourisation) | Stopwatch + colour comparison | Suitable for precipitation reactions | End-point judged subjectively |
+| **Disappearing cross method** | Time for precipitate to obscure a cross | Na₂S₂O₃ + HCl (S precipitate) | Paper with cross + stopwatch | Simple; low cost | Measures single time points only; needs repeats |
+
+**Selection principle**: the quantity measured must be **monotonically related** to the concentration change of a reactant/product and observable in real time; use the disappearing cross for turbidity reactions and the gas syringe for gas-producing reactions.
+
 ---
 
 ## 6.3 Reversible Reactions and Chemical Equilibrium
@@ -283,6 +294,22 @@ $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 - **$\text{V}_2\text{O}_5$ catalyst**: lowers activation energy, allowing the reaction to proceed at an acceptable temperature
 
 **Safety considerations**: $\text{SO}_2$ is a toxic gas; $\text{SO}_3$ is highly corrosive. Equipment sealing and safety protection are critical. $\text{SO}_3$ cannot be dissolved directly in water (it forms an acid mist that corrodes equipment); instead, it is dissolved in concentrated sulfuric acid to form oleum.
+
+### 6.3.5 Industrial Catalysts at a Glance (high-frequency exam summary)
+
+| Reaction / process | Catalyst | Key points |
+|---|---|---|
+| Haber process (ammonia synthesis) | **Iron** (Fe, with small amounts of promoters) | Lowers activation energy so an acceptable rate is maintained at 400–450°C |
+| Contact process (SO₂ → SO₃) | **Vanadium(V) oxide** (V₂O₅) | Speeds up oxidation of SO₂ at 450°C |
+| Catalytic cracking (long-chain alkanes → short chains) | **Zeolite / aluminosilicate** | Acidic catalytic centres selectively break chains; higher yield than thermal cracking |
+| Decomposition of hydrogen peroxide (laboratory demo) | **Manganese(IV) oxide** (MnO₂) | Classic demonstration; MnO₂ is not consumed |
+| Catalytic converter in car exhausts | **Platinum / palladium** (Pt / Pd) | CO + NOₓ → CO₂ + N₂, reducing air pollution |
+| Hydration of ethene to ethanol (industrial) | **Phosphoric acid** (H₃PO₄ on a diatomite support) | Pairs with the hydration route, complementing fermentation |
+| Biological catalysts | **Enzymes** | Highly efficient, specific, work at room temperature and pressure |
+
+**Two iron rules about catalysts** (frequent traps in Papers 1/2):
+- A catalyst **does not change the position of equilibrium** (it speeds up forward and reverse reactions equally) → it **does not increase the equilibrium yield**
+- A catalyst is **not consumed and can be recovered**; only a small amount is needed (it participates but is regenerated)
 
 ---
 

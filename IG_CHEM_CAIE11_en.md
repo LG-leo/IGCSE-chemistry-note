@@ -630,6 +630,25 @@ $$[\text{C}_6\text{H}_{10}\text{O}_5]_n + n\text{H}_2\text{O} \xrightarrow{\text
 
 Starch gives a **blue-black colour** with iodine ($\text{I}_2$) solution — its **characteristic identification test**.
 
+### 11.14.2 Organic Reaction Types at a Glance (high-frequency exam content)
+
+| Reaction type | Reactants | Conditions | Products | Typical example |
+|---|---|---|---|---|
+| **Substitution** | Alkane + halogen | Ultraviolet light (UV) | Haloalkane + hydrogen halide | CH₄ + Cl₂ → CH₃Cl + HCl |
+| **Combustion** | Organic compound + O₂ | Ignition | CO₂ + H₂O | CH₄ + 2O₂ → CO₂ + 2H₂O |
+| **Addition** | Alkene + H₂ | Ni/Pt catalyst, heat | Alkane | C₂H₄ + H₂ → C₂H₆ |
+| **Addition** | Alkene + halogen | Room temperature, no catalyst | Dihaloalkane | C₂H₄ + Br₂ → C₂H₄Br₂ |
+| **Addition (hydration)** | Alkene + H₂O | H₃PO₄ catalyst, heat + pressure | Alcohol | C₂H₄ + H₂O → C₂H₅OH |
+| **Addition polymerisation** | Alkene monomers | High temperature/pressure + catalyst | Addition polymer | nC₂H₄ → poly(ethene) |
+| **Condensation polymerisation** | Bifunctional monomers | Acid catalyst, heat | Condensation polymer + small molecule (water) | Dicarboxylic acid + diol → polyester |
+| **Oxidation** | Primary alcohol | KMnO₄ / catalytic oxidation | Carboxylic acid | C₂H₅OH → CH₃COOH |
+| **Esterification** | Carboxylic acid + alcohol | Conc. H₂SO₄ catalyst, heat | Ester + water | CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O |
+| **Cracking** | Long-chain alkane | Thermal: ~700°C; catalytic: 400–500°C + zeolite | Short-chain alkane + alkene | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
+| **Hydrolysis** | Ester / starch / protein | Acid or enzyme catalyst | Alcohol + acid / glucose / amino acids | Starch → glucose |
+| **Hydrogenation** | Alkene + H₂ | Ni catalyst | Alkane | Vegetable oil → margarine |
+
+**Tip for identifying reaction types**: watch the **functional group changes** — double bond disappears = addition; H replaced by halogen = substitution; small molecules join into a big molecule = polymerisation; a big molecule splits into small ones = cracking/hydrolysis; gain of oxygen/loss of hydrogen = oxidation.
+
 ## ★ Topic 11 Summary of Core Ideas
 
 The knowledge system of organic chemistry can be summarised by the following framework:

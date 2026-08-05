@@ -330,7 +330,75 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 | Bromine water + alkene | **Orange-brown → colourless** |
 | Potassium iodide + oxidising agent | **Colourless → brown/yellow** |
 | $\text{Fe}^{2+} \rightarrow \text{Fe}^{3+}$ oxidation | Pale green → yellow/red-brown |
-| $\text{CrO}_4^{2-} \rightarrow \text{Cr}_2\text{O}_7^{2-}$ | Yellow → orange |
+
+## J. Compound Naming Rules (Quick Reference)
+
+### J.1 Inorganic nomenclature
+
+| Suffix/prefix | Meaning | Examples |
+|---|---|---|
+| **-ide** | Compound of two elements (usually containing a non-metal) | NaCl sodium chloride, MgO magnesium oxide, H₂S hydrogen sulfide |
+| **-ate** | Salt of an oxoacid (contains oxygen) | CuSO₄ copper(II) sulfate, CaCO₃ calcium carbonate, KNO₃ potassium nitrate |
+| **-ite** | Oxoacid anion (lower oxidation state; rarely tested) | NaNO₂ sodium nitrite |
+| **mono-/di-/tri-** | Numerical prefixes (non-metal oxides) | CO carbon monoxide, CO₂ carbon dioxide, SO₂ sulfur dioxide |
+| **Roman numerals** | Variable oxidation states of transition metals | Fe(II), Cu(II), etc. |
+| **hydroxide** | Metal hydroxide | NaOH sodium hydroxide |
+| **ammonium** | Ammonium salts | NH₄Cl ammonium chloride |
+
+**Key points**: metal oxides/chlorides use -ide; oxoacid salts are almost always -ate; transition metal compounds need a Roman numeral for the oxidation state.
+
+### J.2 Organic nomenclature
+
+| Number of carbons | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Prefix | meth- | eth- | prop- | but- |
+
+| Suffix | Meaning | Examples |
+|---|---|---|
+| **-ane** | Alkane (C–C single bonds) | methane, propane |
+| **-ene** | Alkene (C=C double bond) | ethene, propene |
+| **-ol** | Alcohol (-OH) | ethanol |
+| **-anoic acid** | Carboxylic acid (-COOH) | ethanoic acid |
+| **-yl (alkyl)** | Branch/chain | methylpropane |
+
+**Key points**: IGCSE only needs 1–4 carbons (meth/eth/prop/but) combined with suffixes. Two question styles: given a structural formula → write the name; given a name → draw the structural formula.
+
+## K. Acid-Base Indicator Colour Chart
+
+| Indicator | Acidic colour | Neutral colour | Alkaline colour | pH range |
+|---|---|---|---|---|
+| **Litmus** | Red | Purple | Blue | ~5–8 |
+| **Phenolphthalein** | Colourless | Colourless | Pink/red | 8.2–10.0 |
+| **Methyl orange** | Red | Orange | Yellow | 3.1–4.4 |
+| **Universal indicator** | Red | Green | Purple | Continuous over the full range |
+
+**Titration selection rules**:
+- Strong acid + strong base: all three indicators work (pH jump at the equivalence point is 3–11, covering every range)
+- Strong acid + weak base: choose **methyl orange** (equivalence point pH < 7)
+- Weak acid + strong base: choose **phenolphthalein** (equivalence point pH > 7)
+- Weak acid + weak base: no suitable indicator (pH jump too small)
+
+**Mnemonic**: phenolphthalein only "sees" alkali (colourless → pink); methyl orange only "sees" acid (red → yellow); litmus is a rough guide.
+
+## L. Common Pitfalls (Warning Box)
+
+| # | Frequent trap | Correct answer |
+|---|---|---|
+| 1 | Molar gas volume is always 24 dm³/mol | Only at **r.t.p. (25°C, 1 atm)**; check the conditions in the question |
+| 2 | Discharge order in aqueous electrolysis = reactivity series | Wrong! **Cu²⁺ is discharged before H⁺** (it is reduced more easily); Na⁺, K⁺ and other reactive metal ions are never discharged in aqueous solution |
+| 3 | Observing K's flame colour directly | View through **blue cobalt glass**, otherwise the yellow of Na masks the purple of K |
+| 4 | Testing acidic/alkaline gases with litmus paper | The paper must be **moist** (the gas must dissolve to produce H⁺/OH⁻) |
+| 5 | Testing ammonia: red litmus turns blue | Correct (NH₃ is an alkaline gas); do not write "turns red" |
+| 6 | CO₂ turns limewater milky | SO₂ also turns limewater milky — rule out SO₂ before concluding CO₂ |
+| 7 | Confusing anode/cathode with positive/negative | In an electrolytic cell: **anode = positive = oxidation (loss of electrons)**; cathode = negative = reduction (gain of electrons) |
+| 8 | A catalyst increases the yield | Wrong! A catalyst **does not change the position of equilibrium or the yield**; it only speeds up reaching equilibrium |
+| 9 | Adding water to concentrated sulfuric acid when diluting | Dangerous! Always add **acid to water**, stirring (conc. H₂SO₄ releases heat violently) |
+| 10 | Mixing up 22.4 dm³ and 24 dm³ | 22.4 dm³ is at 0°C/1 atm (s.t.p., A-Level); IGCSE uses **24 dm³** (r.t.p.) |
+| 11 | Ethene decolourises bromine water by "substitution" | Wrong! It is **addition** (C=C); substitution needs UV light and only occurs with alkanes |
+| 12 | Confusing solubility with rate of dissolving | Solubility is an equilibrium property (rising temperature does not always increase it); rate of dissolving is kinetic (usually faster when hot) |
+| 13 | Hard water = dirty water | Hard water merely contains Ca²⁺/Mg²⁺ and is harmless; distinguish temporary hardness (removed by boiling) from permanent hardness |
+| 14 | pH = 7 is always neutral | Only true in aqueous solution at **25°C** (K_w changes with temperature) |
+| 15 | Writing ionic equations: split all electrolytes | Strong acids/bases and soluble salts are **split**; weak acids/bases, precipitates and gases are **not** (e.g. CaCO₃(s), CH₃COOH are not split) |
 
 ---
 
