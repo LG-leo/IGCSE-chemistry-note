@@ -198,7 +198,292 @@ $$K_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14} \text{ mol}^2\text{dm}^{
 
 This means that in any aqueous solution, trace amounts of $\text{H}^+$ and $\text{OH}^-$ ions are always present, and they can **compete** with the electrolyte's ions for reactions at the electrodes.
 
-### 5.2 The Core Theory of Discharge Priority — Standard Electrode Potentials
+### 5.3 The Principle of Cathode Discharge Order
+
+At the cathode, various cations compete to gain electrons. **Whichever can gain electrons more easily discharges first**.
+
+A qualitative analysis can be derived from the **Reactivity Series**:
+
+$$\text{The more reactive the metal, the harder it is for its cation to gain electrons}$$
+
+This is because highly reactive metals (such as K, Na) lose electrons very easily to form cations; the reverse process — the cation regaining electrons — is correspondingly **extremely difficult**.
+
+Therefore, the discharge order at the cathode is:
+
+$$\boxed{\text{Ag}^+ > \text{Cu}^{2+} > \text{H}^+ > \text{Fe}^{2+} > \text{Zn}^{2+} > \text{Mg}^{2+} > \text{Na}^+ > \text{K}^+}$$
+
+**Key conclusions**:
+
+- If the electrolyte contains $\text{H}^+$ (from acid or water's self-ionisation) and the metal cation lies **below hydrogen** in the reactivity series (e.g. $\text{Cu}^{2+}, \text{Ag}^+$), the metal cation discharges first at the cathode, depositing the metal.
+- If the metal cation lies **at or above hydrogen** (e.g. $\text{Na}^+, \text{Ca}^{2+}, \text{K}^+, \text{Mg}^{2+}, \text{Al}^{3+}$), then $\text{H}^+$ discharges first, producing hydrogen gas, while the metal cation **remains in solution**.
+
+### 5.4 The Principle of Anode Discharge Order
+
+At the anode, various anions compete to lose electrons. **Whichever can lose electrons more easily discharges first**.
+
+For oxyanions (such as $\text{SO}_4^{2-}, \text{NO}_3^-$), their structures are very **stable** and extremely difficult to oxidise. Therefore, in aqueous solution, $\text{OH}^-$ ions are oxidised before them:
+
+$$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
+
+**Anode discharge order**:
+
+$$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{oxyanions (SO}_4^{2-}, \text{NO}_3^- \text{etc.)}}$$
+
+**Key conclusions**:
+
+- Halide ions ($\text{Cl}^-, \text{Br}^-, \text{I}^-$) discharge before $\text{OH}^-$, producing the corresponding halogen.
+- Oxyanions ($\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ etc.) are very difficult to discharge, so $\text{OH}^-$ discharges first, producing oxygen gas.
+
+### 5.5 The Concentration Effect — A Subtle but Important Correction
+
+**For the discharge of halide ions, concentration is a key variable**.
+
+In a **high-concentration (concentrated)** chloride solution, the $\text{Cl}^-$ concentration is high enough to allow it to discharge before $\text{OH}^-$.
+
+But in a **low-concentration (dilute)** chloride solution, the $\text{OH}^-$ concentration becomes competitive with that of $\text{Cl}^-$, and $\text{OH}^-$ may discharge instead.
+
+The principle behind this is the effect of concentration on discharge tendency: the higher the ion concentration, the more readily that ion participates in discharge. The discharge order is jointly determined by the reactivity series and the ion concentrations in solution.
+
+> **Exam note**: This is why the electrolysis of **concentrated** NaCl solution gives $\text{Cl}_2$ at the anode, while the electrolysis of **dilute** NaCl solution can give $\text{O}_2$ instead — a classic Paper 1/2 trap.
+
+---
+
+## VI. In-Depth Theoretical Analysis of Typical Electrolysis Systems
+
+### 6.1 Molten PbBr₂ Electrolysis
+
+**Electrolyte**: pure molten $\text{PbBr}_2$
+
+**Ions present**: $\text{Pb}^{2+}$ (cation) and $\text{Br}^-$ (anion)
+
+**Cathode reaction** — $\text{Pb}^{2+}$ gains electrons and is reduced to lead metal:
+
+$$\text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l)$$
+
+**Observation**: silvery-grey molten lead appears at the cathode (liquid lead, since the reaction temperature is above lead's melting point).
+
+**Anode reaction** — $\text{Br}^-$ loses electrons and is oxidised to bromine molecules:
+
+$$2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^-$$
+
+**Observation**: a red-brown toxic gas (bromine vapour) is produced at the anode.
+
+**Overall equation**:
+
+$$\text{PbBr}_2(l) \xrightarrow{\text{electrolysis}} \text{Pb}(l) + \text{Br}_2(g)$$
+
+This is a typical **competition-free** electrolysis case; the products are completely predictable.
+
+### 6.2 Concentrated NaCl Solution Electrolysis
+
+**Electrolyte**: concentrated $\text{NaCl}(aq)$
+
+**Ions present**:
+- From NaCl: $\text{Na}^+$, $\text{Cl}^-$
+- From water: $\text{H}^+$, $\text{OH}^-$
+
+**Cathode competition**: $\text{Na}^+$ vs $\text{H}^+$
+
+According to the reactivity series, Na is far above H, so $\text{Na}^+$ is extremely difficult to reduce, and $\text{H}^+$ discharges first.
+
+**Actual cathode reaction**:
+
+$$2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
+
+**Observation**: colourless, odourless bubbles (hydrogen) at the cathode.
+
+**Anode competition**: $\text{Cl}^-$ vs $\text{OH}^-$
+
+In concentrated solution, the $\text{Cl}^-$ concentration is far higher than that of $\text{OH}^-$ (water's self-ionisation gives only about $10^{-7}$ mol/dm³ of $\text{OH}^-$), so $\text{Cl}^-$ discharges first.
+
+**Actual anode reaction**:
+
+$$2\text{Cl}^-(aq) \rightarrow \text{Cl}_2(g) + 2e^-$$
+
+**Observation**: yellow-green, pungent bubbles (chlorine) at the anode.
+
+**Remaining solution**: $\text{Na}^+$ and $\text{OH}^-$ stay in solution, forming **sodium hydroxide (NaOH)**.
+
+**Overall equation**:
+
+$$2\text{NaCl}(aq) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} \text{H}_2(g) + \text{Cl}_2(g) + 2\text{NaOH}(aq)$$
+
+### 6.3 Dilute H₂SO₄ Solution Electrolysis
+
+**Electrolyte**: dilute $\text{H}_2\text{SO}_4(aq)$
+
+**Ions present**:
+- From H₂SO₄: $\text{H}^+$, $\text{SO}_4^{2-}$
+- From water: $\text{H}^+$, $\text{OH}^-$
+
+**Cathode reaction**: $\text{H}^+$ gains electrons and is reduced to hydrogen:
+
+$$2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
+
+**Anode reaction**: $\text{SO}_4^{2-}$ is an oxyanion, extremely stable, and does not discharge. Therefore $\text{OH}^-$ discharges first:
+
+$$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
+
+**Observation**: hydrogen bubbles at the cathode, oxygen bubbles at the anode. The gas volume ratio is $2:1$ ($\text{H}_2:\text{O}_2$), consistent with the composition of water.
+
+**Overall equation**:
+
+$$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \text{O}_2(g)$$
+
+Note that in this overall equation **$\text{H}_2\text{SO}_4$ is not actually consumed** — it only serves to **increase the conductivity** of the solution (pure water conducts almost no electricity because of its extremely low ion concentration).
+
+### 6.4 CuSO₄ Solution Electrolysis (Inert Electrodes)
+
+**Electrolyte**: $\text{CuSO}_4(aq)$
+
+**Ions present**:
+- From CuSO₄: $\text{Cu}^{2+}$, $\text{SO}_4^{2-}$
+- From water: $\text{H}^+$, $\text{OH}^-$
+
+**Cathode competition**: $\text{Cu}^{2+}$ vs $\text{H}^+$
+
+Cu lies below H in the reactivity series, so $\text{Cu}^{2+}$ gains electrons more easily than $\text{H}^+$ and discharges first.
+
+**Actual cathode reaction**:
+
+$$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
+
+**Observation**: red-brown copper metal deposits on the cathode; the blue colour of the solution gradually fades.
+
+**Anode competition**: $\text{SO}_4^{2-}$ vs $\text{OH}^-$
+
+$\text{SO}_4^{2-}$ is an oxyanion, extremely stable; $\text{OH}^-$ discharges first.
+
+**Actual anode reaction**:
+
+$$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
+
+**Observation**: colourless bubbles (oxygen) at the anode.
+
+**Overall equation**:
+
+$$2\text{CuSO}_4(aq) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{Cu}(s) + \text{O}_2(g) + 2\text{H}_2\text{SO}_4(aq)$$
+
+Note: $\text{H}_2\text{SO}_4$ gradually forms in the solution, so the solution becomes more acidic.
+
+---
+
+## VII. The Core Difference Between Active and Inert Electrodes
+
+### 7.1 Inert Electrodes
+
+Inert electrodes **do not participate in chemical reactions**; they only provide a surface for electron exchange. Typical materials:
+
+- **Graphite / carbon**: layered structure, conducts electricity, chemically inert, inexpensive
+- **Platinum**: noble metal, extremely stable, reusable, but expensive
+
+With inert electrodes, the anode product comes from the **electrolyte's anions** or **water's $\text{OH}^-$**.
+
+### 7.2 Active Electrodes — The Copper Electrode Example
+
+Active electrodes **themselves participate in chemical reactions**. The most typical example is electrolysing $\text{CuSO}_4$ solution with **copper electrodes**.
+
+**What happens at each electrode**:
+
+**Cathode**: as with inert electrodes, $\text{Cu}^{2+}$ gains electrons and deposits copper:
+
+$$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
+
+The cathode mass **increases**.
+
+**Anode**: the copper electrode itself is **oxidised**, rather than the anions in solution discharging:
+
+$$\text{Cu}(s) \rightarrow \text{Cu}^{2+}(aq) + 2e^-$$
+
+The anode mass **decreases** (copper gradually dissolves into the solution).
+
+**Core principle**:
+
+When an active metal (such as Cu) is used as the anode, the metal's own tendency to lose electrons is **far greater** than that of the anions to discharge. Therefore, the anode metal **actively dissolves** into the solution, supplying ions.
+
+**Important conclusion**: with active electrodes, the **metal electrode itself is consumed** at the anode, while the concentration of metal ions in solution **stays constant** (the $\text{Cu}^{2+}$ dissolving from the anode exactly replenishes the $\text{Cu}^{2+}$ deposited at the cathode). This phenomenon is called the **electrode dissolution–deposition equilibrium**, and it is the basis of electroplating.
+
+---
+
+## VIII. The Complete Theory of Electroplating
+
+### 8.1 The Purpose and Principle of Electroplating
+
+**Electroplating** is a process that uses electrolysis to coat the surface of one metal object with a **thin layer of another metal**.
+
+**Purposes**:
+1. **Improve appearance** (e.g. gold- or silver-plating for decoration)
+2. **Improve corrosion resistance** (e.g. chromium- or zinc-plating to protect the base metal from oxidation)
+3. **Increase wear resistance** (e.g. chromium-plating for a harder surface)
+
+### 8.2 The Construction of an Electroplating Cell
+
+An electroplating cell is a **special electrolytic cell** whose design exploits the principle of active electrodes:
+
+| Component | Material | Role |
+|------|------|------|
+| Cathode | **The object to be plated** (e.g. iron spoon, steel article) | The coating metal deposits on its surface |
+| Anode | **The coating metal** (pure metal, e.g. Ag, Cr, Ni) | Continuously dissolves, replenishing the metal ions in solution |
+| Electrolyte | **A soluble salt solution of the coating metal** | Supplies the cations of the coating metal |
+
+### 8.3 The Microscopic Process of Electroplating
+
+**Anode process** (coating metal dissolves):
+
+$$\text{M}(s) \rightarrow \text{M}^{n+}(aq) + ne^-$$
+
+The anode's coating metal atoms lose electrons and enter the solution as cations.
+
+**Cathode process** (coating metal deposits):
+
+$$\text{M}^{n+}(aq) + ne^- \rightarrow \text{M}(s)$$
+
+The $\text{M}^{n+}$ ions in solution gain electrons on the surface of the object being plated, being reduced to metal atoms that deposit uniformly as the coating.
+
+**Key kinetic factors**:
+
+- **Current density**: the current per unit area, affecting the uniformity and compactness of the coating
+- **Temperature**: affects ion diffusion rate and solution conductivity
+- **Electrolyte concentration**: affects the deposition rate
+- **Stirring**: keeps the ion concentration uniform, preventing local depletion
+
+---
+
+## IX. The Deep Connection Between Electrode Reactions and Redox
+
+### 9.1 Oxidation and Reduction in Electrolysis
+
+The reactions at each electrode of an electrolytic cell correspond precisely to the redox concepts:
+
+| | Anode (+) | Cathode (−) |
+|---|---|---|
+| **Reaction type** | **Oxidation** | **Reduction** |
+| **Electron behaviour** | Loses electrons | Gains electrons |
+| **Oxidation number change** | Oxidation number **increases** | Oxidation number **decreases** |
+
+### 9.2 Conjugate Redox Pairs
+
+Each half-reaction involves a **conjugate redox pair**:
+
+$$\text{Ox} + ne^- \rightleftharpoons \text{Red}$$
+
+For example:
+
+$$\text{Cu}^{2+} + 2e^- \rightleftharpoons \text{Cu}$$
+$$\text{--- Redox pair: Cu}^{2+} \text{ (oxidised form)}, \text{Cu} \text{ (reduced form)}$$
+
+$$2\text{Cl}^- \rightleftharpoons \text{Cl}_2 + 2e^-$$
+$$\text{--- Redox pair: Cl}_2 \text{ (oxidised form)}, \text{Cl}^- \text{ (reduced form)}$$
+
+### 9.3 Potential Relationships in the Electrolytic Cell
+
+In an electrolytic cell, the applied voltage must **overcome** the cell's **back EMF**:
+
+$$V_{\text{applied}} > E_{\text{decomposition}}$$
+
+The decomposition voltage is determined by the discharge potentials of the cathode and anode half-reactions. The minimum applied voltage must exceed the difference between the anode and cathode electrode potentials, plus additional energy losses in the circuit.
+
+> **Exam note**: For IGCSE you only need the qualitative statement — **electrolysis requires an external voltage larger than the natural tendency of the reactions to reverse**, and the voltage must be large enough to drive the required reactions at a reasonable rate.
 
 ### 1.3 The Overall Reaction of a Hydrogen-Oxygen Fuel Cell
 

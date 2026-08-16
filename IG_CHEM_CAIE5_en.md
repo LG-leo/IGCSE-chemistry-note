@@ -219,22 +219,6 @@ Where:
 
 This explains why a 10°C temperature rise often **doubles** the reaction rate — not because particle movement is twice as fast (average kinetic energy only increases by about 3%), but because the proportion of high-energy particles increases exponentially.
 
-### 5.4.4 Transition State Theory
-
-When reactant molecules acquire sufficient energy and undergo effective collisions, they form a high-energy, unstable intermediate species — the **Activated Complex** or **Transition State**.
-
-Characteristics of the transition state:
-- Old bonds are **partially broken**, new bonds are **partially formed**
-- Energy is at the **highest point** (saddle point) along the reaction path
-- Extremely unstable, with an extremely short lifetime (~$10^{-13}$ seconds)
-- Can either move "forward" to form products or "backward" to decompose back into reactants
-
-Using the reaction $\text{H}_2 + \text{I}_2 \rightarrow 2\text{HI}$ as an example, the transition state can be represented as:
-
-$$[\text{H} \cdots \text{H} \cdots \text{I} \cdots \text{I}]^{\ddagger}$$
-
-Where the dotted lines represent partially broken/formed bonds.
-
 ### 5.4.5 The Relationship Between Catalysts and Activation Energy
 
 The core function of a **catalyst** is not to "provide energy," but to **provide a different reaction pathway with a lower activation energy**.

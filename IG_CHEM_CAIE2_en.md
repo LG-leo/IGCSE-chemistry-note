@@ -147,7 +147,11 @@ This concept reveals a profound fact about atomic structure: **the chemical iden
 
 ### 2.3.2 Notation for Isotopes
 
-$$^{12}_{6}\text{C} \quad ^{13}_{6}\text{C} \quad ^{14}_{6}\text{C}$$
+$$^{12}_{6}\text{C}$$
+
+$$^{13}_{6}\text{C}$$
+
+$$^{14}_{6}\text{C}$$
 
 These three carbon isotopes:
 - All have 6 protons (so they are all carbon)
@@ -208,6 +212,18 @@ Although IGCSE does not require detailed knowledge of mass spectrometer operatio
 4. **Detection**: Ions with different $m/z$ values reach the detector at different positions
 
 Each **peak** on a mass spectrum corresponds to one isotope, and the **peak height** reflects the relative abundance of that isotope. This is the experimental basis for determining an element's isotopic composition and calculating $A_r$.
+
+### 2.3.7 Simple Uses of Isotopes
+
+Isotopes have a wide range of practical applications; the syllabus requires knowledge of their **simple uses**:
+
+1. **Radioactive isotopes as tracers**: Small amounts of radioactive isotopes (e.g. iodine-131, phosphorus-32) can be incorporated into compounds; their radiation is detected to trace the movement of substances in the body (medical diagnosis, e.g. thyroid scans) or in agriculture (tracking fertiliser uptake).
+2. **Radiotherapy**: Radioactive isotopes such as cobalt-60 emit radiation that can kill cancer cells, used in cancer treatment.
+3. **Carbon-14 dating**: After an organism dies, the carbon-14 in its body decays at a fixed rate; measuring the remaining proportion of carbon-14 allows the age of fossils or artefacts to be estimated.
+4. **Industrial thickness gauging**: Radiation from a radioactive source is absorbed as it passes through material; measuring the transmitted intensity monitors the thickness of metal sheets, paper, etc.
+5. **Uses of stable isotopes**: e.g. carbon-13 and nitrogen-15 are used in NMR to study molecular structure and trace metabolic pathways.
+
+> **Exam tip**: Multiple-choice questions often test the uses of isotopes with pictures (medical tracers, dating). Remember the three high-frequency examples: **tracers, radiotherapy, carbon-14 dating**.
 
 ---
 

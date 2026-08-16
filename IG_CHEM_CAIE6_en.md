@@ -400,3 +400,17 @@ $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{
 
 ---
 
+## ★ Topic 6 Summary of Core Ideas
+
+The topic of chemical reactions builds a complete system for understanding "how reactions proceed":
+
+| Dimension | Core question | Core answer |
+|------|---------|---------|
+| **Nature of change** | Physical vs chemical change | Whether chemical bonds are broken/formed |
+| **Rate of reaction** | How fast is the reaction? Why? | Collision frequency × fraction of effective collisions, controlled by concentration/temperature/surface area/catalyst |
+| **Chemical equilibrium** | How far does the reaction go? What happens when conditions change? | Le Chatelier's principle — the system shifts to counteract the disturbance |
+| **Industrial applications** | How are the principles applied in production? | The Haber process (450°C, 200 atm, Fe) and the Contact process (450°C, 2 atm, V₂O₅) demonstrate the engineering wisdom of balancing rate–yield–cost |
+| **Redox** | Where do the electrons go? | Oxidation loses electrons, reduction gains electrons; the oxidation number change is the universal criterion |
+
+---
+

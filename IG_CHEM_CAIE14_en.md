@@ -40,17 +40,17 @@ $$\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 
 $$q = mc\Delta T \quad \text{(basic calorimetry formula)}$$
 
-### A.8 Diffusion (Graham's law)
+### A.7 Diffusion (Graham's law)
 
 $$\frac{\text{Rate}_1}{\text{Rate}_2} = \sqrt{\frac{M_{r2}}{M_{r1}}}$$
 
-### A.9 Empirical and molecular formulae
+### A.8 Empirical and molecular formulae
 
 $$n = \frac{M_r(\text{molecular formula})}{M_r(\text{empirical formula})}$$
 
 $$\text{Molecular Formula} = (\text{Empirical Formula})_n$$
 
-### A.10 Chromatography
+### A.9 Chromatography
 
 $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled by solvent front}}$$
 

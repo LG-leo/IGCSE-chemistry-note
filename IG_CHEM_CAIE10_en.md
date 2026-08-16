@@ -394,7 +394,6 @@ The core of environmental chemistry is applying chemical principles to understan
 | **Acid rain** | How does acid rain form? | $\text{SO}_2 \rightarrow \text{H}_2\text{SO}_4$; $\text{NO}_2 \rightarrow \text{HNO}_3$ |
 | **Response strategies** | How to reduce pollution? | Catalytic converters (vehicle exhaust), flue-gas desulphurisation (power plants), low-sulfur fuels, afforestation, renewable energy |
 | **Carbon cycle** | How does carbon flow between spheres? | Photosynthesis fixes $\text{CO}_2$; respiration/combustion release $\text{CO}_2$; rock weathering regulates over the long term |
-| **Ozone layer** | How is it depleted? | CFC → $\text{Cl} \cdot$ radical → catalytic decomposition of $\text{O}_3$; one radical destroys thousands of molecules |
 
 ---
 

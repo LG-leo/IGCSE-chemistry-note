@@ -170,9 +170,7 @@ $$\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \text{Zn
 
 It is notable that **carbon (C)** and **hydrogen (H)** are also included. Carbon is not a metal but serves as an important **reducing agent** in metal extraction; hydrogen provides the reference line for determining whether a metal can react with acids.
 
-### 9.4.2 The Quantitative Foundation of the Reactivity Series — Standard Electrode Potentials
-
-### 9.4.3 Microscopic Factors Influencing Metal Reactivity
+### 9.4.2 Microscopic Factors Influencing Metal Reactivity
 
 The process of a metal M losing electrons to form $\text{M}^{n+}(aq)$ can be decomposed thermodynamically into several steps, forming a **Born-Haber cycle**-style analytical framework:
 

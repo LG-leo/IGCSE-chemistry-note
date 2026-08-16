@@ -429,33 +429,7 @@ Where $P$ is the saturated vapor pressure, $\Delta H_{vap}$ is the enthalpy of v
 
 # V. Deeper Physical Concepts About States
 
-## 5.1 Classification of Phase Transitions
-
-According to **Paul Ehrenfest's** classification, phase transitions can be divided into:
-
-**First-order Phase Transitions**:
-- Accompanied by **latent heat** (enthalpy change) absorption or release
-- Volume undergoes **abrupt change**
-- Degree of disorder undergoes **abrupt change**
-- Examples: melting, boiling, freezing, condensation, sublimation, deposition
-- At the phase transition temperature, two phases coexist
-
-**Second-order Phase Transitions**:
-- No latent heat, no volume change
-- Second derivatives (heat capacity, compressibility, etc.) undergo **abrupt changes**
-- Examples: superconducting transition, superfluid transition
-
-## 5.2 Triple Point and Critical Point
-
-A **phase diagram** describes the stable states of a substance at different temperatures and pressures.
-
-**Triple Point**: The unique temperature and pressure at which three phases (solid, liquid, gas) coexist in equilibrium.
-
-For water: $T_{tp} = 273.16 \text{ K} \;(0.01 \,^\circ\text{C})$, $P_{tp} = 611.73 \text{ Pa}$
-
-**Critical Point**: The endpoint of the liquid-gas equilibrium line; above this point, liquid and gas are indistinguishable.
-
-## 5.3 The Anomalous Expansion of Water
+## 5.1 The Anomalous Expansion of Water
 
 Most substances contract in volume (increase in density) when they freeze, but water is a famous **anomaly**:
 

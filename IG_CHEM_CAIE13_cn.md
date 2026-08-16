@@ -4,9 +4,11 @@
 
 ---
 
-## 1️⃣ 通过"计算"连接的组合
+
+## 1️⃣ 通过"计算"连接的组合 (️⃣ Combinations Linked by "Calculation")
 
 任何一个涉及 **质量、物质的量、浓度、气体体积、产率、纯度** 的主题，都可以与 **化学计量（Topic 3）** 组合成定量计算题。
+Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
 | 组合 | 涉及主题 | 思路 |
 |------|---------|------|
@@ -17,11 +19,22 @@
 | **气体体积 + 反应方程式** | 3.3 + 3.1 | 根据气体体积变化（r.t.p. 下 1 mol = 24 dm³）推导反应的化学计量比 |
 | **溶液浓度 + 反应质量** | 3.3 + 3.2 | 已知反应物浓度和体积，计算产物质量或气体体积 |
 
+| Combination | Topics involved | Approach |
+|------|---------|------|
+| Electrolysis + stoichiometry | 4.1 + 3.3 | Calculate product amounts from the electron-transfer ratio in the electrode reaction |
+| Titration + purity calculation | 7.1/12.2 + 3.3 | Use titration data to calculate percentage purity; core formula $c_A V_A / a = c_B V_B / b$ |
+| Bond energy + heat of combustion | 5.1 + 3.3 | Calculate enthalpy of combustion from bond energies using $\Delta H = \sum E(\text{broken}) - \sum E(\text{formed})$ |
+| Yield + reversible reactions | 3.3 + 6.3 | With Haber or Contact process equilibrium yields, calculate actual output or optimise conditions |
+| Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
+| Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
+
 ---
 
-## 2️⃣ 通过"图表/曲线"连接的组合
+
+## 2️⃣ 通过"图表/曲线"连接的组合 (️⃣ Combinations Linked by "Graphs/Curves")
 
 任何能产生**数据随时间或条件变化**的实验，都可以与**图表分析（斜率、趋势、外推）** 组合。
+Any experiment producing **data over time or conditions** can combine with **graph analysis (slope, trend, extrapolation)**.
 
 | 组合 | 涉及主题 | 思路 |
 |------|---------|------|
@@ -30,11 +43,21 @@
 | **滴定曲线 + 指示剂选择** | 7.1 + 12.2 | 根据滴定曲线的 pH 突跃范围选择合适指示剂（酚酞/甲基橙）|
 | **溶解度曲线 + 结晶方法** | 3.3 + 7.3 | 根据溶解度随温度的变化趋势选择冷却结晶或蒸发结晶 |
 
+| Combination | Topics involved | Approach |
+|------|---------|------|
+| Heating curve + particle theory | 1.1 + 1.2 | Explain the plateau (constant temperature): heat is used to overcome intermolecular forces, not to increase kinetic energy |
+| Rate curve + collision theory | 6.2 + 6.1 | Compare rate curves at different temperatures/concentrations; explain slope differences with collision theory |
+| Titration curve + indicator selection | 7.1 + 12.2 | Choose a suitable indicator (phenolphthalein/methyl orange) from the pH break range on the titration curve |
+| Solubility curve + crystallisation method | 3.3 + 7.3 | Choose cooling crystallisation or evaporation crystallisation from the solubility-temperature trend |
+| Cooling curve + supercooling | 1.3 + 5.1 | Identify the "V"-shaped dip-and-recover feature of supercooling |
+
 ---
 
-## 3️⃣ 通过"实验设计/评价"连接的组合
+
+## 3️⃣ 通过"实验设计/评价"连接的组合 (️⃣ Combinations Linked by "Experimental Design/Evaluation")
 
 任何两个不同的实验方法，都可以比较**优缺点**或设计**对照实验**。
+Any two different experimental methods can be compared for **advantages/disadvantages** or used to design **control experiments**.
 
 | 组合 | 涉及主题 | 对比要点 |
 |------|---------|---------|
@@ -44,11 +67,21 @@
 | **气体检验方案设计** | 12.5 | 设计一套气体鉴别流程（如：用石灰水鉴别 $\text{CO}_2$，用干燥红色石蕊试纸鉴别 $\text{NH}_3$，用带火星木条鉴别 $\text{O}_2$）|
 | **催化剂效果比较** | 6.2 | 设计实验比较不同催化剂（$\text{MnO}_2$、$\text{FeCl}_3$、$\text{Fe}_2\text{O}_3$）对 $\text{H}_2\text{O}_2$ 分解的催化效率 |
 
+| Combination | Topics involved | Comparison points |
+|------|---------|---------|
+| Methods of measuring reaction rate | 6.2 + 12.1 | Gas syringe vs balance (mass loss) vs turbidity/photometry — precision, suitability, apparatus requirements |
+| Methods of preparing salts | 7.3 + 12.2/12.4 | Titration (accurate but needs indicator) vs excess solid (simple but needs filtration) vs precipitation (for insoluble salts) |
+| Testing purity of water | 10.1 + 12.5 | Boiling point vs chromatography vs ion tests — different sensitivity and applicability |
+| Designing a gas identification scheme | 12.5 | Design a sequence: limewater for CO₂, damp red litmus for NH₃, glowing splint for O₂ |
+| Comparing catalyst effectiveness | 6.2 | Design experiments comparing MnO₂, FeCl₃, Fe₂O₃ in catalysing H₂O₂ decomposition |
+
 ---
 
-## 4️⃣ 通过"工业/环境决策"连接的组合
+
+## 4️⃣ 通过"工业/环境决策"连接的组合 (️⃣ Combinations Linked by "Industrial/Environmental Decisions")
 
 涉及**成本、效率、污染、可持续性**的比较与决策。
+Comparisons and decisions involving **cost, efficiency, pollution, and sustainability**.
 
 | 组合 | 涉及主题 | 对比维度 |
 |------|---------|---------|
@@ -57,11 +90,20 @@
 | **防锈方法比较** | 4.1 + 9.5 + 9.3 | 电镀（美观但工艺复杂）vs 牺牲保护（可靠但需更活泼金属）vs 合金化（永久性但改变材料性质）|
 | **燃料选择** | 4.2 + 11.3 + 11.6 | 氢气（零碳排放但储存困难）vs 汽油（能量密度高但污染大）vs 生物乙醇（可再生但与粮食竞争）|
 
+| Combination | Topics involved | Comparison dimensions |
+|------|---------|------|
+| Hydrogen production methods | 4.1 + 11.3 + 10.3 | Electrolysis of water (high energy, zero carbon) vs steam methane reforming (cheap but CO₂ emissions) vs photolysis (sustainable but inefficient) |
+| Plastic recycling options | 11.8 + 10.3 | Incineration (simple but CO₂) vs mechanical recycling (needs sorting, quality loss) vs chemical depolymerisation (energy-intensive but recovers monomers) |
+| Rust prevention methods | 4.1 + 9.5 + 9.3 | Electroplating (aesthetic but complex) vs sacrificial protection (reliable but needs a more reactive metal) vs alloying (permanent but changes material properties) |
+| Fuel selection | 4.2 + 11.3 + 11.6 | Hydrogen (zero carbon but hard to store) vs petrol (high energy density but polluting) vs bioethanol (renewable but competes with food) |
+
 ---
 
-## 5️⃣ 通过"结构-性质-用途"连接的组合
+
+## 5️⃣ 通过"结构-性质-用途"连接的组合 (️⃣ Combinations Linked by "Structure-Property-Use")
 
 给定结构图 → 推导性质 → 匹配用途。
+Given a structure diagram → deduce properties → match uses.
 
 | 组合 | 推理链 |
 |------|--------|
@@ -72,11 +114,22 @@
 | **二氧化硅** | 巨型共价结构 → 极硬、高熔点、不导电 → 耐火材料、光纤原料 |
 | **离子化合物** | 巨晶格 + 离子键 → 高熔沸点、固态不导电、熔融导电 → 电解质 |
 
+| Combination | Reasoning chain |
+|------|--------|
+| Graphite | Layered structure + delocalised electrons within layers → conducts electricity, layers slide easily → electrodes, lubricant |
+| Diamond | Giant covalent network + strong C-C bonds → very hard, high melting point → cutting tools, abrasives |
+| Alloy | Different-sized atoms → disrupt regular arrangement → sliding hindered → greater hardness |
+| Polymer | Repeating unit structure → contains ester/amide bonds? → biodegradable (hydrolysis)? |
+| Silicon dioxide | Giant covalent structure → very hard, high melting point, non-conductor → refractory material, optical fibre |
+| Ionic compound | Giant lattice + ionic bonds → high melting/boiling point, non-conductor when solid, conductor when molten → electrolyte |
+
 ---
 
-## 6️⃣ 通过"离子检验逻辑树"组合
+
+## 6️⃣ 通过"离子检验逻辑树"组合 (️⃣ Combinations Linked by the "Ion Test Logic Tree")
 
 给定未知物的系列测试结果 → 推断成分 → 写出离子方程式。
+Given a series of test results on an unknown → deduce the components → write ionic equations.
 
 | 检验结果链 | 推断结论 |
 |-----------|---------|
@@ -85,11 +138,20 @@
 | 加 $\text{NaOH}$ 得**红棕色沉淀**（$\text{Fe}^{3+}$）+ 焰色黄色（Na⁺）| 可能含 $\text{Fe}^{3+}$ 和 $\text{Na}^+$（如 $\text{FeCl}_3$ + $\text{NaCl}$ 混合物）|
 | 加酸产生气体使石灰水变浑浊 + 溶液加 $\text{Ba}(\text{NO}_3)_2$ 得白色沉淀（不溶于酸）| 含 $\text{CO}_3^{2-}$ 和 $\text{SO}_4^{2-}$（如 $\text{Na}_2\text{CO}_3$ + $\text{Na}_2\text{SO}_4$）|
 
+| Test result chain | Deduced conclusion |
+|-----------|---------|
+| Flame test **yellow** (Na⁺) + AgNO₃ gives **white precipitate** (Cl⁻) + acid produces gas that turns limewater **milky** (CO₃²⁻) | Mixture contains NaCl and Na₂CO₃ |
+| NaOH gives **white precipitate** that **dissolves in excess NaOH** (amphoteric) + no characteristic flame colour + precipitate insoluble in ammonia | Al³⁺ (because Zn²⁺ would dissolve in ammonia) |
+| NaOH gives **red-brown precipitate** (Fe³⁺) + yellow flame (Na⁺) | Possibly Fe³⁺ and Na⁺ (e.g. FeCl₃ + NaCl mixture) |
+| Acid produces gas turning limewater milky + Ba(NO₃)₂ gives white precipitate (insoluble in acid) | Contains CO₃²⁻ and SO₄²⁻ (e.g. Na₂CO₃ + Na₂SO₄) |
+
 ---
 
-## 7️⃣ 通过"周期表位置预测"组合
+
+## 7️⃣ 通过"周期表位置预测"组合 (️⃣ Combinations Linked by "Position in the Periodic Table")
 
 给出某个未知元素的行为，利用其在周期表中的位置预测其他性质。
+Given the behaviour of an unknown element, use its position to predict other properties.
 
 | 预测任务 | 推理过程 |
 |---------|---------|
@@ -98,11 +160,20 @@
 | 预测 Be（铍）的氧化物性质 | Be 在第 II 族、第 2 周期 → 与 Al 对角线相似 → $\text{BeO}$ 应为两性氧化物 |
 | 判断某元素是否为过渡元素 | 位于 d 区（第 4-6 周期中部）→ 有部分填充的 d 轨道 → 为过渡元素 |
 
+| Prediction task | Reasoning process |
+|---------|---------|
+| Predict Fr (francium) with water | Fr in Group I, Period 7 → most reactive alkali metal → reacts with water more violently than K, possibly explosively |
+| Predict At (astatine) state and reactions | At in Group VII, Period 6 → least reactive halogen → solid, reacts with H₂ with great difficulty |
+| Predict Be (beryllium) oxide nature | Be in Group II, Period 2 → diagonal similarity with Al → BeO should be amphoteric |
+| Judge whether an element is a transition element | Located in the d-block (middle of Periods 4–6) → partially filled d orbitals → transition element |
+
 ---
 
-## 8️⃣ 通过"能量变化比较"连接的组合
+
+## 8️⃣ 通过"能量变化比较"连接的组合 (️⃣ Combinations Linked by "Comparing Energy Changes")
 
 比较不同反应的放热量，结合反应类型（燃烧、中和、置换）。
+Compare the heat released by different reactions, linked to reaction type (combustion, neutralisation, displacement).
 
 | 比较内容 | 原理分析 |
 |---------|---------|
@@ -110,11 +181,19 @@
 | **燃烧热：甲烷 vs 乙醇 vs 氢气** | 键能计算：$\text{CH}_4$（-890 kJ/mol）vs $\text{C}_2\text{H}_5\text{OH}$（-1367 kJ/mol）vs $\text{H}_2$（-286 kJ/mol）；比较单位质量的能量密度 |
 | **金属置换反应放热** | Zn + $\text{CuSO}_4$ 放热 → 反应性差异越大，放热越多（Mg + $\text{CuSO}_4$ 放热 > Zn + $\text{CuSO}_4$ > Fe + $\text{CuSO}_4$）|
 
+| Comparison | Principle analysis |
+|---------|---------|
+| Heat of neutralisation: strong + strong vs weak + strong | Strong-strong: H⁺ + OH⁻ → H₂O, ΔH ≈ −57 kJ/mol; weak acid (e.g. CH₃COOH) partially ionises and absorbs heat, so net heat released is smaller |
+| Heat of combustion: methane vs ethanol vs hydrogen | Bond energy calculations: CH₄ (−890 kJ/mol) vs C₂H₅OH (−1367 kJ/mol) vs H₂ (−286 kJ/mol); compare energy density per unit mass |
+| Heat released by metal displacement | Zn + CuSO₄ is exothermic → the greater the reactivity difference, the more heat (Mg + CuSO₄ > Zn + CuSO₄ > Fe + CuSO₄) |
+
 ---
 
-## 9️⃣ 通过"氧化还原识别与配平"连接的组合
+
+## 9️⃣ 通过"氧化还原识别与配平"连接的组合 (️⃣ Combinations Linked by "Redox Identification and Balancing")
 
 任何涉及电子转移的反应都可以要求判断氧化剂/还原剂、标氧化数、写半反应。
+Any reaction involving electron transfer may require identifying oxidising/reducing agents, assigning oxidation numbers, or writing half-equations.
 
 | 组合 | 涉及主题 | 要求 |
 |------|---------|------|
@@ -124,7 +203,16 @@
 | **卤素置换 + 氧化还原** | 8.3 + 6.4 | $\text{Cl}_2 + 2\text{Br}^- \rightarrow 2\text{Cl}^- + \text{Br}_2$：$\text{Cl}_2$ 是氧化剂（氧化数 0→-1，被还原）|
 | **金属腐蚀 + 氧化还原** | 9.5 + 6.4 | 铁生锈：$\text{Fe} \rightarrow \text{Fe}^{2+} + 2e^-$（氧化），$\text{O}_2 + 2\text{H}_2\text{O} + 4e^- \rightarrow 4\text{OH}^-$（还原）|
 
+| Combination | Topics involved | Requirement |
+|------|---------|------|
+| Metal displacement + redox | 9.4 + 6.4 | Zn + Cu²⁺ → Zn²⁺ + Cu: Zn is oxidised (reducing agent), Cu²⁺ is reduced (oxidising agent) |
+| Electrolysis + redox | 4.1 + 6.4 | Anode oxidation (2Cl⁻ → Cl₂ + 2e⁻), cathode reduction (Cu²⁺ + 2e⁻ → Cu) |
+| Fuel cell + redox | 4.2 + 6.4 | Anode (oxidation): H₂ → 2H⁺ + 2e⁻; cathode (reduction): ½O₂ + 2H⁺ + 2e⁻ → H₂O |
+| Halogen displacement + redox | 8.3 + 6.4 | Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂: Cl₂ is the oxidising agent (oxidation number 0 → −1, reduced) |
+| Metal corrosion + redox | 9.5 + 6.4 | Rusting: Fe → Fe²⁺ + 2e⁻ (oxidation), O₂ + 2H₂O + 4e⁻ → 4OH⁻ (reduction) |
+
 ---
+
 
 ## 🔟 通过"有机官能团反应"连接的组合
 
@@ -140,9 +228,11 @@
 
 ---
 
-## 1️⃣1️⃣ 通过"数据表格设计与处理"连接的组合
+
+## 1️⃣1️⃣ 通过"数据表格设计与处理"连接的组合 (️⃣ Combinations Linked by "Calculation")
 
 任何多次测量的实验都可以要求**设计数据表**并**处理数据**。
+Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
 | 实验 | 表格设计要求 | 数据处理 |
 |------|------------|---------|
@@ -151,11 +241,22 @@
 | 冷却曲线数据 | 时间 vs 温度两列 | 绘制曲线，识别平台 |
 | 结晶水含量测定 | 各次称量质量列 | 恒重判断、计算差值 |
 
+| Combination | Topics involved | Approach |
+|------|---------|------|
+| Electrolysis + stoichiometry | 4.1 + 3.3 | Calculate product amounts from the electron-transfer ratio in the electrode reaction |
+| Titration + purity calculation | 7.1/12.2 + 3.3 | Use titration data to calculate percentage purity; core formula $c_A V_A / a = c_B V_B / b$ |
+| Bond energy + heat of combustion | 5.1 + 3.3 | Calculate enthalpy of combustion from bond energies using $\Delta H = \sum E(\text{broken}) - \sum E(\text{formed})$ |
+| Yield + reversible reactions | 3.3 + 6.3 | With Haber or Contact process equilibrium yields, calculate actual output or optimise conditions |
+| Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
+| Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
+
 ---
 
-## 1️⃣2️⃣ 通过"误差分析与实验改进"连接的组合
+
+## 1️⃣2️⃣ 通过"误差分析与实验改进"连接的组合 (️⃣ Combinations Linked by "Calculation")
 
 Paper 5/6 高频考点：计算百分比误差、识别系统/随机误差、提出改进。
+Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
 | 问题 | 分析 | 改进方向 |
 |------|------|---------|
@@ -165,11 +266,22 @@ Paper 5/6 高频考点：计算百分比误差、识别系统/随机误差、提
 | 速率测量误差 | 人为计时误差 | 使用 data logger/传感器 |
 | 气体收集不完全 | 气体溶解于水 | 换用不溶解气体、使用排水法/注射器 |
 
+| Combination | Topics involved | Approach |
+|------|---------|------|
+| Electrolysis + stoichiometry | 4.1 + 3.3 | Calculate product amounts from the electron-transfer ratio in the electrode reaction |
+| Titration + purity calculation | 7.1/12.2 + 3.3 | Use titration data to calculate percentage purity; core formula $c_A V_A / a = c_B V_B / b$ |
+| Bond energy + heat of combustion | 5.1 + 3.3 | Calculate enthalpy of combustion from bond energies using $\Delta H = \sum E(\text{broken}) - \sum E(\text{formed})$ |
+| Yield + reversible reactions | 3.3 + 6.3 | With Haber or Contact process equilibrium yields, calculate actual output or optimise conditions |
+| Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
+| Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
+
 ---
 
-## 1️⃣3️⃣ 通过"安全与风险评估"连接的组合
+
+## 1️⃣3️⃣ 通过"安全与风险评估"连接的组合 (️⃣ Combinations Linked by "Calculation")
 
 给定实验方案 → 指出 hazards → 给出 precautions。
+Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
 | 实验步骤 | Hazard | Precaution |
 |---------|--------|-----------|
@@ -179,11 +291,22 @@ Paper 5/6 高频考点：计算百分比误差、识别系统/随机误差、提
 | 碱金属与水反应 | 剧烈放热、飞溅 | 少量、远处观察、防护屏 |
 | 加热液体 | 暴沸喷溅 | 加沸石、试管口不对人 |
 
+| Combination | Topics involved | Approach |
+|------|---------|------|
+| Electrolysis + stoichiometry | 4.1 + 3.3 | Calculate product amounts from the electron-transfer ratio in the electrode reaction |
+| Titration + purity calculation | 7.1/12.2 + 3.3 | Use titration data to calculate percentage purity; core formula $c_A V_A / a = c_B V_B / b$ |
+| Bond energy + heat of combustion | 5.1 + 3.3 | Calculate enthalpy of combustion from bond energies using $\Delta H = \sum E(\text{broken}) - \sum E(\text{formed})$ |
+| Yield + reversible reactions | 3.3 + 6.3 | With Haber or Contact process equilibrium yields, calculate actual output or optimise conditions |
+| Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
+| Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
+
 ---
 
-## 1️⃣4️⃣ 通过"信息形式转换与趋势描述"连接的组合
+
+## 1️⃣4️⃣ 通过"信息形式转换与趋势描述"连接的组合 (️⃣ Combinations Linked by "Calculation")
 
 官方 AO2 第一条要求：**translate information from one form to another**（文本 ↔ 表格 ↔ 曲线）。
+Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
 | 转换方向 | 示例 | 关键得分点 |
 |---------|------|-----------|
@@ -192,11 +315,22 @@ Paper 5/6 高频考点：计算百分比误差、识别系统/随机误差、提
 | 文字 → 表格 | 实验步骤整理为数据表 | 自变量第一列、单位规范 |
 | 图表 → 结论 | 从曲线读取平台/交点/转折点 | 引用具体数值 |
 
+| Combination | Topics involved | Approach |
+|------|---------|------|
+| Electrolysis + stoichiometry | 4.1 + 3.3 | Calculate product amounts from the electron-transfer ratio in the electrode reaction |
+| Titration + purity calculation | 7.1/12.2 + 3.3 | Use titration data to calculate percentage purity; core formula $c_A V_A / a = c_B V_B / b$ |
+| Bond energy + heat of combustion | 5.1 + 3.3 | Calculate enthalpy of combustion from bond energies using $\Delta H = \sum E(\text{broken}) - \sum E(\text{formed})$ |
+| Yield + reversible reactions | 3.3 + 6.3 | With Haber or Contact process equilibrium yields, calculate actual output or optimise conditions |
+| Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
+| Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
+
 ---
 
-## 1️⃣5️⃣ 通过"多步工业流程链补全"连接的组合
+
+## 1️⃣5️⃣ 通过"多步工业流程链补全"连接的组合 (️⃣ Combinations Linked by "Calculation")
 
 流程图填空：原料 → 中间产物 → 产品，每步写条件。
+Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
 | 工业链 | 每步产物与条件 |
 |--------|--------------|
@@ -205,11 +339,22 @@ Paper 5/6 高频考点：计算百分比误差、识别系统/随机误差、提
 | 氨 → 硝酸/化肥（10.2/10.3）| 哈伯法衔接接触法，多步催化氧化 |
 | 空气 → 液态空气分馏 → N₂/O₂ | 分馏液态空气（沸点差异）|
 
+| Combination | Topics involved | Approach |
+|------|---------|------|
+| Electrolysis + stoichiometry | 4.1 + 3.3 | Calculate product amounts from the electron-transfer ratio in the electrode reaction |
+| Titration + purity calculation | 7.1/12.2 + 3.3 | Use titration data to calculate percentage purity; core formula $c_A V_A / a = c_B V_B / b$ |
+| Bond energy + heat of combustion | 5.1 + 3.3 | Calculate enthalpy of combustion from bond energies using $\Delta H = \sum E(\text{broken}) - \sum E(\text{formed})$ |
+| Yield + reversible reactions | 3.3 + 6.3 | With Haber or Contact process equilibrium yields, calculate actual output or optimise conditions |
+| Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
+| Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
+
 ---
 
-## 1️⃣6️⃣ 通过"物理性质 vs 化学性质鉴别"连接的组合
+
+## 1️⃣6️⃣ 通过"物理性质 vs 化学性质鉴别"连接的组合 (️⃣ Combinations Linked by "Calculation")
 
 给定混合物 → 先用物理方法分离 → 再用化学检验确认。
+Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
 | 混合物 | 物理分离步骤 | 化学确认 |
 |--------|------------|---------|
@@ -218,7 +363,17 @@ Paper 5/6 高频考点：计算百分比误差、识别系统/随机误差、提
 | 铜粉 + 锌粉 | 磁铁（若含铁）或密度 | 分别与稀酸反应：Zn 产气、Cu 不反应 |
 | 油 + 水 | 分液漏斗（密度/互溶性）| 可燃性测试 |
 
+| Combination | Topics involved | Approach |
+|------|---------|------|
+| Electrolysis + stoichiometry | 4.1 + 3.3 | Calculate product amounts from the electron-transfer ratio in the electrode reaction |
+| Titration + purity calculation | 7.1/12.2 + 3.3 | Use titration data to calculate percentage purity; core formula $c_A V_A / a = c_B V_B / b$ |
+| Bond energy + heat of combustion | 5.1 + 3.3 | Calculate enthalpy of combustion from bond energies using $\Delta H = \sum E(\text{broken}) - \sum E(\text{formed})$ |
+| Yield + reversible reactions | 3.3 + 6.3 | With Haber or Contact process equilibrium yields, calculate actual output or optimise conditions |
+| Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
+| Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
+
 ---
+
 
 ## 🔄 综合应用示例：AO2 思维训练流程
 
@@ -248,4 +403,5 @@ Paper 5/6 高频考点：计算百分比误差、识别系统/随机误差、提
 
 > **使用建议**：这些跨主题组合框架不仅是考试的常考形式，也是将零散知识点串联为完整知识网络的最佳方式。建议在学习每个主题时，主动思考该主题可以与其他哪些主题组合，久而久之就能形成"化学思维"——看到任何题目都能迅速识别考点间的内在联系。
 >
+
 

@@ -81,6 +81,79 @@ This is the core function of the periodic table as a chemical tool: **knowing an
 - **Reaction Tendency**: Metals tend to lose electrons (reducing agents); non-metals tend to gain electrons (oxidizing agents)
 - **Physical Property Trends**: Melting point, boiling point, hardness, etc., can be reasonably extrapolated from known elements in the same group
 
+### 8.1.6 The Trend of Atomic Radius in the Periodic Table
+
+**Atomic radius** is defined as the average distance from the nucleus to the outermost electron.
+
+**Across a period (left to right)**:
+- Atomic radius **gradually decreases**
+- Reason: the nuclear charge (proton number) increases, but electrons are added to the same shell, so shielding increases only slightly
+- Result: effective nuclear charge increases → the nucleus attracts the outermost electrons more strongly → the outer electrons are "pulled in" → radius decreases
+- Example: Na (186 pm) → Mg (160 pm) → Al (143 pm) → Si (117 pm) → P (110 pm) → S (104 pm) → Cl (99 pm) → Ar (94 pm)
+
+**Down a group (top to bottom)**:
+- Atomic radius **increases significantly**
+- Reason: each step down adds a new electron shell
+- Result: even though the effective nuclear charge also increases, the effect of the extra shell dominates → radius increases greatly
+- Example: Li (152 pm) → Na (186 pm) → K (227 pm) → Rb (248 pm) → Cs (265 pm)
+
+**Direct effect of atomic radius on chemical properties**:
+- Smaller radius → stronger attraction between nucleus and outermost electrons → harder to lose electrons (higher ionisation energy) → weaker metallic character
+- Larger radius → outermost electrons are lost more easily → stronger metallic character
+
+### 8.1.7 The Trend of Ionisation Energy in the Periodic Table
+
+**First ionisation energy ($IE_1$)** is defined as the minimum energy required to remove one outermost electron from a gaseous atom:
+
+$$\text{M}(g) \rightarrow \text{M}^+(g) + e^- \quad IE_1 > 0$$
+
+**Across a period (left to right)**:
+- $IE_1$ generally **increases** (but not monotonically)
+- Reason: effective nuclear charge increases → the outermost electron is held more tightly by the nucleus
+- Exception 1 (Period 2): $IE_1$ of Be > $IE_1$ of B (Be has a full 2s orbital, more stable than B's $2p^1$)
+- Exception 2 (Period 2): $IE_1$ of N > $IE_1$ of O (N has a half-filled 2p subshell, more stable than O's $2p^4$)
+- These exceptions reflect **Hund's Rule** — half-filled and fully filled configurations have extra stability
+
+**Down a group (top to bottom)**:
+- $IE_1$ **decreases significantly**
+- Reason: atomic radius increases → the outermost electron is further from the nucleus → lost more easily
+- Example: Li (520 kJ/mol) → Na (496 kJ/mol) → K (419 kJ/mol) → Rb (403 kJ/mol) → Cs (376 kJ/mol)
+
+**Uses of ionisation energy**:
+- Judging metallic/non-metallic character: the smaller $IE_1$, the stronger the metallic character
+- Judging common cation charge: if $IE_2 \gg IE_1$, the element usually loses 1 electron to form a +1 ion
+
+### 8.1.8 The Trend of Electronegativity in the Periodic Table
+
+**Electronegativity** is defined as the ability of an atom to **attract the shared pair of electrons** in a covalent bond. The larger the electronegativity, the more strongly the atom pulls electrons toward itself in a covalent bond.
+
+Fluorine (F) has the highest electronegativity (4.0); caesium (Cs) and francium (Fr) have the lowest (about 0.7).
+
+**Across a period (left to right)**:
+- Electronegativity **gradually increases**
+- Reason: effective nuclear charge increases → the nucleus attracts electrons more strongly
+- Period 2: Li (0.98) → Be (1.57) → B (2.04) → C (2.55) → N (3.04) → O (3.44) → F (3.98)
+
+**Down a group (top to bottom)**:
+- Electronegativity **gradually decreases**
+- Reason: atomic radius increases → the nucleus attracts the outer electrons more weakly
+- Group VII: F (3.98) → Cl (3.16) → Br (2.96) → I (2.66)
+
+**Uses of electronegativity**:
+- Judging bond type: electronegativity difference $\Delta \chi > 1.7$ → mainly ionic; $\Delta \chi < 0.4$ → non-polar covalent; intermediate → polar covalent
+- Judging molecular polarity: whether the centres of positive and negative charge in a molecule coincide
+- Judging oxidising/reducing strength: highly electronegative elements tend to gain electrons (oxidising agents)
+
+### 8.1.9 The Diagonal Relationship of Amphoteric Elements
+
+The periodic table shows an interesting phenomenon: the **diagonal relationship** — certain elements that are diagonally adjacent (upper-left to lower-right) exhibit similarity. This is caused by the similarity of their charge/radius ratios.
+
+The two most significant diagonal relationships:
+- **Li and Mg**: both react with oxygen mainly to form oxides (rather than peroxides); their hydroxides decompose into oxides on heating; their carbonates decompose on heating
+- **Be and Al**: both are amphoteric metals; both oxides and hydroxides are amphoteric; both chlorides are covalent compounds (rather than ionic)
+
+The reason for this relationship: moving right weakens metallic character (charge increases); moving down strengthens metallic character (radius increases). The superposition of the two trends makes certain elements "diagonally similar".
+
 ---
 
 ## 8.2 Group I — The Alkali Metals
@@ -159,6 +232,41 @@ Alkali metals burning in oxygen produce different types of oxides, reflecting th
 - K, Rb, Cs: Form **superoxides**: $$\text{M} + \text{O}_2 \rightarrow \text{MO}_2$$
 
 The principle behind the changing product types: Large cations (K⁺, Rb⁺, Cs⁺) can better stabilize large anions ($\text{O}_2^-$ superoxide ions), because the lattice energy from large ions is sufficient to compensate for the extra energy required to form $\text{O}_2^-$. In contrast, the small Li⁺ can only stabilize the smallest $\text{O}^{2-}$ ion.
+
+### 8.2.5 Alkali Metals with Chlorine
+
+Alkali metals burn in chlorine gas to form **white ionic crystals — metal chlorides**:
+
+$$2\text{M}(s) + \text{Cl}_2(g) \rightarrow 2\text{MCl}(s)$$
+
+This is a vigorous redox reaction: the alkali metal (reducing agent) loses electrons and is oxidised; chlorine (oxidising agent) gains electrons and is reduced. The vigour of the reaction increases from Li → Cs, because the lower the $IE_1$ of the alkali metal, the more easily it loses electrons.
+
+All alkali metal chlorides ($\text{NaCl}$, $\text{KCl}$, etc.) are white solids, readily soluble in water, forming colourless neutral solutions. $\text{NaCl}$ (common salt) is the most familiar alkali metal compound in daily life.
+
+### 8.2.6 Alkali Metal Compounds and Their Uses
+
+| Compound | Formula | Main uses |
+|--------|--------|---------|
+| Sodium chloride | $\text{NaCl}$ | Table salt, food preservative, chemical feedstock (electrolysis to make $\text{NaOH}$ and $\text{Cl}_2$) |
+| Sodium hydroxide | $\text{NaOH}$ | Soap making, paper making, petroleum refining, cleaning agents |
+| Sodium carbonate | $\text{Na}_2\text{CO}_3$ | Glass making, water softening, detergent additive |
+| Sodium hydrogencarbonate | $\text{NaHCO}_3$ | Baking (bicarbonate of soda), antacid, fire extinguishers |
+| Potassium nitrate | $\text{KNO}_3$ | Fertilisers (provides K and N), gunpowder ingredient |
+| Potassium chloride | $\text{KCl}$ | Fertilisers (provides K), salt substitute |
+| Potassium hydroxide | $\text{KOH}$ | Making soft soap, alkaline battery electrolyte |
+
+### 8.2.7 Flame Colours of Alkali Metals — The Macroscopic Expression of Electronic Transitions
+
+Alkali metals and their compounds, when heated in a flame, emit **characteristic colours** of light:
+- Li: **crimson** — wavelength about 670 nm
+- Na: **yellow** — wavelength about 589 nm (the sodium D-line; extremely sensitive, visible even in trace amounts)
+- K: **lilac** — wavelengths about 768 nm and 404 nm (viewed through a cobalt glass to filter out interference from trace sodium's yellow colour)
+- Rb: **red-violet**
+- Cs: **blue**
+
+Mechanism of flame colours: thermal energy excites the outermost electrons of the metal atoms from the ground state to higher energy levels; when the electrons fall back to the ground state, the energy is released as **photons**. According to the Bohr model, the wavelength of the emitted light is determined by the energy level difference $\Delta E$:
+
+$$\lambda = \frac{hc}{\Delta E}$$
 
 ---
 
@@ -265,35 +373,17 @@ The general electron configuration is: $$[\text{Ar}]\,3d^{1-10}\,4s^{1-2}$$
 
 An important energy crossover phenomenon occurs here: in neutral transition atoms, **the 4s orbital is at a lower energy than the 3d orbital**, so 4s electrons fill before 3d electrons. However, when forming ions, **the 4s electrons are lost first**, because once ionization begins, the 4s orbital's energy rises above that of 3d.
 
-### 8.4.2 The Origin of Colored Compounds — Crystal Field Theory
+### 8.4.2 The Origin of Colored Compounds (Syllabus-Level Explanation)
 
-The reason transition element compounds display a rich variety of colors lies fundamentally in **d-d electronic transitions**.
+Transition element compounds are often **coloured**, unlike most compounds of main-group metals. The reason is related to their **partially filled d subshells**:
 
-In a free ion, all five d-orbitals have exactly the same energy (they are degenerate). However, when a transition metal ion is in a compound, the electric field from surrounding ligands (anions or polar molecules) causes these five d-orbitals to **split in energy (Crystal Field Splitting)** .
+- When visible light strikes a transition metal compound, electrons in the d orbitals can absorb energy and jump between d orbitals (**d-d electron transition**).
+- The energy absorbed corresponds to specific wavelengths of visible light; the light that is **not** absorbed is reflected or transmitted, giving the compound its characteristic colour.
+- Examples (syllabus level): $\text{Cu}^{2+}$ compounds appear **blue**; $\text{Fe}^{3+}$ compounds appear **red-brown**; $\text{Fe}^{2+}$ compounds appear **pale green**.
 
-Taking the octahedral coordination field as an example, the five d-orbitals split into two sets:
-- High-energy set: $d_{x^2-y^2}$ and $d_{z^2}$ (denoted as $e_g$)
-- Low-energy set: $d_{xy}, d_{yz}, d_{zx}$ (denoted as $t_{2g}$)
+**Why are some ions colourless?** Ions with an **empty** d subshell (e.g. $\text{Sc}^{3+}$, $d^0$) or a **full** d subshell (e.g. $\text{Zn}^{2+}$, $d^{10}$) cannot undergo d-d electron transitions, so their compounds are colourless.
 
-The energy difference is denoted $\Delta_{\text{oct}}$ (octahedral field splitting energy):
-
-When visible light strikes a transition metal compound, d-electrons absorb photons of specific wavelengths, jumping from lower to higher energy levels:
-
-$$\Delta_{\text{oct}} = h\nu = \frac{hc}{\lambda}$$
-
-The wavelength (color) of absorbed light depends on the magnitude of $\Delta_{\text{oct}}$, which in turn is influenced by:
-- The type and oxidation state of the metal ion (higher oxidation states → larger $\Delta_{\text{oct}}$)
-- The type of ligand
-- Coordination number and geometry
-
-The unabsorbed light is reflected (the complementary color), which is the color we see. For example:
-- $\text{Cu}^{2+}$ compounds absorb red/orange light → appear blue
-- $\text{Fe}^{3+}$ compounds absorb blue-green light → appear red-brown
-- $\text{Cr}^{3+}$ compounds absorb yellow-green light → appear purple/green
-- $\text{Ni}^{2+}$ compounds absorb blue-violet light → appear green
-
-**Why are $\text{Sc}^{3+}$ and $\text{Zn}^{2+}$ compounds colorless?** Because $\text{Sc}^{3+}$ has an empty d subshell ($3d^0$), and $\text{Zn}^{2+}$ has a completely filled d subshell ($3d^{10}$). In both cases, d-electrons cannot undergo transitions between split d-orbitals, so no visible light is absorbed.
-
+> For IGCSE 0620 you only need the qualitative statement: **transition metal compounds are coloured because of d-electron transitions involving the partially filled d subshell**.
 ### 8.4.3 The Principle of Variable Oxidation States
 
 The reason transition elements can exhibit multiple oxidation states is fundamentally that **d-electrons and s-electrons are close in energy**, and both can partially or fully participate in bonding.
@@ -367,6 +457,18 @@ can, under specific conditions (with strongly electronegative elements like F, O
 Unlike most gaseous non-metallic elements (e.g., $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$) which exist as diatomic molecules, noble gases exist as **monatomic gases**.
 
 The reason: Noble gases already have a stable electron configuration, so atoms do not form covalent bonds with each other (since covalent bond formation requires electron sharing to achieve an octet for both atoms—they already have one). Only extremely weak **London Dispersion Forces** exist between noble gas atoms, so they exist as single atoms and can be liquefied only at very low temperatures.
+
+### 8.5.4 Practical Uses of Noble Gases
+
+| Gas | Main uses | Principle |
+|------|---------|------|
+| He | Filling balloons and airships | Density second only to hydrogen, but non-flammable (safer than hydrogen) |
+| He | MRI cryogenic coolant | Liquid helium reaches extremely low temperatures, used for very low-temperature environments |
+| Ne | Neon signs (red-orange light) | Excited by high-voltage discharge, emitting characteristic spectra |
+| Ar | Welding shielding gas | Inert; prevents molten metal from reacting with air at high temperatures |
+| Ar | Light bulb filling gas | Inert; prevents the filament from oxidising and burning out at high temperature |
+| Kr | High-performance light bulbs | Better thermal insulation than argon, improving bulb efficiency |
+| Xe | Camera flash, car headlights | Discharge produces high-brightness white light |
 
 ---
 
