@@ -42,206 +42,153 @@
 
 
 ### 1.1 物质三态的定义性差异 (Defining Differences of the Three States)
-
 物质之所以呈现出固态、液态、气态这三种截然不同的宏观形式，根源在于**微观粒子的三大特征**：**间距**、**排列方式**和**运动模式**。这三者之间并非独立，而是紧密交织、互为因果。
 The reason matter manifests in three distinct macroscopic forms—solid, liquid, and gas—lies in three fundamental characteristics of **microscopic particles**: **separation**, **arrangement**, and **mode of motion**. These three are not independent but are tightly interwoven and mutually causal.
 
-
 ### 1.1.1 固态（Solid）
-
 在固态中，粒子（原子、分子或离子）之间的**吸引力**远大于其**热运动动能**，因此粒子被牢牢地"束缚"在固定的平衡位置附近，只能做微小的**振动**。
 In a solid, the **attractive forces** between particles (atoms, molecules, or ions) far outweigh their **thermal kinetic energy**, so the particles are firmly "bound" near fixed equilibrium positions, capable only of minor **vibration**.
-
 **结构特征**：
-**Structural characteristics**:
 - **粒子间距**：极小，粒子间几乎紧密接触，粒子间的平衡距离大致等于它们的范德华半径之和。
-- **Particle separation**: Extremely small; particles are nearly in contact, with equilibrium distances roughly equal to the sum of their van der Waals radii.
 - **排列方式**：通常呈**有序的晶格结构**（crystalline lattice），即粒子在三维空间中按一定规律周期性排列。但并非所有固体都是晶体——**非晶态固体（amorphous solids）** 如玻璃，其内部排列是长程无序的，更像"冻结的液体"。
-- **Arrangement**: Typically forms an **ordered crystalline lattice**—particles are periodically arranged in three-dimensional space according to regular patterns. However, not all solids are crystalline—**amorphous solids** (such as glass) have long-range disorder internally, more like a "frozen liquid."
 - **运动模式**：粒子仅在固定位置附近做**振动（vibration）**，具有三个振动自由度，振动幅度随温度升高而增大。
+**Structural characteristics**:
+- **Particle separation**: Extremely small; particles are nearly in contact, with equilibrium distances roughly equal to the sum of their van der Waals radii.
+- **Arrangement**: Typically forms an **ordered crystalline lattice**—particles are periodically arranged in three-dimensional space according to regular patterns. However, not all solids are crystalline—**amorphous solids** (such as glass) have long-range disorder internally, more like a "frozen liquid."
 - **Mode of motion**: Particles only **vibrate** around fixed positions, with three vibrational degrees of freedom. Vibration amplitude increases with temperature.
-
 **宏观表现**：
-**Macroscopic manifestations**:
 - **固定形状**：因为粒子不能自由移动，固体可以抵抗剪切应力，保持自身的几何形状。
-- **Fixed shape**: Because particles cannot move freely, solids can resist shear stress and maintain their geometric shape.
 - **固定体积**：粒子间距基本恒定，压缩性极小。
-- **Fixed volume**: Particle separation is essentially constant, with minimal compressibility.
 - **高密度**（通常）：粒子紧密堆积。
-- **High density** (typically): Particles are densely packed.
 - **不易扩散**：粒子无法越过能垒进行长程迁移。
+**Macroscopic manifestations**:
+- **Fixed shape**: Because particles cannot move freely, solids can resist shear stress and maintain their geometric shape.
+- **Fixed volume**: Particle separation is essentially constant, with minimal compressibility.
+- **High density** (typically): Particles are densely packed.
 - **Low diffusivity**: Particles cannot overcome energy barriers for long-range migration.
 
-
 ### 1.1.2 液态（Liquid）
-
 当固态被加热到熔点以上，粒子的热运动动能增大到足以克服部分吸引力，但尚不足以完全挣脱所有束缚。
 When a solid is heated above its melting point, the thermal kinetic energy of particles increases enough to overcome some attractive forces, but not yet enough to break free from all constraints.
-
 **结构特征**：
-**Structural characteristics**:
 - **粒子间距**：比固体稍大，但仍处于粒子间吸引力有效作用的范围内。
-- **Particle separation**: Slightly larger than in solids, but still within the effective range of interparticle attractive forces.
 - **排列方式**：**短程有序但长程无序**。即：在极小的局部范围内（几个粒子直径的距离内），粒子仍保持一定程度的规则排列；但在宏观尺度上看，没有周期性结构。这种状态被称为"近程有序，远程无序"。
-- **Arrangement**: **Short-range order but long-range disorder**. Within an extremely small local region (a few particle diameters), particles retain some degree of regular arrangement; but at the macroscopic scale, there is no periodic structure. This state is described as "short-range order, long-range disorder."
 - **运动模式**：粒子可以**滑动、滚动和迁移**（translation），但移动范围受周围粒子的限制。粒子之间的碰撞频繁，平均自由程很小。
+**Structural characteristics**:
+- **Particle separation**: Slightly larger than in solids, but still within the effective range of interparticle attractive forces.
+- **Arrangement**: **Short-range order but long-range disorder**. Within an extremely small local region (a few particle diameters), particles retain some degree of regular arrangement; but at the macroscopic scale, there is no periodic structure. This state is described as "short-range order, long-range disorder."
 - **Mode of motion**: Particles can **slide, roll, and migrate** (translation), but their range of movement is constrained by surrounding particles. Collisions between particles are frequent, and the mean free path is very short.
-
 **宏观表现**：
-**Macroscopic manifestations**:
 - **无固定形状，有固定体积**：粒子可以相对滑动，因此液体能**流动**并**适应容器形状**，但粒子不会逃逸到容器之外（除非蒸发）。
-- **No fixed shape, but fixed volume**: Particles can slide relative to one another, so liquids can **flow** and **adapt to container shape**, but particles will not escape the container (except through evaporation).
 - **几乎不可压缩**：粒子间距虽略大于固体，但压缩空间仍然极小。
-- **Nearly incompressible**: Although particle separation is slightly larger than in solids, the space for compression is still extremely small.
 - **表面张力**：液体表面的粒子受到内部粒子的净吸引力指向内部，因此表面层趋向于收缩到最小面积，形成"表面膜"效应。这就是水滴呈球形的根本原因。
-- **Surface tension**: Particles at the surface experience a net attractive force directed inward toward the bulk liquid, causing the surface layer to contract to the minimum area, forming a "surface film" effect. This is the fundamental reason water droplets are spherical.
 - **黏度（Viscosity）**：液体流动的阻力，源于粒子之间的内摩擦力。温度升高→粒子动能增大→粒子间吸引力相对减弱→黏度降低。
+**Macroscopic manifestations**:
+- **No fixed shape, but fixed volume**: Particles can slide relative to one another, so liquids can **flow** and **adapt to container shape**, but particles will not escape the container (except through evaporation).
+- **Nearly incompressible**: Although particle separation is slightly larger than in solids, the space for compression is still extremely small.
+- **Surface tension**: Particles at the surface experience a net attractive force directed inward toward the bulk liquid, causing the surface layer to contract to the minimum area, forming a "surface film" effect. This is the fundamental reason water droplets are spherical.
 - **Viscosity**: The resistance of a liquid to flow, arising from internal friction between particles. Temperature increase → particle kinetic energy increases → interparticle attractive forces relatively weaken → viscosity decreases.
 
-
 ### 1.1.3 气态（Gas）
-
 当液体被加热到沸点以上时，粒子的热运动动能超越所有粒子间吸引力，粒子完全获得自由。
 When a liquid is heated above its boiling point, the thermal kinetic energy of particles surpasses all interparticle attractive forces, and particles become completely free.
-
 **结构特征**：
-**Structural characteristics**:
 - **粒子间距**：远大于粒子自身的尺寸。在常温常压下，气体粒子间的平均距离约为粒子直径的10倍左右，这意味着气体体积中约99.9%是**真空空间**。
-- **Particle separation**: Far larger than the particles' own dimensions. At room temperature and pressure, the average distance between gas particles is about 10 times their diameter, meaning approximately 99.9% of gas volume is **empty space**.
 - **排列方式**：**完全无序**——粒子随机分布在空间的任何位置，不存在任何有序结构。
-- **Arrangement**: **Completely disordered**—particles are randomly distributed anywhere in space, with no ordered structure whatsoever.
 - **运动模式**：粒子进行**高速直线运动**（平移运动），在运动中不断与其他粒子及容器壁发生**弹性碰撞**。粒子速度分布遵循**Maxwell-Boltzmann 速度分布律**。
+**Structural characteristics**:
+- **Particle separation**: Far larger than the particles' own dimensions. At room temperature and pressure, the average distance between gas particles is about 10 times their diameter, meaning approximately 99.9% of gas volume is **empty space**.
+- **Arrangement**: **Completely disordered**—particles are randomly distributed anywhere in space, with no ordered structure whatsoever.
 - **Mode of motion**: Particles undergo **high-speed linear motion** (translational motion), continuously undergoing **elastic collisions** with other particles and container walls. The particle velocity distribution follows the **Maxwell-Boltzmann velocity distribution** (see below).
-
 - **Maxwell–Boltzmann（IGCSE 要点，扩展说明）**：
-**Macroscopic manifestations**:
   - 在同一温度下，气体分子具有一系列不同速度，并按统计分布排列——大多数分子速度接近一个典型值，但有些更快或更慢。温度越高，较高速度分子的比例越大，气体整体“更快”。
-- **No fixed shape, no fixed volume**: Gases will **fill any container**, regardless of its shape or volume.
   - **平均动能公式（重要）**：分子平均平动动能与绝对温度成正比，表达为
+**Macroscopic manifestations**:
+- **No fixed shape, no fixed volume**: Gases will **fill any container**, regardless of its shape or volume.
 - **Highly compressible**: Because there is extensive empty space between particles, applying pressure can dramatically reduce gas volume.
-
-  $$\bar{E}_k = \frac{3}{2}kT\quad\text{(或写作 }E=\tfrac{3}{2}kT\text{)}$$
-
-    其中 $k$ 为玻尔兹曼常数，$T$ 为绝对温度。这说明温度升高 → 平均动能增大。
 - **Expansibility**: If constraints are removed, gases spontaneously diffuse into larger spaces.
-  - **速度与温度/质量的关系（定性）**：气体粒子的典型速率与温度的平方根成正比、与质谱平方根成反比，可总结为 $v\propto\sqrt{T/m}$（IGCSE 可作定性理解）。因此在同温下，质量较小的分子（如 H2）移动得更快，质量较大的分子（如 O2）较慢。
 - **Low density**: The number of particles per unit volume is far less than in solids and liquids.
+  $$\bar{E}_k = \frac{3}{2}kT\quad\text{(或写作 }E=\tfrac{3}{2}kT\text{)}$$
+    其中 $k$ 为玻尔兹曼常数，$T$ 为绝对温度。这说明温度升高 → 平均动能增大。
+  - **速度与温度/质量的关系（定性）**：气体粒子的典型速率与温度的平方根成正比、与质谱平方根成反比，可总结为 $v\propto\sqrt{T/m}$（IGCSE 可作定性理解）。因此在同温下，质量较小的分子（如 H2）移动得更快，质量较大的分子（如 O2）较慢。
   - **与扩散/Graham 定律的联系**：轻分子扩散更快，温度升高也会加快扩散速率；这与 Graham 定律和动能理论的定性结论一致。
   - **简单示例（定性）**：在相同温度下，氢气分子的平均速率远大于氧气，因此氢气在空气中扩散更快，漏气更快。
-
 **宏观表现**：
 - **无固定形状，无固定体积**：气体会**充满任何容器**，无论容器的形状和体积如何。
 - **可压缩性极强**：因粒子间有大量空间，施加压强可以大幅减小气体体积。
 - **可膨胀性**：若移除约束，气体将自发扩散到更大的空间。
 - **低密度**：单位体积内的粒子数远少于固体和液体。
 
----
-
-
 ### 1.2 三态之间的相互转化：能量视角 (Interconversion Between the Three States: An Energy Perspective)
-
 状态变化的本质是**热能（thermal energy）** 与**粒子内能**之间的转化。这里需要深入理解两个关键概念：
 The essence of state changes is the transformation between **thermal energy** and **particle internal energy**. Two key concepts need deep understanding here:
 
-
 ### 1.2.1 粒子动能与粒子势能 (Particle Kinetic Energy vs. Particle Potential Energy)
-
 粒子的总内能（internal energy）由两部分组成：
 The total internal energy of particles consists of two components:
-
 $$U = E_k + E_p$$
-
 其中：
-Where:
 - $E_k$ = **粒子动能**（Kinetic Energy）——与粒子的**运动（振动、转动、平移）** 相关的能量，直接决定温度。
-- $E_k$ = **Kinetic Energy** — energy associated with the **motion (vibration, rotation, translation)** of particles, directly determining temperature.
 - $E_p$ = **粒子势能**（Potential Energy）——与粒子之间的**相对位置**相关的能量，反映粒子间引力的作用。
+Where:
+- $E_k$ = **Kinetic Energy** — energy associated with the **motion (vibration, rotation, translation)** of particles, directly determining temperature.
 - $E_p$ = **Potential Energy** — energy associated with **relative positions** between particles, reflecting the work done by interparticle attractive forces.
-
 **关键理解**：温度是**粒子平均动能**的量度，而非总内能的量度。
 **Key Insight**: Temperature is a measure of **average particle kinetic energy**, not total internal energy.
-
 $$\bar{E}_k = \frac{3}{2}kT$$
-
 这一定义意味着：只要物质处于同一温度，无论状态如何，其粒子的平均动能相同。
 This definition implies that as long as matter is at the same temperature, its particles have the same average kinetic energy, regardless of state.
 
-
 ### 1.2.2 状态变化中的能量分配 (Energy Distribution During State Changes)
-
 在相变过程中的热量可以看成一张“能量账本”：
-**Melting process (solid → liquid)**:
 - 如果热量进入后主要增加的是粒子**动能**，温度就会上升；
-When a solid is heated, the input thermal energy simultaneously increases both particle kinetic energy (temperature rises) and potential energy (particle separation increases). However, at the **melting point**, continued heat input **no longer raises the temperature**—all thermal energy is used to **increase particle separation** (overcoming interparticle attractive forces), i.e., **increasing potential energy**. This is the fundamental reason for the **plateau** observed on heating curves.
 - 如果热量进入后主要增加的是粒子**势能**，温度就保持不变。
-**Boiling process (liquid → gas)**:
-
+**Melting process (solid → liquid)**:
+When a solid is heated, the input thermal energy simultaneously increases both particle kinetic energy (temperature rises) and potential energy (particle separation increases). However, at the **melting point**, continued heat input **no longer raises the temperature**—all thermal energy is used to **increase particle separation** (overcoming interparticle attractive forces), i.e., **increasing potential energy**. This is the fundamental reason for the **plateau** observed on heating curves.
 因此，加热曲线的**平台期**不是“热量消失了”，而是热量被用来**打破分子间作用力**，让粒子间距增大。温度计只测量平均动能，所以在这些阶段读数保持恒定。
+**Boiling process (liquid → gas)**:
 Similarly, at the boiling point, all input heat is used to completely separate liquid particles into the gaseous state, **dramatically increasing potential energy**, while kinetic energy remains constant (temperature unchanged).
-
 **熔化过程（固→液）**：
-**Reverse processes (condensation, freezing)**:
 当加热固体时，输入的热能一开始既增加粒子的动能（温度上升）又增加势能（粒子间距增大）。但在**熔点温度**，继续输入的热量**不再提高温度**——所有热量都用于**克服粒子间的吸引力**，即**增加势能**。这就是加热曲线上**平台期**出现的根本原因。
+**Reverse processes (condensation, freezing)**:
 When a gas condenses or a liquid freezes, particles **release potential energy** (particle separation decreases, attractive forces do work), and the released energy dissipates as **thermal energy** to the surroundings. During this process, particle kinetic energy remains constant (temperature unchanged) until all particles have completed the state change.
-
 在平台期内，粒子仍然持续吸收能量并发生碰撞，但这些能量不再转化为温度，而是用来改变粒子之间的相对位置，使粒子间的势能上升。换句话说，**总内能在增加，但平均动能保持不变**，因此温度计读数不会变化。
 This is easier to understand if we view the phase change as an **energy ledger**. During heating, energy is either stored as **kinetic energy** (raising temperature) or as **potential energy** (changing particle separation and overcoming attractive forces). In the plateau regions of a heating curve, heat input is still being absorbed, but it is used to raise potential energy rather than temperature.
-
 这也是**潜热（latent heat）**的本质：在相变阶段输入的热量并不会改变温度，而是隐藏在物质内部，转化为**部分粒子势能**。相比之下，斜线上升阶段的热量称为**显热（sensible heat）**，它直接提高粒子动能，使温度上升。理解这个区别是把握加热曲线本质的关键。
 This is also the meaning of **latent heat**. In a phase change, the heat supplied does not change temperature; instead, it is hidden in the substance as internal energy that changes the state. In contrast, **sensible heat** is the heat that directly increases kinetic energy and therefore raises temperature. Understanding this distinction is essential when explaining why temperature remains constant during melting or boiling.
-
 常见的加热曲线“能量账本”可以这样理解：
-In the physical picture, solid, liquid, and gas correspond to different minima on a potential energy curve. During a phase change, the system must cross an energy barrier to move from one minimum to another. The heat required to cross that barrier is the latent heat. Only after enough latent heat has been absorbed can the particles move into the higher-energy phase.
 - 斜线上升阶段：热量 → 粒子动能 → 温度上升。
-Typical values confirm the difference: for water, the enthalpy of fusion is about $6.0\,$kJ/mol, while the enthalpy of vaporization is about $40.7\,$kJ/mol. That is why the boiling plateau is usually much longer than the melting plateau.
 - 平台期阶段：热量 → 粒子势能 → 温度保持不变。
 - 平台结束后，更多热量才再次转回到粒子动能，温度继续上升。
-
+In the physical picture, solid, liquid, and gas correspond to different minima on a potential energy curve. During a phase change, the system must cross an energy barrier to move from one minimum to another. The heat required to cross that barrier is the latent heat. Only after enough latent heat has been absorbed can the particles move into the higher-energy phase.
 在物理图像中，固体、液体、气体对应着不同的势能曲线最小值。相变时，系统从一个势能“谷”跳到另一个势能“谷”，必须跨过一个能垒。这个能垒对应的热量即为潜热。只有当系统获得足够的潜热后，粒子才可以从原有的束缚状态进入更高能态的相。
-
+Typical values confirm the difference: for water, the enthalpy of fusion is about $6.0\,$kJ/mol, while the enthalpy of vaporization is about $40.7\,$kJ/mol. That is why the boiling plateau is usually much longer than the melting plateau.
 这也解释了为什么在结冰和熔化的过程中温度常常固定不变：能量正在被用于改变粒子间的结构，而不是改变它们的速度。对于考题，这一段的标准答法可以总结为：*The heat is used to change the state by overcoming intermolecular forces, not to increase temperature.*
-
 即便在平台期看似温度“停住”，物质内部的微观态仍在剧烈变化：晶格结构断裂、分子间距增大、分子重新排列。这些变化消耗的能量并不会反映到温度上，因为温度只测量**粒子平均动能**，而相变时增加的主要是**粒子势能**。
-
 对于典型物质，熔化焓和汽化焓差别巨大：水的熔化焓约为 $6.0\,$kJ/mol，而汽化焓约为 $40.7\,$kJ/mol。也就是说，从液体变成气体所需的能量大约是从固体变成液体的 7 倍。这直接对应于加热曲线上沸腾平台远长于熔化平台的现象。
-
 在考试中，如果题目问“为什么从液体到气体需要更多热量？”，标准答法是：*Because gas molecules are much further apart and all intermolecular forces must be overcome, so the potential energy increase is much larger than during melting.*
-
 **沸腾过程（液→气）**：
 同理，在沸点温度，继续输入的热量全部用于将液体粒子完全拉开至气体状态，**势能大幅增加**，动能保持不变（温度不变）。气泡由内部形成，气体颗粒获得足够能量后破坏液体结构，汽化焓决定了这一过程所需的热量。
-
 **反过程（冷凝、凝固）**：
 当气体冷凝或液体凝固时，粒子**释放势能**（粒子间距减小，吸引力做功），释放的能量以**热能**形式散失到环境中。在此过程中，粒子动能不变（温度不变），直到全部粒子完成状态转变。
-
 > 标准答法："为什么加热但温度不变？"
 > 答：*Energy is used to overcome intermolecular forces, not to increase kinetic energy.*
 
-
 ### 1.2.3 焓变与状态变化 (Enthalpy Change and State Changes)
-
 状态变化涉及的焓变：
 The enthalpy changes involved in state changes:
-
 - **熔化焓 ($\Delta H_{fus}$)**：单位质量的固态物质在熔点完全转化为液态所需的热量。
 - **Enthalpy of fusion ($\Delta H_{fus}$)**: The heat required to completely convert a unit mass of solid into liquid at the melting point.
-
 $$\Delta H_{fus} > 0 \quad \text{(吸热)}$$
-
 - **汽化焓 ($\Delta H_{vap}$)**：单位质量的液态物质在沸点完全转化为气态所需的热量。
 - **Enthalpy of vaporization ($\Delta H_{vap}$)**: The heat required to completely convert a unit mass of liquid into gas at the boiling point.
-
 $$\Delta H_{vap} > 0 \quad \text{(吸热)}$$
-
 - **升华焓 ($\Delta H_{sub}$)**：单位质量的固态物质直接转化为气态所需的热量。
 - **Enthalpy of sublimation ($\Delta H_{sub}$)**: The heat required to directly convert a unit mass of solid into gas.
-
 $$\Delta H_{sub} = \Delta H_{fus} + \Delta H_{vap}$$
-
 **具体公式和数值不需要记住**
 **Important conclusion**: The enthalpy of vaporization is typically much larger than the enthalpy of fusion, because transitioning from liquid to gas requires completely overcoming all interparticle attractive forces (particles go from close-range to long-range), while transitioning from solid to liquid only requires partially overcoming attractive forces (particle separation increases but remains within contact range).
-
 **重要结论**：汽化焓通常远大于熔化焓，因为从液态到气态需要完全克服所有粒子间吸引力（粒子间距从近程变为远程），而从固态到液态只需部分克服吸引力（粒子间距增大但仍保持接触范围内）。
-
 
 ### 1.2.3.1 熔沸点的“必须记住的常识”与“核心考点”
 
@@ -266,178 +213,140 @@ $$\Delta H_{sub} = \Delta H_{fus} + \Delta H_{vap}$$
 
 
 ### 1.2.4 盐让冰融化：凝固点降低的微观真相 (Freezing Point Depression: Why Salt Melts Ice)
-
 当盐加入冰上并与冰水接触时，部分盐先溶解于冰面的薄层水中，生成 Na+ 和 Cl- 离子。溶液中的离子会干扰水分子互相排列成六方晶格的能力，使得液态水重新凝固成冰变得更困难。这种干扰意味着冰的**凝固点（冰点）**下降到 0°C 以下。
 When salt is spread on ice and comes into contact with the thin layer of water on the ice surface, the salt dissolves into Na$^+$ and Cl$^-$ ions. These ions disrupt the ability of water molecules to arrange themselves into the regular hexagonal crystal lattice of ice. As a result, liquid water becomes more difficult to freeze, and the freezing point drops below $0^\circ$C.
-
 - 盐溶于水形成溶液，溶液中的离子阻碍水分子重新排列成晶格；
-- The dissolved ions interfere with the formation of a stable ice lattice.
 - 冰与液体水之间的平衡温度随溶质粒子数增多而下降；
-- The equilibrium temperature between ice and liquid water decreases as the number of solute particles increases.
 - 因此，含盐水的**冰点低于纯水**，在 0°C 附近仍保持液态，导致冰融化。
+- The dissolved ions interfere with the formation of a stable ice lattice.
+- The equilibrium temperature between ice and liquid water decreases as the number of solute particles increases.
 - Therefore, salt water has a lower freezing point than pure water, so ice can melt even at temperatures around or below $0^\circ$C.
-
 从化学势角度看，溶液中的水分子化学势低于纯水，冰的稳定温度被降低，这就是所谓的**冰点降低**。这是一个典型的**胶体和溶液的共性效应**（colligative effect）：依赖于溶质粒子数量，而不是溶质的种类。
 This phenomenon is a classic example of a **colligative effect**: it depends on the number of solute particles, not on their chemical identity. In an ideal dilute solution, the freezing point depression is proportional to the molal concentration of solute particles:
-
 更直观地说，NaCl 溶解形成的离子会“占据”水分子周围的空间，使一部分水分子无法参与形成六方晶格。结果只有在更低温度时，剩余的自由水分子才有足够的能量排成冰晶，从而使整个溶液的冻结温度下降。
-where $i$ is the van 't Hoff factor (the number of particles produced per formula unit), $K_f$ is the freezing point depression constant, and $m$ is the molal concentration.
-
+$$\Delta T_f = i K_f m$$
 这一效应也解释了为什么不同溶质的冰点降低能力不同：离子数量越多、溶解度越高，单位溶液中可形成的溶质粒子越多，冰点降低越明显。例如，CaCl2 溶于水后生成 3 个离子，降低冰点的效果通常强于 NaCl 的 2 个离子。
-For NaCl, $i \approx 2$ because it produces two ions. For a non-electrolyte such as sugar, $i = 1$. That is why salt lowers the freezing point of water much more effectively than sugar at the same molal concentration.
-
+where $i$ is the van 't Hoff factor (the number of particles produced per formula unit), $K_f$ is the freezing point depression constant, and $m$ is the molal concentration.
 实际中，NaCl 能把冰点降到约 -10°C 左右；若要更低温度则要用更多离子数的盐如 CaCl2 或 MgCl2。这也说明“撒盐融冰”并非无限制：当温度远低于盐水的冰点时，盐也无法继续融化冰。
-In practice, NaCl can lower the freezing point of water to around $-10^\circ$C. Salting ice will not keep melting forever; if the temperature falls well below the freezing point of the salt solution, the salt will no longer prevent freezing.
-
+For NaCl, $i \approx 2$ because it produces two ions. For a non-electrolyte such as sugar, $i = 1$. That is why salt lowers the freezing point of water much more effectively than sugar at the same molal concentration.
 另一个常见的考题变式是比较不同溶质的效果：例如糖类溶液也会降低冰点，但因为它们只产生一个溶质颗粒（不离子化），冰点降低效应远弱于同浓度的 NaCl。这说明冰点降低是由**溶质颗粒数**决定，而不是由“化学性质好坏”决定。
-**Standard exam answer**: *Salt lowers the freezing point of water below 0°C, so ice melts.*
-
+In practice, NaCl can lower the freezing point of water to around $-10^\circ$C. Salting ice will not keep melting forever; if the temperature falls well below the freezing point of the salt solution, the salt will no longer prevent freezing.
 从更宽的视角看，这一现象属于溶液的“共沸点降低”效应。对于理想稀溶液，冰点降低与溶质摩尔浓度成正比：
-**Extended answer**: *NaCl dissolves into ions which disrupt the formation of ice crystals, so the freezing point of the solution drops and the ice melts at temperatures where pure water would stay frozen.*
-
+**Standard exam answer**: *Salt lowers the freezing point of water below 0°C, so ice melts.*
 $$\Delta T_f = iK_f m$$
-
+**Extended answer**: *NaCl dissolves into ions which disrupt the formation of ice crystals, so the freezing point of the solution drops and the ice melts at temperatures where pure water would stay frozen.*
 其中 $i$ 是溶质离子化因子，$K_f$ 是溶剂的冰点降低常数，$m$ 是溶质的摩尔浓度。虽然 IGCSE 不要求记公式，但这个关系说明了为何 NaCl（$i=2$）比糖类溶质更有效。
-
 **考法**：问“冬天撒盐为什么融冰？”标准答：*Salt lowers the freezing point of water below 0°C, so ice melts.*
-
 **扩展答法**：*NaCl dissolves into ions which disrupt the formation of ice crystals, so the freezing point of the solution drops and the ice melts at temperatures where pure water would stay frozen.*
-
 从溶液热力学角度看，溶质粒子进入水中后降低了水分子的蒸汽压，使得溶液在同一温度下更难凝结成固体。这与冰点降低的实验表现一致：盐水的凝固点远低于 0°C，甚至可降到 -10°C 或更低，具体取决于盐的浓度和类型。
 
-
 ### 1.2.5 蒸发（Evaporation）vs 沸腾（Boiling）——两个截然不同的过程 (Evaporation vs. Boiling — Two Fundamentally Different Processes)
-
 这两个概念经常被混淆，但它们有本质区别：
 These two concepts are often confused, but they have essential differences:
-
 **沸腾**：
-**Boiling**:
 - 在**整个液体内部**同时发生
-- Occurs **simultaneously throughout the entire liquid**
 - 仅在**特定温度（沸点）** 发生
-- Occurs only at a **specific temperature (boiling point)**
 - 需要从外部持续提供热能
-- Requires continuous heat supply from an external source
 - 气泡在液体内部形成并上升到表面
-- Bubbles form **inside the liquid** and rise to the surface
 - 沸点受**外界压强**影响
+**Boiling**:
+- Occurs **simultaneously throughout the entire liquid**
+- Occurs only at a **specific temperature (boiling point)**
+- Requires continuous heat supply from an external source
+- Bubbles form **inside the liquid** and rise to the surface
 - Boiling point is affected by **external pressure**
-
 **蒸发**：
-**Evaporation**:
 - 仅在**液体表面**发生
-- Occurs **only at the liquid surface**
 - 在**任何温度**下均可发生（只要温度 > 0 K）
-- Can occur **at any temperature** (as long as temperature > 0 K)
 - 不需要外部热源——利用液体自身的粒子动能
-- Does not require an external heat source—utilizes the particles' own kinetic energy
 - 是**冷却过程**：动能最高的粒子（速度最快的粒子）最容易从表面逃逸进入气相，这些粒子的离开带走了高动能，使**剩余液体的平均动能降低**，因此温度下降。
-- Is a **cooling process**: the particles with the highest kinetic energy (fastest-moving particles) are most likely to escape from the surface into the gas phase. The departure of these high-energy particles removes high kinetic energy, **lowering the average kinetic energy of the remaining liquid**, thus decreasing its temperature. This is why blowing on sweat makes you feel cool, and why wiping skin with alcohol produces a cooling sensation.
 - 这不是“液体失去水分而冷”，而是“液体失去的是最高能粒子”，余下粒子的平均能量下降。
-- The microscopic explanation is based on the **Maxwell-Boltzmann distribution**: at any temperature, some particles are much faster than average, and those are the ones that can escape from the surface.
 - 这可以用 Maxwell-Boltzmann 速度分布来解释：任意温度下，液体粒子的速度分布并不均匀，只有处于分布右侧尾部的高速粒子才有足够能量逃离液面。
-- Evaporation rate is affected by temperature, surface area, air flow, and humidity.
 - 这就是为什么出汗后吹风会感到凉爽，为什么酒精擦拭皮肤会有清凉感。
-- In a closed container, evaporation will increase the vapor pressure above the liquid until it reaches equilibrium with condensation. At that point, net evaporation stops. Continuous cooling by evaporation is therefore strongest when the vapor is removed or the air is dry.
 - **考法**：问“为什么抹了酒精的手感觉凉？”标准答：*Evaporation of alcohol removes the fastest particles, lowering the average kinetic energy (temperature) of the remaining liquid.*
-This is why dry, windy conditions enhance evaporative cooling. Dry air carries away vapor molecules and keeps the concentration near the liquid surface low, so more fast-moving molecules can escape. In contrast, humid air already contains many vapor molecules, increasing the chance that escaping molecules will recondense and reducing net evaporation.
 - 蒸发速率受温度、表面积、空气流动和湿度影响；湿度越高，空气中水蒸气浓度越大，返回液体的再凝结机会增多，净蒸发速率减小。
-The strength of intermolecular forces also matters. Water has strong hydrogen bonding, so it evaporates more slowly than ethanol. Ethanol molecules have weaker attractions and a higher vapor pressure at room temperature, so they evaporate faster and produce a stronger cooling effect on the skin.
-
+**Evaporation**:
+- Occurs **only at the liquid surface**
+- Can occur **at any temperature** (as long as temperature > 0 K)
+- Does not require an external heat source—utilizes the particles' own kinetic energy
+- Is a **cooling process**: the particles with the highest kinetic energy (fastest-moving particles) are most likely to escape from the surface into the gas phase. The departure of these high-energy particles removes high kinetic energy, **lowering the average kinetic energy of the remaining liquid**, thus decreasing its temperature. This is why blowing on sweat makes you feel cool, and why wiping skin with alcohol produces a cooling sensation.
+- The microscopic explanation is based on the **Maxwell-Boltzmann distribution**: at any temperature, some particles are much faster than average, and those are the ones that can escape from the surface.
+- Evaporation rate is affected by temperature, surface area, air flow, and humidity.
+- In a closed container, evaporation will increase the vapor pressure above the liquid until it reaches equilibrium with condensation. At that point, net evaporation stops. Continuous cooling by evaporation is therefore strongest when the vapor is removed or the air is dry.
 更进一步，液体的蒸发能力与其分子间作用力强弱有关。水分子的氢键较强，蒸发较慢；酒精分子的分子间作用力相对较弱，表面蒸气压更高，因此酒精在相同温度下更容易蒸发，带走更多热能。
-
+This is why dry, windy conditions enhance evaporative cooling. Dry air carries away vapor molecules and keeps the concentration near the liquid surface low, so more fast-moving molecules can escape. In contrast, humid air already contains many vapor molecules, increasing the chance that escaping molecules will recondense and reducing net evaporation.
 这个过程还与液体的蒸气压有关：在相同温度下，蒸气压高的液体分子更容易成汽，蒸发更快。乙醇的蒸气压高于水，所以它在皮肤上挥发得更快，感觉更凉。
-
+The strength of intermolecular forces also matters. Water has strong hydrogen bonding, so it evaporates more slowly than ethanol. Ethanol molecules have weaker attractions and a higher vapor pressure at room temperature, so they evaporate faster and produce a stronger cooling effect on the skin.
 若题目问“为什么酒精比水挥发得快？”标准答法是：*Because alcohol molecules have weaker intermolecular forces and therefore a higher vapor pressure at room temperature, so the fastest particles escape more easily.*
-
 从热力学角度看，蒸发过程需要吸收液体的汽化焓，这部分能量来自液体和周围环境。液体表面高速粒子汽化时，热量从液体体系中被带走，使剩余液体温度下降。对于人体汗液或酒精来说，这正是蒸发冷却的来源。
-
 在封闭容器里，蒸发会使蒸气压逐渐升高，直到达到平衡蒸气压，此时净蒸发停止。这说明蒸发本质上并不是因为液体“变少”而冷，而是因为液体不断失去高能粒子；只有在气体被带走或空气流动时，蒸发冷却才会持续明显。
-
 这也解释了为何夏天空气干燥时感觉更热：干燥空气能够接纳更多蒸发出来的水分子，使汗液持续蒸发，带走更多热量。而潮湿空气已经接近饱和，蒸发减慢，散热效果下降。
-
----
-
 
 ### 1.3 加热与冷却曲线的深度解读 (Deep Interpretation of Heating and Cooling Curves)
 
-
 ### 1.3.1 加热曲线 (Heating Curve)
-
 加热曲线是**温度 vs 时间（或输入热量）** 的关系图，完整描述从固态到气态的转变过程。
 A heating curve is a graph of **temperature vs. time (or heat input)**, completely describing the transformation from solid to gas.
-
 这张曲线也可以看成一个“能量账本”：
-**Five-stage analysis**:
 - 斜线上升阶段：热能输入主要转化为**粒子动能**，温度计读数上升。
-**Stage 1: Solid heating**
 - 平台期阶段：热能输入主要转化为**粒子势能**，用于拉开粒子间距/破坏作用力，温度计读数保持不变。
-- Input heat increases particle **kinetic energy** (vibration intensifies)
 - 考法：如果问“为什么加热但温度不变？”标准答：*Energy is used to overcome intermolecular forces, not to increase kinetic energy.*
-- Temperature rises **linearly**
-
+**Five-stage analysis**:
 **五阶段分析**：
+**Stage 1: Solid heating**
+- Input heat increases particle **kinetic energy** (vibration intensifies)
+- Temperature rises **linearly**
 - Slope is determined by the substance's **specific heat capacity**
-
 **阶段一：固态升温**
-**Stage 2: Solid → Liquid transition (melting)**
 - 输入的热量增加粒子的**动能**（振动加剧）
-- Temperature **remains constant** (plateau)
 - 温度**线性上升**
-- All input heat is used to **destroy the lattice structure**, increasing particle **potential energy**
 - 斜率由物质的**比热容**决定
+**Stage 2: Solid → Liquid transition (melting)**
+- Temperature **remains constant** (plateau)
+- All input heat is used to **destroy the lattice structure**, increasing particle **potential energy**
 - Plateau length is determined by the **enthalpy of fusion**
-
 **阶段二：固→液转变（熔化）**
-**Stage 3: Liquid heating**
 - 温度**保持不变**（平台期）
-- Input heat again increases particle **kinetic energy**
 - 输入的热量全部用于**破坏晶格结构**，增加粒子**势能**
-- Temperature rises **linearly**
 - 平台长度由**熔化焓**决定
-- Slope is determined by **liquid specific heat capacity** (typically different from solid)
-
-**阶段三：液态升温**
-**Stage 4: Liquid → Gas transition (boiling)**
-- 输入的热量再次增加粒子的**动能**
-- Temperature **remains constant** (second plateau)
-- 温度**线性上升**
-- All input heat is used to overcome interparticle attractive forces, increasing particle **potential energy**
-- 斜率由**液态比热容**决定（通常与固态不同）
-- Plateau length is determined by the **enthalpy of vaporization**, typically much longer than the melting plateau
-
-**阶段四：液→气转变（沸腾）**
-**Stage 5: Gas heating**
-- 温度**保持不变**（第二个平台期）
-- Input heat increases gas particle **kinetic energy** (translational, rotational kinetic energy)
-- 输入的热量全部用于克服粒子间吸引力，增加粒子**势能**
+**Stage 3: Liquid heating**
+- Input heat again increases particle **kinetic energy**
 - Temperature rises **linearly**
+- Slope is determined by **liquid specific heat capacity** (typically different from solid)
+**阶段三：液态升温**
+- 输入的热量再次增加粒子的**动能**
+- 温度**线性上升**
+- 斜率由**液态比热容**决定（通常与固态不同）
+**Stage 4: Liquid → Gas transition (boiling)**
+- Temperature **remains constant** (second plateau)
+- All input heat is used to overcome interparticle attractive forces, increasing particle **potential energy**
+- Plateau length is determined by the **enthalpy of vaporization**, typically much longer than the melting plateau
+**阶段四：液→气转变（沸腾）**
+- 温度**保持不变**（第二个平台期）
+- 输入的热量全部用于克服粒子间吸引力，增加粒子**势能**
 - 平台长度由**汽化焓**决定，通常远长于熔化平台
-
+**Stage 5: Gas heating**
+- Input heat increases gas particle **kinetic energy** (translational, rotational kinetic energy)
+- Temperature rises **linearly**
 **阶段五：气态升温**
 - 输入的热量增加气体粒子的**动能**（平动动能、转动动能）
 - 温度**线性上升**
 
-
 ### 1.3.2 冷却曲线 (Cooling Curve)
-
 冷却曲线是加热曲线的**镜像反向**过程，但并非完全对称：
 A cooling curve is the **mirror image** of the heating curve, but not completely symmetrical:
-
 **三阶段**：
-**Five stages**:
 1. **气态降温**：热能散失，粒子动能降低，温度线性下降
-1. **Gas cooling**: Thermal energy dissipates, particle kinetic energy decreases, temperature drops linearly
 2. **气→液转变（冷凝）**：温度不变（平台），粒子**释放势能**（粒子聚拢，吸引力做功），释放的能量以热能形式散失
-2. **Gas → Liquid transition (condensation)**: Temperature constant (plateau), particles **release potential energy** (particles draw together, attractive forces do work), released energy dissipates as heat
 3. **液态降温**：温度线性下降
-3. **Liquid cooling**: Temperature drops linearly
 4. **液→固转变（凝固）**：温度不变（平台），粒子排列成晶格，释放势能
-4. **Liquid → Solid transition (freezing)**: Temperature constant (plateau), particles arrange into a crystal lattice, releasing potential energy
 5. **固态降温**：温度线性下降
+**Five stages**:
+1. **Gas cooling**: Thermal energy dissipates, particle kinetic energy decreases, temperature drops linearly
+2. **Gas → Liquid transition (condensation)**: Temperature constant (plateau), particles **release potential energy** (particles draw together, attractive forces do work), released energy dissipates as heat
+3. **Liquid cooling**: Temperature drops linearly
+4. **Liquid → Solid transition (freezing)**: Temperature constant (plateau), particles arrange into a crystal lattice, releasing potential energy
 5. **Solid cooling**: Temperature drops linearly
-
 
 ### 1.3.4 加热/冷却曲线的实验测定——以硬脂酸为例
 
@@ -497,41 +406,33 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 
 ### 1.4 气体体积与温度、压强的深度原理 (Deep Principles of Gas Volume, Temperature, and Pressure)
 
-
 ### 1.4.1 微观机制 (Microscopic Mechanism)
-
 根据**动能粒子理论**，气体的宏观性质由其微观粒子运动的统计行为决定。
 According to **kinetic particle theory**, the macroscopic properties of gases are determined by the statistical behavior of their microscopic particle motion.
-
 **温度对体积的影响**：
-**Effect of temperature on volume**:
 - 温度升高 → 粒子的**平均动能**增大（由 $\bar{E}_k = \frac{3}{2}kT$ 决定）
-- Temperature increases → particles' **average kinetic energy** increases (governed by $\bar{E}_k = \frac{3}{2}kT$)
 - 粒子运动速度增大 → 粒子与容器壁的**碰撞力度**增强，**碰撞频率**也增大
-- Particle velocity increases → **collision force** with container walls strengthens, **collision frequency** also increases
 - 若压强保持恒定（如活塞可自由移动），则粒子需要更大的空间来维持相同的碰撞频率 → **体积膨胀**
-- If pressure is held constant (e.g., a freely moving piston), particles need more space to maintain the same collision frequency → **volume expands**
 - 若体积固定（刚性容器），则压强增大
+**Effect of temperature on volume**:
+- Temperature increases → particles' **average kinetic energy** increases (governed by $\bar{E}_k = \frac{3}{2}kT$)
+- Particle velocity increases → **collision force** with container walls strengthens, **collision frequency** also increases
+- If pressure is held constant (e.g., a freely moving piston), particles need more space to maintain the same collision frequency → **volume expands**
 - If volume is fixed (rigid container), pressure increases
-
 **压强对体积的影响**：
-**Effect of pressure on volume**:
 - 外部压强增大 → 需要粒子在更小的空间内产生相同的碰撞力来平衡外压
-- External pressure increases → particles need to generate the same collision force within a smaller space to balance external pressure
 - 体积被迫减小 → 粒子间距缩小 → 单位体积内的粒子数（数密度）增大
-- Volume is forced to decrease → particle separation decreases → number density (particles per unit volume) increases
 - 若温度不变，则粒子的平均动能不变，但碰撞频率因数密度增大而增大，从而平衡外部压强
+**Effect of pressure on volume**:
+- External pressure increases → particles need to generate the same collision force within a smaller space to balance external pressure
+- Volume is forced to decrease → particle separation decreases → number density (particles per unit volume) increases
 - If temperature is constant, average particle kinetic energy remains unchanged, but collision frequency increases due to higher number density, thus balancing external pressure
-
 
 ### 1.5 扩散（Diffusion）的深度原理 (Deep Principles of Diffusion)
 
-
 ### 1.5.1 扩散的本质 (The Nature of Diffusion)
-
 扩散是粒子因**热运动**而从高浓度区域向低浓度区域的自发迁移过程。这不是因为粒子"知道"哪里浓度低，而是因为热运动的随机性使粒子从高密度区域向低密度区域的净迁移在统计上更可能发生（该过程在统计上不可逆）。
 Diffusion is the spontaneous migration of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable—this is an **entropy-increasing process**.
-
 
 ### 1.5.2 扩散的定量描述
 
@@ -539,38 +440,36 @@ Diffusion is the spontaneous migration of particles from regions of high concent
 
 
 ### 1.5.3 Graham 扩散定律的深度原理解析 (Deep Derivation of Graham's Law of Diffusion)
-
 Graham 扩散定律的定量表述：
 Graham's Law of Diffusion is quantitatively expressed as:
-
 $$\frac{\text{Rate}_1}{\text{Rate}_2} = \sqrt{\frac{M_{r2}}{M_{r1}}}$$
-
 这个定律可以从**动能理论**推导出来：
 This law can be derived from **kinetic theory**:
-
 在相同温度下，不同气体粒子的**平均动能相等**：
 At the same temperature, particles of different gases have **equal average kinetic energy**:
-
 $$\frac{1}{2}m_1v_1^2 = \frac{1}{2}m_2v_2^2$$
-
 因此：
 Therefore:
-
 $$\frac{v_1}{v_2} = \sqrt{\frac{m_2}{m_1}} = \sqrt{\frac{M_{r2}}{M_{r1}}}$$
-
 由于扩散速率正比于粒子平均速度，因此扩散速率与相对分子质量的平方根成反比，即：
 Since diffusion rate is proportional to average particle velocity, the diffusion rate is inversely proportional to the square root of relative molecular mass.
-
 $$\text{Rate} \propto \frac{1}{\sqrt{M_r}}$$
-
-这就是扩散“跑得快”的底层逻辑：在同一温度下，质量越小的气体分子平均速度越大，扩散得越快。
 **Practical implication**: Hydrogen ($M_r = 2$) diffuses $\sqrt{32/2} = \sqrt{16} = 4$ times faster than oxygen ($M_r = 32$). This is why hydrogen-filled balloons deflate much faster than air-filled balloons.
-
-**实际含义示例**：氢气（$M_r = 2$）的扩散速率是氧气（$M_r = 32$）的 $\sqrt{32/2} = \sqrt{16} = 4$ 倍。这就是为什么氢气气球漏气速度远快于空气充气气球。
+这就是扩散“跑得快”的底层逻辑：在同一温度下，质量越小的气体分子平均速度越大，扩散得越快。
 In the classic diffusion experiment with two reacting gases, the position of the visible reaction zone depends on which gas travels faster. For example, if NH$_3$ and HCl diffuse toward each other from opposite ends, the white smoke of NH$_4$Cl forms closer to the HCl side because NH$_3$ is lighter and travels faster.
-
+**实际含义示例**：氢气（$M_r = 2$）的扩散速率是氧气（$M_r = 32$）的 $\sqrt{32/2} = \sqrt{16} = 4$ 倍。这就是为什么氢气气球漏气速度远快于空气充气气球。
 If the gases are CH$_4$ and HCl, CH$_4$ is lighter ($M_r = 16$ versus $M_r = 36.5$ for HCl) and therefore diffuses faster. The white smoke of CH$_4$ + HCl reaction will form closer to the HCl side.
+
+> **EN 补充**:
+
 More precisely:
+
+> **EN 补充**:
+
+$$\frac{v_{CH_4}}{v_{HCl}} = \sqrt{\frac{36.5}{16}} \approx 1.5$$
+
+> **EN 补充**:
+
 So CH$_4$ diffuses about 1.5 times faster than HCl. In exam questions that ask “which gas reaches the reaction zone first?” or “where does the white smoke appear?”, the answer is: the lighter gas travels faster, and the white smoke appears closer to the heavier gas side.
 
 ### 1.5.3.1 重头戏：氨气 + 盐酸的白烟实验（考试绝对主角）
@@ -631,53 +530,41 @@ $$\frac{v_{CH_4}}{v_{HCl}} = \sqrt{\frac{36.5}{16}} \approx 1.5$$
 
 
 ### 1.5.4 扩散速率的其他影响因素 (Other Factors Affecting Diffusion Rate)
-
 **温度**：温度升高 → 粒子平均动能增大 → 粒子运动速度增大 → 扩散速率加快。定量关系：
 **Temperature**: Higher temperature → higher average particle kinetic energy → higher particle velocity → faster diffusion rate. Quantitative relationship:
-
 $$D \propto T^{3/2}$$
-
 （更精确地说，扩散系数 $D \propto T^{3/2} / P$）
 (More precisely, the diffusion coefficient $D \propto T^{3/2} / P$)
-
 **介质密度**：在密度更大的介质中，粒子的平均自由程减小，碰撞更频繁，扩散速率减慢。
 **Medium density**: In a denser medium, the mean free path of particles decreases, collisions become more frequent, and diffusion slows down.
-
 **浓度梯度**：浓度差越大，扩散驱动力越强，扩散速率越快。
 **Concentration gradient**: A larger concentration difference provides a stronger driving force for diffusion, resulting in a faster diffusion rate.
 
-
 ### 1.5.5 Graham 扩散定律的局限性 (Limitations of Graham's Law)
-
 Graham 定律是基于理想气体假设的近似。在实际条件下：
 Graham's Law is an approximation based on ideal gas assumptions. Under real conditions:
-
 1. **粒子间相互作用**：在低压下近似成立，但在高压下误差增大
-1. **Interparticle interactions**: Approximately valid at low pressure, but errors increase at high pressure
 2. **通过小孔扩散（Effusion）vs 自由扩散（Diffusion）**：
-2. **Effusion vs. Free Diffusion**:
    - **溢流（Effusion）**：气体通过一个小孔逸出到真空或低压区域，严格遵循 Graham 定律
-   - **Effusion**: Gas escaping through a small orifice into a vacuum or low-pressure region; strictly follows Graham's Law
    - **扩散（Diffusion）**：气体在另一种气体介质中运动，还受粒子间碰撞影响，与 Graham 定律的预测可能有偏差
-   - **Diffusion**: Gas moving through another gaseous medium; also affected by interparticle collisions, may deviate from Graham's Law predictions
 3. **分子间作用力**：不同气体分子间的相互作用力不同，影响扩散行为
+1. **Interparticle interactions**: Approximately valid at low pressure, but errors increase at high pressure
+2. **Effusion vs. Free Diffusion**:
+   - **Effusion**: Gas escaping through a small orifice into a vacuum or low-pressure region; strictly follows Graham's Law
+   - **Diffusion**: Gas moving through another gaseous medium; also affected by interparticle collisions, may deviate from Graham's Law predictions
 3. **Intermolecular forces**: Different gas molecules have different intermolecular force strengths, affecting diffusion behavior
 
-
 ### 1.5.6 扩散在生物中的意义 (Significance of Diffusion in Biology)
-
 扩散是所有生物体中进行气体交换的基础：
-Diffusion is the foundation of gas exchange in all living organisms:
 - **肺部气体交换**：氧气从肺泡扩散到血液，二氧化碳从血液扩散到肺泡
-- **Lung gas exchange**: Oxygen diffuses from alveoli into blood; carbon dioxide diffuses from blood into alveoli
 - **细胞呼吸**：氧气从细胞外扩散到线粒体
-- **Cellular respiration**: Oxygen diffuses from outside the cell into mitochondria
 - **植物气孔**：$\text{CO}_2$ 扩散进入叶片，$\text{O}_2$ 扩散出去
+Diffusion is the foundation of gas exchange in all living organisms:
+- **Lung gas exchange**: Oxygen diffuses from alveoli into blood; carbon dioxide diffuses from blood into alveoli
+- **Cellular respiration**: Oxygen diffuses from outside the cell into mitochondria
 - **Plant stomata**: $\text{CO}_2$ diffuses into leaves; $\text{O}_2$ diffuses out
-
 扩散效率的限制因素：对于较大的生物体，单纯依靠扩散无法满足代谢需求，因此需要**循环系统**（心血管系统）来辅助物质运输。
 Limiting factor of diffusion efficiency: For larger organisms, relying solely on diffusion cannot meet metabolic demands, so **circulatory systems** (cardiovascular systems) are needed to assist material transport.
-
 
 ### 1.5.7 Topic 1 大规模扩写版：高频答题模板
 #### 1. 先记住三个“状态核心结论”
@@ -766,21 +653,18 @@ Limiting factor of diffusion efficiency: For larger organisms, relying solely on
 
 
 ### 2.1 理论的基本假设 (Fundamental Assumptions of the Theory)
-
 动能粒子理论（Kinetic Particle Theory）是基于以下五个基本假设构建的微观模型：
 Kinetic Particle Theory is a microscopic model built on the following five basic assumptions:
-
 1. **物质由大量微小粒子组成**：这些粒子可以是原子、分子或离子，取决于物质的种类
-1. **Matter is composed of a large number of tiny particles**: These particles can be atoms, molecules, or ions, depending on the type of substance
 2. **粒子处于持续不断的随机运动中**：运动形式包括振动、转动和平移
-2. **Particles are in continuous random motion**: Forms of motion include vibration, rotation, and translation
 3. **粒子之间存在吸引力**：吸引力随粒子间距离增大而减小，在短程内起主导作用
-3. **Attractive forces exist between particles**: These forces decrease as the distance between particles increases, dominating at short range
 4. **温度与粒子平均动能成正比**：温度越高，粒子运动越剧烈
-4. **Temperature is proportional to the average kinetic energy of particles**: The higher the temperature, the more vigorous the particle motion
 5. **粒子间存在空隙**：不同状态下的粒子间距差异巨大
+1. **Matter is composed of a large number of tiny particles**: These particles can be atoms, molecules, or ions, depending on the type of substance
+2. **Particles are in continuous random motion**: Forms of motion include vibration, rotation, and translation
+3. **Attractive forces exist between particles**: These forces decrease as the distance between particles increases, dominating at short range
+4. **Temperature is proportional to the average kinetic energy of particles**: The higher the temperature, the more vigorous the particle motion
 5. **Gaps exist between particles**: The differences in interparticle distances across states are enormous
-
 
 ### 2.2 各状态下的粒子行为对比 (Comparison of Particle Behavior in Each State)
 
@@ -802,118 +686,96 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 | Kinetic energy proportion | Smallest | Moderate | Largest |
 | Potential energy proportion | Largest | Moderate | Smallest |
 
-
 ### 2.3 理论的应用——解释宏观现象 (Application of the Theory—Explaining Macroscopic Phenomena)
-
 #### 为什么固体有固定形状？
-
 固体粒子间的吸引力最强，粒子被牢牢固定在晶格点上。要改变固体形状，需要施加足够大的力来破坏晶格结构，使粒子滑移到新的位置。
-
 #### 为什么液体能流动？
-
 液体粒子的动能足以使粒子克服部分吸引力，从而在相邻粒子间滑动和移动。但吸引力仍足够强，使粒子不会飞散开来（保持体积不变）。
-
 #### 为什么气体能充满容器？
-
 气体粒子的动能远超粒子间吸引力，粒子可以自由运动到容器的任何角落。粒子对容器壁的**连续碰撞**产生了**气体压强**。
 
-
 ### 2.4 布朗运动（Brownian Motion）——粒子存在与运动的直接证据 (Brownian Motion — Direct Evidence for the Existence and Motion of Particles)
-
 **定义**：悬浮在液体或气体中的微小颗粒（如花粉颗粒、烟雾颗粒）所做的不规则、无休止的随机运动，由英国植物学家罗伯特·布朗（Robert Brown, 1827）首先观察到。
 **Definition**: The irregular, ceaseless random motion of tiny particles (such as pollen grains or smoke particles) suspended in a liquid or gas, first observed by the British botanist Robert Brown (1827).
-
 **观察方法**：
-**How to observe it**:
 - 用显微镜观察水中悬浮的花粉颗粒或墨汁颗粒
-- Observe pollen grains or ink particles suspended in water under a microscope
 - 也可观察空气中的烟雾颗粒（暗室中强光照射，透过显微镜观察）
+**How to observe it**:
+- Observe pollen grains or ink particles suspended in water under a microscope
 - Alternatively, observe smoke particles in air (in a dark room, with strong illumination, viewed through a microscope)
-
 **微观解释**（考试核心）：
-**Microscopic explanation** (core of the exam):
 - 液体/气体分子处于永不停息的无规则运动中
-- Molecules of liquids/gases are in ceaseless random motion
 - 悬浮颗粒不断被周围分子从各个方向随机撞击
-- A suspended particle is continually bombarded from all directions by surrounding molecules
 - 当某一瞬间某个方向的撞击力占优（颗粒很小、各方向撞击次数少、不平衡显著）时，颗粒发生微小位移
-- When, at a given instant, bombardment from one direction prevails (the particle is very small, so collisions from each direction are few and the imbalance is significant), the particle shifts slightly
 - 颗粒运动方向不断改变 → 宏观上呈现无规则运动
+**Microscopic explanation** (core of the exam):
+- Molecules of liquids/gases are in ceaseless random motion
+- A suspended particle is continually bombarded from all directions by surrounding molecules
+- When, at a given instant, bombardment from one direction prevails (the particle is very small, so collisions from each direction are few and the imbalance is significant), the particle shifts slightly
 - The direction of motion keeps changing → macroscopic random motion
-
 **与颗粒大小的关系**：
-**Relation to particle size**:
 - 颗粒越小，布朗运动越明显（被撞击的分子数少，撞击不平衡更容易出现）
-- The smaller the particle, the more pronounced the Brownian motion (fewer molecules bombarding it, so the imbalance is more likely)
 - 颗粒越大，运动越不明显（大量撞击平均后趋于平衡）
+**Relation to particle size**:
+- The smaller the particle, the more pronounced the Brownian motion (fewer molecules bombarding it, so the imbalance is more likely)
 - The larger the particle, the less noticeable the motion (many collisions average out)
-
 **与温度的关系**：
-**Relation to temperature**:
 - 温度越高，分子运动越剧烈，撞击力越大，布朗运动越剧烈
+**Relation to temperature**:
 - Higher temperature → more vigorous molecular motion → stronger impacts → more vigorous Brownian motion
-
 **考试意义**（P1/P2 高频）：
-**Exam significance** (high frequency in Papers 1/2):
 - 布朗运动**证明**：分子/原子真实存在，且处于永不停息的无规则运动中
-- Brownian motion **proves**: molecules/atoms really exist and are in ceaseless random motion
 - 它**不能**证明：分子的大小、分子间有间隙（那是其他实验的证据）
-- It does **not** prove: the size of molecules or the existence of gaps between molecules (other experiments provide that evidence)
 - 与扩散的关系：扩散是粒子运动的**宏观结果**，布朗运动是粒子运动的**微观证据**，两者共同支持动力学粒子理论
+**Exam significance** (high frequency in Papers 1/2):
+- Brownian motion **proves**: molecules/atoms really exist and are in ceaseless random motion
+- It does **not** prove: the size of molecules or the existence of gaps between molecules (other experiments provide that evidence)
 - Relation to diffusion: diffusion is the **macroscopic result** of particle motion; Brownian motion is the **microscopic evidence** — together they support the kinetic particle theory
-
----
-
 
 ## 三、蒸发与沸腾的热力学深度解析
 
 
 ### 3.1 蒸发的微观机制 (Microscopic Mechanism of Evaporation)
-
 在液体表面，一些能量较高的粒子（其动能远高于平均动能）可以克服液体内部粒子的吸引力，从表面逸出进入气相。这些粒子的离开带走了一部分能量，导致剩余液体的**平均动能降低**，因此温度下降。
 At the liquid surface, some particles with higher energy (their kinetic energy far exceeding the average) can overcome the attractive forces from internal liquid particles and escape from the surface into the gas phase. The departure of these particles removes some energy, causing the **average kinetic energy of the remaining liquid** to decrease, thus lowering its temperature.
-
 蒸发速率受以下因素影响：
 Evaporation rate is affected by the following factors:
-
 **温度**：温度升高 → 更多粒子的能量超过逃逸阈值 → 蒸发速率指数增大
 **Temperature**: Higher temperature → more particles have energy exceeding the escape threshold → evaporation rate increases exponentially
-
 **表面面积**：表面积增大 → 更多粒子处于表面位置 → 蒸发速率增大
 **Surface area**: Larger surface area → more particles are at surface positions → evaporation rate increases
-
 **空气流动**：气流将表面的水蒸气分子带走 → 降低表面附近的水蒸气浓度 → 减少再凝结速率 → 净蒸发速率增大
 **Air flow**: Air currents carry away water vapor molecules near the surface → reducing water vapor concentration near the surface → reducing recondensation rate → net evaporation rate increases
-
 **湿度/浓度**：空气湿度越大 → 表面附近的水蒸气浓度越高 → 再凝结速率增大 → 净蒸发速率减小
 **Humidity/Concentration**: Higher air humidity → higher water vapor concentration near the surface → higher recondensation rate → net evaporation rate decreases
 
-
 ### 3.2 蒸发冷却效应 (Evaporative Cooling Effect)
-
 蒸发是一个**吸热过程**，粒子从液态变为气态需要吸收**汽化焓**。这股能量来自液体本身和周围环境，因此液体温度下降。
 Evaporation is an **endothermic process**; particles transitioning from liquid to gas must absorb the **enthalpy of vaporization**. This energy comes from the liquid itself and the surrounding environment, thus the liquid temperature drops.
-
 这就是**汗液蒸发降低体温**的生理机制：人体通过汗腺分泌汗液，汗液蒸发时从皮肤吸收大量热量，从而带走多余的热能，维持体温恒定。
 This is the physiological mechanism by which **sweat evaporation lowers body temperature**: the human body secretes sweat through sweat glands; as sweat evaporates, it absorbs a large amount of heat from the skin, thereby removing excess thermal energy and maintaining a constant body temperature.
 
-
 ### 3.3 沸点与压强的定量关系 (Quantitative Relationship Between Boiling Point and Pressure)
-
 液体的沸点取决于**外界压强**。沸点是液体的**饱和蒸气压等于外界压强**时的温度。
 The boiling point of a liquid depends on the **external pressure**. The boiling point is the temperature at which the liquid's **saturated vapor pressure equals the external pressure**.
-
 **实际应用**：
-The **Clausius-Clapeyron equation** describes the relationship between saturated vapor pressure and temperature:
 - **高压锅**：增大锅内压强（~2 atm）→ 水的沸点升至约 120°C → 烹饪时间缩短
-Where $P$ is the saturated vapor pressure, $\Delta H_{vap}$ is the enthalpy of vaporization, $R$ is the gas constant, $T$ is the absolute temperature, and $C$ is a constant.
 - **高海拔烹饪**：海拔高→大气压低→水的沸点降至约 90°C → 食物更难煮熟
-**Practical applications**:
 - **实验室减压蒸馏**：降低体系压强→降低液体沸点→在较低温度下蒸馏热敏性物质
+The **Clausius-Clapeyron equation** describes the relationship between saturated vapor pressure and temperature:
+
+> **EN 补充**:
+
+$$\ln P = -\frac{\Delta H_{vap}}{R} \cdot \frac{1}{T} + C$$
+
+> **EN 补充**:
+
+Where $P$ is the saturated vapor pressure, $\Delta H_{vap}$ is the enthalpy of vaporization, $R$ is the gas constant, $T$ is the absolute temperature, and $C$ is a constant.
+
+> **EN 补充**:
+
+**Practical applications**:
 - **Pressure cooker**: Increases internal pressure (~2 atm) → water boiling point rises to about 120°C → cooking time is reduced
-
----
-
 - **High-altitude cooking**: Higher altitude → lower atmospheric pressure → water boiling point drops to about 90°C → food is harder to cook thoroughly
 - **Laboratory vacuum distillation**: Reducing system pressure → lowering liquid boiling point → distilling heat-sensitive substances at lower temperatures
 

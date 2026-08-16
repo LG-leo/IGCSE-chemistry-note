@@ -7,65 +7,38 @@
 
 
 ### A.1 物质的量与质量 (Amount of substance and mass)
-
 $$n = \frac{m}{M} \quad \text{(mol = g ÷ g/mol)}$$
-
 $$N = n \times N_A \quad (N_A = 6.02 \times 10^{23} \text{ mol}^{-1})$$
 
-
 ### A.2 气体体积（r.t.p.） (Gas volume (r.t.p.))
-
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1}$$
-
 $$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
 
-
 ### A.3 溶液浓度 (Concentration of solutions)
-
 $$c = \frac{n}{V} \quad \text{(mol/dm}^3 = \text{mol ÷ dm}^3\text{)}$$
-
 $$c_{\text{g/dm}^3} = c_{\text{mol/dm}^3} \times M$$
 
-
 ### A.4 滴定 (Titration)
-
 $$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
 
-
 ### A.5 产率与纯度 (Yield and purity)
-
 $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}} \times 100\%$$
-
 $$\text{Percentage Purity} = \frac{\text{Mass of Pure Substance}}{\text{Total Mass of Sample}} \times 100\%$$
-
 $$\text{Percentage Composition} = \frac{\text{Total } A_r \text{ of element in formula}}{M_r \text{ of compound}} \times 100\%$$
 
-
 ### A.6 化学能量 (Chemical energetics)
-
 $$\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
-
 $$q = mc\Delta T \quad \text{(量热法基本公式)}$$
 
-
 ### A.7 扩散（Graham 定律） (Diffusion (Graham's law))
-
 $$\frac{\text{Rate}_1}{\text{Rate}_2} = \sqrt{\frac{M_{r2}}{M_{r1}}}$$
 
-
 ### A.8 实验式与分子式 (Empirical and molecular formulae)
-
 $$n = \frac{M_r(\text{molecular formula})}{M_r(\text{empirical formula})}$$
-
 $$\text{Molecular Formula} = (\text{Empirical Formula})_n$$
 
-
 ### A.9 色谱法 (Chromatography)
-
 $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled by solvent front}}$$
-
----
-
 
 ## B. 高频考题标准答法（Standard Exam Answers）
 
@@ -88,7 +61,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Why does gas pressure increase with temperature? | Particles move faster → collide with walls **more frequently and more forcefully**. |
 | Why does ice float on water? | Ice has an **open lattice structure** with hydrogen bonds, making it **less dense** than liquid water. |
 
-
 ### B.2 熔沸点判断 (Judging melting/boiling points)
 
 | 物质类型 | 标准答法 |
@@ -104,7 +76,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Metals have high melting/boiling points | **Strong electrostatic attraction** between positive metal ions and **delocalised electrons** (metallic bonding). |
 | Simple molecules have low melting/boiling points | Only **weak intermolecular forces** (van der Waals) between molecules — easily overcome. |
 | Giant covalent structures have extremely high melting/boiling points | Many **strong covalent bonds** throughout the entire structure must be broken. |
-
 
 ### B.3 化学键与结构 (Chemical bonding and structure)
 
@@ -128,7 +99,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Why are metals malleable/ductile? | Layers of positive ions can **slide over each other** without breaking the metallic bond — delocalised electrons continue to hold ions together. |
 | Why are ionic compounds brittle? | When layers slide, ions of **same charge** align → **repulsion** → crystal shatters. |
 
-
 ### B.4 反应速率与平衡 (Rate of reaction and equilibrium)
 
 | 问题 | 标准答法 |
@@ -149,7 +119,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Why does the Haber process use high pressure? | Forward reaction produces **fewer gas molecules** (4→2) → high pressure shifts equilibrium **to the right**, increasing yield. |
 | Does a catalyst affect the equilibrium position? | **No** — catalyst speeds up both forward and reverse reactions **equally**; equilibrium position is unchanged. |
 
-
 ### B.5 氧化还原 (Redox)
 
 | 问题 | 标准答法 |
@@ -165,7 +134,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | What is reduction? (electron definition) | **Gain of electrons**. |
 | What is an oxidising agent? | A substance that **oxidises** another substance and is itself **reduced** (gains electrons). |
 | What is a reducing agent? | A substance that **reduces** another substance and is itself **oxidised** (loses electrons). |
-
 
 ### B.6 酸、碱、盐 (Acids, bases and salts)
 
@@ -183,7 +151,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Choosing a method to prepare a salt | Soluble salt: acid + excess insoluble base/carbonate/metal. Insoluble salt: **precipitation**. |
 | Why is the indicator removed before crystallising the salt? | The indicator is itself an acid/base — would **contaminate** the pure salt. |
 
-
 ### B.7 周期表趋势 (Periodic table trends)
 
 | 问题 | 标准答法 |
@@ -197,7 +164,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Why does reactivity increase down Group I? | Atomic radius **increases** → outer electron is **further from nucleus** → **easier to lose**. |
 | Why does reactivity decrease down Group VII? | Atomic radius **increases** → nucleus attracts an additional electron **less strongly** → **harder to gain**. |
 | Halogen displacement reactions | A **more reactive** halogen displaces a **less reactive** halogen from its compound. |
-
 
 ### B.8 金属 (Metals)
 
@@ -214,7 +180,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Conditions for rusting | Both **oxygen** AND **water** must be present. |
 | Principle of sacrificial protection | A **more reactive** metal (e.g. Zn) corrodes **in preference** to iron — it loses electrons more readily. |
 | Why can aluminium not be extracted by carbon reduction? | Aluminium is **more reactive than carbon** — carbon cannot reduce aluminium oxide. |
-
 
 ### B.9 有机化学 (Organic chemistry)
 
@@ -234,7 +199,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Conditions for addition polymerisation | Monomer must contain a C=C **double bond**; high pressure and catalyst. |
 | Feature of condensation polymerisation | Two different functional groups react, **eliminating a small molecule** (e.g. water) each time a link forms. |
 
-
 ### B.10 环境化学 (Environmental chemistry)
 
 | 问题 | 标准答法 |
@@ -250,9 +214,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Causes of acid rain | $\text{SO}_2$ and $\text{NO}_x$ dissolve in rainwater, forming $\text{H}_2\text{SO}_4$ and $\text{HNO}_3$. |
 | Role of a catalytic converter | Converts CO → $\text{CO}_2$, $\text{NO}_x$ → $\text{N}_2$, unburnt hydrocarbons → $\text{CO}_2 + \text{H}_2\text{O}$. |
 | Photosynthesis equation | $6\text{CO}_2 + 6\text{H}_2\text{O} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2$ |
-
----
-
 
 ## C. 必须记住的关键化学方程式（Essential Equations）
 
@@ -275,7 +236,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Acid + carbonate | $\text{CaCO}_3 + 2\text{HCl} \rightarrow \text{CaCl}_2 + \text{H}_2\text{O} + \text{CO}_2$ |
 | Alkali + ammonium salt | $\text{NH}_4\text{Cl} + \text{NaOH} \rightarrow \text{NaCl} + \text{H}_2\text{O} + \text{NH}_3$ |
 
-
 ### C.2 气体检验 (Gas tests)
 
 | 气体 | 检验方法 | 阳性结果 |
@@ -296,7 +256,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | $\text{Cl}_2$ | Damp litmus paper | Turns red then bleaches |
 | $\text{SO}_2$ | Acidified $\text{KMnO}_4$ | Purple decolourised |
 
-
 ### C.3 工业重要反应 (Important industrial reactions)
 
 | 工艺 | 核心反应 | 条件 |
@@ -316,7 +275,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Slag formation | $\text{CaO} + \text{SiO}_2 \rightarrow \text{CaSiO}_3$ | High temperature |
 | Aluminium extraction (cathode) | $\text{Al}^{3+} + 3e^- \rightarrow \text{Al}$ | Molten $\text{Na}_3\text{AlF}_6$ |
 | Aluminium extraction (anode) | $2\text{O}^{2-} \rightarrow \text{O}_2 + 4e^-$ | Carbon anode consumed |
-
 
 ### C.4 有机化学关键反应 (Key organic reactions)
 
@@ -340,7 +298,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Esterification | $\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \rightleftharpoons \text{CH}_3\text{COOC}_2\text{H}_5 + \text{H}_2\text{O}$ | Conc. $\text{H}_2\text{SO}_4$ catalyst |
 | Addition polymerisation | $n\text{CH}_2\!=\!\text{CH}_2 \rightarrow [-\text{CH}_2\!-\!\text{CH}_2-]_n$ | High pressure, catalyst |
 
-
 ### C.5 燃烧反应 (Combustion reactions)
 
 | 燃料 | 完全燃烧方程式 |
@@ -354,9 +311,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Methane | $\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$ |
 | Ethanol | $\text{C}_2\text{H}_5\text{OH} + 3\text{O}_2 \rightarrow 2\text{CO}_2 + 3\text{H}_2\text{O}$ |
 | Hydrogen | $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$ |
-
----
-
 
 ## D. 离子鉴定速查表
 
@@ -383,7 +337,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | $\text{NO}_3^-$ | Al foil + $\text{NaOH}$, heat | $\text{NH}_3$ gas | Damp red litmus turns blue |
 | $\text{SO}_3^{2-}$ | Acidified $\text{KMnO}_4$ | Purple **decolourised** | Uses the reducing power of $\text{SO}_3^{2-}$ |
 
-
 ### D.2 阳离子（与 NaOH 反应） (Cations (with NaOH))
 
 | 离子 | 与少量 NaOH | 与过量 NaOH | 沉淀颜色 |
@@ -406,7 +359,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | $\text{Fe}^{3+}$ | Red-brown precipitate | Insoluble | **Red-brown** |
 | $\text{Zn}^{2+}$ | White precipitate | **Dissolves** (colourless) | White |
 
-
 ### D.3 焰色测试 (Flame tests)
 
 | 离子 | 火焰颜色 | 记忆技巧 |
@@ -426,9 +378,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | $\text{Ca}^{2+}$ | **Brick red** | Ca = brick |
 | $\text{Ba}^{2+}$ | **Apple green** | Ba = green |
 | $\text{Cu}^{2+}$ | **Blue-green** | Cu = blue-green |
-
----
-
 
 ## E. 反应性序列（完整版）
 
@@ -492,28 +441,19 @@ $$\boxed{\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \
 | Molten $\text{PbBr}_2$ | Pb (lead metal) | $\text{Br}_2$ (bromine) |
 | Molten $\text{Al}_2\text{O}_3$ | Al (aluminium metal) | $\text{O}_2$ (oxygen) |
 
-
 ### H.2 水溶液电解——阴极放电顺序 (Aqueous electrolysis — cathode discharge order)
-
 $$\boxed{\text{Ag}^+ > \text{Cu}^{2+} > \text{H}^+ > \text{Fe}^{2+} > \text{Zn}^{2+} > \text{Mg}^{2+} > \text{Na}^+ > \text{K}^+}$$
-
 - 若阳离子在 H **之后**（如 $\text{Cu}^{2+}$）→ 金属析出
-- If the cation is **below** H in the series (e.g. $\text{Cu}^{2+}$) → the metal is deposited
 - 若阳离子在 H **之前/及以上**（如 $\text{Na}^+$）→ $\text{H}_2$ 析出
+- If the cation is **below** H in the series (e.g. $\text{Cu}^{2+}$) → the metal is deposited
 - If the cation is **above/at** H (e.g. $\text{Na}^+$) → $\text{H}_2$ is evolved
 
-
 ### H.3 水溶液电解——阳极放电顺序 (Aqueous electrolysis — anode discharge order)
-
 $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-} > \text{NO}_3^-}$$
-
 - 卤素离子浓度足够时 → 卤素单质析出
-- If halide ions are present in sufficient concentration → the halogen is produced
 - 无卤素离子或为硫酸盐/硝酸盐时 → $\text{O}_2$ 析出
+- If halide ions are present in sufficient concentration → the halogen is produced
 - If no halide ions, or for sulfates/nitrates → $\text{O}_2$ is evolved
-
----
-
 
 ## I. 颜色变化速查表
 
@@ -552,10 +492,8 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 | **Roman numerals** | Variable oxidation states of transition metals | Fe(II), Cu(II), etc. |
 | **hydroxide** | Metal hydroxide | NaOH sodium hydroxide |
 | **ammonium** | Ammonium salts | NH₄Cl ammonium chloride |
-
 **要点**：金属的氧化物/氯化物用 -ide；含氧酸盐几乎总是考 -ate；过渡金属化合物要写罗马数字标明价态。
 **Key points**: metal oxides/chlorides use -ide; oxoacid salts are almost always -ate; transition metal compounds need a Roman numeral for the oxidation state.
-
 
 ### J.2 有机化合物命名 (Organic nomenclature)
 
@@ -582,10 +520,8 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 | **-ol** | Alcohol (-OH) | ethanol |
 | **-anoic acid** | Carboxylic acid (-COOH) | ethanoic acid |
 | **-yl (alkyl)** | Branch/chain | methylpropane |
-
 **要点**：IGCSE 只需 1–4 个碳（meth/eth/prop/but）+ 后缀组合。命名题两种考法：给结构式→写名称；给名称→画结构式。
 **Key points**: IGCSE only needs 1–4 carbons (meth/eth/prop/but) combined with suffixes. Two question styles: given a structural formula → write the name; given a name → draw the structural formula.
-
 
 ## K. 酸碱指示剂三色总表（Indicator Colour Chart）
 

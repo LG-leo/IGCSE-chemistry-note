@@ -6,7 +6,6 @@
 
 
 ## 1️⃣ 通过"计算"连接的组合 (️⃣ Combinations Linked by "Calculation")
-
 任何一个涉及 **质量、物质的量、浓度、气体体积、产率、纯度** 的主题，都可以与 **化学计量（Topic 3）** 组合成定量计算题。
 Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
@@ -28,11 +27,7 @@ Any topic involving **mass, moles, concentration, gas volume, yield, or purity**
 | Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
 | Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
 
----
-
-
 ## 2️⃣ 通过"图表/曲线"连接的组合 (️⃣ Combinations Linked by "Graphs/Curves")
-
 任何能产生**数据随时间或条件变化**的实验，都可以与**图表分析（斜率、趋势、外推）** 组合。
 Any experiment producing **data over time or conditions** can combine with **graph analysis (slope, trend, extrapolation)**.
 
@@ -51,11 +46,7 @@ Any experiment producing **data over time or conditions** can combine with **gra
 | Solubility curve + crystallisation method | 3.3 + 7.3 | Choose cooling crystallisation or evaporation crystallisation from the solubility-temperature trend |
 | Cooling curve + supercooling | 1.3 + 5.1 | Identify the "V"-shaped dip-and-recover feature of supercooling |
 
----
-
-
 ## 3️⃣ 通过"实验设计/评价"连接的组合 (️⃣ Combinations Linked by "Experimental Design/Evaluation")
-
 任何两个不同的实验方法，都可以比较**优缺点**或设计**对照实验**。
 Any two different experimental methods can be compared for **advantages/disadvantages** or used to design **control experiments**.
 
@@ -75,11 +66,7 @@ Any two different experimental methods can be compared for **advantages/disadvan
 | Designing a gas identification scheme | 12.5 | Design a sequence: limewater for CO₂, damp red litmus for NH₃, glowing splint for O₂ |
 | Comparing catalyst effectiveness | 6.2 | Design experiments comparing MnO₂, FeCl₃, Fe₂O₃ in catalysing H₂O₂ decomposition |
 
----
-
-
 ## 4️⃣ 通过"工业/环境决策"连接的组合 (️⃣ Combinations Linked by "Industrial/Environmental Decisions")
-
 涉及**成本、效率、污染、可持续性**的比较与决策。
 Comparisons and decisions involving **cost, efficiency, pollution, and sustainability**.
 
@@ -97,11 +84,7 @@ Comparisons and decisions involving **cost, efficiency, pollution, and sustainab
 | Rust prevention methods | 4.1 + 9.5 + 9.3 | Electroplating (aesthetic but complex) vs sacrificial protection (reliable but needs a more reactive metal) vs alloying (permanent but changes material properties) |
 | Fuel selection | 4.2 + 11.3 + 11.6 | Hydrogen (zero carbon but hard to store) vs petrol (high energy density but polluting) vs bioethanol (renewable but competes with food) |
 
----
-
-
 ## 5️⃣ 通过"结构-性质-用途"连接的组合 (️⃣ Combinations Linked by "Structure-Property-Use")
-
 给定结构图 → 推导性质 → 匹配用途。
 Given a structure diagram → deduce properties → match uses.
 
@@ -123,11 +106,7 @@ Given a structure diagram → deduce properties → match uses.
 | Silicon dioxide | Giant covalent structure → very hard, high melting point, non-conductor → refractory material, optical fibre |
 | Ionic compound | Giant lattice + ionic bonds → high melting/boiling point, non-conductor when solid, conductor when molten → electrolyte |
 
----
-
-
 ## 6️⃣ 通过"离子检验逻辑树"组合 (️⃣ Combinations Linked by the "Ion Test Logic Tree")
-
 给定未知物的系列测试结果 → 推断成分 → 写出离子方程式。
 Given a series of test results on an unknown → deduce the components → write ionic equations.
 
@@ -145,11 +124,7 @@ Given a series of test results on an unknown → deduce the components → write
 | NaOH gives **red-brown precipitate** (Fe³⁺) + yellow flame (Na⁺) | Possibly Fe³⁺ and Na⁺ (e.g. FeCl₃ + NaCl mixture) |
 | Acid produces gas turning limewater milky + Ba(NO₃)₂ gives white precipitate (insoluble in acid) | Contains CO₃²⁻ and SO₄²⁻ (e.g. Na₂CO₃ + Na₂SO₄) |
 
----
-
-
 ## 7️⃣ 通过"周期表位置预测"组合 (️⃣ Combinations Linked by "Position in the Periodic Table")
-
 给出某个未知元素的行为，利用其在周期表中的位置预测其他性质。
 Given the behaviour of an unknown element, use its position to predict other properties.
 
@@ -167,11 +142,7 @@ Given the behaviour of an unknown element, use its position to predict other pro
 | Predict Be (beryllium) oxide nature | Be in Group II, Period 2 → diagonal similarity with Al → BeO should be amphoteric |
 | Judge whether an element is a transition element | Located in the d-block (middle of Periods 4–6) → partially filled d orbitals → transition element |
 
----
-
-
 ## 8️⃣ 通过"能量变化比较"连接的组合 (️⃣ Combinations Linked by "Comparing Energy Changes")
-
 比较不同反应的放热量，结合反应类型（燃烧、中和、置换）。
 Compare the heat released by different reactions, linked to reaction type (combustion, neutralisation, displacement).
 
@@ -187,11 +158,7 @@ Compare the heat released by different reactions, linked to reaction type (combu
 | Heat of combustion: methane vs ethanol vs hydrogen | Bond energy calculations: CH₄ (−890 kJ/mol) vs C₂H₅OH (−1367 kJ/mol) vs H₂ (−286 kJ/mol); compare energy density per unit mass |
 | Heat released by metal displacement | Zn + CuSO₄ is exothermic → the greater the reactivity difference, the more heat (Mg + CuSO₄ > Zn + CuSO₄ > Fe + CuSO₄) |
 
----
-
-
 ## 9️⃣ 通过"氧化还原识别与配平"连接的组合 (️⃣ Combinations Linked by "Redox Identification and Balancing")
-
 任何涉及电子转移的反应都可以要求判断氧化剂/还原剂、标氧化数、写半反应。
 Any reaction involving electron transfer may require identifying oxidising/reducing agents, assigning oxidation numbers, or writing half-equations.
 
@@ -211,9 +178,6 @@ Any reaction involving electron transfer may require identifying oxidising/reduc
 | Halogen displacement + redox | 8.3 + 6.4 | Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂: Cl₂ is the oxidising agent (oxidation number 0 → −1, reduced) |
 | Metal corrosion + redox | 9.5 + 6.4 | Rusting: Fe → Fe²⁺ + 2e⁻ (oxidation), O₂ + 2H₂O + 4e⁻ → 4OH⁻ (reduction) |
 
----
-
-
 ## 🔟 通过"有机官能团反应"连接的组合
 
 给定一个有机分子 → 预测反应类型 → 关联实验现象或工业应用。
@@ -230,7 +194,6 @@ Any reaction involving electron transfer may require identifying oxidising/reduc
 
 
 ## 1️⃣1️⃣ 通过"数据表格设计与处理"连接的组合 (️⃣ Combinations Linked by "Calculation")
-
 任何多次测量的实验都可以要求**设计数据表**并**处理数据**。
 Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
@@ -250,11 +213,7 @@ Any topic involving **mass, moles, concentration, gas volume, yield, or purity**
 | Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
 | Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
 
----
-
-
 ## 1️⃣2️⃣ 通过"误差分析与实验改进"连接的组合 (️⃣ Combinations Linked by "Calculation")
-
 Paper 5/6 高频考点：计算百分比误差、识别系统/随机误差、提出改进。
 Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
@@ -275,11 +234,7 @@ Any topic involving **mass, moles, concentration, gas volume, yield, or purity**
 | Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
 | Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
 
----
-
-
 ## 1️⃣3️⃣ 通过"安全与风险评估"连接的组合 (️⃣ Combinations Linked by "Calculation")
-
 给定实验方案 → 指出 hazards → 给出 precautions。
 Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
@@ -300,11 +255,7 @@ Any topic involving **mass, moles, concentration, gas volume, yield, or purity**
 | Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
 | Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
 
----
-
-
 ## 1️⃣4️⃣ 通过"信息形式转换与趋势描述"连接的组合 (️⃣ Combinations Linked by "Calculation")
-
 官方 AO2 第一条要求：**translate information from one form to another**（文本 ↔ 表格 ↔ 曲线）。
 Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
@@ -324,11 +275,7 @@ Any topic involving **mass, moles, concentration, gas volume, yield, or purity**
 | Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
 | Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
 
----
-
-
 ## 1️⃣5️⃣ 通过"多步工业流程链补全"连接的组合 (️⃣ Combinations Linked by "Calculation")
-
 流程图填空：原料 → 中间产物 → 产品，每步写条件。
 Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
@@ -348,11 +295,7 @@ Any topic involving **mass, moles, concentration, gas volume, yield, or purity**
 | Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
 | Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
 
----
-
-
 ## 1️⃣6️⃣ 通过"物理性质 vs 化学性质鉴别"连接的组合 (️⃣ Combinations Linked by "Calculation")
-
 给定混合物 → 先用物理方法分离 → 再用化学检验确认。
 Any topic involving **mass, moles, concentration, gas volume, yield, or purity** can combine with **Stoichiometry (Topic 3)** to form quantitative calculation questions.
 
@@ -371,9 +314,6 @@ Any topic involving **mass, moles, concentration, gas volume, yield, or purity**
 | Yield + reversible reactions | 3.3 + 6.3 | With Haber or Contact process equilibrium yields, calculate actual output or optimise conditions |
 | Gas volume + reaction equation | 3.3 + 3.1 | Deduce stoichiometric ratios from gas volume changes (1 mol = 24 dm³ at r.t.p.) |
 | Solution concentration + reacting mass | 3.3 + 3.2 | Given concentration and volume of reactants, calculate product mass or gas volume |
-
----
-
 
 ## 🔄 综合应用示例：AO2 思维训练流程
 
