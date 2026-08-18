@@ -233,6 +233,99 @@ Each extra "because" layer = an extra mark. **For a 6-mark question write 4–6 
 - Fe₂O₃ + 3CO → 2Fe + 3CO₂ (reduction of iron ore)
 - Limestone: CaCO₃ → CaO + CO₂; CaO removes SiO₂ impurity (slag formation).
 
+## B.11 Quantitative experiment templates (P6 — the three compulsory practicals)
+
+**① Water of crystallisation**:
+```
+1. Weigh the empty crucible (record m₁).
+2. Add the hydrated copper(II) sulfate crystals and weigh (m₂) → mass of crystals = m₂ − m₁.
+3. Heat until the blue crystals turn white, cool, then weigh.
+4. Repeat "heat → cool → weigh" until the mass is constant (weigh to constant mass).
+5. Mass of anhydrous salt = final mass − m₁; mass of water = m₂ − final mass.
+6. Calculate x: n(CuSO₄) : n(H₂O) = m/M ratio → simplest whole-number ratio.
+```
+Marks: constant mass, units, x calculation shown, errors (incomplete heating → x too small; over-heating/decomposition → x too large).
+
+**② Titration**:
+```
+1. Transfer 25.0 cm³ of alkali to the conical flask using a pipette.
+2. Add 2–3 drops of indicator.
+3. Fill the burette with acid; record the initial burette reading.
+4. Add the acid dropwise, swirling the flask; slow down near the end-point.
+5. Stop at the sudden colour change; record the final burette reading.
+6. Repeat until two readings differ by ≤ 0.1 cm³ (concordant results); take the average.
+```
+Marks: initial/final readings, concordant results, average volume, n = cV calculation, units (mol/dm³). Table: `Trial | Initial / cm³ | Final / cm³ | Volume used / cm³ | Average`.
+
+**③ Rate of reaction**:
+- Gas volume: gas syringe, record volume every second → plot V–t curve.
+- Mass loss: conical flask + cotton wool on a balance (insulate against heat loss).
+- Turbidity: sodium thiosulfate + acid, time the cross disappearing.
+- Table: `Time / s | Volume of gas / cm³`; gradient = rate.
+
+## B.12 Electrolysis template (products + electrode equations)
+
+**Product-prediction in three steps**:
+```
+① Identify the ions: molten → only its own ions; aqueous → also H⁺ / OH⁻.
+② Cathode (−): positive ions gain electrons; H⁺ competes with metal ions → metals below Zn in the reactivity series (e.g. Cu²⁺, Ag⁺) are discharged first.
+③ Anode (+): negative ions lose electrons; OH⁻ competes with halide ions → concentrated halide solutions give the halogen, dilute solutions give O₂.
+```
+**Half-equation writing** (electrons conserved):
+- Cathode: Cu²⁺ + 2e⁻ → Cu
+- Anode: 2Cl⁻ → Cl₂ + 2e⁻
+- Aqueous cathode: 2H⁺ + 2e⁻ → H₂; anode: 4OH⁻ → O₂ + 2H₂O + 4e⁻
+
+**Answer phrase**: "At the cathode, Cu²⁺ ions gain electrons and are reduced to copper metal." (cathode = gain + reduced; anode = lose + oxidised — always include the redox language)
+
+## B.13 Equilibrium template (Le Chatelier in three steps)
+
+```
+Step 1 Identify the change: temperature ↑↓ / pressure ↑↓ / concentration ↑↓ / catalyst (catalyst does NOT change the position!)
+Step 2 State the shift: "The equilibrium shifts to the left/right to oppose the change."
+   - Temperature ↑ → shifts in the endothermic direction
+   - Pressure ↑ → shifts towards fewer moles of gas
+   - Concentration of X ↑ → shifts in the direction that uses up X
+Step 3 State the result: yield ↑/↓, colour change, concentration change.
+```
+**All-purpose sentence**: "Increasing the pressure favours the forward reaction because it produces fewer moles of gas, so the yield of ammonia increases." (change → reason → result; missing any element loses marks)
+
+## B.14 Organic reaction-type template (decision flow)
+
+```
+Look at the functional group / conditions →
+   Alkane + halogen + UV light   → substitution
+   Alkene + bromine water/H₂/H₂O → addition
+   Alkene monomers               → addition polymerisation
+   Alcohol + carboxylic acid + conc. H₂SO₄, heat → esterification
+   Alcohol + oxidising agent     → oxidation to carboxylic acid
+   Long-chain hydrocarbon + heat/catalyst → cracking
+   Glucose + yeast, anaerobic    → fermentation
+```
+**Naming template**: prefix (meth- 1C / eth- 2C / prop- 3C / but- 4C) + suffix (-ane / -ene / -ol / -anoic acid).
+
+## B.15 Periodic table comparison template (Group I vs Group VII)
+
+**Down-group trend sentences** (for describe questions):
+- "As you go **down Group I**, the reactivity **increases** because the outer electron is further from the nucleus and is lost more easily."
+- "As you go **down Group VII**, the reactivity **decreases** because the atoms get larger and it is harder to gain an electron."
+- Similarity: "Both Group I and Group VII elements form ions with a **stable electronic configuration** (noble gas structure)."
+
+**Comparison**: "Group I metals lose one electron to form +1 ions, whereas Group VII non-metals gain one electron to form −1 ions."
+
+## B.16 6-mark question structure (Describe and Explain combined)
+
+```
+Allocation: observation (1–2 marks) → theory (2–3 marks) → link/conclusion (1–2 marks)
+Layout:
+  ① Open with the data/phenomenon from the question (describe part, quote given information).
+  ② Use because / this is due to to bring in theory (particle theory / collision theory / energy).
+  ③ One independent mark-point per sentence, each containing a keyword.
+  ④ Close with a trend or conclusion sentence.
+Template: "As X increases, Y increases. This is because ... (theory). Therefore ... (conclusion)."
+```
+**Warning**: "It increases because of heat" = 0 marks (no theory link); one unbroken paragraph = examiner cannot find the mark-points.
+
 ---
 
 # Part C — Mark Scheme Language
@@ -315,6 +408,45 @@ Each extra "because" layer = an extra mark. **For a 6-mark question write 4–6 
 | reject extra answers | extra wrong answers may lose marks | write only what you are sure of (MCQ / fill-in) |
 | no marks without working | calculations need working | three-step layout |
 | allow | acceptable alternatives | synonyms usually fine (e.g. sulfate/sulphate) |
+
+## C.8 Rejected phrasings (write these and you lose the mark)
+
+| ❌ Reject | ✅ Score | Why |
+|---|---|---|
+| "put a lit match in it" (gas test) | "Place a glowing/lighted splint ..." | Precision: O₂ needs a *glowing* splint; H₂ needs a *lighted* splint |
+| "limewater goes white" | "limewater turns milky/cloudy" | CIE uses *milky* |
+| "the reaction is hot" | "the temperature rises / it is exothermic" | Observations in temperature language; conclusions in energy language |
+| "water is H2O with 2 hydrogen and 1 oxygen" | "a water molecule contains two hydrogen atoms and one oxygen atom" | Chemical phrasing (molecules vs atoms) |
+| Definition missing a keyword (e.g. mole = "6.02×10²³") | Full definition: "amount of substance containing ... particles" | Definitions are marked by keywords |
+| "it dissolves" (for a precipitate) | "a precipitate forms / a solid is formed" | Inaccurate observation |
+| Unbalanced equation | Balanced symbol equation | Balancing is the minimum |
+| Calculation answer with no unit | Answer + unit (mol, dm³, mol/dm³) | Units carry their own mark |
+| "the catalyst speeds it up" (explain) | "provides an alternative pathway with lower activation energy" | Mechanism needed for full marks |
+| "bubbles appear" (comparison) | "more/faster bubbles appear when ..." | Comparisons must state the comparison |
+
+## C.9 High-frequency academic words (make your answers look like a mark scheme)
+
+**Trend verbs**: increases / decreases / rises / falls / remains constant / levels off / reaches a maximum
+**Cause links**: because / this is due to / as a result / therefore / hence / leading to / resulting in
+**Contrast links**: whereas / while / compared with / on the other hand / however
+**Qualifiers**: approximately / about / slightly / significantly / gradually / rapidly
+**Practical language**: repeat and average / to reduce random error / to ensure a fair test / control variable / anomalous result
+
+**Rule**: each because/leading to introduces one separate mark-point; cramming keywords into one sentence scores only 1 mark.
+
+## C.10 Long-answer strategy (time and mark maximisation)
+
+| Paper | Marks / time | Pace | Strategy |
+|---|---|---|---|
+| MCQ (P2) | 40 / 45 min | ≤ 1 min per question | Answer the easy ones first, flag uncertain ones, return later |
+| Theory (P4) | 80 / 1h15 | ~1 min per mark | 6-mark questions: write 4–6 points; calculations show working |
+| Practical (P6) | 40 / 1h | draw the table first | Table, graph and error templates first |
+
+**General rules**:
+- **Never leave blanks**: explain/suggest answers can score if attempted (suggest allows any reasonable answer, even beyond the syllabus).
+- **Match points to marks**: 2-mark question → 2 points; 6-mark → 4–6 points. Extra valid points do not lose marks; too few always do.
+- **Do what you know first**: within a question, skip and return if stuck for 2 minutes.
+- **Final 2 minutes**: re-check calculation units and decimal points only.
 
 ---
 

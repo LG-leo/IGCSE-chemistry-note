@@ -233,6 +233,99 @@ Ionic equation:  Zn(s) + 2H⁺(aq) → Zn²⁺(aq) + H₂(g)
 - Fe₂O₃ + 3CO → 2Fe + 3CO₂（还原）
 - 石灰石：CaCO₃ → CaO + CO₂，除去 SiO₂ 杂质（造渣）
 
+## B.11 定量实验专项模板（P6 必考三大实验，按此结构写拿满分）
+
+**① 结晶水测定（Determining water of crystallisation）**：
+```
+1. 称量空坩埚（记录质量 m₁）
+2. 加入硫酸铜晶体，称量（m₂）→ 晶体质量 = m₂ − m₁
+3. 加热至蓝色变白，冷却后称量
+4. 重复"加热→冷却→称量"直至质量不变（weigh to constant mass）
+5. 无水盐质量 = 最终质量 − m₁；水的质量 = m₂ − 最终质量
+6. 计算 x：n(CuSO₄) : n(H₂O) = m/M 比值 → 最简整数比
+```
+得分点：恒重（constant mass）、单位、x 计算过程、误差来源（加热不充分→x 偏小；加热过度分解→x 偏大）。
+
+**② 滴定（Titration）**：
+```
+1. 用移液管量取 25.0 cm³ 碱液于锥形瓶（pipette → conical flask）
+2. 加 2–3 滴指示剂（indicator）
+3. 酸式滴定管装酸，记录初读数（initial burette reading）
+4. 逐滴加入，边加边摇（swirl），接近终点慢滴
+5. 颜色突变时停止，记录终读数（final burette reading）
+6. 重复至两次读数差 ≤ 0.1 cm³（concordant results），取平均
+```
+得分点：初终读数、concordant（平行读数差≤0.1）、平均体积、n=cV 计算、单位 mol/dm³。表格：`Trial | Initial / cm³ | Final / cm³ | Volume used / cm³ | Average`。
+
+**③ 速率测量（Rate of reaction）**：
+- 气体体积法：注射器（gas syringe）收集，每秒记录体积 → 画 V-t 曲线
+- 质量损失法：锥形瓶+棉花放天平，记录质量损失（放热反应要防热损失）
+- 浊度法：硫代硫酸钠+酸，看十字消失时间（cross disappears）
+- 表格：`Time / s | Volume of gas / cm³`；斜率 = 速率
+
+## B.12 电解答题模板（电极产物 + 电极反应方程式）
+
+**产物判断三步**：
+```
+① 确定离子：熔融物 → 只有自身离子；溶液 → 还有 H⁺ / OH⁻
+② 阴极（cathode, −）：正离子得电子；H⁺ 与金属离子竞争 → 反应活性序在 Zn 以下（含 Cu²⁺、Ag⁺）金属优先析出
+③ 阳极（anode, +）：负离子失电子；OH⁻ 与卤离子竞争 → 浓卤化物溶液放卤素，稀溶液放 O₂
+```
+**电极反应方程式写法**（半反应，电子守恒）：
+- 阴极：Cu²⁺ + 2e⁻ → Cu
+- 阳极：2Cl⁻ → Cl₂ + 2e⁻（失电子写产物侧）
+- 水溶液阴极常见：2H⁺ + 2e⁻ → H₂；阳极：4OH⁻ → O₂ + 2H₂O + 4e⁻
+
+**答题句式**："At the cathode, Cu²⁺ ions gain electrons and are reduced to copper metal."（阴极写得到电子+被还原；阳极写失去电子+被氧化——氧化还原语言必须带）
+
+## B.13 平衡题万能模板（Le Chatelier 三步）
+
+```
+Step 1 识别条件变化：温度↑↓ / 压强↑↓ / 浓度↑↓ / 催化剂（催化剂不改平衡！）
+Step 2 判断移动方向："The equilibrium shifts to the left/right to oppose the change."
+   - 温度↑ → 向吸热方向移动（endothermic direction）
+   - 压强↑ → 向气体摩尔数少的方向（fewer moles of gas）
+   - 浓度↑某物 → 向消耗它的方向
+Step 3 说明结果：产率↑/↓、颜色变化、浓度变化
+```
+**万能句式**："Increasing the pressure favours the forward reaction because it produces fewer moles of gas, so the yield of ammonia increases."（条件 → 原因 → 结果，三要素缺一扣分）
+
+## B.14 有机反应类型判断模板（流程图）
+
+```
+看官能团/反应条件 →
+  烷烃 + 卤素光照        → 取代（substitution）
+  烯烃 + 溴水/氢气/水     → 加成（addition）
+  烯烃单体               → 加聚（addition polymerisation）
+  醇 + 羧酸 + 浓硫酸加热  → 酯化（esterification）
+  醇 + 氧化剂             → 氧化成羧酸（oxidation）
+  长链烃 + 高温/催化剂    → 裂化（cracking）
+  葡萄糖 + 酵母 无氧      → 发酵（fermentation）
+```
+**命名模板**：前缀（meth- 1C / eth- 2C / prop- 3C / but- 4C）+ 后缀（-ane 烷 / -ene 烯 / -ol 醇 / -anoic acid 羧酸）。
+
+## B.15 周期表对比描述模板（Group I vs Group VII）
+
+**同族递变句式**（describe 题直接用）：
+- "As you go **down Group I**, the reactivity **increases** because the outer electron is further from the nucleus and is lost more easily."（碱金属向下反应性增强）
+- "As you go **down Group VII**, the reactivity **decreases** because the atoms get larger and it is harder to gain an electron."（卤素向下减弱）
+- "Both Group I and Group VII elements form ions with a **stable electronic configuration** (noble gas structure)."（相似点）
+
+**对比句式**："Group I metals lose one electron to form +1 ions, whereas Group VII non-metals gain one electron to form −1 ions."（用 whereas 对比）
+
+## B.16 6 分长答题结构模板（Describe and Explain 混合题）
+
+```
+分配：现象/观察（1–2 分）→ 理论解释（2–3 分）→ 链接/结论（1–2 分）
+写法：
+  ① 用题目数据/现象开头（describe 部分，引用题给信息）
+  ② 用 because / this is due to 引出理论（粒子理论/碰撞理论/能量）
+  ③ 每句一个独立得分点，含关键词
+  ④ 最后一句总结趋势或结论
+模板句："As X increases, Y increases. This is because ... (theory). Therefore ... (conclusion)."
+```
+**反例警示**：只写 "It increases because of heat" = 0 分（无理论链接）；答案写成一段没有分点 = 判卷难找给分词，容易漏分。
+
 ---
 
 # Part C — Mark Scheme 语言（判分固定表述）
@@ -315,6 +408,45 @@ Ionic equation:  Zn(s) + 2H⁺(aq) → Zn²⁺(aq) + H₂(g)
 | reject extra answers | 多余错误答案可能不得分 | 选择题/填空题只写确定的 |
 | no marks without working | 计算无过程不给满分 | 三步式书写 |
 | allow | 可接受替代表述 | 同义词通常可以（如 sulfate/sulphate） |
+
+## C.8 常见不得分表述（reject 案例——写这些会丢分）
+
+| ❌ 错误表述（reject） | ✅ 正确表述（得分） | 原因 |
+|---|---|---|
+| "put a lit match in it"（测气体） | "Place a glowing/lighted splint ..." | 用词必须精确：测 O₂ 是 glowing splint，测 H₂ 是 lighted splint |
+| "limewater goes white" | "limewater turns milky/cloudy" | CIE 固定用 milky |
+| "the reaction is hot" | "the temperature rises / it is exothermic" | 现象描述用温度语言，结论用能量语言 |
+| "water is H2O with 2 hydrogen and 1 oxygen" | "a water molecule contains two hydrogen atoms and one oxygen atom" | 措辞需化学化（分子 vs 原子） |
+| 定义题漏关键词（如 mole 只写 "6.02×10²³"） | 完整定义含 "amount of substance containing ... particles" | 定义按关键词给分 |
+| "it dissolves"（描述沉淀生成） | "a precipitate forms / a solid is formed" | 现象描述不准确 |
+| 方程式未配平 | 配平的符号方程式 | 配平是最低要求 |
+| 计算答案无单位 | 答案 + 单位（mol、dm³、mol/dm³） | 单位单独给分 |
+| "the catalyst speeds it up"（explain 题） | "provides an alternative pathway with lower activation energy" | 只写结果不写机理 = 只得部分分 |
+| "bubbles appear"（对比实验） | "more/faster bubbles appear when ..." | 对比实验必须写对比关系 |
+
+## C.9 高频学术给分词（连接词/动词——让答案像 mark scheme）
+
+**趋势/变化动词**：increases / decreases / rises / falls / remains constant / levels off / reaches a maximum
+**因果连接词**：because / this is due to / as a result / therefore / hence / leading to / resulting in
+**对比连接词**：whereas / while / compared with / on the other hand / however
+**程度词**：approximately / about / slightly / significantly / gradually / rapidly
+**实验用语**：repeat and average / to reduce random error / to ensure a fair test / control variable / anomalous result
+
+**使用规则**：每个 because/leading to 后面跟一个独立得分点；一句话里只放一个关键词（关键词集中在一句 = 判卷只给 1 分）。
+
+## C.10 长答题策略（时间分配与得分最大化）
+
+| 题型 | 分值 | 建议用时 | 策略 |
+|---|---|---|---|
+| 选择题（P2） | 40 分 / 45 min | 每题 ≤ 1 min | 先做会做的，标记不确定的，最后回查 |
+| 理论题（P4） | 80 分 / 1h15 | 约 1 分/分 | 6 分题写 4–6 点；计算题显示过程 |
+| 实验题（P6） | 40 分 / 1h | 表格先画好 | 数据表、画图、误差分析模板先写 |
+
+**通用规则**：
+- **别留空**：explain/suggest 题写了就可能得分（suggest 题允许超纲合理答案）
+- **按分值分配要点**：2 分题写 2 个点，6 分题写 4–6 个点——多写有效点不扣分，少写必扣分
+- **先答熟悉的**：大题内部按小题顺序做，卡住 2 分钟直接跳
+- **复查单位**：最后 2 分钟专查计算题单位和小数点
 
 ---
 
