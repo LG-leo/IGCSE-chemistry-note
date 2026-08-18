@@ -1,0 +1,197 @@
+# IGCSE Chemistry — Paper 6 Mock Exam (Full Paper with Mark Scheme)
+
+**Candidate instructions**
+- Time: 1 hour. Total: 40 marks.
+- This is a **self-written mock** in the exact format of CAIE 0620/0971 Paper 6 (Alternative to Practical). It is NOT an official past paper.
+- Answer all questions. For calculations, show your working.
+- The Qualitative Analysis Notes (ions and gases) would be provided with the real paper.
+
+---
+
+## Question 1 — Rate of reaction (15 marks)
+
+Sodium thiosulfate solution reacts with dilute hydrochloric acid:
+
+Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + SO₂(aq) + S(s) + H₂O(l)
+
+The solid sulfur makes the mixture cloudy. A student investigates how the **concentration** of sodium thiosulfate affects the rate of this reaction. A black cross is drawn on paper under the flask; the student times how long it takes for the cross to disappear.
+
+(a) State what the student measures in this experiment and why the time taken is used as a measure of rate. [2]
+
+(b) The student uses 5.0 g/dm³, 10.0 g/dm³, 15.0 g/dm³ and 20.0 g/dm³ sodium thiosulfate solutions. State **two** variables that must be kept constant. [2]
+
+(c) Design a table to record the results of this experiment. Include columns for: concentration of sodium thiosulfate, time taken, and a calculated value that allows rate to be compared fairly. [3]
+
+(d) (i) State how the rate changes as the concentration increases. [1]
+(ii) Explain your answer to (d)(i) in terms of the collision theory. [3]
+
+(e) Suggest **two** improvements to this experiment that would reduce the error in the time measurement. [2]
+
+(f) In a second experiment the student heats the thiosulfate solution before adding the acid. State one safety precaution needed and explain why. [2]
+
+## Question 2 — Water of crystallisation (10 marks)
+
+A student finds the value of x in the formula of hydrated copper(II) sulfate, CuSO₄·xH₂O.
+
+(a) (i) State what happens to the colour of the crystals when they are heated. [1]
+(ii) Name the piece of equipment used to heat the crystals. [1]
+
+(b) The student heats the crystals, then cools and weighs them. This is repeated until the mass is constant. Explain why the heating, cooling and weighing is repeated. [2]
+
+(c) The student obtains these results:
+- Mass of empty crucible = 18.40 g
+- Mass of crucible + hydrated crystals = 20.90 g
+- Mass of crucible + anhydrous salt = 20.00 g
+
+(i) Calculate the mass of hydrated crystals used. [1]
+(ii) Calculate the mass of anhydrous CuSO₄ formed. [1]
+(iii) Calculate the mass of water removed. [1]
+(iv) Use your answers to calculate x (Mr: CuSO₄ = 160, H₂O = 18). [3]
+
+## Question 3 — Identification of gases (8 marks)
+
+Three gas jars are labelled A, B and C and contain, in random order: oxygen, carbon dioxide and hydrogen.
+
+(a) Describe a test, using limewater, to identify which jar contains carbon dioxide, and state the positive result. [2]
+
+(b) Describe how to distinguish between the remaining two gases using a burning splint, and state the positive results. [3]
+
+(c) A fourth gas, ammonia, is added to the set. Describe the test for ammonia and state the positive result. [2]
+
+(d) State one reason why the gas tests for oxygen and hydrogen cannot both be carried out with a **glowing** splint. [1]
+
+## Question 4 — Planning an experiment (7 marks)
+
+A student wants to investigate how **temperature** affects the rate of reaction between magnesium ribbon and dilute hydrochloric acid.
+
+Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)
+
+(a) State the independent variable and the dependent variable in this investigation. [2]
+
+(b) State **two** variables that must be kept constant. [2]
+
+(c) Describe how the rate of this reaction could be measured. [2]
+
+(d) State one safety precaution and explain why it is needed. [1]
+
+---
+
+# MARK SCHEME (40 marks)
+
+## Question 1 (15)
+
+(a) [2]
+- Time for the cross to disappear / time for the mixture to become cloudy. (1)
+- The shorter the time, the faster the rate (inverse relationship: rate ∝ 1/time). (1)
+- *Allow: "rate = 1/time" explicitly.*
+
+(b) [2] Any two from:
+- Volume of thiosulfate solution (1)
+- Volume/concentration of hydrochloric acid (1)
+- Temperature of the solutions (1)
+- Same flask / same cross / same person watching / same endpoint definition (1)
+- *Reject: "amount of thiosulfate" without specifying volume.*
+
+(c) [3]
+| Concentration of sodium thiosulfate / g dm⁻³ | Time taken for cross to disappear / s | Rate = 1/time / s⁻¹ |
+|---|---|---|
+| 5.0 | | |
+| 10.0 | | |
+| 15.0 | | |
+| 20.0 | | |
+- Correct column headings with **quantity/unit** format (1 for headings, 1 for units).
+- All three columns present (1).
+- The rate column uses 1/time (1).
+- *Allow: results table with correct headings, even if rate column expressed as 1/time.*
+
+(d) (i) [1] Rate increases / time decreases.
+(ii) [3]
+- Higher concentration → more thiosulfate particles in the same volume. (1)
+- Particles are closer together, so collisions are more frequent. (1)
+- More successful collisions per unit time → higher rate. (1)
+- *Allow: "more particles per unit volume" for mark 1. Reject: "more particles" alone (volume not specified).*
+
+(e) [2] Any two from:
+- Use a colourimeter / light sensor instead of human eye (more precise endpoint). (1)
+- Use the same person to judge the endpoint every time / define endpoint identically. (1)
+- Repeat each concentration and take an average. (1)
+- Use a thermometer to check the temperature stays constant. (1)
+
+(f) [2]
+- Wear eye protection / goggles (because acid is corrosive/irritant, or hot solution could splash). (1)
+- Explanation linked to the stated hazard. (1)
+- *Allow: "do not look directly into the flask" if justified by hot vapour. Allow: handle with tongs/gloves (hot glassware).*
+
+## Question 2 (10)
+
+(a) (i) [1] Blue crystals turn white (grey/colourless).
+(ii) [1] Crucible (on a pipe-clay triangle over a Bunsen burner) — allow "evaporating basin" if justified; allow "Bunsen burner" only if clearly the heating device.
+
+(b) [2]
+- To make sure all the water has been removed (1)
+- The mass is constant when no more water is being lost — heating stops only then. (1)
+- *Allow: "to ensure complete dehydration" for 1 mark. Reject: "to make it cool" alone.*
+
+(c) (i) [1] 20.90 − 18.40 = 2.50 g
+(ii) [1] 20.00 − 18.40 = 1.60 g
+(iii) [1] 2.50 − 1.60 = 0.90 g
+(iv) [3]
+- n(CuSO₄) = 1.60/160 = 0.010 mol (1)
+- n(H₂O) = 0.90/18 = 0.050 mol (1)
+- x = 0.050/0.010 = 5 (1)
+- *ecf allowed from (c)(i)–(iii). Correct answer without working = 1 mark only (must show the mole ratio).*
+
+## Question 3 (8)
+
+(a) [2]
+- Bubble the gas through limewater (1)
+- Positive: limewater turns milky/cloudy (white precipitate) (1)
+- *Reject: "turns white" without milky/cloudy. Reject: "add limewater" (must be bubbling through).*
+
+(b) [3]
+- Insert a burning (lighted) splint into each jar (1)
+- Hydrogen: squeaky pop (1)
+- Oxygen: splint relights / burns more brightly (1)
+- *Reject: glowing splint for H₂. Allow: relights for oxygen with a glowing splint as an alternative for that gas only.*
+
+(c) [2]
+- Damp red litmus paper turns blue (1)
+- (Or: fumes with concentrated HCl give white smoke — allow.)
+- The gas has a pungent/characteristic smell (1) — *allow as second mark only if litmus test also given.*
+
+(d) [1]
+- Hydrogen does NOT relight a glowing splint (it gives a squeaky pop with a lighted splint), so a glowing splint can only identify oxygen. (1)
+- *Allow: "a glowing splint gives no positive result with hydrogen".*
+
+## Question 4 (7)
+
+(a) [2]
+- Independent: temperature (of the acid / reactants) (1)
+- Dependent: rate of reaction / time for a fixed volume of gas / mass loss per unit time (1)
+
+(b) [2] Any two from:
+- Mass/length of magnesium (1)
+- Volume and concentration of hydrochloric acid (1)
+- Surface area of magnesium (same shape/ribbon) (1)
+
+(c) [2]
+- Use a gas syringe / measuring cylinder over water to collect the hydrogen (1)
+- Measure the volume of gas produced every 10 s (or time to produce a fixed volume, e.g. 20 cm³) (1)
+- *Allow: measure mass loss of the flask on a balance at intervals (1) with the reason: hydrogen escapes (1).*
+
+(d) [1]
+- Wear eye protection: acid is corrosive/irritant (1)
+- *Allow: hydrogen is flammable — no naked flames (1). Allow: handle hot acid with care (1).*
+
+---
+
+## Mark scheme conventions used (CIE style)
+
+| Symbol | Meaning |
+|---|---|
+| (1) | one mark for that point |
+| Allow | alternative acceptable answer |
+| Reject | answer that scores nothing |
+| ecf | error carried forward — follow through from an earlier mistake |
+
+**Total: 40 marks.**
