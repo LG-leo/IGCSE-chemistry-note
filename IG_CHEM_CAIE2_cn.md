@@ -4,7 +4,6 @@
 
 ---
 
-
 ## 2.1 元素、化合物与混合物（Elements, Compounds and Mixtures）
 
 ### 2.1.1 元素（Element）的本质 (The Essence of an Element)
@@ -254,20 +253,6 @@ where $m_i$ is the mass number (or precise atomic mass) of the isotope, and $a_i
 **An intuitive understanding of weighted averages**: Imagine a class where some students weigh 12 kg, some weigh 13 kg, and some weigh 14 kg. If 98.9% of the students weigh 12 kg and only 1.1% weigh 13 kg, the "average weight" will be very close to 12 kg, not the simple average of the three numbers. The situation with isotopes is exactly the same.
 这也解释了为什么氯的相对原子质量为 $35.5$——天然氯由约 75% 的 $^{35}\text{Cl}$ 和约 25% 的 $^{37}\text{Cl}$ 组成。
 This also explains why the relative atomic mass of chlorine is $35.5$ — natural chlorine consists of about 75% $^{35}\text{Cl}$ and about 25% $^{37}\text{Cl}$.
-
-### 2.3.6 质谱法（Mass Spectrometry）的原理简述 (The Principle of Mass Spectrometry)
-虽然 IGCSE 不要求详述质谱仪操作，但其原理对理解同位素至关重要：
-Although IGCSE does not require detailed knowledge of mass spectrometer operation, understanding its principle is crucial for comprehending isotopes:
-1. **电离**：样品原子被转化为正离子（如 $\text{Cl}^+$）
-2. **加速**：离子在电场中加速
-3. **偏转**：离子在磁场中偏转，偏转半径取决于质荷比（$m/z$）
-4. **检测**：不同 $m/z$ 的离子到达检测器的位置不同
-1. **Ionization**: Sample atoms are converted into positive ions (e.g., $\text{Cl}^+$)
-2. **Acceleration**: Ions are accelerated in an electric field
-3. **Deflection**: Ions are deflected in a magnetic field; the deflection radius depends on the mass-to-charge ratio ($m/z$)
-4. **Detection**: Ions with different $m/z$ values reach the detector at different positions
-质谱图中每个**峰**对应一种同位素，**峰高**反映该同位素的相对丰度。这正是确定元素同位素组成和计算 $A_r$ 的实验基础。
-Each **peak** on a mass spectrum corresponds to one isotope, and the **peak height** reflects the relative abundance of that isotope. This is the experimental basis for determining an element's isotopic composition and calculating $A_r$.
 
 ### 2.3.7 同位素的应用（Simple Uses of Isotopes）
 同位素在生活与科技中有广泛的实际应用，IGCSE 考纲要求掌握**简单应用**：
@@ -558,18 +543,6 @@ When an external force is applied to a metal, the **layers of positive ions can 
 金属键是**强相互作用**，熔化需要大量能量来破坏金属离子与电子海之间的吸引力。
 Metallic bonds are **strong interactions**; melting requires a large amount of energy to overcome the attraction between the metal ions and the electron sea.
 
-### 2.7.3 金属晶格的紧密堆积 (Close Packing in Metal Crystals)
-纯金属的原子倾向于以最紧密的方式堆积，最常见的结构包括：
-The atoms of pure metals tend to pack together as closely as possible. The most common structures include:
-- **面心立方（Face-Centered Cubic, FCC）**：如 Cu, Al, Ag, Au
-- **体心立方（Body-Centered Cubic, BCC）**：如 Fe, Na, K
-- **六方密堆积（Hexagonal Close-Packed, HCP）**：如 Mg, Zn, Ti
-- **Face-Centered Cubic (FCC)**: e.g., Cu, Al, Ag, Au
-- **Body-Centered Cubic (BCC)**: e.g., Fe, Na, K
-- **Hexagonal Close-Packed (HCP)**: e.g., Mg, Zn, Ti
-这些堆积方式的**配位数**（每个原子最近的邻居数）高达 12（FCC 和 HCP）或 8（BCC），体现了金属键的**非方向性**特点——这是与共价键（方向性极强）和离子键（方向性部分）的重要区别。
-The **coordination numbers** (the number of nearest neighbors for each atom) in these packing arrangements are as high as 12 (FCC and HCP) or 8 (BCC). This reflects the **non-directional** nature of the metallic bond — a key difference from covalent bonds (highly directional) and ionic bonds (partially directional).
-
 ## ★ Topic 2 核心思想总结
 
 Topic 2 建立了一个从**原子尺度**理解物质世界的完整框架：
@@ -592,5 +565,3 @@ Let me first review the full Topic 3 content from the syllabus to ensure compreh
 好的，以下是针对 **Topic 3 — Stoichiometry（化学计量学）** 的超详细深度原理扩展。全文**无例题**，聚焦于每一个概念的**本质内涵、逻辑推导、适用范围和内在联系**。
 
 ---
-
-

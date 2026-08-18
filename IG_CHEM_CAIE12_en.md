@@ -58,8 +58,6 @@ Measuring cylinders are used for approximate volume measurements. Their design i
 **Gas Syringe**:
 A gas syringe is a specialised instrument for measuring **gas volumes**. Its core structure is a sealed glass barrel with a plunger. When gas enters the syringe through tubing, it pushes the plunger outward, and the volume is read from the scale. The greatest advantage of the gas syringe is that it allows **real-time monitoring** of gas production within a **closed system**, making it suitable for reaction rate studies. Typical capacities are $100\,\text{cm}^3$ or $50\,\text{cm}^3$, with a scale division of $1\,\text{cm}^3$.
 
-
-
 If the temperature changes during the experiment, even if the amount of substance $n$ remains constant, the volume $V$ will change due to variations in $T$. Therefore, when comparing volume readings at different times, the temperature must be kept constant, or a temperature correction must be applied.
 
 ### 12.1.6 Principles for Evaluating Experimental Methods
@@ -371,9 +369,6 @@ Crystallisation can only occur from a **supersaturated solution**. Supersaturati
 
 **Nucleation**:
 The first step of crystallisation is the formation of a **nucleus** — solute molecules randomly collide and aggregate in solution to form extremely small ordered assemblies. Nucleation must overcome an **energy barrier**, because the newly formed solid-liquid interface requires additional surface energy. The magnitude of this energy barrier is described by the **Gibbs-Thomson relation**:
-
-
-Where $\gamma$ is the interfacial tension, $V_m$ is the molar volume, and $S$ is the supersaturation ratio. The greater the supersaturation, the lower the energy barrier, and the faster the nucleation rate.
 
 **Crystal Growth**:
 Once nuclei are formed, solute molecules diffuse from the solution to the crystal surface and embed themselves into the crystal lattice, gradually enlarging the crystal. The rate of crystal growth is controlled by two factors:
@@ -910,4 +905,3 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 **Example**: if the chromatogram of a mixture separates into three spots of different colours with $R_f$ values 0.25, 0.50 and 0.75, the mixture contains at least three different components.
 
 ---
-

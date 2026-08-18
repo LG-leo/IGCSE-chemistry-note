@@ -621,4 +621,3 @@ $$ 2\text{Al} + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2 $$
 **Ionic equation**: $2\text{M}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{M}^+(aq) + 2\text{OH}^-(aq) + \text{H}_2(g)$
 
 ---
-

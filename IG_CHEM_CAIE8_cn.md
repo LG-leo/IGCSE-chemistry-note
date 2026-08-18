@@ -1,6 +1,5 @@
 # TOPIC 8: The Periodic Table — 元素周期表（深度扩展）
 
-
 ## 8.1 周期表的编排原理 (The Arrangement of Elements — Foundational Principles)
 
 ### 8.1.1 历史脉络：从门捷列夫到现代周期表 (Historical Trajectory: From Mendeleev to the Modern Periodic Table)
@@ -766,5 +765,3 @@ From Na → Cl, the **acid-base character** of the oxides changes regularly — 
 | **应用** | 位置 → 性质预测 | 金属/非金属、化合价、键型、反应类型 |
 
 ---
-
-

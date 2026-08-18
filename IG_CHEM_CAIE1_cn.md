@@ -6,7 +6,6 @@
 
 ---
 
-
 # 📋 考纲综合整理 — 全书总览
 
 本笔记完全覆盖 Cambridge IGCSE Chemistry 0620 的全部 12 大主题，以下为完整知识框架：
@@ -32,14 +31,11 @@
 
 ---
 
-
 # TOPIC 1: States of Matter — 物质状态深度原理全解析
 
 ---
 
-
 ## 一、物质三态的本质：从微观到宏观的全景透视
-
 
 ### 1.1 物质三态的定义性差异 (Defining Differences of the Three States)
 物质之所以呈现出固态、液态、气态这三种截然不同的宏观形式，根源在于**微观粒子的三大特征**：**间距**、**排列方式**和**运动模式**。这三者之间并非独立，而是紧密交织、互为因果。
@@ -110,7 +106,6 @@ When a liquid is heated above its boiling point, the thermal kinetic energy of p
 - **Low density**: The number of particles per unit volume is far less than in solids and liquids.
   $$\bar{E}_k = \frac{3}{2}kT\quad\text{(或写作 }E=\tfrac{3}{2}kT\text{)}$$
     其中 $k$ 为玻尔兹曼常数，$T$ 为绝对温度。这说明温度升高 → 平均动能增大。
-  - **速度与温度/质量的关系（定性）**：气体粒子的典型速率与温度的平方根成正比、与质谱平方根成反比，可总结为 $v\propto\sqrt{T/m}$（IGCSE 可作定性理解）。因此在同温下，质量较小的分子（如 H2）移动得更快，质量较大的分子（如 O2）较慢。
   - **与扩散/Graham 定律的联系**：轻分子扩散更快，温度升高也会加快扩散速率；这与 Graham 定律和动能理论的定性结论一致。
   - **简单示例（定性）**：在相同温度下，氢气分子的平均速率远大于氧气，因此氢气在空气中扩散更快，漏气更快。
 **宏观表现**：
@@ -211,7 +206,6 @@ $$\Delta H_{sub} = \Delta H_{fus} + \Delta H_{vap}$$
 - **金属**：需要克服金属键，但通常不如离子键那么强；
 - **简单分子**：只需要克服分子间作用力，远比破坏共价键容易，因此熔沸点低。
 
-
 ### 1.2.4 盐让冰融化：凝固点降低的微观真相 (Freezing Point Depression: Why Salt Melts Ice)
 当盐加入冰上并与冰水接触时，部分盐先溶解于冰面的薄层水中，生成 Na+ 和 Cl- 离子。溶液中的离子会干扰水分子互相排列成六方晶格的能力，使得液态水重新凝固成冰变得更困难。这种干扰意味着冰的**凝固点（冰点）**下降到 0°C 以下。
 When salt is spread on ice and comes into contact with the thin layer of water on the ice surface, the salt dissolves into Na$^+$ and Cl$^-$ ions. These ions disrupt the ability of water molecules to arrange themselves into the regular hexagonal crystal lattice of ice. As a result, liquid water becomes more difficult to freeze, and the freezing point drops below $0^\circ$C.
@@ -221,24 +215,13 @@ When salt is spread on ice and comes into contact with the thin layer of water o
 - The dissolved ions interfere with the formation of a stable ice lattice.
 - The equilibrium temperature between ice and liquid water decreases as the number of solute particles increases.
 - Therefore, salt water has a lower freezing point than pure water, so ice can melt even at temperatures around or below $0^\circ$C.
-从化学势角度看，溶液中的水分子化学势低于纯水，冰的稳定温度被降低，这就是所谓的**冰点降低**。这是一个典型的**胶体和溶液的共性效应**（colligative effect）：依赖于溶质粒子数量，而不是溶质的种类。
-This phenomenon is a classic example of a **colligative effect**: it depends on the number of solute particles, not on their chemical identity. In an ideal dilute solution, the freezing point depression is proportional to the molal concentration of solute particles:
-更直观地说，NaCl 溶解形成的离子会“占据”水分子周围的空间，使一部分水分子无法参与形成六方晶格。结果只有在更低温度时，剩余的自由水分子才有足够的能量排成冰晶，从而使整个溶液的冻结温度下降。
-$$\Delta T_f = i K_f m$$
-这一效应也解释了为什么不同溶质的冰点降低能力不同：离子数量越多、溶解度越高，单位溶液中可形成的溶质粒子越多，冰点降低越明显。例如，CaCl2 溶于水后生成 3 个离子，降低冰点的效果通常强于 NaCl 的 2 个离子。
-where $i$ is the van 't Hoff factor (the number of particles produced per formula unit), $K_f$ is the freezing point depression constant, and $m$ is the molal concentration.
 实际中，NaCl 能把冰点降到约 -10°C 左右；若要更低温度则要用更多离子数的盐如 CaCl2 或 MgCl2。这也说明“撒盐融冰”并非无限制：当温度远低于盐水的冰点时，盐也无法继续融化冰。
-For NaCl, $i \approx 2$ because it produces two ions. For a non-electrolyte such as sugar, $i = 1$. That is why salt lowers the freezing point of water much more effectively than sugar at the same molal concentration.
 另一个常见的考题变式是比较不同溶质的效果：例如糖类溶液也会降低冰点，但因为它们只产生一个溶质颗粒（不离子化），冰点降低效应远弱于同浓度的 NaCl。这说明冰点降低是由**溶质颗粒数**决定，而不是由“化学性质好坏”决定。
 In practice, NaCl can lower the freezing point of water to around $-10^\circ$C. Salting ice will not keep melting forever; if the temperature falls well below the freezing point of the salt solution, the salt will no longer prevent freezing.
-从更宽的视角看，这一现象属于溶液的“共沸点降低”效应。对于理想稀溶液，冰点降低与溶质摩尔浓度成正比：
 **Standard exam answer**: *Salt lowers the freezing point of water below 0°C, so ice melts.*
-$$\Delta T_f = iK_f m$$
 **Extended answer**: *NaCl dissolves into ions which disrupt the formation of ice crystals, so the freezing point of the solution drops and the ice melts at temperatures where pure water would stay frozen.*
-其中 $i$ 是溶质离子化因子，$K_f$ 是溶剂的冰点降低常数，$m$ 是溶质的摩尔浓度。虽然 IGCSE 不要求记公式，但这个关系说明了为何 NaCl（$i=2$）比糖类溶质更有效。
 **考法**：问“冬天撒盐为什么融冰？”标准答：*Salt lowers the freezing point of water below 0°C, so ice melts.*
 **扩展答法**：*NaCl dissolves into ions which disrupt the formation of ice crystals, so the freezing point of the solution drops and the ice melts at temperatures where pure water would stay frozen.*
-从溶液热力学角度看，溶质粒子进入水中后降低了水分子的蒸汽压，使得溶液在同一温度下更难凝结成固体。这与冰点降低的实验表现一致：盐水的凝固点远低于 0°C，甚至可降到 -10°C 或更低，具体取决于盐的浓度和类型。
 
 ### 1.2.5 蒸发（Evaporation）vs 沸腾（Boiling）——两个截然不同的过程 (Evaporation vs. Boiling — Two Fundamentally Different Processes)
 这两个概念经常被混淆，但它们有本质区别：
@@ -394,7 +377,6 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 | 读数间隔过长 | 错过平台期的准确温度 | 在接近熔点时每 15 秒读数一次 |
 | 温度计接触试管壁 | 读数偏近水浴温度 | 确保温度计悬在硬脂酸中央 |
 
-
 问：为什么加热/冷却曲线上会出现温度不变的水平段？
 答：*Energy is being used to overcome intermolecular forces / change the state, not to increase the kinetic energy of particles.*
 
@@ -402,7 +384,6 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 答：*When all solid has melted, the temperature starts to rise again because the energy supplied now increases kinetic energy.*
 
 ---
-
 
 ### 1.4 气体体积与温度、压强的深度原理 (Deep Principles of Gas Volume, Temperature, and Pressure)
 
@@ -438,37 +419,12 @@ Diffusion is the spontaneous migration of particles from regions of high concent
 
 扩散的速率由**扩散系数 (Diffusion Coefficient, $D$)** 和**浓度梯度**共同决定。浓度梯度越大，扩散驱动力越强，扩散速率越快。温度升高时，扩散系数增大，扩散速率加快。
 
-
-### 1.5.3 Graham 扩散定律的深度原理解析 (Deep Derivation of Graham's Law of Diffusion)
-Graham 扩散定律的定量表述：
-Graham's Law of Diffusion is quantitatively expressed as:
-$$\frac{\text{Rate}_1}{\text{Rate}_2} = \sqrt{\frac{M_{r2}}{M_{r1}}}$$
-这个定律可以从**动能理论**推导出来：
-This law can be derived from **kinetic theory**:
-在相同温度下，不同气体粒子的**平均动能相等**：
-At the same temperature, particles of different gases have **equal average kinetic energy**:
-$$\frac{1}{2}m_1v_1^2 = \frac{1}{2}m_2v_2^2$$
-因此：
-Therefore:
-$$\frac{v_1}{v_2} = \sqrt{\frac{m_2}{m_1}} = \sqrt{\frac{M_{r2}}{M_{r1}}}$$
-由于扩散速率正比于粒子平均速度，因此扩散速率与相对分子质量的平方根成反比，即：
-Since diffusion rate is proportional to average particle velocity, the diffusion rate is inversely proportional to the square root of relative molecular mass.
-$$\text{Rate} \propto \frac{1}{\sqrt{M_r}}$$
+### 1.5.3 分子质量对扩散速率的影响（定性）(Effect of Molecular Mass on Diffusion Rate)
 **Practical implication**: Hydrogen ($M_r = 2$) diffuses $\sqrt{32/2} = \sqrt{16} = 4$ times faster than oxygen ($M_r = 32$). This is why hydrogen-filled balloons deflate much faster than air-filled balloons.
 这就是扩散“跑得快”的底层逻辑：在同一温度下，质量越小的气体分子平均速度越大，扩散得越快。
 In the classic diffusion experiment with two reacting gases, the position of the visible reaction zone depends on which gas travels faster. For example, if NH$_3$ and HCl diffuse toward each other from opposite ends, the white smoke of NH$_4$Cl forms closer to the HCl side because NH$_3$ is lighter and travels faster.
 **实际含义示例**：氢气（$M_r = 2$）的扩散速率是氧气（$M_r = 32$）的 $\sqrt{32/2} = \sqrt{16} = 4$ 倍。这就是为什么氢气气球漏气速度远快于空气充气气球。
 If the gases are CH$_4$ and HCl, CH$_4$ is lighter ($M_r = 16$ versus $M_r = 36.5$ for HCl) and therefore diffuses faster. The white smoke of CH$_4$ + HCl reaction will form closer to the HCl side.
-
-> **EN 补充**:
-
-More precisely:
-
-> **EN 补充**:
-
-$$\frac{v_{CH_4}}{v_{HCl}} = \sqrt{\frac{36.5}{16}} \approx 1.5$$
-
-> **EN 补充**:
 
 So CH$_4$ diffuses about 1.5 times faster than HCl. In exam questions that ask “which gas reaches the reaction zone first?” or “where does the white smoke appear?”, the answer is: the lighter gas travels faster, and the white smoke appears closer to the heavier gas side.
 
@@ -526,15 +482,11 @@ $$\frac{v_{CH_4}}{v_{HCl}} = \sqrt{\frac{36.5}{16}} \approx 1.5$$
 - 因此 CH₄ 更轻，扩散速率更快。
 - 在 HCl/CH₄ 的“白烟扩散”实验中，白烟会靠近 HCl 端，因为较轻的 CH₄ 跑得更远。
 
-**记忆口诀**：速率与 $1/\sqrt{M_r}$ 成正比，分子质量小跑得快，白烟靠近重的一端。
-
+**记忆口诀**：分子质量小跑得快，白烟靠近重的一端。
 
 ### 1.5.4 扩散速率的其他影响因素 (Other Factors Affecting Diffusion Rate)
 **温度**：温度升高 → 粒子平均动能增大 → 粒子运动速度增大 → 扩散速率加快。定量关系：
 **Temperature**: Higher temperature → higher average particle kinetic energy → higher particle velocity → faster diffusion rate. Quantitative relationship:
-$$D \propto T^{3/2}$$
-（更精确地说，扩散系数 $D \propto T^{3/2} / P$）
-(More precisely, the diffusion coefficient $D \propto T^{3/2} / P$)
 **介质密度**：在密度更大的介质中，粒子的平均自由程减小，碰撞更频繁，扩散速率减慢。
 **Medium density**: In a denser medium, the mean free path of particles decreases, collisions become more frequent, and diffusion slows down.
 **浓度梯度**：浓度差越大，扩散驱动力越强，扩散速率越快。
@@ -648,9 +600,7 @@ Limiting factor of diffusion efficiency: For larger organisms, relying solely on
 
 ---
 
-
 ## 二、动能粒子理论的全面展开
-
 
 ### 2.1 理论的基本假设 (Fundamental Assumptions of the Theory)
 动能粒子理论（Kinetic Particle Theory）是基于以下五个基本假设构建的微观模型：
@@ -734,7 +684,6 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 
 ## 三、蒸发与沸腾的热力学深度解析
 
-
 ### 3.1 蒸发的微观机制 (Microscopic Mechanism of Evaporation)
 在液体表面，一些能量较高的粒子（其动能远高于平均动能）可以克服液体内部粒子的吸引力，从表面逸出进入气相。这些粒子的离开带走了一部分能量，导致剩余液体的**平均动能降低**，因此温度下降。
 At the liquid surface, some particles with higher energy (their kinetic energy far exceeding the average) can overcome the attractive forces from internal liquid particles and escape from the surface into the gas phase. The departure of these particles removes some energy, causing the **average kinetic energy of the remaining liquid** to decrease, thus lowering its temperature.
@@ -762,11 +711,6 @@ The boiling point of a liquid depends on the **external pressure**. The boiling 
 - **高压锅**：增大锅内压强（~2 atm）→ 水的沸点升至约 120°C → 烹饪时间缩短
 - **高海拔烹饪**：海拔高→大气压低→水的沸点降至约 90°C → 食物更难煮熟
 - **实验室减压蒸馏**：降低体系压强→降低液体沸点→在较低温度下蒸馏热敏性物质
-The **Clausius-Clapeyron equation** describes the relationship between saturated vapor pressure and temperature:
-
-> **EN 补充**:
-
-$$\ln P = -\frac{\Delta H_{vap}}{R} \cdot \frac{1}{T} + C$$
 
 > **EN 补充**:
 
@@ -794,7 +738,6 @@ Where $P$ is the saturated vapor pressure, $\Delta H_{vap}$ is the enthalpy of v
 
 ---
 
-
 ## 总结性思考
 
 States of Matter 这一主题虽然看似基础，但其所涵盖的**动能粒子理论**是理解化学乃至整个物理科学中**热力学、统计力学和动力学**的基础。从微观粒子的运动到宏观性质的涌现，从简单的相变到复杂的临界现象，物质状态这一主题为后续所有化学原理的学习奠定了**直觉基础**和**概念框架**。
@@ -803,4 +746,3 @@ States of Matter 这一主题虽然看似基础，但其所涵盖的**动能粒�
 
 ---
 ---
-

@@ -2,7 +2,6 @@
 
 ---
 
-
 ## 12.1 Experimental Design — 实验设计
 
 ### 12.1.1 实验测量的基础概念 (Fundamental Concepts of Experimental Measurements)
@@ -431,7 +430,6 @@ Crystallisation can only occur from a **supersaturated solution**. Supersaturati
 **Nucleation**:
 The first step of crystallisation is the formation of a **nucleus** — solute molecules randomly collide and aggregate in solution to form extremely small ordered assemblies. Nucleation must overcome an **energy barrier**, because the newly formed solid-liquid interface requires additional surface energy. The magnitude of this energy barrier is described by the **Gibbs-Thomson relation**:
 缓慢冷却可以获得大而纯的晶体，因为溶质分子有足够时间按热力学最稳定方式排列；快速冷却则导致细小晶体形成，甚至可能包裹杂质。
-Where $\gamma$ is the interfacial tension, $V_m$ is the molar volume, and $S$ is the supersaturation ratio. The greater the supersaturation, the lower the energy barrier, and the faster the nucleation rate.
 
 > **EN 补充**:
 
@@ -773,7 +771,6 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 
 ## 附：实验综合指南
 
-
 ### A. 中学化学常用玻璃仪器与用途
 
 | 仪器名称 | 图示/描述 | 主要用途 | 使用要点 |
@@ -794,7 +791,6 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 | 干燥管 (Drying tube) | 管状，内装干燥剂 | 干燥气体 | 干燥剂颗粒大小适中，气体流速不宜过快 |
 | 表面皿 (Watch glass) | 圆形凸面玻璃 | 覆盖容器、少量固体称量 | 不可加热 |
 
-
 ### B. 实验安全操作要点（考试高频考点）
 
 | 安全事项 | 具体要求 | 化学原理/原因 |
@@ -808,7 +804,6 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 | 易燃气体 | 使用前检验纯度 | $\text{H}_2$、$\text{CH}_4$ 等与空气混合达爆炸极限 |
 | 重金属盐 | 避免直接接触，用后洗手 | $\text{Pb}^{2+}$、$\text{Hg}^{2+}$、$\text{Cd}^{2+}$ 等有毒 |
 | 废弃液处理 | 不可倒入水槽，应分类回收 | 腐蚀管道、污染环境、可能发生危险反应 |
-
 
 ### C. 实验结果的表示——有效数字与误差
 
@@ -837,7 +832,6 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 | **系统误差** | 仪器未校准、方法缺陷 | 单向偏差（总是偏大或偏小）| 校准仪器、改进方法 |
 | **随机误差** | 操作者判断波动、环境微变 | 大小方向不定 | 多次测量取平均 |
 
-
 ### D. 常见实验考点的标准答法模板
 
 **问：为什么量取液体时不能用待量取的液体润洗量筒？**
@@ -854,7 +848,6 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 
 **问：为什么配制溶液时容量瓶不能直接加热？**
 答：*容量瓶为精密量器，加热会导致玻璃膨胀变形，使容积不准确。配制时若需加热溶解溶质，应先在烧杯中溶解并冷却至室温后再转移至容量瓶。*
-
 
 ### E. 气体的制备与收集方法
 
@@ -918,7 +911,6 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 | $\text{NH}_3$ | $2\text{NH}_4\text{Cl} + \text{Ca(OH)}_2 \xrightarrow{\Delta} \text{CaCl}_2 + 2\text{H}_2\text{O} + 2\text{NH}_3$ | 向下排空气法 | 红色石蕊试纸变蓝 |
 | $\text{Cl}_2$ | $\text{MnO}_2 + 4\text{HCl} \xrightarrow{\Delta} \text{MnCl}_2 + 2\text{H}_2\text{O} + \text{Cl}_2$ | 向上排空气法 | 淀粉碘化钾试纸变蓝 |
 | $\text{SO}_2$ | $\text{Na}_2\text{SO}_3 + \text{H}_2\text{SO}_4 \rightarrow \text{Na}_2\text{SO}_4 + \text{H}_2\text{O} + \text{SO}_2$ | 向上排空气法 | $\text{KMnO}_4$ 紫色褪去 |
-
 
 ### F. 色谱法的详细操作步骤
 
@@ -986,5 +978,3 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 ---
 
 ---
-
-

@@ -29,7 +29,6 @@ Any experiment producing **data over time or conditions** can combine with **gra
 | Rate curve + collision theory | 6.2 + 6.1 | Compare rate curves at different temperatures/concentrations; explain slope differences with collision theory |
 | Titration curve + indicator selection | 7.1 + 12.2 | Choose a suitable indicator (phenolphthalein/methyl orange) from the pH break range on the titration curve |
 | Solubility curve + crystallisation method | 3.3 + 7.3 | Choose cooling crystallisation or evaporation crystallisation from the solubility-temperature trend |
-| Cooling curve + supercooling | 1.3 + 5.1 | Identify the "V"-shaped dip-and-recover feature of supercooling |
 
 ---
 
@@ -250,4 +249,3 @@ When facing a synoptic cross-topic question, break it down as follows:
 > **How to use this section**: These cross-topic combination frameworks are not only common exam forms but also the best way to weave isolated knowledge points into a complete knowledge network. When studying each topic, actively think about which other topics it can combine with; over time you will develop "chemical thinking" — the ability to instantly recognise the internal links between exam points in any question you meet.
 
 ---
-

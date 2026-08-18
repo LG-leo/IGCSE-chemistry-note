@@ -567,4 +567,3 @@ $$\text{Empirical formula} = \text{MgO}$$
 See the electrolysis-of-water experiment in Topic 4 (not repeated here).
 
 ---
-

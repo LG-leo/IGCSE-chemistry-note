@@ -154,14 +154,6 @@ When salt is spread on ice and comes into contact with the thin layer of water o
 - The equilibrium temperature between ice and liquid water decreases as the number of solute particles increases.
 - Therefore, salt water has a lower freezing point than pure water, so ice can melt even at temperatures around or below $0^\circ$C.
 
-This phenomenon is a classic example of a **colligative effect**: it depends on the number of solute particles, not on their chemical identity. In an ideal dilute solution, the freezing point depression is proportional to the molal concentration of solute particles:
-
-$$\Delta T_f = i K_f m$$
-
-where $i$ is the van 't Hoff factor (the number of particles produced per formula unit), $K_f$ is the freezing point depression constant, and $m$ is the molal concentration.
-
-For NaCl, $i \approx 2$ because it produces two ions. For a non-electrolyte such as sugar, $i = 1$. That is why salt lowers the freezing point of water much more effectively than sugar at the same molal concentration.
-
 In practice, NaCl can lower the freezing point of water to around $-10^\circ$C. Salting ice will not keep melting forever; if the temperature falls well below the freezing point of the salt solution, the salt will no longer prevent freezing.
 
 **Standard exam answer**: *Salt lowers the freezing point of water below 0°C, so ice melts.*
@@ -260,23 +252,7 @@ According to **kinetic particle theory**, the macroscopic properties of gases ar
 
 Diffusion is the spontaneous migration of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable—this is an **entropy-increasing process**.
 
-### 1.5.3 Deep Derivation of Graham's Law of Diffusion
-
-Graham's Law of Diffusion is quantitatively expressed as:
-
-$$\frac{\text{Rate}_1}{\text{Rate}_2} = \sqrt{\frac{M_{r2}}{M_{r1}}}$$
-
-This law can be derived from **kinetic theory**:
-
-At the same temperature, particles of different gases have **equal average kinetic energy**:
-
-$$\frac{1}{2}m_1v_1^2 = \frac{1}{2}m_2v_2^2$$
-
-Therefore:
-
-$$\frac{v_1}{v_2} = \sqrt{\frac{m_2}{m_1}} = \sqrt{\frac{M_{r2}}{M_{r1}}}$$
-
-Since diffusion rate is proportional to average particle velocity, the diffusion rate is inversely proportional to the square root of relative molecular mass.
+### 1.5.3 Effect of Molecular Mass on Diffusion Rate (Qualitative)
 
 **Practical implication**: Hydrogen ($M_r = 2$) diffuses $\sqrt{32/2} = \sqrt{16} = 4$ times faster than oxygen ($M_r = 32$). This is why hydrogen-filled balloons deflate much faster than air-filled balloons.
 
@@ -284,19 +260,11 @@ In the classic diffusion experiment with two reacting gases, the position of the
 
 If the gases are CH$_4$ and HCl, CH$_4$ is lighter ($M_r = 16$ versus $M_r = 36.5$ for HCl) and therefore diffuses faster. The white smoke of CH$_4$ + HCl reaction will form closer to the HCl side.
 
-More precisely:
-
-$$\frac{v_{CH_4}}{v_{HCl}} = \sqrt{\frac{36.5}{16}} \approx 1.5$$
-
 So CH$_4$ diffuses about 1.5 times faster than HCl. In exam questions that ask “which gas reaches the reaction zone first?” or “where does the white smoke appear?”, the answer is: the lighter gas travels faster, and the white smoke appears closer to the heavier gas side.
 
 ### 1.5.4 Other Factors Affecting Diffusion Rate
 
 **Temperature**: Higher temperature → higher average particle kinetic energy → higher particle velocity → faster diffusion rate. Quantitative relationship:
-
-$$D \propto T^{3/2}$$
-
-(More precisely, the diffusion coefficient $D \propto T^{3/2} / P$)
 
 **Medium density**: In a denser medium, the mean free path of particles decreases, collisions become more frequent, and diffusion slows down.
 
@@ -413,10 +381,6 @@ This is the physiological mechanism by which **sweat evaporation lowers body tem
 ## 3.3 Quantitative Relationship Between Boiling Point and Pressure
 
 The boiling point of a liquid depends on the **external pressure**. The boiling point is the temperature at which the liquid's **saturated vapor pressure equals the external pressure**.
-
-The **Clausius-Clapeyron equation** describes the relationship between saturated vapor pressure and temperature:
-
-$$\ln P = -\frac{\Delta H_{vap}}{R} \cdot \frac{1}{T} + C$$
 
 Where $P$ is the saturated vapor pressure, $\Delta H_{vap}$ is the enthalpy of vaporization, $R$ is the gas constant, $T$ is the absolute temperature, and $C$ is a constant.
 

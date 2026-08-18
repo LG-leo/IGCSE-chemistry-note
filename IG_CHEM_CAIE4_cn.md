@@ -2,14 +2,11 @@
 
 ---
 
-
 # 第一部分：电解（Electrolysis）
 
 ---
 
-
 ## 一、电解的本质定义与底层原理
-
 
 ### 1.1 什么是电解？ (What is Electrolysis?)
 **电解 (Electrolysis)** 的定义为：通过**电流**的作用，迫使 ionic compound（离子化合物）在其熔融状态或水溶液中发生**化学分解**的过程。
@@ -96,13 +93,11 @@ Differences between molten state and aqueous state electrolytes:
 
 这是理解电解的**核心机制**。电解的电荷传递是一个**闭合的完整回路**，由三个连续的环节组成：
 
-
 ### 环节一：外电路中的电子流动（金属导体）
 
 $$\text{Anode} \xrightarrow{\text{electrons flow through external circuit}} \text{Cathode}$$
 
 电子在金属导线中从阳极流向阴极（注意：传统电流方向与此相反，是从阴极流向阳极）。电子的流动方向由电源决定——电源将电子"泵"向阴极，并从阳极"抽取"电子。
-
 
 ### 环节二：电极界面的电子得失（氧化与还原）
 
@@ -122,7 +117,6 @@ $$\text{Anion} \rightarrow \text{Neutral atom/molecule} + ne^-$$
 
 $$\text{Cation} + ne^- \rightarrow \text{Neutral atom/molecule}$$
 
-
 ### 环节三：电解质内部的离子迁移
 
 在电解质溶液中，离子进行**定向移动**：
@@ -132,16 +126,13 @@ $$\text{Cation} + ne^- \rightarrow \text{Neutral atom/molecule}$$
 
 这一离子迁移形成了电解质内部的**离子电流 (Ionic Current)**，使整个电路闭合。
 
-
 ### 完整回路的统一描述
 
 $$\boxed{\text{电源} \xrightarrow{\text{推动}} \text{电子在外电路从Anode流向Cathode} \xrightarrow{\text{在Cathode被阳离子捕获}} \xrightarrow{\text{阴离子在Anode释放电子}} \xrightarrow{\text{离子在电解质中迁移}} \text{回路闭合}}$$
 
 ---
 
-
 ## 三、阳极与阴极反应的产物规律——普遍性法则
-
 
 ### 3.1 阴极产物规律 (Cathode Product Rules)
 在阴极发生还原反应。哪些离子能获得电子取决于**获得电子的难易程度**，即**该离子在反应性序列中的位置（越不活泼的金属阳离子越易得电子）**。
@@ -162,7 +153,6 @@ $$\text{在阳极} \begin{cases} \text{非金属阴离子} - ne^- \rightarrow \t
 That is: at the anode, either a **non-metal element** (such as a halogen) is evolved or **oxygen gas** is evolved.
 
 ## 四、熔融态电解——最简情况的理论分析
-
 
 ### 4.1 为什么熔融态最简单？ (Why is the Molten State the Simplest?)
 当离子化合物以熔融态存在时，电解质中**只有一种阳离子和一种阴离子**，不存在竞争性离子。因此产物预测是**最直接的**：
@@ -201,7 +191,6 @@ $$\text{Red} \rightleftharpoons \text{Ox} + ne^-$$
 Here, Ox represents the oxidised form and Red represents the reduced form.
 
 ## 五、水溶液态电解——竞争反应的深层原理
-
 
 ### 5.1 为什么水溶液更复杂？ (Why is Aqueous Electrolysis More Complex?)
 当离子化合物溶于水后，电解质中除了该化合物提供的阳离子和阴离子外，还有**来自水自身的离子**：
@@ -261,7 +250,6 @@ The principle behind this is the effect of concentration on discharge tendency: 
 > **Exam note**: This is why the electrolysis of **concentrated** NaCl solution gives $\text{Cl}_2$ at the anode, while the electrolysis of **dilute** NaCl solution can give $\text{O}_2$ instead — a classic Paper 1/2 trap.
 
 ## 六、典型电解体系的理论深度解析
-
 
 ### 6.1 熔融 PbBr₂ 电解的理论分析 (Molten PbBr₂ Electrolysis)
 **电解质**：纯熔融 $\text{PbBr}_2$
@@ -375,7 +363,6 @@ Note: $\text{H}_2\text{SO}_4$ gradually forms in the solution, so the solution b
 
 ## 七、活性电极与惰性电极的核心区别
 
-
 ### 7.1 惰性电极（Inert Electrodes）
 惰性电极**不参与化学反应**，仅提供电子交换的表面。典型材料：
 Inert electrodes **do not participate in chemical reactions**; they only provide a surface for electron exchange. Typical materials:
@@ -411,7 +398,6 @@ Cu 的氧化电位更负，更容易被氧化。
 **重要结论**：当使用活性电极时，阳极的**金属电极本身被消耗**，而溶液中的金属离子浓度**保持不变**（因为从阳极溶解的 $\text{Cu}^{2+}$ 刚好补充了在阴极析出的 $\text{Cu}^{2+}$）。这种现象被称为**电极的溶解-沉积平衡**，也是电镀的基础。
 
 ## 八、电镀（Electroplating）的完整理论
-
 
 ### 8.1 电镀的目的与原理 (The Purpose and Principle of Electroplating)
 **电镀 (Electroplating)** 是利用电解在一种金属物体表面镀上一层**另一种金属薄层**的工艺。
@@ -465,7 +451,6 @@ The $\text{M}^{n+}$ ions in solution gain electrons on the surface of the object
 
 ## 九、电极反应与氧化还原的深度联系
 
-
 ### 9.1 电解中的氧化与还原 (Oxidation and Reduction in Electrolysis)
 电解的每个电极上发生的反应与氧化还原概念精细对应：
 The reactions at each electrode of an electrolytic cell correspond precisely to the redox concepts:
@@ -506,9 +491,7 @@ The decomposition voltage is determined by the discharge potentials of the catho
 
 ---
 
-
 ## 一、燃料电池的根本原理——从化学能到电能的直接转化
-
 
 ### 1.1 燃料电池 vs 电解池：可逆关系 (What is Electrolysis?)
 电解池和燃料电池在能量转化方向上互为**逆过程**：
@@ -601,12 +584,6 @@ Differences between molten state and aqueous state electrolytes:
 | **Molten** | Pure ionic compound heated until melted | Only the ions of that compound are present; no $\text{H}^+$ and $\text{OH}^-$ |
 | **Aqueous** | Ionic compound dissolved in water | Water's self-ionisation also produces trace amounts of $\text{H}^+$ and $\text{OH}^-$, creating competition |
 
-### 1.4 反应的热力学驱动力 (Thermodynamic Driving Force of the Reaction)
-
-> **EN 补充**:
-
-The reaction between hydrogen and oxygen has a very negative Gibbs free energy change:
-
 ### 2.2 酸性电解质燃料电池 (Acidic Electrolyte / Proton Exchange Membrane (PEM) Fuel Cell)
 在酸性条件下，电解液为 $\text{H}_2\text{SO}_4$ 或使用质子交换膜（PEM）：
 Under acidic conditions, the electrolyte is $\text{H}_2\text{SO}_4$ or a Proton Exchange Membrane (PEM) is used:
@@ -636,7 +613,6 @@ Functions of the porous structure:
 3. Allows product water to be expelled
 
 ## 三、燃料电池 vs 汽油发动机——多维度深度比较
-
 
 ### 3.1 能量效率比较 (Cathode Product Rules)
 **汽油发动机**：
@@ -718,7 +694,6 @@ Despite the challenges, hydrogen-oxygen fuel cells have found practical applicat
 
 ## 四、电解与燃料电池的深层统一视角
 
-
 ### 4.1 电解池与燃料电池的对称性 (Why is the Molten State the Simplest?)
 
 | 特性 | 电解池 | 燃料电池 |
@@ -748,7 +723,6 @@ $$\text{Anode oxidation: } \text{X}^{m-} \rightarrow \text{X} + me^-$$
 
 $$\boxed{\text{电化学核心} \rightarrow \text{电子在电极与离子之间的转移}}$$
 
-
 ### 五大核心概念清单
 
 1. **电解的本质**：电能驱动非自发化学反应，实现物质分解
@@ -756,7 +730,6 @@ $$\boxed{\text{电化学核心} \rightarrow \text{电子在电极与离子之间
 3. **放电顺序的决定因素**：反应性系列、离子浓度
 4. **电极材料的角色**：惰性电极仅提供界面，活性电极参与反应（阳极溶解）
 5. **燃料电池**：逆电解过程，化学能直接转化为电能，产物只有水
-
 
 ### 电化学的能量转化统一框架
 
@@ -773,9 +746,7 @@ $$
 
 ---
 
-
 ## 附：电化学关键实验操作指南
-
 
 ### A. 电解硫酸铜溶液实验
 
@@ -793,7 +764,6 @@ $$
 | 4 | 观察溶液颜色变化 | 蓝色**逐渐变浅** | $\text{Cu}^{2+}$ 浓度因析出而降低 |
 
 **交互验证**：如果改用铜电极（活性电极）代替石墨阳极，阳极的铜会溶解进入溶液（$\text{Cu} \rightarrow \text{Cu}^{2+} + 2e^-$），补充被消耗的 $\text{Cu}^{2+}$，此时溶液颜色不变——这就是"铜的精炼"和"电镀"的原理。
-
 
 ### B. 电解水的实验（稀硫酸）
 
@@ -820,7 +790,6 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 - 阳极可能产生少量 $\text{CO}_2$（若使用碳电极，碳可被 $\text{O}_2$ 氧化）
 - 若用 $\text{NaCl}$ 代替 $\text{H}_2\text{SO}_4$ 增强导电性，阳极产生的是 $\text{Cl}_2$ 而非 $\text{O}_2$
 
-
 ### C. 电解熔融 $\text{PbBr}_2$ 实验（演示实验）
 
 **实验目的**：展示熔融态离子化合物的电解过程，验证离子在熔融状态下可自由移动并导电。
@@ -837,7 +806,6 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 
 $$ \text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l) \quad \text{(阴极)} $$
 $$ 2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^- \quad \text{(阳极)} $$
-
 
 ### D. 简单原电池实验——将化学能转化为电能
 
@@ -886,7 +854,6 @@ $$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
 | 电极命名 | 负极（氧化）、正极（还原）| 阳极（氧化）、阴极（还原）|
 | 应用 | 电池、燃料电池 | 电镀、金属提取、电解 |
 
-
 ### E. 水果电池实验——简易原电池的替代方案
 
 **实验目的**：利用日常水果作为电解质溶液，构建简易电池，理解原电池的基本原理。
@@ -905,4 +872,3 @@ $$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
 
 ---
 ---
-

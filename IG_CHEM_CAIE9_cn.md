@@ -1,6 +1,5 @@
 # TOPIC 9: Metals — 金属（深度扩展）
 
-
 ## 9.1 金属的物理性质与非金属的对比 (Physical Properties of Metals vs. Non-Metals)
 
 ### 9.1.1 金属键理论的深度解析 (In-Depth Analysis of Metallic Bonding Theory)
@@ -197,7 +196,6 @@ $$\text{Overall tendency} = f(\text{low } \Delta H_{\text{atom}}, \text{low } IE
 - 碱金属（尤其是 K 以下）：$\Delta H_{\text{atom}}$ 低（金属键弱），$IE$ 低（只有一个价电子且远离核），$\Delta H_{\text{hyd}}$ 大（离子较小）→ **极强反应性**
 - 过渡金属（如 Fe, Zn）：$\Delta H_{\text{atom}}$ 高（d 电子参与键合），需要失去多个电子（总电离能高）→ **中低反应性**
 - 贵金属（Cu, Ag, Au）：$\Delta H_{\text{atom}}$ 高，$IE$ 高，$\Delta H_{\text{hyd}}$ 小（离子尺寸大）→ **总能量变化不利于形成阳离子** → 反应性极低
-
 
 ### 9.4.4 铝的"表观不反应性"及其本质 (Aluminum's "Apparent Unreactivity" and Its Essence)
 铝在反应性序列中位于镁和锌之间，是相当活泼的金属。但我们在日常经验中观察到铝似乎不与水或稀酸发生明显反应，甚至可以用铝锅烧水而不被腐蚀。
@@ -530,7 +528,6 @@ Iron does not react with pure water at room temperature and pressure (rusting re
 
 ## 附：金属与电化学关键实验操作指南
 
-
 ### A. 金属活动性比较实验——金属间置换反应
 
 **实验目的**：通过金属与盐溶液的置换反应，建立金属活动性顺序的实验基础。
@@ -562,7 +559,6 @@ $$ \text{Zn} > \text{Fe} > \text{Cu} > \text{Ag} $$
 
 **考点提示**：实验 4（Cu + $\text{AgNO}_3$）在考试中经常出现——注意溶液颜色的变化（无色→蓝色）是 $\text{Cu}^{2+}$ 进入溶液的标志。
 
-
 ### B. 铁生锈条件探究实验
 
 **实验目的**：通过控制变量法，验证铁生锈需要**同时**有氧气和水参与。
@@ -586,7 +582,6 @@ $$ \text{Zn} > \text{Fe} > \text{Cu} > \text{Ag} $$
 - 试管 3 中的无水 $\text{CaCl}_2$——吸收空气中的水蒸气
 
 **扩展观察**：为什么铁钉在水和空气的交界处锈蚀最严重？因为此处**同时**有充足的氧气（来自空气）和充足的水分（来自水体），且 $\text{O}_2$ 的扩散路径最短。铁锈（$\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$）是多孔疏松的物质，不能保护内部的铁，因此铁定会持续生锈直至完全腐蚀。
-
 
 ### C. 金属与酸反应剧烈程度比较
 
@@ -615,7 +610,6 @@ $2\text{M}(s) + 2\text{H}^+(aq) \rightarrow 2\text{M}^+(aq) + \text{H}_2(g)$（�
 
 $$ \text{Al}_2\text{O}_3 + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2\text{O} $$
 $$ 2\text{Al} + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2 $$
-
 
 ### D. 碱金属与水的反应演示实验
 
@@ -650,4 +644,3 @@ $$ 2\text{Al} + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2 $$
 **离子方程式**：$2\text{M}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{M}^+(aq) + 2\text{OH}^-(aq) + \text{H}_2(g)$
 
 ---
-

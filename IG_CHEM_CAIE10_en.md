@@ -396,4 +396,3 @@ The core of environmental chemistry is applying chemical principles to understan
 | **Carbon cycle** | How does carbon flow between spheres? | Photosynthesis fixes $\text{CO}_2$; respiration/combustion release $\text{CO}_2$; rock weathering regulates over the long term |
 
 ---
-

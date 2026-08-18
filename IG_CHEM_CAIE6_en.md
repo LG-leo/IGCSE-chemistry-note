@@ -103,30 +103,11 @@ Temperature's effect on rate is a **deep energy effect**, encompassing two level
 
 **Level Two** (**dominant factor**): More particles acquire energy $\geq E_a$ $\rightarrow$ proportion of effective collisions increases **exponentially**
 
-The Arrhenius quantitative relationship:
-
-$$k = A e^{-\frac{E_a}{RT}}$$
-
-Where:
-- $k$ = rate constant
-- $A$ = pre-exponential factor (frequency factor)
-- $E_a$ = activation energy
-- $R$ = gas constant
-- $T$ = absolute temperature
-
-This equation reveals the **exponential relationship** between the rate constant and temperature: the larger $E_a$ is, the more sensitive the rate is to temperature. As a rough rule of thumb, for every $10^\circ\text{C}$ rise in temperature, the reaction rate approximately **doubles** (van't Hoff's empirical rule) — the essence of which lies in the exponential expansion of the Boltzmann distribution tail area with increasing temperature.
-
 #### (5) Catalysts — The Pathway-Changing Dimension
 
 Catalysts accelerate reactions by **changing the reaction mechanism** and **providing a new pathway with a lower activation energy**. Catalysts **do not change the total enthalpy change $\Delta H$** of the reaction; they **do not change the intrinsic energy difference** between reactants and products. They only lower the energy barrier that must be crossed from reactants to products.
 
 $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With catalyst: } E_a' \text{ (lower)}$$
-
-From the Arrhenius equation:
-
-$$\frac{k_{\text{catalysed}}}{k_{\text{uncatalysed}}} = \frac{A e^{-E_a'/RT}}{A e^{-E_a/RT}} = e^{(E_a - E_a')/RT}$$
-
-Even if $E_a - E_a'$ is only a few tens of kJ/mol, the exponential effect causes the rate constant to increase by several orders of magnitude.
 
 **Key characteristics of catalysts**:
 - **Chemical composition unchanged** before and after the reaction
@@ -245,10 +226,6 @@ Define the change in the number of gas molecules: $$\Delta n_g = (c+d) - (a+b)$$
 #### (3) Concentration Change — Perturbation of Material Proportions
 
 Increasing the concentration of a substance = disrupting the equilibrium concentration of that substance, causing the rate of the reaction that **consumes that substance** to increase, until the concentration ratio at the new equilibrium once again satisfies the equilibrium constant.
-
-$$K_c = \frac{[\text{C}]^c[\text{D}]^d}{[\text{A}]^a[\text{B}]^b}$$
-
-The value of $K_c$ is a **constant at a given temperature**. When the concentration of a single substance is changed, the system must adjust the concentrations of all substances to restore the fraction to $K_c$.
 
 #### (4) The Boundary of a Catalyst's Role
 
@@ -413,4 +390,3 @@ The topic of chemical reactions builds a complete system for understanding "how 
 | **Redox** | Where do the electrons go? | Oxidation loses electrons, reduction gains electrons; the oxidation number change is the universal criterion |
 
 ---
-

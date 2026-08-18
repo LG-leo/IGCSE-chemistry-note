@@ -766,4 +766,3 @@ Further oxidation (by $\text{O}_2$ in air): $\text{CH}_3\text{CHO} \xrightarrow{
 **Explanation of observations**: starch turning blue-black with iodine is a characteristic test (iodine molecules fit into the helical structure of starch). During hydrolysis, the long-chain starch is broken into short-chain dextrins (turn red with iodine) → maltose → glucose (no colour with iodine).
 
 ---
-

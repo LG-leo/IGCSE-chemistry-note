@@ -2,7 +2,6 @@
 
 ---
 
-
 ## 11.1 有机物：碳的化学 (Organic Compounds: The Chemistry of Carbon)
 有机化学是研究**碳化合物**的化学。碳的特殊性在于其**成键能力**：碳原子的最外层有 4 个电子，可通过形成**4 个共价键**达到稳定的八电子构型。更重要的是，碳原子之间可以形成**稳定的 C—C 单键、C=C 双键甚至 C≡C 三键**，并能连接成**直链、支链和环状结构**。这种**自连 (Catenation)** 能力是有机物种类浩瀚如海的根本原因。
 Organic chemistry is the study of **carbon compounds**. Carbon's uniqueness lies in its **bonding capacity**: the carbon atom has four electrons in its outermost shell and can form **4 covalent bonds** to achieve a stable octet configuration. More importantly, carbon atoms can form **stable C—C single bonds, C=C double bonds, and even C≡C triple bonds** with each other, and can connect into **straight chains, branched chains, and ring structures**. This **catenation** ability is the fundamental reason for the vast diversity of organic compounds.
@@ -607,7 +606,6 @@ $$[-\text{CH}(\text{CH}_3)-\text{CH}_2-]_n$$
 
 ---
 
-
 ## 11.11 裂化 (Cracking) —— 将长链变为短链的化学 (Cracking — Turning Long Chains into Short Chains)
 
 ### 11.11.1 裂化的目的 (The Purpose of Cracking)
@@ -746,9 +744,7 @@ Starch gives a **blue-black colour** with iodine ($\text{I}_2$) solution — its
 
 ---
 
-
 ## 附：有机化学关键实验操作指南
-
 
 ### A. 烷烃与烯烃的鉴别——溴水实验
 
@@ -772,7 +768,6 @@ Starch gives a **blue-black colour** with iodine ($\text{I}_2$) solution — its
 
 **注意**：如果使用烷烃+溴水的混合物长时间暴露在**紫外光**下会发生取代反应（$\text{C}_6\text{H}_{12} + \text{Br}_2 \xrightarrow{UV} \text{C}_6\text{H}_{11}\text{Br} + \text{HBr}$），溴水也会缓慢褪色。但在常温、避光条件下，此反应极慢，与烯烃的立即反应形成鲜明对比。
 
-
 ### B. 乙醇的氧化反应——生成乙醛和乙酸
 
 **实验目的**：观察乙醇在铜催化下的氧化反应，验证伯醇可被氧化为醛和酸。
@@ -795,7 +790,6 @@ Starch gives a **blue-black colour** with iodine ($\text{I}_2$) solution — its
 总反应：$2\text{CH}_3\text{CH}_2\text{OH} + \text{O}_2 \xrightarrow{\text{Cu, }\Delta} 2\text{CH}_3\text{CHO} + 2\text{H}_2\text{O}$
 
 进一步氧化（空气中 $\text{O}_2$）：$\text{CH}_3\text{CHO} \xrightarrow{\text{O}_2} \text{CH}_3\text{COOH}$
-
 
 ### C. 酯化反应实验——制备乙酸乙酯
 
@@ -831,7 +825,6 @@ Starch gives a **blue-black colour** with iodine ($\text{I}_2$) solution — its
 - 乙醇的沸点较低（78°C），大火加热会使乙醇和乙酸大量挥发
 - 小火加热保证反应物在液相中充分接触
 
-
 ### D. 淀粉的水解与碘测试
 
 **实验目的**：验证淀粉在酸催化下水解为葡萄糖，用碘液检测水解进程。
@@ -848,7 +841,3 @@ Starch gives a **blue-black colour** with iodine ($\text{I}_2$) solution — its
 **现象说明**：淀粉遇碘变蓝紫色是淀粉的特征反应（碘分子嵌入淀粉的螺旋结构中）。水解过程中，长链淀粉被打断为短链糊精（遇碘变红）→ 麦芽糖 → 葡萄糖（遇碘不变色）。
 
 ---
-
-
-
-

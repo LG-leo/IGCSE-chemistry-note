@@ -2,7 +2,6 @@
 
 ---
 
-
 ## 7.1 酸碱的特性与理论体系 (Properties of Acids and Bases and Their Theoretical Framework)
 
 ### 7.1.1 酸的特征性质及其分子层面解释 (Characteristic Properties of Acids and Their Molecular-Level Explanation)
@@ -114,11 +113,6 @@ $$\text{HCl}(aq) \rightarrow \text{H}^+(aq) + \text{Cl}^-(aq)$$
 **弱酸的电离**是个**平衡过程**——分子在不断电离的同时，离子也在不断重新结合：
 **Dissociation of a weak acid** is an **equilibrium process** — while molecules are continuously dissociating, ions are also continuously recombining:
 $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\text{COO}^-(aq)$$
-弱酸的平衡常数 $K_a$（酸解离常数）量化了其强弱：
-The equilibrium constant $K_a$ (acid dissociation constant) of a weak acid quantifies its strength:
-$$K_a = \frac{[\text{H}^+][\text{A}^-]}{[\text{HA}]}$$
-$K_a$ 越大，酸越强。通常写作 $\text{p}K_a = -\log K_a$，$\text{p}K_a$ 越小，酸越强。
-The larger the $K_a$, the stronger the acid. It is often expressed as $\text{p}K_a = -\log K_a$; the smaller the $\text{p}K_a$, the stronger the acid.
 **浓的弱酸 vs 稀的强酸**的关键辨别：即使在相同物质的量浓度下，强酸的 pH 也远低于弱酸。但要注意的是，弱酸虽然电离度小，但**化学计量上的中和能力**（可被中和的质子总量）与同浓度的强酸相同。因为随着中和反应的进行（消耗 $\text{H}^+$），弱酸的电离平衡不断右移，**所有质子最终都会被释放**。
 **Key distinction between a concentrated weak acid and a dilute strong acid**: even at the same molar concentration, the pH of a strong acid is far lower than that of a weak acid. However, it is important to note that although a weak acid has a small degree of dissociation, its **stoichiometric neutralisation capacity** (total number of protons available for neutralisation) is the same as that of an equal concentration of a strong acid. This is because as the neutralisation reaction proceeds (consuming $\text{H}^+$), the dissociation equilibrium of the weak acid continuously shifts to the right, and **all protons are ultimately released**.
 
@@ -627,9 +621,7 @@ The advantage of the universal indicator is that it provides **semi-quantitative
 
 ---
 
-
 ## 附：酸碱盐关键实验操作指南
-
 
 ### A. 硫酸铜晶体的制备（酸 + 过量不溶性碱法）
 
@@ -662,7 +654,6 @@ The advantage of the universal indicator is that it provides **semi-quantitative
 **为什么冷却结晶而非蒸干？**
 $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ 晶体在完全蒸干时会失去结晶水变为白色无水 $\text{CuSO}_4$，且杂质也会析出。
 
-
 ### B. 氯化银沉淀的制备（沉淀法）
 
 **实验目的**：通过沉淀法制备不可溶性盐 $\text{AgCl}$，练习沉淀、洗涤、过滤操作。
@@ -684,7 +675,6 @@ $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ 晶体在完全蒸干时会失去结�
 - $\text{AgNO}_3$ 应避免接触皮肤（会在皮肤上留下黑色斑痕——$\text{Ag}^+$ 被还原为 $\text{Ag}$）
 - $\text{AgCl}$ 见光会分解为银和氯气（$2\text{AgCl} \rightarrow 2\text{Ag} + \text{Cl}_2$），因此应避光保存
 - 洗涤沉淀时用**少量多次**的原则，效率高于大量水少次教
-
 
 ### C. 粗盐提纯实验
 
@@ -713,7 +703,6 @@ $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ 晶体在完全蒸干时会失去结�
 - 蒸发时 $\text{NaCl}$ 飞溅
 - 转移晶体时有残留
 - 部分 $\text{NaCl}$ 留在滤纸上（若用冷水洗涤）
-
 
 ### D. 滴定法测定 $\text{NaOH}$ 溶液浓度
 
@@ -764,8 +753,4 @@ $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ 晶体在完全蒸干时会失去结�
 
 ---
 
-
-
 ---
-
-

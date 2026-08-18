@@ -105,12 +105,6 @@ $$\text{HCl}(aq) \rightarrow \text{H}^+(aq) + \text{Cl}^-(aq)$$
 
 $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\text{COO}^-(aq)$$
 
-The equilibrium constant $K_a$ (acid dissociation constant) of a weak acid quantifies its strength:
-
-$$K_a = \frac{[\text{H}^+][\text{A}^-]}{[\text{HA}]}$$
-
-The larger the $K_a$, the stronger the acid. It is often expressed as $\text{p}K_a = -\log K_a$; the smaller the $\text{p}K_a$, the stronger the acid.
-
 **Key distinction between a concentrated weak acid and a dilute strong acid**: even at the same molar concentration, the pH of a strong acid is far lower than that of a weak acid. However, it is important to note that although a weak acid has a small degree of dissociation, its **stoichiometric neutralisation capacity** (total number of protons available for neutralisation) is the same as that of an equal concentration of a strong acid. This is because as the neutralisation reaction proceeds (consuming $\text{H}^+$), the dissociation equilibrium of the weak acid continuously shifts to the right, and **all protons are ultimately released**.
 
 ### 7.1.6 The Mathematical Essence of the pH Scale
@@ -480,7 +474,6 @@ By **Le Chatelier's Principle**:
 
 **Colour-change interval**: the indicator does not change colour at one exact pH value but gradually over a **range about 2 pH units wide**
 
-
 The colour-change interval is approximately $\text{p}K_a \pm 1$ (2 pH units wide).
 
 ### 7.6.2 Detailed Characteristics of Common Indicators
@@ -679,4 +672,3 @@ $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ loses its water of crystallisation on 
 > # TOPIC 8: The Periodic Table — A Deep Dive
 
 ---
-

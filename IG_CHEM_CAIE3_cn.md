@@ -2,7 +2,6 @@
 
 ---
 
-
 ## 3.1 Formulae — 化学式
 
 ### 3.1.1 化学式的本质：信息编码系统 (The Essence of Chemical Formulae: An Information Encoding System)
@@ -521,7 +520,6 @@ The essence of stoichiometry is not memorising formulas; it is understanding tha
 
 ## 附：化学计量学关键实验操作指南
 
-
 ### A. 实验式的测定——氧化镁的合成
 
 **实验目的**：通过镁在空气中燃烧前后质量变化，测定氧化镁的实验式，理解质量守恒定律的应用。
@@ -568,7 +566,6 @@ $$\text{实验式} = \text{MgO}$$
 | 镁与空气中的 $\text{N}_2$ 反应生成 $\text{Mg}_3\text{N}_2$ | 氧的质量偏小，Mg:O 比偏高 | 在氧气流中燃烧可避免 |
 | 反应不完全 | 镁未完全氧化 | 冷却后再加热至恒重（多次加热称量）|
 
-
 ### B. 无水硫酸铜中结晶水含量的测定
 
 **实验目的**：通过加热前后质量变化，计算 $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ 中的 $x$ 值。
@@ -596,11 +593,8 @@ $$\text{实验式} = \text{MgO}$$
 - 冷却时未放入干燥器，无水 $\text{CuSO}_4$ 吸收空气中的水分 → $m_{\text{无水}}$ 偏大 → $x$ 偏小
 - 加热过猛导致 $\text{CuSO}_4$ 分解（生成 $\text{CuO}$ 和 $\text{SO}_3$）→ $m_{\text{无水}}$ 偏小 → $x$ 偏大
 
-
 ### C. 水中氧含量的测定——电解法实验
 
 见 Topic 4 电解水实验（此处不再重复）。
 
 ---
-
-

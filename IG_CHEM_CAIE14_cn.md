@@ -2,9 +2,7 @@
 
 ---
 
-
 ## A. 必须记住的核心公式（Formula Sheet）
-
 
 ### A.1 物质的量与质量 (Amount of substance and mass)
 $$n = \frac{m}{M} \quad \text{(mol = g ÷ g/mol)}$$
@@ -41,7 +39,6 @@ $$\text{Molecular Formula} = (\text{Empirical Formula})_n$$
 $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled by solvent front}}$$
 
 ## B. 高频考题标准答法（Standard Exam Answers）
-
 
 ### B.1 状态变化 (State changes)
 
@@ -217,7 +214,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 
 ## C. 必须记住的关键化学方程式（Essential Equations）
 
-
 ### C.1 酸碱与盐的制备 (Acids, bases and salt preparation)
 
 | 反应类型 | 方程式 |
@@ -314,7 +310,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 
 ## D. 离子鉴定速查表
 
-
 ### D.1 阴离子 (Anions)
 
 | 离子 | 试剂 | 现象 | 注意事项 |
@@ -391,7 +386,6 @@ $$\boxed{\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \
 
 ---
 
-
 ## F. 溶解度通则（Salt Preparation Guide）
 
 | 阴离子 | 通则 | 例外（不溶/微溶） |
@@ -409,7 +403,6 @@ $$\boxed{\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \
 
 ---
 
-
 ## G. 有机化学同系列速查
 
 | 同系列 | 通式 | 官能团 | 特征反应 |
@@ -423,9 +416,7 @@ $$\boxed{\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \
 
 ---
 
-
 ## H. 电解产物速判法
-
 
 ### H.1 熔融态电解 (Molten-state electrolysis)
 
@@ -467,9 +458,7 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 | 碘化钾 + 氧化剂 | **无色 → 棕黄色** |
 | $\text{Fe}^{2+} \rightarrow \text{Fe}^{3+}$ 氧化 | 浅绿色 → 黄色/红棕色 |
 
-
 ## J. 化合物命名规则速查（Naming Rules）
-
 
 ### J.1 无机化合物命名 (Inorganic nomenclature)
 
@@ -540,7 +529,6 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 
 **记忆**：酚酞只"看见"碱性（无色→粉红）；甲基橙只"看见"酸性（红→黄）；石蕊是粗略指示。
 
-
 ## L. 常错点警示框（Common Pitfalls）
 
 | # | 高频陷阱 | 正解 |
@@ -564,5 +552,3 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 ---
 
 > **本附录使用建议**：建议在系统学完本笔记全部 12 个主题后，将本附录作为考前 1-2 天的快速回顾工具。所有内容均直接对应 IGCSE Chemistry 0620 考试中的高频考点。祝考试顺利！🍀
-
-

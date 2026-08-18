@@ -613,4 +613,3 @@ The deep logic of the Periodic Table can be summarised at the following levels:
 | **Application** | Position → property prediction | Metal/non-metal, valency, bond type, reaction type |
 
 ---
-

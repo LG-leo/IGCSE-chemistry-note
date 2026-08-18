@@ -2,7 +2,6 @@
 
 ---
 
-
 ## 6.1 物理变化与化学变化的本体论区分 (The Ontological Distinction Between Physical and Chemical Changes)
 
 ### 本质差异
@@ -20,7 +19,6 @@
 - 通常不可逆（或需其他条件才可逆）
 - 产生可观察的现象：颜色变化、气体放出、沉淀生成、温度变化、发光等
 
-
 ### 物理变化与化学变化的判断层次
 
 **第一层——分子层面**：物理变化中分子不变（如冰融化为水，$\text{H}_2\text{O}$ 分子始终是 $\text{H}_2\text{O}$）；化学变化中分子改变（如 $\text{H}_2$ 与 $\text{O}_2$ 反应生成 $\text{H}_2\text{O}$ 分子）。
@@ -30,7 +28,6 @@
 **第三层——可逆性层面**：许多物理变化可简单逆转（凝固/熔化、蒸发/冷凝）；化学变化若要逆转需要完全不同的反应条件。
 
 ---
-
 
 ## 6.2 反应速率（Rate of Reaction）
 
@@ -116,33 +113,11 @@ Temperature's effect on rate is a **deep energy effect**, encompassing two level
 **Level One**: Average particle kinetic energy increases $\rightarrow$ particles move faster $\rightarrow$ collision frequency increases (linear effect)
 **层面二**（**主导因素**）：更多粒子获得 $\geq E_a$ 的能量 $\rightarrow$ 有效碰撞比例呈**指数增长**
 **Level Two** (**dominant factor**): More particles acquire energy $\geq E_a$ $\rightarrow$ proportion of effective collisions increases **exponentially**
-Arrhenius 定量关系：
-The Arrhenius quantitative relationship:
-$$k = A e^{-\frac{E_a}{RT}}$$
-其中：
-- $k$ = 速率常数
-- $A$ = 指前因子（频率因子）
-- $E_a$ = 活化能
-- $R$ = 气体常数
-- $T$ = 绝对温度
-Where:
-- $k$ = rate constant
-- $A$ = pre-exponential factor (frequency factor)
-- $E_a$ = activation energy
-- $R$ = gas constant
-- $T$ = absolute temperature
-该方程揭示了速率常数与温度的**指数关系**：$E_a$ 越大，温度对速率的敏感性就越高。粗略来说，温度每升高 $10^\circ\text{C}$，反应速率约**翻倍**。
-This equation reveals the **exponential relationship** between the rate constant and temperature: the larger $E_a$ is, the more sensitive the rate is to temperature. As a rough rule of thumb, for every $10^\circ\text{C}$ rise in temperature, the reaction rate approximately **doubles** (van't Hoff's empirical rule) — the essence of which lies in the exponential expansion of the Boltzmann distribution tail area with increasing temperature.
 #### （5）催化剂 — 路径改变维度
 #### (5) Catalysts — The Pathway-Changing Dimension
 催化剂通过**改变反应机理**、**提供一条活化能更低的新路径**来加速反应，催化剂**不改变反应的总焓变 $\Delta H$**，**不改变反应物的本征能量差**，它只降低从反应物到产物需要跨越的能垒高度。
 Catalysts accelerate reactions by **changing the reaction mechanism** and **providing a new pathway with a lower activation energy**. Catalysts **do not change the total enthalpy change $\Delta H$** of the reaction; they **do not change the intrinsic energy difference** between reactants and products. They only lower the energy barrier that must be crossed from reactants to products.
 $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With catalyst: } E_a' \text{ (lower)}$$
-从 Arrhenius 方程看：
-From the Arrhenius equation:
-$$\frac{k_{\text{catalysed}}}{k_{\text{uncatalysed}}} = \frac{A e^{-E_a'/RT}}{A e^{-E_a/RT}} = e^{(E_a - E_a')/RT}$$
-$E_a - E_a'$ 即使只有几十 kJ/mol，在指数效应下也导致速率常数增大数个数量级。
-Even if $E_a - E_a'$ is only a few tens of kJ/mol, the exponential effect causes the rate constant to increase by several orders of magnitude.
 **催化剂的关键特性**：
 - 反应前后**化学组成不变**
 - 不改变**平衡位置**（同时加快正逆反应速率）
@@ -382,7 +357,6 @@ $$2\text{NO}_2(g) \rightleftharpoons \text{N}_2\text{O}_4(g) \quad \Delta H = -5
 
 ---
 
-
 ## 6.3 可逆反应与化学平衡 (Reversible Reactions and Chemical Equilibrium)
 
 ### 6.3.1 可逆性的深度理解 (Deep Understanding of Reversibility)
@@ -459,9 +433,6 @@ Define the change in the number of gas molecules: $$\Delta n_g = (c+d) - (a+b)$$
 #### (3) Concentration Change — Perturbation of Material Proportions
 增加某物质浓度 = 打破该物质的平衡浓度，使反应在**消耗该物质**的方向上速率增大，直到重新建立平衡时的浓度比满足平衡常数。
 Increasing the concentration of a substance = disrupting the equilibrium concentration of that substance, causing the rate of the reaction that **consumes that substance** to increase, until the concentration ratio at the new equilibrium once again satisfies the equilibrium constant.
-$$K_c = \frac{[\text{C}]^c[\text{D}]^d}{[\text{A}]^a[\text{B}]^b}$$
-$K_c$ 的数值在**给定温度下是常数**。改变单个物质的浓度时，为了使分数值恢复到 $K_c$，系统必须调整各物质的浓度。
-The value of $K_c$ is a **constant at a given temperature**. When the concentration of a single substance is changed, the system must adjust the concentrations of all substances to restore the fraction to $K_c$.
 #### （4）催化剂的作用边界
 #### (4) The Boundary of a Catalyst's Role
 催化剂**同时且等量**降低正逆反应的活化能，因此同时等比例加快正逆反应速率。它帮助系统**更快达到平衡**，但**不改变平衡位置**（即不改变平衡常数 $K_c$ 和各物质的平衡浓度比例）。
@@ -632,7 +603,6 @@ $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{
 
 ## 6.5 工业化学平衡应用（一）：哈伯法合成氨（Haber Process）
 
-
 ### 6.5.1 合成氨的化学意义与历史地位
 
 哈伯法（Haber Process）是人类历史上最重要的工业化学反应之一。由德国化学家 **Fritz Haber** 于 1909 年发明，后由 **Carl Bosch** 实现工业化放大（因此也称为 **Haber-Bosch 法**）。这一工艺使得大气中取之不尽的氮气可以被"固定"为氨——制造化肥、炸药和无数其他化工产品的起点。据估计，当今世界约 50% 的人口依赖哈伯法生产的氮肥来维持食物供应。
@@ -640,7 +610,6 @@ $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{
 核心反应：
 
 $$\text{N}_2(g) + 3\text{H}_2(g) \rightleftharpoons 2\text{NH}_3(g) \quad \Delta H = -92 \text{ kJ/mol}$$
-
 
 ### 6.5.2 反应热力学分析
 
@@ -655,13 +624,6 @@ $$\Delta n_g = 2 - (1 + 3) = -2$$
 正向反应使气体分子数从 4 mol 减至 2 mol。因此：
 - 高压有利于正向反应（气体分子数减少的方向）——增大平衡产率
 - 低压有利于逆向反应
-
-**平衡常数表达式**：
-
-$$K_c = \frac{[\text{NH}_3]^2}{[\text{N}_2][\text{H}_2]^3}$$
-
-在给定温度下 $K_c$ 为定值。对于放热反应，$K_c$ 随温度升高而减小（平衡向逆反应方向移动）。
-
 
 ### 6.5.3 工艺条件的选择——速率与产率的博弈
 
@@ -700,7 +662,6 @@ $$K_c = \frac{[\text{NH}_3]^2}{[\text{N}_2][\text{H}_2]^3}$$
 
 催化剂**不改变平衡位置**，只降低活化能，加快达到平衡的速率。
 
-
 ### 6.5.4 原料来源
 
 **氮气 ($\text{N}_2$)**：来自**空气**。通过**分馏液态空气 (Fractional Distillation of Liquid Air)** 获得——将空气压缩、冷却至约 $-200^\circ\text{C}$ 使其液化，然后利用氮气和氧气的沸点差异（$\text{N}_2$ 沸点 $-196^\circ\text{C}$，$\text{O}_2$ 沸点 $-183^\circ\text{C}$）进行分馏分离。
@@ -715,7 +676,6 @@ $$\text{CO}(g) + \text{H}_2\text{O}(g) \rightarrow \text{CO}_2(g) + \text{H}_2(g
 
 $\text{CO}_2$ 通过碱性溶液洗涤去除。
 
-
 ### 6.5.5 工艺循环与产物分离
 
 由于单程转化率仅约 15-20%，工业生产采用**循环工艺 (Recycle Process)**：
@@ -727,16 +687,13 @@ $\text{CO}_2$ 通过碱性溶液洗涤去除。
 
 ---
 
-
 ## 6.6 工业化学平衡应用（二）：接触法制造硫酸（Contact Process）
-
 
 ### 6.6.1 硫酸的工业重要性
 
 硫酸 ($\text{H}_2\text{SO}_4$) 是化学工业中**产量最大**的基础化工原料，被称为"化学工业之母"。它广泛应用于化肥生产（磷酸盐肥料）、石油精炼、金属处理、染料、洗涤剂、合成纤维等几乎所有化工领域。一个国家的硫酸产量往往被视为其化工发展水平的标志。
 
 接触法通过三个连续阶段将硫转化为硫酸。核心的可逆平衡步骤在第二阶段。
-
 
 ### 6.6.2 第一阶段：二氧化硫的生成
 
@@ -745,7 +702,6 @@ $\text{CO}_2$ 通过碱性溶液洗涤去除。
 $$\text{S}(l) + \text{O}_2(g) \rightarrow \text{SO}_2(g) \quad \Delta H < 0 \text{（放热）}$$
 
 这是不可逆反应，转化完全。生成的 $\text{SO}_2$ 气体经过**净化**（除去灰尘、砷化物等会使催化剂中毒的杂质）后进入第二阶段。
-
 
 ### 6.6.3 第二阶段：二氧化硫的催化氧化（核心平衡步骤）
 
@@ -784,7 +740,6 @@ $\text{V}_2\text{O}_5$ 相比铂（早期使用的催化剂）的优势：
 - 成本远低于铂
 - 不易被砷化物等杂质毒化（铂极易砷中毒失活）
 
-
 ### 6.6.4 第三阶段：三氧化硫的吸收
 
 这是接触法中**最容易误解**的一个环节。三氧化硫不能直接通入水中制造硫酸，原因在于：
@@ -805,7 +760,6 @@ $$\text{H}_2\text{S}_2\text{O}_7(l) + \text{H}_2\text{O}(l) \rightarrow 2\text{H
 
 这两步的总效果仍然是 $\text{SO}_3 + \text{H}_2\text{O} \rightarrow \text{H}_2\text{SO}_4$，但通过分步操作将剧烈的反应热量分散在更大的液体体积中，避免了酸雾的生成。
 
-
 ### 6.6.5 工业催化剂总表（考试高频汇总）
 
 | 反应/过程 | 催化剂 | 催化要点 |
@@ -822,7 +776,6 @@ $$\text{H}_2\text{S}_2\text{O}_7(l) + \text{H}_2\text{O}(l) \rightarrow 2\text{H
 - 催化剂**不改变平衡位置**（正逆反应被同等加速），只缩短达到平衡的时间 → **不提高平衡产率**
 - 催化剂**不消耗、可回收**；用量只需少量（但并非不参与，而是参与后再生）
 
-
 ## ★ Topic 6 核心思想总结
 
 化学反应这一主题构建了理解"反应如何进行"的完整体系：
@@ -836,5 +789,3 @@ $$\text{H}_2\text{S}_2\text{O}_7(l) + \text{H}_2\text{O}(l) \rightarrow 2\text{H
 | **氧化还原** | 电子去了哪里？ | 氧化失电子，还原得电子；氧化数变化是普适判断标准 |
 
 ---
-
-

@@ -403,4 +403,3 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 ---
 
 > **How to use this appendix**: after systematically studying all 12 topics of this note, use this appendix as a quick-revision tool in the 1–2 days before the exam. All content maps directly onto the high-frequency exam points of IGCSE Chemistry 0620. Good luck! 🍀
-

@@ -20,10 +20,7 @@ This definition embodies three key elements:
 
 ### 1.2 The Fundamental Difference Between Electrolysis and Non-Spontaneous Chemical Reactions
 
-
-
 For non-spontaneous electrochemical reactions:
-
 
 This means that without external energy input, the reaction **will not occur**. Electrolysis works precisely by injecting **electrical energy** to overcome this thermodynamic barrier, forcing the reaction to proceed in the "unnatural" direction.
 
@@ -495,8 +492,6 @@ But behind this seemingly simple overall reaction, inside the fuel cell it is se
 
 ### 1.4 Thermodynamic Driving Force of the Reaction
 
-The reaction between hydrogen and oxygen has a very negative Gibbs free energy change:
-
 ### 2.2 Acidic Electrolyte / Proton Exchange Membrane (PEM) Fuel Cell
 
 Under acidic conditions, the electrolyte is $\text{H}_2\text{SO}_4$ or a Proton Exchange Membrane (PEM) is used:
@@ -764,4 +759,3 @@ $$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
 **Extension**: try different metal pairs (Zn–Fe, Fe–Cu, Mg–Cu) and observe the difference in LED brightness — the brighter the LED, the greater the cell voltage, i.e. the larger the reactivity difference between the two metals.
 
 ---
-

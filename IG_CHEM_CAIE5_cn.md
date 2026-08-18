@@ -2,7 +2,6 @@
 
 ---
 
-
 ## 5.1 能量的本质与化学反应的驱动力 (The Nature of Energy and the Driving Force of Chemical Reactions)
 
 ### 5.1.1 化学能：隐藏于化学键中的势能 (Chemical Energy: Potential Energy Hidden in Chemical Bonds)
@@ -16,25 +15,6 @@ To build the correct physical picture, we must understand:
 > **Forming bonds releases energy** (electrostatic attraction does work, lowering potential energy).
 这个看似反直觉的事实是理解一切化学能量变化的基石。
 This seemingly counterintuitive fact is the foundation for understanding all chemical energy changes.
-
-### 5.1.2 热力学第一定律在化学中的体现 (The First Law of Thermodynamics in Chemistry)
-热力学第一定律（能量守恒定律）指出：**能量既不能被创造，也不能被消灭，只能从一种形式转化为另一种形式。**
-The First Law of Thermodynamics (Law of Conservation of Energy) states: **Energy can neither be created nor destroyed; it can only be converted from one form to another.**
-对于一个化学反应系统，若定义：
-For a chemical reaction system, defining:
-- $U_{\text{reactants}}$ = 反应物的内能（internal energy）
-- $U_{\text{products}}$ = 生成物的内能
-- $q$ = 系统吸收或释放的热量
-- $w$ = 系统对外做的功或外界对系统做的功
-- $U_{\text{reactants}}$ = internal energy of reactants
-- $U_{\text{products}}$ = internal energy of products
-- $q$ = heat absorbed or released by the system
-- $w$ = work done on or by the system
-则有：
-We have:
-$$\Delta U = U_{\text{products}} - U_{\text{reactants}} = q + w$$
-在大多数常压化学反应中，系统通常只做**体积功**（$P\Delta V$），而化学能量学关注的核心是**热量的变化**。为此，化学家引入了**焓（enthalpy, $H$）** 的概念。
-In most constant-pressure chemical reactions, the system usually only does **pressure-volume work** ($P\Delta V$), and the core focus of chemical energetics is on **heat changes**. To address this, chemists introduced the concept of **enthalpy ($H$)** .
 
 ## 5.2 焓与焓变（Enthalpy and Enthalpy Change）
 
@@ -174,13 +154,13 @@ In the energy diagram for an endothermic reaction:
   |                     ↗│
   |                    ↗ │
   |                   ↗  │
-  |            ┌────↗    │  Eₐ (活化能)
-  |            │  ↗      │
-  |            │↗         │
-  |    ────────┘           │
-  |    反应物              │
-  |      │                 │
-  |      └─────────────────┴──→ 反应坐标
+  |             ┌────↗   │  Eₐ (活化能)
+  |             │  ↗     │
+  |             │↗       │
+  |       ──────┘        │
+  |    反应物             │
+  |      │               │
+  |      └───────────────┴────→ 反应坐标
   |      ↑
   |    ΔH > 0
   |  (能量吸收)
@@ -192,13 +172,13 @@ Enthalpy (H)
   |                     ↗│
   |                    ↗ │
   |                   ↗  │
-  |            ┌────↗    │  Eₐ (Activation Energy)
-  |            │  ↗      │
-  |            │↗         │
-  |    ────────┘           │
-  |    Reactants           │
-  |      │                 │
-  |      └─────────────────┴──→ Reaction Coordinate
+  |             ┌────↗   │  Eₐ (Activation Energy)
+  |             │  ↗     │
+  |             │↗       │
+  |       ──────┘        │
+  |    Reactants         │
+  |      │               │
+  |      └───────────────┴──→ Reaction Coordinate
   |      ↑
   |    ΔH > 0
   |  (Energy Absorbed)
@@ -300,7 +280,6 @@ $$\text{With catalyst:} \quad \text{Reactants} \xrightarrow{\text{low } E_a'} \t
 - 具有**选择性**——不同反应需要不同的催化剂
 
 ---
-
 
 ## 5.5 键能与焓变的微观解释（Bond Energies and Enthalpy Change） (Bond Energies and the Microscopic Explanation of Enthalpy Change)
 
@@ -611,12 +590,10 @@ Understanding chemical energetics requires grasping the following three levels:
 - 放热反应：环境温度升高，$\Delta H < 0$
 - 吸热反应：环境温度降低，$\Delta H > 0$
 
-
 ### 第二层：微观层（解释与机制）
 - 断键吸热（克服静电引力，提升势能）
 - 成键放热（静电引力做功，降低势能）
 - 反应的净焓变 = 断裂键能之和 - 形成键能之和
-
 
 ### 第三层：动力学层（速率与障碍）
 - 活化能 $E_a$ 是反应发生的能量门槛
@@ -628,9 +605,7 @@ Understanding chemical energetics requires grasping the following three levels:
 
 ---
 
-
 ## 附：化学能量学关键实验操作指南
-
 
 ### A. 中和反应焓变测定实验
 
@@ -673,7 +648,6 @@ Understanding chemical energetics requires grasping the following three levels:
 | 溶液密度近似为 1 | 质量计算有小偏差 | 接受该近似（IGCSE 标准做法）|
 | 量热计本身吸收热量 | 忽略的热容导致误差 | 对量热计热容进行校准 |
 
-
 ### B. 燃烧焓测定实验（酒精灯法）
 
 **实验目的**：测定乙醇的燃烧焓。
@@ -695,7 +669,6 @@ Understanding chemical energetics requires grasping the following three levels:
 
 **误差来源**：大量热量散失到空气中（实验值通常只有理论值的 30-50%）；酒精可能不完全燃烧；部分热量用于加热金属罐本身而非水。
 
-
 ### C. 金属置换反应热测定实验
 
 **实验目的**：测定锌与硫酸铜溶液发生置换反应的反应热，理解金属反应性差异的能量基础。
@@ -714,5 +687,3 @@ $$\text{Zn}(s) + \text{CuSO}_4(aq) \rightarrow \text{ZnSO}_4(aq) + \text{Cu}(s)$
 好，我现在基于 syllabus 对 **Topic 6 (Chemical Reactions)** 和 **Topic 7 (Acids, Bases and Salts)** 进行深度原理扩展，完全无例题，纯原理深挖。
 
 ---
-
-

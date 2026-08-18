@@ -15,23 +15,6 @@ To build the correct physical picture, we must understand:
 
 This seemingly counterintuitive fact is the foundation for understanding all chemical energy changes.
 
-### 5.1.2 The First Law of Thermodynamics in Chemistry
-
-The First Law of Thermodynamics (Law of Conservation of Energy) states: **Energy can neither be created nor destroyed; it can only be converted from one form to another.**
-
-For a chemical reaction system, defining:
-
-- $U_{\text{reactants}}$ = internal energy of reactants
-- $U_{\text{products}}$ = internal energy of products
-- $q$ = heat absorbed or released by the system
-- $w$ = work done on or by the system
-
-We have:
-
-$$\Delta U = U_{\text{products}} - U_{\text{reactants}} = q + w$$
-
-In most constant-pressure chemical reactions, the system usually only does **pressure-volume work** ($P\Delta V$), and the core focus of chemical energetics is on **heat changes**. To address this, chemists introduced the concept of **enthalpy ($H$)** .
-
 ---
 
 ## 5.2 Enthalpy and Enthalpy Change
@@ -607,4 +590,3 @@ $$\text{Zn}(s) + \text{CuSO}_4(aq) \rightarrow \text{ZnSO}_4(aq) + \text{Cu}(s)$
 **Observations**: the blue $\text{CuSO}_4$ solution gradually fades ($\text{Cu}^{2+}$ displaced by $\text{Zn}^{2+}$); red copper deposits on the zinc powder; the temperature rises noticeably (exothermic reaction).
 
 ---
-

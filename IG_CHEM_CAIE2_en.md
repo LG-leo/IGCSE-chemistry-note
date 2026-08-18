@@ -202,17 +202,6 @@ where $m_i$ is the mass number (or precise atomic mass) of the isotope, and $a_i
 
 This also explains why the relative atomic mass of chlorine is $35.5$ — natural chlorine consists of about 75% $^{35}\text{Cl}$ and about 25% $^{37}\text{Cl}$.
 
-### 2.3.6 The Principle of Mass Spectrometry
-
-Although IGCSE does not require detailed knowledge of mass spectrometer operation, understanding its principle is crucial for comprehending isotopes:
-
-1. **Ionization**: Sample atoms are converted into positive ions (e.g., $\text{Cl}^+$)
-2. **Acceleration**: Ions are accelerated in an electric field
-3. **Deflection**: Ions are deflected in a magnetic field; the deflection radius depends on the mass-to-charge ratio ($m/z$)
-4. **Detection**: Ions with different $m/z$ values reach the detector at different positions
-
-Each **peak** on a mass spectrum corresponds to one isotope, and the **peak height** reflects the relative abundance of that isotope. This is the experimental basis for determining an element's isotopic composition and calculating $A_r$.
-
 ### 2.3.7 Simple Uses of Isotopes
 
 Isotopes have a wide range of practical applications; the syllabus requires knowledge of their **simple uses**:
@@ -454,16 +443,6 @@ When an external force is applied to a metal, the **layers of positive ions can 
 **(4) High Melting and Boiling Points**
 
 Metallic bonds are **strong interactions**; melting requires a large amount of energy to overcome the attraction between the metal ions and the electron sea.
-
-### 2.7.3 Close Packing in Metal Crystals
-
-The atoms of pure metals tend to pack together as closely as possible. The most common structures include:
-
-- **Face-Centered Cubic (FCC)**: e.g., Cu, Al, Ag, Au
-- **Body-Centered Cubic (BCC)**: e.g., Fe, Na, K
-- **Hexagonal Close-Packed (HCP)**: e.g., Mg, Zn, Ti
-
-The **coordination numbers** (the number of nearest neighbors for each atom) in these packing arrangements are as high as 12 (FCC and HCP) or 8 (BCC). This reflects the **non-directional** nature of the metallic bond — a key difference from covalent bonds (highly directional) and ionic bonds (partially directional).
 
 ---
 
