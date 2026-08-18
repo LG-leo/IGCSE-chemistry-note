@@ -108,7 +108,6 @@ For reactions occurring in aqueous solution, soluble ionic compounds are dissoci
 离子方程式的核心意义在于：它揭示了反应的**化学本质**——无论反应物的具体形式是什么，只要参与反应的离子相同，其离子方程式就相同。这正是中和反应本质为 $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$ 的原因。
 The profound significance of the ionic equation is that it reveals the **chemical essence** of the reaction — regardless of the specific form of the reactants, as long as the participating ions are the same, the ionic equation is identical. This is why the essence of all neutralisation reactions is:
 
-> **EN 补充**:
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 
@@ -514,7 +513,6 @@ Every quantitative chemistry problem ultimately reduces to this: **find the mole
 **以上是对 Topic 3 (Stoichiometry) 全部内容的深度原理扩展，涵盖从化学式到摩尔概念、从气体体积到溶液浓度、从实验式到产率纯度等所有核心概念，完整覆盖 Core 和 Supplement 的全部要求。**
 The essence of stoichiometry is not memorising formulas; it is understanding that: **the coefficient ratios in a chemical equation are the quantitative bridge connecting all substances**. Once this core idea is grasped, any complex quantitative problem can be broken down into a series of straightforward conversion steps.
 
-> **EN 补充**:
 
 **The above is a comprehensive, in-depth treatment of all content in Topic 3 (Stoichiometry), from chemical formulae to the mole concept, from gas volumes to solution concentrations, from empirical formulae to yield and purity — covering every core concept in both the Core and Supplement syllabuses.**
 

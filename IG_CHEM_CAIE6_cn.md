@@ -59,7 +59,6 @@ The transition state (Activated Complex) is a **high-energy, extremely unstable*
 温度升高时，Boltzmann 分布曲线的**峰值右移且高度降低**，更重要的是**右尾面积（能量 $\geq E_a$ 的粒子比例）呈指数级增长**。这是温度对反应速率影响远大于浓度影响的根本原因。
 **Energy Distribution and the Boltzmann Distribution**:
 
-> **EN 补充**:
 
 At a given temperature, the kinetic energy of particles in a system is not uniformly distributed but follows the **Maxwell-Boltzmann distribution curve**. This curve:
 - Horizontal axis: kinetic energy
@@ -68,13 +67,11 @@ At a given temperature, the kinetic energy of particles in a system is not unifo
 - **Rightward shift** of the curve indicates increased average kinetic energy
 - Only particles in the region where $E \geq E_a$ (the right tail of the curve) can undergo effective collisions
 
-> **EN 补充**:
 
 When temperature increases, the Boltzmann distribution curve's **peak shifts right and lowers**, and more importantly, the **area of the right tail (proportion of particles with energy $\geq E_a$) grows exponentially**. This is the fundamental reason why temperature has a far greater impact on reaction rate than concentration.
 
 ### 6.2.2 各因素影响速率的微观机理深度解析 (In-Depth Mechanistic Analysis of Factors Affecting Rate)
 #### （1）浓度 — 频率维度
-#### (1) Concentration — The Frequency Dimension
 浓度增大 = 单位体积内的**粒子数密度**增大。
 Increasing concentration = increasing the **number density** of particles per unit volume.
 设反应物粒子数密度为 $N/V$，则碰撞频率 $Z$ 近似满足：
@@ -87,14 +84,12 @@ Concentration doubled $\rightarrow$ collision frequency approximately **quadrupl
 **关键要点**：浓度只影响**碰撞频率**，不改变**有效碰撞比例**（因为 $E_a$ 不变）。因此浓度对速率的影响是**线性或二次关系**，而非指数关系。
 **Key point**: Concentration only affects **collision frequency**, not the **proportion of effective collisions** (since $E_a$ remains unchanged). Therefore, concentration affects rate through a **linear or quadratic** relationship, not an exponential one.
 #### （2）压强（气体）— 空间压缩维度
-#### (2) Pressure (Gases) — The Spatial Compression Dimension
 压强的本质是气体粒子对容器壁的撞击力。增大压强（体积减小）$\rightarrow$ 粒子间距缩小 $\rightarrow$ 单位体积内粒子数增加 $\rightarrow$ 与增大浓度等效。
 The essence of pressure is the impact of gas particles on container walls. Increasing pressure (decreasing volume) $\rightarrow$ particle spacing decreases $\rightarrow$ number of particles per unit volume increases $\rightarrow$ equivalent to increasing concentration.
 $$P \propto \frac{n}{V}$$
 即对于气体，压强与粒子数密度成正比。
 For gases, pressure is directly proportional to particle number density.
 #### （3）表面积（固体）— 暴露维度
-#### (3) Surface Area (Solids) — The Exposure Dimension
 固体反应时，只有**表面粒子**可与其他反应物接触。增大表面积意味着：
 - 更多原子/离子暴露在反应界面上
 - 碰撞概率增大
@@ -106,7 +101,6 @@ When solids react, only **surface particles** can come into contact with other r
 粉粹固体 $\rightarrow$ 总表面积呈**平方级**增大 $\rightarrow$ 更多的活性位点暴露 $\rightarrow$ 速率加快。
 Crushing a solid $\rightarrow$ total surface area increases **quadratically** $\rightarrow$ more active sites exposed $\rightarrow$ rate increases.
 #### （4）温度 — 能量维度（最关键）
-#### (4) Temperature — The Energy Dimension (Most Critical)
 温度对速率的影响是**深层的能量效应**，包含两个层面的改变：
 Temperature's effect on rate is a **deep energy effect**, encompassing two levels of change:
 **层面一**：粒子平均动能增大 $\rightarrow$ 运动速度加快 $\rightarrow$ 碰撞频率增大（线性影响）
@@ -114,7 +108,6 @@ Temperature's effect on rate is a **deep energy effect**, encompassing two level
 **层面二**（**主导因素**）：更多粒子获得 $\geq E_a$ 的能量 $\rightarrow$ 有效碰撞比例呈**指数增长**
 **Level Two** (**dominant factor**): More particles acquire energy $\geq E_a$ $\rightarrow$ proportion of effective collisions increases **exponentially**
 #### （5）催化剂 — 路径改变维度
-#### (5) Catalysts — The Pathway-Changing Dimension
 催化剂通过**改变反应机理**、**提供一条活化能更低的新路径**来加速反应，催化剂**不改变反应的总焓变 $\Delta H$**，**不改变反应物的本征能量差**，它只降低从反应物到产物需要跨越的能垒高度。
 Catalysts accelerate reactions by **changing the reaction mechanism** and **providing a new pathway with a lower activation energy**. Catalysts **do not change the total enthalpy change $\Delta H$** of the reaction; they **do not change the intrinsic energy difference** between reactants and products. They only lower the energy barrier that must be crossed from reactants to products.
 $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With catalyst: } E_a' \text{ (lower)}$$
@@ -396,7 +389,6 @@ $$ \text{系统受扰动} \rightarrow \text{向抵消扰动方向移动} \righta
 这个原理实质上是**热力学第二定律**在化学平衡中的体现——系统总是趋向于**最小化外界干预的影响**。
 This principle is essentially a manifestation of the **Second Law of Thermodynamics** in chemical equilibrium — the system always tends to **minimize the impact of external intervention**.
 #### （1）温度变化 — 能量层面的扰动
-#### (1) Temperature Change — Perturbation at the Energy Level
 温度的本质是粒子的平均动能。升温相当于向系统**注入能量**。
 The essence of temperature is the average kinetic energy of particles. Raising the temperature is equivalent to **injecting energy** into the system.
 对于可逆反应：
@@ -410,7 +402,6 @@ When the system is heated (energy is injected), the system **consumes excess ene
 $$\text{升温} \rightarrow \text{平衡向吸热方向移动} (\Delta H > 0)$$
 $$\text{降温} \rightarrow \text{平衡向放热方向移动} (\Delta H < 0)$$
 #### （2）压强变化 — 体积/分子数维度的扰动
-#### (2) Pressure Change — The Volume/Molecule Number Dimension
 对于气体反应，改变压强本质上是改变系统的**体积约束**。
 For gas reactions, changing pressure is fundamentally about changing the **volume constraint** on the system.
 设反应为：$$aA(g) + bB(g) \rightleftharpoons cC(g) + dD(g)$$
@@ -430,11 +421,9 @@ Define the change in the number of gas molecules: $$\Delta n_g = (c+d) - (a+b)$$
 **重要注意**：若反应前后气体分子数相等（$\Delta n_g = 0$），压强变化**不影响**平衡位置。
 **Important note**: if the number of gas molecules is equal before and after the reaction ($\Delta n_g = 0$), a change in pressure **does not affect** the equilibrium position.
 #### （3）浓度变化 — 物质比例的扰动
-#### (3) Concentration Change — Perturbation of Material Proportions
 增加某物质浓度 = 打破该物质的平衡浓度，使反应在**消耗该物质**的方向上速率增大，直到重新建立平衡时的浓度比满足平衡常数。
 Increasing the concentration of a substance = disrupting the equilibrium concentration of that substance, causing the rate of the reaction that **consumes that substance** to increase, until the concentration ratio at the new equilibrium once again satisfies the equilibrium constant.
 #### （4）催化剂的作用边界
-#### (4) The Boundary of a Catalyst's Role
 催化剂**同时且等量**降低正逆反应的活化能，因此同时等比例加快正逆反应速率。它帮助系统**更快达到平衡**，但**不改变平衡位置**（即不改变平衡常数 $K_c$ 和各物质的平衡浓度比例）。
 Catalysts **simultaneously and equally** lower the activation energies of both forward and reverse reactions, thus proportionally accelerating both forward and reverse rates. They help the system **reach equilibrium faster**, but **do not change the equilibrium position** (i.e., they do not change the equilibrium constant $K_c$ or the equilibrium concentration ratios of substances).
 
@@ -442,7 +431,6 @@ Catalysts **simultaneously and equally** lower the activation energies of both f
 这两个工业过程是**速率与平衡博弈**的经典案例。
 These two industrial processes are classic examples of the **trade-off between rate and equilibrium**.
 #### 哈伯法
-#### The Haber Process
 $$\text{N}_2(g) + 3\text{H}_2(g) \rightleftharpoons 2\text{NH}_3(g) \quad \Delta H = -92 \text{ kJ/mol}$$
 **平衡分析（热力学）**：
 - 放热反应 ($\Delta H < 0$)：低温有利于 $\text{NH}_3$ 产率（向放热方向移动）
@@ -469,7 +457,6 @@ $$\text{N}_2(g) + 3\text{H}_2(g) \rightleftharpoons 2\text{NH}_3(g) \quad \Delta
 - **Iron catalyst**: lowers $E_a$, accelerates reaching equilibrium, making the reaction feasible at lower temperatures
 - **Recycling process**: unreacted $\text{N}_2$ and $\text{H}_2$ are recovered and reused; $\text{NH}_3$ is continuously removed to keep the equilibrium shifting to the right (the Le Chatelier strategy of "removing products")
 #### 接触法
-#### The Contact Process
 $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delta H = -196 \text{ kJ/mol}$$
 **平衡分析**：
 - 强放热 ($\Delta H = -196 \text{ kJ/mol}$)：低温有利于 $\text{SO}_3$ 产率

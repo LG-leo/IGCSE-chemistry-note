@@ -368,7 +368,7 @@ Crystallisation is a method for purifying solid substances from solution based o
 Crystallisation can only occur from a **supersaturated solution**. Supersaturation is a **metastable state** — the concentration of solute exceeds the equilibrium solubility at that temperature, but crystals have not yet spontaneously precipitated. As the solution is cooled or the solvent is evaporated, the driving force for the system to transition from the metastable state to thermodynamic equilibrium increases, eventually reaching a critical point where crystal nuclei begin to form.
 
 **Nucleation**:
-The first step of crystallisation is the formation of a **nucleus** — solute molecules randomly collide and aggregate in solution to form extremely small ordered assemblies. Nucleation must overcome an **energy barrier**, because the newly formed solid-liquid interface requires additional surface energy. The magnitude of this energy barrier is described by the **Gibbs-Thomson relation**:
+The first step of crystallisation is the formation of a **nucleus** — solute molecules randomly collide and aggregate in solution to form extremely small ordered assemblies. Nucleation must overcome an **energy barrier**, because the newly formed solid-liquid interface requires additional surface energy.
 
 **Crystal Growth**:
 Once nuclei are formed, solute molecules diffuse from the solution to the crystal surface and embed themselves into the crystal lattice, gradually enlarging the crystal. The rate of crystal growth is controlled by two factors:

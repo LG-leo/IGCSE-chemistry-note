@@ -195,7 +195,7 @@ $$K_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14} \text{ mol}^2\text{dm}^{
 
 This means that in any aqueous solution, trace amounts of $\text{H}^+$ and $\text{OH}^-$ ions are always present, and they can **compete** with the electrolyte's ions for reactions at the electrodes.
 
-### 5.3 The Principle of Cathode Discharge Order
+### 5.2 The Principle of Cathode Discharge Order
 
 At the cathode, various cations compete to gain electrons. **Whichever can gain electrons more easily discharges first**.
 
@@ -214,7 +214,7 @@ $$\boxed{\text{Ag}^+ > \text{Cu}^{2+} > \text{H}^+ > \text{Fe}^{2+} > \text{Zn}^
 - If the electrolyte contains $\text{H}^+$ (from acid or water's self-ionisation) and the metal cation lies **below hydrogen** in the reactivity series (e.g. $\text{Cu}^{2+}, \text{Ag}^+$), the metal cation discharges first at the cathode, depositing the metal.
 - If the metal cation lies **at or above hydrogen** (e.g. $\text{Na}^+, \text{Ca}^{2+}, \text{K}^+, \text{Mg}^{2+}, \text{Al}^{3+}$), then $\text{H}^+$ discharges first, producing hydrogen gas, while the metal cation **remains in solution**.
 
-### 5.4 The Principle of Anode Discharge Order
+### 5.3 The Principle of Anode Discharge Order
 
 At the anode, various anions compete to lose electrons. **Whichever can lose electrons more easily discharges first**.
 
@@ -231,7 +231,7 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{oxyanions 
 - Halide ions ($\text{Cl}^-, \text{Br}^-, \text{I}^-$) discharge before $\text{OH}^-$, producing the corresponding halogen.
 - Oxyanions ($\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ etc.) are very difficult to discharge, so $\text{OH}^-$ discharges first, producing oxygen gas.
 
-### 5.5 The Concentration Effect — A Subtle but Important Correction
+### 5.4 The Concentration Effect — A Subtle but Important Correction
 
 **For the discharge of halide ions, concentration is a key variable**.
 
@@ -490,9 +490,7 @@ $$\boxed{2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)}$$
 
 But behind this seemingly simple overall reaction, inside the fuel cell it is separated into two spatially distinct half-reactions, forcing electrons to travel through the external circuit, thereby **generating a usable electric current**.
 
-### 1.4 Thermodynamic Driving Force of the Reaction
-
-### 2.2 Acidic Electrolyte / Proton Exchange Membrane (PEM) Fuel Cell
+### 1.4 Acidic Electrolyte / Proton Exchange Membrane (PEM) Fuel Cell
 
 Under acidic conditions, the electrolyte is $\text{H}_2\text{SO}_4$ or a Proton Exchange Membrane (PEM) is used:
 
@@ -510,7 +508,7 @@ $$2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)$$
 
 **The critical role of the PEM**: It allows only $\text{H}^+$ to pass through, preventing electrons from passing, thus forcing electrons to travel through the external circuit to generate current.
 
-### 2.3 Electrode Structure and Catalysis
+### 1.5 Electrode Structure and Catalysis
 
 The electrodes in a fuel cell are typically not simple metal plates but **porous structures** coated with **catalysts** (typically precious metals such as Pt or Pd):
 

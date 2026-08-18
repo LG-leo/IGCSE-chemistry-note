@@ -36,7 +36,6 @@ A core principle of temperature measurement is **thermal equilibrium** — the t
 - **误差传递 (Error Propagation)**：当使用"差量法"（称量反应前后的质量差，如测量 $\text{CO}_2$ 气体逸出量）时，两次称量的误差会叠加
 When using a balance, the following principles must be understood:
 
-> **EN 补充**:
 
 - **Calibration**: The balance must be calibrated with standard masses before use because gravitational acceleration varies with geographical location
 - **Levelling**: The balance must be placed on a level surface; otherwise, gravitational components will cause systematic errors
@@ -299,7 +298,6 @@ Near the equivalence point, the pH undergoes a **sharp change** (the **sharp jum
 **AO2 衔接**：滴定曲线题是 P3/P4 的常客——给出一条 pH 曲线，要求你判断：滴定类型（强强 / 强弱）、等当点位置、选择合适指示剂，或画出给定类型滴定的曲线形状。
 **Core principle of indicator selection**: the indicator's **colour-change range must fall completely within the sharp break range**. If the two ranges are misaligned, the end-point colour change will be unclear or impossible to judge.
 
-> **EN 补充**:
 
 **Link to AO2**: Titration curve questions are regulars in Papers 3/4 — given a pH curve, you may be asked to: identify the titration type (from the equivalence-point pH and the starting pH), read the equivalence-point volume, and select an indicator from the break range. This belongs to category 2️⃣ ("graphs/curves") of the AO2 framework.
 
@@ -428,17 +426,15 @@ Crystallisation can only occur from a **supersaturated solution**. Supersaturati
 1. **质量传递 (mass transport)**：溶质从体相溶液到晶体表面的扩散速率
 2. **表面集成 (surface integration)**：溶质分子在晶体表面找到恰当位置并嵌入晶格的速率
 **Nucleation**:
-The first step of crystallisation is the formation of a **nucleus** — solute molecules randomly collide and aggregate in solution to form extremely small ordered assemblies. Nucleation must overcome an **energy barrier**, because the newly formed solid-liquid interface requires additional surface energy. The magnitude of this energy barrier is described by the **Gibbs-Thomson relation**:
+The first step of crystallisation is the formation of a **nucleus** — solute molecules randomly collide and aggregate in solution to form extremely small ordered assemblies. Nucleation must overcome an **energy barrier**, because the newly formed solid-liquid interface requires additional surface energy.
 缓慢冷却可以获得大而纯的晶体，因为溶质分子有足够时间按热力学最稳定方式排列；快速冷却则导致细小晶体形成，甚至可能包裹杂质。
 
-> **EN 补充**:
 
 **Crystal Growth**:
 Once nuclei are formed, solute molecules diffuse from the solution to the crystal surface and embed themselves into the crystal lattice, gradually enlarging the crystal. The rate of crystal growth is controlled by two factors:
 1. **Mass transport**: The rate of diffusion of solute from the bulk solution to the crystal surface
 2. **Surface integration**: The rate at which solute molecules find appropriate positions on the crystal surface and embed into the lattice
 
-> **EN 补充**:
 
 Slow cooling yields large, pure crystals because solute molecules have sufficient time to arrange themselves in the most thermodynamically stable manner; rapid cooling results in small crystals, which may even trap impurities.
 
@@ -520,7 +516,6 @@ Paper 6 (Alternative to Practical) **provides a complete qualitative analysis no
 
 ### 12.5.2 阴离子鉴定的化学原理 (Chemical Principles of Anion Identification)
 #### 碳酸根 ($\text{CO}_3^{2-}$) 的鉴定
-#### Carbonate ($\text{CO}_3^{2-}$)
 **原理**：碳酸盐与强酸（如 $\text{HCl}$）反应生成二氧化碳气体。这个反应的实质是**质子化**——酸中的 $\text{H}^+$ 与碳酸根中的氧原子结合，破坏了 $\text{CO}_3^{2-}$ 的稳定结构：
 **Principle**: Carbonates react with strong acids (such as $\text{HCl}$) to produce carbon dioxide gas. The essence of this reaction is **protonation** — $\text{H}^+$ from the acid combines with oxygen atoms in the carbonate ion, disrupting the stable structure of $\text{CO}_3^{2-}$:
 $$\text{CO}_3^{2-}(aq) + 2\text{H}^+(aq) \rightarrow \text{H}_2\text{CO}_3(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g)$$
@@ -533,7 +528,6 @@ $$\text{CaCO}_3(s) + \text{H}_2\text{O}(l) + \text{CO}_2(g) \rightarrow \text{Ca
 这是因为碳酸钙转化为可溶性**碳酸氢钙**。这一可逆过程体现了 **"酸式盐一般比正盐溶解度大"** 的化学原理。
 This is because calcium carbonate is converted into soluble **calcium hydrogencarbonate**. This reversible process demonstrates the principle that **"acid salts are generally more soluble than normal salts"** .
 #### 卤素离子 ($\text{Cl}^-$、$\text{Br}^-$、$\text{I}^-$) 的鉴定
-#### Halide Ions ($\text{Cl}^-$, $\text{Br}^-$, $\text{I}^-$)
 **原理**：银离子 ($\text{Ag}^+$) 与卤素离子结合生成**不溶性卤化银沉淀**：
 **Principle**: Silver ions ($\text{Ag}^+$) combine with halide ions to form **insoluble silver halide precipitates**:
 $$\text{Ag}^+(aq) + \text{X}^-(aq) \rightarrow \text{AgX}(s)$$
@@ -552,14 +546,12 @@ The three silver halides differ in **colour and solubility**, enabling different
 **Why acidify with dilute $\text{HNO}_3$?**
 The purpose of adding dilute nitric acid is to **eliminate interfering ions**. Many non-halide anions (such as $\text{CO}_3^{2-}$, $\text{SO}_3^{2-}$, $\text{PO}_4^{3-}$) also react with $\text{Ag}^+$ to form precipitates (e.g., $\text{Ag}_2\text{CO}_3$ is a white precipitate), but these precipitates decompose under acidic conditions ($\text{Ag}_2\text{CO}_3 + 2\text{H}^+ \rightarrow 2\text{Ag}^+ + \text{H}_2\text{O} + \text{CO}_2$), thereby eliminating interference. $\text{AgCl}$, $\text{AgBr}$, and $\text{AgI}$ do not dissolve in dilute nitric acid.
 #### 硝酸根 ($\text{NO}_3^-$) 的鉴定
-#### Nitrate ($\text{NO}_3^-$)
 **原理**：硝酸根在强碱性条件下被活泼金属（铝）**还原**为氨气：
 **Principle**: In strongly alkaline conditions, nitrate is **reduced** to ammonia gas by an active metal (aluminium):
 $$\text{3NO}_3^-(aq) + 8\text{Al}(s) + 5\text{OH}^-(aq) + 2\text{H}_2\text{O}(l) \rightarrow 3\text{NH}_3(g) + 8\text{AlO}_2^-(aq)$$
 这个反应利用了铝的**强还原性**——铝在碱性溶液中溶解生成 $[\text{Al(OH)}_4]^-$，同时释放出电子，这些电子将 $\text{NO}_3^-$ 中的 $\text{N(V)}$ 还原为 $\text{N(-III)}$（即 $\text{NH}_3$）。生成的氨气用湿润红色石蕊试纸检验，试纸变蓝（碱性）。
 This reaction utilises the **strong reducing power of aluminium** — aluminium dissolves in alkaline solution to form $[\text{Al(OH)}_4]^-$, simultaneously releasing electrons. These electrons reduce $\text{N(V)}$ in $\text{NO}_3^-$ to $\text{N(-III)}$ (i.e., $\text{NH}_3$). The ammonia gas produced is tested with damp red litmus paper, which turns blue (alkaline).
 #### 硫酸根 ($\text{SO}_4^{2-}$) 的鉴定
-#### Sulfate ($\text{SO}_4^{2-}$)
 **原理**：钡离子 ($\text{Ba}^{2+}$) 与硫酸根结合生成**不溶性硫酸钡沉淀**：
 **Principle**: Barium ions ($\text{Ba}^{2+}$) combine with sulfate ions to form an **insoluble barium sulfate precipitate**:
 $$\text{Ba}^{2+}(aq) + \text{SO}_4^{2-}(aq) \rightarrow \text{BaSO}_4(s)$$
@@ -572,7 +564,6 @@ The two purposes of acidifying with dilute $\text{HNO}_3$:
 1. To eliminate interference from $\text{CO}_3^{2-}$, $\text{SO}_3^{2-}$, $\text{PO}_4^{3-}$ and other ions (their precipitates with $\text{Ba}^{2+}$ are acid-soluble)
 2. To provide an acidic environment that prevents the formation of $\text{BaCO}_3$ precipitate
 #### 亚硫酸根 ($\text{SO}_3^{2-}$) 的鉴定
-#### Sulfite ($\text{SO}_3^{2-}$)
 **原理**：亚硫酸根具有**还原性**，能将高锰酸根 ($\text{MnO}_4^-$) 还原为 $\text{Mn}^{2+}$：
 **Principle**: Sulfite ions have **reducing properties** and can reduce manganate(VII) ions ($\text{MnO}_4^-$) to $\text{Mn}^{2+}$:
 $$\text{5SO}_3^{2-}(aq) + 2\text{MnO}_4^-(aq) + 6\text{H}^+(aq) \rightarrow 5\text{SO}_4^{2-}(aq) + 2\text{Mn}^{2+}(aq) + 3\text{H}_2\text{O}(l)$$
@@ -581,7 +572,6 @@ $\text{MnO}_4^-$ is deep purple in colour, while $\text{Mn}^{2+}$ is nearly colo
 
 ### 12.5.3 阳离子鉴定的化学原理 (Chemical Principles of Cation Identification)
 #### 氢氧化钠与氨水沉淀法
-#### Sodium Hydroxide and Ammonia Precipitation Methods
 使用 $\text{NaOH}$ 或 $\text{NH}_3$ 溶液鉴定阳离子的核心原理是：多数过渡金属阳离子和某些主族阳离子与 $\text{OH}^-$ 反应生成**不溶性氢氧化物沉淀**，这些沉淀具有**特征颜色**。部分两性氢氧化物在过量 $\text{OH}^-$ 中可重新溶解。
 The core principle of using $\text{NaOH}$ or $\text{NH}_3$ solutions to identify cations is: most transition metal cations and certain main group cations react with $\text{OH}^-$ to form **insoluble hydroxide precipitates**, which have **characteristic colours**. Some amphoteric hydroxides can re-dissolve in excess $\text{OH}^-$.
 **各阳离子的特征反应原理**：
@@ -708,18 +698,15 @@ The two spectral lines (589.0 nm and 589.6 nm, known as the **sodium D-lines**) 
 
 ### 12.5.5 气体鉴定的化学原理 (Chemical Principles of Gas Identification)
 #### 氨气 ($\text{NH}_3$)
-#### Ammonia ($\text{NH}_3$)
 氨气是**碱性气体**。将其暴露于**湿润的红色石蕊试纸**时，氨气溶解在试纸的水分中形成 $\text{OH}^-$ 离子：
 Ammonia is an **alkaline gas**. When exposed to **damp red litmus paper**, the ammonia dissolves in the moisture on the paper to form $\text{OH}^-$ ions:
 $$\text{NH}_3(g) + \text{H}_2\text{O}(l) \rightleftharpoons \text{NH}_4^+(aq) + \text{OH}^-(aq)$$
 $\text{OH}^-$ 使石蕊试纸由红色变为蓝色。这个反应的平衡常数 $K_b = 1.8 \times 10^{-5}$（$25^\circ\text{C}$），表明氨水是**弱碱**，但已足够使指示剂变色。试纸必须保持**湿润**，因为干燥的 $\text{NH}_3$ 分子不能产生 $\text{OH}^-$ 离子，也无法与石蕊分子发生有效相互作用。
 The $\text{OH}^-$ ions change the litmus paper from red to blue. The equilibrium constant for this reaction is $K_b = 1.8 \times 10^{-5}$ ($25^\circ\text{C}$), indicating that ammonia solution is a **weak base**, but still sufficient to change the indicator's colour. The paper must be kept **damp** because dry $\text{NH}_3$ molecules cannot produce $\text{OH}^-$ ions nor effectively interact with the litmus molecules.
 #### 二氧化碳 ($\text{CO}_2$)
-#### Carbon Dioxide ($\text{CO}_2$)
 二氧化碳通入石灰水（$\text{Ca(OH)}_2$ 饱和溶液）时的反应已在阴离子鉴定部分详细讨论。这里的核心原理是**沉淀生成与溶解的可逆性**——这是 $\text{CO}_2$ 所独有的特征，氧气的测试不会产生沉淀，氢气的测试也不会使石灰水变浑浊后变澄清。
 The reaction when carbon dioxide is passed through limewater ($\text{Ca(OH)}_2$ saturated solution) has been discussed in detail in the anion identification section. The core principle here is the **reversibility of precipitate formation and dissolution** — this is unique to $\text{CO}_2$; the test for oxygen produces no precipitate, and the test for hydrogen does not cause limewater to turn cloudy and then clear again.
 #### 氯气 ($\text{Cl}_2$)
-#### Chlorine ($\text{Cl}_2$)
 氯气具有**氧化性**和**酸性**。将湿润的石蕊试纸暴露于氯气中：
 1. 氯气溶于水生成盐酸和次氯酸：
 Chlorine has **oxidising** and **acidic** properties. When damp litmus paper is exposed to chlorine gas:
@@ -732,14 +719,12 @@ $$\text{Cl}_2(g) + \text{H}_2\text{O}(l) \rightleftharpoons \text{HCl}(aq) + \te
 这一"先红后白"的连续现象是氯气的**特征反应**，也是区分氯气与其他酸性气体（如 $\text{SO}_2$，$\text{SO}_2$ 也能使试纸变红但不完全漂白）的关键。
 This "red first, then white" sequential phenomenon is the **characteristic reaction of chlorine**. It is also the key distinction between chlorine and other acidic gases (such as $\text{SO}_2$ — $\text{SO}_2$ can also turn litmus red but does not fully bleach it).
 #### 氢气 ($\text{H}_2$)
-#### Hydrogen ($\text{H}_2$)
 氢气具有**可燃性**。将**点燃的木条**伸入氢气中（或靠近氢气源），氢气与空气中的氧气反应：
 Hydrogen is **combustible**. When a **lighted splint** is inserted into hydrogen (or brought near a source of hydrogen), the hydrogen reacts with oxygen in the air:
 $$2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(g)$$
 反应速率极快，放出大量热，气体体积急剧膨胀，产生**尖锐的爆鸣声 (squeaky pop)**。这个声音的本质是**化学反应波**——火焰前锋在混合气体中快速传播，导致局部压力骤增产生的声波。
 The reaction rate is extremely fast, releasing a large amount of heat. The gas volume expands sharply, producing a **sharp squeaky pop sound**. The essence of this sound is a **chemical reaction wave** — the flame front propagates rapidly through the mixed gases, causing a sudden local pressure increase that generates sound waves.
 #### 氧气 ($\text{O}_2$)
-#### Oxygen ($\text{O}_2$)
 氧气支持**燃烧**。将**带余烬的木条 (glowing splint)** 伸入氧气中，氧气作为助燃剂加速了木条的燃烧：
 Oxygen supports **combustion**. When a **glowing splint** is inserted into oxygen, the oxygen acts as a combustion supporter, accelerating the burning of the splint:
 $$\text{C}(s) + \text{O}_2(g) \rightarrow \text{CO}_2(g)$$
@@ -748,7 +733,6 @@ The oxygen concentration in pure oxygen (100%) is far higher than that in air (a
 这个反应利用了**浓度效应对反应速率的影响**——根据碰撞理论，氧气浓度增大5倍，$\text{C}$ 与 $\text{O}_2$ 的有效碰撞频率也相应增大，反应速率显著提升。
 This reaction illustrates the **effect of concentration on reaction rate** — according to collision theory, when the oxygen concentration increases five-fold, the effective collision frequency between $\text{C}$ and $\text{O}_2$ also increases correspondingly, significantly enhancing the reaction rate.
 #### 二氧化硫 ($\text{SO}_2$)
-#### Sulfur Dioxide ($\text{SO}_2$)
 二氧化硫具有**还原性**（与亚硫酸根类似）。将其通入**酸化高锰酸钾溶液**中：
 Sulfur dioxide possesses **reducing properties** (similar to sulfite ions). When passed through **acidified potassium manganate(VII) solution**:
 $$\text{5SO}_2(g) + 2\text{MnO}_4^-(aq) + 2\text{H}_2\text{O}(l) \rightarrow 5\text{SO}_4^{2-}(aq) + 2\text{Mn}^{2+}(aq) + 4\text{H}^+(aq)$$

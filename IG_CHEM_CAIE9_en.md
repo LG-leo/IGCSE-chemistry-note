@@ -186,7 +186,7 @@ $$\text{Overall tendency} = f(\text{low } \Delta H_{\text{atom}}, \text{low } IE
 - **Transition metals (e.g., Fe, Zn)**: High $\Delta H_{\text{atom}}$ (d-electrons participate in bonding), multiple electrons must be removed (high total ionization energy) → **low to moderate reactivity**
 - **Noble metals (Cu, Ag, Au)**: High $\Delta H_{\text{atom}}$, high $IE$, small $\Delta H_{\text{hyd}}$ (large ions) → **total energy change unfavorable for cation formation** → extremely low reactivity
 
-### 9.4.4 Aluminum's "Apparent Unreactivity" and Its Essence
+### 9.4.3 Aluminum's "Apparent Unreactivity" and Its Essence
 
 Aluminum sits between magnesium and zinc in the reactivity series, making it a fairly reactive metal. Yet in everyday experience, we observe that aluminum does not appear to react noticeably with water or dilute acids—we can even cook with aluminum pots without them corroding.
 

@@ -220,7 +220,6 @@ Before the reaction can occur, the chemical bonds in reactants A and B are stabl
 1. The **old bonds** within A and B must first be **broken** (requiring energy input — this is the core part of the activation energy)
 2. Then the **new bonds** in C and D can be **formed** (releasing energy)
 
-> **EN 补充**:
 
 This is analogous to pushing a ball over a hill: even if the valley on the other side is lower (lower energy), the ball must first be pushed to the top of the hill before it can roll down. **Activation energy is the height of this "hill."**
 
@@ -228,36 +227,20 @@ This is analogous to pushing a ball over a hill: even if the valley on the other
 在任何给定的温度下，反应体系中粒子的能量分布遵循**麦克斯韦-波尔兹曼分布 (Maxwell-Boltzmann Distribution)**——大部分粒子的动能处于平均动能附近，但有一小部分粒子的动能远高于平均值。温度升高时，高动能粒子的比例急剧增大，因此具备反应能力的粒子比例以指数级增长。这也解释了为什么温度升高 10°C 往往能使反应速率**翻倍**——并非因为粒子运动加快了一倍，而是因为高能粒子的比例发生了指数级的增长。
 At any given temperature, the energy distribution of particles in a reaction system follows the **Maxwell-Boltzmann Distribution**:
 
-> **EN 补充**:
-
-$$f(E) = 2\sqrt{\frac{E}{\pi (kT)^3}} e^{-E/(kT)}$$
-
-> **EN 补充**:
-
-Where:
-- $f(E)$ = probability density of a particle having energy $E$
-- $k$ = Boltzmann constant ($1.38 \times 10^{-23}$ J/K)
-- $T$ = absolute temperature (K)
-- $E$ = kinetic energy of the particle
-
-> **EN 补充**:
 
 **Key features of the distribution curve**:
 
-> **EN 补充**:
 
 1. The total area under the curve represents the total number of particles in the system
 2. The curve is not symmetrical — there is a "tail" extending to the right into the high-energy region
 3. **Only particles with energy $\geq E_a$ can undergo effective collisions**
 
-> **EN 补充**:
 
 **Changes in the distribution at different temperatures**:
 - When temperature increases, the curve shifts to the right as a whole
 - More particles possess energy $\geq E_a$
 - The area of this region (i.e., the proportion of particles capable of reacting) increases **exponentially**
 
-> **EN 补充**:
 
 This explains why a 10°C temperature rise often **doubles** the reaction rate — not because particle movement is twice as fast (average kinetic energy only increases by about 3%), but because the proportion of high-energy particles increases exponentially.
 
@@ -429,13 +412,13 @@ The combination of $\text{H}^+$ and $\text{OH}^-$ to form water involves strong 
 弱酸与强碱（或强酸与弱碱）的中和焓绝对值通常小于 57 kJ/mol，因为弱酸/弱碱的部分电离过程本身是**吸热**的，需要消耗一部分能量。
 The absolute value of the enthalpy of neutralisation for weak acids with strong bases (or strong acids with weak bases) is usually less than 57 kJ/mol, because the partial ionisation process of the weak acid/base is itself **endothermic** and consumes some energy.
 
-## 5.8 量热法（Calorimetry）—— 焓变的实验测量 (Calorimetry — The Experimental Measurement of Enthalpy Change)
+## 5.7 量热法（Calorimetry）—— 焓变的实验测量 (Calorimetry — The Experimental Measurement of Enthalpy Change)
 
-### 5.8.1 量热的基本原理 (Basic Principles of Calorimetry)
+### 5.7.1 量热的基本原理 (Basic Principles of Calorimetry)
 量热法的核心原理是**能量守恒**：在绝热（隔热）条件下，化学反应释放或吸收的热量等于周围介质（通常是水）吸收或释放的热量。
 The core principle of calorimetry is **conservation of energy**: under adiabatic (insulated) conditions, the heat released or absorbed by a chemical reaction equals the heat absorbed or released by the surrounding medium (usually water).
 
-### 5.8.2 热量计算的基本公式 (The Basic Formula for Heat Calculation)
+### 5.7.2 热量计算的基本公式 (The Basic Formula for Heat Calculation)
 系统吸收或释放的热量由以下公式给出：
 The heat absorbed or released by a system is given by:
 $$q = mc\Delta T$$
@@ -452,7 +435,7 @@ Where:
 对于水，$c = 4.18 \text{ J/g·°C}$，这是量热法中最重要的常数之一。
 For water, $c = 4.18 \text{ J/g·°C}$, one of the most important constants in calorimetry.
 
-### 5.8.3 溶液量热法的实验要点 (Key Points in Solution Calorimetry Experiments)
+### 5.7.3 溶液量热法的实验要点 (Key Points in Solution Calorimetry Experiments)
 在量热实验中，需要注意以下关键点以确保数据的准确性：
 The following key points must be noted in calorimetry experiments to ensure data accuracy:
 1. **热容量的精确校准**：量热计本体会吸收一部分热量，需要在使用前进行校准
@@ -464,7 +447,7 @@ The following key points must be noted in calorimetry experiments to ensure data
 3. **Rapid operation**: Minimise the time for heat exchange
 4. **Temperature-time curves**: Extrapolate back to the start of the reaction to correct for heat loss
 
-### 5.8.4 实验误差的物理根源 (Physical Sources of Experimental Error)
+### 5.7.4 实验误差的物理根源 (Physical Sources of Experimental Error)
 量热实验中最主要的误差来源是**热损失**：
 - 热量从量热计散失到环境中（放热反应测得的 $\Delta T$ 偏小）
 - 量热计自身吸收部分热量（容器的热容）
@@ -476,9 +459,9 @@ The most significant source of error in calorimetry experiments is **heat loss**
 - Reactions may be incomplete
 - Thermal response delay of the thermometer
 
-## 5.9 能量变化与化学键强度的关系 (The Relationship Between Energy Change and Chemical Bond Strength)
+## 5.8 能量变化与化学键强度的关系 (The Relationship Between Energy Change and Chemical Bond Strength)
 
-### 5.9.1 键长与键能的反比关系 (The Inverse Relationship Between Bond Length and Bond Energy)
+### 5.8.1 键长与键能的反比关系 (The Inverse Relationship Between Bond Length and Bond Energy)
 化学键的强度与键长之间存在深刻的物理反比关系：**键长越短，键能越大**。
 There is a profound physical inverse relationship between chemical bond strength and bond length: **the shorter the bond length, the greater the bond energy**.
 
@@ -496,7 +479,7 @@ There is a profound physical inverse relationship between chemical bond strength
 这一关系的物理原因：原子核之间的距离越短，共享电子对受到两个原子核的静电吸引力越强，因此键越强、越稳定。
 The physical reason for this relationship: the closer the atomic nuclei are to each other, the stronger the electrostatic attraction between the shared electron pair and both nuclei, resulting in a stronger, more stable bond.
 
-### 5.9.2 键级与键能的关系 (The Relationship Between Bond Order and Bond Energy)
+### 5.8.2 键级与键能的关系 (The Relationship Between Bond Order and Bond Energy)
 **键级 (Bond Order)** 定义为两个原子之间的共价键数：
 **Bond Order** is defined as the number of covalent bonds between two atoms:
 $$\text{Bond Order} = \text{number of electron pairs shared between two atoms}$$
@@ -509,7 +492,7 @@ $$\text{Bond Order} = \text{number of electron pairs shared between two atoms}$$
 一般来说，键级越大，键能越大，键长越短。但值得注意的是，双键的键能**并不等于**单键键能的两倍——因为双键中的 π 键比 σ 键弱，且两个 π 键之间存在排斥作用。
 Generally, the higher the bond order, the greater the bond energy and the shorter the bond length. However, it is worth noting that the bond energy of a double bond is **not equal** to twice the bond energy of a single bond — because the π bond in a double bond is weaker than the σ bond, and there is repulsion between the two π bonds.
 
-### 5.9.3 原子半径与键能的关系 (The Relationship Between Atomic Radius and Bond Energy)
+### 5.8.3 原子半径与键能的关系 (The Relationship Between Atomic Radius and Bond Energy)
 **原子半径**对键能有显著影响。一般来说：
 - **原子半径越小**，形成的共价键越强（如 H—H 键能 436 kJ/mol）
 - **原子半径越大**，形成的共价键越弱（如 Cl—Cl 键能 243 kJ/mol）
@@ -519,7 +502,7 @@ Generally, the higher the bond order, the greater the bond energy and the shorte
 这是因为小原子中原子核对外层电子的吸引力更强，共享电子对更紧密地束缚在核间区域。
 This is because, in smaller atoms, the nucleus exerts a stronger attraction on the outer electrons, and the shared electron pair is more tightly confined to the region between the nuclei.
 
-### 5.9.4 电负性差异与键能的关系 (The Relationship Between Electronegativity Difference and Bond Energy)
+### 5.8.4 电负性差异与键能的关系 (The Relationship Between Electronegativity Difference and Bond Energy)
 当两个**电负性不同**的原子形成共价键时，共享电子对被电负性更大的原子更强烈吸引，导致键的**极性**增强，并伴有额外的**离子性贡献**，从而增加了键能。
 When two atoms with **different electronegativities** form a covalent bond, the shared electron pair is more strongly attracted by the more electronegative atom, leading to increased bond **polarity** and an additional **ionic contribution**, thereby increasing the bond energy.
 例如：
@@ -531,9 +514,9 @@ For example:
 这是因为 H—F 键中除了共价成分外，还有显著的静电（离子性）吸引力。
 This is because the H—F bond has not only a covalent component but also a significant electrostatic (ionic) attractive component.
 
-## 5.11 能量变化的宏观影响与应用 (The Macroscopic Impact and Applications of Energy Change)
+## 5.9 能量变化的宏观影响与应用 (The Macroscopic Impact and Applications of Energy Change)
 
-### 5.11.1 放热反应的实际意义 (Practical Significance of Exothermic Reactions)
+### 5.9.1 放热反应的实际意义 (Practical Significance of Exothermic Reactions)
 放热反应在工业和生活中有极其广泛的应用：
 Exothermic reactions have extremely wide-ranging applications in industry and daily life:
 - **燃烧反应**：提供热能、电能、机械能
@@ -547,7 +530,7 @@ Exothermic reactions have extremely wide-ranging applications in industry and da
 - **氧化还原反应**：电池中化学能转化为电能
 - **Redox reactions**: Conversion of chemical energy into electrical energy in batteries
 
-### 5.11.2 吸热反应的实际意义 (Practical Significance of Endothermic Reactions)
+### 5.9.2 吸热反应的实际意义 (Practical Significance of Endothermic Reactions)
 吸热反应虽然自身需要持续输入能量，但同样至关重要：
 Although endothermic reactions themselves require continuous energy input, they are equally crucial:
 - **光合作用**：自然界最重要的吸热反应
@@ -561,13 +544,12 @@ Although endothermic reactions themselves require continuous energy input, they 
 - **工业制冷**：某些吸热反应可用于化学制冷剂
 - **Industrial refrigeration**: Certain endothermic reactions can be used in chemical refrigerants
 
-### 5.11.3 能源危机与化学能量存储 (The Energy Crisis and Chemical Energy Storage)
+### 5.9.3 能源危机与化学能量存储 (The Energy Crisis and Chemical Energy Storage)
 在当前全球能源转型的背景下，化学能量学具有前所未有的重要性：
 In the context of the current global energy transition, chemical energetics has unprecedented importance:
 氢气是一种高能量密度的清洁燃料，其燃烧产物仅为水（零碳排放），但氢气的制备和储存仍是巨大的技术挑战。
 **Energy density** is a key metric for assessing energy sources:
 
-> **EN 补充**:
 
 | Fuel | Energy Density (kJ/g) |
 |------|:--------------------:|
@@ -578,11 +560,10 @@ In the context of the current global energy transition, chemical energetics has 
 | Wood | 16 |
 | Lithium battery | 0.9 |
 
-> **EN 补充**:
 
 Hydrogen's exceptionally high energy density makes it an important candidate for future clean energy, and its combustion product is only water (zero carbon emissions). However, hydrogen production (usually through water electrolysis — an endothermic process) and storage remain enormous technical challenges.
 
-## 5.12 总结：化学能量学的核心思想框架 (Summary: The Core Conceptual Framework of Chemical Energetics)
+## 5.10 总结：化学能量学的核心思想框架 (Summary: The Core Conceptual Framework of Chemical Energetics)
 理解化学能量学需要把握以下三个层次：
 Understanding chemical energetics requires grasping the following three levels:
 

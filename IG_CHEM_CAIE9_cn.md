@@ -181,7 +181,7 @@ $$\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \text{Zn
 这个序列中值得注意的是**碳 (C) 和氢 (H)** 也被包含在内。碳不作为金属出现，但在金属提取中作为重要的**还原剂**使用；氢则为判断金属能否与酸反应提供参考线。
 It is notable that **carbon (C)** and **hydrogen (H)** are also included. Carbon is not a metal but serves as an important **reducing agent** in metal extraction; hydrogen provides the reference line for determining whether a metal can react with acids.
 
-### 9.4.3 影响金属反应性的微观因素
+### 9.4.2 影响金属反应性的微观因素
 
 一个金属 M 失去电子形成 $\text{M}^{n+}(aq)$ 的过程，在热力学上可以分解为几个步骤，构成一个**Born-Haber 循环**式的分析框架：
 
@@ -197,7 +197,7 @@ $$\text{Overall tendency} = f(\text{low } \Delta H_{\text{atom}}, \text{low } IE
 - 过渡金属（如 Fe, Zn）：$\Delta H_{\text{atom}}$ 高（d 电子参与键合），需要失去多个电子（总电离能高）→ **中低反应性**
 - 贵金属（Cu, Ag, Au）：$\Delta H_{\text{atom}}$ 高，$IE$ 高，$\Delta H_{\text{hyd}}$ 小（离子尺寸大）→ **总能量变化不利于形成阳离子** → 反应性极低
 
-### 9.4.4 铝的"表观不反应性"及其本质 (Aluminum's "Apparent Unreactivity" and Its Essence)
+### 9.4.3 铝的"表观不反应性"及其本质 (Aluminum's "Apparent Unreactivity" and Its Essence)
 铝在反应性序列中位于镁和锌之间，是相当活泼的金属。但我们在日常经验中观察到铝似乎不与水或稀酸发生明显反应，甚至可以用铝锅烧水而不被腐蚀。
 Aluminum sits between magnesium and zinc in the reactivity series, making it a fairly reactive metal. Yet in everyday experience, we observe that aluminum does not appear to react noticeably with water or dilute acids—we can even cook with aluminum pots without them corroding.
 这种**表观不反应性 (Apparent Unreactivity)** 的根源在于**铝表面有一层致密的氧化铝 ($\text{Al}_2\text{O}_3$) 保护膜**。
@@ -426,7 +426,6 @@ Carbon is a strong reducing agent at high temperatures
 Carbon's strong affinity for oxygen at high temperatures enables it to reduce metal oxides
 - Carbon cannot reduce metals above it (such as Al, Mg, Na) because those metals bind oxygen more tightly than carbon does
 
-> **EN 补充**:
 
 **General Principle**: In the reactivity series, **any substance can reduce the metals below it from their compounds**. Carbon's position in the series allows it to reduce Zn, Fe, Cu, and other moderately to weakly reactive metals, but not the highly reactive metals above Al.
 

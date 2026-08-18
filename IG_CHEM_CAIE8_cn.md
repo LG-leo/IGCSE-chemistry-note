@@ -423,15 +423,12 @@ From F to I:
 所有卤素都有颜色，且颜色随原子序数增大而**加深**。颜色的来源是电子在不同能级之间跃迁时对特定波长的可见光的吸收。随着分子量增大，吸收的光波长向低能方向移动，呈现的颜色从浅黄（F₂）→ 黄绿（Cl₂）→ 红棕（Br₂）→ 紫黑（I₂）。
 All halogens are colored, and the color **deepens** with increasing atomic number. The origin of color lies in **electronic transitions** between molecular orbitals, absorbing specific wavelengths of visible light.
 
-> **EN 补充**:
 
 $$\Delta E = h\nu = \frac{hc}{\lambda}$$
 
-> **EN 补充**:
 
 where $\Delta E$ is the energy gap between ground and excited states, $h$ is Planck's constant, $\nu$ is frequency, $\lambda$ is wavelength, and $c$ is the speed of light.
 
-> **EN 补充**:
 
 In halogen molecules, as atomic number increases:
 - Molecular orbital energy gaps narrow

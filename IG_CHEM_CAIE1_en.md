@@ -252,7 +252,7 @@ According to **kinetic particle theory**, the macroscopic properties of gases ar
 
 Diffusion is the spontaneous migration of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable—this is an **entropy-increasing process**.
 
-### 1.5.3 Effect of Molecular Mass on Diffusion Rate (Qualitative)
+### 1.5.2 Effect of Molecular Mass on Diffusion Rate (Qualitative)
 
 **Practical implication**: Hydrogen ($M_r = 2$) diffuses $\sqrt{32/2} = \sqrt{16} = 4$ times faster than oxygen ($M_r = 32$). This is why hydrogen-filled balloons deflate much faster than air-filled balloons.
 
@@ -262,7 +262,7 @@ If the gases are CH$_4$ and HCl, CH$_4$ is lighter ($M_r = 16$ versus $M_r = 36.
 
 So CH$_4$ diffuses about 1.5 times faster than HCl. In exam questions that ask “which gas reaches the reaction zone first?” or “where does the white smoke appear?”, the answer is: the lighter gas travels faster, and the white smoke appears closer to the heavier gas side.
 
-### 1.5.4 Other Factors Affecting Diffusion Rate
+### 1.5.3 Other Factors Affecting Diffusion Rate
 
 **Temperature**: Higher temperature → higher average particle kinetic energy → higher particle velocity → faster diffusion rate. Quantitative relationship:
 
@@ -270,7 +270,7 @@ So CH$_4$ diffuses about 1.5 times faster than HCl. In exam questions that ask �
 
 **Concentration gradient**: A larger concentration difference provides a stronger driving force for diffusion, resulting in a faster diffusion rate.
 
-### 1.5.5 Limitations of Graham's Law
+### 1.5.4 Limitations of Graham's Law
 
 Graham's Law is an approximation based on ideal gas assumptions. Under real conditions:
 
@@ -280,7 +280,7 @@ Graham's Law is an approximation based on ideal gas assumptions. Under real cond
    - **Diffusion**: Gas moving through another gaseous medium; also affected by interparticle collisions, may deviate from Graham's Law predictions
 3. **Intermolecular forces**: Different gas molecules have different intermolecular force strengths, affecting diffusion behavior
 
-### 1.5.6 Significance of Diffusion in Biology
+### 1.5.5 Significance of Diffusion in Biology
 
 Diffusion is the foundation of gas exchange in all living organisms:
 - **Lung gas exchange**: Oxygen diffuses from alveoli into blood; carbon dioxide diffuses from blood into alveoli
@@ -382,7 +382,6 @@ This is the physiological mechanism by which **sweat evaporation lowers body tem
 
 The boiling point of a liquid depends on the **external pressure**. The boiling point is the temperature at which the liquid's **saturated vapor pressure equals the external pressure**.
 
-Where $P$ is the saturated vapor pressure, $\Delta H_{vap}$ is the enthalpy of vaporization, $R$ is the gas constant, $T$ is the absolute temperature, and $C$ is a constant.
 
 **Practical applications**:
 - **Pressure cooker**: Increases internal pressure (~2 atm) → water boiling point rises to about 120°C → cooking time is reduced

@@ -181,13 +181,6 @@ This is analogous to pushing a ball over a hill: even if the valley on the other
 
 At any given temperature, the energy distribution of particles in a reaction system follows the **Maxwell-Boltzmann Distribution**:
 
-$$f(E) = 2\sqrt{\frac{E}{\pi (kT)^3}} e^{-E/(kT)}$$
-
-Where:
-- $f(E)$ = probability density of a particle having energy $E$
-- $k$ = Boltzmann constant ($1.38 \times 10^{-23}$ J/K)
-- $T$ = absolute temperature (K)
-- $E$ = kinetic energy of the particle
 
 **Key features of the distribution curve**:
 
@@ -202,7 +195,7 @@ Where:
 
 This explains why a 10°C temperature rise often **doubles** the reaction rate — not because particle movement is twice as fast (average kinetic energy only increases by about 3%), but because the proportion of high-energy particles increases exponentially.
 
-### 5.4.5 The Relationship Between Catalysts and Activation Energy
+### 5.4.4 The Relationship Between Catalysts and Activation Energy
 
 The core function of a **catalyst** is not to "provide energy," but to **provide a different reaction pathway with a lower activation energy**.
 
@@ -360,13 +353,13 @@ The absolute value of the enthalpy of neutralisation for weak acids with strong 
 
 ---
 
-## 5.8 Calorimetry — The Experimental Measurement of Enthalpy Change
+## 5.7 Calorimetry — The Experimental Measurement of Enthalpy Change
 
-### 5.8.1 Basic Principles of Calorimetry
+### 5.7.1 Basic Principles of Calorimetry
 
 The core principle of calorimetry is **conservation of energy**: under adiabatic (insulated) conditions, the heat released or absorbed by a chemical reaction equals the heat absorbed or released by the surrounding medium (usually water).
 
-### 5.8.2 The Basic Formula for Heat Calculation
+### 5.7.2 The Basic Formula for Heat Calculation
 
 The heat absorbed or released by a system is given by:
 
@@ -380,7 +373,7 @@ Where:
 
 For water, $c = 4.18 \text{ J/g·°C}$, one of the most important constants in calorimetry.
 
-### 5.8.3 Key Points in Solution Calorimetry Experiments
+### 5.7.3 Key Points in Solution Calorimetry Experiments
 
 The following key points must be noted in calorimetry experiments to ensure data accuracy:
 
@@ -389,7 +382,7 @@ The following key points must be noted in calorimetry experiments to ensure data
 3. **Rapid operation**: Minimise the time for heat exchange
 4. **Temperature-time curves**: Extrapolate back to the start of the reaction to correct for heat loss
 
-### 5.8.4 Physical Sources of Experimental Error
+### 5.7.4 Physical Sources of Experimental Error
 
 The most significant source of error in calorimetry experiments is **heat loss**:
 - Heat escapes from the calorimeter to the surroundings (measured $\Delta T$ is too small for exothermic reactions)
@@ -399,9 +392,9 @@ The most significant source of error in calorimetry experiments is **heat loss**
 
 ---
 
-## 5.9 The Relationship Between Energy Change and Chemical Bond Strength
+## 5.8 The Relationship Between Energy Change and Chemical Bond Strength
 
-### 5.9.1 The Inverse Relationship Between Bond Length and Bond Energy
+### 5.8.1 The Inverse Relationship Between Bond Length and Bond Energy
 
 There is a profound physical inverse relationship between chemical bond strength and bond length: **the shorter the bond length, the greater the bond energy**.
 
@@ -413,7 +406,7 @@ There is a profound physical inverse relationship between chemical bond strength
 
 The physical reason for this relationship: the closer the atomic nuclei are to each other, the stronger the electrostatic attraction between the shared electron pair and both nuclei, resulting in a stronger, more stable bond.
 
-### 5.9.2 The Relationship Between Bond Order and Bond Energy
+### 5.8.2 The Relationship Between Bond Order and Bond Energy
 
 **Bond Order** is defined as the number of covalent bonds between two atoms:
 
@@ -425,7 +418,7 @@ $$\text{Bond Order} = \text{number of electron pairs shared between two atoms}$$
 
 Generally, the higher the bond order, the greater the bond energy and the shorter the bond length. However, it is worth noting that the bond energy of a double bond is **not equal** to twice the bond energy of a single bond — because the π bond in a double bond is weaker than the σ bond, and there is repulsion between the two π bonds.
 
-### 5.9.3 The Relationship Between Atomic Radius and Bond Energy
+### 5.8.3 The Relationship Between Atomic Radius and Bond Energy
 
 **Atomic radius** has a significant effect on bond energy. Generally:
 - **The smaller the atomic radius**, the stronger the covalent bond formed (e.g., H—H bond energy 436 kJ/mol)
@@ -433,7 +426,7 @@ Generally, the higher the bond order, the greater the bond energy and the shorte
 
 This is because, in smaller atoms, the nucleus exerts a stronger attraction on the outer electrons, and the shared electron pair is more tightly confined to the region between the nuclei.
 
-### 5.9.4 The Relationship Between Electronegativity Difference and Bond Energy
+### 5.8.4 The Relationship Between Electronegativity Difference and Bond Energy
 
 When two atoms with **different electronegativities** form a covalent bond, the shared electron pair is more strongly attracted by the more electronegative atom, leading to increased bond **polarity** and an additional **ionic contribution**, thereby increasing the bond energy.
 
@@ -445,9 +438,9 @@ This is because the H—F bond has not only a covalent component but also a sign
 
 ---
 
-## 5.11 The Macroscopic Impact and Applications of Energy Change
+## 5.9 The Macroscopic Impact and Applications of Energy Change
 
-### 5.11.1 Practical Significance of Exothermic Reactions
+### 5.9.1 Practical Significance of Exothermic Reactions
 
 Exothermic reactions have extremely wide-ranging applications in industry and daily life:
 
@@ -459,7 +452,7 @@ Exothermic reactions have extremely wide-ranging applications in industry and da
   
 - **Redox reactions**: Conversion of chemical energy into electrical energy in batteries
 
-### 5.11.2 Practical Significance of Endothermic Reactions
+### 5.9.2 Practical Significance of Endothermic Reactions
 
 Although endothermic reactions themselves require continuous energy input, they are equally crucial:
 
@@ -471,7 +464,7 @@ Although endothermic reactions themselves require continuous energy input, they 
   
 - **Industrial refrigeration**: Certain endothermic reactions can be used in chemical refrigerants
 
-### 5.11.3 The Energy Crisis and Chemical Energy Storage
+### 5.9.3 The Energy Crisis and Chemical Energy Storage
 
 In the context of the current global energy transition, chemical energetics has unprecedented importance:
 
@@ -490,7 +483,7 @@ Hydrogen's exceptionally high energy density makes it an important candidate for
 
 ---
 
-## 5.12 Summary: The Core Conceptual Framework of Chemical Energetics
+## 5.10 Summary: The Core Conceptual Framework of Chemical Energetics
 
 Understanding chemical energetics requires grasping the following three levels:
 

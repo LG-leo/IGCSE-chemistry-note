@@ -22,23 +22,18 @@ This definition embodies three key elements:
 
 ### 1.2 电解与非自发电化学反应的根本区别 (The Fundamental Difference Between Electrolysis and Non-Spontaneous Chemical Reactions)
 
-> **EN 补充**:
 
 For non-spontaneous electrochemical reactions:
 
-> **EN 补充**:
 
 This means that without external energy input, the reaction **will not occur**. Electrolysis works precisely by injecting **electrical energy** to overcome this thermodynamic barrier, forcing the reaction to proceed in the "unnatural" direction.
 
-> **EN 补充**:
 
 Understood from an energy perspective:
 
-> **EN 补充**:
 
 $$\text{Electric Energy Input} \xrightarrow{\text{converts to}} \text{Chemical Energy (stored in products)}$$
 
-> **EN 补充**:
 
 This is why electrolysis is a process that **converts electrical energy into chemical energy**.
 
@@ -46,13 +41,11 @@ This is why electrolysis is a process that **converts electrical energy into che
 一个完整的电解池由以下**三个必不可少的组成部分**构成：
 A complete electrolytic cell consists of the following **three indispensable components**:
 #### (a) 电源（Power Supply / DC Source）
-#### (a) Power Supply (DC Source)
 电源提供**直流电 (Direct Current, DC)**。这是至关重要的——交流电会使电极极性周期性反转，无法实现稳定的电解。
 The power supply provides **Direct Current (DC)**. This is critically important — alternating current (AC) would reverse the polarity of the electrodes periodically, making stable electrolysis impossible.
 电源的作用是在两个电极之间建立**电势差 (Potential Difference)**，单位为伏特 (V)。这个电势差必须**大于**电解反应所需的**分解电压 (Decomposition Voltage)**，否则电解无法进行。
 The power supply establishes a **potential difference** between the two electrodes, measured in volts (V). This potential difference must be **greater than** the **decomposition voltage** required for the electrolysis reaction; otherwise, electrolysis cannot proceed.
 #### (b) 电极（Electrodes）
-#### (b) Electrodes
 电极是浸入电解质中的**导体**，通常为**石墨（碳）**或**铂**——两者均为**惰性电极（Inert Electrodes）**，即它们本⾝不参与化学反应，仅提供电子转移的界面。
 Electrodes are **conductors** immersed in the electrolyte, typically made of **graphite (carbon)** or **platinum** — both are **inert electrodes**, meaning they themselves do not participate in the chemical reaction, but merely provide the interface for electron transfer.
 **两极的定义与命名**：
@@ -70,7 +63,6 @@ Electrodes are **conductors** immersed in the electrolyte, typically made of **g
 **一个重要记忆口诀**：在电解池中，**正极连正极，负极连负极**——电源的正极连接电解池的阳极（正极），电源的负极连接电解池的阴极（负极）。
 **An important mnemonic**: In an electrolytic cell, **positive connects to positive, negative connects to negative** — the positive terminal of the power supply connects to the anode (positive) of the electrolytic cell, and the negative terminal of the power supply connects to the cathode (negative).
 #### (c) 电解质（Electrolyte）
-#### (c) Electrolyte
 电解质是熔融或水溶液状态的**离子化合物**，它提供了在电解池内部传导电荷的**离子流**。
 The electrolyte is an **ionic compound** in a molten or aqueous state, providing the **ionic flow** that conducts charge inside the electrolytic cell.
 电解质的核心功能：
@@ -203,7 +195,7 @@ $$K_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14} \text{ mol}^2\text{dm}^{
 This means that in any aqueous solution, trace amounts of $\text{H}^+$ and $\text{OH}^-$ ions are always present, and they can **compete** with the electrolyte's ions for reactions at the electrodes.
 > **衔接说明**：原 5.2 节（标准电极电势定量框架）属超纲内容，已删除。IGCSE 阶段判断放电顺序**不需要电极电势表**——直接依据**金属反应活性序**（K → Au，见 Topic 9）与**离子浓度影响**两个规则即可，具体见下文 5.3–5.5。
 
-### 5.3 阴极放电顺序的原理 (The Principle of Cathode Discharge Order)
+### 5.2 阴极放电顺序的原理 (The Principle of Cathode Discharge Order)
 在阴极，各种阳离子竞争获得电子。**谁更容易获得电子，谁就先放电**。
 At the cathode, various cations compete to gain electrons. **Whichever can gain electrons more easily discharges first**.
 定性分析可以从**反应性系列 (Reactivity Series)** 推导：
@@ -221,7 +213,7 @@ $$\boxed{\text{Ag}^+ > \text{Cu}^{2+} > \text{H}^+ > \text{Fe}^{2+} > \text{Zn}^
 - If the electrolyte contains $\text{H}^+$ (from acid or water's self-ionisation) and the metal cation lies **below hydrogen** in the reactivity series (e.g. $\text{Cu}^{2+}, \text{Ag}^+$), the metal cation discharges first at the cathode, depositing the metal.
 - If the metal cation lies **at or above hydrogen** (e.g. $\text{Na}^+, \text{Ca}^{2+}, \text{K}^+, \text{Mg}^{2+}, \text{Al}^{3+}$), then $\text{H}^+$ discharges first, producing hydrogen gas, while the metal cation **remains in solution**.
 
-### 5.4 阳极放电顺序的原理 (The Principle of Anode Discharge Order)
+### 5.3 阳极放电顺序的原理 (The Principle of Anode Discharge Order)
 在阳极，各种阴离子竞争失去电子。**谁更容易失去电子，谁就先放电**。
 At the anode, various anions compete to lose electrons. **Whichever can lose electrons more easily discharges first**.
 对于含氧阴离子的情况（如 $\text{SO}_4^{2-}, \text{NO}_3^-$），这些离子的结构非常**稳定**，极难被氧化。因此，在水溶液中，$\text{OH}^-$ 离子会比它们先被氧化：
@@ -237,7 +229,7 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{含氧阴�
 - Halide ions ($\text{Cl}^-, \text{Br}^-, \text{I}^-$) discharge before $\text{OH}^-$, producing the corresponding halogen.
 - Oxyanions ($\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ etc.) are very difficult to discharge, so $\text{OH}^-$ discharges first, producing oxygen gas.
 
-### 5.5 浓度效应——一个微妙但重要的修正 (The Concentration Effect — A Subtle but Important Correction)
+### 5.4 浓度效应——一个微妙但重要的修正 (The Concentration Effect — A Subtle but Important Correction)
 **对于卤素离子的放电，浓度是一个关键变量**。
 **For the discharge of halide ions, concentration is a key variable**.
 在**高浓度（浓溶液）** 的氯化物中，$\text{Cl}^-$ 的浓度很高，足以使其优先于 $\text{OH}^-$ 放电。
@@ -493,7 +485,7 @@ The decomposition voltage is determined by the discharge potentials of the catho
 
 ## 一、燃料电池的根本原理——从化学能到电能的直接转化
 
-### 1.1 燃料电池 vs 电解池：可逆关系 (What is Electrolysis?)
+### 1.1 燃料电池 vs 电解池：可逆关系 (Fuel Cells vs. Electrolytic Cells: A Reversible Relationship)
 电解池和燃料电池在能量转化方向上互为**逆过程**：
 **Electrolysis** is defined as: the process in which an **ionic compound**, when molten or in aqueous solution, undergoes **chemical decomposition** by the passage of an **electric current**.
 $$\text{电解池: } \text{Electrical Energy} \rightarrow \text{Chemical Energy}$$
@@ -505,7 +497,7 @@ $$\text{燃料电池: } \text{Chemical Energy} \rightarrow \text{Electrical Ener
 这种对称关系可以用下图表示：
 $$\text{H}_2\text{O}(l) \xrightarrow[\text{Fuel Cell}]{\text{Electrolysis}} \text{H}_2(g) + \frac{1}{2}\text{O}_2(g)$$
 
-### 1.2 燃料电池不是"电池"——它不储存能量 (The Fundamental Difference Between Electrolysis and Non-Spontaneous Chemical Reactions)
+### 1.2 燃料电池不是"电池"——它不储存能量 (A Fuel Cell Does Not Store Energy)
 这是一个关键的概念区分：
 For non-spontaneous electrochemical reactions:
 - **普通电池 (Battery/Voltaic Cell)**：内部储存化学物质，化学能**有限**，耗尽后需充电或丢弃
@@ -514,77 +506,20 @@ This means that without external energy input, the reaction **will not occur**. 
 因此，燃料电池更类似于一个**能量转换装置**，而不是一个能量储存装置。
 Understood from an energy perspective:
 
-> **EN 补充**:
 
 $$\text{Electric Energy Input} \xrightarrow{\text{converts to}} \text{Chemical Energy (stored in products)}$$
 
-> **EN 补充**:
 
 This is why electrolysis is a process that **converts electrical energy into chemical energy**.
 
-### 1.3 氢氧燃料电池的总体反应 (In-Depth Analysis of the Core Components of an Electrolytic Cell)
+### 1.3 氢氧燃料电池的总体反应 (The Overall Reaction of a Hydrogen-Oxygen Fuel Cell)
 氢氧燃料电池的**总反应**极其简洁——就是**氢气燃烧反应的逆过程的温和版**：
-A complete electrolytic cell consists of the following **three indispensable components**:
+The **overall reaction** of a hydrogen-oxygen fuel cell is remarkably simple — it is essentially the **reverse of the electrolysis of water**, carried out in a controlled manner:
 $$\boxed{2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)}$$
-#### (a) Power Supply (DC Source)
 但这看似简单的总反应背后，在燃料电池内部被分解为两个空间上分离的半反应，电子被迫通过外电路，从而**产生可用的电流**。
-The power supply provides **Direct Current (DC)**. This is critically important — alternating current (AC) would reverse the polarity of the electrodes periodically, making stable electrolysis impossible.
+But behind this seemingly simple overall reaction, inside the fuel cell it is separated into two spatially distinct half-reactions, forcing electrons to travel through the external circuit, thereby **generating a usable electric current**.
 
-> **EN 补充**:
-
-The power supply establishes a **potential difference** between the two electrodes, measured in volts (V). This potential difference must be **greater than** the **decomposition voltage** required for the electrolysis reaction; otherwise, electrolysis cannot proceed.
-
-> **EN 补充**:
-
-#### (b) Electrodes
-
-> **EN 补充**:
-
-Electrodes are **conductors** immersed in the electrolyte, typically made of **graphite (carbon)** or **platinum** — both are **inert electrodes**, meaning they themselves do not participate in the chemical reaction, but merely provide the interface for electron transfer.
-
-> **EN 补充**:
-
-**Definitions and polarities of the two electrodes**:
-
-> **EN 补充**:
-
-| Electrode | Polarity | Reaction Occurring | Electron Flow |
-|-----------|----------|-------------------|---------------|
-| **Anode** | **Positive (+)** | **Oxidation** | Electrons **leave** the anode, flowing into the external circuit |
-| **Cathode** | **Negative (-)** | **Reduction** | Electrons **enter** the cathode, coming from the external circuit |
-
-> **EN 补充**:
-
-**An important mnemonic**: In an electrolytic cell, **positive connects to positive, negative connects to negative** — the positive terminal of the power supply connects to the anode (positive) of the electrolytic cell, and the negative terminal of the power supply connects to the cathode (negative).
-
-> **EN 补充**:
-
-#### (c) Electrolyte
-
-> **EN 补充**:
-
-The electrolyte is an **ionic compound** in a molten or aqueous state, providing the **ionic flow** that conducts charge inside the electrolytic cell.
-
-> **EN 补充**:
-
-The core function of the electrolyte:
-
-> **EN 补充**:
-
-$$\text{Electrolyte (molten or aqueous)} \xrightarrow{\text{dissociates into}} \text{Cations (positive ions)} + \text{Anions (negative ions)}$$
-
-> **EN 补充**:
-
-Differences between molten state and aqueous state electrolytes:
-
-> **EN 补充**:
-
-| State | Source of Ions | Characteristics |
-|-------|---------------|-----------------|
-| **Molten** | Pure ionic compound heated until melted | Only the ions of that compound are present; no $\text{H}^+$ and $\text{OH}^-$ |
-| **Aqueous** | Ionic compound dissolved in water | Water's self-ionisation also produces trace amounts of $\text{H}^+$ and $\text{OH}^-$, creating competition |
-
-### 2.2 酸性电解质燃料电池 (Acidic Electrolyte / Proton Exchange Membrane (PEM) Fuel Cell)
+### 1.4 酸性电解质燃料电池 (Acidic Electrolyte / Proton Exchange Membrane (PEM) Fuel Cell)
 在酸性条件下，电解液为 $\text{H}_2\text{SO}_4$ 或使用质子交换膜（PEM）：
 Under acidic conditions, the electrolyte is $\text{H}_2\text{SO}_4$ or a Proton Exchange Membrane (PEM) is used:
 **阳极反应**：
@@ -599,7 +534,7 @@ $$2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)$$
 **质子交换膜 (PEM)** 的关键作用：只允许 $\text{H}^+$ 通过，不允许电子通过，迫使电子走外电路产生电流。
 **The critical role of the PEM**: It allows only $\text{H}^+$ to pass through, preventing electrons from passing, thus forcing electrons to travel through the external circuit to generate current.
 
-### 2.3 电极结构与催化作用 (Electrode Structure and Catalysis)
+### 1.5 电极结构与催化作用 (Electrode Structure and Catalysis)
 燃料电池的电极通常不是简单的金属板，而是**多孔结构**，涂有**催化剂**（通常是铂 Pt 或钯 Pd 等贵金属）：
 The electrodes in a fuel cell are typically not simple metal plates but **porous structures** coated with **catalysts** (typically precious metals such as Pt or Pd):
 $$\text{Electrode} = \text{Porous carbon support} + \text{Catalyst nanoparticles (Pt/Pd)}$$
@@ -614,19 +549,22 @@ Functions of the porous structure:
 
 ## 三、燃料电池 vs 汽油发动机——多维度深度比较
 
-### 3.1 能量效率比较 (Cathode Product Rules)
+### 3.1 能量效率比较 (Energy Efficiency Comparison)
 **汽油发动机**：
-Which ions gain electrons depends on their **position in the Reactivity Series** (less reactive metal cations gain electrons more easily),
+**Gasoline/Petrol Engine**:
 汽油发动机是基于**热机 (Heat Engine)** 循环的。其效率受 Carnot 定理限制：
-**General rule**:
+Gasoline engines operate on a **heat engine** cycle. Their efficiency is limited by the Carnot theorem:
 $$\eta_{\text{Carnot}} = 1 - \frac{T_{\text{cold}}}{T_{\text{hot}}}$$
 典型汽油引擎的效率约为 20-30%。
-That is: at the cathode, either a **metal** is deposited or **hydrogen gas** is evolved.
+Typical petrol engine efficiency is about 20-30%.
 **燃料电池**：
+**Fuel Cell**:
 燃料电池直接将化学能转化为电能，**不经过热能这一中间步骤**，因此不受 Carnot 限制。
+Fuel cells convert chemical energy directly into electrical energy, **bypassing the intermediate thermal energy step**, and are therefore not limited by the Carnot cycle.
 实际燃料电池效率约为 40-60%（取决于工作条件），是汽油发动机的 2 倍左右。
+Actual fuel cell efficiency is about 40-60% (depending on operating conditions), roughly **twice that of a petrol engine**.
 
-### 3.2 环境影响比较 (Anode Product Rules)
+### 3.2 环境影响比较 (Environmental Impact Comparison)
 
 | 方面 | 汽油发动机 | 氢氧燃料电池 |
 |------|-----------|-------------|
@@ -635,17 +573,13 @@ That is: at the cathode, either a **metal** is deposited or **hydrogen gas** is 
 | **空气污染物** | $\text{NO}_x$、$\text{CO}$（有毒）、微粒 | **零** |
 | **酸雨贡献** | $\text{NO}_x$ 和 $\text{SO}_2$（若含硫燃料） | **零** |
 
-> **EN 补充**:
+| Aspect | Petrol Engine | Hydrogen-Oxygen Fuel Cell |
+|--------|---------------|---------------------------|
+| **Direct products** | $\text{CO}_2, \text{H}_2\text{O}, \text{NO}_x, \text{CO}$, unburned hydrocarbons | **$\text{H}_2\text{O}$ only** |
+| **Greenhouse gases** | Large amounts of $\text{CO}_2$ emitted | **Zero emissions** (at point of use) |
+| **Air pollutants** | $\text{NO}_x$ (photochemical smog), $\text{CO}$ (toxic), particulates | **Zero** |
+| **Acid rain contribution** | $\text{NO}_x$ and $\text{SO}_2$ (if sulfur-containing fuel) | **Zero** |
 
-**General rule**:
-
-> **EN 补充**:
-
-$$\text{At the anode} \begin{cases} \text{Non-metal anion} - ne^- \rightarrow \text{non-metal element} \\ \text{or} \\ 4\text{OH}^- - 4e^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 \end{cases}$$
-
-> **EN 补充**:
-
-That is: at the anode, either a **non-metal element** (such as a halogen) is evolved or **oxygen gas** is evolved.
 
 ### 3.3 实际应用中的挑战 (Practical Application Challenges)
 **燃料电池的劣势**：
@@ -694,7 +628,7 @@ Despite the challenges, hydrogen-oxygen fuel cells have found practical applicat
 
 ## 四、电解与燃料电池的深层统一视角
 
-### 4.1 电解池与燃料电池的对称性 (Why is the Molten State the Simplest?)
+### 4.1 电解池与燃料电池的对称性 (The Symmetry Between Electrolytic Cells and Fuel Cells)
 
 | 特性 | 电解池 | 燃料电池 |
 |------|--------|---------|
@@ -705,17 +639,6 @@ Despite the challenges, hydrogen-oxygen fuel cells have found practical applicat
 | **阴极反应** | 还原（阳离子放电） | 还原（氧气还原） |
 | **外加电源** | 需要 | 不需要（本身就是电源） |
 
-> **EN 补充**:
-
-For a binary compound $\text{MX}$:
-
-> **EN 补充**:
-
-$$\text{Cathode reduction: } \text{M}^{n+} + ne^- \rightarrow \text{M}$$
-
-> **EN 补充**:
-
-$$\text{Anode oxidation: } \text{X}^{m-} \rightarrow \text{X} + me^-$$
 
 ## 五、电解与电化学的核心总结
 

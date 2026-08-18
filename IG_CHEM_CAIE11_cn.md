@@ -237,7 +237,6 @@ The π bond's electron cloud is distributed above and below the σ bond plane. T
 烯烃被称为**不饱和烃 (Unsaturated Hydrocarbons)**，因为其分子中的氢原子数少于对应的烷烃（$\text{C}_n\text{H}_{2n}$ vs $\text{C}_n\text{H}_{2n+2}$），"不饱和"意味着双键可以再加原子"使之饱和"。
 The double-bonded carbon atoms are $sp^2$ hybridised, with three $sp^2$ hybrid orbitals lying in the same plane at angles of 120°. Therefore, all atoms directly attached to the double-bonded carbons lie in the same plane.
 
-> **EN 补充**:
 
 Alkenes are called **unsaturated hydrocarbons** because their molecules contain fewer hydrogen atoms than the corresponding alkanes ($\text{C}_n\text{H}_{2n}$ vs $\text{C}_n\text{H}_{2n+2}$). The term "unsaturated" means that the double bond can accept additional atoms to become "saturated."
 
@@ -581,7 +580,6 @@ $$[-\text{NH}-\text{CHR}-\text{CO}-]_n$$
 这与合成聚酰胺的酰胺键结构完全一致——$\text{CO}-\text{NH}$ 键。因此，蛋白质是名副其实的**天然聚酰胺**。
 This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found in synthetic polyamides. Therefore, proteins are truly **natural polyamides**.
 
-> **EN 补充**:
 
 > **Conclusion**: Topic 10 (Chemistry of the Environment) reveals the intricate web of interactions between chemistry, human activities, and Earth's ecosystems. From the microscopic level (how greenhouse gas molecules absorb infrared radiation) to the macroscopic level (how acid rain damages forests and lakes), chemistry provides the key tools for understanding environmental problems and finding solutions. Topic 11 (Organic Chemistry) showcases the boundless versatility of the carbon element — from the simplest methane to complex protein macromolecules, from fossil fuels to renewable biomass resources. The framework of organic chemistry helps us understand the chemical nature of both biological substances and synthetic materials, while also providing the theoretical foundation for developing sustainable materials and technologies.
 

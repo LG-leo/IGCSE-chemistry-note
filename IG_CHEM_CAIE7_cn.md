@@ -545,7 +545,6 @@ By **Le Chatelier's Principle**:
 变色区间约为 $\text{p}K_a \pm 1$（2 个 pH 单位宽）。
 **Colour-change interval**: the indicator does not change colour at one exact pH value but gradually over a **range about 2 pH units wide**
 
-> **EN 补充**:
 
 The colour-change interval is approximately $\text{p}K_a \pm 1$ (2 pH units wide).
 

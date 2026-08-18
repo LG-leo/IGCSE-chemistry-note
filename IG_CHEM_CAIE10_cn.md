@@ -194,7 +194,6 @@ Among these, oxygen ($\text{O}_2$) is the most crucial reactive component, suppo
 教学大纲要求掌握六种主要空气污染物。每种污染物的**形成机制**和**环境效应**分述如下：
 The syllabus requires knowledge of six major air pollutants. The **formation mechanisms** and **environmental effects** of each are described in detail below:
 #### （一）二氧化碳 ($\text{CO}_2$) 
-#### (1) Carbon Dioxide ($\text{CO}_2$)
 **形成机制——完全燃烧 (Complete Combustion)**
 **Formation Mechanism — Complete Combustion**
 碳氢化合物（化石燃料的主要成分）在有足量氧气供应时发生**完全燃烧**：
@@ -208,7 +207,6 @@ $$\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$$
 $\text{CO}_2$ 是主要的**温室气体 (Greenhouse Gas)**。它允许太阳的短波辐射（可见光）穿透大气到达地球表面，但会**吸收**地球表面辐射出的**长波红外辐射（热量）**，并将部分热量重新辐射回地面，从而阻止热量向太空散失。这一效应称为**温室效应 (Greenhouse Effect)**。适量的温室效应使地球保持适宜的温度（约 15°C 平均温度），但人类活动导致 $\text{CO}_2$ 浓度急剧升高，使温室效应增强，导致全球平均气温升高，进而引发**气候变化 (Climate Change)** ——如极端天气增多、冰川融化、海平面上升等。
 $\text{CO}_2$ is a major **greenhouse gas**. It allows short-wave radiation from the Sun (visible light) to penetrate the atmosphere and reach the Earth's surface, but it **absorbs** the **long-wave infrared radiation (heat)** emitted by the Earth's surface, re-radiating some of this heat back towards the ground, thereby preventing heat from escaping into space. This is the **Greenhouse Effect**. A moderate greenhouse effect keeps the Earth at a habitable temperature (approximately 15°C average), but human activities have caused a sharp rise in $\text{CO}_2$ concentrations, intensifying the greenhouse effect and leading to global average temperature increases, which in turn trigger **Climate Change** — including more frequent extreme weather events, glacial melting, and sea-level rise.
 #### （二）一氧化碳 ($\text{CO}$) 与颗粒物 (Particulates)
-#### (2) Carbon Monoxide ($\text{CO}$) and Particulates
 **形成机制——不完全燃烧 (Incomplete Combustion)**
 **Formation Mechanism — Incomplete Combustion**
 当氧气供应不足时，碳氢化合物不能完全氧化，氧原子不足以将所有的碳转化为 $\text{CO}_2$，于是产生了**一氧化碳 ($\text{CO}$)** 和**碳颗粒 (soot / particulates)**：
@@ -222,7 +220,6 @@ $\text{CO}$ is a **colourless, odourless, toxic** gas. Its toxicity mechanism is
 **颗粒物 (Particulates)** 是未燃烧的碳颗粒（烟尘），直径极小（PM10 和 PM2.5 指的是直径 $\leq 10 \mu\text{m}$ 和 $\leq 2.5 \mu\text{m}$ 的颗粒）。这些微小颗粒可深入肺部，**增加呼吸系统疾病（如哮喘、支气管炎）和肺癌的风险**。
 **Particulates** are unburned carbon particles (soot), extremely small in size (PM10 and PM2.5 refer to particles with diameters $\leq 10 \mu\text{m}$ and $\leq 2.5 \mu\text{m}$, respectively). These fine particles can penetrate deep into the lungs, **increasing the risk of respiratory diseases (such as asthma, bronchitis) and lung cancer**.
 #### （三）甲烷 ($\text{CH}_4$)
-#### (3) Methane ($\text{CH}_4$)
 **形成机制——生物分解**
 **Formation Mechanism — Biological Decomposition**
 甲烷是**天然气的主要成分**。大气中的甲烷主要来源于**厌氧 (Anaerobic)** 环境中有机物的分解过程：
@@ -238,7 +235,6 @@ Methane is the **main component of natural gas**. Atmospheric methane mainly com
 甲烷的温室效应强度（即全球变暖潜能值，GWP）是 $\text{CO}_2$ 的约 **25 倍**。虽然大气中甲烷浓度远低于 $\text{CO}_2$，但其极强的红外吸收能力使其对温室效应的贡献不容忽视。
 The greenhouse effect intensity (Global Warming Potential, GWP) of methane is approximately **25 times that of $\text{CO}_2$**. Although the atmospheric concentration of methane is far lower than that of $\text{CO}_2$, its extremely strong infrared absorption capacity makes its contribution to the greenhouse effect non-negligible.
 #### （四）氮氧化物 ($\text{NO}_x$)
-#### (4) Oxides of Nitrogen ($\text{NO}_x$)
 **形成机制——高温固氮**
 **Formation Mechanism — High-Temperature Fixation**
 在汽车发动机内，温度可达 **2500°C 以上**。在如此高温下，空气中的**氮气 ($\text{N}_2$)** 和**氧气 ($\text{O}_2$)** 原本稳定的三键被打破，发生反应：
@@ -290,7 +286,6 @@ The **vibrational modes** of a molecule determine its ability to absorb infrared
 教学大纲要求了解针对不同环境问题的**应对策略**及其化学原理。
 The syllabus requires an understanding of strategies for addressing different environmental issues and their underlying chemical principles.
 #### 针对气候变化（温室效应）的策略
-#### Strategies for Addressing Climate Change (Greenhouse Effect)
 **（1）植树造林 (Planting Trees)**
 **(1) Planting Trees**
 树木通过**光合作用 (Photosynthesis)** 吸收大气中的 $\text{CO}_2$：
@@ -317,7 +312,6 @@ The combustion of fossil fuels (coal, oil, natural gas) is the main human source
 - **可再生能源**：风能、太阳能、水能、地热能等不涉及燃烧，因此不产生 $\text{CO}_2$。它们将自然界中持续存在的能量流转化为可利用的电能或热能。
 - **Renewable energy**: Wind, solar, hydroelectric, and geothermal energy involve no combustion and therefore produce no $\text{CO}_2$. They convert naturally occurring energy flows into usable electrical or thermal energy.
 #### 针对酸雨的策略
-#### Strategies for Addressing Acid Rain
 **（1）汽车催化转化器 (Catalytic Converters)**
 **(1) Catalytic Converters in Vehicles**
 安装在汽车排气系统中的催化转化器使用**铂 (Pt)**、**钯 (Pd)**、**铑 (Rh)** 等贵金属作为催化剂，在约 300-500°C 下同时转化三种有害气体：

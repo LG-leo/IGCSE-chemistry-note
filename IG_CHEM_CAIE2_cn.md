@@ -27,7 +27,6 @@ The **properties of a compound are completely different from those of its consti
 - Sodium (Na) is a reactive metal that reacts violently with water; chlorine (Cl₂) is a yellow-green toxic gas
 - But the compound they form — **sodium chloride (NaCl)** — ordinary table salt — has properties completely different from those of either sodium or chlorine
 
-> **EN 补充**:
 
 The fundamental reason for this phenomenon is that **the formation of chemical bonds completely alters the electronic configuration of the atoms**, and chemical properties are precisely determined by electronic configuration.
 
@@ -82,7 +81,6 @@ The fundamental reason for atomic stability lies in the **delicate balance of el
 - The **electrostatic attraction** between electrons and the nucleus keeps electrons moving around the nucleus
 - The **quantum mechanical properties of electrons** (Heisenberg's Uncertainty Principle) prevent them from "falling into" the nucleus
 
-> **EN 补充**:
 
 This multi-layered **balance of forces** creates the stability of the atom.
 
@@ -105,7 +103,6 @@ $$^{A}_{Z}\text{X}$$
 - 中子数 = $12 - 6 = 6$
 For example, $^{12}_{6}\text{C}$ indicates:
 
-> **EN 补充**:
 
 - Number of protons = $6$ (therefore it is the element carbon)
 - Mass number = $12$
@@ -128,7 +125,6 @@ Electrons are arranged around the nucleus in **energy levels**, called **electro
 - Shell 2: $2 \times 2^2 = 8$ electrons
 - Shell 3: $2 \times 3^2 = 18$ electrons (but at IGCSE level, only 8 is used)
 
-> **EN 补充**:
 
 **IGCSE-range electron configuration**: For elements with atomic numbers 1–20, the configuration follows the **2, 8, 8** pattern.
 
@@ -158,18 +154,15 @@ $$ \text{八隅体规则：原子倾向于获得、失去或共享电子，使�
 - Elements in the same group have the same number of outer-shell electrons, and therefore **similar chemical properties**
 - For example: Group I elements (Li, Na, K) all have 1 outer-shell electron, and all tend to lose this electron to form +1 cations
 
-> **EN 补充**:
 
 **The Special Status of Group VIII (Noble Gases)**:
 
-> **EN 补充**:
 
 - The outermost shell is completely filled (He has 2; others have 8)
 - This **filled-shell configuration** is **extremely stable** in terms of energy
 - Therefore, noble gases are **highly unreactive**, forming almost no chemical bonds
 - Other elements achieve a similar noble gas configuration by **losing, gaining, or sharing electrons** — this is the essence of the **Octet Rule**
 
-> **EN 补充**:
 
 $$ \text{The Octet Rule: Atoms tend to gain, lose, or share electrons to achieve 8 outer-shell electrons (or 2, for H and He)} $$
 
@@ -221,7 +214,6 @@ The essence of a chemical reaction is the **interaction between extranuclear ele
 2. **Number of electrons** (in the case of neutral atoms)
 3. **Electron configuration** (the shell structure is identical)
 
-> **EN 补充**:
 
 Therefore, all parameters that determine chemical behavior — **atomic radius, ionization energy, electron affinity, electronegativity** — are **identical** for isotopes. Their chemical reaction modes and rates are, for chemical purposes, indistinguishable.
 
@@ -232,7 +224,6 @@ Therefore, all parameters that determine chemical behavior — **atomic radius, 
 - **红外光谱的振动频率**：质量影响键的振动频率
 Because of their **mass difference**, isotopes differ in physical properties that involve mass:
 
-> **EN 补充**:
 
 - **Density**: substances formed from heavier isotopes have slightly higher densities
 - **Rate of diffusion**: lighter isotopes diffuse faster (see Graham's Law)
@@ -254,7 +245,7 @@ where $m_i$ is the mass number (or precise atomic mass) of the isotope, and $a_i
 这也解释了为什么氯的相对原子质量为 $35.5$——天然氯由约 75% 的 $^{35}\text{Cl}$ 和约 25% 的 $^{37}\text{Cl}$ 组成。
 This also explains why the relative atomic mass of chlorine is $35.5$ — natural chlorine consists of about 75% $^{35}\text{Cl}$ and about 25% $^{37}\text{Cl}$.
 
-### 2.3.7 同位素的应用（Simple Uses of Isotopes）
+### 2.3.6 同位素的应用（Simple Uses of Isotopes）
 同位素在生活与科技中有广泛的实际应用，IGCSE 考纲要求掌握**简单应用**：
 Isotopes have a wide range of practical applications; the syllabus requires knowledge of their **simple uses**:
 1. **放射性同位素作示踪剂（tracers）**：少量放射性同位素（如碘-131、磷-32）可掺入化合物中，通过探测其辐射追踪物质在体内的迁移路径，用于医学诊断（如甲状腺扫描）和农业研究（追踪肥料吸收）。
@@ -301,7 +292,6 @@ where:
 2. **离子半径越小，吸引力越强**：因为 $r$ 越小，$r^2$ 越小，力越大
 From this formula, we can deeply understand which factors affect the strength of an ionic bond:
 
-> **EN 补充**:
 
 1. **The larger the ionic charge, the stronger the attraction**: for example, the attraction between $\text{Mg}^{2+}$ and $\text{O}^{2-}$ is far stronger than between $\text{Na}^+$ and $\text{Cl}^-$
 2. **The smaller the ionic radius, the stronger the attraction**: because $r$ is smaller, $r^2$ is even smaller, making the force larger
@@ -333,7 +323,6 @@ $$\text{NaCl 晶格中：配位数 = 6}$$
 这种排列方式使**静电力在所有方向上最大化**，达到能量最低的稳定状态。
 $$\text{In the NaCl lattice: coordination number = 6}$$
 
-> **EN 补充**:
 
 This arrangement **maximizes electrostatic forces in all directions**, achieving the most stable, lowest-energy state.
 

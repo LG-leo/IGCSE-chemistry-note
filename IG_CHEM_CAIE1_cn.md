@@ -331,7 +331,7 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 4. **Liquid → Solid transition (freezing)**: Temperature constant (plateau), particles arrange into a crystal lattice, releasing potential energy
 5. **Solid cooling**: Temperature drops linearly
 
-### 1.3.4 加热/冷却曲线的实验测定——以硬脂酸为例
+### 1.3.3 加热/冷却曲线的实验测定——以硬脂酸为例
 
 **实验目的**：通过加热和冷却硬脂酸（stearic acid），测定其熔点和凝固点，绘制完整的加热/冷却曲线，理解状态变化中的温度平台现象。
 
@@ -518,7 +518,7 @@ Diffusion is the foundation of gas exchange in all living organisms:
 扩散效率的限制因素：对于较大的生物体，单纯依靠扩散无法满足代谢需求，因此需要**循环系统**（心血管系统）来辅助物质运输。
 Limiting factor of diffusion efficiency: For larger organisms, relying solely on diffusion cannot meet metabolic demands, so **circulatory systems** (cardiovascular systems) are needed to assist material transport.
 
-### 1.5.7 Topic 1 大规模扩写版：高频答题模板
+### 1.5.7 高频答题模板（状态变化与扩散）
 #### 1. 先记住三个“状态核心结论”
 - **固态**：粒子很近、排列有序、只能振动、形状和体积都固定。
 - **液态**：粒子较近、能滑动、体积固定、形状可变。
@@ -712,11 +712,6 @@ The boiling point of a liquid depends on the **external pressure**. The boiling 
 - **高海拔烹饪**：海拔高→大气压低→水的沸点降至约 90°C → 食物更难煮熟
 - **实验室减压蒸馏**：降低体系压强→降低液体沸点→在较低温度下蒸馏热敏性物质
 
-> **EN 补充**:
-
-Where $P$ is the saturated vapor pressure, $\Delta H_{vap}$ is the enthalpy of vaporization, $R$ is the gas constant, $T$ is the absolute temperature, and $C$ is a constant.
-
-> **EN 补充**:
 
 **Practical applications**:
 - **Pressure cooker**: Increases internal pressure (~2 atm) → water boiling point rises to about 120°C → cooking time is reduced
