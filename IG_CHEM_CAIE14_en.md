@@ -38,11 +38,9 @@ $$\text{Percentage Composition} = \frac{\text{Total } A_r \text{ of element in f
 
 $$\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 
-$$q = mc\Delta T \quad \text{(basic calorimetry formula)}$$
+### A.7 Diffusion
 
-### A.7 Diffusion (Graham's law)
-
-$$\frac{\text{Rate}_1}{\text{Rate}_2} = \sqrt{\frac{M_{r2}}{M_{r1}}}$$
+Under the same conditions, a gas with the **lower** relative molecular mass, $M_r$, diffuses **faster** (1.2).
 
 ### A.8 Empirical and molecular formulae
 
@@ -53,6 +51,18 @@ $$\text{Molecular Formula} = (\text{Empirical Formula})_n$$
 ### A.9 Chromatography
 
 $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled by solvent front}}$$
+
+### A.10 Relative atomic masses, $A_r$ (common elements)
+
+| Element | $A_r$ | Element | $A_r$ |
+|---|---|---|---|
+| H | 1 | S | 32 |
+| C | 12 | Cl | 35.5 |
+| N | 14 | K | 39 |
+| O | 16 | Ca | 40 |
+| Na | 23 | Fe | 56 |
+| Mg | 24.3 | Cu | 63.5 |
+| Zn | 65 | Ag | 108 |
 
 ---
 
@@ -66,7 +76,6 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Why is evaporation a cooling process? | The **fastest particles** escape from the surface, lowering the **average kinetic energy** of the remaining liquid. |
 | Why are gases compressible? | Gas particles are **far apart** with large spaces between them. |
 | Why does gas pressure increase with temperature? | Particles move faster → collide with walls **more frequently and more forcefully**. |
-| Why does ice float on water? | Ice has an **open lattice structure** with hydrogen bonds, making it **less dense** than liquid water. |
 
 ### B.2 Judging melting/boiling points
 
@@ -74,7 +83,7 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 |---------|---------|
 | Ionic compounds have high melting/boiling points | **Strong electrostatic attraction** between oppositely charged ions in a **giant ionic lattice** requires lots of energy to overcome. |
 | Metals have high melting/boiling points | **Strong electrostatic attraction** between positive metal ions and **delocalised electrons** (metallic bonding). |
-| Simple molecules have low melting/boiling points | Only **weak intermolecular forces** (van der Waals) between molecules — easily overcome. |
+| Simple molecules have low melting/boiling points | Only **weak intermolecular forces** between molecules — easily overcome. |
 | Giant covalent structures have extremely high melting/boiling points | Many **strong covalent bonds** throughout the entire structure must be broken. |
 
 ### B.3 Chemical bonding and structure
@@ -84,10 +93,9 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Why do ionic compounds not conduct when solid? | Ions are held in **fixed positions** in the lattice and **cannot move**. |
 | Why do ionic compounds conduct when molten/in solution? | Ions are **free to move** and carry charge. |
 | Why do metals conduct? | **Delocalised electrons** can move freely through the metal lattice. |
-| Why does graphite conduct (along the layers)? | Each carbon has one **delocalised electron** that can move freely between the layers. |
+| Why does graphite conduct? | Each carbon atom has one **delocalised electron** that can move freely **along the layer**. |
 | Why does diamond not conduct? | All outer-shell electrons are **localised in covalent bonds** — no free-moving charge carriers. |
 | Why are metals malleable/ductile? | Layers of positive ions can **slide over each other** without breaking the metallic bond — delocalised electrons continue to hold ions together. |
-| Why are ionic compounds brittle? | When layers slide, ions of **same charge** align → **repulsion** → crystal shatters. |
 
 ### B.4 Rate of reaction and equilibrium
 
@@ -113,10 +121,10 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 
 | Question | Standard answer |
 |------|---------|
-| Difference between strong and weak acids | Strong acid **fully ionises** in water; weak acid **partially ionises**. |
+| Difference between strong and weak acids | Strong acid **fully dissociates** in water; weak acid **partially dissociates**. |
 | Ionic equation for neutralisation | $\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$ |
-| Choosing a method to prepare a salt | Soluble salt: acid + excess insoluble base/carbonate/metal. Insoluble salt: **precipitation**. |
-| Why is the indicator removed before crystallising the salt? | The indicator is itself an acid/base — would **contaminate** the pure salt. |
+| Choosing a method to prepare a salt | Soluble salt: acid + excess insoluble base/carbonate/metal, or titration. Insoluble salt: **precipitation**. |
+| How is a salt prepared by titration without contaminating it? | Use the titration to find the exact volume of acid needed, then **repeat with the same volumes without adding any indicator**. |
 
 ### B.7 Periodic table trends
 
@@ -142,7 +150,7 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | How to distinguish alkanes from alkenes? | Add **bromine water**: alkane → no change (stays orange/brown); alkene → **decolourises** (addition reaction). |
 | Saturated vs unsaturated | Saturated: all C–C **single bonds**; Unsaturated: contains C=C **double bond(s)**. |
 | Purpose of cracking | Break long-chain alkanes into **shorter, more useful** alkanes and alkenes. |
-| Conditions for addition polymerisation | Monomer must contain a C=C **double bond**; high pressure and catalyst. |
+| Requirement for addition polymerisation | The monomer must contain a C=C **double bond**. |
 | Feature of condensation polymerisation | Two different functional groups react, **eliminating a small molecule** (e.g. water) each time a link forms. |
 
 ### B.10 Environmental chemistry
@@ -185,9 +193,9 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 |------|---------|------|
 | Haber process | $\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3$ | 450°C, 200 atm, Fe catalyst |
 | Contact process | $2\text{SO}_2 + \text{O}_2 \rightleftharpoons 2\text{SO}_3$ | 450°C, 2 atm, $\text{V}_2\text{O}_5$ catalyst |
-| Blast furnace (iron) | $\text{Fe}_2\text{O}_3 + 3\text{CO} \rightarrow 2\text{Fe} + 3\text{CO}_2$ | High temperature (~1900°C) |
+| Blast furnace (iron) | $\text{Fe}_2\text{O}_3 + 3\text{CO} \rightarrow 2\text{Fe} + 3\text{CO}_2$ | High temperature |
 | Slag formation | $\text{CaO} + \text{SiO}_2 \rightarrow \text{CaSiO}_3$ | High temperature |
-| Aluminium extraction (cathode) | $\text{Al}^{3+} + 3e^- \rightarrow \text{Al}$ | Molten $\text{Na}_3\text{AlF}_6$ |
+| Aluminium extraction (cathode) | $\text{Al}^{3+} + 3e^- \rightarrow \text{Al}$ | $\text{Al}_2\text{O}_3$ dissolved in molten cryolite, $\text{Na}_3\text{AlF}_6$ |
 | Aluminium extraction (anode) | $2\text{O}^{2-} \rightarrow \text{O}_2 + 4e^-$ | Carbon anode consumed |
 
 ### C.4 Key organic reactions
@@ -196,9 +204,9 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 |---------|-----------|------|
 | Alkane substitution | $\text{CH}_4 + \text{Cl}_2 \rightarrow \text{CH}_3\text{Cl} + \text{HCl}$ | UV light |
 | Alkene + bromine | $\text{C}_2\text{H}_4 + \text{Br}_2 \rightarrow \text{C}_2\text{H}_4\text{Br}_2$ | Room temperature |
-| Alkene hydrogenation | $\text{C}_2\text{H}_4 + \text{H}_2 \rightarrow \text{C}_2\text{H}_6$ | Ni catalyst, high temperature |
-| Alkene hydration | $\text{C}_2\text{H}_4 + \text{H}_2\text{O} \rightarrow \text{C}_2\text{H}_5\text{OH}$ | Acid catalyst |
-| Fermentation | $\text{C}_6\text{H}_{12}\text{O}_6 \rightarrow 2\text{C}_2\text{H}_5\text{OH} + 2\text{CO}_2$ | Yeast, 25–35°C, anaerobic |
+| Alkene hydrogenation | $\text{C}_2\text{H}_4 + \text{H}_2 \rightarrow \text{C}_2\text{H}_6$ | Ni catalyst |
+| Alkene hydration | $\text{C}_2\text{H}_4 + \text{H}_2\text{O} \rightarrow \text{C}_2\text{H}_5\text{OH}$ | Acid catalyst, 300°C, 60 atm |
+| Fermentation | $\text{C}_6\text{H}_{12}\text{O}_6 \rightarrow 2\text{C}_2\text{H}_5\text{OH} + 2\text{CO}_2$ | Yeast, 25–35°C, absence of oxygen |
 | Esterification | $\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \rightleftharpoons \text{CH}_3\text{COOC}_2\text{H}_5 + \text{H}_2\text{O}$ | Conc. $\text{H}_2\text{SO}_4$ catalyst |
 | Addition polymerisation | $n\text{CH}_2\!=\!\text{CH}_2 \rightarrow [-\text{CH}_2\!-\!\text{CH}_2-]_n$ | High pressure, catalyst |
 
@@ -226,17 +234,20 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | $\text{NO}_3^-$ | Al foil + $\text{NaOH}$, heat | $\text{NH}_3$ gas | Damp red litmus turns blue |
 | $\text{SO}_3^{2-}$ | Acidified $\text{KMnO}_4$ | Purple **decolourised** | Uses the reducing power of $\text{SO}_3^{2-}$ |
 
-### D.2 Cations (with NaOH)
+### D.2 Cations (with aqueous sodium hydroxide and aqueous ammonia)
 
-| Ion | With small amount of NaOH | With excess NaOH | Precipitate colour |
-|------|-----------|-----------|---------|
-| $\text{Al}^{3+}$ | White precipitate | **Dissolves** (colourless) | White, gelatinous |
-| $\text{NH}_4^+$ | $\text{NH}_3$ gas (on heating) | — | No precipitate (gas) |
-| $\text{Ca}^{2+}$ | White precipitate | Insoluble | White (needs high concentration) |
-| $\text{Cu}^{2+}$ | Blue precipitate | Insoluble | **Blue** |
-| $\text{Fe}^{2+}$ | Green precipitate | Insoluble | **Dirty green** (turns brown in air) |
-| $\text{Fe}^{3+}$ | Red-brown precipitate | Insoluble | **Red-brown** |
-| $\text{Zn}^{2+}$ | White precipitate | **Dissolves** (colourless) | White |
+| Ion | With a little $\text{NaOH}$ | With excess $\text{NaOH}$ | With a little $\text{NH}_3(aq)$ | With excess $\text{NH}_3(aq)$ |
+|------|-----------|-----------|-----------|-----------|
+| $\text{Al}^{3+}$ | White precipitate | **Dissolves** (colourless) | White precipitate | **Insoluble** |
+| $\text{NH}_4^+$ | $\text{NH}_3$ gas on warming | — | — | — |
+| $\text{Ca}^{2+}$ | White precipitate | Insoluble | No precipitate | No precipitate |
+| $\text{Cr}^{3+}$ | **Grey-green** precipitate | **Dissolves** (green solution) | Grey-green precipitate | Insoluble |
+| $\text{Cu}^{2+}$ | **Blue** precipitate | Insoluble | Blue precipitate | **Dissolves** (deep blue solution) |
+| $\text{Fe}^{2+}$ | **Green** precipitate | Insoluble | Green precipitate | Insoluble |
+| $\text{Fe}^{3+}$ | **Red-brown** precipitate | Insoluble | Red-brown precipitate | Insoluble |
+| $\text{Zn}^{2+}$ | White precipitate | **Dissolves** (colourless) | White precipitate | **Dissolves** (colourless) |
+
+**How to tell them apart**: $\text{Al}^{3+}$ and $\text{Zn}^{2+}$ both dissolve in excess $\text{NaOH}$, so excess **ammonia** is needed — $\text{Zn}^{2+}$ dissolves, $\text{Al}^{3+}$ does not. $\text{NH}_4^+$ is confirmed by warming with $\text{NaOH}$ and testing the gas with damp red litmus (turns blue).
 
 ### D.3 Flame tests
 
@@ -254,6 +265,15 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 ## E. The Reactivity Series (Complete)
 
 $$\boxed{\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \text{Zn} > \text{Fe} > \text{H} > \text{Cu} > \text{Ag} > \text{Au}}$$
+
+**Reactions of the metals**:
+
+| Metals | With water | With dilute hydrochloric acid |
+|---|---|---|
+| K, Na, Ca | React with **cold water** → metal hydroxide + $\text{H}_2$ (reactivity K > Na > Ca) | Violent |
+| Mg | Reacts with **steam** only → magnesium oxide + $\text{H}_2$ | Reacts, gives $\text{H}_2$ |
+| Zn, Fe | No reaction with water | React, give $\text{H}_2$ |
+| Cu, Ag, Au | No reaction | No reaction |
 
 **Key deductions**:
 - Metals **above** H react with acids to displace hydrogen
@@ -317,12 +337,24 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 - If halide ions are present in sufficient concentration → the halogen is produced
 - If no halide ions, or for sulfates/nitrates → $\text{O}_2$ is evolved
 
+### H.4 Aqueous electrolysis — the four standard cases
+
+| Electrolyte | Electrodes | Cathode product | Anode product | Observations |
+|--------|---------|---------|---------|---------|
+| Concentrated aqueous sodium chloride | Inert carbon / graphite | $\text{H}_2$ | $\text{Cl}_2$ | Damp litmus paper is bleached by the chlorine |
+| Dilute sulfuric acid | Inert platinum or carbon / graphite | $\text{H}_2$ | $\text{O}_2$ | Volume ratio $\text{H}_2 : \text{O}_2$ = 2 : 1 |
+| Aqueous copper(II) sulfate | Inert carbon / graphite | Cu | $\text{O}_2$ | Blue colour of the solution fades; pink-brown deposit on the cathode |
+| Aqueous copper(II) sulfate | **Copper electrodes** | Cu | The copper anode dissolves ($\text{Cu} \rightarrow \text{Cu}^{2+} + 2e^-$) | Anode loses mass, cathode gains mass, blue colour unchanged |
+
 ---
 
 ## I. Colour Change Quick Reference
 
 | Substance/process | Colour change |
 |-----------|---------|
+| Chlorine at r.t.p. | **Pale yellow-green gas** |
+| Bromine at r.t.p. | **Red-brown liquid** |
+| Iodine at r.t.p. | **Grey-black solid** |
 | Anhydrous $\text{CuSO}_4$ + water | White → **blue** |
 | Anhydrous $\text{CoCl}_2$ + water | Blue → **pink** |
 | $\text{Cl}_2$ bleaching litmus paper | Red → **white** (turns red first, then bleaches) |
@@ -359,26 +391,21 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 | **-ene** | Alkene (C=C double bond) | ethene, propene |
 | **-ol** | Alcohol (-OH) | ethanol |
 | **-anoic acid** | Carboxylic acid (-COOH) | ethanoic acid |
-| **-yl (alkyl)** | Branch/chain | methylpropane |
+| **-yl … -oate** | Ester: the **alkyl group of the alcohol comes first**, then the acid part as -oate | ethyl ethanoate (from ethanol + ethanoic acid) |
+| **Numbers (1-, 2-)** | Number the carbon chain from the end that gives the functional group the **lower** number | propan-1-ol, propan-2-ol, but-1-ene, but-2-ene |
 
 **Key points**: IGCSE only needs 1–4 carbons (meth/eth/prop/but) combined with suffixes. Two question styles: given a structural formula → write the name; given a name → draw the structural formula.
 
 ## K. Acid-Base Indicator Colour Chart
 
-| Indicator | Acidic colour | Neutral colour | Alkaline colour | pH range |
-|---|---|---|---|---|
-| **Litmus** | Red | Purple | Blue | ~5–8 |
-| **Phenolphthalein** | Colourless | Colourless | Pink/red | 8.2–10.0 |
-| **Methyl orange** | Red | Orange | Yellow | 3.1–4.4 |
-| **Universal indicator** | Red | Green | Purple | Continuous over the full range |
+| Indicator | Colour in acid | Colour in a neutral solution | Colour in alkali |
+|---|---|---|---|
+| **Litmus** | Red | Purple | Blue |
+| **Thymolphthalein** | Colourless | Colourless | Blue |
+| **Methyl orange** | Red | Orange | Yellow |
+| **Universal indicator** | Red | Green | Purple |
 
-**Titration selection rules**:
-- Strong acid + strong base: all three indicators work (pH jump at the equivalence point is 3–11, covering every range)
-- Strong acid + weak base: choose **methyl orange** (equivalence point pH < 7)
-- Weak acid + strong base: choose **phenolphthalein** (equivalence point pH > 7)
-- Weak acid + weak base: no suitable indicator (pH jump too small)
-
-**Mnemonic**: phenolphthalein only "sees" alkali (colourless → pink); methyl orange only "sees" acid (red → yellow); litmus is a rough guide.
+**How to use**: pick the indicator whose colour change is easiest to see at the end-point of that titration.
 
 ## L. Common Pitfalls (Warning Box)
 
@@ -396,10 +423,6 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 | 10 | Mixing up 22.4 dm³ and 24 dm³ | 22.4 dm³ is at 0°C/1 atm (s.t.p., A-Level); IGCSE uses **24 dm³** (r.t.p.) |
 | 11 | Ethene decolourises bromine water by "substitution" | Wrong! It is **addition** (C=C); substitution needs UV light and only occurs with alkanes |
 | 12 | Confusing solubility with rate of dissolving | Solubility is an equilibrium property (rising temperature does not always increase it); rate of dissolving is kinetic (usually faster when hot) |
-| 13 | Hard water = dirty water | Hard water merely contains Ca²⁺/Mg²⁺ and is harmless; distinguish temporary hardness (removed by boiling) from permanent hardness |
-| 14 | pH = 7 is always neutral | Only true in aqueous solution at **25°C** (K_w changes with temperature) |
-| 15 | Writing ionic equations: split all electrolytes | Strong acids/bases and soluble salts are **split**; weak acids/bases, precipitates and gases are **not** (e.g. CaCO₃(s), CH₃COOH are not split) |
+| 13 | Writing ionic equations: split all electrolytes | Strong acids/bases and soluble salts are **split**; weak acids/bases, precipitates and gases are **not** (e.g. CaCO₃(s), CH₃COOH are not split) |
 
 ---
-
-> **How to use this appendix**: after systematically studying all 12 topics of this note, use this appendix as a quick-revision tool in the 1–2 days before the exam. All content maps directly onto the high-frequency exam points of IGCSE Chemistry 0620. Good luck! 🍀

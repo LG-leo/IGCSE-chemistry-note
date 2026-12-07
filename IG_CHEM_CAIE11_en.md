@@ -67,7 +67,7 @@ In organic chemistry, the same molecule can be described using different levels 
 
 **Molecular Formula**: Indicates only the **total number of atoms of each element** in the molecule, e.g., $\text{C}_4\text{H}_{10}$. The molecular formula cannot distinguish between isomers.
 
-**Structural Formula**: Describes the **unambiguous** way atoms are connected in the molecule. For example, $\text{CH}_3\text{CH}_2\text{CH}_2\text{CH}_3$ and $\text{CH}_3\text{CH}(\text{CH}_3)\text{CH}_3$. Structural formulae can distinguish between isomers.
+**Structural Formula**: Describes the **unambiguous** way atoms are connected in the molecule. For example, $\text{CH}_3\text{CH}_2\text{CH}_2\text{CH}_3$ and $\text{CH}_3\text{CH}(\text{CH}_3)\text{CH}_3$. Structural formulae can distinguish between isomers, e.g. $\text{CH}_2=\text{CH}_2$, $\text{CH}_3\text{CH}_2\text{OH}$ and $\text{CH}_3\text{COOCH}_3$.
 
 **Displayed Formula**: Shows all atoms and all bonds, displaying **every atom and every covalent bond** in the molecule as a complete diagram.
 
@@ -105,6 +105,22 @@ Core principle: Different parts of a molecule exist in different chemical enviro
 This "functional group determines properties, carbon chain affects physical properties" division of labour is the cornerstone of the entire theoretical framework of organic chemistry.
 
 ## 11.2 Naming Organic Compounds
+
+**Stems** (number of carbon atoms): meth- = 1, eth- = 2, prop- = 3, but- = 4. **Endings** (type of compound): -ane = alkane, -ene = alkene, -ol = alcohol, -oic acid = carboxylic acid, -yl = alkyl group, -yl …oate = ester.
+
+| Formula | Name | Stem + ending |
+|---|---|---|
+| $\text{CH}_4$ / $\text{C}_2\text{H}_6$ | methane / ethane | meth- / eth- + -ane |
+| $\text{C}_2\text{H}_4$ / $\text{C}_3\text{H}_6$ | ethene / propene | eth- / prop- + -ene |
+| $\text{C}_2\text{H}_5\text{OH}$ | ethanol | eth- + -ol |
+| $\text{CH}_3\text{COOH}$ | ethanoic acid | eth- + -oic acid |
+| $-\text{CH}_3$ / $-\text{C}_2\text{H}_5$ | methyl / ethyl | meth- / eth- + -yl |
+
+**Position numbering**: number the chain from the end that gives the C=C double bond or the –OH group the lowest number — $\text{CH}_3\text{CH}_2\text{CH}=\text{CH}_2$ is but-1-ene ($\text{CH}_3\text{CH}=\text{CH}\text{CH}_3$ is but-2-ene), and $\text{CH}_3\text{CH}(\text{OH})\text{CH}_3$ is propan-2-ol.
+
+**Esters**: the alkyl group from the alcohol comes first, then the acid part ending in -oate — ethanol + ethanoic acid → **ethyl ethanoate** ($\text{CH}_3\text{COOC}_2\text{H}_5$).
+
+Naming is required for **unbranched** compounds only, with up to four carbon atoms per molecule.
 
 ## 11.3 Fuels
 

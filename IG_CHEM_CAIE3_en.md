@@ -15,6 +15,46 @@ A chemical formula describes the composition of a substance. It carries the foll
 
 Chemical formulae exist at two core levels: the **Molecular Formula** and the **Empirical Formula**.
 
+**Formulae you must know**:
+Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$.
+
+| Substance | Formula |
+|---|---|
+| water | $\text{H}_2\text{O}$ |
+| carbon dioxide | $\text{CO}_2$ |
+| methane | $\text{CH}_4$ |
+| ethanol | $\text{C}_2\text{H}_5\text{OH}$ |
+| ammonia | $\text{NH}_3$ |
+| hydrochloric acid | $\text{HCl}$ |
+| sulfuric acid | $\text{H}_2\text{SO}_4$ |
+| nitric acid | $\text{HNO}_3$ |
+| sodium hydroxide | $\text{NaOH}$ |
+| sodium chloride | $\text{NaCl}$ |
+| calcium carbonate | $\text{CaCO}_3$ |
+| copper(II) sulfate | $\text{CuSO}_4$ |
+
+**Common ions**:
+
+| Ion | Symbol |
+|---|---|
+| sodium | $\text{Na}^+$ |
+| potassium | $\text{K}^+$ |
+| calcium | $\text{Ca}^{2+}$ |
+| aluminium | $\text{Al}^{3+}$ |
+| ammonium | $\text{NH}_4^+$ |
+| iron(II) | $\text{Fe}^{2+}$ |
+| iron(III) | $\text{Fe}^{3+}$ |
+| copper(II) | $\text{Cu}^{2+}$ |
+| chloride | $\text{Cl}^-$ |
+| bromide | $\text{Br}^-$ |
+| iodide | $\text{I}^-$ |
+| nitrate | $\text{NO}_3^-$ |
+| sulfate | $\text{SO}_4^{2-}$ |
+| carbonate | $\text{CO}_3^{2-}$ |
+| hydroxide | $\text{OH}^-$ |
+
+**From a model or a diagram**: count the number of atoms of each element present in one unit of the model and write those numbers as the subscripts of the formula.
+
 ### 3.1.2 Molecular Formula
 
 **Definition**: A molecular formula indicates the **actual types and exact numbers of different atoms** in one molecule of a substance.
@@ -94,6 +134,11 @@ For reactions occurring in aqueous solution, soluble ionic compounds are dissoci
 The profound significance of the ionic equation is that it reveals the **chemical essence** of the reaction — regardless of the specific form of the reactants, as long as the participating ions are the same, the ionic equation is identical. This is why the essence of all neutralisation reactions is:
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
+
+**Deducing an equation from given information**:
+1. Write the reactants and products with their formulae
+2. Balance the equation by putting coefficients in front of the formulae
+3. Add the state symbols — $(s)$, $(l)$, $(g)$, $(aq)$ — given in the information
 
 ### 3.1.6 The Dual Meaning of Coefficients in Chemical Equations
 

@@ -74,7 +74,7 @@ In organic chemistry, the same molecule can be described using different levels 
 **分子式 (Molecular Formula)**：仅表示分子中**各元素原子的总数**，如 $\text{C}_4\text{H}_{10}$。分子式无法区分同分异构体。
 **Molecular Formula**: Indicates only the **total number of atoms of each element** in the molecule, e.g., $\text{C}_4\text{H}_{10}$. The molecular formula cannot distinguish between isomers.
 **结构式 (Structural Formula)**：以**不模糊的方式**描述原子之间的连接方式。例如 $\text{CH}_3\text{CH}_2\text{CH}_2\text{CH}_3$ 和 $\text{CH}_3\text{CH}(\text{CH}_3)\text{CH}_3$。结构式可区分同分异构体。
-**Structural Formula**: Describes the **unambiguous** way atoms are connected in the molecule. For example, $\text{CH}_3\text{CH}_2\text{CH}_2\text{CH}_3$ and $\text{CH}_3\text{CH}(\text{CH}_3)\text{CH}_3$. Structural formulae can distinguish between isomers.
+**Structural Formula**: Describes the **unambiguous** way atoms are connected in the molecule. For example, $\text{CH}_3\text{CH}_2\text{CH}_2\text{CH}_3$ and $\text{CH}_3\text{CH}(\text{CH}_3)\text{CH}_3$. Structural formulae can distinguish between isomers, e.g. $\text{CH}_2=\text{CH}_2$, $\text{CH}_3\text{CH}_2\text{OH}$ and $\text{CH}_3\text{COOCH}_3$.
 **显示式 (Displayed Formula)**：画出所有原子和所有键，显示分子中**每一个原子和每一条共价键**的完整图形。
 **Displayed Formula**: Shows all atoms and all bonds, displaying **every atom and every covalent bond** in the molecule as a complete diagram.
 
@@ -109,6 +109,22 @@ Core principle: Different parts of a molecule exist in different chemical enviro
 This "functional group determines properties, carbon chain affects physical properties" division of labour is the cornerstone of the entire theoretical framework of organic chemistry.
 
 ## 11.2 有机物的命名 (Naming Organic Compounds)
+
+**词干**（碳原子数）：meth- = 1，eth- = 2，prop- = 3，but- = 4。**词尾**（化合物类型）：-ane = 烷烃，-ene = 烯烃，-ol = 醇，-oic acid = 羧酸，-yl = 烷基，-yl …oate = 酯。
+
+| 化学式 | 名称 | 词干 + 词尾 |
+|---|---|---|
+| $\text{CH}_4$ / $\text{C}_2\text{H}_6$ | methane / ethane（甲烷 / 乙烷） | meth- / eth- + -ane |
+| $\text{C}_2\text{H}_4$ / $\text{C}_3\text{H}_6$ | ethene / propene（乙烯 / 丙烯） | eth- / prop- + -ene |
+| $\text{C}_2\text{H}_5\text{OH}$ | ethanol（乙醇） | eth- + -ol |
+| $\text{CH}_3\text{COOH}$ | ethanoic acid（乙酸） | eth- + -oic acid |
+| $-\text{CH}_3$ / $-\text{C}_2\text{H}_5$ | methyl / ethyl（甲基 / 乙基） | meth- / eth- + -yl |
+
+**位置编号**：从使 C=C 双键或 –OH 位次最小的那一端开始编号——$\text{CH}_3\text{CH}_2\text{CH}=\text{CH}_2$ 为 but-1-ene（丁-1-烯；$\text{CH}_3\text{CH}=\text{CH}\text{CH}_3$ 为 but-2-ene），$\text{CH}_3\text{CH}(\text{OH})\text{CH}_3$ 为 propan-2-ol（丙-2-醇）。
+
+**酯**：先写来自醇的烷基，再写以 -oate 结尾的酸部分——乙醇 + 乙酸 → **ethyl ethanoate**（乙酸乙酯，$\text{CH}_3\text{COOC}_2\text{H}_5$）。
+
+命名只涉及**无支链**化合物，每个分子不超过四个碳原子。
 
 ## 11.3 燃料 (Fuels)
 

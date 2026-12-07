@@ -349,6 +349,7 @@ The symbol $\rightleftharpoons$ represents reversibility, which is fundamentally
 - $\rightleftharpoons$: The reaction proceeds **in both directions**; reactants and products coexist
 可逆性的微观本质：当产物分子的能量状态足够接近反应物时，产物分子间的碰撞也足以触发逆向反应，即逆反应的活化能不是无限大。
 The microscopic essence of reversibility: when the energy state of the product molecules is sufficiently close to that of the reactants, collisions between product molecules can also trigger the reverse reaction — i.e., the activation energy for the reverse reaction is not infinitely large.
+**水合 ⇌ 无水（氯化钴）**：将粉红色的 $\text{CoCl}_2\cdot6\text{H}_2\text{O}$ 加热，失去水变为蓝色的无水 $\text{CoCl}_2$；加水后又变回粉红色。
 
 ### 6.3.2 动态平衡的严格定义 (The Rigorous Definition of Dynamic Equilibrium)
 **封闭系统 (Closed System)** 中，物质不能逸出或进入，但能量可交换。
@@ -494,6 +495,8 @@ These three levels are not contradictory; they are **progressively more encompas
 ### 6.4.2 氧化数的确定规则（完整版） (The Complete Rules for Determining Oxidation Numbers)
 氧化数（Oxidation Number / Oxidation State）是一个**形式电荷**的分配工具，并非真实电荷。
 Oxidation Number (Oxidation State) is a **formal charge** assignment tool, not a real charge.
+元素名称后的**罗马数字**表示其氧化数，如 iron(II) 指 $\text{Fe}^{2+}$（+2）、iron(III) 指 $\text{Fe}^{3+}$（+3）；高锰酸钾 potassium manganate(VII) 中的罗马数字表示 Mn 的氧化数为 +7。
+A **Roman numeral** after the element name states its oxidation number, e.g. iron(II) means $\text{Fe}^{2+}$ (+2) and iron(III) means $\text{Fe}^{3+}$ (+3); in potassium manganate(VII) the Roman numeral shows that Mn has oxidation number +7.
 **规则体系**：
 **Rule System**:
 **规则1**：单质中元素的氧化数 = $0$。无论单质分子中原子数多少（$\text{H}_2, \text{O}_2, \text{Fe}, \text{S}_8$），每个原子的氧化数均为 $0$。

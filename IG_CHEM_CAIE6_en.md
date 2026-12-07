@@ -155,6 +155,8 @@ The symbol $\rightleftharpoons$ represents reversibility, which is fundamentally
 
 The microscopic essence of reversibility: when the energy state of the product molecules is sufficiently close to that of the reactants, collisions between product molecules can also trigger the reverse reaction — i.e., the activation energy for the reverse reaction is not infinitely large.
 
+**Hydrated ⇌ anhydrous (limited to copper(II) sulfate and cobalt(II) chloride):** heating blue $\text{CuSO}_4\cdot5\text{H}_2\text{O}$ drives off the water and leaves white anhydrous $\text{CuSO}_4$, and adding water turns it blue again; heating pink $\text{CoCl}_2\cdot6\text{H}_2\text{O}$ gives blue anhydrous $\text{CoCl}_2$, and adding water turns it pink again.
+
 ### 6.3.2 The Rigorous Definition of Dynamic Equilibrium
 
 In a **closed system**, matter cannot enter or escape, but energy can be exchanged.
@@ -227,6 +229,8 @@ These two industrial processes are classic examples of the **trade-off between r
 
 $$\text{N}_2(g) + 3\text{H}_2(g) \rightleftharpoons 2\text{NH}_3(g) \quad \Delta H = -92 \text{ kJ/mol}$$
 
+**Sources of the reactants**: hydrogen from methane (steam reforming); nitrogen from air.
+
 **Equilibrium Analysis (Thermodynamics)**:
 - Exothermic reaction ($\Delta H < 0$): low temperature favors $\text{NH}_3$ yield (shifts toward exothermic direction)
 - $\Delta n_g = 2 - (1+3) = -2$: high pressure favors $\text{NH}_3$ yield (shifts toward direction with fewer gas molecules)
@@ -245,6 +249,8 @@ $$\text{N}_2(g) + 3\text{H}_2(g) \rightleftharpoons 2\text{NH}_3(g) \quad \Delta
 #### The Contact Process
 
 $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delta H = -196 \text{ kJ/mol}$$
+
+**Sources of the reactants**: sulfur dioxide from burning sulfur or roasting sulfide ores; oxygen from air.
 
 **Equilibrium Analysis**:
 - Strongly exothermic ($\Delta H = -196 \text{ kJ/mol}$): low temperature favors $\text{SO}_3$ yield
@@ -294,6 +300,8 @@ These three levels are not contradictory; they are **progressively more encompas
 ### 6.4.2 The Complete Rules for Determining Oxidation Numbers
 
 Oxidation Number (Oxidation State) is a **formal charge** assignment tool, not a real charge.
+
+A **Roman numeral** after the element name states its oxidation number, e.g. iron(II) means $\text{Fe}^{2+}$ (+2) and iron(III) means $\text{Fe}^{3+}$ (+3); in potassium manganate(VII) the Roman numeral shows that Mn has oxidation number +7.
 
 **Rule System**:
 

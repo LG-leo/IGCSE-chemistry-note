@@ -8,6 +8,8 @@
 
 The reason acids exhibit chemical activity is fundamentally that they can provide **$\text{H}^+$ ions (protons)**.
 
+In aqueous solution, therefore, an acid contains **$\text{H}^+$ ions** and an alkali contains **$\text{OH}^-$ ions**.
+
 **Reaction of Acids with Metals**:
 
 $\text{H}^+$ ions from the acid gain electrons from metal atoms and are reduced to $\text{H}_2$ gas. The metal acts as a **reducing agent** (loses electrons), and $\text{H}^+$ acts as an **oxidising agent** (gains electrons). This is essentially a **redox reaction**.
@@ -45,6 +47,8 @@ In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shif
 - **Methyl orange**: **Red** in acid (pH < 3.1), **yellow** in alkali (pH > 4.4). The endpoint is at pH ~3.7, suitable for strong acid-weak base titrations.
 - **Thymolphthalein**: **Colourless** in acid, **blue** in alkali (pH > 10). Suitable for weak acid-strong base titrations.
 - **Universal Indicator**: A **mixture** of several indicators. It shows a gradual range of colors at different pH values and can be compared with a pH color chart for semi-quantitative measurement.
+
+**Comparing solutions with universal indicator paper**: put a drop of the solution on the paper and compare the colour with the pH colour chart — the paper gives both a **colour** and a **pH**, from which **neutrality (pH 7)**, **relative acidity** (lower pH, higher $[\text{H}^+]$) and **relative alkalinity** (higher pH, lower $[\text{H}^+]$) are compared.
 
 ### 7.1.3 Conceptual Differentiation: Base, Basic Oxide, and Alkali
 
@@ -170,6 +174,15 @@ Whether a salt is soluble or not is decided by the **general solubility rules fo
 **Reasons behind specific rules** (using chlorides as an example):
 - Most chlorides are soluble: $\text{Cl}^-$ has a moderate radius and a relatively large hydration energy
 - $\text{AgCl}$ and $\text{PbCl}_2$ are the recognised **exceptions** to "chlorides are soluble"; they are quoted as facts of the solubility rules, with no polarisation/energy explanation required at this level
+
+| Salt | Solubility rule |
+|------|-----------------|
+| sodium, potassium and ammonium salts | soluble |
+| nitrates | soluble |
+| chlorides | soluble, except lead and silver |
+| sulfates | soluble, except barium, calcium and lead |
+| carbonates | insoluble, except sodium, potassium and ammonium |
+| hydroxides | insoluble, except sodium, potassium, ammonium and calcium (partially) |
 
 ### 7.3.2 Principles of Preparing Soluble Salts
 

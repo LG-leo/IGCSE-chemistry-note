@@ -83,7 +83,7 @@ When a liquid is heated above its boiling point, the thermal kinetic energy of p
 **结构特征**：
 - **粒子间距**：远大于粒子自身的尺寸。在常温常压下，气体粒子间的平均距离约为粒子直径的10倍左右。
 - **排列方式**：**完全无序**——粒子随机分布在空间的任何位置，不存在任何有序结构。
-- **运动模式**：粒子进行**高速直线运动**（平移运动），在运动中不断与其他粒子及容器壁发生**弹性碰撞**。。
+- **运动模式**：粒子进行**高速直线运动**（平移运动），在运动中不断与其他粒子及容器壁发生**弹性碰撞**。
 **Structural characteristics**:
 - **Particle separation**: Far larger than the particles' own dimensions. At room temperature and pressure, the average distance between gas particles is about 10 times their diameter.
 - **Arrangement**: **Completely disordered**—particles are randomly distributed anywhere in space, with no ordered structure whatsoever.
@@ -227,10 +227,12 @@ A heating curve is a graph of **temperature vs. time (or heat input)**, complete
 - 输入的热量增加气体粒子的**动能**（平动动能、转动动能）
 - 温度**线性上升**
 
+**读图要点**：第一个平台对应的温度是**熔点**，第二个平台对应的温度是**沸点**。
+
 ### 1.3.2 冷却曲线 (Cooling Curve)
 冷却曲线是加热曲线的**镜像反向**过程，但并非完全对称：
 A cooling curve is the **mirror image** of the heating curve, but not completely symmetrical:
-**三阶段**：
+**五阶段**：
 1. **气态降温**：热能散失，粒子动能降低，温度线性下降
 2. **气→液转变（冷凝）**：温度不变（平台），粒子**释放势能**（粒子聚拢，吸引力做功），释放的能量以热能形式散失
 3. **液态降温**：温度线性下降
@@ -242,6 +244,8 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 3. **Liquid cooling**: Temperature drops linearly
 4. **Liquid → Solid transition (freezing)**: Temperature constant (plateau), particles arrange into a crystal lattice, releasing potential energy
 5. **Solid cooling**: Temperature drops linearly
+
+**读图要点**（冷却）：第一个平台对应的温度是**冷凝点**，第二个平台对应的温度是**凝固点**，分别等于沸点与熔点。
 
 ### 1.3.3 加热/冷却曲线的实验测定——以硬脂酸为例
 
@@ -372,7 +376,6 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 
 这里的“白烟”实际上是气体反应生成的固体或液滴，例如 NH₃ 与 HCl 反应生成 NH₄Cl。白烟位置的偏移不是气体本身，而是反应区所处的位置，反应区靠近较慢的那一侧。
 
-
 **变式考法**：若比较 HCl 与 CH₄，CH₄（$M_r = 16$ < HCl 的 36.5）更轻、扩散更快 —— 但不生成白烟，因为 CH₄ 不与 HCl 反应。
 
 **记忆口诀**：分子质量小跑得快，白烟靠近重的一端。
@@ -385,7 +388,6 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 **浓度梯度**：浓度差越大，扩散驱动力越强，扩散速率越快。
 **Concentration gradient**: A larger concentration difference provides a stronger driving force for diffusion, resulting in a faster diffusion rate.
 
-
 ### 1.5.4 高频答题模板（状态变化与扩散）
 #### 1. 先记住三个“状态核心结论”
 - **固态**：粒子很近、排列有序、只能振动、形状和体积都固定。
@@ -395,7 +397,6 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 #### 2. 状态变化最重要的一句话
 - 物质变态时，热能不是“直接变成温度”，而是用来**克服粒子间吸引力**。
 - 所以在**熔化和沸腾**时，温度保持不变。
-
 
 #### 3. 最常见的“考题答法模板”
 
@@ -433,7 +434,6 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 
 **③ 白烟不是水蒸气**
 - 白烟是两种气体反应生成的固体微粒，如 NH₄Cl。
-
 
 #### 5. 你可以直接拿来背的“快速对照表”
 

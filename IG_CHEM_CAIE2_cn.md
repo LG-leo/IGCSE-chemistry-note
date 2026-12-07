@@ -103,6 +103,8 @@ Electrons are arranged around the nucleus in **energy levels**, called **electro
 **1. The Aufbau Principle**: Electrons preferentially fill the lowest energy shells, starting from the innermost layer and moving outward.
 **2. 各壳层容量（原子序数 1–20）**：IGCSE 用到的容量为 $2, 8, 8, 2$——例如氯（$Z = 17$）为 $2,8,7$，钙（$Z = 20$）为 $2,8,8,2$。
 **2. Shell capacities (proton numbers 1–20)**: the capacities needed at IGCSE are $2, 8, 8, 2$ — e.g. chlorine ($Z = 17$) is $2,8,7$ and calcium ($Z = 20$) is $2,8,8,2$.
+**具体实例**：钾（$Z = 19$）为 $2,8,8,1$，钙（$Z = 20$）为 $2,8,8,2$，铝（$Z = 13$）为 $2,8,3$。
+**Concrete configurations**: K ($Z = 19$) is $2,8,8,1$, Ca ($Z = 20$) is $2,8,8,2$, Al ($Z = 13$) is $2,8,3$.
 
 **IGCSE 范围的电子排布**：对于原子序数 1-20 的元素，排布遵循 **2, 8, 8** 模式。
 **IGCSE-range electron configuration**: For elements with atomic numbers 1–20, the configuration follows the **2, 8, 8** pattern.
@@ -263,6 +265,8 @@ Chlorine ($2,8,7$) has 7 outer-shell electrons and tends to gain 1 → forms $\t
 An electron transfers from sodium to chlorine, and both ions achieve a **stable electron configuration**.
 **点叉图（Dot-and-Cross Diagram）** 的核心：用点和叉分别表示不同原子提供的电子，清晰展示电子的**转移过程**和最终各离子的电子排布。这种图示法的精髓在于它不仅展示了结果，更展示了**电子的来源和去向**。
 **The core of a dot-and-cross diagram**: using dots and crosses to represent electrons from different atoms, clearly showing the **transfer process** and the final electron configuration of each ion. The brilliance of this diagrammatic method is that it shows not only the result but also the **origin and destination of the electrons**.
+- 只画出每个原子或离子的**最外层**电子
+- 将每个离子写在**方括号**内，电荷标在括号右上角，如 $[\text{Na}]^+$、$[\text{Cl}]^-$
 
 ### 2.4.4 离子化合物的巨晶格结构 (The Giant Ionic Lattice Structure)
 离子化合物并不以**单个离子对**的形式存在，而是形成**巨大的三维晶格（Giant Ionic Lattice）**。
@@ -323,6 +327,8 @@ The **fundamental driving force** for bonding is the same as for ionic bonding: 
 - $\text{N} \equiv \text{N}$（氮气）
 **Triple Bond**: three shared pairs of electrons:
 - $\text{N} \equiv \text{N}$ (nitrogen)
+**考纲要求的分子**：$\text{H}_2$、$\text{Cl}_2$、$\text{H}_2\text{O}$（2 个 O–H 键）、$\text{CH}_4$（4 个 C–H）、$\text{NH}_3$（3 个 N–H）、$\text{HCl}$（1 个 H–Cl 键）；Supplement：$\text{CH}_3\text{OH}$、$\text{C}_2\text{H}_4$（C=C）。
+**Molecules required by the syllabus**: $\text{H}_2$, $\text{Cl}_2$, $\text{H}_2\text{O}$ (2 O–H bonds), $\text{CH}_4$ (4 C–H), $\text{NH}_3$ (3 N–H), $\text{HCl}$ (1 H–Cl); supplement: $\text{CH}_3\text{OH}$, $\text{C}_2\text{H}_4$ (C=C).
 
 ### 2.5.3 点叉图的关键原理 (Key Principles of Dot-and-Cross Diagrams for Covalent Molecules)
 绘制共价分子的点叉图时，需要理解的核心原则：

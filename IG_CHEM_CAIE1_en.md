@@ -70,7 +70,6 @@ When a solid is heated above its melting point, the thermal kinetic energy of pa
 - **No fixed shape, but fixed volume**: Particles can slide relative to one another, so liquids can **flow** and **adapt to container shape**, but particles will not escape the container (except through evaporation).
 - **Nearly incompressible**: Although particle separation is slightly larger than in solids, the space for compression is still extremely small.
 
-
 ### 1.1.3 Gas
 
 When a liquid is heated above its boiling point, the thermal kinetic energy of particles surpasses all interparticle attractive forces, and particles become completely free.
@@ -108,7 +107,6 @@ When a gas condenses or a liquid freezes, particles **release potential energy**
 This is easier to understand if we view the phase change as an **energy ledger**. During heating, energy is either stored as **kinetic energy** (raising temperature) or as **potential energy** (changing particle separation and overcoming attractive forces). In the plateau regions of a heating curve, heat input is still being absorbed, but it is used to raise potential energy rather than temperature.
 
 This is also the meaning of **latent heat**. In a phase change, the heat supplied does not change temperature; instead, it is hidden in the substance as internal energy that changes the state. That is why the temperature stays constant during melting or boiling even though heat is still being supplied.
-
 
 ### 1.2.2 Evaporation vs. Boiling — Two Fundamentally Different Processes
 
@@ -167,6 +165,8 @@ A heating curve is a graph of **temperature vs. time (or heat input)**, complete
 - Input heat increases gas particle **kinetic energy** (translational, rotational kinetic energy)
 - Temperature rises **linearly**
 
+**Reading the curve**: the temperature of the first plateau is the **melting point**, and the temperature of the second plateau is the **boiling point**.
+
 ### 1.3.2 Cooling Curve
 
 A cooling curve is the **mirror image** of the heating curve, but not completely symmetrical:
@@ -177,6 +177,8 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 3. **Liquid cooling**: Temperature drops linearly
 4. **Liquid → Solid transition (freezing)**: Temperature constant (plateau), particles arrange into a crystal lattice, releasing potential energy
 5. **Solid cooling**: Temperature drops linearly
+
+**Reading the curve** (cooling): the first plateau is the **condensation point** and the second is the **freezing point**; these are the same temperatures as the boiling point and the melting point.
 
 ## 1.4 Deep Principles of Gas Volume, Temperature, and Pressure
 
@@ -203,6 +205,8 @@ Diffusion is the spontaneous migration of particles from regions of high concent
 
 ### 1.5.2 Effect of Molecular Mass on Diffusion Rate (Qualitative)
 
+At the same temperature, the gas with the smaller $M_r$ moves at a higher average speed and therefore diffuses faster.
+
 In the classic diffusion experiment with two reacting gases, the position of the visible reaction zone depends on which gas travels faster. For example, if NH$_3$ and HCl diffuse toward each other from opposite ends, the white smoke of NH$_4$Cl forms closer to the HCl side because NH$_3$ is lighter and travels faster:
 
 $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
@@ -216,7 +220,6 @@ In exam questions that ask “which gas reaches the reaction zone first?” or �
 **Medium density**: In a denser medium, the mean free path of particles decreases, collisions become more frequent, and diffusion slows down.
 
 **Concentration gradient**: A larger concentration difference provides a stronger driving force for diffusion, resulting in a faster diffusion rate.
-
 
 ---
 
@@ -281,9 +284,7 @@ Evaporation is an **endothermic process**; particles transitioning from liquid t
 
 This is the physiological mechanism by which **sweat evaporation lowers body temperature**: the human body secretes sweat through sweat glands; as sweat evaporates, it absorbs a large amount of heat from the skin, thereby removing excess thermal energy and maintaining a constant body temperature.
 
-
 ---
-
 
 ---
 

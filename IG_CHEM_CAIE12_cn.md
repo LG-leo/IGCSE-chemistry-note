@@ -197,8 +197,11 @@ The volumetric pipette ensures precise liquid transfer through accurate volume c
 **Conical Flask (Erlenmeyer Flask)** :
 The conical flask has specific functional design considerations: its narrow neck effectively prevents liquid splashing during swirling; its wide base facilitates thorough mixing of the titrant and analyte, either by magnetic stirrer or manual swirling. During titration, a **white tile** should be placed under the conical flask to make the indicator colour change more clearly visible.
 
+**指示剂 (Indicator)**：向锥形瓶中滴加 2-3 滴**合适的指示剂 (a suitable indicator)**，它通过颜色变化指示**终点 (end-point)**。
+**Indicator**: 2–3 drops of a **suitable indicator** are added to the conical flask; it marks the **end-point** by a colour change.
+
 ### 12.2.3 滴定指示剂的原理 (Principles of Titration Indicators)
-酸碱指示剂本身是**弱有机酸或弱碱**，其分子结构在 **共轭酸形式 (HIn)** 与**共轭碱形式 (In$^-$)** 之间具有不同的颜色。这两种形式之间存在一个**质子转移平衡**：
+酸碱指示剂本身是**弱有机酸或弱碱**，其分子结构在 **酸式 (HIn)** 与**碱式 (In$^-$)** 之间具有不同的颜色。这两种形式之间存在一个**质子转移平衡**：
 Acid-base indicators are themselves **weak organic acids or bases**, whose molecular structures exhibit different colours between their **acid form (HIn)** and **base form (In$^-$)** . A **proton transfer equilibrium** exists between these two forms:
 $$\text{HIn}(aq) \rightleftharpoons \text{H}^+(aq) + \text{In}^-(aq)$$
 $$\text{颜色 A} \quad \quad \text{颜色 B}$$
@@ -346,6 +349,9 @@ Paper chromatography is merely an introductory form of chromatography. The broad
 ### 12.4.1 分离方法的物理化学基础 (Physicochemical Basis of Separation Methods)
 混合物分离的终极目标是将目标组分从其他物质中**纯化**出来。所有分离方法的本质都是利用混合物中各组分**物理性质**的差异，通过施加某种驱动力来实现空间上的分离。这些物理性质包括：**溶解度**、**沸点**、**粒径**、**密度**、**极性**、**挥发性**、**磁性** 和 **带电性** 等。
 The ultimate goal of separating a mixture is to **purify** the target component from other substances. The essence of all separation methods is to exploit **differences in physical properties** among the components of a mixture by applying some driving force to achieve spatial separation. These physical properties include: **solubility**, **boiling point**, **particle size**, **density**, **polarity**, **volatility**, **magnetism**, and **electrical charge**, among others.
+
+**选择方法的判据**：不溶性固体与液体分离 → **过滤**；从溶液中回收已溶解的固体 → **结晶**；沸点相差较大（$\geq 40\,^\circ\text{C}$）的两种液体 → **简单蒸馏**；沸点相近的两种液体 → **分馏**；某一组分可溶于选定溶剂 → **用合适溶剂溶解**。
+**Choosing the method**: insoluble solid from a liquid → **filtration**; a dissolved solid recovered from its solution → **crystallisation**; two liquids with a large boiling-point difference ($\geq 40\,^\circ\text{C}$) → **simple distillation**; two liquids with close boiling points → **fractional distillation**; one component soluble in a chosen solvent → **dissolving in a suitable solvent**.
 **磁力分离（Magnetic Separation）**：利用组分的**磁性差异**进行分离的方法。铁、镍、钴（及其合金）具有铁磁性，能被磁铁吸引，而其他常见物质（沙、盐、塑料）不能。典型应用：分离铁屑与沙的混合物（如 AO2 框架第 1️⃣6️⃣ 类的"沙 + 盐 + 铁屑"综合题）——先用**磁铁**吸出铁屑（物理分离），再用水溶解盐并**过滤**（沙为残留物），最后**蒸发结晶**回收盐。注意：磁力分离是**物理方法**，不改变物质化学性质；若题目要求"确认某物质是铁"，还需进一步用化学检验（如与稀酸反应产生氢气）。
 **Magnetic Separation**: a method that exploits **differences in magnetism** between components. Iron, nickel, and cobalt (and their alloys) are ferromagnetic and are attracted by a magnet, whereas other common substances (sand, salt, plastic) are not. Typical application: separating iron filings from sand (e.g. the "sand + salt + iron filings" question in AO2 category 1️⃣6️⃣) — first use a **magnet** to remove the iron filings (physical separation), then dissolve the salt in water and **filter** (sand remains as the residue), and finally recover the salt by **evaporation/crystallisation**. Note that magnetic separation is a **physical method** — it does not change chemical properties; if the question asks you to "confirm a substance is iron", you must additionally use a chemical test (e.g. reaction with dilute acid producing hydrogen).
 
@@ -569,6 +575,9 @@ $\text{Zn}^{2+}$ 与 $\text{Al}^{3+}$ 均可溶于过量 $\text{NaOH}$，但 $\t
 Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but $\text{Zn}^{2+}$ dissolves in excess ammonia while $\text{Al}^{3+}$ does not — this is the key distinction between them.
 
 ### 12.5.4 焰色测试 (Flame Tests) — 观察与判断
+
+**操作**：把**铂丝或镍铬丝**蘸取**浓盐酸**后灼烧，直至火焰无色（以此洗净金属丝），再蘸取样品（或其溶液），伸入无色火焰中，记录火焰颜色。
+**Procedure**: dip a **platinum or nichrome wire** in **concentrated hydrochloric acid**, heat it in the flame until the flame is colourless (this cleans the wire), then dip the wire in the sample (or its solution), hold it in the non-luminous flame and record the flame colour.
 
 | 金属离子 | 火焰颜色 |
 |---------|---------|

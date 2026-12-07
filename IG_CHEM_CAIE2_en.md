@@ -95,6 +95,8 @@ Electrons are arranged around the nucleus in **energy levels**, called **electro
 
 **2. Shell capacities (proton numbers 1–20)**: the capacities needed at IGCSE are $2, 8, 8, 2$ — e.g. chlorine ($Z = 17$) is $2,8,7$ and calcium ($Z = 20$) is $2,8,8,2$.
 
+**Concrete configurations**: K ($Z = 19$) is $2,8,8,1$, Ca ($Z = 20$) is $2,8,8,2$, Al ($Z = 13$) is $2,8,3$.
+
 **IGCSE-range electron configuration**: For elements with atomic numbers 1–20, the configuration follows the **2, 8, 8** pattern.
 
 ### 2.2.6 The Deep Connection Between Electron Configuration and the Periodic Table
@@ -229,6 +231,9 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 
 **The core of a dot-and-cross diagram**: using dots and crosses to represent electrons from different atoms, clearly showing the **transfer process** and the final electron configuration of each ion. The brilliance of this diagrammatic method is that it shows not only the result but also the **origin and destination of the electrons**.
 
+- Draw **only the outer shell** of each atom or ion
+- Put each ion in **square brackets** with its charge written outside, e.g. $[\text{Na}]^+$ and $[\text{Cl}]^-$
+
 ### 2.4.4 The Giant Ionic Lattice Structure
 
 Ionic compounds do not exist as **individual ion pairs**; instead, they form a **giant three-dimensional lattice (Giant Ionic Lattice)**.
@@ -279,6 +284,8 @@ The **fundamental driving force** for bonding is the same as for ionic bonding: 
 
 **Triple Bond**: three shared pairs of electrons:
 - $\text{N} \equiv \text{N}$ (nitrogen)
+
+**Molecules required by the syllabus**: $\text{H}_2$, $\text{Cl}_2$, $\text{H}_2\text{O}$ (2 O–H bonds), $\text{CH}_4$ (4 C–H), $\text{NH}_3$ (3 N–H), $\text{HCl}$ (1 H–Cl); supplement: $\text{CH}_3\text{OH}$, $\text{C}_2\text{H}_4$ (C=C).
 
 ### 2.5.3 Key Principles of Dot-and-Cross Diagrams for Covalent Molecules
 

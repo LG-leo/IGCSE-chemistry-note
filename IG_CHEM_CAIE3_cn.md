@@ -18,6 +18,48 @@ A chemical formula describes the composition of a substance. It carries the foll
 化学式存在两个核心层级：**分子式 (Molecular Formula)** 和 **实验式 (Empirical Formula)**。
 Chemical formulae exist at two core levels: the **Molecular Formula** and the **Empirical Formula**.
 
+**必须掌握的化学式**：
+双原子元素：$\text{H}_2$、$\text{O}_2$、$\text{N}_2$、$\text{Cl}_2$。
+Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$.
+
+| 物质 Substance | 化学式 Formula |
+|---|---|
+| 水 water | $\text{H}_2\text{O}$ |
+| 二氧化碳 carbon dioxide | $\text{CO}_2$ |
+| 甲烷 methane | $\text{CH}_4$ |
+| 乙醇 ethanol | $\text{C}_2\text{H}_5\text{OH}$ |
+| 氨 ammonia | $\text{NH}_3$ |
+| 盐酸 hydrochloric acid | $\text{HCl}$ |
+| 硫酸 sulfuric acid | $\text{H}_2\text{SO}_4$ |
+| 硝酸 nitric acid | $\text{HNO}_3$ |
+| 氢氧化钠 sodium hydroxide | $\text{NaOH}$ |
+| 氯化钠 sodium chloride | $\text{NaCl}$ |
+| 碳酸钙 calcium carbonate | $\text{CaCO}_3$ |
+| 硫酸铜(II) copper(II) sulfate | $\text{CuSO}_4$ |
+
+**常见离子 Common ions**：
+
+| 离子 Ion | 符号 Symbol |
+|---|---|
+| 钠 sodium | $\text{Na}^+$ |
+| 钾 potassium | $\text{K}^+$ |
+| 钙 calcium | $\text{Ca}^{2+}$ |
+| 铝 aluminium | $\text{Al}^{3+}$ |
+| 铵 ammonium | $\text{NH}_4^+$ |
+| 铁(II) iron(II) | $\text{Fe}^{2+}$ |
+| 铁(III) iron(III) | $\text{Fe}^{3+}$ |
+| 铜(II) copper(II) | $\text{Cu}^{2+}$ |
+| 氯 chloride | $\text{Cl}^-$ |
+| 溴 bromide | $\text{Br}^-$ |
+| 碘 iodide | $\text{I}^-$ |
+| 硝酸根 nitrate | $\text{NO}_3^-$ |
+| 硫酸根 sulfate | $\text{SO}_4^{2-}$ |
+| 碳酸根 carbonate | $\text{CO}_3^{2-}$ |
+| 氢氧根 hydroxide | $\text{OH}^-$ |
+
+**由模型或图示推化学式**：数出一个单元中各元素的原子数目，把这些数目写成化学式中各元素右下角的下标。
+**From a model or a diagram**: count the number of atoms of each element present in one unit of the model and write those numbers as the subscripts of the formula.
+
 ### 3.1.2 分子式 (Molecular Formula)
 **定义**：分子式表示一个分子中**各种原子的实际种类和具体数目**。
 **Definition**: A molecular formula indicates the **actual types and exact numbers of different atoms** in one molecule of a substance.
@@ -107,6 +149,15 @@ The profound significance of the ionic equation is that it reveals the **chemica
 
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
+
+**由已知信息推方程式**：
+1. 写出反应物与生成物的化学式
+2. 在各化学式前添加系数使方程式配平
+3. 按题目给出的信息补上状态符号——$(s)$、$(l)$、$(g)$、$(aq)$
+**Deducing an equation from given information**:
+1. Write the reactants and products with their formulae
+2. Balance the equation by putting coefficients in front of the formulae
+3. Add the state symbols — $(s)$, $(l)$, $(g)$, $(aq)$ — given in the information
 
 ### 3.1.6 化学方程式中系数的含义 (The Dual Meaning of Coefficients in Chemical Equations)
 化学方程式中的系数具有**双重含义**：
@@ -287,24 +338,24 @@ This is the **most fundamental logic** underlying all quantitative chemical calc
 **General pathway from mass to mass**:
 $$\text{mass of A} \xrightarrow{\div M_A} n_A \xrightarrow{\times \frac{\text{coefficient of B}}{\text{coefficient of A}}} n_B \xrightarrow{\times M_B} \text{mass of B}$$
 
-### 3.3.7 限域反应物 (Limiting Reactant) 的概念 (The Concept of the Limiting Reactant)
+### 3.3.7 限量试剂 (Limiting Reactant) 的概念 (The Concept of the Limiting Reactant)
 当两种或多种反应物的量不是严格按照化学计量比提供时，其中一种反应物将**先于其他反应物耗尽**，从而限制产物生成的总量。
 When two or more reactants are not provided in the exact stoichiometric ratio, one reactant will **run out before the others**, thus limiting the total amount of product that can be formed.
-**限域反应物 (Limiting Reactant/Limiting Reagent)**：在化学反应中**首先被完全消耗**的反应物。它决定了产物生成的**理论最大量**。
+**限量试剂 (Limiting Reactant/Limiting Reagent)**：在化学反应中**首先被完全消耗**的反应物。它决定了产物生成的**理论最大量**。
 **Limiting Reactant (Limiting Reagent)**: The reactant that is **consumed completely first** in a chemical reaction. It determines the **theoretical maximum** amount of product that can be formed.
 **过量反应物 (Excess Reactant)**：在反应结束后仍有剩余的反应物。
 **Excess Reactant**: The reactant(s) that remain(s) after the reaction has finished.
 **核心判断方法**：
 1. 计算各反应物的物质的量
 2. 用各物质的物质的量除以各自在化学方程式中的系数
-3. 所得比值最小的反应物即为**限域反应物**
+3. 所得比值最小的反应物即为**限量试剂**
 **The Core Method for Identification**:
 1. Calculate the amount (in mol) of each reactant
 2. Divide each amount by its corresponding coefficient in the balanced equation
 3. The reactant giving the **smallest ratio** is the **limiting reactant**
 这一方法的数学原理是：对于反应 $a\text{A} + b\text{B} \rightarrow \text{products}$，比较 $\frac{n_A}{a}$ 和 $\frac{n_B}{b}$ 的大小：
-- 若 $\frac{n_A}{a} < \frac{n_B}{b}$，则 A 是限域反应物
-- 若 $\frac{n_A}{a} > \frac{n_B}{b}$，则 B 是限域反应物
+- 若 $\frac{n_A}{a} < \frac{n_B}{b}$，则 A 是限量试剂
+- 若 $\frac{n_A}{a} > \frac{n_B}{b}$，则 B 是限量试剂
 - 若 $\frac{n_A}{a} = \frac{n_B}{b}$，则恰好完全反应（无过量）
 The mathematical principle behind this method is: for the reaction $a\text{A} + b\text{B} \rightarrow \text{products}$, compare $\frac{n_A}{a}$ and $\frac{n_B}{b}$:
 - If $\frac{n_A}{a} < \frac{n_B}{b}$, then A is the limiting reactant
@@ -381,7 +432,7 @@ In practical chemical operations, the actual amount of product obtained is often
 - Incomplete reactions (reversible reactions)
 - Losses during product separation and purification
 - Experimental errors
-**理论产量 (Theoretical Yield)**：基于化学方程式计算——假设所有限域反应物完全转化为产物——所能得到的最大产物量。
+**理论产量 (Theoretical Yield)**：基于化学方程式计算——假设所有限量试剂完全转化为产物——所能得到的最大产物量。
 **Theoretical Yield**: The maximum amount of product that could be obtained based on the chemical equation — calculated assuming that all of the limiting reactant is completely converted to product.
 **实际产量 (Actual Yield)**：实验实际操作中实际获得的产物质量。
 **Actual Yield**: The mass of product actually obtained from the experiment.

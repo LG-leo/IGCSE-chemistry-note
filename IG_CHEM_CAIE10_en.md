@@ -243,6 +243,18 @@ $$4\text{NO}_2 + 2\text{H}_2\text{O} + \text{O}_2 \rightarrow 4\text{HNO}_3$$
 
 Nitric acid falls with rain as a component of **acid rain**. Acid rain can have a pH as low as 3–4, causing severe damage to buildings (erosion of marble and limestone), soil (acidification, leaching of nutrients), forests (leaf damage), and water bodies (fish death).
 
+**Effect 2: Photochemical smog and respiratory problems** — oxides of nitrogen also form photochemical smog and cause respiratory problems.
+
+#### (5) Sulfur Dioxide ($\text{SO}_2$)
+
+**Source**: sulfur dioxide comes from the combustion of fossil fuels which contain sulfur compounds.
+
+**Adverse effect**: sulfur dioxide leads to acid rain.
+
+**Strategies**: using low-sulfur fuels and flue gas desulfurisation with calcium oxide (see 10.3.4).
+
+---
+
 ### 10.3.3 Detailed Mechanism of the Greenhouse Effect
 
 The Supplement section of the syllabus requires understanding the **specific mechanism** by which greenhouse gases cause global warming:
@@ -344,6 +356,8 @@ In this reaction:
 ### 10.3.6 Photosynthesis — The Key Link in the Carbon Cycle
 
 Photosynthesis is one of the most important chemical reactions on Earth. It converts **inorganic carbon** ($\text{CO}_2$) into **organic carbon** (glucose) while releasing oxygen. This process forms the core of the **Carbon Cycle**.
+
+Word equation: carbon dioxide + water → glucose + oxygen.
 
 Symbol equation:
 

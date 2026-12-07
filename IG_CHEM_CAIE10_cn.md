@@ -240,6 +240,17 @@ $$4\text{NO}_2 + 2\text{H}_2\text{O} + \text{O}_2 \rightarrow 4\text{HNO}_3$$
 硝酸随雨水降落就是酸雨的一部分。**酸雨**的 pH 值可低至 3-4，对建筑物（侵蚀大理石、石灰石）、土壤（酸化、淋失营养元素）、森林（叶面受损）、水体（鱼类死亡）造成严重破坏。
 Nitric acid falls with rain as a component of **acid rain**. Acid rain can have a pH as low as 3–4, causing severe damage to buildings (erosion of marble and limestone), soil (acidification, leaching of nutrients), forests (leaf damage), and water bodies (fish death).
 
+**效应 2：光化学烟雾与呼吸系统问题**——氮氧化物还会形成光化学烟雾并引起呼吸系统问题。
+**Effect 2: Photochemical smog and respiratory problems** — oxides of nitrogen also form photochemical smog and cause respiratory problems.
+
+#### （五）二氧化硫 ($\text{SO}_2$)
+**来源**：含硫化合物化石燃料的燃烧。
+**Source**: sulfur dioxide comes from the combustion of fossil fuels which contain sulfur compounds.
+**危害**：二氧化硫导致酸雨。
+**Adverse effect**: sulfur dioxide leads to acid rain.
+**治理**：使用低硫燃料，以及用氧化钙进行烟气脱硫（见 10.3.4）。
+**Strategies**: using low-sulfur fuels and flue gas desulfurisation with calcium oxide (see 10.3.4).
+
 ### 10.3.3 温室效应的详细机制 (Detailed Mechanism of the Greenhouse Effect)
 教学大纲的 Supplement 部分要求理解温室气体导致全球变暖的**具体机制**：
 The Supplement section of the syllabus requires understanding the **specific mechanism** by which greenhouse gases cause global warming:
@@ -343,6 +354,9 @@ In this reaction:
 ### 10.3.6 光合作用——碳循环的关键环节 (Photosynthesis — The Key Link in the Carbon Cycle)
 光合作用是地球上最重要的化学反应之一，它将**无机碳**（$\text{CO}_2$）转化为**有机碳**（葡萄糖），同时释放氧气。这一过程构成了**碳循环 (Carbon Cycle)** 的核心环节。
 Photosynthesis is one of the most important chemical reactions on Earth. It converts **inorganic carbon** ($\text{CO}_2$) into **organic carbon** (glucose) while releasing oxygen. This process forms the core of the **Carbon Cycle**.
+文字方程式：二氧化碳 + 水 → 葡萄糖 + 氧气。
+Word equation: carbon dioxide + water → glucose + oxygen.
+
 符号方程式：
 Symbol equation:
 $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{\text{叶绿素, 光能}} \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2$$

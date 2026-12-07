@@ -1,6 +1,6 @@
 # TOPIC 9: Metals — 金属（深度扩展）
 
-## 9.1 金属的物理性质与非金属的对比 (Physical Properties of Metals vs. Non-Metals)
+## 9.1 金属与非金属的性质 (Properties of Metals and Non-Metals)
 
 ### 9.1.1 金属键理论的深度解析 (In-Depth Analysis of Metallic Bonding Theory)
 金属的独特物理性质根源于**金属键 (Metallic Bonding)** 这一独特的成键模式。
@@ -33,6 +33,8 @@ This explains why different metals have vastly different melting points and hard
 **Thermal Conductivity**: When one end of a metal is heated, the metal ions at that end vibrate more intensely (their kinetic energy increases). The **delocalized electrons** collide with the vibrating ions, gain extra kinetic energy, travel rapidly to other regions of the metal and transfer that energy to other ions by collision.
 金属是**优良的热导体和电导体**，这正是"电子海"模型的直接证据。但金属并非所有固体中导热最好的——金刚石（非金属的巨共价结构）的导热能力比任何金属都强。
 Metals are **good thermal and electrical conductors** — a direct piece of evidence for the "electron sea" model. They are not, however, the best conductors of heat among *all* solids: diamond, a non-metallic giant covalent solid, conducts heat better than any metal.
+**非金属**一般是**导电性差**的，因为它们没有离域电子。
+**Non-metals** are generally **poor conductors** of electricity, because they have no delocalized electrons.
 
 ### 9.1.3 延展性与可锻性的原子层面解释 (The Atomic-Level Explanation of Ductility and Malleability)
 金属的**延展性 (Ductility)**——可拉成细丝，和**可锻性 (Malleability)**——可锤打成薄片，这两种性质是金属区别于离子晶体和共价晶体的重要特征。
@@ -52,7 +54,7 @@ In sharp contrast:
 - **Ionic crystals** (e.g., NaCl): If layers slide, like charges come close together, producing strong repulsion, and the crystal shatters
 - **Covalent crystals** (e.g., diamond): Covalent bonds have strict directional preferences. Sliding layers changes bond angles and causes bond breakage
 
-### 9.1.4 金属与非金属的熔点对比 (Comparing Melting Points: Metals vs. Non-Metals)
+### 9.1.4 金属与非金属的熔点、沸点对比 (Comparing Melting and Boiling Points: Metals vs. Non-Metals)
 **金属**：由于金属键的存在，大多数金属具有中等到高的熔点。但碱金属（金属键弱）的熔点较低，钨（金属键极强）的熔点极高。
 **Metals**: Due to metallic bonding, most metals have moderate to high melting points. However, alkali metals (weak metallic bonding) have low melting points, while tungsten (extremely strong metallic bonding) has an exceptionally high melting point.
 **非金属**：非金属之间的键合模式多样：
@@ -61,10 +63,10 @@ In sharp contrast:
 **Non-Metals**: Bonding patterns among non-metals vary:
 - Molecular non-metals (e.g., $\text{I}_2$, $\text{S}_8$, $\text{P}_4$): Strong intramolecular covalent bonds but weak intermolecular van der Waals forces → low melting points
 - Macromolecular/network non-metals (e.g., diamond C, graphite C): Covalent bonds extend throughout the entire crystal (giant covalent structures) → extremely high melting points
+**沸点**规律相同：金属的沸点一般较高，而分子型非金属的沸点较低。
+**Boiling points** follow the same pattern: metals generally have high boiling points, whereas molecular non-metals have low ones.
 
-## 9.2 金属的化学性质 (Chemical Properties of Metals)
-
-### 9.2.1 金属与稀酸的反应——离子化趋势的体现 (Reactions with Dilute Acids — Manifestation of Ionization Tendency)
+### 9.1.5 金属与稀酸的反应——离子化趋势的体现 (Reactions with Dilute Acids — Manifestation of Ionization Tendency)
 金属与稀酸（如稀 HCl、稀 $\text{H}_2\text{SO}_4$）的反应本质上是一个**氧化还原反应**：
 The reaction of metals with dilute acids (e.g., dilute HCl, dilute $\text{H}_2\text{SO}_4$) is fundamentally a **redox reaction**:
 $$\text{M}(s) + 2\text{H}^+(aq) \rightarrow \text{M}^{2+}(aq) + \text{H}_2(g)$$
@@ -80,8 +82,10 @@ From a thermodynamic perspective, the driving force comes from the combination o
 **Reduction half-reaction** ($\text{H}^+$ is reduced): $$2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
 只有金属的还原性强于氢，反应才能发生。
 The reaction can only proceed if the metal is above hydrogen in the Reactivity Series
+**铜、银、金**排在氢之后，因此**不与**稀盐酸反应。
+**Copper, silver and gold** lie below hydrogen, so they do **not** react with dilute hydrochloric acid.
 
-### 9.2.2 金属与水及蒸汽的反应 (Reactions with Water and Steam)
+### 9.1.6 金属与水及蒸汽的反应 (Reactions with Water and Steam)
 金属与水的反应同样是一个氧化还原过程，其本质是金属将水中的 $\text{H}^+$ 还原为 $\text{H}_2$。
 Metal-water reactions are also redox processes, where the metal reduces $\text{H}^+$ from water to $\text{H}_2$ gas.
 **与冷水反应**（活泼金属）：
@@ -101,7 +105,7 @@ $$\text{Zn}(s) + \text{H}_2\text{O}(g) \rightarrow \text{ZnO}(s) + \text{H}_2(g)
 在高温蒸汽中，能量足以破坏金属表面的氧化物层，使反应得以持续。
 At high temperatures, the energy is sufficient to break through the metal's surface oxide layer, allowing the reaction to continue.
 
-### 9.2.3 金属与氧气的反应 (Reactions with Oxygen)
+### 9.1.7 金属与氧气的反应 (Reactions with Oxygen)
 金属在氧气中燃烧的剧烈程度和产物类型是其反应性的直接体现：
 The vigor and product type of metal combustion in oxygen directly reflect reactivity:
 - **极活泼金属**（K, Na）：剧烈燃烧，生成金属氧化物
@@ -120,6 +124,16 @@ $$2\text{Zn} + \text{O}_2 \rightarrow 2\text{ZnO}$$
 $$2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$$
 - **极不活泼金属**（Au, Pt）：即使在高温下也不与氧气反应
 - **Extremely unreactive metals** (Au, Pt): Do not react with oxygen even at high temperatures
+
+## 9.2 金属的用途及其物理性质依据 (Uses of Metals in Terms of Their Physical Properties)
+- **铝——飞机制造**：因为其**密度低**。
+- **铝——架空电缆**：因为其**密度低**且**导电性好**。
+- **铝——食品容器**：因为其**耐腐蚀**。
+- **铜——电线**：因为其**导电性好**且**延展性好**。
+- **Aluminium — aircraft manufacture**: because of its **low density**.
+- **Aluminium — overhead electrical cables**: because of its **low density** and **good electrical conductivity**.
+- **Aluminium — food containers**: because of its **resistance to corrosion**.
+- **Copper — electrical wiring**: because of its **good electrical conductivity** and **ductility**.
 
 ## 9.3 合金 (Alloys) 的结构与性质 (Alloys — Structure and Properties)
 
@@ -143,6 +157,7 @@ In an alloy the atoms of the added element are of **different sizes** from those
 - Ni 的加入进一步增强了抗腐蚀性和可加工性
 - C 的加入增加了硬度（形成碳化物）
 - 因此不锈钢既**坚硬又耐腐蚀**
+- 因为既坚硬又耐锈蚀，不锈钢用于制造**餐具 (cutlery)**
 **Stainless Steel** — Alloy of Fe + Cr + Ni + C:
 - Pure iron rusts when exposed to air (forms loose, flaky $\text{Fe}_2\text{O}_3\cdot x\text{H}_2\text{O}$ that does not protect the interior)
 - Adding Cr (at least 10.5%) causes Cr to preferentially form a dense, self-repairing $\text{Cr}_2\text{O}_3$ film on the surface
@@ -150,6 +165,7 @@ In an alloy the atoms of the added element are of **different sizes** from those
 - Ni further enhances corrosion resistance and workability
 - C increases hardness (by forming carbides)
 - Consequently, stainless steel is both **hard and corrosion-resistant**
+- Because it is hard and resistant to rusting, stainless steel is used in **cutlery**
 
 ## 9.4 反应性序列 (Reactivity Series) 的原理及深层解释 (The Reactivity Series — Principles and Deep Explanations)
 
@@ -213,8 +229,8 @@ $$\text{O}_2(g) + 2\text{H}_2\text{O}(l) + 4e^- \rightarrow 4\text{OH}^-(aq)$$
 **Subsequent reactions**:
 $$\text{Fe}^{2+}(aq) + 2\text{OH}^-(aq) \rightarrow \text{Fe}(\text{OH})_2(s)$$
 $$\text{Fe}(\text{OH})_2(s) + \text{O}_2(g) \rightarrow \text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}(s) \qquad \text{（示意式，未配平；} x \approx 1\text{-}3\text{）}$$
-铁锈的最终化学式可写作 $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$，其中 $x$ 的值不定（取决于环境湿度），通常介于 1 到 3 之间。
-The final chemical formula of rust can be written as $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$, where $x$ is variable (dependent on environmental humidity), typically between 1 and 3.
+铁锈是**水合氧化铁(III)**，其化学式可写作 $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$，其中 $x$ 的值不定（取决于环境湿度），通常介于 1 到 3 之间。
+Rust is **hydrated iron(III) oxide**, and its formula can be written as $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$, where $x$ is variable (dependent on environmental humidity), typically between 1 and 3.
 生锈需要**同时具备三个条件**：
 1. **铁**（或含铁的合金钢）
 2. **氧气**（空气中的 $\text{O}_2$）
@@ -524,6 +540,8 @@ $$ 2\text{Al} + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2 $$
 - 反应性向下递增的原因：原子半径增大 → 最外层电子更易失去
 
 **离子方程式**：$2\text{M}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{M}^+(aq) + 2\text{OH}^-(aq) + \text{H}_2(g)$
+
+---
 
 ---
 

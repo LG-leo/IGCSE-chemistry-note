@@ -7,6 +7,8 @@
 ### 7.1.1 酸的特征性质及其分子层面解释 (Characteristic Properties of Acids and Their Molecular-Level Explanation)
 酸之所以表现出化学活性，核心在于它们能提供 **$\text{H}^+$ 离子（质子）**。
 The reason acids exhibit chemical activity is fundamentally that they can provide **$\text{H}^+$ ions (protons)**.
+
+因此在水溶液中，酸含有 **$\text{H}^+$ 离子**，碱含有 **$\text{OH}^-$ 离子**。
 **酸与金属的反应**：
 **Reaction of Acids with Metals**:
 酸中的 $\text{H}^+$ 离子从金属原子处获得电子，被还原为 $\text{H}_2$ 气体。金属充当**还原剂**（失去电子），$\text{H}^+$ 充当**氧化剂**（获得电子）。本质上这是一个**氧化还原反应**。
@@ -45,6 +47,9 @@ In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shif
 - **Methyl orange**: **Red** in acid (pH < 3.1), **yellow** in alkali (pH > 4.4). The endpoint is at pH ~3.7, suitable for strong acid-weak base titrations.
 - **Thymolphthalein**: **Colourless** in acid, **blue** in alkali (pH > 10). Suitable for weak acid-strong base titrations.
 - **Universal Indicator**: A **mixture** of several indicators. It shows a gradual range of colors at different pH values and can be compared with a pH color chart for semi-quantitative measurement.
+
+**用万能指示剂试纸比较溶液**：将一滴待测液滴在试纸上，与 pH 色卡对照——试纸同时给出**颜色**和 **pH**，据此比较**中性 (pH 7)**、**相对酸性**（pH 越低，$[\text{H}^+]$ 越大）与**相对碱性**（pH 越高，$[\text{H}^+]$ 越小）。
+**Comparing solutions with universal indicator paper**: put a drop of the solution on the paper and compare the colour with the pH colour chart — the paper gives both a **colour** and a **pH**, from which **neutrality (pH 7)**, **relative acidity** (lower pH, higher $[\text{H}^+]$) and **relative alkalinity** (higher pH, lower $[\text{H}^+]$) are compared.
 
 ### 7.1.3 碱、碱性氧化物与可溶性碱 (alkali) 的概念辨析 (Conceptual Differentiation: Base, Basic Oxide, and Alkali)
 **碱 (Base)**：广义上，任何能与酸反应生成盐和水的物质。大多数为金属的**氧化物**或**氢氧化物**。
@@ -175,6 +180,24 @@ Whether a salt is soluble or not is decided by the **general solubility rules fo
 **Reasons behind specific rules** (using chlorides as an example):
 - Most chlorides are soluble: $\text{Cl}^-$ has a moderate radius and a relatively large hydration energy
 - $\text{AgCl}$ and $\text{PbCl}_2$ are the recognised **exceptions** to "chlorides are soluble"; they are quoted as facts of the solubility rules, with no polarisation/energy explanation required at this level
+
+| 盐类 | 溶解性规律 |
+|------|-----------|
+| 钠盐、钾盐、铵盐 | 可溶 |
+| 硝酸盐 | 可溶 |
+| 氯化物 | 可溶（铅、银除外） |
+| 硫酸盐 | 可溶（钡、钙、铅除外） |
+| 碳酸盐 | 不溶（钠、钾、铵除外） |
+| 氢氧化物 | 不溶（钠、钾、铵除外；钙微溶） |
+
+| Salt | Solubility rule |
+|------|-----------------|
+| sodium, potassium and ammonium salts | soluble |
+| nitrates | soluble |
+| chlorides | soluble, except lead and silver |
+| sulfates | soluble, except barium, calcium and lead |
+| carbonates | insoluble, except sodium, potassium and ammonium |
+| hydroxides | insoluble, except sodium, potassium, ammonium and calcium (partially) |
 
 ### 7.3.2 可溶性盐的制备原理 (Principles of Preparing Soluble Salts)
 **方法一：酸 + 碱（滴定法）**

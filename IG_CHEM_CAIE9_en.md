@@ -2,7 +2,7 @@
 
 ---
 
-## 9.1 Physical Properties of Metals vs. Non-Metals
+## 9.1 Properties of Metals and Non-Metals
 
 ### 9.1.1 In-Depth Analysis of Metallic Bonding Theory
 
@@ -30,6 +30,8 @@ This explains why different metals have vastly different melting points and hard
 
 Metals are **good thermal and electrical conductors** — a direct piece of evidence for the "electron sea" model. They are not, however, the best conductors of heat among *all* solids: diamond, a non-metallic giant covalent solid, conducts heat better than any metal.
 
+**Non-metals** are generally **poor conductors** of electricity, because they have no delocalized electrons.
+
 ### 9.1.3 The Atomic-Level Explanation of Ductility and Malleability
 
 **Ductility**—the ability to be drawn into wires—and **Malleability**—the ability to be hammered into thin sheets—are properties that distinguish metals from ionic and covalent crystals.
@@ -43,7 +45,7 @@ In sharp contrast:
 - **Ionic crystals** (e.g., NaCl): If layers slide, like charges come close together, producing strong repulsion, and the crystal shatters
 - **Covalent crystals** (e.g., diamond): Covalent bonds have strict directional preferences. Sliding layers changes bond angles and causes bond breakage
 
-### 9.1.4 Comparing Melting Points: Metals vs. Non-Metals
+### 9.1.4 Comparing Melting and Boiling Points: Metals vs. Non-Metals
 
 **Metals**: Due to metallic bonding, most metals have moderate to high melting points. However, alkali metals (weak metallic bonding) have low melting points, while tungsten (extremely strong metallic bonding) has an exceptionally high melting point.
 
@@ -51,11 +53,9 @@ In sharp contrast:
 - Molecular non-metals (e.g., $\text{I}_2$, $\text{S}_8$, $\text{P}_4$): Strong intramolecular covalent bonds but weak intermolecular van der Waals forces → low melting points
 - Macromolecular/network non-metals (e.g., diamond C, graphite C): Covalent bonds extend throughout the entire crystal (giant covalent structures) → extremely high melting points
 
----
+**Boiling points** follow the same pattern: metals generally have high boiling points, whereas molecular non-metals have low ones.
 
-## 9.2 Chemical Properties of Metals
-
-### 9.2.1 Reactions with Dilute Acids — Manifestation of Ionization Tendency
+### 9.1.5 Reactions with Dilute Acids — Manifestation of Ionization Tendency
 
 The reaction of metals with dilute acids (e.g., dilute HCl, dilute $\text{H}_2\text{SO}_4$) is fundamentally a **redox reaction**:
 
@@ -73,7 +73,9 @@ From a thermodynamic perspective, the driving force comes from the combination o
 
 The reaction can only proceed if the metal is above hydrogen in the Reactivity Series
 
-### 9.2.2 Reactions with Water and Steam
+**Copper, silver and gold** lie below hydrogen, so they do **not** react with dilute hydrochloric acid.
+
+### 9.1.6 Reactions with Water and Steam
 
 Metal-water reactions are also redox processes, where the metal reduces $\text{H}^+$ from water to $\text{H}_2$ gas.
 
@@ -96,7 +98,7 @@ $$\text{Zn}(s) + \text{H}_2\text{O}(g) \rightarrow \text{ZnO}(s) + \text{H}_2(g)
 
 At high temperatures, the energy is sufficient to break through the metal's surface oxide layer, allowing the reaction to continue.
 
-### 9.2.3 Reactions with Oxygen
+### 9.1.7 Reactions with Oxygen
 
 The vigor and product type of metal combustion in oxygen directly reflect reactivity:
 
@@ -118,6 +120,15 @@ $$2\text{Zn} + \text{O}_2 \rightarrow 2\text{ZnO}$$
 $$2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$$
 
 - **Extremely unreactive metals** (Au, Pt): Do not react with oxygen even at high temperatures
+
+---
+
+## 9.2 Uses of Metals in Terms of Their Physical Properties
+
+- **Aluminium — aircraft manufacture**: because of its **low density**.
+- **Aluminium — overhead electrical cables**: because of its **low density** and **good electrical conductivity**.
+- **Aluminium — food containers**: because of its **resistance to corrosion**.
+- **Copper — electrical wiring**: because of its **good electrical conductivity** and **ductility**.
 
 ---
 
@@ -144,6 +155,7 @@ In an alloy the atoms of the added element are of **different sizes** from those
 - Ni further enhances corrosion resistance and workability
 - C increases hardness (by forming carbides)
 - Consequently, stainless steel is both **hard and corrosion-resistant**
+- Because it is hard and resistant to rusting, stainless steel is used in **cutlery**
 
 ---
 
@@ -210,7 +222,7 @@ $$\text{Fe}^{2+}(aq) + 2\text{OH}^-(aq) \rightarrow \text{Fe}(\text{OH})_2(s)$$
 
 $$\text{Fe}(\text{OH})_2(s) + \text{O}_2(g) \rightarrow \text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}(s) \qquad \text{(schematic equation, not balanced; } x \approx 1\text{–}3\text{)}$$
 
-The final chemical formula of rust can be written as $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$, where $x$ is variable (dependent on environmental humidity), typically between 1 and 3.
+Rust is **hydrated iron(III) oxide**, and its formula can be written as $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$, where $x$ is variable (dependent on environmental humidity), typically between 1 and 3.
 
 Rusting requires **three conditions simultaneously**:
 1. **Iron** (or iron-containing steel)
