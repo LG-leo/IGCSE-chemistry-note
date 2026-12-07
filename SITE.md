@@ -97,7 +97,7 @@ CI 用 Python 3.12，本机 3.9 也能跑。
   交给本地 MathJax 渲染；构建后不得残留裸 `$$`，`\(…\)` 数量应与源码公式数同量级。
 - **零外部资源**：页面运行时不请求任何外部域名；MathJax 本地托管，Material 字体走系统字体栈，不拉 Google Fonts。
 - **`mkdocs build --strict` 必须绿**：断链、缺文件、未纳入 nav 的页面都算失败。
-- **不进站点的文件**：`CAIE_CN_note.md` / `CAIE_EN_note.md`（单文件 mega 版）、`license.md`、
+- **不进站点的文件**：`license.md`、
   `README.md`、`SITE.md`、`periodic table of the elements.html`（它只是 standalone 页的源）、
   `_backup/**`、`Translate from md to word/**`、`.venv/**`、`*.pdf`。
 
@@ -107,13 +107,10 @@ CI 用 Python 3.12，本机 3.9 也能跑。
   主题 1（EN）还有 `# I. … / # II. … / # V. …` 等大段标题。这些 H1 降成 H2 之后，与原本的 `## x.y`
   小节变成**同级兄弟**：页面 TOC 里"部分"和小节混排，`Part 1` 下面挂不住自己的小节。
   这是源文件写法所致，站点端不做二次重构。
-- **仓库里有内容但站点上没有**：`CAIE_CN_note.md` / `CAIE_EN_note.md`（单文件 mega 版，只在 GitHub 可读）、
-  `license.md`（许可证正文）、`README.md` / `SITE.md`（仓库维护文档）、原始素材
+- **仓库里有内容但站点上没有**：`license.md`（许可证正文）、`README.md` / `SITE.md`（仓库维护文档）、原始素材
   `periodic table of the elements.html`（只作为 standalone 页的源，本身不出页面）、
   `_backup/**`、`Translate from md to word/**`、以及所有 `*.pdf` / `*.docx`。
   想找这些文件请回 GitHub 仓库，站点搜索里搜不到。
-- **单文件版不进站点**：`CAIE_CN_note.md`（8 337 行）与 `CAIE_EN_note.md`（7 435 行）体积大、
-  且与 24 个分主题页重复，只在 GitHub 上可读；首页给的是 GitHub `blob/main/...` 外链。
 - **考纲 PDF 未随仓库分发**：本仓库没有 Cambridge 0620 的 syllabus PDF（不重发版权文件），
   `exclude_docs` 也把 `*.pdf` / `*.docx` 排掉；考纲内容以 `CAIE_(CN|EN)summerize_syllabus.md`
   的浓缩整理和主题 1 里拆出的 overview 页呈现。

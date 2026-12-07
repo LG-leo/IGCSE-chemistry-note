@@ -105,19 +105,6 @@ AO2 = *Handling information and problem-solving*。`IG_CHEM_EXAM_AO2_*` 按"桥�
 > `periodic table of the elements.html` 的文件名容易误会：它本身仍是 markdown，
 > 内部用一段 HTML 代码块装了一张自包含、无外部依赖的周期表，所以能像普通笔记一样被构建和索引。
 
-### 5. 仅保留在 GitHub 的单文件版 / GitHub-only single-file edition
-
-`CAIE_CN_note.md`（8 337 行）与 `CAIE_EN_note.md`（7 435 行）是**把所有主题合并成一份的
-"mega note" 单文件版**——不分主题、不分页，适合 Ctrl+F 全库检索或一次性下载。
-它**不发布到网站**（体量过大，与分主题页重复），只在本仓库里阅读；网页版首页提供了指向它的
-GitHub 链接。
-
-`CAIE_CN_note.md` / `CAIE_EN_note.md` are the **single-file "mega" edition** — all topics concatenated
-into one file. They are **not published to the site** (too large and redundant with the per-topic
-pages); they stay on GitHub and are linked from the site's home page.
-
----
-
 ## 本地构建 / Build locally
 
 站点用 **MkDocs Material** 生成，与姊妹仓库 [`IGCSE-Biology_CUP_CAIE-Note`](https://github.com/LG-leo/IGCSE-Biology_CUP_CAIE-Note) 同一套做法。

@@ -372,14 +372,6 @@
  ],
  "excluded": [
   {
-   "path": "CAIE_CN_note.md",
-   "why": "single-file mega edition, linked from the home page instead"
-  },
-  {
-   "path": "CAIE_EN_note.md",
-   "why": "single-file mega edition, linked from the home page instead"
-  },
-  {
    "path": "README.md",
    "why": "GitHub landing page, not site content"
   },

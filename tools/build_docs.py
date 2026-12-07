@@ -769,18 +769,10 @@ hide:
 | 习惯英文作答 / 练 Paper 4 表述 | English 版，措辞贴近 mark scheme |
 | 中英对照查漏 | 同一主题两版内容一一对应，可以并排看 |
 
-## 单文件 mega 版（仅 GitHub，不进站点）
-
-一次装下全部十二个主题的单文件版本，适合 Ctrl+F 全库检索或离线下载；因为与分主题页重复，
-**不发布到网站**：
-
-- [CAIE_CN_note.md — 中文单文件版]({repo}/blob/main/CAIE_CN_note.md)
-- [CAIE_EN_note.md — English single-file edition]({repo}/blob/main/CAIE_EN_note.md)
-
 ## 边界声明
 
 - 本笔记为个人整理，**非 CAIE 官方教材**；考纲条目与层级一律以官方 syllabus 为准。
-- 超出考纲但保留作参考的内容一律标注 `（超纲拓展）` / `(Beyond syllabus)`。
+- 正文不标注超纲取舍；考纲覆盖情况以 `IG_chem_syllabus.md` 为准逐条核对。
 - 源码、考纲摘要与构建脚本：[GitHub 仓库]({repo}) · 构建与部署说明见仓库的 `SITE.md`。
 """
     return body
