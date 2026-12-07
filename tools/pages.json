@@ -227,28 +227,28 @@
   },
   {
    "group": "cn",
-   "src": "IG_CHEM_CAIE13_cn.md",
+   "src": "IG_CHEM_EXAM_AO2_cn.md",
    "dest": "cn/ao2.md",
    "nav": "AO2 跨主题框架",
    "hreflang": "ao2"
   },
   {
    "group": "en",
-   "src": "IG_CHEM_CAIE13_en.md",
+   "src": "IG_CHEM_EXAM_AO2_en.md",
    "dest": "en/ao2.md",
    "nav": "AO2 cross-topic framework",
    "hreflang": "ao2"
   },
   {
    "group": "cn",
-   "src": "IG_CHEM_CAIE14_cn.md",
+   "src": "IG_CHEM_EXAM_HANDBOOK_cn.md",
    "dest": "cn/handbook.md",
    "nav": "考试速查手册",
    "hreflang": "handbook"
   },
   {
    "group": "en",
-   "src": "IG_CHEM_CAIE14_en.md",
+   "src": "IG_CHEM_EXAM_HANDBOOK_en.md",
    "dest": "en/handbook.md",
    "nav": "Quick-reference handbook",
    "hreflang": "handbook"

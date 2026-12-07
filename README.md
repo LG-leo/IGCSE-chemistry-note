@@ -29,10 +29,16 @@ in parallel **Chinese and English** editions: mechanism first, then how it shows
 
 阅读时值得知道的三件事：
 
-- **编号有一套主规则，但不是完全统一**：主题 2、3、5–12 的小节按考纲编号写成 `## N.x 标题`；
-  主题 1 用 `## 一、二、` 分段，主题 4 用 `# 第一部分 / # Part 1` 分段。
-- **`IG_CHEM_CAIE*_cn.md` 这 14 份笔记里有 6 份以 `## ★ Topic N 核心思想总结` 收尾**（主题 2、10 等），其余直接结束，没有收尾小节。
-  所有主题都用表格做对比归纳。
+- **编号分三套，且中英关系分三型**（这两件事必须一起看，否则会成批误判）：
+  - **镜像型（10 个）**：主题 2、3、5、6、7、8、9、10、11、12 —— 小节按考纲写成 `## N.x`，
+    CN 版是「中文段 + 英文段」逐段对照，两版小节数完全相同。**CN 比 EN 多出来的行基本都是英文复述，不是新增内容。**
+  - **独立改写（2 个）**：主题 1（EN 用 `## 1.x` / `# I.` 双轨，CN 用 `## 一、二、`）、
+    主题 4（EN 用 `# Part 1/2` + 罗马序号 I–XIII，CN 用 `## 一、…十三、`）。**这两份的中英差异必须逐条看，不能套镜像规则。**
+  - **非镜像（1 个）**：`IG_CHEM_EXAM_AO2_*`（跨主题框架）—— 章节数相同但内容不同源，需逐条核对。
+  → 结论：**"CN 多讲/EN 漏译"这类判断，先确定该文件属于哪一型再下结论。** 把镜像型多出的英文段当成"CN 新增"，会成批误报。
+- **12 个主题的收尾小节分两类**：6 个用 `## ★ Topic N 核心思想总结`（主题 2、6、7、8、10、11）；
+  另 6 个各有不同收尾（主题 1「总结性思考」、主题 5「5.7 总结：核心思想框架」、
+  主题 3/4/9/12「附：…关键实验操作指南」）。没有一份是"直接结束"的。所有主题都用表格做对比归纳。
 - **考试技巧不掺在正文里**，而是拆成单独的备考专项页：选择题陷阱、有机推断、Paper 6 模拟卷、
   答题语言（命令词与答题模板）、考点总清单。
 
@@ -66,10 +72,10 @@ in parallel **Chinese and English** editions: mechanism first, then how it shows
 
 | 内容 | 中文 | English |
 |---|---|---|
-| AO2 跨主题组合框架（题型联动指南） | `IG_CHEM_CAIE13_cn.md` | `IG_CHEM_CAIE13_en.md` |
-| 考试速查手册（12 张表：核心公式、标准答法、关键方程式、离子鉴定、反应性序列、电解产物、颜色变化、命名规则…） | `IG_CHEM_CAIE14_cn.md` | `IG_CHEM_CAIE14_en.md` |
+| AO2 跨主题组合框架（题型联动指南） | `IG_CHEM_EXAM_AO2_cn.md` | `IG_CHEM_EXAM_AO2_en.md` |
+| 考试速查手册（12 张表：核心公式、标准答法、关键方程式、离子鉴定、反应性序列、电解产物、颜色变化、命名规则…） | `IG_CHEM_EXAM_HANDBOOK_cn.md` | `IG_CHEM_EXAM_HANDBOOK_en.md` |
 
-AO2 = *Handling information and problem-solving*。`IG_CHEM_CAIE13_*` 按"桥梁类型"把跨主题组合题分成
+AO2 = *Handling information and problem-solving*。`IG_CHEM_EXAM_AO2_*` 按"桥梁类型"把跨主题组合题分成
 16 类（计算、图表曲线、实验设计、工业决策、结构-性质-用途、离子检验逻辑树、周期表位置预测、
 氧化还原、有机官能团…），每类给出真实组合和解题思路。例如「电解 + 化学计量」（Topic 4 + 3）：
 由电极反应电子转移比例算产物物质的量。
@@ -148,11 +154,11 @@ mkdocs serve                        # 本地预览 http://127.0.0.1:8000
 ## 怎么用 / How to use
 
 - **先看网页版**：侧栏分「中文笔记 / English Notes / 备考专项」三组，同号 Topic 的中英两页互相指向（页面 head 带 `hreflang`）；搜索框按 jieba 分词，中英都能搜。
-- **考前一周**：`IG_CAIE_CHEMISTRY_KEY_POINT.md` 过一遍清单，配合 `IG_CHEM_CAIE14_*` 速查手册。
+- **考前一周**：`IG_CAIE_CHEMISTRY_KEY_POINT.md` 过一遍清单，配合 `IG_CHEM_EXAM_HANDBOOK_*` 速查手册。
 - **背元素**：网页版 `/extras/periodic-table/` 是按 0620 考点裁过的双语周期表（60 个元素，可打印）；要看单个元素的常用性质就开 `/extras/periodic-table-standalone.html`（鼠标悬停在元素格上出 tooltip，触屏设备体验有限）。
 - **刷题前**：`IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md` 背命令词（*state / describe / explain / suggest / deduce*）——答题语言不对，知识点对也拿不到分。
 - **Paper 6**：`IG_CAIE_CHEMISTRY_P6_MOCK_*` 掐表做整卷，对照 Mark Scheme 评分点自评。
-- **综合题卡住**：回 `IG_CHEM_CAIE13_*` 查"这个考点通常和哪些主题联动"。
+- **综合题卡住**：回 `IG_CHEM_EXAM_AO2_*` 查"这个考点通常和哪些主题联动"。
 
 > 笔记里 `$$…$$` / `$…$` 数学公式在网页版由本地 MathJax 渲染（不走 CDN，国内可正常显示）；
 > 在 GitHub 上直接看 `.md` 时公式是 LaTeX 源码，属正常现象。
@@ -160,8 +166,8 @@ mkdocs serve                        # 本地预览 http://127.0.0.1:8000
 ## 说明 / Notes
 
 - 内容对齐 Cambridge IGCSE Chemistry **0620（2026–2028）** 考纲。笔记里**没有**逐条的 Core / Supplement 标记，
-  分层信息要靠考纲本身判断；考纲外的内容会在正文里用「衔接说明」之类的引用块说明取舍（如 `IG_CHEM_CAIE4_cn.md`）。
-- 各主题的收尾小节不统一（6/14 有"核心思想总结"，其余直接结束），属历史累积差异，不做二次改写。
+  分层信息要靠考纲本身判断。正文**不用**「衔接说明」之类的引用块标注超纲取舍——该类说明已按统一口径清除。
+- 各主题的收尾小节分两类（6 个「★ 核心思想总结」/ 6 个「总结性思考·总结·附：实验操作指南」），属历史累积差异，不做二次改写。
 - 发现错误或遗漏，欢迎开 issue 或直接 PR。
 
 ## License

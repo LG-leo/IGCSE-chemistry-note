@@ -47,9 +47,9 @@ CI 用 Python 3.12，本机 3.9 也能跑。
 |---|---|---|
 | 首页 | `index.md`（`hide: navigation, toc`，网格卡片） | 脚本生成 |
 | 中文笔记 | `cn/topic1…12.md` | `IG_CHEM_CAIE1..12_cn.md` |
-| 中文笔记 | `cn/ao2.md`、`cn/handbook.md` | `IG_CHEM_CAIE13_cn.md`、`IG_CHEM_CAIE14_cn.md` |
+| 中文笔记 | `cn/ao2.md`、`cn/handbook.md` | `IG_CHEM_EXAM_AO2_cn.md`、`IG_CHEM_EXAM_HANDBOOK_cn.md` |
 | English Notes | `en/topic1…12.md` | `IG_CHEM_CAIE1..12_en.md` |
-| English Notes | `en/ao2.md`、`en/handbook.md` | `IG_CHEM_CAIE13_en.md`、`IG_CHEM_CAIE14_en.md` |
+| English Notes | `en/ao2.md`、`en/handbook.md` | `IG_CHEM_EXAM_AO2_en.md`、`IG_CHEM_EXAM_HANDBOOK_en.md` |
 | 考纲与总览 | `extras/overview-cn.md`、`extras/overview-en.md` | 从 `IG_CHEM_CAIE1_cn/en.md` 拆出的「📋 考纲综合整理 / 📋 Syllabus Overview」整段（拆完后 topic1 从 `TOPIC 1` 开始） |
 | 考纲与总览 | `extras/condensed-cn.md`、`extras/condensed-en.md` | `CAIE_(CN)summerize_syllabus.md`、`CAIE_(EN)summerize_syllabus.md` |
 | 考纲与总览 | `extras/key-points.md` | `IG_CAIE_CHEMISTRY_KEY_POINT.md`（双语单页） |
