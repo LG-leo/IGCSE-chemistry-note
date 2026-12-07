@@ -667,6 +667,7 @@ $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ loses its water of crystallisation on 
 > **Topic 6 (Chemical Reactions)** is essentially understood through three dimensions: (1) **Physical vs chemical changes** — judging whether matter has changed at the molecular level; (2) **Reaction rate** — from collision theory, how temperature, concentration, pressure, surface area, and catalysts affect particle behavior at the microscopic level; (3) **Reversibility and equilibrium** — Le Chatelier's Principle as a thermodynamic intuition guiding us to predict how condition changes affect equilibrium, with the Haber and Contact processes providing a window into the strategic trade-off between rate and equilibrium in industrial chemistry; (4) **Redox** — from oxygen gain/loss to electron transfer to oxidation numbers, this triple progressive definition is a master key for understanding "who gets oxidised and who gets reduced" in the chemical world.
 > 
 > **Topic 7 (Acids, Bases and Salts)** proceeds from the characteristic properties of acids and bases, passes through the theoretical evolution from Arrhenius to Brønsted-Lowry, delves into the essence of strong vs weak dissociation and the logarithmic mysteries of the pH scale; then extends to the connection between oxide acidity/basicity and Periodic trends; and finally lands on salt preparation as the applied endpoint, integrating solubility rules, the chemistry of water of crystallisation, and the principles of precipitation into a unified framework.
+>
 > ---
 > ---
 > # TOPIC 8: The Periodic Table — A Deep Dive

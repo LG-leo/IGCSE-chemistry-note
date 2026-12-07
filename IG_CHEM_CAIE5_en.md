@@ -503,6 +503,7 @@ Understanding chemical energetics requires grasping the following three levels:
 - Temperature increases exponentially increase the proportion of effective collisions by altering the energy distribution
 
 These three levels are interconnected and build upon each other, together forming the complete theoretical system of chemical energetics. Mastering the logical relationships between them is the key to genuinely understanding chemical dynamics.
+
 ---
 ---
 ## Appendix: Key Experimental Procedures for Chemical Energetics

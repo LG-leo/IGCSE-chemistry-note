@@ -34,6 +34,7 @@
 
 > 📌 电子排布为简化层数表示（K 层最多 2 个，L 层最多 8 个，M 层最多 18 个，依此类推），符合 IGCSE 要求。  
 > 💡 悬停效果仅在 HTML 版本中支持，本 Markdown 版本可直接打印或阅读。
+
 ---
 ---
 # IGCSE Chemistry (0620) Periodic Table of Common Elements (Exam Edition)

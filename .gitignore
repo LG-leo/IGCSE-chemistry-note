@@ -1,0 +1,19 @@
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc
+*.docx
+
+# 本地虚拟环境
+.venv/
+
+# MkDocs 生成产物与暂存目录（内容源在仓库根目录，docs/ 全部由 tools/build_docs.py 生成）
+docs/cn/
+docs/en/
+docs/extras/
+docs/assets/
+site/
+
+# 旧版自建站点的产物目录（已废弃，防误提交）
+_site/
+.site-build/

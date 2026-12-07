@@ -519,9 +519,11 @@ $$\text{Zn}(s) + \text{H}_2\text{O}(g) \rightarrow \text{ZnO}(s) + \text{H}_2(g)
 铁在常温常压下不与纯水反应（铁锈需要同时有 O₂ 和 H₂O）。铜、银、金**完全不与水反应**，即使高温蒸汽也不反应。
 Iron does not react with pure water at room temperature and pressure (rusting requires both $\text{O}_2$ and $\text{H}_2\text{O}$). Copper, silver, and gold **do not react with water at all**, even with steam at high temperature.
 > **结语**：Topic 8 和 Topic 9 的核心主线是**电子（尤其是价电子的行为）主导一切**。周期表中元素的位置由其电子排布决定，元素的化学性质由其得失电子的难易决定，金属键的本质是电子的离域，反应性序列反映的是金属失去电子的趋势，腐蚀是电子的流动，提取是通过外加能量夺回电子。掌握这条主线，周期表和金属化学就不再是零散的知识点，而是一个逻辑自洽的整体框架。
+>
 > ---
 > ---
 > **Conclusion**: The central thread running through Topic 8 and Topic 9 is that **electrons (especially the behavior of valence electrons) govern everything**. An element's position in the periodic table is determined by its electron configuration; its chemical properties are determined by the ease with which it loses or gains electrons; the essence of metallic bonding is electron delocalization; the reactivity series reflects a metal's tendency to lose electrons; corrosion is the flow of electrons; and extraction is about applying external energy to reclaim electrons. Mastering this thread transforms the periodic table and metal chemistry from scattered pieces of knowledge into a logically self-consistent framework.
+>
 > ---
 > ---
 

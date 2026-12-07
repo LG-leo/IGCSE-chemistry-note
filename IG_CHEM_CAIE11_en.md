@@ -544,6 +544,7 @@ This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found i
 ---
 
 > **Conclusion**: Topic 10 (Chemistry of the Environment) reveals the intricate web of interactions between chemistry, human activities, and Earth's ecosystems. From the microscopic level (how greenhouse gas molecules absorb infrared radiation) to the macroscopic level (how acid rain damages forests and lakes), chemistry provides the key tools for understanding environmental problems and finding solutions. Topic 11 (Organic Chemistry) showcases the boundless versatility of the carbon element — from the simplest methane to complex protein macromolecules, from fossil fuels to renewable biomass resources. The framework of organic chemistry helps us understand the chemical nature of both biological substances and synthetic materials, while also providing the theoretical foundation for developing sustainable materials and technologies.
+
 ---
 ---
 ## 11.11 Cracking — Turning Long Chains into Short Chains

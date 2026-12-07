@@ -449,6 +449,7 @@ Most substances contract in volume (increase in density) when they freeze, but w
 Although the topic of States of Matter may seem foundational, the **Kinetic Particle Theory** it encompasses is the basis for understanding **thermodynamics, statistical mechanics, and kinetics** throughout chemistry and indeed the entire physical sciences. From the motion of microscopic particles to the emergence of macroscopic properties, from simple phase changes to complex critical phenomena, this topic lays the **intuitive foundation** and **conceptual framework** for all subsequent learning of chemical principles.
 
 When understanding these principles, the most important thing is to establish a **microscopic–macroscopic connection** mindset: behind every macroscopic phenomenon lies a definite microscopic particle behavior as its support. Once you master this way of thinking, chemistry is no longer a collection of isolated facts to be memorized by rote, but a logically self-consistent, progressively unfolding **knowledge system**.
+
 ---
 ---
 # TOPIC 2: Atoms, Elements and Compounds — In-Depth Principles Expansion
@@ -919,6 +920,7 @@ Topic 2 establishes a complete framework for understanding the material world fr
 | **2.7** | What makes metals unique? | Positive ions + delocalized electron sea → combination of electrical/thermal conductivity and malleability |
 
 **The central concept running through the entire topic**: The formation of chemical bonds originates from atoms' pursuit of **stable electron configurations**, and different types of bonding (ionic, covalent, metallic) give rise to the macroscopic properties of different substances. Understanding the **causal relationship between microscopic structure and macroscopic properties** is the key to mastering chemical thinking.
+
 ---
 ---
 # Topic 3: Stoichiometry — In-Depth Principles (Complete English Version)
@@ -1405,6 +1407,7 @@ The essence of stoichiometry is not memorising formulas; it is understanding tha
 ---
 
 **The above is a comprehensive, in-depth treatment of all content in Topic 3 (Stoichiometry), from chemical formulae to the mole concept, from gas volumes to solution concentrations, from empirical formulae to yield and purity — covering every core concept in both the Core and Supplement syllabuses.**
+
 ---
 ---
 ## Appendix: Key Experimental Procedures for Stoichiometry
@@ -1844,6 +1847,7 @@ $$
 $$
 
 These four types of electrochemical devices form a complete electrochemical system. They share the same fundamental physicochemical principles — **electron transfer at the solid-liquid interface** — differing only in their direction of application and form of energy conversion.
+
 ---
 ---
 ## Appendix: Key Experimental Procedures for Electrochemistry
@@ -2518,6 +2522,7 @@ Understanding chemical energetics requires grasping the following three levels:
 - Temperature increases exponentially increase the proportion of effective collisions by altering the energy distribution
 
 These three levels are interconnected and build upon each other, together forming the complete theoretical system of chemical energetics. Mastering the logical relationships between them is the key to genuinely understanding chemical dynamics.
+
 ---
 ---
 ## Appendix: Key Experimental Procedures for Chemical Energetics
@@ -3633,6 +3638,7 @@ $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ loses its water of crystallisation on 
 > **Topic 6 (Chemical Reactions)** is essentially understood through three dimensions: (1) **Physical vs chemical changes** — judging whether matter has changed at the molecular level; (2) **Reaction rate** — from collision theory, how temperature, concentration, pressure, surface area, and catalysts affect particle behavior at the microscopic level; (3) **Reversibility and equilibrium** — Le Chatelier's Principle as a thermodynamic intuition guiding us to predict how condition changes affect equilibrium, with the Haber and Contact processes providing a window into the strategic trade-off between rate and equilibrium in industrial chemistry; (4) **Redox** — from oxygen gain/loss to electron transfer to oxidation numbers, this triple progressive definition is a master key for understanding "who gets oxidised and who gets reduced" in the chemical world.
 > 
 > **Topic 7 (Acids, Bases and Salts)** proceeds from the characteristic properties of acids and bases, passes through the theoretical evolution from Arrhenius to Brønsted-Lowry, delves into the essence of strong vs weak dissociation and the logarithmic mysteries of the pH scale; then extends to the connection between oxide acidity/basicity and Periodic trends; and finally lands on salt preparation as the applied endpoint, integrating solubility rules, the chemistry of water of crystallisation, and the principles of precipitation into a unified framework.
+>
 > ---
 > ---
 > # TOPIC 8: The Periodic Table — A Deep Dive
@@ -4653,6 +4659,7 @@ Iron does not react with pure water at room temperature and pressure (rusting re
 ---
 
 > **Conclusion**: The central thread running through Topic 8 and Topic 9 is that **electrons (especially the behavior of valence electrons) govern everything**. An element's position in the periodic table is determined by its electron configuration; its chemical properties are determined by the ease with which it loses or gains electrons; the essence of metallic bonding is electron delocalization; the reactivity series reflects a metal's tendency to lose electrons; corrosion is the flow of electrons; and extraction is about applying external energy to reclaim electrons. Mastering this thread transforms the periodic table and metal chemistry from scattered pieces of knowledge into a logically self-consistent framework.
+>
 > ---
 > ---
 
@@ -5721,6 +5728,7 @@ This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found i
 ---
 
 > **Conclusion**: Topic 10 (Chemistry of the Environment) reveals the intricate web of interactions between chemistry, human activities, and Earth's ecosystems. From the microscopic level (how greenhouse gas molecules absorb infrared radiation) to the macroscopic level (how acid rain damages forests and lakes), chemistry provides the key tools for understanding environmental problems and finding solutions. Topic 11 (Organic Chemistry) showcases the boundless versatility of the carbon element — from the simplest methane to complex protein macromolecules, from fossil fuels to renewable biomass resources. The framework of organic chemistry helps us understand the chemical nature of both biological substances and synthetic materials, while also providing the theoretical foundation for developing sustainable materials and technologies.
+
 ---
 ---
 ## 11.11 Cracking — Turning Long Chains into Short Chains

@@ -412,5 +412,6 @@ Most substances contract in volume (increase in density) when they freeze, but w
 Although the topic of States of Matter may seem foundational, the **Kinetic Particle Theory** it encompasses is the basis for understanding **thermodynamics, statistical mechanics, and kinetics** throughout chemistry and indeed the entire physical sciences. From the motion of microscopic particles to the emergence of macroscopic properties, from simple phase changes to complex critical phenomena, this topic lays the **intuitive foundation** and **conceptual framework** for all subsequent learning of chemical principles.
 
 When understanding these principles, the most important thing is to establish a **microscopic–macroscopic connection** mindset: behind every macroscopic phenomenon lies a definite microscopic particle behavior as its support. Once you master this way of thinking, chemistry is no longer a collection of isolated facts to be memorized by rote, but a logically self-consistent, progressively unfolding **knowledge system**.
+
 ---
 ---

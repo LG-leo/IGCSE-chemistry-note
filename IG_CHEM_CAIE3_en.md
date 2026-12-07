@@ -482,6 +482,7 @@ The essence of stoichiometry is not memorising formulas; it is understanding tha
 ---
 
 **The above is a comprehensive, in-depth treatment of all content in Topic 3 (Stoichiometry), from chemical formulae to the mole concept, from gas volumes to solution concentrations, from empirical formulae to yield and purity — covering every core concept in both the Core and Supplement syllabuses.**
+
 ---
 ---
 ## Appendix: Key Experimental Procedures for Stoichiometry

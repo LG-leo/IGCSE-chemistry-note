@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  <meta name="keywords" content="IGCSE Chemistry, 0620, IGCSE 0620 notes, chemistry notes, CAIE chemistry, states of matter, stoichiometry, electrolysis, organic chemistry, periodic table, Paper 4, Paper 6, free IGCSE notes, 化学笔记, 0620 笔记, 中英双语">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{% if page and page.title and not page.is_homepage %}{{ page.title }} · {{ config.site_name }}{% else %}{{ config.site_name }}{% endif %}">
+  <meta property="og:description" content="{% if page and page.meta and page.meta.description %}{{ page.meta.description }}{% else %}{{ config.site_description }}{% endif %}">
+  <meta property="og:url" content="{{ page.canonical_url | default(config.site_url, true) }}">
+  <meta name="twitter:card" content="summary">
+{% endblock %}

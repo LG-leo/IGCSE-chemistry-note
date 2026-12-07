@@ -461,5 +461,6 @@ Topic 2 establishes a complete framework for understanding the material world fr
 | **2.7** | What makes metals unique? | Positive ions + delocalized electron sea → combination of electrical/thermal conductivity and malleability |
 
 **The central concept running through the entire topic**: The formation of chemical bonds originates from atoms' pursuit of **stable electron configurations**, and different types of bonding (ionic, covalent, metallic) give rise to the macroscopic properties of different substances. Understanding the **causal relationship between microscopic structure and macroscopic properties** is the key to mastering chemical thinking.
+
 ---
 ---

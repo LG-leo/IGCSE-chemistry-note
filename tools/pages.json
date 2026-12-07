@@ -1,0 +1,415 @@
+{
+ "version": 1,
+ "site": {
+  "name": "IGCSE Chemistry (0620) Notes",
+  "home_nav": "首页 / Home",
+  "index": "index.md"
+ },
+ "nav": [
+  {
+   "group": "cn",
+   "label": "中文笔记 (Chinese)"
+  },
+  {
+   "group": "en",
+   "label": "English Notes"
+  },
+  {
+   "label": "备考专项 / Exam Skills",
+   "children": [
+    {
+     "group": "syllabus",
+     "label": "考纲与总览 / Syllabus & Overview"
+    },
+    {
+     "group": "drills",
+     "label": "专项训练 / Skills drills"
+    },
+    {
+     "group": "language",
+     "label": "答题语言 / Exam language"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE1_cn.md",
+   "dest": "cn/topic1.md",
+   "nav": "Topic 1 · 物质状态",
+   "hreflang": "topic1",
+   "topic": 1
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE2_cn.md",
+   "dest": "cn/topic2.md",
+   "nav": "Topic 2 · 原子、元素与化合物",
+   "hreflang": "topic2",
+   "topic": 2
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE3_cn.md",
+   "dest": "cn/topic3.md",
+   "nav": "Topic 3 · 化学计量学",
+   "hreflang": "topic3",
+   "topic": 3
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE4_cn.md",
+   "dest": "cn/topic4.md",
+   "nav": "Topic 4 · 电化学",
+   "hreflang": "topic4",
+   "topic": 4
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE5_cn.md",
+   "dest": "cn/topic5.md",
+   "nav": "Topic 5 · 化学能量学",
+   "hreflang": "topic5",
+   "topic": 5
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE6_cn.md",
+   "dest": "cn/topic6.md",
+   "nav": "Topic 6 · 化学反应",
+   "hreflang": "topic6",
+   "topic": 6
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE7_cn.md",
+   "dest": "cn/topic7.md",
+   "nav": "Topic 7 · 酸、碱与盐",
+   "hreflang": "topic7",
+   "topic": 7
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE8_cn.md",
+   "dest": "cn/topic8.md",
+   "nav": "Topic 8 · 元素周期表",
+   "hreflang": "topic8",
+   "topic": 8
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE9_cn.md",
+   "dest": "cn/topic9.md",
+   "nav": "Topic 9 · 金属",
+   "hreflang": "topic9",
+   "topic": 9
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE10_cn.md",
+   "dest": "cn/topic10.md",
+   "nav": "Topic 10 · 环境化学",
+   "hreflang": "topic10",
+   "topic": 10
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE11_cn.md",
+   "dest": "cn/topic11.md",
+   "nav": "Topic 11 · 有机化学",
+   "hreflang": "topic11",
+   "topic": 11
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE12_cn.md",
+   "dest": "cn/topic12.md",
+   "nav": "Topic 12 · 实验技术与化学分析",
+   "hreflang": "topic12",
+   "topic": 12
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE1_en.md",
+   "dest": "en/topic1.md",
+   "nav": "Topic 1 · States of Matter",
+   "hreflang": "topic1",
+   "topic": 1
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE2_en.md",
+   "dest": "en/topic2.md",
+   "nav": "Topic 2 · Atoms, Elements and Compounds",
+   "hreflang": "topic2",
+   "topic": 2
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE3_en.md",
+   "dest": "en/topic3.md",
+   "nav": "Topic 3 · Stoichiometry",
+   "hreflang": "topic3",
+   "topic": 3
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE4_en.md",
+   "dest": "en/topic4.md",
+   "nav": "Topic 4 · Electrochemistry",
+   "hreflang": "topic4",
+   "topic": 4
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE5_en.md",
+   "dest": "en/topic5.md",
+   "nav": "Topic 5 · Chemical Energetics",
+   "hreflang": "topic5",
+   "topic": 5
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE6_en.md",
+   "dest": "en/topic6.md",
+   "nav": "Topic 6 · Chemical Reactions",
+   "hreflang": "topic6",
+   "topic": 6
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE7_en.md",
+   "dest": "en/topic7.md",
+   "nav": "Topic 7 · Acids, Bases and Salts",
+   "hreflang": "topic7",
+   "topic": 7
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE8_en.md",
+   "dest": "en/topic8.md",
+   "nav": "Topic 8 · The Periodic Table",
+   "hreflang": "topic8",
+   "topic": 8
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE9_en.md",
+   "dest": "en/topic9.md",
+   "nav": "Topic 9 · Metals",
+   "hreflang": "topic9",
+   "topic": 9
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE10_en.md",
+   "dest": "en/topic10.md",
+   "nav": "Topic 10 · Chemistry of the Environment",
+   "hreflang": "topic10",
+   "topic": 10
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE11_en.md",
+   "dest": "en/topic11.md",
+   "nav": "Topic 11 · Organic Chemistry",
+   "hreflang": "topic11",
+   "topic": 11
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE12_en.md",
+   "dest": "en/topic12.md",
+   "nav": "Topic 12 · Experimental Techniques and Chemical Analysis",
+   "hreflang": "topic12",
+   "topic": 12
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE13_cn.md",
+   "dest": "cn/ao2.md",
+   "nav": "AO2 跨主题框架",
+   "hreflang": "ao2"
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE13_en.md",
+   "dest": "en/ao2.md",
+   "nav": "AO2 cross-topic framework",
+   "hreflang": "ao2"
+  },
+  {
+   "group": "cn",
+   "src": "IG_CHEM_CAIE14_cn.md",
+   "dest": "cn/handbook.md",
+   "nav": "考试速查手册",
+   "hreflang": "handbook"
+  },
+  {
+   "group": "en",
+   "src": "IG_CHEM_CAIE14_en.md",
+   "dest": "en/handbook.md",
+   "nav": "Quick-reference handbook",
+   "hreflang": "handbook"
+  },
+  {
+   "group": "syllabus",
+   "src": "IG_CHEM_CAIE1_cn.md",
+   "dest": "extras/overview-cn.md",
+   "nav": "考纲总览 · 全书框架（中文）",
+   "extract": "📋 考纲综合整理",
+   "title": "📋 考纲综合整理 — 全书总览",
+   "section_heading": "十二主题覆盖范围 / Scope of coverage"
+  },
+  {
+   "group": "syllabus",
+   "src": "IG_CHEM_CAIE1_en.md",
+   "dest": "extras/overview-en.md",
+   "nav": "Syllabus overview (English)",
+   "extract": "📋 Syllabus Overview",
+   "title": "📋 Syllabus Overview — Complete Framework",
+   "section_heading": "Scope of coverage / 十二主题覆盖范围"
+  },
+  {
+   "group": "syllabus",
+   "src": "CAIE_(CN)summerize_syllabus.md",
+   "dest": "extras/condensed-cn.md",
+   "nav": "考纲浓缩版（中文）",
+   "title": "考纲浓缩整理 — 十二主题原理速览"
+  },
+  {
+   "group": "syllabus",
+   "src": "CAIE_(EN)summerize_syllabus.md",
+   "dest": "extras/condensed-en.md",
+   "nav": "Condensed syllabus (English)",
+   "title": "Condensed Syllabus — All 12 Topics"
+  },
+  {
+   "group": "syllabus",
+   "src": "IG_CAIE_CHEMISTRY_KEY_POINT.md",
+   "dest": "extras/key-points.md",
+   "nav": "考点总清单（双语）"
+  },
+  {
+   "group": "syllabus",
+   "src": "periodic_table_IGCSE.md",
+   "dest": "extras/periodic-table.md",
+   "nav": "元素周期表（考点版） / Periodic table (exam)",
+   "prepend": [
+    "[打开交互式周期表（新标签页）](periodic-table-standalone.html){ target=_blank .md-button .md-button--primary }",
+    "[Open the interactive periodic table (new tab)](periodic-table-standalone.html){ target=_blank .md-button }"
+   ]
+  },
+  {
+   "group": "drills",
+   "src": "IG_CAIE_CHEMISTRY_MCQ_TRAPS_cn.md",
+   "dest": "extras/mcq-traps-cn.md",
+   "nav": "选择题陷阱 50 题（中文）"
+  },
+  {
+   "group": "drills",
+   "src": "IG_CAIE_CHEMISTRY_MCQ_TRAPS_en.md",
+   "dest": "extras/mcq-traps-en.md",
+   "nav": "50 MCQ traps (English)"
+  },
+  {
+   "group": "drills",
+   "src": "IG_CAIE_CHEMISTRY_ORGANIC_DEDUCTION_cn.md",
+   "dest": "extras/organic-deduction-cn.md",
+   "nav": "有机推断专项（中文）"
+  },
+  {
+   "group": "drills",
+   "src": "IG_CAIE_CHEMISTRY_ORGANIC_DEDUCTION_en.md",
+   "dest": "extras/organic-deduction-en.md",
+   "nav": "Organic deduction (English)"
+  },
+  {
+   "group": "drills",
+   "src": "IG_CAIE_CHEMISTRY_P6_MOCK_cn.md",
+   "dest": "extras/p6-mock-cn.md",
+   "nav": "Paper 6 模拟卷（中文）"
+  },
+  {
+   "group": "drills",
+   "src": "IG_CAIE_CHEMISTRY_P6_MOCK_en.md",
+   "dest": "extras/p6-mock-en.md",
+   "nav": "Paper 6 mock exam (English)"
+  },
+  {
+   "group": "drills",
+   "src": "CAIE_AO2.md",
+   "dest": "extras/ao2-exam-cn.md",
+   "nav": "AO2 综合题框架（中文）"
+  },
+  {
+   "group": "drills",
+   "src": "CAIE_AO2_EN.md",
+   "dest": "extras/ao2-exam-en.md",
+   "nav": "AO2 question frameworks (English)"
+  },
+  {
+   "group": "language",
+   "src": "IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md",
+   "dest": "extras/exam-language.md",
+   "nav": "答题语言 · 命令词与模板（双语）"
+  },
+  {
+   "group": "language",
+   "src": "IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_en.md",
+   "dest": "extras/exam-language-en.md",
+   "nav": "Exam language (English)"
+  }
+ ],
+ "artifacts": [
+  {
+   "src": "periodic table of the elements.html",
+   "dest": "extras/periodic-table-standalone.html",
+   "kind": "fenced-html",
+   "note": "Markdown file whose whole content is one ```html fence; unwrapped verbatim, duplicated trailing </body></html> pair dropped, reachable from extras/periodic-table.md and the home page only (never in the nav)."
+  }
+ ],
+ "excluded": [
+  {
+   "path": "CAIE_CN_note.md",
+   "why": "single-file mega edition, linked from the home page instead"
+  },
+  {
+   "path": "CAIE_EN_note.md",
+   "why": "single-file mega edition, linked from the home page instead"
+  },
+  {
+   "path": "README.md",
+   "why": "GitHub landing page, not site content"
+  },
+  {
+   "path": "SITE.md",
+   "why": "build/deploy doc, not site content"
+  },
+  {
+   "path": "license.md",
+   "why": "CC BY-NC-SA 4.0 legal text"
+  },
+  {
+   "path": "periodic table of the elements.html",
+   "why": "source of extras/periodic-table-standalone.html"
+  },
+  {
+   "path": "_backup/**",
+   "why": "historical backup"
+  },
+  {
+   "path": "Translate from md to word/**",
+   "why": "DOCX conversion scratch dir"
+  },
+  {
+   "path": "*.pdf",
+   "why": "syllabus PDFs are not redistributed"
+  },
+  {
+   "path": ".venv/**",
+   "why": "local virtualenv"
+  }
+ ]
+}

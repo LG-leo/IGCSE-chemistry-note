@@ -629,6 +629,7 @@ $$
 $$
 
 These four types of electrochemical devices form a complete electrochemical system. They share the same fundamental physicochemical principles — **electron transfer at the solid-liquid interface** — differing only in their direction of application and form of energy conversion.
+
 ---
 ---
 ## Appendix: Key Experimental Procedures for Electrochemistry
