@@ -9,16 +9,14 @@
 Chemistry is a **quantitative science**, and every experiment relies on the precise measurement of physical quantities. The essence of measurement is comparing a quantity to be measured against a **standard unit**. In chemical experiments, the most fundamental and core measurable physical quantities include: **time**, **temperature**, **mass**, and **volume**. Each physical quantity corresponds to specifically designed instruments, and the choice of instrument directly determines the **precision** and **accuracy** of the measurement results.
 
 ### 12.1.2 时间测量仪器 (Time Measurement Instruments)
-**秒表 (Stop-watch)** 是化学动力学实验中最核心的时间测量工具。其工作原理基于**石英晶体的压电效应**——当施加电场时，石英晶体以极其稳定的频率振动，通过计数振动次数来实现精确计时。秒表的最小分度值（通常为 0.01 s 或 0.1 s）决定了测量的**分辨率 (resolution)**，但在实际操作中，人为反应延迟（通常在 0.2-0.3 s 之间）才是制约测量精度的主要因素。因此，当反应速率极快时，应当采用**数据采集器 (data logger)** 配合传感器进行自动计时，以消除人为误差。
-**Stop-watches** are the most essential time-measuring tools in chemical kinetics experiments. Their operating principle is based on the **piezoelectric effect of quartz crystals** — when an electric field is applied, the quartz crystal vibrates at an extremely stable frequency. By counting these vibrations, precise time measurement is achieved. The smallest scale division of a stop-watch (typically 0.01 s or 0.1 s) determines the **resolution** of the measurement. However, in practical operation, human reaction delay (typically between 0.2–0.3 s) is the main factor limiting measurement precision. Therefore, when reaction rates are very fast, **data loggers** with sensors should be used for automatic timing to eliminate human error.
+**秒表 (Stop-watch)** 是化学动力学实验中最核心的时间测量工具。秒表的最小分度值（通常为 0.01 s 或 0.1 s）决定了测量的**分辨率 (resolution)**，但在实际操作中，人为反应延迟（通常在 0.2-0.3 s 之间）才是制约测量精度的主要因素。因此，当反应速率极快时，应当采用**数据采集器 (data logger)** 配合传感器进行自动计时，以消除人为误差。
+**Stop-watches** are the most essential time-measuring tools in chemical kinetics experiments. The smallest scale division of a stop-watch (typically 0.01 s or 0.1 s) determines the **resolution** of the measurement. However, in practical operation, human reaction delay (typically between 0.2–0.3 s) is the main factor limiting measurement precision. Therefore, when reaction rates are very fast, **data loggers** with sensors should be used for automatic timing to eliminate human error.
 
 ### 12.1.3 温度测量仪器 (Temperature Measurement Instruments)
 **温度计 (Thermometer)** 的测温原理基于物质的热膨胀性质。常见的**液体玻璃温度计**利用汞或酒精的热胀冷缩——温度升高时，液体体积膨胀，沿毛细管上升；温度降低时，液体体积收缩，液柱下降。温度计的**量程 (range)** 和**分度值 (scale division)** 必须与实验需求匹配：
 **Thermometers** operate on the principle of **thermal expansion** of substances. Common **liquid-in-glass thermometers** utilise the expansion of mercury or alcohol — when temperature rises, the liquid volume increases and the column rises along the capillary tube; when temperature falls, the liquid contracts and the column descends. The **range** and **scale division** of a thermometer must match the experimental requirements:
 - **普通温度计**：量程 $-10^\circ\text{C}$ 至 $110^\circ\text{C}$，分度值 $1^\circ\text{C}$，适用于日常实验
-- **贝克曼温度计 (Beckmann thermometer)**：分度值可达 $0.01^\circ\text{C}$，专用于精密量热实验
 - **Ordinary thermometer**: Range $-10^\circ\text{C}$ to $110^\circ\text{C}$, scale division $1^\circ\text{C}$, suitable for routine experiments
-- **Beckmann thermometer**: Scale division up to $0.01^\circ\text{C}$, specifically designed for precise calorimetric experiments
 温度测量的一个核心原理是**热平衡 (thermal equilibrium)**——温度计必须与被测系统充分接触，直至两者的温度完全相同，此时读数才代表系统的真实温度。如果温度计从系统中取出后读数，由于环境温度的影响，读数将偏离真实值。
 A core principle of temperature measurement is **thermal equilibrium** — the thermometer must be in full contact with the system being measured until the temperatures of both are identical. Only then does the reading represent the true temperature of the system. If the thermometer is read after being removed from the system, the reading will deviate from the true value due to the influence of the ambient temperature.
 **温度校准**是一个不可忽略的问题。温度计的刻度基于**固定点校准法**——以水的冰点（$0^\circ\text{C}$）和沸点（$100^\circ\text{C}$，标准大气压下）作为两个基准点。如果温度计的读数在此两点处存在偏差，则所有测量值都需进行校正。
@@ -27,8 +25,8 @@ A core principle of temperature measurement is **thermal equilibrium** — the t
 ### 12.1.4 质量测量仪器 (Mass Measurement Instruments)
 **天平 (Balance)** 的测量原理经历了从机械到电子的演变。在 IGCSE 层面主要使用两种：
 **Balances** have evolved from mechanical to electronic principles. At the IGCSE level, two main types are used:
-**电子天平 (Electronic Balance / Digital Balance)** 的工作原理基于**电磁力补偿 (electromagnetic force compensation)**——当待测物体置于秤盘上时，传感器检测到位移，电磁线圈产生一个与重力大小相等、方向相反的力使秤盘恢复到原始位置，这个补偿电流的大小与质量成正比。电子天平的分度值通常为 $0.01\,\text{g}$ 或 $0.001\,\text{g}$。
-**Electronic Balances (Digital Balances)** operate on the principle of **electromagnetic force compensation** — when an object is placed on the pan, a sensor detects displacement, and an electromagnetic coil generates a force equal in magnitude but opposite in direction to gravity, restoring the pan to its original position. The magnitude of this compensating current is proportional to the mass. The scale division of an electronic balance is typically $0.01\,\text{g}$ or $0.001\,\text{g}$.
+**电子天平 (Electronic Balance / Digital Balance)** 将质量直接显示在数字读数屏上，分度值通常为 $0.01\,\text{g}$ 或 $0.001\,\text{g}$。
+**Electronic Balances (Digital Balances)** display the mass directly on a digital readout. The scale division of an electronic balance is typically $0.01\,\text{g}$ or $0.001\,\text{g}$.
 使用天平时必须理解以下原理：
 - **校准 (Calibration)**：天平在使用前必须用标准砝码校准，因为重力加速度随地理位置而变化
 - **水平调节 (Levelling)**：天平必须放置在水平台面上，否则重力分量会导致系统性误差
@@ -50,13 +48,13 @@ Volume measurement is one of the most precise operations in chemical experiments
 - 细长的均匀玻璃管使得单位体积对应的液柱高度变化显著，从而提高读数精度
 - **活栓 (stopcock)** 控制流速，可精确到一滴（约 $0.05\,\text{cm}^3$）
 - 读数时需观察**弯月面 (meniscus)** 的最低点，这是由于水的内聚力大于水与玻璃的附着力，在玻璃表面形成下凹弯月面（汞则形成上凸弯月面）
-- 标准滴定管容量为 $50.00\,\text{cm}^3$，分度值为 $0.1\,\text{cm}^3$，可估读到 $0.01\,\text{cm}^3$
+- 标准滴定管容量为 $50.00\,\text{cm}^3$，分度值为 $0.1\,\text{cm}^3$；读数记至 **0.05 cm³**（第二位小数为估读，取 0 或 5）
 **Burette**:
 A burette is an instrument for precisely **dispensing** variable volumes of liquid. Its design is based on the following principles:
 - The slender, uniformly-bore glass tube ensures significant changes in liquid column height per unit volume, thereby improving reading precision
 - The **stopcock** controls flow rate, with precision down to one drop (approximately $0.05\,\text{cm}^3$)
 - Readings must be taken at the **lowest point of the meniscus**; this is because the cohesive forces within water are greater than the adhesive forces between water and glass, forming a concave meniscus (mercury forms a convex meniscus)
-- Standard burettes have a capacity of $50.00\,\text{cm}^3$ with a scale division of $0.1\,\text{cm}^3$, and can be estimated to $0.01\,\text{cm}^3$
+- Standard burettes have a capacity of $50.00\,\text{cm}^3$ with a scale division of $0.1\,\text{cm}^3$; readings are recorded **to 0.05 cm³** (the second decimal place is estimated as 0 or 5)
 $$\text{读取体积} = V_{\text{终}} - V_{\text{始}}$$
 **容量移液管 (Volumetric Pipette)**：
 移液管是用于精确**移取**固定体积液体的仪器。其原理是利用**虹吸作用**——当液体被吸入刻度线上方后，通过控制食指的密封程度使液面缓慢下降到刻度线，此时移液管内含有恰好标定体积的液体。释放时，液体依靠重力自然流出，残留在管尖的一小部分液体**不应吹出**，因为移液管在校准时已将这一残留量纳入考虑。常见规格有 $10.00\,\text{cm}^3$、$20.00\,\text{cm}^3$ 和 $25.00\,\text{cm}^3$。
@@ -182,8 +180,8 @@ $$\text{Percentage error} = \frac{\text{uncertainty}}{\text{measured value}} \ti
 酸碱滴定是一种**定量分析技术 (quantitative analytical technique)**，其核心原理基于**中和反应 (neutralisation reaction)**：
 Acid-base titration is a **quantitative analytical technique** whose core principle is based on the **neutralisation reaction**:
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
-滴定的本质是：将已知浓度的溶液（**滴定剂/titrant**）从滴定管中逐步加入到已知体积的未知浓度溶液中（**分析物/analyte**），通过观察**指示剂 (indicator)** 的颜色变化来确定反应恰好完全的那一刻——即**计量点 (stoichiometric point / equivalence point)**。
-The essence of titration is: a solution of known concentration (the **titrant**) is gradually added from a burette to a known volume of a solution of unknown concentration (the **analyte**). By observing the colour change of an **indicator**, the moment when the reaction is exactly complete is identified — this is the **stoichiometric point (equivalence point)**.
+滴定的本质是：将已知浓度的溶液（**滴定剂/titrant**）从滴定管中逐步加入到已知体积的未知浓度溶液中（**分析物/analyte**），通过观察**指示剂 (indicator)** 的颜色变化来确定反应恰好完全的那一刻——这一刻就是滴定所要瞄准的终点。
+The essence of titration is: a solution of known concentration (the **titrant**) is gradually added from a burette to a known volume of a solution of unknown concentration (the **analyte**). By observing the colour change of an **indicator**, the moment when the reaction is just complete is identified — this is the point the titration is aiming at.
 
 ### 12.2.2 滴定装置的核心组件 (Core Components of the Titration Apparatus)
 **滴定管 (Burette)**：
@@ -201,7 +199,7 @@ The conical flask has specific functional design considerations: its narrow neck
 
 ### 12.2.3 滴定指示剂的原理 (Principles of Titration Indicators)
 酸碱指示剂本身是**弱有机酸或弱碱**，其分子结构在 **共轭酸形式 (HIn)** 与**共轭碱形式 (In$^-$)** 之间具有不同的颜色。这两种形式之间存在一个**质子转移平衡**：
-Acid-base indicators are themselves **weak organic acids or bases**, whose molecular structures exhibit different colours between their **conjugate acid form (HIn)** and **conjugate base form (In$^-$)** . A **proton transfer equilibrium** exists between these two forms:
+Acid-base indicators are themselves **weak organic acids or bases**, whose molecular structures exhibit different colours between their **acid form (HIn)** and **base form (In$^-$)** . A **proton transfer equilibrium** exists between these two forms:
 $$\text{HIn}(aq) \rightleftharpoons \text{H}^+(aq) + \text{In}^-(aq)$$
 $$\text{颜色 A} \quad \quad \text{颜色 B}$$
 根据 Le Chatelier 原理：
@@ -210,19 +208,11 @@ $$\text{颜色 A} \quad \quad \text{颜色 B}$$
 According to Le Chatelier's principle:
 - In an acidic environment (high $[\text{H}^+]$), the equilibrium shifts left, and **Colour A** dominates
 - In an alkaline environment (low $[\text{H}^+]$), the equilibrium shifts right, and **Colour B** dominates
-指示剂的**变色范围 (colour change interval)** 由其解离常数 $K_{\text{In}}$ 决定：
-The **colour change interval** of an indicator is determined by its dissociation constant $K_{\text{In}}$:
-$$K_{\text{In}} = \frac{[\text{H}^+][\text{In}^-]}{[\text{HIn}]}$$
-人类肉眼在 $[\text{In}^-]/[\text{HIn}] \approx 10$ 或 $\approx 0.1$ 时才能可靠地察觉到颜色变化，对应的 pH 范围约为：
-The human eye can reliably detect colour changes only when $[\text{In}^-]/[\text{HIn}] \approx 10$ or $\approx 0.1$, corresponding to a pH range of approximately:
-$$\text{pH} = \text{p}K_{\text{In}} \pm 1$$
-选择指示剂的核心原则是：指示剂的**变色范围**必须完全或大部分落在滴定**突跃范围**（计量点附近 pH 急剧变化的区间）之内。
-The core principle for selecting an indicator is: the **colour change interval** of the indicator must completely or largely fall within the **titration jump range** (the range near the equivalence point where pH changes abruptly).
 
 ### 12.2.4 滴定终点的判定 (Determining the End-Point)
-**终点 (end-point)** 是指示剂发生颜色变化时对应的那一刻，而**计量点 (equivalence point)** 是理论上酸和碱恰好完全反应的那一点。滴定分析的理想目标是使这两个点**尽可能重合**。终点的判定方式因指示剂类型而异：
-The **end-point** is the moment when the indicator changes colour, while the **equivalence point** is the theoretical point at which the acid and base have exactly completely reacted. The goal of titration analysis is to make these two points **coincide as closely as possible**. The method of determining the end-point varies depending on the type of indicator:
-- **酚酞 (Thymolphthalein)**：在酸性溶液中无色，在碱性溶液中变为蓝色。终点是从无色到第一次出现稳定的淡蓝色。
+**终点 (end-point)** 是指示剂发生颜色变化的那一刻——即实验上“反应恰好完全”的信号。终点的判定方式因指示剂类型而异：
+The **end-point** is the moment when the indicator changes colour — the experimentally observed sign that the reaction is just complete. The method of determining the end-point varies depending on the type of indicator:
+- **百里酚酞 (Thymolphthalein)**：在酸性溶液中无色，在碱性溶液中变为蓝色。终点是从无色到第一次出现稳定的淡蓝色。
 - **甲基橙 (Methyl orange)**：在酸性溶液中红色，在碱性溶液中黄色。终点是从红色经橙色变为黄色。
 - **Thymolphthalein**: Colourless in acidic solutions, turns blue in alkaline solutions. The end-point is from colourless to the first appearance of a stable pale blue colour.
 - **Methyl orange**: Red in acidic solutions, yellow in alkaline solutions. The end-point is from red, through orange, to yellow.
@@ -243,12 +233,12 @@ Understanding the diverse sources of error in titration is a prerequisite for im
 - **Insufficient swirling**: Local overtitration, leading to premature end-point determination
 - **Excessive titration speed**: Insufficient mixing and reaction time, causing end-point "drift"
 **系统误差**：
-- **指示剂选择不当**：指示剂变色范围与滴定突跃范围不匹配
+- **指示剂选择不当**：指示剂变色点与终点不重合
 - **滴定剂浓度标定不准**：基准物质纯度不够或干燥不充分
 - **温度效应**：温度变化影响溶液体积（热胀冷缩）和反应平衡
 - **$\text{CO}_2$ 干扰**：空气中的 $\text{CO}_2$ 溶于水形成碳酸，消耗滴定剂
 **Systematic Errors**:
-- **Inappropriate indicator selection**: Indicator colour change interval does not match the titration jump range
+- **Inappropriate indicator selection**: the indicator's colour change does not occur at the end-point
 - **Inaccurate titrant concentration calibration**: Insufficient purity or drying of the primary standard substance
 - **Temperature effects**: Temperature changes affect solution volume (thermal expansion/contraction) and reaction equilibrium
 - **$\text{CO}_2$ interference**: Carbon dioxide from the air dissolves in water to form carbonic acid, consuming titrant
@@ -263,43 +253,12 @@ Understanding the diverse sources of error in titration is a prerequisite for im
 滴定分析的定量基础是**化学计量关系**。对于反应：
 The quantitative basis of titration analysis is **stoichiometric relationships**. For the reaction:
 $$a\text{A} + b\text{B} \rightarrow \text{products}$$
-在计量点时：
-At the equivalence point:
+在反应恰好完全时：
+When the reaction is just complete:
 $$n_A : n_B = a : b$$
 $$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
 其中 $c$ 为浓度（mol/dm³），$V$ 为体积（dm³）。这个关系式是整个容量分析的数学灵魂，它将可测量的物理量（体积）与不可直接测量的量（浓度）联系了起来。
 Where $c$ is concentration (mol/dm³) and $V$ is volume (dm³). This relationship is the mathematical heart of all volumetric analysis, linking a measurable physical quantity (volume) to a quantity that cannot be directly measured (concentration).
-
-### 12.2.7 滴定曲线（Titration / pH Curves） (Titration (pH) Curves)
-滴定曲线是**以加入滴定剂的体积为横轴、溶液 pH 为纵轴**绘制的曲线——它是滴定分析中最重要的图形工具，也是 P3/P4 常考图表题。
-A titration curve is a graph of **solution pH against the volume of titrant added** — the most important graphical tool in titration analysis. It converts the "acid-base neutralisation" process into a readable curve that directly determines **indicator selection**.
-**曲线基本形状**：
-- **横轴**：加入的滴定剂体积（cm³）
-- **纵轴**：溶液 pH
-- 在**等当点附近**，pH 发生**急剧变化**（陡峭的"突跃"段）。突跃越陡越宽，指示剂选择越容易。
-**Basic shape of the curve**:
-- **Horizontal axis**: volume of titrant added (cm³)
-- **Vertical axis**: pH of the solution
-**三种典型滴定曲线**（Extended 重点）：
-Near the equivalence point, the pH undergoes a **sharp change** (the **sharp jump / break**). The steeper and wider the vertical portion of the jump, the easier the indicator selection becomes.
-
-| 滴定类型 | 等当点 pH | 突跃范围 | 适用指示剂 |
-|---------|----------|---------|-----------|
-| 强酸 + 强碱 | pH = 7 | 约 pH 4–10（宽） | 甲基橙或酚酞均可 |
-| 强碱滴定弱酸（如 NaOH + CH₃COOH） | pH > 7（约 8–9） | 碱性区（约 pH 7–11） | 只能选酚酞（变色范围 8.2–10） |
-| 强酸滴定弱碱（如 HCl + NH₃） | pH < 7（约 5–6） | 酸性区（约 pH 3–7） | 只能选甲基橙（变色范围 3.1–4.4） |
-**指示剂选择的核心原则**：指示剂的**变色范围必须完全落在突跃范围之内**。若指示剂变色范围与突跃范围不重叠，终点颜色变化将不明显，导致读数误差。
-
-| Titration type | pH at equivalence point | Break range | Suitable indicator |
-|---------|----------|---------|-----------|
-| Strong acid + strong base | pH = 7 | approx. pH 4–10 (wide) | methyl orange or phenolphthalein |
-| Strong base titrating weak acid (e.g. NaOH + CH₃COOH) | pH > 7 (approx. 8–9) | alkaline region (approx. pH 7–11) | only phenolphthalein (range 8.2–10.0) |
-| Strong acid titrating weak base (e.g. HCl + NH₃) | pH < 7 (approx. 5–6) | acidic region (approx. pH 3–7) | only methyl orange (range 3.1–4.4) |
-**AO2 衔接**：滴定曲线题是 P3/P4 的常客——给出一条 pH 曲线，要求你判断：滴定类型（强强 / 强弱）、等当点位置、选择合适指示剂，或画出给定类型滴定的曲线形状。
-**Core principle of indicator selection**: the indicator's **colour-change range must fall completely within the sharp break range**. If the two ranges are misaligned, the end-point colour change will be unclear or impossible to judge.
-
-
-**Link to AO2**: Titration curve questions are regulars in Papers 3/4 — given a pH curve, you may be asked to: identify the titration type (from the equivalence-point pH and the starting pH), read the equivalence-point volume, and select an indicator from the break range. This belongs to category 2️⃣ ("graphs/curves") of the AO2 framework.
 
 ## 12.3 Chromatography — 色谱法
 
@@ -317,12 +276,9 @@ $$K = \frac{[\text{Solute}]_{\text{stationary phase}}}{[\text{Solute}]_{\text{mo
 其中 $K$ 是**分配系数 (partition coefficient)**。$K$ 值越大的物质，倾向于更多地停留在固定相中，因此移动得越慢；$K$ 值越小的物质，倾向于更多地随流动相移动，因此移动得越快。
 Where $K$ is the **partition coefficient**. Substances with larger $K$ values tend to remain more in the stationary phase and therefore move more slowly; substances with smaller $K$ values tend to move more with the mobile phase and therefore move more quickly.
 **毛细作用 (Capillary Action)**：
-溶剂沿滤纸向上移动的驱动力是**毛细作用**。当滤纸浸入溶剂时，溶剂分子与滤纸纤维之间的**附着力 (adhesion)** 大于溶剂分子之间的**内聚力 (cohesion)**，导致溶剂被"吸入"纤维的微小间隙中。这一过程由**杨-拉普拉斯方程 (Young-Laplace equation)** 描述：
+溶剂沿滤纸向上移动的驱动力是**毛细作用**。当滤纸浸入溶剂时，溶剂分子与滤纸纤维之间的**附着力 (adhesion)** 大于溶剂分子之间的**内聚力 (cohesion)**，导致溶剂被"吸入"纤维的微小间隙中。毛细作用使溶剂沿纤维间隙上升。
 **Capillary Action**:
-The driving force for the upward movement of the solvent along the filter paper is **capillary action**. When the filter paper is immersed in the solvent, the **adhesive forces** between the solvent molecules and the paper fibres are greater than the **cohesive forces** between the solvent molecules themselves, causing the solvent to be "sucked" into the microscopic gaps between fibres. This process is described by the **Young-Laplace equation**:
-$$\Delta P = \frac{2\gamma \cos\theta}{r}$$
-其中 $\Delta P$ 为毛细管压力差，$\gamma$ 为表面张力，$\theta$ 为接触角，$r$ 为毛细管半径。滤纸的纤维间隙越小，毛细作用越强，溶剂上升越快。
-Where $\Delta P$ is the capillary pressure difference, $\gamma$ is the surface tension, $\theta$ is the contact angle, and $r$ is the capillary radius. The smaller the fibre gaps in the filter paper, the stronger the capillary action, and the faster the solvent rises.
+The driving force for the upward movement of the solvent along the filter paper is **capillary action**. When the filter paper is immersed in the solvent, the **adhesive forces** between the solvent molecules and the paper fibres are greater than the **cohesive forces** between the solvent molecules themselves, causing the solvent to be "sucked" into the microscopic gaps between fibres.
 
 ### 12.3.2 纸色谱的操作原理 (Operational Principles of Paper Chromatography)
 纸色谱的操作看似简单，实则每一步都基于特定的化学原理：
@@ -378,8 +334,8 @@ When the substance to be separated is itself colourless, a **locating agent** mu
 ### 12.3.6 色谱法的更广泛原理 (Broader Principles of Chromatography)
 纸色谱只是色谱法的一个入门形式。更广义的色谱原理可以推广到：
 Paper chromatography is merely an introductory form of chromatography. The broader principles can be extended to:
-**吸附色谱 (Adsorption Chromatography)**：利用固体吸附剂（如硅胶、氧化铝）对物质的不同吸附能力进行分离。吸附过程本质上是一个**表面相互作用**——吸附剂表面的活性位点与溶质分子之间的极性相互作用。这个过程的吸附等温线可以用**Langmuir 吸附模型**或**Freundlich 吸附模型**来描述。
-**Adsorption Chromatography**: Separates substances based on their differential adsorption capacity onto a solid adsorbent (such as silica gel or alumina). The adsorption process is essentially a **surface interaction** — polar interactions between active sites on the adsorbent surface and the solute molecules. The adsorption isotherm can be described by the **Langmuir adsorption model** or the **Freundlich adsorption model**.
+**吸附色谱 (Adsorption Chromatography)**：利用固体吸附剂（如硅胶、氧化铝）对物质的不同吸附能力进行分离。吸附过程本质上是一个**表面相互作用**——吸附剂表面的活性位点与溶质分子之间的极性相互作用。
+**Adsorption Chromatography**: Separates substances based on their differential adsorption capacity onto a solid adsorbent (such as silica gel or alumina). The adsorption process is essentially a **surface interaction** — polar interactions between active sites on the adsorbent surface and the solute molecules.
 **柱色谱 (Column Chromatography)**：将吸附剂装入玻璃柱中，从顶端加入样品和洗脱剂。不同组分因吸附能力不同而依次从柱底流出，形成**洗脱曲线 (elution curve / chromatogram)**。每得到一个纯组分的过程称为一个**馏分 (fraction)** 的收集。
 **Column Chromatography**: The adsorbent is packed into a glass column, and the sample and eluent (mobile phase) are added from the top. Different components elute from the bottom of the column sequentially based on their adsorption strengths, forming an **elution curve (chromatogram)**. Each pure component collected is called a **fraction**.
 **薄层色谱 (Thin Layer Chromatography, TLC)**：将吸附剂涂布在玻璃或铝板上代替滤纸，具有分离速度快、分辨率高、显色方便的优点，且 $R_f$ 值定义与纸色谱一致。
@@ -406,36 +362,11 @@ Filtration is a technique for solid-liquid separation based on **differences in 
 利用液体自身的重力使其通过滤纸。折叠滤纸时形成**圆锥形**，增大过滤面积并保持一致的三层厚度结构防止破裂。过滤时，玻璃棒用于引导液体流向滤纸中心，防止液体飞溅；滤液应沿着烧杯内壁流下，以防止飞溅。滤纸的液面应**低于**滤纸边缘约 0.5 cm，否则固体颗粒可能因毛细作用爬过滤纸边缘（称为"芯吸效应"）。
 **Gravity Filtration**:
 The liquid passes through the filter paper under the influence of gravity alone. The filter paper is folded into a **cone** to increase the filtration area and maintain a consistent three-layer thickness to prevent tearing. During filtration, a glass rod is used to guide the liquid toward the centre of the filter paper, preventing splashing; the filtrate should flow along the inner wall of the container to prevent splashing. The liquid level in the filter paper should be **below** the paper's edge by approximately 0.5 cm; otherwise, solid particles may creep over the edge of the filter paper due to capillary action (the "wicking effect").
-**减压过滤 (Vacuum Filtration / Suction Filtration)**：
-在滤瓶上连接抽气泵降低滤瓶内压强，利用大气压强制液体通过滤纸。根据：
-**Vacuum Filtration (Suction Filtration)** :
-A vacuum pump connected to the filter flask reduces the pressure inside the flask, using atmospheric pressure to force the liquid through the filter paper. According to:
-$$\Delta P = P_{\text{atm}} - P_{\text{vacuum}}$$
-压强差越大，过滤速率越快。减压过滤适用于需要快速分离或在过滤过程中需要干燥固体颗粒的场景。但需要注意：对于颗粒极细的沉淀，过大的压差可能使颗粒堵塞滤纸孔道，反而降低过滤效率。
-The greater the pressure difference, the faster the filtration rate. Vacuum filtration is suitable when rapid separation is required or when the solid needs to be dried during the filtration process. However, caution is needed: for very fine precipitates, excessive pressure difference may cause particles to block the pores of the filter paper, actually reducing filtration efficiency.
 
 ### 12.4.4 结晶 (Crystallisation)
 结晶是利用**溶解度差异**从溶液中纯化固体物质的方法。其核心原理是：不同物质在同一溶剂中的溶解度随温度变化的程度不同。
 Crystallisation is a method for purifying solid substances from solution based on **differences in solubility**. Its core principle is that different substances exhibit different degrees of change in solubility with temperature in the same solvent.
-**结晶的驱动力——过饱和度 (Supersaturation)**：
-结晶必须在**过饱和溶液**中才能发生。当溶液被冷却或溶剂被蒸发时，溶液达到过饱和状态，溶质开始有序排列形成晶核。
-**The Driving Force for Crystallisation — Supersaturation**:
-Crystallisation can only occur from a **supersaturated solution**. Supersaturation is a **metastable state** — the concentration of solute exceeds the equilibrium solubility at that temperature, but crystals have not yet spontaneously precipitated. As the solution is cooled or the solvent is evaporated, the driving force for the system to transition from the metastable state to thermodynamic equilibrium increases, eventually reaching a critical point where crystal nuclei begin to form.
-**晶核形成与晶体生长**：
-结晶的第一步是形成**晶核 (nucleus)**——溶质分子在溶液中有序排列形成极小的晶体。一旦晶核形成，溶质分子继续在晶核表面排列，晶体逐渐增大。晶体生长的速率受两个因素控制：
-1. **质量传递 (mass transport)**：溶质从体相溶液到晶体表面的扩散速率
-2. **表面集成 (surface integration)**：溶质分子在晶体表面找到恰当位置并嵌入晶格的速率
-**Nucleation**:
-The first step of crystallisation is the formation of a **nucleus** — solute molecules randomly collide and aggregate in solution to form extremely small ordered assemblies. Nucleation must overcome an **energy barrier**, because the newly formed solid-liquid interface requires additional surface energy.
 缓慢冷却可以获得大而纯的晶体，因为溶质分子有足够时间按热力学最稳定方式排列；快速冷却则导致细小晶体形成，甚至可能包裹杂质。
-
-
-**Crystal Growth**:
-Once nuclei are formed, solute molecules diffuse from the solution to the crystal surface and embed themselves into the crystal lattice, gradually enlarging the crystal. The rate of crystal growth is controlled by two factors:
-1. **Mass transport**: The rate of diffusion of solute from the bulk solution to the crystal surface
-2. **Surface integration**: The rate at which solute molecules find appropriate positions on the crystal surface and embed into the lattice
-
-
 Slow cooling yields large, pure crystals because solute molecules have sufficient time to arrange themselves in the most thermodynamically stable manner; rapid cooling results in small crystals, which may even trap impurities.
 
 ### 12.4.5 简单蒸馏 (Simple Distillation)
@@ -461,15 +392,10 @@ Simple distillation is a technique for separating **liquids from non-volatile so
 ### 12.4.6 分馏 (Fractional Distillation)
 分馏是分离**沸点相近的两种或多种液体混合物**的技术。其超越简单蒸馏的关键在于一个**分馏柱 (fractionating column)**。
 Fractional distillation is a technique for separating **mixtures of two or more liquids with similar boiling points**. The key component that elevates it above simple distillation is the **fractionating column**.
-**分馏柱的物理原理——理论塔板 (Theoretical Plates)**：
+**分馏柱的物理原理**：
 分馏柱内部充满玻璃珠、玻璃环或不锈钢填料，提供了巨大的表面积。当混合蒸气上升时，遇到较冷的填料表面发生**部分冷凝**——高沸点组分优先冷凝成液体；冷凝液沿填料下流时，又被上升的热蒸气再次**部分蒸发**——低沸点组分优先蒸发。这一**冷凝-蒸发循环**在每一层填料上反复发生，相当于多次重复简单蒸馏。
-**Physical Principle of the Fractionating Column — Theoretical Plates**:
+**Physical Principle of the Fractionating Column**:
 The fractionating column is packed with glass beads, glass rings, or stainless steel packing, providing a large surface area. As the mixed vapour rises, it encounters the cooler packing surface and undergoes **partial condensation** — the higher-boiling component condenses preferentially into liquid; as the condensate flows downward along the packing, it is **partially re-vaporised** by the rising hot vapour — the lower-boiling component vaporises preferentially. This **condensation-vaporisation cycle** repeats at each layer of packing, effectively performing multiple simple distillations in succession.
-每一次冷凝-蒸发循环称为一个**理论塔板 (theoretical plate)**。分馏柱的分馏效率用**理论塔板数 (number of theoretical plates, $N$)** 表示：
-Each condensation-vaporisation cycle is called a **theoretical plate**. The efficiency of a fractionating column is expressed by the **number of theoretical plates ($N$)** :
-$$N = \frac{L}{HETP}$$
-其中 $L$ 为柱长，$HETP$ 为**等板高度 (Height Equivalent to a Theoretical Plate)**。理论塔板数越多，分离效率越高。
-Where $L$ is the column length and $\text{HETP}$ is the **Height Equivalent to a Theoretical Plate**. The greater the number of theoretical plates, the higher the separation efficiency.
 **温度梯度**：
 分馏柱从底部到顶部存在一个**温度梯度**——底部温度最高（接近蒸馏烧瓶内液体的沸点），顶部温度最低（接近馏出液冷凝时的温度）。当混合物中各组分沸点差异较小时，这个过程尤为关键。在分馏过程中，随低沸点组分逐渐被蒸出，温度计读数会逐步升高。
 **Temperature Gradient**:
@@ -488,11 +414,6 @@ The thermodynamic explanation for this phenomenon is: impurities disrupt the reg
 纯物质在恒定压力下具有固定的沸点。含有杂质时，沸点通常会**升高**（沸点升高现象，**Boiling Point Elevation**），因为杂质的存在降低了溶剂的蒸气压。
 **Principle of Boiling Point Determination**:
 A pure substance has a fixed boiling point at constant pressure. When impurities are present, the boiling point typically **increases** (Boiling Point Elevation), because the presence of impurities lowers the vapour pressure of the solvent.
-根据**拉乌尔定律 (Raoult's Law)**：
-According to **Raoult's Law**:
-$$P_{\text{solution}} = \chi_{\text{solvent}} \cdot P_{\text{pure solvent}}$$
-其中 $\chi_{\text{solvent}}$ 为溶剂的摩尔分数，$P_{\text{pure solvent}}$ 为纯溶剂的蒸气压。当溶质存在时，$\chi_{\text{solvent}} < 1$，因此 $P_{\text{solution}} < P_{\text{pure solvent}}$，溶液需要更高的温度才能使蒸气压达到外界大气压从而沸腾。
-Where $\chi_{\text{solvent}}$ is the mole fraction of the solvent, and $P_{\text{pure solvent}}$ is the vapour pressure of the pure solvent. When a solute is present, $\chi_{\text{solvent}} < 1$, so $P_{\text{solution}} < P_{\text{pure solvent}}$. The solution requires a higher temperature for its vapour pressure to reach the external atmospheric pressure and thus boil.
 在常压下，水的沸点为 $100^\circ\text{C}$，如果测定值偏离此值，说明水中含有杂质。值得注意的是，杂质如果挥发性高，则可能使混合物沸点低于纯物质；如果杂质不挥发，则使沸点高于纯物质。
 At standard atmospheric pressure, pure water boils at $100^\circ\text{C}$. If the measured value deviates from this, it indicates the presence of impurities. Notably, if the impurity is volatile, the boiling point of the mixture may be lower than that of the pure substance; if the impurity is non-volatile, the boiling point will be higher.
 
@@ -535,10 +456,10 @@ $$\text{Ag}^+(aq) + \text{X}^-(aq) \rightarrow \text{AgX}(s)$$
 Where $\text{X} = \text{Cl}, \text{Br}, \text{I}$.
 三种卤化银的**颜色和溶解度**存在差异，以此区分：
 The three silver halides differ in **colour and solubility**, enabling differentiation:
-- $\text{AgCl}$：**白色**沉淀，可溶于稀氨水（形成 $[\text{Ag(NH}_3)_2]^+$ 配合离子）
+- $\text{AgCl}$：**白色**沉淀，可溶于稀氨水
 - $\text{AgBr}$：**淡黄色 (cream)** 沉淀，部分溶于浓氨水
 - $\text{AgI}$：**黄色**沉淀，不溶于氨水
-- $\text{AgCl}$: **White** precipitate, soluble in dilute ammonia (forming $[\text{Ag(NH}_3)_2]^+$ complex ions)
+- $\text{AgCl}$: **White** precipitate, soluble in dilute ammonia
 - $\text{AgBr}$: **Cream** precipitate, partially soluble in concentrated ammonia
 - $\text{AgI}$: **Yellow** precipitate, insoluble in ammonia
 **为什么使用稀 $\text{HNO}_3$ 酸化？**
@@ -555,8 +476,8 @@ This reaction utilises the **strong reducing power of aluminium** — aluminium 
 **原理**：钡离子 ($\text{Ba}^{2+}$) 与硫酸根结合生成**不溶性硫酸钡沉淀**：
 **Principle**: Barium ions ($\text{Ba}^{2+}$) combine with sulfate ions to form an **insoluble barium sulfate precipitate**:
 $$\text{Ba}^{2+}(aq) + \text{SO}_4^{2-}(aq) \rightarrow \text{BaSO}_4(s)$$
-$\text{BaSO}_4$ 是一种极其不溶的白色沉淀（$K_{sp} = 1.1 \times 10^{-10}$），即使在酸性条件下也完全不溶解。这一点是它与 $\text{BaCO}_3$ 或 $\text{BaSO}_3$ 的关键区别——后两者虽然也是白色沉淀，但会溶于稀硝酸。
-$\text{BaSO}_4$ is an extremely insoluble white precipitate ($K_{sp} = 1.1 \times 10^{-10}$), completely insoluble even under acidic conditions. This is its key difference from $\text{BaCO}_3$ or $\text{BaSO}_3$ — while the latter two are also white precipitates, they dissolve in dilute nitric acid.
+$\text{BaSO}_4$ 是一种极其不溶的白色沉淀，即使在酸性条件下也完全不溶解。这一点是它与 $\text{BaCO}_3$ 或 $\text{BaSO}_3$ 的关键区别——后两者虽然也是白色沉淀，但会溶于稀硝酸。
+$\text{BaSO}_4$ is an extremely insoluble white precipitate, completely insoluble even under acidic conditions. This is its key difference from $\text{BaCO}_3$ or $\text{BaSO}_3$ — while the latter two are also white precipitates, they dissolve in dilute nitric acid.
 加入稀 $\text{HNO}_3$ 酸化的两个目的：
 1. 排除 $\text{CO}_3^{2-}$、$\text{SO}_3^{2-}$、$\text{PO}_4^{3-}$ 等离子的干扰（这些阴离子与 $\text{Ba}^{2+}$ 生成的沉淀可溶于酸）
 2. 提供酸性环境防止 $\text{BaCO}_3$ 沉淀的生成
@@ -604,8 +525,8 @@ Reacts with $\text{OH}^-$ to form a white $\text{Ca(OH)}_2$ precipitate. $\text{
 **$\text{Cr}^{3+}$ (Chromium(III) ions)** :
 Reacts with $\text{OH}^-$ to form a **grey-green** $\text{Cr(OH)}_3$ precipitate. $\text{Cr(OH)}_3$ is also amphoteric, dissolving in excess $\text{NaOH}$ to form a green solution of $[\text{Cr(OH)}_4]^-$ (or $\text{CrO}_2^-$):
 $$\text{Cr(OH)}_3(s) + \text{OH}^-(aq) \rightarrow [\text{Cr(OH)}_4]^-(aq)$$
-在过量氨水中 $\text{Cr(OH)}_3$ 略有溶解形成紫色溶液（配合物形成），但非考试重点。
-In excess ammonia, $\text{Cr(OH)}_3$ dissolves slightly to form a purple solution (complex formation), though this is not a focus of examinations.
+在过量氨水中 $\text{Cr(OH)}_3$ **不溶解**——与 $\text{Al}^{3+}$、$\text{Zn}^{2+}$ 的可靠区分依据是过量 $\text{NaOH}$ 中的行为（$\text{Cr(OH)}_3$ 溶于过量 NaOH 生成深绿色溶液）。
+In excess ammonia, $\text{Cr(OH)}_3$ does **not** dissolve; the reliable distinction from $\text{Al}^{3+}$ and $\text{Zn}^{2+}$ is made on the behaviour in excess $\text{NaOH}$, in which $\text{Cr(OH)}_3$ gives a dark green solution.
 **$\text{Cu}^{2+}$（铜(II)离子）**：
 与 $\text{OH}^-$ 反应生成**蓝色** $\text{Cu(OH)}_2$ 沉淀：
 **$\text{Cu}^{2+}$ (Copper(II) ions)** :
@@ -647,54 +568,27 @@ $$\text{Zn(OH)}_2(s) + 4\text{NH}_3(aq) \rightarrow [\text{Zn(NH}_3)_4]^{2+}(aq)
 $\text{Zn}^{2+}$ 与 $\text{Al}^{3+}$ 均可溶于过量 $\text{NaOH}$，但 $\text{Zn}^{2+}$ 溶于过量氨水而 $\text{Al}^{3+}$ 不溶，这是区分二者的关键。
 Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but $\text{Zn}^{2+}$ dissolves in excess ammonia while $\text{Al}^{3+}$ does not — this is the key distinction between them.
 
-### 12.5.4 焰色测试的原子物理原理 (Atomic Physics Principles of Flame Tests)
-**焰色测试 (Flame Test)** 的原理涉及**原子发射光谱学 (atomic emission spectroscopy)** 的最基础形式。
-The principle of the **Flame Test** involves the most fundamental form of **atomic emission spectroscopy**.
-当金属离子或其化合物被引入火焰时，能量从火焰传递到金属原子，使原子外层的**电子从基态 (ground state) 跃迁到激发态 (excited state)**：
-When a metal ion or its compound is introduced into a flame, energy is transferred from the flame to the metal atoms, causing**outer-shell electrons** to **transition from the ground state to an excited state**:
-$$\text{M}(g) + \text{能量} \rightarrow \text{M}^*(g)$$
-激发态原子的寿命极短（约 $10^{-8}\,\text{s}$），电子会**自发辐射 (spontaneous emission)** 回基态，释放出多余的能量：
-Excited state atoms have an extremely short lifetime (approximately $10^{-8}\,\text{s}$). The electrons return to the ground state via **spontaneous emission**, releasing the excess energy:
-$$\text{M}^*(g) \rightarrow \text{M}(g) + h\nu$$
-根据**普朗克关系式 (Planck's relation)**，释放光子的能量与频率之间的关系为：
-According to **Planck's relation**, the relationship between the energy of the emitted photon and its frequency is:
-$$E = h\nu = \frac{hc}{\lambda}$$
-其中：
-- $E$ = 光子能量 (J)
-- $h$ = 普朗克常数 ($6.626 \times 10^{-34}\,\text{J}\cdot\text{s}$)
-- $\nu$ = 光频率 (Hz)
-- $c$ = 光速 ($3.00 \times 10^8\,\text{m/s}$)
-- $\lambda$ = 光波长 (m)
-Where:
-- $E$ = photon energy (J)
-- $h$ = Planck's constant ($6.626 \times 10^{-34}\,\text{J}\cdot\text{s}$)
-- $\nu$ = light frequency (Hz)
-- $c$ = speed of light ($3.00 \times 10^8\,\text{m/s}$)
-- $\lambda$ = light wavelength (m)
-每种金属元素的**电子能级结构是唯一的**（由其核电荷数和电子排布决定），因此跃迁时释放的光子具有**特征波长**，表现为**特征火焰颜色**：
-Each metallic element has a **unique electronic energy level structure** (determined by its nuclear charge and electron configuration), so the photons emitted during transitions have **characteristic wavelengths**, manifested as **characteristic flame colours**:
+### 12.5.4 焰色测试 (Flame Tests) — 观察与判断
 
-| 金属离子 | 火焰颜色 | 波长 $\lambda$ (nm) | 对应跃迁 |
-|---------|---------|-------------------|---------|
-| $\text{Li}^+$ | **深红色 (crimson)** | ~670 | $2p \rightarrow 2s$ |
-| $\text{Na}^+$ | **黄色 (yellow)** | ~589 (双线) | $3p \rightarrow 3s$ |
-| $\text{K}^+$ | **紫色 (lilac)** | ~768, 404 | $4p \rightarrow 4s$ |
-| $\text{Ca}^{2+}$ | **砖红色 (brick red)** | ~622, 553 | $4p \rightarrow 4s$ |
-| $\text{Ba}^{2+}$ | **苹果绿色 (apple green)** | ~524, 514 | $6p \rightarrow 5d$ |
-| $\text{Cu}^{2+}$ | **蓝绿色 (blue-green)** | ~515, 450 | 多电子跃迁 |
+| 金属离子 | 火焰颜色 |
+|---------|---------|
+| $\text{Li}^+$ | **深红色 (crimson)** |
+| $\text{Na}^+$ | **黄色 (yellow)** |
+| $\text{K}^+$ | **紫色 (lilac)**（透过**钴玻璃**观察——钴玻璃吸收钠杂质产生的黄光） |
+| $\text{Ca}^{2+}$ | **橙红色 (orange-red)** |
+| $\text{Ba}^{2+}$ | **浅绿色 (light green)** |
+| $\text{Cu}^{2+}$ | **蓝绿色 (blue-green)** |
 
-| Metal Ion | Flame Colour | Wavelength $\lambda$ (nm) | Corresponding Transition |
-|-----------|-------------|--------------------------|------------------------|
-| $\text{Li}^+$ | **Crimson** | ~670 | $2p \rightarrow 2s$ |
-| $\text{Na}^+$ | **Yellow** | ~589 (doublet) | $3p \rightarrow 3s$ |
-| $\text{K}^+$ | **Lilac** | ~768, 404 | $4p \rightarrow 4s$ |
-| $\text{Ca}^{2+}$ | **Brick red** | ~622, 553 | $4p \rightarrow 4s$ |
-| $\text{Ba}^{2+}$ | **Apple green** | ~524, 514 | $6p \rightarrow 5d$ |
-| $\text{Cu}^{2+}$ | **Blue-green** | ~515, 450 | Multiple electron transitions |
-**为什么钠的黄色最亮？**
-钠的 $3p \rightarrow 3s$ 跃迁对应的两条谱线（$589.0\,\text{nm}$ 和 $589.6\,\text{nm}$，称为**钠D线**）恰好处于人眼视觉敏感度最高的光谱区域。同时，钠原子的电离能相对较低，容易被激发，因此即使样品中含有微量钠杂质，其黄色也会**掩盖其他元素的颜色**。这就是为什么在观察钾的紫色时必须透过**钴玻璃 (cobalt glass)**——钴玻璃吸收黄光而允许紫光通过。
-**Why is the yellow colour of sodium the brightest?**
-The two spectral lines (589.0 nm and 589.6 nm, known as the **sodium D-lines**) corresponding to the $3p \rightarrow 3s$ transition in sodium happen to fall within the region of highest human visual sensitivity. Moreover, sodium atoms have a relatively low ionisation energy and are easily excited. Therefore, even trace amounts of sodium impurity in a sample can **overwhelm the colours of other elements**. This is why **cobalt glass** must be used when observing potassium's lilac colour — cobalt glass absorbs yellow light while allowing purple light to pass through.
+| Metal Ion | Flame Colour |
+|-----------|-------------|
+| $\text{Li}^+$ | **Crimson** (red) |
+| $\text{Na}^+$ | **Yellow** |
+| $\text{K}^+$ | **Lilac** (viewed through cobalt glass — the glass absorbs the yellow of any sodium impurity) |
+| $\text{Ca}^{2+}$ | **Orange-red** |
+| $\text{Ba}^{2+}$ | **Light green** |
+| $\text{Cu}^{2+}$ | **Blue-green** |
+**实操要点**：钠是最常见的杂质，其黄色会掩盖其他元素的颜色，因此观察钾的紫色时必须透过**钴玻璃 (cobalt glass)**——钴玻璃吸收黄光而允许紫光通过。
+**Practical point**: sodium is the most common impurity and its yellow colour overpowers the colours of other elements, so potassium's lilac colour must be observed **through cobalt glass**, which absorbs the yellow light.
 
 ### 12.5.5 气体鉴定的化学原理 (Chemical Principles of Gas Identification)
 #### 氨气 ($\text{NH}_3$)
@@ -764,7 +658,7 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 | 锥形瓶 (Conical flask) | 圆锥形，平底 | 滴定反应容器、摇动混合 | 可用于加热（垫石棉网）；滴定专用 |
 | 圆底烧瓶 (Round-bottom flask) | 球形，圆底 | 回流、蒸馏 | 加热需垫石棉网或用水浴；不可直接明火 |
 | 量筒 (Measuring cylinder) | 圆柱形量具 | 量取液体体积 | 不可加热；读数时视线与凹液面最低点平齐 |
-| 滴定管 (Burette) | 细长，有活塞 | 精确量取滴加液体（精度 0.05 cm³） | 使用前润洗；排气泡；读数估读至 0.01 cm³ |
+| 滴定管 (Burette) | 细长，有活塞 | 精确量取滴加液体（精度 0.05 cm³） | 使用前润洗；排气泡；读数记至 0.05 cm³ |
 | 移液管 (Pipette) | 细长，中间膨大 | 精确量取固定体积液体 | 用洗耳球吸液；最后残留液不可吹出 |
 | 容量瓶 (Volumetric flask) | 梨形，细颈 | 配制精确浓度溶液 | 定容时视线平齐刻度线；摇匀后再定容 |
 | 漏斗 (Funnel) | 锥形 | 过滤、转移液体 | 过滤时"一贴二低三靠" |

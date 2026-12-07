@@ -5,19 +5,10 @@
 ## 10.1 水（Water）
 
 ### 10.1.1 水的化学本质与分子结构 (The Chemical Nature and Molecular Structure of Water)
-水是地球上最普通的物质，但其化学性质却极为特殊。水分子由两个氢原子和一个氧原子通过**极性共价键**结合而成，键角约为 $104.5^\circ$，呈**V形（弯曲形）**分子构型。
-Water is the most common substance on Earth, yet its chemical properties are exceptionally unique. A water molecule consists of two hydrogen atoms and one oxygen atom joined by **polar covalent bonds**, with a bond angle of approximately $104.5^\circ$, forming a **V-shaped (bent) molecular geometry**.
-$$\text{H}—\text{O}—\text{H} \quad \text{键角} \approx 104.5^\circ$$
-水的极性的根源在于**电负性差异**：氧原子的电负性（约 3.44）远大于氢原子（约 2.20），因此在 O—H 共价键中，共用电子对**偏向**氧原子一侧，使氧原子带有部分负电荷 ($\delta^-$)，氢原子带有部分正电荷 ($\delta^+$)。这种电荷分布的不均匀使水分子成为**极性分子**。
-The origin of water's polarity lies in **electronegativity differences**: the electronegativity of oxygen (approximately 3.44) is much greater than that of hydrogen (approximately 2.20). Therefore, in the O—H covalent bond, the shared electron pair is **pulled** towards the oxygen atom, giving the oxygen atom a partial negative charge ($\delta^-$) and each hydrogen atom a partial positive charge ($\delta^+$). This uneven charge distribution makes water a **polar molecule**.
-更重要的是，水分子之间存在**氢键 (Hydrogen Bonding)**——这是一种比普通分子间作用力强得多的**特殊分子间力**。一个水分子中带 $\delta^+$ 的氢原子与相邻水分子中带 $\delta^-$ 的氧原子之间的静电吸引力即氢键。正是氢键的存在，赋予了水许多反常的物理性质：
-- 水的熔点（0°C）和沸点（100°C）远高于同族氢化物（如 $\text{H}_2\text{S}$ 沸点仅 $-60^\circ\text{C}$）
-- 水的**比热容极大**（约 $4.18 \text{ J/g}·\text{K}$），使其成为极好的热量缓冲剂
-- 冰的密度**小于**液态水（冰浮于水上），这是由于冰的氢键晶格中分子间留有较大空隙
-More importantly, **hydrogen bonding** exists between water molecules — a **special type of intermolecular force** much stronger than ordinary van der Waals forces. The $\delta^+$ hydrogen atom of one water molecule experiences electrostatic attraction to the $\delta^-$ oxygen atom of a neighbouring water molecule. It is the presence of hydrogen bonds that gives water its many anomalous physical properties:
-- Water's melting point (0°C) and boiling point (100°C) are far higher than those of its Group VI hydrides (e.g., $\text{H}_2\text{S}$ boils at only $-60^\circ\text{C}$)
-- Water has an **exceptionally high specific heat capacity** (approximately $4.18 \text{ J/g}·\text{K}$), making it an excellent thermal buffer
-- Ice is **less dense** than liquid water (ice floats), because the hydrogen-bonded crystal lattice of ice leaves relatively large gaps between molecules
+水是地球上最普通的物质，但其化学性质却极为特殊。水分子由两个氢原子和一个氧原子通过**极性共价键**结合而成，呈**V形（弯曲形）**分子构型。
+Water is the most common substance on Earth, yet its chemical properties are exceptionally unique. A water molecule consists of two hydrogen atoms and one oxygen atom joined by **polar covalent bonds**, forming a **V-shaped (bent) molecular geometry**.
+水的极性的根源在于**电负性差异**：氧原子的电负性远大于氢原子，因此在 O—H 共价键中，共用电子对**偏向**氧原子一侧，使氧原子带有部分负电荷 ($\delta^-$)，氢原子带有部分正电荷 ($\delta^+$)。这种电荷分布的不均匀使水分子成为**极性分子**。
+The origin of water's polarity lies in **electronegativity differences**: the electronegativity of oxygen is much greater than that of hydrogen. Therefore, in the O—H covalent bond, the shared electron pair is **pulled** towards the oxygen atom, giving the oxygen atom a partial negative charge ($\delta^-$) and each hydrogen atom a partial positive charge ($\delta^+$). This uneven charge distribution makes water a **polar molecule**.
 
 ### 10.1.2 水的检测——化学方法的原理 (Testing for Water — The Principles of Chemical Methods)
 教学大纲要求掌握两种化学检测水的测试方法，其原理都是基于**水合反应 (Hydration)** 导致的**颜色变化**。
@@ -28,8 +19,7 @@ The syllabus requires two chemical tests for water, both based on **hydration re
 Anhydrous copper(II) sulfate is a white powder with the chemical formula $\text{CuSO}_4$ (anhydrous form). When it comes into contact with water, it absorbs water molecules to form **blue hydrated copper(II) sulfate crystals**:
 $$\text{CuSO}_4(s) + 5\text{H}_2\text{O}(l) \rightarrow \text{CuSO}_4 \cdot 5\text{H}_2\text{O}(s)$$
 $$\text{白色} \rightarrow \text{蓝色}$$
-颜色变化的微观本质：在无水 $\text{CuSO}_4$ 中，$\text{Cu}^{2+}$ 离子的配位环境使其对光的吸收特性表现为白色；当水分子与 $\text{Cu}^{2+}$ 离子结合形成水合离子后，其电子结构发生变化，选择性地吸收橙红色光，反射蓝光，故呈现蓝色。
-The microscopic essence of the colour change: In anhydrous $\text{CuSO}_4$, the electron configuration of the $\text{Cu}^{2+}$ ion determines its light absorption properties, appearing white. When water molecules coordinate with the $\text{Cu}^{2+}$ ion to form the $[\text{Cu}(\text{H}_2\text{O})_4]^{2+}$ complex ion, the ligand field alters the d-orbital energy-level splitting of $\text{Cu}^{2+}$, causing it to selectively absorb orange-red light and reflect blue light — hence the blue appearance.
+
 **方法二：无水氯化钴 (Anhydrous Cobalt(II) Chloride)**
 **Method 2: Anhydrous Cobalt(II) Chloride**
 无水氯化钴为蓝色固体（或蓝色试纸），遇水后发生水合反应：
@@ -49,13 +39,8 @@ Thus, both substances serve as indicators for water and can also be used to dete
 **Melting point and boiling point** are physical criteria for judging the purity of a substance. A pure substance has a **definite and sharp** melting point and boiling point. For pure water:
 - **Melting Point**: $0^\circ\text{C}$ (the temperature of an ice-water mixture stays constant at 0°C until all ice has melted)
 - **Boiling Point**: $100^\circ\text{C}$ (at standard atmospheric pressure)
-当水中含有杂质时，会发生**凝固点下降 (Freezing Point Depression)** 和**沸点上升 (Boiling Point Elevation)** 现象。杂质的加入扰乱了有序的晶格形成过程，使水需要在更低的温度才能凝固；同时，杂质降低了溶剂（水）的蒸气压，使水需要在更高的温度才能达到与外界相等的气压（即沸点升高）。
-When water contains impurities, **Freezing Point Depression** and **Boiling Point Elevation** occur. Impurities disrupt the ordered crystal lattice formation, requiring a lower temperature for the water to freeze. At the same time, impurities lower the vapour pressure of the solvent (water), requiring a higher temperature for the solution's vapour pressure to equal the external pressure (i.e., its boiling point).
-这背后的热力学原理可以用 **Raoult 定律**来理解：
-The thermodynamic principle behind this can be understood via **Raoult's Law**:
-$$P_{\text{solution}} = X_{\text{solvent}} \times P^\circ_{\text{solvent}}$$
-其中 $P_{\text{solution}}$ 为溶液的蒸气压，$X_{\text{solvent}}$ 为溶剂的摩尔分数，$P^\circ_{\text{solvent}}$ 为纯溶剂的蒸气压。当溶质存在时，$X_{\text{solvent}} < 1$，因此 $P_{\text{solution}} < P^\circ_{\text{solvent}}$，溶液需要更高的温度才能达到沸点。
-where $P_{\text{solution}}$ is the vapour pressure of the solution, $X_{\text{solvent}}$ is the mole fraction of the solvent, and $P^\circ_{\text{solvent}}$ is the vapour pressure of the pure solvent. When a solute is present, $X_{\text{solvent}} < 1$, so $P_{\text{solution}} < P^\circ_{\text{solvent}}$, and the solution requires a higher temperature to reach its boiling point.
+含有溶解杂质的水**不再具有确定的熔点与沸点**：这种水在 0°C 以下熔化、在 100°C 以上沸腾；而纯水在标准大气压下恰好在 0°C 熔化、在 100°C 沸腾。
+Water containing dissolved impurities does **not** melt or boil sharply: such water melts below 0°C and boils above 100°C, whereas a pure sample melts at exactly 0°C and boils at exactly 100°C at standard atmospheric pressure.
 因此，通过测量水的熔点和沸点，如果发现熔点低于 0°C 或沸点高于 100°C，即可判断水含有杂质，不纯。
 Therefore, by measuring the melting point and boiling point of water — if the melting point is below 0°C or the boiling point is above 100°C — the water can be judged to contain impurities and is not pure.
 
@@ -86,12 +71,12 @@ Oxygen molecules dissolved in water mainly come from:
 Dissolved oxygen is **essential** for aquatic ecosystems: aquatic animals (fish, crustaceans, etc.) use dissolved oxygen for respiration through their gills. When dissolved oxygen levels fall below $2 \text{ mg/L}$, most fish cannot survive, leading to **fish kills**.
 **（二）金属化合物 (Metal Compounds)**
 **(2) Metal Compounds**
-金属化合物来源于岩石的风化、矿物溶解以及工业排放。某些金属离子（如 $\text{Fe}^{2+}, \text{Zn}^{2+}, \text{Mg}^{2+}$）是水生生物体内多种酶的**必需微量元素**，是维持生命活动的**有益**成分。然而，**重金属离子**（如 $\text{Pb}^{2+}, \text{Hg}^{2+}, \text{Cd}^{2+}$）即使浓度极低也具有**高毒性**，因为这些重金属离子能与生物体内的蛋白质和酶中的硫基 ($-\text{SH}$) 结合，使酶失活，对水生生物和通过饮水或食物链接触的人类造成严重健康危害。
-Metal compounds originate from rock weathering, mineral dissolution, and industrial discharges. Certain metal ions (such as $\text{Fe}^{2+}, \text{Zn}^{2+}, \text{Mg}^{2+}$) are **essential trace elements** for enzymes in aquatic organisms and are **beneficial** for sustaining life. However, **heavy metal ions** (such as $\text{Pb}^{2+}, \text{Hg}^{2+}, \text{Cd}^{2+}$) are **highly toxic** even at very low concentrations, because these heavy metal ions can bind to the thiol groups ($-\text{SH}$) in proteins and enzymes within organisms, causing enzyme deactivation. This poses serious health risks to aquatic life and to humans through drinking water or the food chain.
+金属化合物来源于岩石的风化、矿物溶解以及工业排放。某些金属离子（如 $\text{Fe}^{2+}, \text{Zn}^{2+}, \text{Mg}^{2+}$）是水生生物体内多种酶的**必需微量元素**，是维持生命活动的**有益**成分。然而，**重金属离子**（如 $\text{Pb}^{2+}, \text{Hg}^{2+}, \text{Cd}^{2+}$）即使浓度极低也具有**高毒性**，对水生生物和通过饮水或食物链接触的人类造成严重危害。
+Metal compounds originate from rock weathering, mineral dissolution, and industrial discharges. Certain metal ions (such as $\text{Fe}^{2+}, \text{Zn}^{2+}, \text{Mg}^{2+}$) are **essential trace elements** for enzymes in aquatic organisms and are **beneficial** for sustaining life. However, **heavy metal ions** (such as $\text{Pb}^{2+}, \text{Hg}^{2+}, \text{Cd}^{2+}$) are **highly toxic** even at very low concentrations, posing serious risks to aquatic life and to humans through drinking water or the food chain.
 **（三）塑料 (Plastics)**
 **(3) Plastics**
-塑料是人工合成的高分子聚合物，进入水体后会分解为**微塑料 (Microplastics)**——直径小于 5 mm 的小颗粒。微塑料可被水生生物误食，在消化道中聚集，造成物理性损伤，同时微塑料表面还可吸附水中的有毒污染物，沿**食物链 (Food Chain)** 逐级富集，最终危害处于食物链顶端的人类健康。
-Plastics are synthetic high-molecular-weight polymers that enter water bodies and break down into **microplastics** — particles smaller than 5 mm in diameter. Microplastics can be ingested by aquatic organisms, accumulating in their digestive tracts and causing physical damage. At the same time, the surface of microplastics can adsorb toxic pollutants from the water, which then undergo **biomagnification** along the **food chain**, ultimately endangering the health of humans at the top of the food chain.
+塑料是人工合成的高分子聚合物，进入水体后会分解为**微塑料 (Microplastics)**——直径小于 5 mm 的小颗粒。微塑料可被水生生物误食，在消化道中聚集，造成物理性损伤。
+Plastics are synthetic high-molecular-weight polymers that enter water bodies and break down into **microplastics** — particles smaller than 5 mm in diameter. Microplastics can be ingested by aquatic organisms, accumulating in their digestive tracts and causing physical damage.
 **（四）污水 (Sewage)**
 **(4) Sewage**
 生活污水含有有机物、微生物等。未经处理的污水排入水体，其中的**有害微生物**（如细菌、病毒、寄生虫）可引发**水媒疾病**（如霍乱、伤寒、痢疾）。此外，污水中的有机物被微生物分解时会大量消耗水中的溶解氧，导致**缺氧**。
@@ -116,17 +101,17 @@ Water is directed into settling tanks where the flow velocity is reduced, allowi
 **Step 2: Carbon Treatment**
 目的：**去除异味和异色**
 **Purpose**: **Removal of tastes and odours**
-水通过活性炭（Activated Carbon）层。活性炭具有极大的**比表面积**（每克可达 500–1500 m²），其表面大量的微孔结构通过**物理吸附 (Physical Adsorption)** 作用吸附水中的有机分子、余氯残余以及产生异味的化合物。这是**表面吸附**过程，不是化学反应。
-Water passes through a bed of **Activated Carbon**. Activated carbon has an extremely large **specific surface area** (up to 500–1500 m² per gram), and its extensive network of micropores adsorbs organic molecules, residual chlorine, and odour-causing compounds through **physical adsorption** — a surface phenomenon, not a chemical reaction.
+水通过活性炭（Activated Carbon）层。活性炭具有极大的**比表面积**，其表面大量的微孔结构通过**物理吸附 (Physical Adsorption)** 作用吸附水中的有机分子、余氯残余以及产生异味的化合物。这是**表面吸附**过程，不是化学反应。
+Water passes through a bed of **Activated Carbon**. Activated carbon has an extremely large **specific surface area**, and its extensive network of micropores adsorbs organic molecules, residual chlorine, and odour-causing compounds through **physical adsorption** — a surface phenomenon, not a chemical reaction.
 **第三步：氯化消毒 (Chlorination)**
 **Step 3: Chlorination**
 目的：**杀灭有害微生物**
 **Purpose**: **Killing harmful microorganisms**
 向水中通入氯气 ($\text{Cl}_2$) 或次氯酸钠 ($\text{NaClO}$)。氯与水反应生成**次氯酸 (Hypochlorous acid)**：
 Chlorine gas ($\text{Cl}_2$) or sodium hypochlorite ($\text{NaClO}$) is added to the water. Chlorine reacts with water to form **hypochlorous acid**:
-$$\text{Cl}_2 + \text{H}_2\text{O} \rightarrow \text{HCl} + \text{HOCl}$$
-次氯酸 ($\text{HOCl}$) 是一种强氧化剂，能穿透微生物的细胞壁，破坏其酶系统和遗传物质，从而杀死细菌、病毒等病原体。这是**化学消毒**过程，确保饮用水的微生物安全性。
-Hypochlorous acid ($\text{HOCl}$) is a powerful oxidising agent that can penetrate microbial cell walls, destroy their enzyme systems and genetic material, thereby killing bacteria, viruses, and other pathogens. This is a **chemical disinfection** process that ensures the microbiological safety of drinking water.
+$$\text{Cl}_2(aq) + \text{H}_2\text{O}(l) \rightleftharpoons \text{HCl}(aq) + \text{HOCl}(aq)$$
+水中生成的含氯物种（主要是次氯酸 $\text{HOCl}$）能杀灭细菌、病毒等病原体，因此氯化消毒是保证饮用水微生物安全的步骤。
+The chlorine species formed in the water, mainly hypochlorous acid ($\text{HOCl}$), kills bacteria, viruses and other pathogens, so chlorination is the step that makes the drinking water microbiologically safe.
 
 ## 10.2 肥料（Fertilisers）
 
@@ -215,10 +200,10 @@ $$\text{CH}_4 + \frac{3}{2}\text{O}_2 \rightarrow \text{CO} + 2\text{H}_2\text{O
 更一般地，对于碳含量高的燃料（如煤）：
 More generally, for carbon-rich fuels such as coal:
 $$\text{C} + \frac{1}{2}\text{O}_2 \rightarrow \text{CO}$$
-$\text{CO}$ 是**无色、无味、有毒**的气体。其毒性机制是：$\text{CO}$ 与血液中的**血红蛋白 (Hemoglobin)** 的结合能力是氧气的约 **250 倍**。$\text{CO}$ 一旦与血红蛋白结合形成**碳氧血红蛋白 (Carboxyhemoglobin)**，就会占据本该与 $\text{O}_2$ 结合的位置，导致血液的**携氧能力大幅下降**，使组织和器官缺氧。轻度中毒引起头痛、头晕，重度中毒可在几分钟内致命。
-$\text{CO}$ is a **colourless, odourless, toxic** gas. Its toxicity mechanism is: $\text{CO}$ binds to **haemoglobin** in the blood approximately **250 times more strongly** than oxygen does. Once $\text{CO}$ binds to haemoglobin to form **carboxyhaemoglobin**, it occupies the sites that should carry $\text{O}_2$, drastically **reducing the blood's oxygen-carrying capacity**, leading to oxygen deprivation in tissues and organs. Mild poisoning causes headaches and dizziness; severe poisoning can be fatal within minutes.
-**颗粒物 (Particulates)** 是未燃烧的碳颗粒（烟尘），直径极小（PM10 和 PM2.5 指的是直径 $\leq 10 \mu\text{m}$ 和 $\leq 2.5 \mu\text{m}$ 的颗粒）。这些微小颗粒可深入肺部，**增加呼吸系统疾病（如哮喘、支气管炎）和肺癌的风险**。
-**Particulates** are unburned carbon particles (soot), extremely small in size (PM10 and PM2.5 refer to particles with diameters $\leq 10 \mu\text{m}$ and $\leq 2.5 \mu\text{m}$, respectively). These fine particles can penetrate deep into the lungs, **increasing the risk of respiratory diseases (such as asthma, bronchitis) and lung cancer**.
+$\text{CO}$ 是**无色、无味、有毒**的气体。其毒性机制是：$\text{CO}$ 与血液中的**血红蛋白 (Hemoglobin)** 的结合能力远强于氧气。$\text{CO}$ 一旦与血红蛋白结合形成**碳氧血红蛋白 (Carboxyhemoglobin)**，就会占据本该与 $\text{O}_2$ 结合的位置，导致血液的**携氧能力大幅下降**，使组织和器官缺氧。轻度中毒引起头痛、头晕，重度中毒可在几分钟内致命。
+$\text{CO}$ is a **colourless, odourless, toxic** gas. Its toxicity mechanism is: $\text{CO}$ binds to **haemoglobin** in the blood far more strongly than oxygen does. Once $\text{CO}$ binds to haemoglobin to form **carboxyhaemoglobin**, it occupies the sites that should carry $\text{O}_2$, drastically **reducing the blood's oxygen-carrying capacity**, leading to oxygen deprivation in tissues and organs. Mild poisoning causes headaches and dizziness; severe poisoning can be fatal within minutes.
+**颗粒物 (Particulates)** 是未燃烧的碳颗粒（烟尘），颗粒极小，可深入肺部，**增加呼吸系统疾病（如哮喘、支气管炎）和肺癌的风险**。
+**Particulates** are unburned carbon particles (soot) that are fine enough to penetrate deep into the lungs, **increasing the risk of respiratory diseases (such as asthma, bronchitis) and lung cancer**.
 #### （三）甲烷 ($\text{CH}_4$)
 **形成机制——生物分解**
 **Formation Mechanism — Biological Decomposition**
@@ -232,8 +217,8 @@ Methane is the **main component of natural gas**. Atmospheric methane mainly com
 - **Landfill sites**: Organic waste decomposes under oxygen-deficient conditions
 **环境效应——强温室气体**
 **Environmental Effect — Potent Greenhouse Gas**
-甲烷的温室效应强度（即全球变暖潜能值，GWP）是 $\text{CO}_2$ 的约 **25 倍**。虽然大气中甲烷浓度远低于 $\text{CO}_2$，但其极强的红外吸收能力使其对温室效应的贡献不容忽视。
-The greenhouse effect intensity (Global Warming Potential, GWP) of methane is approximately **25 times that of $\text{CO}_2$**. Although the atmospheric concentration of methane is far lower than that of $\text{CO}_2$, its extremely strong infrared absorption capacity makes its contribution to the greenhouse effect non-negligible.
+单分子比较，甲烷吸收红外辐射的能力远强于 $\text{CO}_2$。虽然大气中甲烷浓度远低于 $\text{CO}_2$，但其对温室效应的贡献仍不容忽视。
+Molecule for molecule, methane absorbs infrared radiation far more strongly than $\text{CO}_2$ does. Although the atmospheric concentration of methane is far lower than that of $\text{CO}_2$, its contribution to the greenhouse effect is still significant.
 #### （四）氮氧化物 ($\text{NO}_x$)
 **形成机制——高温固氮**
 **Formation Mechanism — High-Temperature Fixation**
@@ -258,8 +243,8 @@ Nitric acid falls with rain as a component of **acid rain**. Acid rain can have 
 ### 10.3.3 温室效应的详细机制 (Detailed Mechanism of the Greenhouse Effect)
 教学大纲的 Supplement 部分要求理解温室气体导致全球变暖的**具体机制**：
 The Supplement section of the syllabus requires understanding the **specific mechanism** by which greenhouse gases cause global warming:
-温室效应并非近期才出现——实际上，地球的大气层一直存在温室效应，它使地球平均温度从约 $-18^\circ\text{C}$（无大气时的理论值）提升到约 $+15^\circ\text{C}$，为生命提供了适宜的环境。问题是**人类活动大大增强了这一效应**。
-The greenhouse effect is not a recent phenomenon — in fact, Earth's atmosphere has always had a greenhouse effect. It raises the Earth's average temperature from approximately $-18^\circ\text{C}$ (the theoretical value without an atmosphere) to approximately $+15^\circ\text{C}$, creating a habitable climate for life. The problem is that **human activities have greatly intensified this effect**.
+温室效应并非近期才出现——实际上，地球的大气层一直存在温室效应，它使地球表面远比没有大气层时温暖，为生命提供了适宜的环境。问题是**人类活动大大增强了这一效应**。
+The greenhouse effect is not a recent phenomenon — in fact, Earth's atmosphere has always had a greenhouse effect. It keeps the Earth's surface far warmer than it would be with no atmosphere, creating a habitable climate for life. The problem is that **human activities have greatly intensified this effect**.
 **能量传递链**分为以下三个步骤：
 The **energy transfer chain** consists of the following three steps:
 **步骤 1：太阳辐射（短波）到达地球**
@@ -279,8 +264,8 @@ Expressed in terms of energy balance:
 $$\text{净地表温度} \propto \text{吸收的太阳辐射} - \text{向太空的净热辐射}$$
 温室气体浓度的增加，减少了等式右边的第二项（向太空的净热辐射），因此净效应是地表温度升高。
 Increasing greenhouse gas concentrations reduces the second term on the right (net heat radiation to space), so the net effect is a rise in surface temperature.
-化合物分子的**振动模式**决定了其吸收红外辐射的能力。$\text{CO}_2$ 是非线性三原子分子，具有多种振动方式（对称伸缩、不对称伸缩、弯曲振动），这些振动模式的能量恰好对应红外辐射的波长范围。$\text{CH}_4$ 具有更多的振动模式，因此其单分子吸收红外辐射的能力更强（约为 $\text{CO}_2$ 的 25 倍），虽然其大气浓度远低于 $\text{CO}_2$。
-The **vibrational modes** of a molecule determine its ability to absorb infrared radiation. $\text{CO}_2$ is a linear triatomic molecule with several vibrational modes (symmetric stretching, asymmetric stretching, and bending), whose energies correspond precisely to the wavelengths of infrared radiation. $\text{CH}_4$ has even more vibrational modes, so its single-molecule capacity to absorb infrared radiation is stronger (approximately 25 times that of $\text{CO}_2$), although its atmospheric concentration is much lower than that of $\text{CO}_2$.
+$\text{CO}_2$ 是**直线形 (linear)** 三原子分子；单个 $\text{CH}_4$ 分子吸收红外辐射的能力更强，但其大气浓度远低于 $\text{CO}_2$。
+$\text{CO}_2$ is a **linear** triatomic molecule; a $\text{CH}_4$ molecule absorbs infrared radiation even more strongly, although its atmospheric concentration is much lower than that of $\text{CO}_2$.
 
 ### 10.3.4 解决环境问题的策略 (Strategies for Addressing Environmental Issues)
 教学大纲要求了解针对不同环境问题的**应对策略**及其化学原理。
@@ -295,8 +280,8 @@ $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{\text{光, 叶绿素}} \text{C
 Each mole of glucose produced fixes 6 moles of $\text{CO}_2$ (approximately 264 g). Forests are therefore known as **carbon sinks** — natural systems that absorb and store carbon from the atmosphere.
 **（2）减少畜牧业 (Reduction in Livestock Farming)**
 **(2) Reduction in Livestock Farming**
-反刍动物在消化过程中产生大量甲烷（通过肠道发酵和粪便分解）。减少畜牧业可降低甲烷排放，而甲烷的温室效应强度是 $\text{CO}_2$ 的约 25 倍，因此减少甲烷对减缓短期气候变暖非常有效。
-Ruminant animals produce large amounts of methane during digestion (through enteric fermentation and manure decomposition). Reducing livestock farming can lower methane emissions. Since methane's greenhouse effect intensity is about 25 times that of $\text{CO}_2$, reducing methane is highly effective for slowing short-term climate warming.
+反刍动物在消化过程中产生大量甲烷（通过肠道发酵和粪便分解）。减少畜牧业可降低甲烷排放；由于甲烷单分子吸收红外辐射的能力远强于 $\text{CO}_2$，减少甲烷对减缓短期气候变暖十分有效。
+Ruminant animals produce large amounts of methane during digestion (through enteric fermentation and manure decomposition). Reducing livestock farming can lower methane emissions. Since a methane molecule absorbs infrared radiation far more strongly than a $\text{CO}_2$ molecule, reducing methane is highly effective for slowing short-term climate warming.
 **（3）减少化石燃料使用 (Decreasing Use of Fossil Fuels)**
 **(3) Decreasing Use of Fossil Fuels**
 化石燃料（煤、石油、天然气）的燃烧是 $\text{CO}_2$ 的主要人为来源。减少使用意味着直接减少碳排放。
@@ -305,10 +290,8 @@ The combustion of fossil fuels (coal, oil, natural gas) is the main human source
 **(4) Increasing Use of Hydrogen and Renewable Energy**
 - **氢能**：氢气燃烧的唯一产物是水，**完全零碳排放**：
   $$2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$$
-  但需要注意，工业生产氢气的主要方法（蒸汽重整法）目前仍依赖化石燃料并排放 $\text{CO}_2$，因此真正意义上的"绿色氢能"还需要使用可再生能源进行电解水制氢。
 - **Hydrogen energy**: The only product of hydrogen combustion is water — **completely carbon-free**:
   $$2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$$
-  However, it should be noted that the current industrial method for producing hydrogen (steam reforming) still relies on fossil fuels and emits $\text{CO}_2$. Truly "green hydrogen" requires using renewable energy for water electrolysis.
 - **可再生能源**：风能、太阳能、水能、地热能等不涉及燃烧，因此不产生 $\text{CO}_2$。它们将自然界中持续存在的能量流转化为可利用的电能或热能。
 - **Renewable energy**: Wind, solar, hydroelectric, and geothermal energy involve no combustion and therefore produce no $\text{CO}_2$. They convert naturally occurring energy flows into usable electrical or thermal energy.
 #### 针对酸雨的策略
@@ -330,8 +313,8 @@ Catalytic converters installed in vehicle exhaust systems use precious metals su
 By **simultaneously carrying out oxidation and reduction reactions**, the catalytic converter converts three major pollutants into harmless substances, making it a key technology for controlling vehicle exhaust emissions.
 **（2）使用低硫燃料 (Low-sulfur Fuels)**
 **(2) Using Low-Sulfur Fuels**
-通过**加氢脱硫 (Hydrodesulfurization)** 等工艺，在精炼石油过程中去除燃料中的硫化合物，从而在源头上减少 $\text{SO}_2$ 的生成。例如，公路用柴油和汽油的硫含量标准已从早期的几百 ppm 降至现代的 10 ppm 以下。
-Through processes such as **hydrodesulfurisation**, sulfur compounds are removed from fuels during oil refining, thereby reducing $\text{SO}_2$ formation at the source. For example, the sulfur content standard for road diesel and gasoline has been reduced from several hundred ppm to below 10 ppm in modern fuels.
+通过**加氢脱硫 (Hydrodesulfurization)** 等工艺，在精炼石油过程中去除燃料中的硫化合物，从而在源头上减少 $\text{SO}_2$ 的生成。现代车用燃料的硫含量已远低于过去。
+Through processes such as **hydrodesulfurisation**, sulfur compounds are removed from fuels during oil refining, thereby reducing $\text{SO}_2$ formation at the source. Modern road fuels contain far less sulfur than those sold in the past.
 **（3）烟气脱硫 (Flue Gas Desulfurisation, FGD)**
 **(3) Flue Gas Desulfurisation (FGD)**
 在燃煤发电厂的烟道中，使用**氧化钙 (Calcium Oxide, $\text{CaO}$)** 来吸收 $\text{SO}_2$：
@@ -341,14 +324,10 @@ $$\text{CaO}(s) + \text{SO}_2(g) \rightarrow \text{CaSO}_3(s)$$
 The resulting **calcium sulfite ($\text{CaSO}_3$)** is further oxidised to **calcium sulfate ($\text{CaSO}_4$)** , i.e., **gypsum** — which can be used to produce plasterboard for construction, achieving resource utilisation of waste material.
 
 ### 10.3.5 氮氧化物的形成与催化转化器详细机制 (Detailed Mechanism of Nitrogen Oxide Formation and Catalytic Converter Reactions)
-在 Supplement 级别，需要深入了解 $\text{NO}_x$ 在发动机内的形成机制和催化转化的化学原理。
-At the Supplement level, a deeper understanding of the formation of $\text{NO}_x$ inside engines and the chemistry of catalytic conversion is required.
-汽车发动机燃烧室内温度极高（可达 2500°C），在此高温条件下，空气中的氮气和氧气发生**端热反应 (Thermal NO formation mechanism)**：
-Inside a car engine's combustion chamber, temperatures can reach as high as 2500°C. At such high temperatures, nitrogen and oxygen in the air undergo **thermal NO formation** (the Zeldovich mechanism in simplified form):
-$$\text{N}_2 + \text{O} \rightarrow \text{NO} + \text{N}$$
-$$\text{N} + \text{O}_2 \rightarrow \text{NO} + \text{O}$$
-氮气分子中的 $\text{N} \equiv \text{N}$ 三键键能极高，常温下极稳定，但在高温下（如汽车发动机内）键被打破，N 原子与 O 原子重新结合形成 NO。
-The $\text{N} \equiv \text{N}$ triple bond in the nitrogen molecule is extremely strong (bond energy approximately 941 kJ/mol) and highly stable at room temperature. However, at high temperatures, atomic vibrations intensify, the bond is broken, and N atoms recombine with O atoms to form NO.
+Supplement 部分要求解释氮氧化物在汽车发动机内如何形成，并描述其被催化转化器去除的过程（10.3 LO 8）。
+The Supplement section requires an explanation of how oxides of nitrogen form in car engines and a description of their removal by catalytic converters (10.3 LO 8).
+汽车发动机燃烧室内，空气中的氮气和氧气在高温下直接化合生成 $\text{NO}$，随后在空气中被氧化为 $\text{NO}_2$（见 10.3.2）。
+Inside a car engine's combustion chamber, nitrogen and oxygen from the air combine directly at high temperature to form $\text{NO}$, which is then oxidised to $\text{NO}_2$ in the air (see 10.3.2).
 催化转化器中发生的具体反应：
 The specific reactions occurring inside a catalytic converter:
 $$2\text{CO} + 2\text{NO} \xrightarrow{\text{Pt, Rh}} 2\text{CO}_2 + \text{N}_2$$
@@ -369,9 +348,6 @@ Symbol equation:
 $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{\text{叶绿素, 光能}} \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2$$
 这一反应的本质是**光能转化为化学能**。叶绿素分子吸收特定波长的光（主要是红光和蓝紫光），激发电子到高能态，通过一系列复杂的酶促反应（光合作用的光反应和暗反应阶段），将 $\text{CO}_2$ 还原为碳水化合物。
 The essence of this reaction is the **conversion of light energy into chemical energy**. Chlorophyll molecules absorb light at specific wavelengths (mainly red and blue-violet light), elevating electrons to higher energy states. Through a series of complex enzyme-catalysed reactions (the light-dependent and light-independent stages of photosynthesis), $\text{CO}_2$ is reduced to carbohydrates.
-从能量的角度：
-From an energy perspective:
-$$6\text{CO}_2 + 6\text{H}_2\text{O} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2 \quad \Delta H = +2800 \text{ kJ/mol}$$
 这是一个**高度吸能**的反应，能量来自太阳光。
 This is a **highly endothermic** reaction, with energy supplied by sunlight.
 
@@ -381,7 +357,7 @@ This is a **highly endothermic** reaction, with energy supplied by sunlight.
 
 | 维度 | 核心问题 | 核心答案 |
 |------|---------|---------|
-| **水的化学** | 水的特殊性从何而来？ | 极性分子 + 氢键 → 高比热容、冰浮于水、强溶解能力 |
+| **水的化学** | 水分子为什么是极性的？ | V 形分子 + O、H 电负性差异大 → 极性 O—H 键 → 极性分子，能溶解许多离子化合物 |
 | **水的纯度** | 如何检测和保证水质？ | 化学检测（$\text{CuSO}_4$/$\text{CoCl}_2$ 颜色变化）+ 物理检测（熔沸点）+ 多步处理工艺 |
 | **空气组成** | 清洁空气是什么？ | $\text{N}_2$ 78% + $\text{O}_2$ 21% + Ar 0.9% + $\text{CO}_2$ 0.04% |
 | **污染物来源** | 每种污染物从何而来？ | 完全燃烧→$\text{CO}_2$；不完全燃烧→$\text{CO}$+颗粒物；高温引擎→$\text{NO}_x$；含硫燃料→$\text{SO}_2$；生物分解→$\text{CH}_4$ |

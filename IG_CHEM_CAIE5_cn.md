@@ -2,11 +2,11 @@
 
 ---
 
-## 5.1 能量的本质与化学反应的驱动力 (The Nature of Energy and the Driving Force of Chemical Reactions)
+## 5.1 能量的本质与化学反应中的能量转化 (The Nature of Energy in Chemical Reactions)
 
 ### 5.1.1 化学能：隐藏于化学键中的势能 (Chemical Energy: Potential Energy Hidden in Chemical Bonds)
-宇宙中一切变化都伴随着**能量的转化**。化学反应的底层驱动力，是系统**趋向于最低能量状态**的自然倾向——类似于水总是从高处流向低处。化学反应中所涉及的能量，主要储存于**化学键（chemical bonds）** 之中，以**化学势能（chemical potential energy）** 的形式存在。
-Every change in the universe involves the **transformation of energy**. The underlying driving force of chemical reactions is the natural tendency of a system to move toward its **lowest energy state** — just as water always flows from a higher place to a lower one. The energy involved in chemical reactions is primarily stored within **chemical bonds**, in the form of **chemical potential energy**.
+宇宙中一切变化都伴随着**能量的转化**。化学反应中所涉及的能量，主要储存于**化学键（chemical bonds）** 之中，以**化学势能（chemical potential energy）** 的形式存在。
+Every change in the universe involves the **transformation of energy**. The energy involved in chemical reactions is primarily stored within **chemical bonds**, in the form of **chemical potential energy**.
 当我们说"化学键储存能量"时，需要建立正确的物理图景：
 To build the correct physical picture, we must understand:
 > **断键需要输入能量**（因为克服了原子间的静电吸引力）；
@@ -18,29 +18,7 @@ This seemingly counterintuitive fact is the foundation for understanding all che
 
 ## 5.2 焓与焓变（Enthalpy and Enthalpy Change）
 
-### 5.2.1 焓的定义与物理意义 (Definition and Physical Meaning of Enthalpy)
-**焓（$H$）** 是一个热力学状态函数，定义为系统的内能加上系统体积与外界压强的乘积：
-**Enthalpy ($H$)** is a thermodynamic state function, defined as the internal energy of the system plus the product of the system's volume and the external pressure:
-$$H = U + PV$$
-其中：
-- $H$ = 焓 (enthalpy)
-- $U$ = 内能 (internal energy)
-- $P$ = 压强 (pressure)
-- $V$ = 体积 (volume)
-Where:
-- $H$ = enthalpy
-- $U$ = internal energy
-- $P$ = pressure
-- $V$ = volume
-焓的**绝对值**无法直接测量，我们关心的永远是**焓的变化量**——**焓变（enthalpy change, $\Delta H$）**。
-The **absolute value** of enthalpy cannot be directly measured; what we care about is always the **change in enthalpy** — the **enthalpy change ($\Delta H$)** .
-在**恒压条件**下（绝大多数化学实验的条件），系统吸收或释放的热量 $q_p$ 等于其焓变：
-Under **constant pressure conditions** (the condition for the vast majority of chemical experiments), the heat absorbed or released by the system, $q_p$, equals its enthalpy change:
-$$\Delta H = q_p$$
-这一关系的重要性在于：**通过测量温度变化（即热量变化），我们可以直接获得化学反应的焓变。**
-The importance of this relationship lies in: **by measuring temperature changes (i.e., heat changes), we can directly obtain the enthalpy change of a chemical reaction.**
-
-### 5.2.2 焓变的数学表达与符号约定 (Mathematical Expression and Sign Convention for Enthalpy Change)
+### 5.2.1 焓变的数学表达与符号约定 (Mathematical Expression and Sign Convention for Enthalpy Change)
 对于一个一般化学反应：
 For a general chemical reaction:
 $$\text{Reactants} \rightarrow \text{Products}$$
@@ -67,26 +45,6 @@ The sign convention requires emphasis on **physical intuition**:
 | Energy flow | System → Surroundings | Surroundings → System |
 | Surroundings temperature change | Increases | Decreases |
 | Enthalpy relationship | $H_{\text{products}} < H_{\text{reactants}}$ | $H_{\text{products}} > H_{\text{reactants}}$ |
-
-### 5.2.3 标准焓变与标准状态 (Standard Enthalpy Change and Standard State)
-为了在不同实验之间进行有意义的比较，化学家定义了**标准状态 (standard state)**：
-To make meaningful comparisons between different experiments, chemists define the **standard state**:
-- **温度**：通常为 298 K（25°C）
-- **压强**：100 kPa（1 bar）
-- **浓度**：溶液中溶质的浓度为 1 mol/dm³
-- **物质状态**：最稳定的物理状态
-- **Temperature**: Usually 298 K (25°C)
-- **Pressure**: 100 kPa (1 bar)
-- **Concentration**: 1 mol/dm³ for solutes in solution
-- **Physical state**: The most stable physical state
-标准条件下的焓变记为 $\Delta H^{\ominus}$。常见的标准焓变包括：
-Enthalpy change under standard conditions is denoted $\Delta H^{\ominus}$. Common standard enthalpy changes include:
-- **标准生成焓 $\Delta_f H^{\ominus}$**：由稳定单质生成 1 mol 化合物时的焓变
-- **标准燃烧焓 $\Delta_c H^{\ominus}$**：1 mol 物质完全燃烧时的焓变
-- **标准中和焓 $\Delta_n H^{\ominus}$**：酸和碱中和生成 1 mol 水时的焓变
-- **Standard enthalpy of formation $\Delta_f H^{\ominus}$**: The enthalpy change when 1 mole of a compound is formed from its elements in their standard states
-- **Standard enthalpy of combustion $\Delta_c H^{\ominus}$**: The enthalpy change when 1 mole of a substance is completely burned in excess oxygen
-- **Standard enthalpy of neutralisation $\Delta_n H^{\ominus}$**: The enthalpy change when an acid and a base react to form 1 mole of water
 
 ## 5.3 反应途径图（Reaction Pathway Diagrams）
 
@@ -192,13 +150,6 @@ Key differences:
 - $\Delta H$ is **positive**
 - The transition state is still at the highest energy point
 
-### 5.3.4 反应的可逆性与能量关系 (Reaction Reversibility and Energy Relationships)
-如果一个反应的正向是放热的（$\Delta H < 0$），则其逆向反应必然是吸热的（$\Delta H > 0$），且两者的绝对值相等：
-If the forward reaction is exothermic ($\Delta H < 0$), then the reverse reaction is necessarily endothermic ($\Delta H > 0$), and their absolute values are equal:
-$$\Delta H_{\text{forward}} = -\Delta H_{\text{reverse}}$$
-这一关系直接源于能量守恒：如果正向释放能量，逆向必然吸收相同数量的能量才能回到初始状态。
-This relationship follows directly from the conservation of energy: if the forward direction releases energy, the reverse direction must absorb the same amount of energy to return to the initial state.
-
 ## 5.4 活化能（Activation Energy）—— 反应发生的能量门槛 (Activation Energy — The Energy Threshold for Reactions)
 
 ### 5.4.1 活化能的本质定义 (The Essential Definition of Activation Energy)
@@ -223,28 +174,7 @@ Before the reaction can occur, the chemical bonds in reactants A and B are stabl
 
 This is analogous to pushing a ball over a hill: even if the valley on the other side is lower (lower energy), the ball must first be pushed to the top of the hill before it can roll down. **Activation energy is the height of this "hill."**
 
-### 5.4.3 波尔兹曼分布与能量门槛的关系 (The Boltzmann Distribution and the Energy Threshold)
-在任何给定的温度下，反应体系中粒子的能量分布遵循**麦克斯韦-波尔兹曼分布 (Maxwell-Boltzmann Distribution)**——大部分粒子的动能处于平均动能附近，但有一小部分粒子的动能远高于平均值。温度升高时，高动能粒子的比例急剧增大，因此具备反应能力的粒子比例以指数级增长。这也解释了为什么温度升高 10°C 往往能使反应速率**翻倍**——并非因为粒子运动加快了一倍，而是因为高能粒子的比例发生了指数级的增长。
-At any given temperature, the energy distribution of particles in a reaction system follows the **Maxwell-Boltzmann Distribution**:
-
-
-**Key features of the distribution curve**:
-
-
-1. The total area under the curve represents the total number of particles in the system
-2. The curve is not symmetrical — there is a "tail" extending to the right into the high-energy region
-3. **Only particles with energy $\geq E_a$ can undergo effective collisions**
-
-
-**Changes in the distribution at different temperatures**:
-- When temperature increases, the curve shifts to the right as a whole
-- More particles possess energy $\geq E_a$
-- The area of this region (i.e., the proportion of particles capable of reacting) increases **exponentially**
-
-
-This explains why a 10°C temperature rise often **doubles** the reaction rate — not because particle movement is twice as fast (average kinetic energy only increases by about 3%), but because the proportion of high-energy particles increases exponentially.
-
-### 5.4.4 催化剂与活化能的关系
+### 5.4.3 催化剂与活化能的关系 (The Relationship Between Catalysts and Activation Energy)
 
 **催化剂（Catalyst）** 的核心作用并非"提供能量"，而是**提供了一条不同的、具有更低活化能的反应路径**。
 
@@ -368,155 +298,9 @@ $\Delta H < 0$, so this reaction is **exothermic**.
 - Forming new bonds releases 862 kJ
 - Net release of $862 - 679 = 183$ kJ of energy to the surroundings
 
-### 5.5.6 键能与反应自发性的深层关系 (Deep Relationship Between Bond Energies and Reaction Spontaneity)
-一个反应能否自发发生，取决于两个因素的**竞争**：
-1. **焓变因素**：系统倾向于形成更稳定的（键能更大、能量更低）产物
-2. **动力学因素**：反应物需要克服活化能才能转化为产物
-Whether a reaction can occur spontaneously depends on the **competition** between two factors:
-1. **Enthalpy factor**: Systems tend to form products with stronger (more stable, lower energy) bonds
-2. **Kinetic factor**: Reactions must overcome the activation energy barrier
-键能大小直接影响反应的能量变化，是判断反应放热/吸热的核心依据。
-Bond energy directly determines the energy change of a reaction and is the core basis for judging whether a reaction is exothermic or endothermic.
-一个放热反应（$\Delta H < 0$）意味着生成物的总键能**大于**反应物的总键能，即产物中的化学键**更强**、更稳定。这解释了为什么许多放热反应——如燃烧反应——能够自发进行。
-An exothermic reaction ($\Delta H < 0$) means that the total bond energy of the products is **greater** than that of the reactants — i.e., the bonds in the products are **stronger and more stable**. This explains why many exothermic reactions — such as combustion — can proceed spontaneously.
+## 5.6 能量变化的宏观影响与应用 (The Macroscopic Impact and Applications of Energy Change)
 
-## 5.6 燃烧与中和：两类重要的能量变化 (Combustion and Neutralisation: Two Important Types of Energy Change)
-
-### 5.6.1 燃烧焓（Enthalpy of Combustion）
-**燃烧焓（$\Delta_c H$）** 是 1 mol 物质在过量氧气中**完全燃烧**时所释放的热量。
-The **enthalpy of combustion ($\Delta_c H$)** is the heat released when 1 mole of a substance is **completely burned** in excess oxygen.
-燃烧反应的本质是**氧化过程**：
-- 碳氧化为 $\text{CO}_2$（完全燃烧）或 $\text{CO}$（不完全燃烧）
-- 氢氧化为 $\text{H}_2\text{O}$
-- 硫氧化为 $\text{SO}_2$
-Combustion is essentially an **oxidation process**:
-- Carbon is oxidised to $\text{CO}_2$ (complete combustion) or $\text{CO}$ (incomplete combustion)
-- Hydrogen is oxidised to $\text{H}_2\text{O}$
-- Sulfur is oxidised to $\text{SO}_2$
-燃烧焓总是**负值**（放热），因为燃烧产物（$\text{CO}_2, \text{H}_2\text{O}$ 等）中的化学键比反应物中的碳氢键更强，形成了更稳定的分子结构。
-Enthalpies of combustion are always **negative** (exothermic) because the chemical bonds in the products ($\text{CO}_2$, $\text{H}_2\text{O}$, etc.) are stronger than the C—H bonds in the reactants — they form more stable molecular structures.
-例如甲烷的完全燃烧：
-For example, the complete combustion of methane:
-$$\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O} \quad \Delta_c H^{\ominus} = -890 \text{ kJ/mol}$$
-
-### 5.6.2 中和焓（Enthalpy of Neutralisation）
-**中和反应**是酸与碱反应生成盐和水的反应。中和焓（$\Delta_n H$）是**在稀溶液中，酸与碱中和生成 1 mol 水时所释放的热量**。
-A **neutralisation reaction** is the reaction between an acid and a base to form a salt and water. The enthalpy of neutralisation ($\Delta_n H$) is the **heat released when 1 mole of water is formed** from the reaction between an acid and an alkali in dilute solution.
-注意：中和焓是**按生成水的量**定义的，而不是按酸或碱的量定义。
-Note: The enthalpy of neutralisation is defined **per mole of water formed**, not per mole of acid or base.
-中和反应的本质是：
-The essence of neutralisation is:
-$$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l) \quad \Delta_n H^{\ominus} \approx -57 \text{ kJ/mol}$$
-$\text{H}^+$ 与 $\text{OH}^-$ 结合形成水的过程涉及强烈的静电吸引，释放大量能量。对于强酸与强碱的中和反应，中和焓几乎是一个**常数**（约 $-57$ kJ/mol），因为无论参与反应的酸和碱是什么，**净离子反应完全相同**。
-The combination of $\text{H}^+$ and $\text{OH}^-$ to form water involves strong electrostatic attraction, releasing a significant amount of energy. For neutralisation between a strong acid and a strong base, the enthalpy of neutralisation is almost a **constant** (approximately $-57$ kJ/mol), because **regardless of which acid and base are involved, the net ionic reaction is identical**.
-弱酸与强碱（或强酸与弱碱）的中和焓绝对值通常小于 57 kJ/mol，因为弱酸/弱碱的部分电离过程本身是**吸热**的，需要消耗一部分能量。
-The absolute value of the enthalpy of neutralisation for weak acids with strong bases (or strong acids with weak bases) is usually less than 57 kJ/mol, because the partial ionisation process of the weak acid/base is itself **endothermic** and consumes some energy.
-
-## 5.7 量热法（Calorimetry）—— 焓变的实验测量 (Calorimetry — The Experimental Measurement of Enthalpy Change)
-
-### 5.7.1 量热的基本原理 (Basic Principles of Calorimetry)
-量热法的核心原理是**能量守恒**：在绝热（隔热）条件下，化学反应释放或吸收的热量等于周围介质（通常是水）吸收或释放的热量。
-The core principle of calorimetry is **conservation of energy**: under adiabatic (insulated) conditions, the heat released or absorbed by a chemical reaction equals the heat absorbed or released by the surrounding medium (usually water).
-
-### 5.7.2 热量计算的基本公式 (The Basic Formula for Heat Calculation)
-系统吸收或释放的热量由以下公式给出：
-The heat absorbed or released by a system is given by:
-$$q = mc\Delta T$$
-其中：
-- $q$ = 热量 (J 或 kJ)
-- $m$ = 介质的质量 (g)
-- $c$ = 介质的比热容 (specific heat capacity, J/g·°C 或 J/g·K)
-- $\Delta T$ = 温度变化 (°C 或 K)
-Where:
-- $q$ = heat (J or kJ)
-- $m$ = mass of the medium (g)
-- $c$ = specific heat capacity of the medium (J/g·°C or J/g·K)
-- $\Delta T$ = temperature change (°C or K)
-对于水，$c = 4.18 \text{ J/g·°C}$，这是量热法中最重要的常数之一。
-For water, $c = 4.18 \text{ J/g·°C}$, one of the most important constants in calorimetry.
-
-### 5.7.3 溶液量热法的实验要点 (Key Points in Solution Calorimetry Experiments)
-在量热实验中，需要注意以下关键点以确保数据的准确性：
-The following key points must be noted in calorimetry experiments to ensure data accuracy:
-1. **热容量的精确校准**：量热计本体会吸收一部分热量，需要在使用前进行校准
-2. **充分搅拌**：确保整个溶液温度均匀
-3. **快速操作**：尽量减少热交换时间
-4. **建立温度-时间曲线**：外推至反应开始时刻，修正因热交换导致的温度损失
-1. **Precise calibration of heat capacity**: The calorimeter itself absorbs some heat, so it must be calibrated before use
-2. **Sufficient stirring**: Ensure uniform temperature throughout the solution
-3. **Rapid operation**: Minimise the time for heat exchange
-4. **Temperature-time curves**: Extrapolate back to the start of the reaction to correct for heat loss
-
-### 5.7.4 实验误差的物理根源 (Physical Sources of Experimental Error)
-量热实验中最主要的误差来源是**热损失**：
-- 热量从量热计散失到环境中（放热反应测得的 $\Delta T$ 偏小）
-- 量热计自身吸收部分热量（容器的热容）
-- 反应可能不完全
-- 温度计的热响应延迟
-The most significant source of error in calorimetry experiments is **heat loss**:
-- Heat escapes from the calorimeter to the surroundings (measured $\Delta T$ is too small for exothermic reactions)
-- The calorimeter itself absorbs some heat (the heat capacity of the container)
-- Reactions may be incomplete
-- Thermal response delay of the thermometer
-
-## 5.8 能量变化与化学键强度的关系 (The Relationship Between Energy Change and Chemical Bond Strength)
-
-### 5.8.1 键长与键能的反比关系 (The Inverse Relationship Between Bond Length and Bond Energy)
-化学键的强度与键长之间存在深刻的物理反比关系：**键长越短，键能越大**。
-There is a profound physical inverse relationship between chemical bond strength and bond length: **the shorter the bond length, the greater the bond energy**.
-
-| 键类型 | 键长 (pm) | 键能 (kJ/mol) |
-|--------|---------|:-----------:|
-| C—C (单键) | 154 | 348 |
-| C=C (双键) | 134 | 612 |
-| C≡C (三键) | 120 | 837 |
-
-| Bond Type | Bond Length (pm) | Bond Energy (kJ/mol) |
-|-----------|-----------------|:-------------------:|
-| C—C (single) | 154 | 348 |
-| C=C (double) | 134 | 612 |
-| C≡C (triple) | 120 | 837 |
-这一关系的物理原因：原子核之间的距离越短，共享电子对受到两个原子核的静电吸引力越强，因此键越强、越稳定。
-The physical reason for this relationship: the closer the atomic nuclei are to each other, the stronger the electrostatic attraction between the shared electron pair and both nuclei, resulting in a stronger, more stable bond.
-
-### 5.8.2 键级与键能的关系 (The Relationship Between Bond Order and Bond Energy)
-**键级 (Bond Order)** 定义为两个原子之间的共价键数：
-**Bond Order** is defined as the number of covalent bonds between two atoms:
-$$\text{Bond Order} = \text{number of electron pairs shared between two atoms}$$
-- 单键：键级 = 1（如 C—C）
-- 双键：键级 = 2（如 C=C）
-- 三键：键级 = 3（如 C≡C）
-- Single bond: bond order = 1 (e.g., C—C)
-- Double bond: bond order = 2 (e.g., C=C)
-- Triple bond: bond order = 3 (e.g., C≡C)
-一般来说，键级越大，键能越大，键长越短。但值得注意的是，双键的键能**并不等于**单键键能的两倍——因为双键中的 π 键比 σ 键弱，且两个 π 键之间存在排斥作用。
-Generally, the higher the bond order, the greater the bond energy and the shorter the bond length. However, it is worth noting that the bond energy of a double bond is **not equal** to twice the bond energy of a single bond — because the π bond in a double bond is weaker than the σ bond, and there is repulsion between the two π bonds.
-
-### 5.8.3 原子半径与键能的关系 (The Relationship Between Atomic Radius and Bond Energy)
-**原子半径**对键能有显著影响。一般来说：
-- **原子半径越小**，形成的共价键越强（如 H—H 键能 436 kJ/mol）
-- **原子半径越大**，形成的共价键越弱（如 Cl—Cl 键能 243 kJ/mol）
-**Atomic radius** has a significant effect on bond energy. Generally:
-- **The smaller the atomic radius**, the stronger the covalent bond formed (e.g., H—H bond energy 436 kJ/mol)
-- **The larger the atomic radius**, the weaker the covalent bond formed (e.g., Cl—Cl bond energy 243 kJ/mol)
-这是因为小原子中原子核对外层电子的吸引力更强，共享电子对更紧密地束缚在核间区域。
-This is because, in smaller atoms, the nucleus exerts a stronger attraction on the outer electrons, and the shared electron pair is more tightly confined to the region between the nuclei.
-
-### 5.8.4 电负性差异与键能的关系 (The Relationship Between Electronegativity Difference and Bond Energy)
-当两个**电负性不同**的原子形成共价键时，共享电子对被电负性更大的原子更强烈吸引，导致键的**极性**增强，并伴有额外的**离子性贡献**，从而增加了键能。
-When two atoms with **different electronegativities** form a covalent bond, the shared electron pair is more strongly attracted by the more electronegative atom, leading to increased bond **polarity** and an additional **ionic contribution**, thereby increasing the bond energy.
-例如：
-- H—H（电负性差 = 0）：键能 436 kJ/mol
-- H—F（电负性差 = 1.78）：键能 565 kJ/mol（显著更大）
-For example:
-- H—H (electronegativity difference = 0): bond energy 436 kJ/mol
-- H—F (electronegativity difference = 1.78): bond energy 565 kJ/mol (significantly larger)
-这是因为 H—F 键中除了共价成分外，还有显著的静电（离子性）吸引力。
-This is because the H—F bond has not only a covalent component but also a significant electrostatic (ionic) attractive component.
-
-## 5.9 能量变化的宏观影响与应用 (The Macroscopic Impact and Applications of Energy Change)
-
-### 5.9.1 放热反应的实际意义 (Practical Significance of Exothermic Reactions)
+### 5.6.1 放热反应的实际意义 (Practical Significance of Exothermic Reactions)
 放热反应在工业和生活中有极其广泛的应用：
 Exothermic reactions have extremely wide-ranging applications in industry and daily life:
 - **燃烧反应**：提供热能、电能、机械能
@@ -530,7 +314,7 @@ Exothermic reactions have extremely wide-ranging applications in industry and da
 - **氧化还原反应**：电池中化学能转化为电能
 - **Redox reactions**: Conversion of chemical energy into electrical energy in batteries
 
-### 5.9.2 吸热反应的实际意义 (Practical Significance of Endothermic Reactions)
+### 5.6.2 吸热反应的实际意义 (Practical Significance of Endothermic Reactions)
 吸热反应虽然自身需要持续输入能量，但同样至关重要：
 Although endothermic reactions themselves require continuous energy input, they are equally crucial:
 - **光合作用**：自然界最重要的吸热反应
@@ -544,26 +328,7 @@ Although endothermic reactions themselves require continuous energy input, they 
 - **工业制冷**：某些吸热反应可用于化学制冷剂
 - **Industrial refrigeration**: Certain endothermic reactions can be used in chemical refrigerants
 
-### 5.9.3 能源危机与化学能量存储 (The Energy Crisis and Chemical Energy Storage)
-在当前全球能源转型的背景下，化学能量学具有前所未有的重要性：
-In the context of the current global energy transition, chemical energetics has unprecedented importance:
-氢气是一种高能量密度的清洁燃料，其燃烧产物仅为水（零碳排放），但氢气的制备和储存仍是巨大的技术挑战。
-**Energy density** is a key metric for assessing energy sources:
-
-
-| Fuel | Energy Density (kJ/g) |
-|------|:--------------------:|
-| Hydrogen | 142 |
-| Natural gas (methane) | 56 |
-| Petrol/gasoline | 46 |
-| Coal | 32 |
-| Wood | 16 |
-| Lithium battery | 0.9 |
-
-
-Hydrogen's exceptionally high energy density makes it an important candidate for future clean energy, and its combustion product is only water (zero carbon emissions). However, hydrogen production (usually through water electrolysis — an endothermic process) and storage remain enormous technical challenges.
-
-## 5.10 总结：化学能量学的核心思想框架 (Summary: The Core Conceptual Framework of Chemical Energetics)
+## 5.7 总结：化学能量学的核心思想框架 (Summary: The Core Conceptual Framework of Chemical Energetics)
 理解化学能量学需要把握以下三个层次：
 Understanding chemical energetics requires grasping the following three levels:
 
@@ -583,88 +348,5 @@ Understanding chemical energetics requires grasping the following three levels:
 - 温度升高通过改变能量分布来指数级增加有效碰撞比例
 
 这三个层次相互联系、层层递进，共同构成了化学能量学的完整理论体系。掌握它们的内在逻辑关系，是真正理解化学动力学的关键所在。
-
----
-
-## 附：化学能量学关键实验操作指南
-
-### A. 中和反应焓变测定实验
-
-**实验目的**：测定强酸（HCl）与强碱（NaOH）中和反应的反应热（中和焓）。
-
-**实验原理**：测量反应前后溶液的温度变化，利用 $q = mc\Delta T$ 计算释放的热量，进而计算每摩尔水生成的焓变。
-
-**装置**：聚苯乙烯杯（保温杯/泡沫塑料杯）+ 纸盖（作简易量热计）、温度计（精确到 0.1°C 或 0.2°C）、量筒（50 cm³）×2、搅拌棒
-
-**详细步骤**：
-
-1. **准备量热计**：将聚苯乙烯杯放入 250 mL 烧杯中（增加稳定性），盖上纸盖，温度计从盖中央插入，搅拌棒从盖侧孔插入
-2. **测量初始温度**：用量筒量取 25.0 cm³ 的 1.0 mol/dm³ $\text{NaOH}$ 溶液，倒入量热计中；另取 25.0 cm³ 的 1.0 mol/dm³ $\text{HCl}$ 溶液，分别记录两者的温度（应相等或接近），取平均值作为初始温度 $T_1$
-3. **反应与测温**：将 HCl 迅速倒入量热计中，立即盖上盖子，轻轻搅拌，记录**最高**温度 $T_2$
-4. **数据记录与计算**：
-
-   | 测量项目 | 数据 |
-   |---------|------|
-   | $\text{NaOH}$ 体积 | $V_{\text{碱}} = 25.0 \text{ cm}^3$ |
-   | $\text{HCl}$ 体积 | $V_{\text{酸}} = 25.0 \text{ cm}^3$ |
-   | 溶液总体积 | $V_{\text{总}} = 50.0 \text{ cm}^3$ |
-   | 溶液总质量（假设密度 $\approx 1.0 \text{ g/cm}^3$） | $m = 50.0 \text{ g}$ |
-   | 初始温度 $T_1$ | 例如 20.0°C |
-   | 最高温度 $T_2$ | 例如 33.5°C |
-   | 温度变化 $\Delta T = T_2 - T_1$ | $13.5^\circ\text{C}$ |
-   | 比热容（假设溶液 ≈ 水） | $c = 4.18 \text{ J/g·°C}$ |
-
-   热量计算：$q = mc\Delta T = 50.0 \times 4.18 \times 13.5 = 2821.5 \text{ J} \approx 2.82 \text{ kJ}$
-
-   水的物质的量：$n = cV = 1.0 \times \frac{25.0}{1000} = 0.025 \text{ mol}$
-
-   中和焓：$\Delta H_n = -\frac{q}{n} = -\frac{2.82}{0.025} = -113 \text{ kJ/mol}$
-
-**误差分析**（实验值通常比理论值 $-57.3 \text{ kJ/mol}$ 偏小，即绝对值偏大）：
-
-| 误差来源 | 影响 | 改进方法 |
-|---------|------|---------|
-| 热量散失到环境中 | 测得的 $\Delta T$ 偏小 | 使用更好的保温杯、快速操作、减少开口时间 |
-| 温度计精度不足 | $\Delta T$ 读数误差 | 使用分度值 $0.1^\circ\text{C}$ 的温度计 |
-| 溶液密度近似为 1 | 质量计算有小偏差 | 接受该近似（IGCSE 标准做法）|
-| 量热计本身吸收热量 | 忽略的热容导致误差 | 对量热计热容进行校准 |
-
-### B. 燃烧焓测定实验（酒精灯法）
-
-**实验目的**：测定乙醇的燃烧焓。
-
-**装置**：金属罐（或铜量热计）、温度计、酒精灯（装待测乙醇）、天平、量筒、三脚架、石棉网
-
-**步骤**：
-1. 称量酒精灯+乙醇的初始质量 $m_1$
-2. 用量筒量取一定体积的水（如 100 cm³）倒入金属罐中，记录水的初始温度 $T_1$
-3. 点燃酒精灯，加热水，持续搅拌直至温度升高约 20-30°C
-4. 熄灭酒精灯，记录水的最高温度 $T_2$
-5. 立即称量酒精灯+剩余乙醇的质量 $m_2$
-
-**计算**：
-- 水吸收的热量：$q = mc\Delta T$
-- 燃烧的乙醇质量：$\Delta m = m_1 - m_2$
-- 乙醇的物质的量：$n = \Delta m / M(\text{C}_2\text{H}_5\text{OH})$
-- 燃烧焓：$\Delta_c H = -\frac{q}{n}$
-
-**误差来源**：大量热量散失到空气中（实验值通常只有理论值的 30-50%）；酒精可能不完全燃烧；部分热量用于加热金属罐本身而非水。
-
-### C. 金属置换反应热测定实验
-
-**实验目的**：测定锌与硫酸铜溶液发生置换反应的反应热，理解金属反应性差异的能量基础。
-
-$$\text{Zn}(s) + \text{CuSO}_4(aq) \rightarrow \text{ZnSO}_4(aq) + \text{Cu}(s)$$
-
-**步骤**：
-1. 量取 25.0 cm³ 的 $\text{CuSO}_4$ 溶液（约 0.5 mol/dm³）倒入聚苯乙烯杯量热计中，记录温度
-2. 加入过量锌粉（确保 $\text{CuSO}_4$ 完全反应），立即盖上盖子，搅拌
-3. 记录最高温度
-
-**观察现象**：蓝色 $\text{CuSO}_4$ 溶液逐渐变浅（$\text{Cu}^{2+}$ 被置换为 $\text{Zn}^{2+}$）；红色铜沉积在锌粉表面；温度显著升高（放热反应）。
-
----
-
-好，我现在基于 syllabus 对 **Topic 6 (Chemical Reactions)** 和 **Topic 7 (Acids, Bases and Salts)** 进行深度原理扩展，完全无例题，纯原理深挖。
 
 ---

@@ -6,16 +6,9 @@
 
 ### 10.1.1 The Chemical Nature and Molecular Structure of Water
 
-Water is the most common substance on Earth, yet its chemical properties are exceptionally unique. A water molecule consists of two hydrogen atoms and one oxygen atom joined by **polar covalent bonds**, with a bond angle of approximately $104.5^\circ$, forming a **V-shaped (bent) molecular geometry**.
+Water is the most common substance on Earth, yet its chemical properties are exceptionally unique. A water molecule consists of two hydrogen atoms and one oxygen atom joined by **polar covalent bonds**, forming a **V-shaped (bent) molecular geometry**.
 
-$$\text{H}—\text{O}—\text{H} \quad \text{Bond angle} \approx 104.5^\circ$$
-
-The origin of water's polarity lies in **electronegativity differences**: the electronegativity of oxygen (approximately 3.44) is much greater than that of hydrogen (approximately 2.20). Therefore, in the O—H covalent bond, the shared electron pair is **pulled** towards the oxygen atom, giving the oxygen atom a partial negative charge ($\delta^-$) and each hydrogen atom a partial positive charge ($\delta^+$). This uneven charge distribution makes water a **polar molecule**.
-
-More importantly, **hydrogen bonding** exists between water molecules — a **special type of intermolecular force** much stronger than ordinary van der Waals forces. The $\delta^+$ hydrogen atom of one water molecule experiences electrostatic attraction to the $\delta^-$ oxygen atom of a neighbouring water molecule. It is the presence of hydrogen bonds that gives water its many anomalous physical properties:
-- Water's melting point (0°C) and boiling point (100°C) are far higher than those of its Group VI hydrides (e.g., $\text{H}_2\text{S}$ boils at only $-60^\circ\text{C}$)
-- Water has an **exceptionally high specific heat capacity** (approximately $4.18 \text{ J/g}·\text{K}$), making it an excellent thermal buffer
-- Ice is **less dense** than liquid water (ice floats), because the hydrogen-bonded crystal lattice of ice leaves relatively large gaps between molecules
+The origin of water's polarity lies in **electronegativity differences**: the electronegativity of oxygen is much greater than that of hydrogen. Therefore, in the O—H covalent bond, the shared electron pair is **pulled** towards the oxygen atom, giving the oxygen atom a partial negative charge ($\delta^-$) and each hydrogen atom a partial positive charge ($\delta^+$). This uneven charge distribution makes water a **polar molecule**.
 
 ### 10.1.2 Testing for Water — The Principles of Chemical Methods
 
@@ -27,8 +20,6 @@ Anhydrous copper(II) sulfate is a white powder with the chemical formula $\text{
 
 $$\text{CuSO}_4(s) + 5\text{H}_2\text{O}(l) \rightarrow \text{CuSO}_4 \cdot 5\text{H}_2\text{O}(s)$$
 $$\text{White} \rightarrow \text{Blue}$$
-
-The microscopic essence of the colour change: In anhydrous $\text{CuSO}_4$, the electron configuration of the $\text{Cu}^{2+}$ ion determines its light absorption properties, appearing white. When water molecules coordinate with the $\text{Cu}^{2+}$ ion to form the $[\text{Cu}(\text{H}_2\text{O})_4]^{2+}$ complex ion, the ligand field alters the d-orbital energy-level splitting of $\text{Cu}^{2+}$, causing it to selectively absorb orange-red light and reflect blue light — hence the blue appearance.
 
 **Method 2: Anhydrous Cobalt(II) Chloride**
 
@@ -49,13 +40,7 @@ Thus, both substances serve as indicators for water and can also be used to dete
 - **Melting Point**: $0^\circ\text{C}$ (the temperature of an ice-water mixture stays constant at 0°C until all ice has melted)
 - **Boiling Point**: $100^\circ\text{C}$ (at standard atmospheric pressure)
 
-When water contains impurities, **Freezing Point Depression** and **Boiling Point Elevation** occur. Impurities disrupt the ordered crystal lattice formation, requiring a lower temperature for the water to freeze. At the same time, impurities lower the vapour pressure of the solvent (water), requiring a higher temperature for the solution's vapour pressure to equal the external pressure (i.e., its boiling point).
-
-The thermodynamic principle behind this can be understood via **Raoult's Law**:
-
-$$P_{\text{solution}} = X_{\text{solvent}} \times P^\circ_{\text{solvent}}$$
-
-where $P_{\text{solution}}$ is the vapour pressure of the solution, $X_{\text{solvent}}$ is the mole fraction of the solvent, and $P^\circ_{\text{solvent}}$ is the vapour pressure of the pure solvent. When a solute is present, $X_{\text{solvent}} < 1$, so $P_{\text{solution}} < P^\circ_{\text{solvent}}$, and the solution requires a higher temperature to reach its boiling point.
+Water containing dissolved impurities does **not** melt or boil sharply: such water melts below 0°C and boils above 100°C, whereas a pure sample melts at exactly 0°C and boils at exactly 100°C at standard atmospheric pressure.
 
 Therefore, by measuring the melting point and boiling point of water — if the melting point is below 0°C or the boiling point is above 100°C — the water can be judged to contain impurities and is not pure.
 
@@ -82,11 +67,11 @@ Dissolved oxygen is **essential** for aquatic ecosystems: aquatic animals (fish,
 
 **(2) Metal Compounds**
 
-Metal compounds originate from rock weathering, mineral dissolution, and industrial discharges. Certain metal ions (such as $\text{Fe}^{2+}, \text{Zn}^{2+}, \text{Mg}^{2+}$) are **essential trace elements** for enzymes in aquatic organisms and are **beneficial** for sustaining life. However, **heavy metal ions** (such as $\text{Pb}^{2+}, \text{Hg}^{2+}, \text{Cd}^{2+}$) are **highly toxic** even at very low concentrations, because these heavy metal ions can bind to the thiol groups ($-\text{SH}$) in proteins and enzymes within organisms, causing enzyme deactivation. This poses serious health risks to aquatic life and to humans through drinking water or the food chain.
+Metal compounds originate from rock weathering, mineral dissolution, and industrial discharges. Certain metal ions (such as $\text{Fe}^{2+}, \text{Zn}^{2+}, \text{Mg}^{2+}$) are **essential trace elements** for enzymes in aquatic organisms and are **beneficial** for sustaining life. However, **heavy metal ions** (such as $\text{Pb}^{2+}, \text{Hg}^{2+}, \text{Cd}^{2+}$) are **highly toxic** even at very low concentrations, posing serious risks to aquatic life and to humans through drinking water or the food chain.
 
 **(3) Plastics**
 
-Plastics are synthetic high-molecular-weight polymers that enter water bodies and break down into **microplastics** — particles smaller than 5 mm in diameter. Microplastics can be ingested by aquatic organisms, accumulating in their digestive tracts and causing physical damage. At the same time, the surface of microplastics can adsorb toxic pollutants from the water, which then undergo **biomagnification** along the **food chain**, ultimately endangering the health of humans at the top of the food chain.
+Plastics are synthetic high-molecular-weight polymers that enter water bodies and break down into **microplastics** — particles smaller than 5 mm in diameter. Microplastics can be ingested by aquatic organisms, accumulating in their digestive tracts and causing physical damage.
 
 **(4) Sewage**
 
@@ -112,7 +97,7 @@ Water is directed into settling tanks where the flow velocity is reduced, allowi
 
 **Purpose**: **Removal of tastes and odours**
 
-Water passes through a bed of **Activated Carbon**. Activated carbon has an extremely large **specific surface area** (up to 500–1500 m² per gram), and its extensive network of micropores adsorbs organic molecules, residual chlorine, and odour-causing compounds through **physical adsorption** — a surface phenomenon, not a chemical reaction.
+Water passes through a bed of **Activated Carbon**. Activated carbon has an extremely large **specific surface area**, and its extensive network of micropores adsorbs organic molecules, residual chlorine, and odour-causing compounds through **physical adsorption** — a surface phenomenon, not a chemical reaction.
 
 **Step 3: Chlorination**
 
@@ -120,9 +105,9 @@ Water passes through a bed of **Activated Carbon**. Activated carbon has an extr
 
 Chlorine gas ($\text{Cl}_2$) or sodium hypochlorite ($\text{NaClO}$) is added to the water. Chlorine reacts with water to form **hypochlorous acid**:
 
-$$\text{Cl}_2 + \text{H}_2\text{O} \rightarrow \text{HCl} + \text{HOCl}$$
+$$\text{Cl}_2(aq) + \text{H}_2\text{O}(l) \rightleftharpoons \text{HCl}(aq) + \text{HOCl}(aq)$$
 
-Hypochlorous acid ($\text{HOCl}$) is a powerful oxidising agent that can penetrate microbial cell walls, destroy their enzyme systems and genetic material, thereby killing bacteria, viruses, and other pathogens. This is a **chemical disinfection** process that ensures the microbiological safety of drinking water.
+The chlorine species formed in the water, mainly hypochlorous acid ($\text{HOCl}$), kills bacteria, viruses and other pathogens, so chlorination is the step that makes the drinking water microbiologically safe.
 
 ---
 
@@ -213,9 +198,9 @@ More generally, for carbon-rich fuels such as coal:
 
 $$\text{C} + \frac{1}{2}\text{O}_2 \rightarrow \text{CO}$$
 
-$\text{CO}$ is a **colourless, odourless, toxic** gas. Its toxicity mechanism is: $\text{CO}$ binds to **haemoglobin** in the blood approximately **250 times more strongly** than oxygen does. Once $\text{CO}$ binds to haemoglobin to form **carboxyhaemoglobin**, it occupies the sites that should carry $\text{O}_2$, drastically **reducing the blood's oxygen-carrying capacity**, leading to oxygen deprivation in tissues and organs. Mild poisoning causes headaches and dizziness; severe poisoning can be fatal within minutes.
+$\text{CO}$ is a **colourless, odourless, toxic** gas. Its toxicity mechanism is: $\text{CO}$ binds to **haemoglobin** in the blood far more strongly than oxygen does. Once $\text{CO}$ binds to haemoglobin to form **carboxyhaemoglobin**, it occupies the sites that should carry $\text{O}_2$, drastically **reducing the blood's oxygen-carrying capacity**, leading to oxygen deprivation in tissues and organs. Mild poisoning causes headaches and dizziness; severe poisoning can be fatal within minutes.
 
-**Particulates** are unburned carbon particles (soot), extremely small in size (PM10 and PM2.5 refer to particles with diameters $\leq 10 \mu\text{m}$ and $\leq 2.5 \mu\text{m}$, respectively). These fine particles can penetrate deep into the lungs, **increasing the risk of respiratory diseases (such as asthma, bronchitis) and lung cancer**.
+**Particulates** are unburned carbon particles (soot) that are fine enough to penetrate deep into the lungs, **increasing the risk of respiratory diseases (such as asthma, bronchitis) and lung cancer**.
 
 ---
 
@@ -230,7 +215,7 @@ Methane is the **main component of natural gas**. Atmospheric methane mainly com
 
 **Environmental Effect — Potent Greenhouse Gas**
 
-The greenhouse effect intensity (Global Warming Potential, GWP) of methane is approximately **25 times that of $\text{CO}_2$**. Although the atmospheric concentration of methane is far lower than that of $\text{CO}_2$, its extremely strong infrared absorption capacity makes its contribution to the greenhouse effect non-negligible.
+Molecule for molecule, methane absorbs infrared radiation far more strongly than $\text{CO}_2$ does. Although the atmospheric concentration of methane is far lower than that of $\text{CO}_2$, its contribution to the greenhouse effect is still significant.
 
 ---
 
@@ -262,7 +247,7 @@ Nitric acid falls with rain as a component of **acid rain**. Acid rain can have 
 
 The Supplement section of the syllabus requires understanding the **specific mechanism** by which greenhouse gases cause global warming:
 
-The greenhouse effect is not a recent phenomenon — in fact, Earth's atmosphere has always had a greenhouse effect. It raises the Earth's average temperature from approximately $-18^\circ\text{C}$ (the theoretical value without an atmosphere) to approximately $+15^\circ\text{C}$, creating a habitable climate for life. The problem is that **human activities have greatly intensified this effect**.
+The greenhouse effect is not a recent phenomenon — in fact, Earth's atmosphere has always had a greenhouse effect. It keeps the Earth's surface far warmer than it would be with no atmosphere, creating a habitable climate for life. The problem is that **human activities have greatly intensified this effect**.
 
 The **energy transfer chain** consists of the following three steps:
 
@@ -284,7 +269,7 @@ $$\text{Net surface temperature} \propto \text{Absorbed solar radiation} - \text
 
 Increasing greenhouse gas concentrations reduces the second term on the right (net heat radiation to space), so the net effect is a rise in surface temperature.
 
-The **vibrational modes** of a molecule determine its ability to absorb infrared radiation. $\text{CO}_2$ is a linear triatomic molecule with several vibrational modes (symmetric stretching, asymmetric stretching, and bending), whose energies correspond precisely to the wavelengths of infrared radiation. $\text{CH}_4$ has even more vibrational modes, so its single-molecule capacity to absorb infrared radiation is stronger (approximately 25 times that of $\text{CO}_2$), although its atmospheric concentration is much lower than that of $\text{CO}_2$.
+$\text{CO}_2$ is a **linear triatomic molecule**; a $\text{CH}_4$ molecule absorbs infrared radiation even more strongly, although its atmospheric concentration is much lower than that of $\text{CO}_2$.
 
 ### 10.3.4 Strategies for Addressing Environmental Issues
 
@@ -302,7 +287,7 @@ Each mole of glucose produced fixes 6 moles of $\text{CO}_2$ (approximately 264 
 
 **(2) Reduction in Livestock Farming**
 
-Ruminant animals produce large amounts of methane during digestion (through enteric fermentation and manure decomposition). Reducing livestock farming can lower methane emissions. Since methane's greenhouse effect intensity is about 25 times that of $\text{CO}_2$, reducing methane is highly effective for slowing short-term climate warming.
+Ruminant animals produce large amounts of methane during digestion (through enteric fermentation and manure decomposition). Reducing livestock farming can lower methane emissions. Since methane is a far more effective greenhouse gas than $\text{CO}_2$ molecule for molecule, reducing methane is highly effective for slowing short-term climate warming.
 
 **(3) Decreasing Use of Fossil Fuels**
 
@@ -312,7 +297,6 @@ The combustion of fossil fuels (coal, oil, natural gas) is the main human source
 
 - **Hydrogen energy**: The only product of hydrogen combustion is water — **completely carbon-free**:
   $$2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$$
-  However, it should be noted that the current industrial method for producing hydrogen (steam reforming) still relies on fossil fuels and emits $\text{CO}_2$. Truly "green hydrogen" requires using renewable energy for water electrolysis.
 
 - **Renewable energy**: Wind, solar, hydroelectric, and geothermal energy involve no combustion and therefore produce no $\text{CO}_2$. They convert naturally occurring energy flows into usable electrical or thermal energy.
 
@@ -332,7 +316,7 @@ By **simultaneously carrying out oxidation and reduction reactions**, the cataly
 
 **(2) Using Low-Sulfur Fuels**
 
-Through processes such as **hydrodesulfurisation**, sulfur compounds are removed from fuels during oil refining, thereby reducing $\text{SO}_2$ formation at the source. For example, the sulfur content standard for road diesel and gasoline has been reduced from several hundred ppm to below 10 ppm in modern fuels.
+Through processes such as **hydrodesulfurisation**, sulfur compounds are removed from fuels during oil refining, thereby reducing $\text{SO}_2$ formation at the source. Modern road fuels contain far less sulfur than those sold in the past.
 
 **(3) Flue Gas Desulfurisation (FGD)**
 
@@ -344,14 +328,9 @@ The resulting **calcium sulfite ($\text{CaSO}_3$)** is further oxidised to **cal
 
 ### 10.3.5 Detailed Mechanism of Nitrogen Oxide Formation and Catalytic Converter Reactions
 
-At the Supplement level, a deeper understanding of the formation of $\text{NO}_x$ inside engines and the chemistry of catalytic conversion is required.
+The Supplement section requires an explanation of how oxides of nitrogen form in car engines and a description of their removal by catalytic converters (10.3 LO 8).
 
-Inside a car engine's combustion chamber, temperatures can reach as high as 2500°C. At such high temperatures, nitrogen and oxygen in the air undergo **thermal NO formation** (the Zeldovich mechanism in simplified form):
-
-$$\text{N}_2 + \text{O} \rightarrow \text{NO} + \text{N}$$
-$$\text{N} + \text{O}_2 \rightarrow \text{NO} + \text{O}$$
-
-The $\text{N} \equiv \text{N}$ triple bond in the nitrogen molecule is extremely strong (bond energy approximately 941 kJ/mol) and highly stable at room temperature. However, at high temperatures, atomic vibrations intensify, the bond is broken, and N atoms recombine with O atoms to form NO.
+Inside a car engine's combustion chamber, nitrogen and oxygen from the air combine directly at high temperature to form $\text{NO}$, which is then oxidised to $\text{NO}_2$ in the air (see 10.3.2).
 
 The specific reactions occurring inside a catalytic converter:
 
@@ -372,10 +351,6 @@ $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{\text{chlorophyll, light energ
 
 The essence of this reaction is the **conversion of light energy into chemical energy**. Chlorophyll molecules absorb light at specific wavelengths (mainly red and blue-violet light), elevating electrons to higher energy states. Through a series of complex enzyme-catalysed reactions (the light-dependent and light-independent stages of photosynthesis), $\text{CO}_2$ is reduced to carbohydrates.
 
-From an energy perspective:
-
-$$6\text{CO}_2 + 6\text{H}_2\text{O} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2 \quad \Delta H = +2800 \text{ kJ/mol}$$
-
 This is a **highly endothermic** reaction, with energy supplied by sunlight.
 
 ---
@@ -386,7 +361,7 @@ The core of environmental chemistry is applying chemical principles to understan
 
 | Dimension | Core question | Core answer |
 |------|---------|---------|
-| **Chemistry of water** | Where does water's special nature come from? | Polar molecule + hydrogen bonds → high specific heat capacity, ice floats on water, strong dissolving power |
+| **Chemistry of water** | Why is a water molecule polar? | V-shaped molecule + a large electronegativity difference between O and H → polar O—H bonds → a polar molecule that dissolves many ionic substances |
 | **Purity of water** | How to detect and ensure water quality? | Chemical tests ($\text{CuSO}_4$/$\text{CoCl}_2$ colour changes) + physical tests (melting/boiling points) + multi-step treatment processes |
 | **Composition of air** | What is clean air? | $\text{N}_2$ 78% + $\text{O}_2$ 21% + Ar 0.9% + $\text{CO}_2$ 0.04% |
 | **Sources of pollutants** | Where does each pollutant come from? | Complete combustion → $\text{CO}_2$; incomplete combustion → CO + particulates; hot engines → $\text{NO}_x$; sulfur-containing fuels → $\text{SO}_2$; biological decomposition → $\text{CH}_4$ |

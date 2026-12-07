@@ -36,15 +36,8 @@
 Collision theory is the **microscopic kinetic foundation** for explaining reaction rates. Its core premises:
 **前提一：反应发生必须碰撞。** 分子/离子/原子必须在空间中相遇才能发生相互作用。但并非所有碰撞都有效。
 **Premise One: Reactions require collisions.** Molecules/ions/atoms must encounter each other in space to interact. However, not all collisions are effective.
-**前提二：有效碰撞需满足两个条件——**
-**Premise Two: Effective collisions must satisfy two conditions —**
-$$P_{\text{success}} = P_{\text{orientation}} \times P_{\text{energy}}$$
-其中：
-- $P_{\text{orientation}}$ = 碰撞时粒子具有**正确的空间取向**的概率
-- $P_{\text{energy}}$ = 碰撞粒子的总动能 $\geq$ **活化能 $E_a$** 的概率
-Where:
-- $P_{\text{orientation}}$ = the probability that colliding particles have the **correct spatial orientation**
-- $P_{\text{energy}}$ = the probability that the total kinetic energy of colliding particles $\geq$ the **activation energy $E_a$**
+**前提二：有效碰撞必须具备足够的能量。** 碰撞粒子的总动能必须达到或超过**活化能 $E_a$**，反应物中的化学键才能断裂。
+**Premise Two: Effective collisions must have enough energy.** The total kinetic energy of the colliding particles must be at least the **activation energy, $E_a$**, so that bonds in the reactant particles can break.
 **前提三：活化能 $E_a$ 的本质。** 活化能是反应物分子发生有效碰撞所需的**最小能量**。只有能量达到或超过 $E_a$ 的碰撞才能导致化学键的断裂和新键的形成。
 **Premise Three: The essence of activation energy $E_a$.** Activation energy is the **minimum energy barrier** that reactants must overcome to transition from a stable state to the transition state. Understood from an energy diagram:
 **能量分布与 Boltzmann 分布**：
@@ -74,15 +67,8 @@ When temperature increases, the Boltzmann distribution curve's **peak shifts rig
 #### （1）浓度 — 频率维度
 浓度增大 = 单位体积内的**粒子数密度**增大。
 Increasing concentration = increasing the **number density** of particles per unit volume.
-设反应物粒子数密度为 $N/V$，则碰撞频率 $Z$ 近似满足：
-Let the number density of reactant particles be $N/V$. The collision frequency $Z$ approximately satisfies:
-$$Z \propto \left(\frac{N}{V}\right)^2$$
-（对于双分子反应，碰撞频率与两种反应物浓度乘积成正比）
-(For bimolecular reactions, collision frequency is proportional to the product of both reactant concentrations)
-浓度加倍 $\rightarrow$ 碰撞频率约**增加至 4 倍**（若双分子反应）$\rightarrow$ 反应速率加快。
-Concentration doubled $\rightarrow$ collision frequency approximately **quadruples** (for bimolecular reactions) $\rightarrow$ reaction rate increases.
-**关键要点**：浓度只影响**碰撞频率**，不改变**有效碰撞比例**（因为 $E_a$ 不变）。因此浓度对速率的影响是**线性或二次关系**，而非指数关系。
-**Key point**: Concentration only affects **collision frequency**, not the **proportion of effective collisions** (since $E_a$ remains unchanged). Therefore, concentration affects rate through a **linear or quadratic** relationship, not an exponential one.
+**关键要点**：浓度改变的是**单位体积的粒子数**，因而改变**碰撞频率**；它不改变**有效碰撞比例**（因为 $E_a$ 不变）。
+**Key point**: Concentration changes the **number of particles per unit volume** and therefore the **frequency of collisions**; it does not change the **proportion of effective collisions**, because $E_a$ is unchanged.
 #### （2）压强（气体）— 空间压缩维度
 压强的本质是气体粒子对容器壁的撞击力。增大压强（体积减小）$\rightarrow$ 粒子间距缩小 $\rightarrow$ 单位体积内粒子数增加 $\rightarrow$ 与增大浓度等效。
 The essence of pressure is the impact of gas particles on container walls. Increasing pressure (decreasing volume) $\rightarrow$ particle spacing decreases $\rightarrow$ number of particles per unit volume increases $\rightarrow$ equivalent to increasing concentration.
@@ -98,8 +84,8 @@ When solids react, only **surface particles** can come into contact with other r
 - More atoms/ions are exposed at the reaction interface
 - Increased collision probability
 - However, particles inside the solid are bound by the lattice and cannot participate in the reaction until the surface layer has reacted
-粉粹固体 $\rightarrow$ 总表面积呈**平方级**增大 $\rightarrow$ 更多的活性位点暴露 $\rightarrow$ 速率加快。
-Crushing a solid $\rightarrow$ total surface area increases **quadratically** $\rightarrow$ more active sites exposed $\rightarrow$ rate increases.
+粉粹固体（颗粒变小）$\rightarrow$ 总表面积与**颗粒尺寸成反比**（$\propto 1/d$）$\rightarrow$ 表面暴露的粒子更多 $\rightarrow$ 速率加快。
+Crushing a solid into smaller pieces $\rightarrow$ total surface area is **inversely proportional to particle size** ($\propto 1/d$) $\rightarrow$ more particles are exposed at the surface $\rightarrow$ rate increases.
 #### （4）温度 — 能量维度（最关键）
 温度对速率的影响是**深层的能量效应**，包含两个层面的改变：
 Temperature's effect on rate is a **deep energy effect**, encompassing two levels of change:
@@ -519,15 +505,11 @@ Oxidation Number (Oxidation State) is a **formal charge** assignment tool, not a
 **规则4**：多原子离子中所有原子氧化数的**代数和 = 离子电荷**。
 **Rule 4**: The **sum** of the oxidation numbers of all atoms in a polyatomic ion = the charge on the ion.
 **规则5**（优先级规则）：某些元素的氧化数在化合物中相对固定：
-- **氟**始终为 $-1$（电负性最大的元素）
 - **氧**通常为 $-2$（与氟结合时为 $+2$，过氧化物中为 $-1$）
 - **氢**通常为 $+1$（金属氢化物中为 $-1$，如 $\text{NaH}$）
 **Rule 5** (Priority Rules): Certain elements have relatively fixed oxidation numbers in compounds:
-- **Fluorine** is always $-1$ (the most electronegative element)
 - **Oxygen** is usually $-2$ ($+2$ when combined with fluorine, $-1$ in peroxides)
 - **Hydrogen** is usually $+1$ ($-1$ in metal hydrides, e.g., $\text{NaH}$)
-**规则6**：主族元素的最高正氧化数通常等于其**族数**。
-**Rule 6**: The highest positive oxidation number of a main group element usually equals its **group number**.
 
 ### 6.4.3 核心方程记忆法 (Core Mnemonic Framework for Electron Transfer in Redox)
 氧化还原中电子转移的总框架：
@@ -537,16 +519,6 @@ $$\text{Loss of Electrons} = \text{Oxidation} \quad (\text{LEO})$$
 $$\text{Gain of Electrons} = \text{Reduction} \quad (\text{GER})$$
 i.e., **LEO the Lion says GER**.
 即 **LEO the Lion says GER**。
-Expressing electron transfer in **half-reactions**:
-在**半反应**中表达电子转移：
-**Oxidation half-reaction** (anode):
-**氧化半反应**（阳极）：
-$$\text{Reduced form} \rightarrow \text{Oxidised form} + ne^-$$
-$$\text{Reduced form} \rightarrow \text{Oxidised form} + ne^-$$
-**Reduction half-reaction** (cathode):
-**还原半反应**（阴极）：
-$$\text{Oxidised form} + ne^- \rightarrow \text{Reduced form}$$
-$$\text{Oxidised form} + ne^- \rightarrow \text{Reduced form}$$
 
 ### 6.4.4 氧化剂与还原剂的本质 (The Essence of Oxidising and Reducing Agents)
 $$ \text{Oxidising Agent (Oxidant)} + ne^- \rightarrow \text{Reduced Form} $$
@@ -592,7 +564,7 @@ $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{
 
 ### 6.5.1 合成氨的化学意义与历史地位
 
-哈伯法（Haber Process）是人类历史上最重要的工业化学反应之一。由德国化学家 **Fritz Haber** 于 1909 年发明，后由 **Carl Bosch** 实现工业化放大（因此也称为 **Haber-Bosch 法**）。这一工艺使得大气中取之不尽的氮气可以被"固定"为氨——制造化肥、炸药和无数其他化工产品的起点。据估计，当今世界约 50% 的人口依赖哈伯法生产的氮肥来维持食物供应。
+哈伯法（Haber Process）是人类历史上最重要的工业化学反应之一。由德国化学家 **Fritz Haber** 于 1909 年发明，后由 **Carl Bosch** 实现工业化放大（因此也称为 **Haber-Bosch 法**）。这一工艺使得大气中取之不尽的氮气可以被"固定"为氨——制造化肥、炸药和无数其他化工产品的起点。
 
 核心反应：
 
@@ -643,15 +615,13 @@ $$\Delta n_g = 2 - (1 + 3) = -2$$
 
 **催化剂：铁（Fe）**
 
-- 纯铁本身催化活性有限，工业中使用**多组分促进铁催化剂**——将氧化铁 ($\text{Fe}_3\text{O}_4$) 与少量 $\text{K}_2\text{O}$、$\text{Al}_2\text{O}_3$、$\text{CaO}$ 等促进剂混合后，在反应条件下被 $\text{H}_2$ 还原为具有高表面积的多孔 $\alpha$-Fe 晶粒
-- $\text{K}_2\text{O}$ 作为**电子促进剂 (Electronic Promoter)**——向铁原子提供电子密度，增强 $\text{N}_2$ 在铁表面的吸附和解离
-- $\text{Al}_2\text{O}_3$ 作为**结构促进剂 (Structural Promoter)**——防止铁晶粒在高温下烧结长大，维持高比表面积
+- 纯铁本身催化活性有限，工业中使用**加有少量助催化剂的铁催化剂**——氧化铁在反应条件下被 $\text{H}_2$ 还原为高比表面积的多孔 $\alpha$-Fe 晶粒
 
 催化剂**不改变平衡位置**，只降低活化能，加快达到平衡的速率。
 
 ### 6.5.4 原料来源
 
-**氮气 ($\text{N}_2$)**：来自**空气**。通过**分馏液态空气 (Fractional Distillation of Liquid Air)** 获得——将空气压缩、冷却至约 $-200^\circ\text{C}$ 使其液化，然后利用氮气和氧气的沸点差异（$\text{N}_2$ 沸点 $-196^\circ\text{C}$，$\text{O}_2$ 沸点 $-183^\circ\text{C}$）进行分馏分离。
+**氮气 ($\text{N}_2$)**：来自**空气**。
 
 **氢气 ($\text{H}_2$)**：主要来自**甲烷的蒸汽重整 (Steam Reforming of Methane)**：
 
@@ -715,13 +685,7 @@ $$\text{2SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 
 **催化剂：五氧化二钒 ($\text{V}_2\text{O}_5$)**
 
-$\text{V}_2\text{O}_5$ 是一种**多相催化剂 (Heterogeneous Catalyst)**——催化剂为固态，反应物为气态。其催化机理涉及 $\text{V}^{5+}$ 和 $\text{V}^{4+}$ 之间的氧化态循环：
-
-$$\text{SO}_2 + \text{V}_2\text{O}_5 \rightarrow \text{SO}_3 + \text{V}_2\text{O}_4$$
-
-$$\text{V}_2\text{O}_4 + \frac{1}{2}\text{O}_2 \rightarrow \text{V}_2\text{O}_5$$
-
-催化剂被 $\text{SO}_2$ 还原后又立即被 $\text{O}_2$ 重新氧化，使其在反应前后净化学组成不变。这种通过**中间氧化态变化**的催化机制在许多过渡金属氧化物催化剂中普遍存在。
+$\text{V}_2\text{O}_5$ 是该转化的催化剂（6.3 LO 10）：它降低反应的活化能，使反应在 450°C 下能以可接受的速率进行。
 
 $\text{V}_2\text{O}_5$ 相比铂（早期使用的催化剂）的优势：
 - 成本远低于铂
@@ -753,10 +717,7 @@ $$\text{H}_2\text{S}_2\text{O}_7(l) + \text{H}_2\text{O}(l) \rightarrow 2\text{H
 |---|---|---|
 | 哈伯法（合成氨） | **铁**（Fe，含少量助催化剂） | 降低活化能，使 400–450°C 下仍保持可接受的反应速率 |
 | 接触法（SO₂ → SO₃） | **五氧化二钒**（V₂O₅） | 450°C 下加速 SO₂ 氧化 |
-| 催化裂化（长链烷烃 → 短链） | **沸石/硅铝酸盐**（zeolite） | 酸性催化中心选择性断链，产率高于热裂化 |
 | 双氧水分解（实验室演示） | **二氧化锰**（MnO₂） | 经典演示实验，MnO₂ 反应前后不消耗 |
-| 汽车尾气催化转化器 | **铂/钯**（Pt / Pd） | CO + NOₓ → CO₂ + N₂，减少大气污染 |
-| 乙烯水合制乙醇（工业） | **磷酸**（H₃PO₄，负载于硅藻土） | 与水合法配套，与发酵法互补 |
 | 生物催化剂 | **酶**（enzyme） | 高效、专一、常温常压即可工作 |
 
 **催化剂的两条铁律**（P1/P2 高频陷阱）：

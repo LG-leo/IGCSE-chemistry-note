@@ -11,7 +11,7 @@ This note fully covers all 12 topics of the Cambridge IGCSE Chemistry 0620 sylla
 
 | Topic | Content | Core Concepts |
 |-----|---------|---------|
-| **Topic 1** | States of Matter | Three-state particle model, state changes and energy, gas laws, diffusion and Graham's law |
+| **Topic 1** | States of Matter | Three-state particle model, state changes and energy, qualitative effect of temperature and pressure on gas volume, diffusion |
 | **Topic 2** | Atoms, Elements and Compounds | Atomic structure, electron configuration, isotopes, ionic and covalent bonding, giant structures, metallic bonding |
 | **Topic 3** | Stoichiometry | Relative mass, the mole and Avogadro constant, molar gas volume, solution concentration, titration, empirical and molecular formulae, yield and purity |
 | **Topic 4** | Electrochemistry | Principles of electrolysis, product prediction, electroplating, hydrogen-oxygen fuel cells |
@@ -47,9 +47,9 @@ The reason matter manifests in three distinct macroscopic forms—solid, liquid,
 In a solid, the **attractive forces** between particles (atoms, molecules, or ions) far outweigh their **thermal kinetic energy**, so the particles are firmly "bound" near fixed equilibrium positions, capable only of minor **vibration**.
 
 **Structural characteristics**:
-- **Particle separation**: Extremely small; particles are nearly in contact, with equilibrium distances roughly equal to the sum of their van der Waals radii.
-- **Arrangement**: Typically forms an **ordered crystalline lattice**—particles are periodically arranged in three-dimensional space according to regular patterns. However, not all solids are crystalline—**amorphous solids** (such as glass) have long-range disorder internally, more like a "frozen liquid."
-- **Mode of motion**: Particles only **vibrate** around fixed positions, with three vibrational degrees of freedom. Vibration amplitude increases with temperature.
+- **Particle separation**: Extremely small; particles are nearly in contact, with equilibrium distances roughly equal to the sum of their particle radii (ionic, metallic or molecular, as appropriate).
+- **Arrangement**: Typically forms an **ordered crystalline lattice**—particles are periodically arranged in three-dimensional space according to regular patterns.
+- **Mode of motion**: Particles only **vibrate** around fixed positions. Vibration amplitude increases with temperature.
 
 **Macroscopic manifestations**:
 - **Fixed shape**: Because particles cannot move freely, solids can resist shear stress and maintain their geometric shape.
@@ -69,17 +69,16 @@ When a solid is heated above its melting point, the thermal kinetic energy of pa
 **Macroscopic manifestations**:
 - **No fixed shape, but fixed volume**: Particles can slide relative to one another, so liquids can **flow** and **adapt to container shape**, but particles will not escape the container (except through evaporation).
 - **Nearly incompressible**: Although particle separation is slightly larger than in solids, the space for compression is still extremely small.
-- **Surface tension**: Particles at the surface experience a net attractive force directed inward toward the bulk liquid, causing the surface layer to contract to the minimum area, forming a "surface film" effect. This is the fundamental reason water droplets are spherical.
-- **Viscosity**: The resistance of a liquid to flow, arising from internal friction between particles. Temperature increase → particle kinetic energy increases → interparticle attractive forces relatively weaken → viscosity decreases.
+
 
 ### 1.1.3 Gas
 
 When a liquid is heated above its boiling point, the thermal kinetic energy of particles surpasses all interparticle attractive forces, and particles become completely free.
 
 **Structural characteristics**:
-- **Particle separation**: Far larger than the particles' own dimensions. At room temperature and pressure, the average distance between gas particles is about 10 times their diameter, meaning approximately 99.9% of gas volume is **empty space**.
+- **Particle separation**: Far larger than the particles' own dimensions. At room temperature and pressure, the average distance between gas particles is about 10 times their diameter.
 - **Arrangement**: **Completely disordered**—particles are randomly distributed anywhere in space, with no ordered structure whatsoever.
-- **Mode of motion**: Particles undergo **high-speed linear motion** (translational motion), continuously undergoing **elastic collisions** with other particles and container walls. The particle velocity distribution follows the **Maxwell-Boltzmann velocity distribution** (see below).
+- **Mode of motion**: Particles undergo **high-speed linear motion** (translational motion), continuously undergoing **elastic collisions** with other particles and container walls. At any instant a small fraction of the particles move far faster than the average.
 
 **Macroscopic manifestations**:
 - **No fixed shape, no fixed volume**: Gases will **fill any container**, regardless of its shape or volume.
@@ -91,25 +90,11 @@ When a liquid is heated above its boiling point, the thermal kinetic energy of p
 
 ## 1.2 Interconversion Between the Three States: An Energy Perspective
 
-The essence of state changes is the transformation between **thermal energy** and **particle internal energy**. Two key concepts need deep understanding here:
+The essence of state changes is the transformation between **thermal energy** and **particle internal energy**.
 
-### 1.2.1 Particle Kinetic Energy vs. Particle Potential Energy
+At the same temperature, particles of any substance have the same average kinetic energy, regardless of state.
 
-The total internal energy of particles consists of two components:
-
-$$U = E_k + E_p$$
-
-Where:
-- $E_k$ = **Kinetic Energy** — energy associated with the **motion (vibration, rotation, translation)** of particles, directly determining temperature.
-- $E_p$ = **Potential Energy** — energy associated with **relative positions** between particles, reflecting the work done by interparticle attractive forces.
-
-**Key Insight**: Temperature is a measure of **average particle kinetic energy**, not total internal energy.
-
-$$\bar{E}_k = \frac{3}{2}kT$$
-
-This definition implies that as long as matter is at the same temperature, its particles have the same average kinetic energy, regardless of state.
-
-### 1.2.2 Energy Distribution During State Changes
+### 1.2.1 Energy Distribution During State Changes
 
 **Melting process (solid → liquid)**:
 When a solid is heated, the input thermal energy simultaneously increases both particle kinetic energy (temperature rises) and potential energy (particle separation increases). However, at the **melting point**, continued heat input **no longer raises the temperature**—all thermal energy is used to **increase particle separation** (overcoming interparticle attractive forces), i.e., **increasing potential energy**. This is the fundamental reason for the **plateau** observed on heating curves.
@@ -122,45 +107,10 @@ When a gas condenses or a liquid freezes, particles **release potential energy**
 
 This is easier to understand if we view the phase change as an **energy ledger**. During heating, energy is either stored as **kinetic energy** (raising temperature) or as **potential energy** (changing particle separation and overcoming attractive forces). In the plateau regions of a heating curve, heat input is still being absorbed, but it is used to raise potential energy rather than temperature.
 
-This is also the meaning of **latent heat**. In a phase change, the heat supplied does not change temperature; instead, it is hidden in the substance as internal energy that changes the state. In contrast, **sensible heat** is the heat that directly increases kinetic energy and therefore raises temperature. Understanding this distinction is essential when explaining why temperature remains constant during melting or boiling.
+This is also the meaning of **latent heat**. In a phase change, the heat supplied does not change temperature; instead, it is hidden in the substance as internal energy that changes the state. That is why the temperature stays constant during melting or boiling even though heat is still being supplied.
 
-In the physical picture, solid, liquid, and gas correspond to different minima on a potential energy curve. During a phase change, the system must cross an energy barrier to move from one minimum to another. The heat required to cross that barrier is the latent heat. Only after enough latent heat has been absorbed can the particles move into the higher-energy phase.
 
-Typical values confirm the difference: for water, the enthalpy of fusion is about $6.0\,$kJ/mol, while the enthalpy of vaporization is about $40.7\,$kJ/mol. That is why the boiling plateau is usually much longer than the melting plateau.
-
-### 1.2.3 Enthalpy Change and State Changes
-
-The enthalpy changes involved in state changes:
-
-- **Enthalpy of fusion ($\Delta H_{fus}$)**: The heat required to completely convert a unit mass of solid into liquid at the melting point.
-
-$$\Delta H_{fus} > 0 \quad \text{(endothermic)}$$
-
-- **Enthalpy of vaporization ($\Delta H_{vap}$)**: The heat required to completely convert a unit mass of liquid into gas at the boiling point.
-
-$$\Delta H_{vap} > 0 \quad \text{(endothermic)}$$
-
-- **Enthalpy of sublimation ($\Delta H_{sub}$)**: The heat required to directly convert a unit mass of solid into gas.
-
-$$\Delta H_{sub} = \Delta H_{fus} + \Delta H_{vap}$$
-
-**Important conclusion**: The enthalpy of vaporization is typically much larger than the enthalpy of fusion, because transitioning from liquid to gas requires completely overcoming all interparticle attractive forces (particles go from close-range to long-range), while transitioning from solid to liquid only requires partially overcoming attractive forces (particle separation increases but remains within contact range).
-
-### 1.2.4 Freezing Point Depression: Why Salt Melts Ice
-
-When salt is spread on ice and comes into contact with the thin layer of water on the ice surface, the salt dissolves into Na$^+$ and Cl$^-$ ions. These ions disrupt the ability of water molecules to arrange themselves into the regular hexagonal crystal lattice of ice. As a result, liquid water becomes more difficult to freeze, and the freezing point drops below $0^\circ$C.
-
-- The dissolved ions interfere with the formation of a stable ice lattice.
-- The equilibrium temperature between ice and liquid water decreases as the number of solute particles increases.
-- Therefore, salt water has a lower freezing point than pure water, so ice can melt even at temperatures around or below $0^\circ$C.
-
-In practice, NaCl can lower the freezing point of water to around $-10^\circ$C. Salting ice will not keep melting forever; if the temperature falls well below the freezing point of the salt solution, the salt will no longer prevent freezing.
-
-**Standard exam answer**: *Salt lowers the freezing point of water below 0°C, so ice melts.*
-
-**Extended answer**: *NaCl dissolves into ions which disrupt the formation of ice crystals, so the freezing point of the solution drops and the ice melts at temperatures where pure water would stay frozen.*
-
-### 1.2.5 Evaporation vs. Boiling — Two Fundamentally Different Processes
+### 1.2.2 Evaporation vs. Boiling — Two Fundamentally Different Processes
 
 These two concepts are often confused, but they have essential differences:
 
@@ -176,9 +126,8 @@ These two concepts are often confused, but they have essential differences:
 - Can occur **at any temperature** (as long as temperature > 0 K)
 - Does not require an external heat source—utilizes the particles' own kinetic energy
 - Is a **cooling process**: the particles with the highest kinetic energy (fastest-moving particles) are most likely to escape from the surface into the gas phase. The departure of these high-energy particles removes high kinetic energy, **lowering the average kinetic energy of the remaining liquid**, thus decreasing its temperature. This is why blowing on sweat makes you feel cool, and why wiping skin with alcohol produces a cooling sensation.
-- The microscopic explanation is based on the **Maxwell-Boltzmann distribution**: at any temperature, some particles are much faster than average, and those are the ones that can escape from the surface.
+- At any temperature, a small fraction of the particles have far more kinetic energy than the average, and those are the ones that can escape from the surface.
 - Evaporation rate is affected by temperature, surface area, air flow, and humidity.
-- In a closed container, evaporation will increase the vapor pressure above the liquid until it reaches equilibrium with condensation. At that point, net evaporation stops. Continuous cooling by evaporation is therefore strongest when the vapor is removed or the air is dry.
 
 This is why dry, windy conditions enhance evaporative cooling. Dry air carries away vapor molecules and keeps the concentration near the liquid surface low, so more fast-moving molecules can escape. In contrast, humid air already contains many vapor molecules, increasing the chance that escaping molecules will recondense and reducing net evaporation.
 
@@ -202,7 +151,7 @@ A heating curve is a graph of **temperature vs. time (or heat input)**, complete
 **Stage 2: Solid → Liquid transition (melting)**
 - Temperature **remains constant** (plateau)
 - All input heat is used to **destroy the lattice structure**, increasing particle **potential energy**
-- Plateau length is determined by the **enthalpy of fusion**
+- Plateau length is determined by the **latent heat of fusion**
 
 **Stage 3: Liquid heating**
 - Input heat again increases particle **kinetic energy**
@@ -236,9 +185,9 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 According to **kinetic particle theory**, the macroscopic properties of gases are determined by the statistical behavior of their microscopic particle motion.
 
 **Effect of temperature on volume**:
-- Temperature increases → particles' **average kinetic energy** increases (governed by $\bar{E}_k = \frac{3}{2}kT$)
+- Temperature increases → particles' **average kinetic energy** increases
 - Particle velocity increases → **collision force** with container walls strengthens, **collision frequency** also increases
-- If pressure is held constant (e.g., a freely moving piston), particles need more space to maintain the same collision frequency → **volume expands**
+- If pressure is held constant (e.g., a freely moving piston), the more forceful collisions raise the pressure above the external value, so the volume expands until the pressure matches it again
 - If volume is fixed (rigid container), pressure increases
 
 **Effect of pressure on volume**:
@@ -250,17 +199,15 @@ According to **kinetic particle theory**, the macroscopic properties of gases ar
 
 ### 1.5.1 The Nature of Diffusion
 
-Diffusion is the spontaneous migration of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable—this is an **entropy-increasing process**.
+Diffusion is the spontaneous migration of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable.
 
 ### 1.5.2 Effect of Molecular Mass on Diffusion Rate (Qualitative)
 
-**Practical implication**: Hydrogen ($M_r = 2$) diffuses $\sqrt{32/2} = \sqrt{16} = 4$ times faster than oxygen ($M_r = 32$). This is why hydrogen-filled balloons deflate much faster than air-filled balloons.
+In the classic diffusion experiment with two reacting gases, the position of the visible reaction zone depends on which gas travels faster. For example, if NH$_3$ and HCl diffuse toward each other from opposite ends, the white smoke of NH$_4$Cl forms closer to the HCl side because NH$_3$ is lighter and travels faster:
 
-In the classic diffusion experiment with two reacting gases, the position of the visible reaction zone depends on which gas travels faster. For example, if NH$_3$ and HCl diffuse toward each other from opposite ends, the white smoke of NH$_4$Cl forms closer to the HCl side because NH$_3$ is lighter and travels faster.
+$$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 
-If the gases are CH$_4$ and HCl, CH$_4$ is lighter ($M_r = 16$ versus $M_r = 36.5$ for HCl) and therefore diffuses faster. The white smoke of CH$_4$ + HCl reaction will form closer to the HCl side.
-
-So CH$_4$ diffuses about 1.5 times faster than HCl. In exam questions that ask “which gas reaches the reaction zone first?” or “where does the white smoke appear?”, the answer is: the lighter gas travels faster, and the white smoke appears closer to the heavier gas side.
+In exam questions that ask “which gas reaches the reaction zone first?” or “where does the white smoke appear?”, the answer is: the lighter gas travels faster, and the white smoke appears closer to the heavier gas side.
 
 ### 1.5.3 Other Factors Affecting Diffusion Rate
 
@@ -270,24 +217,6 @@ So CH$_4$ diffuses about 1.5 times faster than HCl. In exam questions that ask �
 
 **Concentration gradient**: A larger concentration difference provides a stronger driving force for diffusion, resulting in a faster diffusion rate.
 
-### 1.5.4 Limitations of Graham's Law
-
-Graham's Law is an approximation based on ideal gas assumptions. Under real conditions:
-
-1. **Interparticle interactions**: Approximately valid at low pressure, but errors increase at high pressure
-2. **Effusion vs. Free Diffusion**:
-   - **Effusion**: Gas escaping through a small orifice into a vacuum or low-pressure region; strictly follows Graham's Law
-   - **Diffusion**: Gas moving through another gaseous medium; also affected by interparticle collisions, may deviate from Graham's Law predictions
-3. **Intermolecular forces**: Different gas molecules have different intermolecular force strengths, affecting diffusion behavior
-
-### 1.5.5 Significance of Diffusion in Biology
-
-Diffusion is the foundation of gas exchange in all living organisms:
-- **Lung gas exchange**: Oxygen diffuses from alveoli into blood; carbon dioxide diffuses from blood into alveoli
-- **Cellular respiration**: Oxygen diffuses from outside the cell into mitochondria
-- **Plant stomata**: $\text{CO}_2$ diffuses into leaves; $\text{O}_2$ diffuses out
-
-Limiting factor of diffusion efficiency: For larger organisms, relying solely on diffusion cannot meet metabolic demands, so **circulatory systems** (cardiovascular systems) are needed to assist material transport.
 
 ---
 
@@ -328,32 +257,6 @@ The kinetic energy of liquid particles is sufficient to partially overcome attra
 
 The kinetic energy of gas particles far exceeds interparticle attractive forces, allowing particles to move freely to any corner of the container. The **continuous collisions** of particles against the container walls produce **gas pressure**.
 
-### 2.4 Brownian Motion — Direct Evidence for the Existence and Motion of Particles
-
-**Definition**: The irregular, ceaseless random motion of tiny particles (such as pollen grains or smoke particles) suspended in a liquid or gas, first observed by the British botanist Robert Brown (1827).
-
-**How to observe it**:
-- Observe pollen grains or ink particles suspended in water under a microscope
-- Alternatively, observe smoke particles in air (in a dark room, with strong illumination, viewed through a microscope)
-
-**Microscopic explanation** (core of the exam):
-- Molecules of liquids/gases are in ceaseless random motion
-- A suspended particle is continually bombarded from all directions by surrounding molecules
-- When, at a given instant, bombardment from one direction prevails (the particle is very small, so collisions from each direction are few and the imbalance is significant), the particle shifts slightly
-- The direction of motion keeps changing → macroscopic random motion
-
-**Relation to particle size**:
-- The smaller the particle, the more pronounced the Brownian motion (fewer molecules bombarding it, so the imbalance is more likely)
-- The larger the particle, the less noticeable the motion (many collisions average out)
-
-**Relation to temperature**:
-- Higher temperature → more vigorous molecular motion → stronger impacts → more vigorous Brownian motion
-
-**Exam significance** (high frequency in Papers 1/2):
-- Brownian motion **proves**: molecules/atoms really exist and are in ceaseless random motion
-- It does **not** prove: the size of molecules or the existence of gaps between molecules (other experiments provide that evidence)
-- Relation to diffusion: diffusion is the **macroscopic result** of particle motion; Brownian motion is the **microscopic evidence** — together they support the kinetic particle theory
-
 ---
 
 # III. Deep Thermodynamic Analysis of Evaporation and Boiling
@@ -374,36 +277,13 @@ Evaporation rate is affected by the following factors:
 
 ## 3.2 Evaporative Cooling Effect
 
-Evaporation is an **endothermic process**; particles transitioning from liquid to gas must absorb the **enthalpy of vaporization**. This energy comes from the liquid itself and the surrounding environment, thus the liquid temperature drops.
+Evaporation is an **endothermic process**; particles transitioning from liquid to gas must absorb energy equal to the **latent heat of vaporization**. This energy comes from the liquid itself and the surrounding environment, thus the liquid temperature drops.
 
 This is the physiological mechanism by which **sweat evaporation lowers body temperature**: the human body secretes sweat through sweat glands; as sweat evaporates, it absorbs a large amount of heat from the skin, thereby removing excess thermal energy and maintaining a constant body temperature.
 
-## 3.3 Quantitative Relationship Between Boiling Point and Pressure
-
-The boiling point of a liquid depends on the **external pressure**. The boiling point is the temperature at which the liquid's **saturated vapor pressure equals the external pressure**.
-
-
-**Practical applications**:
-- **Pressure cooker**: Increases internal pressure (~2 atm) → water boiling point rises to about 120°C → cooking time is reduced
-- **High-altitude cooking**: Higher altitude → lower atmospheric pressure → water boiling point drops to about 90°C → food is harder to cook thoroughly
-- **Laboratory vacuum distillation**: Reducing system pressure → lowering liquid boiling point → distilling heat-sensitive substances at lower temperatures
 
 ---
 
-# V. Deeper Physical Concepts About States
-
-## 5.1 The Anomalous Expansion of Water
-
-Most substances contract in volume (increase in density) when they freeze, but water is a famous **anomaly**:
-
-- Water above 4°C: temperature decreases → density increases (normal thermal contraction)
-- At 4°C: water has its **maximum density** ($1.000 \, \text{g/cm}^3$)
-- Water from 0-4°C: temperature decreases → density **decreases** (anomalous expansion)
-- At 0°C, freezing: density drops sharply to $0.917 \, \text{g/cm}^3$ (volume expands by about 9%)
-
-**Microscopic explanation**: In water molecules, the highly electronegative oxygen atom forms **hydrogen bonds** with hydrogen atoms. In the crystal lattice structure of ice, each water molecule connects through hydrogen bonds to four neighboring water molecules, forming an open hexagonal lattice with extensive empty space between molecules. When ice melts, some hydrogen bonds break, allowing molecules to pack more closely together, so liquid water is denser than ice.
-
-**Ecological significance**: The property that ice floats on water means that after the surface freezes, the water beneath the ice layer can remain at about 4°C, providing a survival environment for aquatic organisms. If water contracted and sank when freezing like most other substances, lakes and oceans would freeze from the bottom up, and aquatic ecosystems would cease to exist.
 
 ---
 

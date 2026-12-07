@@ -9,16 +9,14 @@
 ### 2.1.1 元素（Element）的本质 (The Essence of an Element)
 **元素**是由**同一类原子**构成的纯物质，无法通过化学方法分解为更简单的物质。这一概念的核心在于：**元素的身份由原子核中的质子数唯一决定**——这是化学世界的"身份证号"。
 An **element** is a pure substance composed of **only one type of atom**, which cannot be broken down into simpler substances by chemical methods. The core of this concept lies in the fact that **the identity of an element is uniquely determined by the number of protons in the nucleus** — this is the "ID number" in the chemical world.
-目前已知的118种元素中，约94种存在于自然界，其余为人造元素。每种元素用唯一的**元素符号**表示（如 H、O、Fe），符号首字母大写，若有第二个字母则小写。
-Of the 118 known elements, approximately 94 occur naturally, while the rest are artificially created. Each element is represented by a unique **element symbol** (e.g., H, O, Fe), with the first letter capitalized and the second letter (if any) in lowercase.
+每种元素用唯一的**元素符号**表示（如 H、O、Fe），符号首字母大写，若有第二个字母则小写。
+Each element is represented by a unique **element symbol** (e.g., H, O, Fe), with the first letter capitalised and the second letter (if any) in lowercase.
 **关键的深层理解**：元素的"不可分解性"是**化学意义上的**。元素可以通过核反应转化为其他元素，但这属于**物理学范畴**，化学反应的本质仅涉及**核外电子的重新排布**，核结构在化学反应中保持完整。
 **A key deeper understanding**: The "non-decomposability" of elements is **chemical in nature**. Elements can be transformed into other elements through **nuclear reactions** (e.g., nuclear fission, nuclear fusion), but this falls within the **realm of physics**. Chemical reactions only involve the **rearrangement of extranuclear electrons**; the nuclear structure remains intact throughout a chemical reaction.
 
 ### 2.1.2 化合物（Compound）的形成本质 (The Nature of Compound Formation)
 **化合物**是两种或以上元素通过**化学键结合**形成的纯物质，其组成有**固定比例**。这一"固定比例"源于化学键的**电子共享或转移的整数比本质**。
 A **compound** is a pure substance formed by two or more elements **chemically bonded together**, with a **fixed composition ratio**. This "fixed ratio" originates from the **integer-ratio nature of electron sharing or transfer** that constitutes chemical bonds.
-化合物形成背后的**热力学驱动力**：当原子结合形成化合物时，系统总能量**降低**，使体系更加稳定。这类似于滚球从山顶滚向山谷——体系趋向于**最低能量状态**。
-The **thermodynamic driving force** behind compound formation: when atoms combine to form a compound, the total energy of the system **decreases**, making the system more stable. This is analogous to a ball rolling down from a mountaintop to a valley — the system tends toward its **lowest energy state**.
 化合物的**性质与其组成元素截然不同**，这是一个极其重要的原则。例如：
 - 钠（Na）是遇水剧烈反应的活泼金属，氯（Cl₂）是黄绿色有毒气体
 - 但二者结合而成的**氯化钠（NaCl）**——我们日常食用的食盐——性质与钠和氯完全不同
@@ -38,14 +36,14 @@ A **mixture** is a substance in which two or more substances are **physically mi
 
 | 对比维度 | 化合物 | 混合物 |
 |---------|--------|--------|
-| 成分比例 | **固定**（定比定律） | 可变 |
+| 成分比例 | **固定** | 可变 |
 | 成分性质 | 完全改变 | 保持不变 |
 | 分离方法 | 需要**化学方法**（破坏化学键） | 可用**物理方法**（利用物理性质差异） |
 | 能量变化 | 形成时伴随能量变化（放热或吸热） | 混合时无明显能量变化 |
 
 | Dimension of Comparison | Compound | Mixture |
 |------------------------|----------|---------|
-| Component ratio | **Fixed** (Law of Definite Proportions) | Variable |
+| Component ratio | **Fixed** | Variable |
 | Properties of components | Completely changed | Remain unchanged |
 | Separation method | Requires **chemical methods** (breaking chemical bonds) | Can use **physical methods** (exploiting differences in physical properties) |
 | Energy change | Accompanied by energy change during formation (exothermic or endothermic) | No significant energy change during mixing |
@@ -57,32 +55,20 @@ A **mixture** is a substance in which two or more substances are **physically mi
 ### 2.2.1 原子的内部世界 (The Inner World of the Atom)
 原子是保持元素化学性质的最小粒子，其结构可以类比为**一个微缩的太阳系**——但物理机制完全不同。
 An atom is the smallest particle that retains the chemical properties of an element. Its structure can be likened to a **miniature solar system** — but the physical mechanism is entirely different.
-**原子核**（直径约 $10^{-15}$ m）集中于原子**几乎全部质量**（$\approx 99.97\%$），但只占原子体积的极小部分（约 $10^{-12}$ 分之一）。核内含两种粒子：
-The **nucleus** (diameter approximately $10^{-15}$ m) concentrates **almost all the mass** of the atom ($\approx 99.97\%$), yet occupies only a tiny fraction of the atomic volume (about $10^{-12}$ of it). It contains two types of particles:
+**原子核**内含两种粒子：
+The **nucleus** contains two types of particles:
 - **质子（Proton）**：带正电荷，相对质量 $1$
 - **中子（Neutron）**：电中性，相对质量 $1$
 - **Proton**: carries a positive charge, relative mass $1$
 - **Neutron**: electrically neutral, relative mass $1$
-**电子（Electron）** 在核外广阔空间中以**概率云**的形式存在，带负电荷，相对质量仅为 $\frac{1}{1840}$。
-**Electrons** exist in the vast space outside the nucleus in the form of **probability clouds**, carrying a negative charge, with a relative mass of only $\frac{1}{1840}$.
+**电子（Electron）** 在核外的壳层中运动，带负电荷，相对质量仅为 $\frac{1}{1840}$。
+**Electrons** occupy the shells outside the nucleus, carrying a negative charge, with a relative mass of only $\frac{1}{1840}$.
 原子整体的电中性要求：**质子数 = 电子数**。
 The electrical neutrality of an atom requires: **number of protons = number of electrons**.
 
-### 2.2.2 静电平衡的奥秘 (The Mystery of Electrostatic Equilibrium)
-原子保持稳定的根本原因在于**电磁力的精妙平衡**：
-- 原子核内质子之间存在**强大的静电斥力**（同性相斥），这是使核"散架"的倾向
-- **核力** 在极短距离内克服这种斥力，将质子和中子束缚在一起
-- 电子与原子核之间的**静电吸引力**使电子围绕核运动
-- 电子的运动特性使其无法"坠入"核中
-The fundamental reason for atomic stability lies in the **delicate balance of electromagnetic forces**:
-这种多层次的**力的平衡**造就了原子的稳定性。
-- Within the nucleus, protons experience **strong electrostatic repulsion** (like charges repel), which tends to "tear" the nucleus apart
-- The **Strong Nuclear Force** overcomes this repulsion at extremely short distances, binding protons and neutrons together
-- The **electrostatic attraction** between electrons and the nucleus keeps electrons moving around the nucleus
-- The **quantum mechanical properties of electrons** (Heisenberg's Uncertainty Principle) prevent them from "falling into" the nucleus
-
-
-This multi-layered **balance of forces** creates the stability of the atom.
+### 2.2.2 维系原子的静电吸引 (The Electrostatic Attraction That Holds the Atom Together)
+原子的稳定性来自**带正电的原子核与带负电的电子之间的静电吸引力**：正是这种吸引力使电子保持在核外的壳层中。
+The stability of the atom rests on the **electrostatic attraction** between the positively charged nucleus and the negatively charged electrons: this attraction keeps the electrons in their shells around the nucleus.
 
 ### 2.2.3 质子数决定一切 (The Proton Number Determines Everything)
 **原子序数 / 质子数（Atomic Number, $Z$）** 是元素最根本的身份标识：
@@ -109,23 +95,16 @@ For example, $^{12}_{6}\text{C}$ indicates:
 - Number of neutrons = $12 - 6 = 6$
 
 ### 2.2.5 电子壳层模型 (The Electron Shell Model)
-电子在原子核外按**能级**分层排布，这些能级称为**电子壳层（Electron Shells）**。壳层从内到外编号为 1, 2, 3...（或 K, L, M...）。
-Electrons are arranged around the nucleus in **energy levels**, called **electron shells**. Shells are numbered from the inside outward as 1, 2, 3... (or K, L, M...).
-**电子填充的两个基本原则**：
-**Two fundamental principles of electron filling**:
+电子在原子核外按**能级**分层排布，这些能级称为**电子壳层（Electron Shells）**。壳层从内到外编号为 1, 2, 3...
+Electrons are arranged around the nucleus in **energy levels**, called **electron shells**. Shells are numbered from the inside outward as 1, 2, 3...
+**电子如何填充壳层**：
+**How electrons fill the shells**:
 **1. 能量最低原理**：电子优先填充能量最低的壳层，从内层开始逐层向外填充。
 **1. The Aufbau Principle**: Electrons preferentially fill the lowest energy shells, starting from the innermost layer and moving outward.
-**2. 最大容量原则**：每个壳层所能容纳的最大电子数有限，第 $n$ 层最多容纳 $2n^2$ 个电子：
-- 第 1 层：$2 \times 1^2 = 2$ 个电子
-- 第 2 层：$2 \times 2^2 = 8$ 个电子
-- 第 3 层：$2 \times 3^2 = 18$ 个电子（但 IGCSE 层面仅用到 8）
-**2. The Pauli Exclusion Principle**: Each shell has a maximum electron capacity. The $n$-th shell can hold a maximum of $2n^2$ electrons:
+**2. 各壳层容量（原子序数 1–20）**：IGCSE 用到的容量为 $2, 8, 8, 2$——例如氯（$Z = 17$）为 $2,8,7$，钙（$Z = 20$）为 $2,8,8,2$。
+**2. Shell capacities (proton numbers 1–20)**: the capacities needed at IGCSE are $2, 8, 8, 2$ — e.g. chlorine ($Z = 17$) is $2,8,7$ and calcium ($Z = 20$) is $2,8,8,2$.
+
 **IGCSE 范围的电子排布**：对于原子序数 1-20 的元素，排布遵循 **2, 8, 8** 模式。
-- Shell 1: $2 \times 1^2 = 2$ electrons
-- Shell 2: $2 \times 2^2 = 8$ electrons
-- Shell 3: $2 \times 3^2 = 18$ electrons (but at IGCSE level, only 8 is used)
-
-
 **IGCSE-range electron configuration**: For elements with atomic numbers 1–20, the configuration follows the **2, 8, 8** pattern.
 
 ### 2.2.6 电子排布与周期表的深层关联 (The Deep Connection Between Electron Configuration and the Periodic Table)
@@ -209,25 +188,23 @@ The fact that isotopes have **identical chemical properties** has a profound phy
 2. **电子数**（中性原子时）
 3. **电子排布**（电子壳层结构完全相同）
 The essence of a chemical reaction is the **interaction between extranuclear electrons**. Isotopes have **exactly the same**:
-因此，同位素的**原子半径、电离能、电子亲和能、电负性**等所有决定化学行为的参数都**完全相同**。它们的化学反应方式和速率在化学意义上没有差别。
+因此，同位素具有**相同的化学性质**——它们具有相同的电子数，因而具有相同的电子排布。
 1. **Number of protons** (which determines the nuclear charge)
 2. **Number of electrons** (in the case of neutral atoms)
 3. **Electron configuration** (the shell structure is identical)
 
 
-Therefore, all parameters that determine chemical behavior — **atomic radius, ionization energy, electron affinity, electronegativity** — are **identical** for isotopes. Their chemical reaction modes and rates are, for chemical purposes, indistinguishable.
+Therefore isotopes of the same element have the **same chemical properties** — they have the **same number of electrons** and therefore the **same electronic configuration**.
 
 ### 2.3.4 物理性质不同的原因 (Why Physical Properties Differ)
 由于**质量的不同**，同位素在涉及质量的物理性质上存在差异：
 - **密度**：较重同位素形成的物质密度略大
-- **扩散速率**：较轻同位素的扩散速率更快（见 Graham 定律）
-- **红外光谱的振动频率**：质量影响键的振动频率
+- **扩散速率**：较轻同位素（$M_r$ 更小）的扩散速率更快
 Because of their **mass difference**, isotopes differ in physical properties that involve mass:
 
 
 - **Density**: substances formed from heavier isotopes have slightly higher densities
-- **Rate of diffusion**: lighter isotopes diffuse faster (see Graham's Law)
-- **Vibrational frequencies in infrared spectra**: mass affects bond vibration frequencies
+- **Rate of diffusion**: lighter isotopes (lower $M_r$) diffuse faster
 
 ### 2.3.5 相对原子质量的计算 (Calculation of Relative Atomic Mass)
 自然界中，大多数元素是多种同位素的**混合物**。因此，元素的相对原子质量并非整数，而是各同位素的**加权平均值**。
@@ -252,12 +229,10 @@ Isotopes have a wide range of practical applications; the syllabus requires know
 2. **放射性治疗**：钴-60 等放射性同位素释放的射线可杀死癌细胞，用于癌症放射治疗。
 3. **碳-14 测年（carbon dating）**：生物体死亡后体内的碳-14 以固定速率衰变，通过测量剩余碳-14 的比例可估算化石或文物的年代。
 4. **工业厚度检测**：放射性源发射的射线穿过材料时被吸收，通过检测透过射线的强度可监测金属板、纸张等的厚度。
-5. **稳定同位素的应用**：如碳-13 和氮-15 用于核磁共振研究分子结构、追踪代谢途径。
 1. **Radioactive isotopes as tracers**: Small amounts of radioactive isotopes (e.g. iodine-131, phosphorus-32) can be incorporated into compounds; their radiation is detected to trace the movement of substances in the body (medical diagnosis, e.g. thyroid scans) or in agriculture (tracking fertiliser uptake).
 2. **Radiotherapy**: Radioactive isotopes such as cobalt-60 emit radiation that can kill cancer cells, used in cancer treatment.
 3. **Carbon-14 dating**: After an organism dies, the carbon-14 in its body decays at a fixed rate; measuring the remaining proportion of carbon-14 allows the age of fossils or artefacts to be estimated.
 4. **Industrial thickness gauging**: Radiation from a radioactive source is absorbed as it passes through material; measuring the transmitted intensity monitors the thickness of metal sheets, paper, etc.
-5. **Uses of stable isotopes**: e.g. carbon-13 and nitrogen-15 are used in NMR to study molecular structure and trace metabolic pathways.
 > **考点提示**：选择题常以"同位素的应用"配图出题（如医学示踪、测年），记住**示踪剂、放疗、碳-14 测年**三个高频例子即可。
 > **Exam tip**: Multiple-choice questions often test the uses of isotopes with pictures (medical tracers, dating). Remember the three high-frequency examples: **tracers, radiotherapy, carbon-14 dating**.
 
@@ -274,27 +249,8 @@ The **fundamental driving force** for ion formation: by gaining or losing electr
 **Anions**: formed when atoms gain electrons, carrying a negative charge. Non-metals tend to form anions because they have many outer-shell electrons, and the **energy release** (electron affinity) when gaining an additional electron is relatively large.
 
 ### 2.4.2 离子键的物理本质 (The Physical Nature of the Ionic Bond)
-**离子键（Ionic Bond）** 是**阳离子和阴离子之间强大的静电吸引力（Electrostatic Attraction）**。这种力符合**库仑定律（Coulomb's Law）**：
-An **ionic bond** is the **strong electrostatic attraction** between cations and anions. This force follows **Coulomb's Law**:
-$$F = k \cdot \frac{|q_1| \cdot |q_2|}{r^2}$$
-其中：
-- $F$ = 静电力
-- $k$ = 库仑常数
-- $q_1, q_2$ = 两种离子的电荷量
-- $r$ = 离子核间距
-where:
-- $F$ = electrostatic force
-- $k$ = Coulomb constant
-- $q_1, q_2$ = charges on the two ions
-- $r$ = distance between ion centers (inter-nuclear distance)
-从这一公式可以深刻理解离子键的强度受哪些因素影响：
-1. **离子电荷越大，吸引力越强**：例如 $\text{Mg}^{2+}$ 与 $\text{O}^{2-}$ 之间的吸引力远大于 $\text{Na}^+$ 与 $\text{Cl}^-$
-2. **离子半径越小，吸引力越强**：因为 $r$ 越小，$r^2$ 越小，力越大
-From this formula, we can deeply understand which factors affect the strength of an ionic bond:
-
-
-1. **The larger the ionic charge, the stronger the attraction**: for example, the attraction between $\text{Mg}^{2+}$ and $\text{O}^{2-}$ is far stronger than between $\text{Na}^+$ and $\text{Cl}^-$
-2. **The smaller the ionic radius, the stronger the attraction**: because $r$ is smaller, $r^2$ is even smaller, making the force larger
+**离子键（Ionic Bond）** 是**带相反电荷的离子之间强大的静电吸引力（Electrostatic Attraction）**。
+An **ionic bond** is the **strong electrostatic attraction** between oppositely charged ions.
 
 ### 2.4.3 电子转移与八隅体规则 (Electron Transfer and the Octet Rule)
 以 $\text{NaCl}$ 的形成过程为例：
@@ -314,14 +270,12 @@ Ionic compounds do not exist as **individual ion pairs**; instead, they form a *
 **晶格的核心特征**：
 - **阳离子和阴离子交替排列**，每个阳离子被阴离子包围，反之亦然
 - 整个晶体是一个巨大的、由离子键连接的**三维网络**
-- 没有"单个分子"的概念——以 $\text{NaCl}$ 晶格为例，每个 $\text{Na}^+$ 被 6 个 $\text{Cl}^-$ 包围（八面体配位），每个 $\text{Cl}^-$ 也被 6 个 $\text{Na}^+$ 包围
+- 没有"单个分子"的概念：整个晶格就是正负离子交替排列的连续结构
 **Key features of the lattice**:
-$$\text{NaCl 晶格中：配位数 = 6}$$
 - **Cations and anions alternate in their arrangement**, with each cation surrounded by anions and vice versa
 - The entire crystal is a gigantic **three-dimensional network** connected by ionic bonds
-- There is no concept of a "single molecule" — in the $\text{NaCl}$ lattice, each $\text{Na}^+$ is surrounded by 6 $\text{Cl}^-$ (octahedral coordination), and each $\text{Cl}^-$ is similarly surrounded by 6 $\text{Na}^+$
+- There is no concept of a "single molecule": the lattice is one continuous arrangement of alternating positive and negative ions
 这种排列方式使**静电力在所有方向上最大化**，达到能量最低的稳定状态。
-$$\text{In the NaCl lattice: coordination number = 6}$$
 
 
 This arrangement **maximizes electrostatic forces in all directions**, achieving the most stable, lowest-energy state.
@@ -353,8 +307,6 @@ To melt or boil an ionic compound, one must **overcome a vast number of ionic bo
 A **covalent bond** is a chemical bond formed when two atoms **share a pair of electrons**. In contrast to the **electron transfer** of ionic bonding, the core of covalent bonding is **electron sharing**.
 键合的本质驱动力仍然与离子键相同：**达到稀有气体的稳定电子构型**。但离子键的转移方式不适合于两个非金属原子之间——因为它们都需要获得电子，谁也不愿失去。因此，它们采取**共享**的方式来解决矛盾。
 The **fundamental driving force** for bonding is the same as for ionic bonding: **achieving the stable electron configuration of a noble gas**. However, the electron-transfer mechanism of ionic bonding is unsuitable when both atoms are non-metals — because both need to gain electrons and neither is willing to lose them. Therefore, they resolve the conflict by **sharing**.
-共价键的形成伴随着**势能的降低**：当两个原子靠近时，一个原子的核吸引另一个原子的电子，这种**吸引力**使体系能量降低；当距离过近时，核-核排斥力和电子-电子排斥力占主导，能量急剧升高。因此存在一个**最佳键长**——能量最低的平衡距离。
-The formation of a covalent bond is accompanied by a **decrease in potential energy**: as two atoms approach each other, the nucleus of each atom attracts the electrons of the other. This **attraction** lowers the system's energy. However, if they come too close, **nucleus-nucleus repulsion** and **electron-electron repulsion** dominate, and the energy rises sharply. Thus, there exists an **optimal bond length** — the equilibrium distance at which the energy is lowest.
 
 ### 2.5.2 共价键的类型 (Types of Covalent Bonds)
 **单键（Single Bond）**：一对共用电子，用一条短线表示：
@@ -371,22 +323,8 @@ The formation of a covalent bond is accompanied by a **decrease in potential ene
 - $\text{N} \equiv \text{N}$（氮气）
 **Triple Bond**: three shared pairs of electrons:
 - $\text{N} \equiv \text{N}$ (nitrogen)
-键的级数越高，键能越大，键长越短，键越稳定。
-The higher the bond order, the greater the **bond energy**, the shorter the **bond length**, and the more stable the bond.
 
-### 2.5.3 共价分子的空间构型 (The Three-Dimensional Shape of Covalent Molecules)
-分子**不是平面的**，其在三维空间有特定的几何形状。形状由**价层电子对互斥理论（VSEPR Theory）** 决定：
-Molecules are **not planar**; they have specific geometric shapes in three-dimensional space. The shape is determined by the **Valence Shell Electron Pair Repulsion (VSEPR) Theory**:
-- **$\text{H}_2\text{O}$**：氧原子有 2 个键对和 2 个孤对电子 → 四面体排布 → **V 形（弯曲形）**，键角约 $104.5^\circ$
-- **$\text{CH}_4$**：碳有 4 个键对，无孤对 → 四面体排布 → **正四面体**，键角 $109.5^\circ$
-- **$\text{NH}_3$**：氮有 3 个键对和 1 个孤对 → 四面体排布 → **三角锥形**，键角约 $107^\circ$
-- **$\text{H}_2\text{O}$**: The oxygen atom has 2 bonding pairs and 2 lone pairs → tetrahedral arrangement → **V-shaped (bent)**, bond angle approximately $104.5^\circ$
-- **$\text{CH}_4$**: Carbon has 4 bonding pairs, no lone pairs → tetrahedral arrangement → **regular tetrahedron**, bond angle $109.5^\circ$
-- **$\text{NH}_3$**: Nitrogen has 3 bonding pairs and 1 lone pair → tetrahedral arrangement → **trigonal pyramidal**, bond angle approximately $107^\circ$
-孤对电子的**排斥力大于**键对电子，因此压缩键角。
-Lone pairs of electrons exert **greater repulsion** than bonding pairs, thus compressing the bond angles.
-
-### 2.5.4 点叉图的关键原理 (Key Principles of Dot-and-Cross Diagrams for Covalent Molecules)
+### 2.5.3 点叉图的关键原理 (Key Principles of Dot-and-Cross Diagrams for Covalent Molecules)
 绘制共价分子的点叉图时，需要理解的核心原则：
 When drawing dot-and-cross diagrams for covalent molecules, the following core principles must be understood:
 1. **每个原子贡献的电子数**等于其最外层电子数
@@ -398,30 +336,15 @@ When drawing dot-and-cross diagrams for covalent molecules, the following core p
 3. The total number of electrons around each atom (including shared ones) must achieve a noble gas configuration
 4. Electrons not involved in covalent bonds exist as **lone pairs**
 
-### 2.5.5 分子间作用力的本质 (The Nature of Intermolecular Forces)
+### 2.5.4 分子间作用力的本质 (The Nature of Intermolecular Forces)
 简单分子化合物具有**低熔点和沸点**，其根本原因不在于分子内（共价键很强），而在于**分子之间**的作用力较弱。
 Simple molecular compounds have **low melting and boiling points**. The fundamental reason lies not within the molecules (covalent bonds are strong) but in the **weak forces between molecules**.
-分子间作用力（Intermolecular Forces）主要包括：
-- **范德华力（van der Waals forces）**：瞬时偶极引起的微弱吸引力，随分子量增大而增强
-- **偶极-偶极相互作用**：极性分子之间的吸引力
-- **氢键（Hydrogen Bonding）**：特定条件下形成的较强分子间作用
-Intermolecular forces include:
-- **van der Waals forces**: weak attractions caused by instantaneous dipoles; they increase with increasing molecular mass
-- **Dipole-dipole interactions**: attractions between polar molecules
-- **Hydrogen bonding**: a relatively strong type of intermolecular force that occurs under specific conditions
+分子间作用力就是分子之间**微弱的作用力**（考纲明确不要求具体的分子间作用力类型）。
+The intermolecular forces are simply the **weak forces between molecules** (*specific types of intermolecular forces are **not** required*).
 **关键理解**：熔化或沸腾简单分子化合物时，需要**打破分子间作用力**，而非分子内的共价键。分子间作用力远弱于共价键，因此熔沸点低。
 **Key insight**: When melting or boiling a simple molecular compound, one must break **intermolecular forces**, not the covalent bonds within the molecules. Intermolecular forces are far weaker than covalent bonds, hence the low melting and boiling points.
 **关于导电性**：简单分子化合物不导电，因为分子内电子被**定域在共价键中**，没有自由移动的带电粒子。
 **Regarding electrical conductivity**: Simple molecular compounds do not conduct electricity because the electrons within the molecule are **localized in covalent bonds**; there are no freely moving charged particles.
-
-### 2.5.6 极性共价键与非极性共价键 (Polar and Non-Polar Covalent Bonds)
-当两个**相同**原子形成共价键（如 $\text{H}_2, \text{Cl}_2$）时，共用电子对**均匀分布**，键为**非极性**。
-When two **identical** atoms form a covalent bond (e.g., $\text{H}_2, \text{Cl}_2$), the shared electron pair is **evenly distributed**, and the bond is **non-polar**.
-当两个**不同**原子形成共价键（如 $\text{HCl}$）时，**电负性（Electronegativity）** 较大的原子对共用电子对的吸引力更强，使电子云向该原子偏移，形成**极性共价键**。氯的电负性大于氢，因此在 $\text{HCl}$ 中，氯带有部分负电荷（$\delta^-$），氢带有部分正电荷（$\delta^+$）。
-When two **different** atoms form a covalent bond (e.g., $\text{HCl}$), the atom with greater **electronegativity** attracts the shared electron pair more strongly, causing the electron cloud to shift toward that atom, forming a **polar covalent bond**. Chlorine is more electronegative than hydrogen, so in $\text{HCl}$, chlorine carries a partial negative charge ($\delta^-$) and hydrogen carries a partial positive charge ($\delta^+$).
-$$\text{H}^{\delta+} — \text{Cl}^{\delta-}$$
-这一点在理解分子间作用力和物质性质时极为重要。
-This concept is extremely important for understanding intermolecular forces and the properties of substances.
 
 ## 2.6 巨型共价结构（Giant Covalent Structures）
 
@@ -429,11 +352,11 @@ This concept is extremely important for understanding intermolecular forces and 
 **结构特征**：
 - 每个碳原子通过**共价键**与 4 个相邻碳原子相连
 - 形成**正四面体**三维网络
-- 所有 C-C 键均为单键，键长一致，键角均为 $109.5^\circ$
+- 所有 C-C 键均为单键，键长一致
 **Structural features**:
 - Each carbon atom is covalently bonded to 4 neighboring carbon atoms
 - Forms a **tetrahedral** three-dimensional network
-- All C-C bonds are single bonds with equal bond lengths and bond angles of $109.5^\circ$
+- All C-C bonds are single bonds with equal bond lengths
 **性质原理**：
 - **极硬**：这是自然界最坚硬的物质。原因在于整个晶体是一个**巨大的共价网络**，要破坏它必须同时打断**大量共价键**。
 - **高熔点**（约 3550°C）：同上理由，熔化需要提供足够的能量破坏海量的共价键
@@ -451,19 +374,19 @@ This concept is extremely important for understanding intermolecular forces and 
 **结构特征**：
 - 每个碳原子与 3 个相邻碳原子以共价键连接，形成**六元环平面层**
 - 每层内碳原子还有 1 个**离域电子**（$\pi$ 电子），可在层内自由移动
-- 层与层之间为**范德华力**，远弱于层内共价键
+- 层与层之间为**微弱的层间作用力**，远弱于层内共价键
 - 层间距较大（约 0.335 nm）
 **Structural features**:
 - Each carbon atom is covalently bonded to 3 neighboring carbon atoms, forming **hexagonal planar layers**
 - Each carbon atom has 1 **delocalized electron** ($\pi$ electron) that can move freely within the layer
-- Layers are held together by **van der Waals forces**, which are far weaker than the covalent bonds within the layers
+- Layers are held together by **weak forces between the layers**, which are far weaker than the covalent bonds within the layers
 - The interlayer distance is relatively large (approximately 0.335 nm)
 **性质原理**：
-- **可作润滑剂**：层间范德华力弱，各层**轻易滑动**
+- **可作润滑剂**：层间作用力弱，各层**轻易滑动**
 - **导电性良好**：离域电子可在层内自由移动，沿平面方向导电
 - **高熔点**：打破层内共价键需要大量能量
 **Explanation of properties**:
-- **Can be used as a lubricant**: The van der Waals forces between layers are weak, allowing the layers to **slide easily over one another**
+- **Can be used as a lubricant**: The forces between the layers are weak, allowing the layers to **slide easily over one another**
 - **Good electrical conductivity**: Delocalized electrons can move freely within the layers, conducting electricity along the plane
 - **High melting point**: Breaking the covalent bonds within the layers requires a large amount of energy
 **用途与结构的关联**：
@@ -549,9 +472,4 @@ Topic 2 建立了一个从**原子尺度**理解物质世界的完整框架：
 **贯穿全章的核心理念**：化学键的形成源于原子对**稳定电子构型**的追求，而不同的键合方式（离子键、共价键、金属键）造就了不同物质的宏观性质。理解**微观结构与宏观性质之间的因果关系**，是掌握化学思维的关键。
 
 ---
----
-Let me first review the full Topic 3 content from the syllabus to ensure comprehensive coverage.
-
-好的，以下是针对 **Topic 3 — Stoichiometry（化学计量学）** 的超详细深度原理扩展。全文**无例题**，聚焦于每一个概念的**本质内涵、逻辑推导、适用范围和内在联系**。
-
 ---

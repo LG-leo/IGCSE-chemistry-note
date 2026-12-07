@@ -4,9 +4,9 @@
 
 ## 3.1 Formulae — 化学式
 
-### 3.1.1 化学式的本质：信息编码系统 (The Essence of Chemical Formulae: An Information Encoding System)
-化学式不是简单的符号堆砌，而是一套**精密的化学信息编码系统**。一个完整的化学式同时承载着以下层次的信息：
-A chemical formula is far more than a simple collection of symbols — it is a **sophisticated chemical information encoding system**. A complete chemical formula simultaneously carries multiple layers of information:
+### 3.1.1 化学式告诉我们的信息 (What a Chemical Formula Tells You)
+化学式描述物质的组成，它承载以下信息：
+A chemical formula describes the composition of a substance. It carries the following information:
 - **定性信息**：该物质由哪些元素组成
 - **定量信息**：各元素的原子数目之比
 - **结构线索**：某些情况下暗示原子间的连接方式
@@ -64,9 +64,6 @@ $$\sum (\text{正电荷} \times \text{正离子数}) = \sum (\text{负电荷} \t
 用数学语言表达：若阳离子电荷为 $+a$，阴离子电荷为 $-b$，则化合物的化学式为 $\text{M}_b\text{X}_a$，使得：
 Expressed mathematically: if the cation has a charge of $+a$ and the anion has a charge of $-b$, then the compound's formula is $\text{M}_b\text{X}_a$, such that:
 $$a \times (\text{阳离子数}) = b \times (\text{阴离子数})$$
-当阳离子数 $= b$、阴离子数 $= a$ 时，总电荷为：
-When the number of cations $= b$ and the number of anions $= a$, the total charge becomes:
-$$a \times b + (-b) \times a = ab - ab = 0$$
 **交叉法（Criss-cross Method）的本质**：将离子电荷的绝对值交叉作为下标，约至最简，即得化学式。
 **The essence of the criss-cross method**: Take the absolute values of the ion charges and swap them as subscripts, then simplify to the smallest whole-number ratio.
 
@@ -124,8 +121,8 @@ It is precisely this dual meaning that makes the chemical equation the **indispe
 ## 3.2 Relative Masses — 相对质量 (Relative Masses of Atoms and Molecules)
 
 ### 3.2.1 为什么需要"相对质量"？ (Why Do We Need "Relative Mass"?)
-原子是极其微小的粒子，其绝对质量的数量级为 $10^{-26}\text{ kg}$ 到 $10^{-25}\text{ kg}$。直接使用绝对质量数值进行日常化学计算极为不便。因此，化学家选择了一个**参照标准**，建立了一个**相对标度**。
-Atoms are extraordinarily tiny particles. Their absolute masses are on the order of $10^{-26}\text{ kg}$ to $10^{-25}\text{ kg}$. Using these absolute numerical values for everyday chemical calculations is extremely inconvenient. Therefore, chemists chose a **reference standard** and established a **relative scale**.
+原子是极其微小的粒子，其绝对质量太小，直接用于日常化学计算极为不便。因此，化学家选择了一个**参照标准**，建立了一个**相对标度**。
+Atoms are extraordinarily tiny particles, and their absolute masses are far too small to be used conveniently in chemical calculations. Chemists therefore chose a **reference standard** and built up a **relative scale**.
 这个做法与"用 '光年' 而非 '米' 测量星际距离"或"用 '克' 而非 '千克' 测量珠宝质量的本质相同——选择适合该尺度的单位。
 This approach is fundamentally no different from using "light-years" rather than "metres" to measure interstellar distances, or using "grams" rather than "kilograms" to measure the mass of jewellery — it is about choosing a unit appropriate to the scale being measured.
 
@@ -137,7 +134,6 @@ $$A_r \text{ of an element} = \frac{\text{the average mass of one atom of the el
 **Four critical aspects of this definition**:
 **（1）参照标准的选择**：选择 $^{12}\text{C}$（碳-12同位素）作为基准，将它的质量定义为 12 个原子质量单位。因此 $\frac{1}{12}$ 的 $^{12}\text{C}$ 原子质量就是 **1 个原子质量单位 (atomic mass unit, amu)**。
 **(1) Choice of Reference Standard**: The $^{12}\text{C}$ isotope (carbon-12) is chosen as the benchmark, with its mass defined as exactly 12 atomic mass units. Therefore, $\frac{1}{12}$ of the mass of one $^{12}\text{C}$ atom equals **1 atomic mass unit (amu)**.
-$$\text{1 amu} = \frac{1}{12} \times \text{mass of one }^{12}\text{C atom} \approx 1.66 \times 10^{-27}\text{ kg}$$
 **（2）"平均值"的含义**：自然界中绝大多数元素以**同位素混合物**的形式存在。$A_r$ 不是某一种同位素的原子质量，而是**按天然丰度加权平均后的原子质量**。
 **(2) The Meaning of "Average"**: In nature, the vast majority of elements exist as **mixtures of isotopes**. $A_r$ is not the atomic mass of any single isotope but rather the **weighted average atomic mass** calculated according to the natural abundances of all isotopes.
 数学表达为：
@@ -197,12 +193,8 @@ The **mole (mol)** is the SI base unit for the amount of substance.
 **定义**：1 摩尔任何物质含有恰好 $6.02 \times 10^{23}$ 个基本实体（原子、分子、离子、电子、或其他指定粒子）。这个数字称为 **阿伏伽德罗常数 (Avogadro Constant, $L$ 或 $N_A$)**。
 **Definition**: One mole of any substance contains exactly $6.02 \times 10^{23}$ elementary entities (atoms, molecules, ions, electrons, or other specified particles). This number is called the **Avogadro Constant ($L$ or $N_A$)**.
 $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
-**这个数字的来源与意义**：阿伏伽德罗常数不是任意选择的——它被定义为使 $^{12}\text{C}$ 的摩尔质量恰好为 12 g/mol 的数值。换句话说，选择 $N_A$ 为 $6.02 \times 10^{23}$ 这个数字，是为了使得：
-**The Origin and Significance of This Number**: The Avogadro constant is not arbitrarily chosen — it is defined such that the molar mass of $^{12}\text{C}$ is exactly 12 g/mol. In other words, $N_A$ is set at $6.02 \times 10^{23}$ precisely to ensure that:
-> 1 mol 任何原子的质量（以克为单位）= 该原子的 $A_r$（数值上）
-> 1 mole of any atom has a mass (in grams) numerically equal to that atom's $A_r$.
-这是一个**人为定义的便利**：它让微观尺度（$A_r$）和宏观尺度（可称量的质量）之间建立了**简单、直接的数值对应关系**。
-This is a **man-made convenience**: it establishes a **simple, direct numerical correspondence** between the microscopic scale ($A_r$) and the macroscopic scale (measurable mass).
+**这一数值的意义**：因为 1 mol 永远含有 $6.02 \times 10^{23}$ 个粒子，所以 1 mol 某元素原子的质量（以克为单位）在数值上等于该元素的 $A_r$——这正是 $n = m / M$ 可以直接使用的原因。
+**Significance of the value**: because 1 mol always contains $6.02 \times 10^{23}$ particles, the mass of 1 mol of atoms of an element, in grams, is numerically equal to its $A_r$ — which is why $n = m / M$ can be used directly.
 
 ### 3.3.3 核心关系：摩尔—质量—粒子数的三角关系 (The Core Relationship: The Triangle of Moles, Mass, and Number of Particles)
 三个变量之间的基本关系构成化学计算的核心支柱：
@@ -235,16 +227,9 @@ This chain enables **bidirectional conversion between macroscopic quantities (ma
 ### 3.3.4 摩尔气体体积 (Molar Gas Volume)
 气体体积与物质的量之间的换算比固体和液体更为简洁，因为**在相同温度和压强下，等量的任何气体占据相同的体积**。
 Converting between gas volume and amount of substance is simpler than for solids and liquids because **under the same temperature and pressure, equal amounts of any gas occupy the same volume**.
-**核心原理**：在**室温常压 (r.t.p.: room temperature and pressure)**——定义为 25°C (298 K) 和 101 kPa (1 atm)——条件下，1 mol 任何气体所占体积均为 $24 \text{ dm}^3$。
-**Core Principle**: At **room temperature and pressure (r.t.p.)** — defined as 25°C (298 K) and 101 kPa (1 atm) — 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
+**核心原理**：在**室温常压 (r.t.p.: room temperature and pressure)**——取约 20 °C、1 atm——条件下，1 mol 任何气体所占体积为 $24 \text{ dm}^3$。
+**Core Principle**: At **room temperature and pressure (r.t.p.)** — taken as about 20 °C and 1 atm — 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
-**这一规律的物理根源**：在远离液化的条件下，气体分子间的距离远大于分子本身的尺寸，因此气体体积主要取决于**分子间的平均距离**（由温度和压强决定），而非分子本身的大小。因此，给定温度和压强下的 $n$ mol 气体，其体积只与 $n$ 有关，与气体种类无关。
-**The Physical Origin of This Law**: Under conditions far from liquefaction, the distances between gas molecules are vastly greater than the sizes of the molecules themselves. Therefore, the volume of a gas depends primarily on the **average distance between molecules** (determined by temperature and pressure), not on the size of the molecules themselves. Hence, for a given $T$ and $P$, the volume of $n$ moles of gas depends only on $n$, not on the identity of the gas.
-这表明了气体体积与物质的量的关系：
-This demonstrates that:
-$$V \propto n \quad (\text{constant } T, P)$$
-这是**Avogadro 定律 (Avogadro's Law)** 的直接体现。
-which is a direct manifestation of **Avogadro's Law**.
 
 ### 3.3.5 溶液浓度：三种表达方式及其关系 (Concentration of Solutions: Three Expressions and Their Relationships)
 浓度描述的是"溶质在溶剂中的含量"，有三种常见的表达方式：
@@ -325,8 +310,6 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 - If $\frac{n_A}{a} < \frac{n_B}{b}$, then A is the limiting reactant
 - If $\frac{n_A}{a} > \frac{n_B}{b}$, then B is the limiting reactant
 - If $\frac{n_A}{a} = \frac{n_B}{b}$, the reactants are in exact stoichiometric proportion (neither is in excess)
-**更深层的理解**：限域反应物概念是**木桶效应（最短的木板决定盛水量）**在化学中的精确类比。产物的生成量不会超过限域反应物允许的最大值。
-**Deeper understanding**: The limiting reactant concept is a precise chemical analogy of the **barrel effect (the shortest plank determines the water capacity)**. The amount of product formed cannot exceed the maximum permitted by the limiting reactant.
 
 ### 3.3.8 滴定计算 (Titration Calculations)
 滴定是一种精密的定量分析技术，通过测量一种已知浓度溶液与另一种未知浓度溶液完全反应所需的体积，从而确定未知浓度。
@@ -352,13 +335,11 @@ where:
 **这一定量关系的深层意义**：
 **The Deeper Significance of This Quantitative Relationship**:
 滴定将化学计量学精确地应用于**溶液反应**。其精密性来源于：
-1. 体积测量的高精度（滴定管可精确至 $\pm 0.05 \text{ cm}^3$）
-2. 指示剂的灵敏性（在接近终点时发生明显颜色变化）
-3. 反应物浓度已知所带来的确定性
+1. 指示剂的灵敏性（在接近终点时发生明显颜色变化）
+2. 反应物浓度已知所带来的确定性
 Titration applies stoichiometry with great precision to **solution-phase reactions**. Its accuracy stems from:
-1. The high precision of volume measurement (a burette can be read to $\pm 0.05 \text{ cm}^3$)
-2. The sensitivity of indicators (which undergo a sharp colour change near the end-point)
-3. The certainty provided by having a known concentration for one solution
+1. The sensitivity of indicators (which undergo a sharp colour change near the end-point)
+2. The certainty provided by having a known concentration for one solution
 **使用滴定数据进行计算时，体积单位必须统一为 dm³**：
 **When using titration data, all volumes must be converted to dm³**:
 $$n = c \times V_{(\text{dm}^3)} = c \times \frac{V_{(\text{cm}^3)}}{1000}$$
@@ -407,23 +388,11 @@ In practical chemical operations, the actual amount of product obtained is often
 **百分比产率**：
 **Percentage Yield**:
 $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}} \times 100\%$$
-**深层理解**：
-**Deeper Understanding**:
-百分比产率是一个**效率指标**，反映的是"理想世界"与"现实世界"之间的差距。100% 的产率意味着反应完全按照化学方程式的预期进行且没有损失——这在现实中几乎不可能达到。
-Percentage yield is an **efficiency indicator** that reflects the gap between the "ideal world" and the "real world." A 100% yield would mean that the reaction proceeded exactly as predicted by the chemical equation with no losses — this is virtually unattainable in practice.
-产率的高低并不直接反映反应"好"或"不好"，需要考虑：
-- 可逆反应的平衡位置限制
-- 经济成本与时间成本的平衡
-- 副产物的价值和用途
-The numerical value of the yield does not, by itself, indicate whether a reaction is "good" or "bad." Consideration must be given to:
-- The equilibrium position of reversible reactions
-- The balance between economic cost and time
-- The value and potential uses of by-products
 
 ### 3.3.11 百分比质量组成 (Percentage Composition by Mass)
 **定义**：化合物中某一元素的质量占化合物总质量的百分比。
 **Definition**: The percentage contribution of a particular element to the total mass of a compound.
-$$\% \text{ of element X} = \frac{\text{total mass of X in one formula unit}}{\text{molar mass of compound}} \times 100\%$$
+$$\% \text{ of element X} = \frac{\text{1 mol 该化合物中 X 的质量}}{\text{该化合物的摩尔质量}} \times 100\%$$
 用相对质量表示为：
 Expressed using relative masses:
 $$\% \text{ of element X} = \frac{\text{total } A_r \text{ of X in the formula}}{M_r \text{ of the compound}} \times 100\%$$

@@ -37,13 +37,9 @@ Collision theory is the **microscopic kinetic foundation** for explaining reacti
 
 **Premise One: Reactions require collisions.** Molecules/ions/atoms must encounter each other in space to interact. However, not all collisions are effective.
 
-**Premise Two: Effective collisions must satisfy two conditions —**
+**Premise Two: Effective collisions must have enough energy.**
 
-$$P_{\text{success}} = P_{\text{orientation}} \times P_{\text{energy}}$$
-
-Where:
-- $P_{\text{orientation}}$ = the probability that colliding particles have the **correct spatial orientation**
-- $P_{\text{energy}}$ = the probability that the total kinetic energy of colliding particles $\geq$ the **activation energy $E_a$**
+For a collision to be effective, the total kinetic energy of the colliding particles must be at least the **activation energy, $E_a$**, so that bonds in the reactant particles can break.
 
 **Premise Three: The essence of activation energy $E_a$.** Activation energy is the **minimum energy barrier** that reactants must overcome to transition from a stable state to the transition state. Understood from an energy diagram:
 
@@ -68,15 +64,7 @@ When temperature increases, the Boltzmann distribution curve's **peak shifts rig
 
 Increasing concentration = increasing the **number density** of particles per unit volume.
 
-Let the number density of reactant particles be $N/V$. The collision frequency $Z$ approximately satisfies:
-
-$$Z \propto \left(\frac{N}{V}\right)^2$$
-
-(For bimolecular reactions, collision frequency is proportional to the product of both reactant concentrations)
-
-Concentration doubled $\rightarrow$ collision frequency approximately **quadruples** (for bimolecular reactions) $\rightarrow$ reaction rate increases.
-
-**Key point**: Concentration only affects **collision frequency**, not the **proportion of effective collisions** (since $E_a$ remains unchanged). Therefore, concentration affects rate through a **linear or quadratic** relationship, not an exponential one.
+**Key point**: Concentration changes the **number of particles per unit volume** and therefore the **frequency of collisions**; it does not change the **proportion of effective collisions**, because $E_a$ is unchanged.
 
 #### (2) Pressure (Gases) — The Spatial Compression Dimension
 
@@ -93,7 +81,7 @@ When solids react, only **surface particles** can come into contact with other r
 - Increased collision probability
 - However, particles inside the solid are bound by the lattice and cannot participate in the reaction until the surface layer has reacted
 
-Crushing a solid $\rightarrow$ total surface area increases **quadratically** $\rightarrow$ more active sites exposed $\rightarrow$ rate increases.
+Crushing a solid into smaller pieces $\rightarrow$ total surface area is **inversely proportional to particle size** ($\propto 1/d$) $\rightarrow$ more particles are exposed at the surface $\rightarrow$ rate increases.
 
 #### (4) Temperature — The Energy Dimension (Most Critical)
 
@@ -278,10 +266,7 @@ $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 |---|---|---|
 | Haber process (ammonia synthesis) | **Iron** (Fe, with small amounts of promoters) | Lowers activation energy so an acceptable rate is maintained at 400–450°C |
 | Contact process (SO₂ → SO₃) | **Vanadium(V) oxide** (V₂O₅) | Speeds up oxidation of SO₂ at 450°C |
-| Catalytic cracking (long-chain alkanes → short chains) | **Zeolite / aluminosilicate** | Acidic catalytic centres selectively break chains; higher yield than thermal cracking |
 | Decomposition of hydrogen peroxide (laboratory demo) | **Manganese(IV) oxide** (MnO₂) | Classic demonstration; MnO₂ is not consumed |
-| Catalytic converter in car exhausts | **Platinum / palladium** (Pt / Pd) | CO + NOₓ → CO₂ + N₂, reducing air pollution |
-| Hydration of ethene to ethanol (industrial) | **Phosphoric acid** (H₃PO₄ on a diatomite support) | Pairs with the hydration route, complementing fermentation |
 | Biological catalysts | **Enzymes** | Highly efficient, specific, work at room temperature and pressure |
 
 **Two iron rules about catalysts** (frequent traps in Papers 1/2):
@@ -321,11 +306,8 @@ Oxidation Number (Oxidation State) is a **formal charge** assignment tool, not a
 **Rule 4**: The **sum** of the oxidation numbers of all atoms in a polyatomic ion = the charge on the ion.
 
 **Rule 5** (Priority Rules): Certain elements have relatively fixed oxidation numbers in compounds:
-- **Fluorine** is always $-1$ (the most electronegative element)
 - **Oxygen** is usually $-2$ ($+2$ when combined with fluorine, $-1$ in peroxides)
 - **Hydrogen** is usually $+1$ ($-1$ in metal hydrides, e.g., $\text{NaH}$)
-
-**Rule 6**: The highest positive oxidation number of a main group element usually equals its **group number**.
 
 ### 6.4.3 Core Mnemonic Framework for Electron Transfer in Redox
 
@@ -333,16 +315,6 @@ $$\text{Loss of Electrons} = \text{Oxidation} \quad (\text{LEO})$$
 $$\text{Gain of Electrons} = \text{Reduction} \quad (\text{GER})$$
 
 i.e., **LEO the Lion says GER**.
-
-Expressing electron transfer in **half-reactions**:
-
-**Oxidation half-reaction** (anode):
-
-$$\text{Reduced form} \rightarrow \text{Oxidised form} + ne^-$$
-
-**Reduction half-reaction** (cathode):
-
-$$\text{Oxidised form} + ne^- \rightarrow \text{Reduced form}$$
 
 ### 6.4.4 The Essence of Oxidising and Reducing Agents
 

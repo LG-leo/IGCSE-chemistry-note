@@ -67,23 +67,6 @@ Compared to the Arrhenius theory (limited to aqueous solutions), the **Brønsted
 - **Acid** = a substance that can **donate a proton** ($\text{H}^+$)
 - **Base** = a substance that can **accept a proton** ($\text{H}^+$)
 
-**Conjugate Acid-Base Pairs** are the core concept of this theory:
-
-$$ \text{HA} \rightleftharpoons \text{H}^+ + \text{A}^- $$
-$$ \text{Acid} \quad \quad \text{Conjugate Base} $$
-
-Every acid has a corresponding **conjugate base** (the form after losing a proton), and every base has a corresponding **conjugate acid** (the form after gaining a proton).
-
-**The essence of acid-base reactions**: a **proton transfer** process. In a reaction, the acid transfers a proton to the base.
-
-$$\text{Acid}_1 + \text{Base}_2 \rightleftharpoons \text{Base}_1 + \text{Acid}_2$$
-
-For example, the **autoionization** of water:
-
-$$\text{H}_2\text{O}(l) + \text{H}_2\text{O}(l) \rightleftharpoons \text{H}_3\text{O}^+(aq) + \text{OH}^-(aq)$$
-
-Here, one water molecule acts as an acid (donates a proton) and another water molecule acts as a base (accepts a proton). This reveals the **amphoteric** nature of water.
-
 ### 7.1.5 Deep Comparison of Strong and Weak Acids
 
 The core difference between strong and weak acids lies in the **degree of dissociation** — the proportion of solute molecules that actually dissociate into ions.
@@ -105,46 +88,13 @@ $$\text{HCl}(aq) \rightarrow \text{H}^+(aq) + \text{Cl}^-(aq)$$
 
 $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\text{COO}^-(aq)$$
 
-**Key distinction between a concentrated weak acid and a dilute strong acid**: even at the same molar concentration, the pH of a strong acid is far lower than that of a weak acid. However, it is important to note that although a weak acid has a small degree of dissociation, its **stoichiometric neutralisation capacity** (total number of protons available for neutralisation) is the same as that of an equal concentration of a strong acid. This is because as the neutralisation reaction proceeds (consuming $\text{H}^+$), the dissociation equilibrium of the weak acid continuously shifts to the right, and **all protons are ultimately released**.
+**Strong/weak is a different question from concentrated/dilute** — three statements that must be kept apart:
 
-### 7.1.6 The Mathematical Essence of the pH Scale
+1. **Strong vs weak** is decided by the **degree of dissociation** alone: a strong acid is completely dissociated, a weak acid is partially dissociated. Concentration plays no part — dilute $\text{HCl}$ is still a strong acid, and concentrated $\text{CH}_3\text{COOH}$ is still a weak acid.
+2. **At the same concentration**, the strong acid gives the larger $[\text{H}^+]$ and therefore the lower pH.
+3. **Solutions of different concentrations cannot be compared by pH.** A dilute strong acid may well have a *higher* pH than a concentrated weak acid; the comparison in (2) is valid only at equal concentration.
 
-pH is a **negative logarithmic** measure of $[\text{H}^+]$. The significance of this logarithmic scale is that $[\text{H}^+]$ spans a factor of $10^{14}$ (pH 0–14). The logarithmic transformation maps this vast range onto the intuitive 0–14 interval.
-
-$$\text{pH} = -\log_{10}[\text{H}^+]$$
-
-$$[\text{H}^+] = 10^{-\text{pH}} \text{ mol/dm}^3$$
-
-**The Ionic Product of Water ($K_w$)**:
-
-$$K_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14} \text{ mol}^2\text{dm}^{-6} \text{ (at 25°C)}$$
-
-In pure water, $[\text{H}^+] = [\text{OH}^-] = 1.0 \times 10^{-7} \text{ mol/dm}^3$, pH = 7.
-
-**Deep understanding of the pH scale**:
-- For each unit change in pH, $[\text{H}^+]$ changes by a factor of **10**
-- pH 0: $[\text{H}^+] = 1 \text{ mol/dm}^3$ (e.g., 1M strong acid)
-- pH 7: $[\text{H}^+] = 10^{-7} \text{ mol/dm}^3$ (neutral water)
-- pH 14: $[\text{H}^+] = 10^{-14} \text{ mol/dm}^3$ ($[\text{OH}^-] = 1 \text{ mol/dm}^3$, e.g., 1M strong alkali)
-
-### 7.1.7 The pH Meter — An Instrument for Precise pH Measurement (high-frequency exam content)
-
-**Principle**: a pH meter uses a pair of electrodes (a glass measuring electrode + a reference electrode) immersed in the solution; the resulting **potential difference** depends on $[\text{H}^+]$ and is converted electronically into a direct pH reading.
-
-**Advantages over indicators** (frequently compared in Papers 1/2):
-- **Precise**: reads to two decimal places (indicators only distinguish whole pH units)
-- **Continuous readings**: can record pH throughout a titration, allowing a pH curve to be plotted directly
-- **Does not consume the sample**: indicators react with the solution; the pH meter is a physical measurement
-- **Works with coloured/turbid solutions**: indicator colour changes are hard to see in such solutions; the pH meter is unaffected
-
-**Key points of use**:
-- **Calibrate** with standard buffer solutions before use (typically pH 4.01 / 7.00 / 10.01)
-- Rinse the electrode with deionised water, dry it, then immerse it in the test solution
-- Record the reading once it has stabilised
-
-**Exam answer template** (when asked "how to measure pH precisely"): "Use a pH meter; calibrate it with a standard buffer solution first, then immerse the electrode in the test solution and read the stable value."
-
----
+At equal concentration the **stoichiometric neutralisation capacity** is nevertheless the same for both, because as $\text{H}^+$ is consumed the weak acid's dissociation equilibrium shifts to the right and all its protons are eventually released.
 
 ## 7.2 Classification of Oxides — A Manifestation of Elemental Properties
 
@@ -215,12 +165,11 @@ $$\text{Ionic solid} \xrightarrow{\text{(1) Lattice energy}} \text{Individual io
 - **Hydration energy**: energy is released (exothermic)
 - **Net energy** = Hydration energy - Lattice energy
 
-If the net energy is negative (exothermic), dissolution is spontaneous (soluble); if positive and sufficiently large, the substance is insoluble.
+Whether a salt is soluble or not is decided by the **general solubility rules for salts** (empirical rules summarised from experiment), not by the sign of a single net-energy term — a net-energy argument on its own cannot predict solubility.
 
 **Reasons behind specific rules** (using chlorides as an example):
 - Most chlorides are soluble: $\text{Cl}^-$ has a moderate radius and a relatively large hydration energy
-- $\text{AgCl}$ is insoluble: the lattice energy between $\text{Ag}^+$ and $\text{Cl}^-$ is exceptionally high (due to d-electron polarization by $\text{Ag}^+$)
-- $\text{PbCl}_2$ is sparingly soluble: for similar reasons, $\text{Pb}^{2+}$ has strong polarizing ability
+- $\text{AgCl}$ and $\text{PbCl}_2$ are the recognised **exceptions** to "chlorides are soluble"; they are quoted as facts of the solubility rules, with no polarisation/energy explanation required at this level
 
 ### 7.3.2 Principles of Preparing Soluble Salts
 
@@ -257,7 +206,7 @@ The core principle of **precipitation**: mix two soluble salts in water so that 
 
 $$\text{Soluble salt A} + \text{Soluble salt B} \rightarrow \text{Insoluble salt} + \text{Soluble salt}$$
 
-**Key to precipitation**: choose the correct soluble reactants so that when the target cation and anion meet in solution, their **ionic product exceeds the solubility product ($K_{sp}$)**, causing precipitation.
+**Key to precipitation**: choose two soluble salts — one supplying the target cation, the other the target anion — such that the target salt is **insoluble** and therefore precipitates out.
 
 The complete operational procedure of precipitation:
 1. Select two soluble salts — one providing the desired cation, the other providing the desired anion
@@ -292,8 +241,6 @@ $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 
 The **universality** of this ionic equation lies in the fact that regardless of which strong acid and strong base react, the **net chemical reaction** of neutralisation is always this. All strong acids provide $\text{H}^+$, all strong bases provide $\text{OH}^-$, and the two combine to form water; **spectator ions** do not participate in the reaction.
 
-**The exothermic nature of neutralisation**: the formation of a covalent bond between $\text{H}^+$ and $\text{OH}^-$ releases approximately $57.3 \text{ kJ/mol}$ of heat (standard enthalpy of neutralisation).
-
 **Application dimensions of neutralisation**:
 - Laboratory preparation of salts
 - Agriculture: adjusting soil pH (using lime to neutralise acidic soil)
@@ -314,35 +261,7 @@ The four key elements of titration:
 3. **Indicator**: undergoes a distinct colour change near the end of the reaction
 4. **Conical flask**: the reaction vessel, convenient for swirling to mix
 
-### 7.4.2 End-Point vs Equivalence Point
-
-These two concepts are often confused but are fundamentally different:
-
-- **Equivalence Point**: the **theoretical** point of complete reaction — where the amounts of acid and base exactly satisfy the stoichiometric ratio in the chemical equation. This is determined by the stoichiometry of the reaction itself; there is no "error" involved.
-- **End-Point**: the **experimentally observed** colour-change point — where the indicator changes colour and the operator stops the titration. There is a small difference between the end-point and the equivalence point (called the **titration error**).
-
-Ideally, the end-point should be **as close as possible** to the equivalence point. Choosing a suitable indicator is precisely about making the end-point pH range coincide with the equivalence-point pH.
-
-### 7.4.3 Principles of Indicator Selection
-
-Indicator selection depends on the **titration type**, because different types of titration have different pH values at the equivalence point.
-
-**Strong acid – strong base titration** (e.g. HCl + NaOH):
-- Equivalence-point pH = 7 (neutral)
-- Near the equivalence point the pH undergoes a **dramatic jump** (e.g. from pH 4 to pH 10 with only a tiny amount of titrant)
-- Suitable indicators: **methyl orange** (range pH 3.1–4.4) or **phenolphthalein** (range pH 8.2–10.0) — both change colour within the pH jump
-
-**Strong acid – weak base titration** (e.g. HCl + NH₃):
-- Equivalence-point pH < 7 (acidic, because the ammonium salt $\text{NH}_4^+$ formed hydrolyses)
-- Use an indicator that changes colour in the acidic range: **methyl orange** (pH 3.1–4.4)
-- Phenolphthalein is unsuitable (colourless under acidic conditions, cannot indicate an acidic equivalence point)
-
-**Weak acid – strong base titration** (e.g. CH₃COOH + NaOH):
-- Equivalence-point pH > 7 (alkaline, because the ethanoate $\text{CH}_3\text{COO}^-$ formed hydrolyses)
-- Use an indicator that changes colour in the alkaline range: **phenolphthalein** (pH 8.2–10.0)
-- Methyl orange is unsuitable (it changes colour in the acidic range, when the weak acid is still far from fully neutralised)
-
-### 7.4.4 Technical Principles of Titration Procedure
+### 7.4.2 Technical Principles of Titration Procedure
 
 **Reading the burette**: the burette has a reversed scale (the 0 mark is at the top), and the liquid surface forms a meniscus. When reading, the eye must be level with the **lowest point of the meniscus** to avoid **parallax error**.
 
@@ -350,11 +269,11 @@ Indicator selection depends on the **titration type**, because different types o
 
 **End-point confirmation**: the end-point is reached when the solution in the conical flask shows a **persistent colour change after swirling** (usually pink or yellow depending on the indicator), and one more half-drop noticeably deepens the colour. Before the accurate titrations, a **rough titration** should first be performed to find the approximate end-point volume, followed by 2–3 **accurate titrations**.
 
-### 7.4.5 The Stoichiometric Basis of Titration Calculations
+### 7.4.3 The Stoichiometric Basis of Titration Calculations
 
 For the reaction $a\text{Acid} + b\text{Base} \rightarrow \text{products}$:
 
-At the equivalence point:
+When the reaction is just complete:
 
 $$\frac{n_{\text{acid}}}{a} = \frac{n_{\text{base}}}{b}$$
 
@@ -366,7 +285,7 @@ This is the **underlying formula** of all titration calculations. Volumes must b
 
 $$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
 
-### 7.4.6 The Complete Procedure of an Acid-Base Titration
+### 7.4.4 The Complete Procedure of an Acid-Base Titration
 
 **Preparation stage**:
 1. **Rinsing**: rinse the burette with tap water, then with deionised water 2–3 times, and finally with the solution to be used 2–3 times (to ensure no residual water dilutes the solution)
@@ -390,28 +309,6 @@ $$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
 | Air bubble at burette tip not expelled | Bubble occupies volume → reading too large → calculated concentration **too high** |
 | Too much indicator added | The indicator itself is a weak acid/base and consumes a little titrant → error |
 | Eye above/below the meniscus when reading | Volume read too small/too large |
-
-### 7.4.7 Titration (pH) Curves
-
-A titration curve is a graph of **solution pH against the volume of titrant added** — the most important graphical tool in titration analysis. It converts the "acid-base neutralisation" process into a readable curve that directly determines **indicator selection**.
-
-**Basic shape of the curve**:
-- **Horizontal axis**: volume of titrant added (cm³)
-- **Vertical axis**: pH of the solution
-
-Near the equivalence point, the pH undergoes a **sharp change** (the **sharp jump / break**). The steeper and wider the vertical portion of the jump, the easier the indicator selection becomes.
-
-**Three typical titration curves** (Extended focus):
-
-| Titration type | pH at equivalence point | Break range | Suitable indicator |
-|---------|----------|---------|-----------|
-| Strong acid + strong base | pH = 7 | approx. pH 4–10 (wide) | methyl orange or phenolphthalein |
-| Strong base titrating weak acid (e.g. NaOH + CH₃COOH) | pH > 7 (approx. 8–9) | alkaline region (approx. pH 7–11) | only phenolphthalein (range 8.2–10.0) |
-| Strong acid titrating weak base (e.g. HCl + NH₃) | pH < 7 (approx. 5–6) | acidic region (approx. pH 3–7) | only methyl orange (range 3.1–4.4) |
-
-**Core principle of indicator selection**: the indicator's **colour-change range must fall completely within the sharp break range**. If the two ranges are misaligned, the end-point colour change will be unclear or impossible to judge.
-
-**Link to AO2**: Titration curve questions are regulars in Papers 3/4 — given a pH curve, you may be asked to: identify the titration type (from the equivalence-point pH and the starting pH), read the equivalence-point volume, and select an indicator from the break range. This belongs to category 2️⃣ ("graphs/curves") of the AO2 framework.
 
 ---
 
@@ -474,8 +371,6 @@ By **Le Chatelier's Principle**:
 
 **Colour-change interval**: the indicator does not change colour at one exact pH value but gradually over a **range about 2 pH units wide**
 
-The colour-change interval is approximately $\text{p}K_a \pm 1$ (2 pH units wide).
-
 ### 7.6.2 Detailed Characteristics of Common Indicators
 
 **Methyl Orange**:
@@ -504,7 +399,7 @@ The colour-change interval is approximately $\text{p}K_a \pm 1$ (2 pH units wide
 **Thymolphthalein**:
 - Acid colour: colourless (pH < 9.3)
 - Base colour: blue (pH > 10.5)
-- Suitable titration: weak acid – strong base (when the weak acid is very weak, the equivalence-point pH is higher and phenolphthalein's colour change may be insufficiently distinct)
+- Suitable titration: weak acid – strong base (when the weak acid is very weak, the pH at the point where the reaction is just complete is higher, so phenolphthalein's colour change may be insufficiently distinct)
 
 ### 7.6.3 Universal Indicator
 
@@ -522,10 +417,9 @@ A complete cognitive framework for acid-base-salt chemistry:
 |------|---------|---------|
 | **Acid-base definitions** | What is an acid? What is a base? | Arrhenius: $\text{H}^+$ donor / $\text{OH}^-$ donor; Brønsted-Lowry: proton donor / proton acceptor |
 | **Strong vs weak** | How do strong and weak acids differ? | Degree of ionisation: complete vs partial; determines $[\text{H}^+]$, conductivity, and reaction rate |
-| **pH scale** | What does pH mean? | $-\log[\text{H}^+]$; a logarithmic scale compressing the $10^{-14}$ concentration span into 0–14 |
 | **Classification of oxides** | How are oxides classified? | Acidic (non-metals), basic (metals), amphoteric (transition zone), neutral (e.g. CO, NO) |
 | **Preparation of salts** | How do you prepare a target salt? | Depends on solubility: soluble salts use acid + excess solid or titration; insoluble salts use precipitation |
-| **Titration analysis** | How do you determine concentration quantitatively? | $c_A V_A / a = c_B V_B / b$; indicator selection depends on equivalence-point pH |
+| **Titration analysis** | How do you determine concentration quantitatively? | $c_A V_A / a = c_B V_B / b$; a suitable indicator marks the end-point |
 | **Indicator principle** | Why do indicators change colour? | $\text{HIn} \rightleftharpoons \text{H}^+ + \text{In}^-$, acid and base forms have different colours |
 
 ---

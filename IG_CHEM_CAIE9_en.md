@@ -26,11 +26,9 @@ This explains why different metals have vastly different melting points and hard
 
 **Electrical Conductivity**: Under an applied electric field, **delocalized electrons** in the metal can flow directionally, forming an electric current. Delocalized electrons are therefore called an "electron gas" or "free electron gas."
 
-**Thermal Conductivity**: When one end of a metal is heated, the metal ions at that end vibrate more intensely (their kinetic energy increases). This vibrational energy is transmitted to the other end via two pathways:
-1. Delocalized electrons collide with vibrating ions → electrons gain extra kinetic energy → electrons move rapidly to other regions of the metal → collisions transfer energy to other ions
-2. Direct propagation through lattice vibrations (phonon conduction mechanism)
+**Thermal Conductivity**: When one end of a metal is heated, the metal ions at that end vibrate more intensely (their kinetic energy increases). The **delocalized electrons** collide with the vibrating ions, gain extra kinetic energy, travel rapidly to other regions of the metal and transfer that energy to other ions by collision.
 
-Metals are the **best thermal and electrical conductors** among all solids—a direct piece of evidence for the "electron sea" model.
+Metals are **good thermal and electrical conductors** — a direct piece of evidence for the "electron sea" model. They are not, however, the best conductors of heat among *all* solids: diamond, a non-metallic giant covalent solid, conducts heat better than any metal.
 
 ### 9.1.3 The Atomic-Level Explanation of Ductility and Malleability
 
@@ -102,7 +100,7 @@ At high temperatures, the energy is sufficient to break through the metal's surf
 
 The vigor and product type of metal combustion in oxygen directly reflect reactivity:
 
-- **Very reactive metals** (K, Na): Burn vigorously, form peroxides or superoxides (see Section 8.2.4)
+- **Very reactive metals** (K, Na): Burn vigorously, forming the metal oxides
 - **Reactive metals** (Mg, Ca): Burn vigorously, form oxides:
 
 $$2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$$
@@ -131,26 +129,13 @@ An alloy is a **mixture of a metal with other elements (which can be metallic or
 
 An alloy is not a compound—the components do not form a fixed stoichiometric ratio, nor do they form ionic or covalent bonds. An alloy is a **solid solution** or a mixture of **intermetallic compounds**.
 
-### 9.3.2 The Atomic Mechanism of Alloy Hardening — Dislocation Pinning
+### 9.3.2 Why Alloys Are Harder and Stronger (Syllabus 9.3.5)
 
-Pure metals are relatively soft because atomic layers in the metal crystal lattice can slide relatively easily (dislocation motion). When external force is applied to a pure metal, atomic layers move sequentially along **slip planes**, causing plastic deformation without fracture.
-
-However, in an alloy, **differently sized atoms** disrupt the perfect periodicity of the lattice:
-
-- If the added atoms are **smaller** than the host metal atoms, they occupy interstitial positions (interstitial solid solution)
-- If the added atoms are **larger** than the host metal atoms, they replace some host atoms in the lattice (substitutional solid solution)
-
-In either case, the presence of foreign atoms creates **local stress fields** in the lattice, which **impede the motion of dislocations**. Dislocations are "defects" in the crystal's atomic planes, and their movement is the primary mechanism of plastic deformation in metals. When a dislocation encounters the stress field produced by foreign atoms, it requires greater force to continue moving. Therefore, alloys are **harder and stronger** than pure metals.
-
-This principle can be summarized in one sentence: **"Imperfection in the crystal lattice is the source of alloy strength."**
+In an alloy the atoms of the added element are of **different sizes** from those of the metal, so the layers of atoms **can no longer slide over each other**. The alloy is therefore **harder and stronger** than the pure metal, and is more useful.
 
 ### 9.3.3 Microstructural Analysis of Typical Alloys
 
-**Brass** — Alloy of Cu and Zn:
-- Pure copper (Cu) has a face-centered cubic structure and is relatively soft
-- Adding Zn forms a substitutional solid solution, with Zn atoms replacing some Cu atoms
-- The atomic size difference (Cu 128 pm, Zn 134 pm) produces lattice distortion
-- Result: Brass is **harder** than pure copper while retaining good ductility and corrosion resistance
+**Brass** — an alloy of copper and zinc; it is **harder** than pure copper while retaining good ductility and corrosion resistance.
 
 **Stainless Steel** — Alloy of Fe + Cr + Ni + C:
 - Pure iron rusts when exposed to air (forms loose, flaky $\text{Fe}_2\text{O}_3\cdot x\text{H}_2\text{O}$ that does not protect the interior)
@@ -170,21 +155,15 @@ $$\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \text{Zn
 
 It is notable that **carbon (C)** and **hydrogen (H)** are also included. Carbon is not a metal but serves as an important **reducing agent** in metal extraction; hydrogen provides the reference line for determining whether a metal can react with acids.
 
-### 9.4.2 Microscopic Factors Influencing Metal Reactivity
+### 9.4.2 Relative Reactivity — The Tendency to Form Positive Ions
 
-The process of a metal M losing electrons to form $\text{M}^{n+}(aq)$ can be decomposed thermodynamically into several steps, forming a **Born-Haber cycle**-style analytical framework:
+The relative reactivity of a metal can be described in terms of its **tendency to form positive ions**: the more readily a metal loses its outer electron(s) to form a cation, the more reactive it is.
 
-1. **Atomization Enthalpy ($\Delta H_{\text{atom}}$)** : Energy required to convert solid metal to gaseous atoms
-2. **Ionization Energy ($IE$)** : Energy required to remove $n$ electrons from gaseous atoms ($IE_1 + IE_2 + ... + IE_n$)
-3. **Hydration Enthalpy ($\Delta H_{\text{hyd}}$)** : Energy released when gaseous cations combine with water molecules to form hydrated ions
+- **Alkali metals (K, Na, ...)**: the single outer electron is far from the nucleus and is lost very easily, and the metallic bonding is weak → **very high reactivity**
+- **Transition metals (e.g. Fe)**: several electrons must be lost to reach the common ion, and the metallic bonding is strong → **low to moderate reactivity**
+- **Less reactive metals (Cu, Ag, Au)**: their cations form only with difficulty → **very low reactivity**
 
-The sum of these three energy contributions determines the overall tendency for electron loss:
-
-$$\text{Overall tendency} = f(\text{low } \Delta H_{\text{atom}}, \text{low } IE, \text{high } |\Delta H_{\text{hyd}}|)$$
-
-- **Alkali metals (especially below K)**: Low $\Delta H_{\text{atom}}$ (weak metallic bonding), low $IE$ (only one valence electron, far from nucleus), large $\Delta H_{\text{hyd}}$ (small ions) → **extremely high reactivity**
-- **Transition metals (e.g., Fe, Zn)**: High $\Delta H_{\text{atom}}$ (d-electrons participate in bonding), multiple electrons must be removed (high total ionization energy) → **low to moderate reactivity**
-- **Noble metals (Cu, Ag, Au)**: High $\Delta H_{\text{atom}}$, high $IE$, small $\Delta H_{\text{hyd}}$ (large ions) → **total energy change unfavorable for cation formation** → extremely low reactivity
+A more reactive metal therefore **displaces** a less reactive metal from a solution of its ions (see the Appendix).
 
 ### 9.4.3 Aluminum's "Apparent Unreactivity" and Its Essence
 
@@ -229,7 +208,7 @@ $$\text{O}_2(g) + 2\text{H}_2\text{O}(l) + 4e^- \rightarrow 4\text{OH}^-(aq)$$
 
 $$\text{Fe}^{2+}(aq) + 2\text{OH}^-(aq) \rightarrow \text{Fe}(\text{OH})_2(s)$$
 
-$$\text{Fe}(\text{OH})_2(s) + \text{O}_2(g) \rightarrow \text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}(s) \text{ (rust)}$$
+$$\text{Fe}(\text{OH})_2(s) + \text{O}_2(g) \rightarrow \text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}(s) \qquad \text{(schematic equation, not balanced; } x \approx 1\text{–}3\text{)}$$
 
 The final chemical formula of rust can be written as $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$, where $x$ is variable (dependent on environmental humidity), typically between 1 and 3.
 
@@ -298,75 +277,32 @@ The form in which a metal occurs naturally and the method by which it is extract
 
 The essence of this correspondence is **energy**. The more reactive a metal, the more stable its compounds, and the more energy is required to reduce them to the elemental state. Carbon reduction (chemical reduction) obtains its energy from burning carbon; electrolysis uses electrical energy, which can provide a much greater energy input.
 
-### 9.6.2 Blast Furnace Iron Extraction — Detailed Principles of Carbon Reduction
+### 9.6.2 Blast Furnace Iron Extraction — The Five Required Processes
 
-Blast furnace ironmaking is a complex gas-solid reaction system involving multiple simultaneous thermochemical processes.
+1. **Burning of carbon (coke)** — the coke burns in the hot air blast, **providing heat** and producing carbon dioxide:
+   $$\text{C}(s) + \text{O}_2(g) \rightarrow \text{CO}_2(g)$$
 
-**Overview of Blast Furnace Structure**: A blast furnace is a vertical shaft tens of meters high, divided from top to bottom into throat, stack, belly, bosh, and hearth. Raw materials (iron ore, coke, limestone) are added from the top, while hot air is blasted in from the bottom, creating a counter-current reaction system.
+2. **Reduction of carbon dioxide to carbon monoxide** — the carbon dioxide is reduced by red-hot coke:
+   $$\text{C}(s) + \text{CO}_2(g) \rightarrow 2\text{CO}(g)$$
 
-**Detailed Analysis of Each Step**:
+3. **Reduction of iron(III) oxide by carbon monoxide** — hematite is reduced to iron:
+   $$\text{Fe}_2\text{O}_3(s) + 3\text{CO}(g) \rightarrow 2\text{Fe}(l) + 3\text{CO}_2(g)$$
 
-**(1) Coke Combustion (providing heat and reductant)**
+4. **Thermal decomposition of calcium carbonate (limestone)**:
+   $$\text{CaCO}_3(s) \rightarrow \text{CaO}(s) + \text{CO}_2(g)$$
 
-Preheated hot air is blown in from the bottom of the blast furnace, and coke (C) burns:
+5. **Formation of slag** — the calcium oxide produced removes the silica ($\text{SiO}_2$) impurity as calcium silicate, which floats on the molten iron and is tapped off separately:
+   $$\text{CaO}(s) + \text{SiO}_2(s) \rightarrow \text{CaSiO}_3(l)$$
 
-$$\text{C}(s) + \text{O}_2(g) \rightarrow \text{CO}_2(g) \quad \Delta H < 0 \text{ (strongly exothermic)}$$
+The iron produced is molten at the temperature of the furnace and is tapped off from the bottom; it contains some dissolved carbon (**pig iron**).
 
-This reaction provides all the thermal energy for the entire blast furnace, bringing the temperature at the hearth to approximately 1900°C.
-
-**(2) Generation of Carbon Monoxide**
-
-The $\text{CO}_2$ produced rises and encounters the red-hot coke layer above, undergoing the **Boudouard reaction**:
-
-$$\text{C}(s) + \text{CO}_2(g) \rightarrow 2\text{CO}(g) \quad \Delta H > 0 \text{ (endothermic)}$$
-
-This reaction converts $\text{CO}_2$ to CO, and CO is the actual species that reduces the iron ore.
-
-**(3) Reduction of Iron Oxides**
-
-Iron ore (mainly $\text{Fe}_2\text{O}_3$, hematite) enters from the top and, during its descent, undergoes a series of stepwise reductions:
-
-Step 1 (approx. 500–700°C):
-
-$$3\text{Fe}_2\text{O}_3 + \text{CO} \rightarrow 2\text{Fe}_3\text{O}_4 + \text{CO}_2$$
-
-Step 2 (approx. 700–900°C):
-
-$$\text{Fe}_3\text{O}_4 + \text{CO} \rightarrow 3\text{FeO} + \text{CO}_2$$
-
-Step 3 (approx. 900–1200°C):
-
-$$\text{FeO} + \text{CO} \rightarrow \text{Fe} + \text{CO}_2$$
-
-The overall net reaction:
-
-$$\text{Fe}_2\text{O}_3 + 3\text{CO} \rightarrow 2\text{Fe} + 3\text{CO}_2$$
-
-The reduced iron is initially solid, but at high temperatures it absorbs carbon to form **pig iron** (containing about 4% carbon) with a lower melting point, which melts into liquid iron at the hearth.
-
-**(4) Decomposition of Limestone and Slag Formation**
-
-Iron ore typically contains $\text{SiO}_2$ (silica/sand) as an impurity, which would contaminate the iron if not removed.
-
-Limestone ($\text{CaCO}_3$) decomposes upon heating in the furnace:
-
-$$\text{CaCO}_3(s) \xrightarrow{\Delta} \text{CaO}(s) + \text{CO}_2(g) \quad \Delta H > 0 \text{ (endothermic)}$$
-
-The $\text{CaO}$ (quicklime) produced then reacts with $\text{SiO}_2$:
-
-$$\text{CaO}(s) + \text{SiO}_2(s) \rightarrow \text{CaSiO}_3(l) \text{ (calcium silicate slag)}$$
-
-$\text{CaSiO}_3$ has a melting point below the operating temperature of the blast furnace, so it exists as a liquid. Its density is lower than molten iron, so it floats on top of the iron and is tapped off separately. This is **slag**.
-
-Uses of slag: Although it is a "waste product" of ironmaking, slag can be used in cement production, road fill, and other applications.
+Uses of slag: although it is a "waste product" of ironmaking, slag can be used in cement production and as road fill.
 
 ### 9.6.3 Electrolytic Extraction of Aluminum — Energy and Material Challenges
 
 Aluminum is the most abundant metallic element in the Earth's crust (about 8% of soil), yet before the Hall-Héroult process was developed in 1886, aluminum was more expensive than gold. The core difficulty is: **aluminum is too reactive to be reduced from its oxide by carbon.**
 
 **Ore**: The main ore of aluminum is **bauxite**, with the main component being $\text{Al}_2\text{O}_3 \cdot x\text{H}_2\text{O}$ (hydrated aluminum oxide). Bauxite typically contains $\text{Fe}_2\text{O}_3$ and $\text{SiO}_2$ as impurities.
-
-**Purification**: Bauxite is first purified via the **Bayer Process** to obtain pure $\text{Al}_2\text{O}_3$ (alumina).
 
 **The Role of Cryolite**: Pure $\text{Al}_2\text{O}_3$ has an extremely high melting point (2072°C), making direct molten electrolysis energetically unfeasible. Therefore, $\text{Al}_2\text{O}_3$ is dissolved in molten **cryolite ($\text{Na}_3\text{AlF}_6$)** to form a molten mixture. This mixture:
 1. Has a greatly reduced melting point (operational at about 950°C)
@@ -392,84 +328,15 @@ $$\text{C}(s) + \text{O}_2(g) \rightarrow \text{CO}_2(g)$$
 
 Therefore, the carbon anodes are **continuously consumed** and must be replaced regularly. This is a major cost factor in aluminum smelting.
 
-**Energy Consumption**: Electrolyzing 1 kg of aluminum requires approximately 13–15 kWh of electrical energy. Consequently, aluminum smelters are typically located near sources of abundant, cheap electricity (such as hydroelectric power stations).
-
-### 9.6.4 The Thermodynamic Link Between Metal Extraction and the Reactivity Series
-
-Carbon and hydrogen can serve as reducing agents, but their ability to reduce metal oxides depends on the Reactivity Series:
-
-According to thermodynamics:
-Carbon is a strong reducing agent at high temperatures
-Carbon's strong affinity for oxygen at high temperatures enables it to reduce metal oxides
-- Carbon cannot reduce metals above it (such as Al, Mg, Na) because those metals bind oxygen more tightly than carbon does
-
-**General Principle**: In the reactivity series, **any substance can reduce the metals below it from their compounds**. Carbon's position in the series allows it to reduce Zn, Fe, Cu, and other moderately to weakly reactive metals, but not the highly reactive metals above Al.
+**Energy Consumption**: Electrolytic extraction of aluminium consumes a very large amount of electrical energy, so aluminium smelters are typically located near sources of abundant, cheap electricity (such as hydroelectric power stations).
 
 ---
 
-## 9.7 The Thermite Reaction — An Extreme Case of Metal Reducing Metal
-
-The **Thermite Reaction** is a highly practical redox reaction that exploits aluminium's strong reducing power to reduce other metal oxides:
-
-$$\text{Fe}_2\text{O}_3(s) + 2\text{Al}(s) \rightarrow 2\text{Fe}(l) + \text{Al}_2\text{O}_3(s) \quad \Delta H = -848 \text{ kJ/mol}$$
-
-Key features of this reaction:
-
-**Extreme exothermicity**: the heat released is enormous — the temperature can rise to about **2500°C**, sufficient to melt the iron produced. This is why thermite is used for **on-site welding of railway rails** — the liquid iron produced flows into the gaps between rail joints and forms a strong weld on cooling.
-
-**Reaction mechanism**: aluminium lies above iron in the reactivity series, so aluminium can "take" the oxygen from $\text{Fe}_2\text{O}_3$, reducing iron out. This process is essentially a direct application of the principle described in 9.6.4.
-
-**Other thermite variants**:
-
-$$\text{Cr}_2\text{O}_3 + 2\text{Al} \rightarrow 2\text{Cr} + \text{Al}_2\text{O}_3$$
-
-$$\text{3MnO}_2 + 4\text{Al} \rightarrow 3\text{Mn} + 2\text{Al}_2\text{O}_3$$
-
-These reactions can also be used to prepare certain pure metals (such as Cr, Mn).
-
-**Ignition of the thermite reaction**: since the reactants are all solids and the reaction has a high activation energy, a **magnesium ribbon** is usually used as the igniter (magnesium burns vigorously in air, producing enough heat to start the thermite reaction).
-
----
-
-## 9.8 Recycling of Metal Resources and Sustainability
-
-### 9.8.1 The Chemical Principle and Significance of Metal Recycling
-
-Recycling metals is not just a resource-management issue but also an energy-efficiency issue of deep chemical significance.
-
-**Recycling aluminium vs extracting aluminium from ore**:
-- Extracting aluminium from bauxite (electrolysis) — requires **13–15 kWh/kg** of electrical energy
-- Recycling aluminium (re-melting) — only about **0.7 kWh/kg** (about 5% of the former)
-- Fundamental reason for the energy saving: recycling only breaks metallic bonds (melting), whereas extraction must break ionic bonds (the strong ionic bonds in $\text{Al}_2\text{O}_3$) and reduce $\text{Al}^{3+}$
-
-**Recycling iron/steel**:
-- Making iron from iron ore: requires high-temperature reduction, with large amounts of carbon and energy consumption
-- Recycling scrap steel: re-melting in an electric arc furnace, significantly lower energy use
-- Every tonne of steel recycled saves roughly 1.5 tonnes of iron ore, 0.5 tonnes of coke, and 70% of the energy
-
-### 9.8.2 Environmental Benefits of Recycling Metals
-
-1. **Reduced mining**: less destruction of land and ecosystems
-2. **Energy saving and carbon reduction**: as above, recycling uses far less energy than extraction from ore
-3. **Less waste**: metals do not decompose in landfill sites and occupy land; recycling extends the life of landfill sites
-4. **Resource preservation**: metals are **non-renewable resources**; rich ores in the crust are increasingly depleted, making recycling a strategic resource guarantee
-
-### 9.8.3 The Chemical Challenges of Recycling Metals
-
-**Separation difficulties**: many metal products are alloys (mixtures), and recycling may require separating different metals. Partial separation can be achieved using **differences in physical properties** (density, magnetism, melting point):
-- **Magnetic separation**: ferromagnetic metals (Fe, Ni, Co) can be separated with a magnet
-- **Density sorting**: using density differences to float-sort metals in a liquid medium
-- **Melting point differences**: certain low-melting-point metals can be melted out first
-
-**Oxidation problems**: recycled metal surfaces may already carry an oxide layer that must be removed. For aluminium, the protective $\text{Al}_2\text{O}_3$ film on the surface needs treatment during re-melting (a flux is usually added to float it off).
-
----
-
-## 9.9 Reactions of Metals with Water — Quantitative Comparison via the Reactivity Series
+## 9.7 Reactions of Metals with Water — Quantitative Comparison via the Reactivity Series
 
 The reaction of metals with water is an important criterion for testing the reactivity of metals:
 
-### 9.9.1 Very Reactive Metals (K, Na, Ca) — Violent Reaction with Water at Room Temperature
+### 9.7.1 Very Reactive Metals (K, Na, Ca) — Violent Reaction with Water at Room Temperature
 
 $$\text{2K}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{KOH}(aq) + \text{H}_2(g)$$
 
@@ -479,7 +346,7 @@ $$\text{Ca}(s) + 2\text{H}_2\text{O}(l) \rightarrow \text{Ca(OH)}_2(aq) + \text{
 
 Calcium reacts more gently than sodium (less heat released, no melting) but far more vigorously than magnesium. The $\text{Ca(OH)}_2$ produced is slightly soluble, making the solution first turn milky/cloudy.
 
-### 9.9.2 Moderately Reactive Metals (Mg, Zn) — Need Hot Water or Steam
+### 9.7.2 Moderately Reactive Metals (Mg, Zn) — Need Hot Water or Steam
 
 Magnesium reacts with cold water very slowly (protected by a surface $\text{MgO}$ film), but reacts noticeably faster with **hot water**:
 
@@ -493,7 +360,7 @@ Zinc reacts with steam at a higher temperature:
 
 $$\text{Zn}(s) + \text{H}_2\text{O}(g) \rightarrow \text{ZnO}(s) + \text{H}_2(g)$$
 
-### 9.9.3 Less Reactive Metals (Fe and Below) — No Direct Reaction with Water
+### 9.7.3 Less Reactive Metals (Fe and Below) — No Direct Reaction with Water
 
 Iron does not react with pure water at room temperature and pressure (rusting requires both $\text{O}_2$ and $\text{H}_2\text{O}$). Copper, silver, and gold **do not react with water at all**, even with steam at high temperature.
 
@@ -620,5 +487,7 @@ $$ 2\text{Al} + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2 $$
 - Reason reactivity increases downward: atomic radius increases → the outer-shell electron is more easily lost
 
 **Ionic equation**: $2\text{M}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{M}^+(aq) + 2\text{OH}^-(aq) + \text{H}_2(g)$
+
+---
 
 ---

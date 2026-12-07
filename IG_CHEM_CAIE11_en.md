@@ -2,15 +2,13 @@
 
 ---
 
-## 11.1 Organic Compounds: The Chemistry of Carbon
+## 11.1 Formulae, Functional Groups and Terminology
 
-Organic chemistry is the study of **carbon compounds**. Carbon's uniqueness lies in its **bonding capacity**: the carbon atom has four electrons in its outermost shell and can form **4 covalent bonds** to achieve a stable octet configuration. More importantly, carbon atoms can form **stable C—C single bonds, C=C double bonds, and even C≡C triple bonds** with each other, and can connect into **straight chains, branched chains, and ring structures**. This **catenation** ability is the fundamental reason for the vast diversity of organic compounds.
+Organic chemistry is the study of **carbon compounds**. Carbon's uniqueness lies in its **bonding capacity**: the carbon atom has four electrons in its outermost shell and can form **4 covalent bonds** to achieve a stable octet configuration. Carbon atoms can also link to one another with **stable C—C single bonds and C=C double bonds**, forming **straight chains and branched chains**. This **catenation** ability is the fundamental reason for the vast diversity of organic compounds.
 
-## 11.2 Homologous Series — An In-Depth Understanding
+### 11.1.1 The Homologous Series and Its Characteristics
 
 A **homologous series** is one of the most fundamental concepts in organic chemistry. A homologous series is a family of compounds that share the **same functional group** and **same general formula**.
-
-### 11.2.1 Characteristics of a Homologous Series
 
 A complete homologous series exhibits all of the following characteristics, which form a logical progression from structure to properties:
 
@@ -28,7 +26,7 @@ Adjacent members differ in composition by one $\text{CH}_2$ unit. For example, m
 
 **(4) Gradual Trend in Physical Properties**
 
-As molecular mass (i.e., carbon chain length) increases, intermolecular forces (especially **London dispersion forces**) strengthen, leading to **regular, gradual changes** in physical properties:
+As molecular mass (i.e., carbon chain length) increases, the **intermolecular forces between the molecules** get stronger, leading to **regular, gradual changes** in physical properties:
 - Boiling points gradually increase
 - Melting points gradually increase (though may show alternating patterns)
 - Density gradually increases (but remains lower than water)
@@ -39,15 +37,15 @@ As molecular mass (i.e., carbon chain length) increases, intermolecular forces (
 
 Because the **functional group is the same**, the **types and patterns of chemical reactions** are consistent. For example, all alkanes undergo combustion and substitution reactions; all alkenes undergo addition reactions. However, reaction rates may differ depending on chain length and molecular structure.
 
-### 11.2.2 The Four Key Homologous Series — General Formulae and Functional Groups
+### 11.1.2 General Formulae and Functional Groups of the Four Key Series
 
 **Alkanes**: $\text{C}_n\text{H}_{2n+2}$
 
-Alkanes are **saturated hydrocarbons**; all C—C bonds in the molecule are **single bonds**. The carbon atoms are $sp^3$ hybridised, with bond angles of approximately $109.5^\circ$ and tetrahedral molecular geometry. Since there is no functional group in the traditional sense (or one could say the C—H and C—C single bonds themselves are the functional groups), alkanes have relatively low chemical reactivity.
+Alkanes are **saturated hydrocarbons**: all the carbon—carbon bonds in the molecule are **single bonds**, and all of the bonding in alkanes is single covalent. Since there is no functional group in the traditional sense (or one could say the C—H and C—C single bonds themselves are the functional groups), alkanes have relatively low chemical reactivity.
 
 **Alkenes**: $\text{C}_n\text{H}_{2n}$
 
-Alkenes contain a **carbon-carbon double bond ($\text{C}=\text{C}$)** , which is their functional group. The double bond consists of one σ bond and one π bond: the σ bond is formed by head-on overlap of $sp^2$ hybrid orbitals, while the π bond is formed by sideways overlap of unhybridised p orbitals. The π bond is higher in energy and weaker in bond strength, making it easier to break — this makes alkenes **much more reactive** than alkanes, primarily undergoing **addition reactions**.
+Alkenes contain a **carbon-carbon double bond ($\text{C}=\text{C}$)** , which is their functional group. Their bonding includes a double carbon—carbon covalent bond, so alkenes are **unsaturated hydrocarbons**. The second bond of the double bond is weaker and breaks in reactions, which makes alkenes **much more reactive** than alkanes, primarily undergoing **addition reactions**.
 
 **Alcohols**: $\text{C}_n\text{H}_{2n+1}\text{OH}$
 
@@ -57,15 +55,13 @@ The functional group of alcohols is the **hydroxyl group ($-\text{OH}$)** . The 
 
 The functional group of carboxylic acids is the **carboxyl group ($-\text{COOH}$)** , which consists of a carbonyl group ($\text{C}=\text{O}$) and a hydroxyl group ($-\text{OH}$). Due to the electron-withdrawing effect of the carbonyl group, the O—H bond polarity is enhanced, making H more easily dissociable as $\text{H}^+$. Therefore, carboxylic acids exhibit **weak acidity**.
 
-### 11.2.3 Saturated and Unsaturated
+### 11.1.3 Saturated and Unsaturated Compounds
 
-**Saturated Compound**: All carbon atoms in the molecule are connected by **single bonds** only, and each carbon atom is bonded to the maximum number of hydrogen atoms. Saturated compounds can only undergo **substitution reactions** (one atom or group replacing another).
+**Saturated Compound**: All carbon atoms in the molecule are connected by **single bonds** only, and each carbon atom is bonded to the maximum number of hydrogen atoms. Saturated compounds **cannot undergo addition**; their characteristic reactions are **substitution** (one atom or group replacing another), **combustion**, and — for long chains — **cracking**.
 
-**Unsaturated Compound**: The molecule contains at least one **carbon-carbon double or triple bond**, so the carbon atoms do not have the maximum number of hydrogen atoms. Unsaturated compounds can undergo **addition reactions** (adding atoms across the double bond, converting unsaturation to saturation).
+**Unsaturated Compound**: The molecule contains at least one **carbon-carbon double bond**, so the carbon atoms do not have the maximum number of hydrogen atoms. Unsaturated compounds can undergo **addition reactions** (adding atoms across the double bond, converting unsaturation to saturation).
 
-## 11.3 Structural Formulae and Structural Isomerism
-
-### 11.3.1 Different Types of Chemical Formulae
+### 11.1.4 Types of Chemical Formula
 
 In organic chemistry, the same molecule can be described using different levels of chemical formulae, ranging from simple to detailed:
 
@@ -75,7 +71,7 @@ In organic chemistry, the same molecule can be described using different levels 
 
 **Displayed Formula**: Shows all atoms and all bonds, displaying **every atom and every covalent bond** in the molecule as a complete diagram.
 
-### 11.3.2 Structural Isomerism — In-Depth Principles
+### 11.1.5 Structural Isomerism
 
 **Structural Isomers**: Compounds that have the **same molecular formula but different structural formulae**. Isomerism exists because carbon atoms can be connected in different ways.
 
@@ -91,7 +87,7 @@ Type 2 — **Branched Chain**: Three carbon atoms form the main chain, with one 
 
 $$\text{CH}_3-\text{CH}(\text{CH}_3)-\text{CH}_3 \quad \text{2-Methylpropane}$$
 
-Both have the molecular formula $\text{C}_4\text{H}_{10}$, but they differ in physical properties such as boiling point (the straight-chain isomer has a higher boiling point because the molecules have a larger contact area and stronger dispersion forces).
+Both have the molecular formula $\text{C}_4\text{H}_{10}$, but they differ in physical properties such as boiling point (the straight-chain isomer has a higher boiling point because the molecules have a larger contact area and stronger intermolecular forces).
 
 **Alkene Isomerism**: For $\text{C}_4\text{H}_8$, the situation is more complex because **different positions of the double bond** also create isomers:
 
@@ -100,9 +96,7 @@ $$\text{CH}_3-\text{CH}=\text{CH}-\text{CH}_3 \quad \text{But-2-ene}$$
 
 Different positions of the double bond lead to different molecular structures and differences in physical properties and some chemical properties.
 
-**(Supplementary knowledge, not required by the syllabus but worth understanding)**: For but-2-ene, **cis-trans isomerism (geometric isomerism)** also exists — because the double bond cannot freely rotate, the groups attached to the two carbon atoms of the double bond can be on the **same side (cis)** or **opposite sides (trans)** of the double bond. This is a form of **stereoisomerism**.
-
-## 11.4 Functional Groups — The Core Determining Chemical Properties
+### 11.1.6 Functional Groups — The Core That Determines Chemical Properties
 
 The concept of functional groups is the foundation for classifying organic chemistry. **A functional group is an atom or group of atoms within a molecule that determines its specific chemical reactivity.**
 
@@ -110,9 +104,11 @@ Core principle: Different parts of a molecule exist in different chemical enviro
 
 This "functional group determines properties, carbon chain affects physical properties" division of labour is the cornerstone of the entire theoretical framework of organic chemistry.
 
-## 11.5 Fossil Fuels and Petroleum Fractional Distillation
+## 11.2 Naming Organic Compounds
 
-### 11.5.1 Fossil Fuels
+## 11.3 Fuels
+
+### 11.3.1 Fossil Fuels
 
 **Fossil fuels** are combustible substances formed from the remains of ancient organisms over millions of years of geological processes. The three main fossil fuels are:
 
@@ -120,9 +116,9 @@ This "functional group determines properties, carbon chain affects physical prop
 - **Natural gas**: Main component is **methane ($\text{CH}_4$)** 
 - **Petroleum**: A complex **mixture of hydrocarbons** formed from the remains of ancient marine organisms
 
-**Hydrocarbons** are compounds containing **only carbon and hydrogen** atoms. Petroleum is exactly such a complex mixture containing hundreds of different hydrocarbons (mainly alkanes, along with cycloalkanes and aromatic hydrocarbons).
+**Hydrocarbons** are compounds containing **only carbon and hydrogen** atoms. Petroleum is exactly such a complex mixture, containing hundreds of different hydrocarbons.
 
-### 11.5.2 Fractional Distillation — Physical Separation Using Boiling Point Differences
+### 11.3.2 Fractional Distillation — Physical Separation Using Boiling Point Differences
 
 **Fractional distillation** is a physical process that separates the components of petroleum (called **fractions**) based on their **differences in boiling points**. This is not a chemical reaction.
 
@@ -143,9 +139,9 @@ Petroleum is first heated to about 400°C, causing most components to vapourise.
 | Volatility | Low (hard to vaporise) | → | High (easily vaporised) |
 | Viscosity | High (thick) | → | Low (thin) |
 
-The origin of these trends lies in the strength of **London dispersion forces**: longer hydrocarbon chains have more electrons, their electron clouds are more polarisable, and adjacent molecules have larger contact areas, resulting in stronger dispersion forces. More thermal energy (higher temperature) is required to overcome these forces and allow molecules to enter the gas phase. Similarly, stronger intermolecular forces lead to higher viscosity (greater resistance to molecules sliding past each other).
+The origin of these trends lies in the **strength of the intermolecular forces**: longer hydrocarbon chains have stronger intermolecular forces, so more thermal energy (a higher temperature) is needed to overcome them and allow the molecules to enter the gas phase. Stronger intermolecular forces also mean that the liquid flows less easily, i.e. its viscosity is higher.
 
-### 11.5.3 Uses of the Fractions
+### 11.3.3 Uses of the Fractions
 
 | Fraction | Carbon Range | Main Uses |
 |----------|:------------:|-----------|
@@ -154,19 +150,19 @@ The origin of these trends lies in the strength of **London dispersion forces**:
 | Naphtha | $\text{C}_6-\text{C}_{14}$ | **Chemical feedstock** — used for manufacturing plastics, etc. |
 | Kerosene / Paraffin | $\text{C}_{10}-\text{C}_{16}$ | Jet engine fuel |
 | Diesel / Gas Oil | $\text{C}_{14}-\text{C}_{20}$ | Diesel engine fuel |
-| Fuel Oil | $\text{C}_{20}-\text{C}_{50}$ | Ship fuel, home heating oil |
-| Lubricating Oil | $\text{C}_{20}-\text{C}_{50}$ | Lubricants, waxes, polishes |
+| Fuel Oil | $\text{C}_{20}-\text{C}_{35}$ | Ship fuel, home heating oil |
+| Lubricating Oil | $\text{C}_{35}-\text{C}_{50}$ | Lubricants, waxes, polishes |
 | Bitumen | $\text{C}_{50+}$ | Road surfacing |
 
-## 11.6 Alkanes
+## 11.4 Alkanes
 
-### 11.6.1 Structure and Stability of Alkanes
+### 11.4.1 Structure and Stability of Alkanes
 
-Alkanes are the simplest organic compounds. All carbon atoms are $sp^3$ hybridised, forming four equivalent σ bonds with bond angles of $109.5^\circ$ in a tetrahedral geometry. All C—C bonds are single bonds (σ bonds) with relatively high bond energy (approximately 348 kJ/mol), making them quite stable. C—H bonds also have relatively high bond energy (approximately 412 kJ/mol).
+Alkanes are the simplest organic compounds. **The bonding in alkanes is single covalent**: every C—C and C—H bond is a single bond, and each carbon atom forms four bonds. Alkanes are therefore **saturated hydrocarbons**.
 
 Since all bonds are **strong and of very low polarity**, alkanes are **generally unreactive** compounds. The name "paraffin" (from Latin *parum affinis*, meaning "little affinity") reflects this low reactivity.
 
-### 11.6.2 Reactions of Alkanes
+### 11.4.2 Reactions of Alkanes
 
 Although alkanes are generally unreactive, two important reactions can occur under appropriate conditions:
 
@@ -176,7 +172,7 @@ Alkanes are excellent fuels because the oxidation of C—H and C—C bonds relea
 
 $$\text{C}_n\text{H}_{2n+2} + \left(\frac{3n+1}{2}\right)\text{O}_2 \rightarrow n\text{CO}_2 + (n+1)\text{H}_2\text{O}$$
 
-### 11.6.3 The Mechanism of Substitution Reactions
+### 11.4.3 Substitution with Chlorine
 
 **Reaction 2 — Substitution with Chlorine**
 
@@ -188,45 +184,27 @@ Products: **Chloromethane** and **hydrogen chloride**.
 
 **The concept of substitution**: One **atom or group** in a molecule is **replaced** by another **atom or group**. In the case of methane, one H atom is replaced by one Cl atom.
 
-**Brief explanation of the mechanism (supplementary understanding)**: This is a type of **free radical chain reaction**. The energy provided by UV light is sufficient to break the $\text{Cl}—\text{Cl}$ bond in $\text{Cl}_2$ (bond energy approximately 242 kJ/mol), generating two highly reactive **chlorine free radicals ($\text{Cl}·$)** :
+**Why light is needed**: The substitution of alkanes with chlorine is a **photochemical reaction** — ultraviolet light provides the **activation energy, $E_a$**, that is needed to start the reaction. In the dark, alkanes and chlorine do not react.
 
-$$\text{Cl}_2 \xrightarrow{UV} 2\text{Cl}·$$
-
-The chlorine radical abstracts an H atom from methane, producing HCl and a **methyl radical ($\text{CH}_3·$)** :
-
-$$\text{Cl}· + \text{CH}_4 \rightarrow \text{HCl} + \text{CH}_3·$$
-
-The methyl radical then reacts with another $\text{Cl}_2$ molecule, forming $\text{CH}_3\text{Cl}$ and regenerating a chlorine radical:
-
-$$\text{CH}_3· + \text{Cl}_2 \rightarrow \text{CH}_3\text{Cl} + \text{Cl}·$$
-
-The regenerated chlorine radical continues to react with new methane molecules, establishing a **chain reaction**. This is why UV light is a **necessary condition** for the reaction — it provides the **activation energy ($E_a$)** to initiate the formation of the initial radicals.
-
-Note: The syllabus only requires knowledge of **monosubstitution** products. In practice, if chlorine is in excess, multiple H atoms can be successively substituted, producing $\text{CH}_2\text{Cl}_2$ (dichloromethane), $\text{CHCl}_3$ (trichloromethane/chloroform), and $\text{CCl}_4$ (tetrachloromethane/carbon tetrachloride).
+Note: the syllabus requires knowledge of the **monosubstitution** product only.
 
 ---
 
-## 11.7 Alkenes
+## 11.5 Alkenes
 
-### 11.7.1 Structure and Unsaturation of Alkenes
+### 11.5.1 Structure and Unsaturation of Alkenes
 
 The characteristic functional group of alkenes is the **carbon-carbon double bond ($\text{C}=\text{C}$)** , which is the key to understanding all the chemical properties of alkenes.
 
-**Electronic structure of the double bond**: The double bond consists of one σ bond and one π bond.
-- **σ bond**: Formed by **head-on** overlap of $sp^2$ hybrid orbitals from the two carbon atoms along the bond axis; relatively high bond energy
-- **π bond**: Formed by **sideways** overlap of unhybridised p orbitals on the two carbon atoms; located above and below the plane of the σ bond
-
-The π bond's electron cloud is distributed above and below the σ bond plane. This **delocalisation** of π electrons makes them more susceptible to attack by electrophilic reagents. The π bond has a lower bond energy than the σ bond, so in chemical reactions, **the π bond breaks first**, while the σ bond remains intact. This is the microscopic reason why **addition reactions** can occur.
-
-The double-bonded carbon atoms are $sp^2$ hybridised, with three $sp^2$ hybrid orbitals lying in the same plane at angles of 120°. Therefore, all atoms directly attached to the double-bonded carbons lie in the same plane.
+**Structure of the double bond**: the two carbon atoms of the C=C group share **two pairs of electrons**, so the bonding includes a double carbon—carbon covalent bond. The second bond of the double bond is weaker, so in chemical reactions it breaks first while the single bond stays intact — this is the microscopic reason why **addition reactions** can occur.
 
 Alkenes are called **unsaturated hydrocarbons** because their molecules contain fewer hydrogen atoms than the corresponding alkanes ($\text{C}_n\text{H}_{2n}$ vs $\text{C}_n\text{H}_{2n+2}$). The term "unsaturated" means that the double bond can accept additional atoms to become "saturated."
 
-### 11.7.2 Manufacture of Alkenes — Cracking
+### 11.5.2 Manufacture of Alkenes — Cracking
 
-The **cracking** of alkanes (especially long-chain alkanes) is the main industrial method for producing alkenes. Cracking is carried out at high temperatures (approximately 600–700°C) in the presence of a catalyst (typically zeolite/alumina-silica).
+The **cracking** of alkanes (especially long-chain alkanes) is the main industrial method for producing alkenes. Cracking is carried out **using a high temperature and a catalyst** — typically about 600–700 °C with a zeolite catalyst.
 
-The essence of cracking: At high temperatures, C—C single bonds (bond energy approximately 348 kJ/mol) undergo **homolytic fission**, generating two radical fragments. These radicals then undergo rearrangement, β-scission, and other processes, ultimately yielding a **shorter-chain alkane** and an **alkene**.
+**The essence of cracking**: at high temperature the long alkane molecules break up into a **shorter-chain alkane and an alkene**:
 
 $$\text{C}_{16}\text{H}_{34} \rightarrow \text{C}_8\text{H}_{18} + \text{C}_8\text{H}_{16}$$
 
@@ -234,12 +212,19 @@ Sometimes hydrogen is also produced:
 
 $$\text{C}_n\text{H}_{2n+2} \rightarrow \text{C}_n\text{H}_{2n} + \text{H}_2$$
 
-**Two core purposes of cracking**:
+**Two reasons for cracking**:
 
-1. **Produce high-value short-chain products**: Long-chain hydrocarbons obtained from fractional distillation have limited demand, while short-chain hydrocarbons (especially $\text{C}_5-\text{C}_{10}$ alkanes for petrol and alkenes as chemical feedstocks) are in high demand.
-2. **Produce alkenes**: Natural petroleum contains very few alkenes, yet alkenes are valuable raw materials for manufacturing plastics (polymers), ethanol, and other chemicals. Cracking is the deliberate route for producing alkenes.
+1. **To produce high-value short-chain products**: long-chain hydrocarbons obtained from fractional distillation are in limited demand, while short-chain hydrocarbons (the petrol fraction $\text{C}_5-\text{C}_{10}$, and alkenes as chemical feedstocks) are in high demand.
+2. **To produce alkenes**: natural petroleum contains very few alkenes, yet alkenes are valuable raw materials for manufacturing plastics (polymers), ethanol and other chemicals. Cracking is the deliberate route for producing alkenes.
 
-### 11.7.3 Distinguishing Saturated from Unsaturated — The Bromine Water Test
+**The most important products of cracking are alkenes**, the basic raw materials of the chemical industry:
+
+| Alkene | Main uses |
+|------|---------|
+| Ethene ($\text{C}_2\text{H}_4$) | Manufacture of poly(ethene), ethanol, ethane-1,2-diol, etc. |
+| Propene ($\text{C}_3\text{H}_6$) | Manufacture of poly(propene), propanol, etc. |
+
+### 11.5.3 Distinguishing Saturated from Unsaturated — The Bromine Water Test
 
 This is an important and practical test, and the chemical principle behind it is worth understanding in depth.
 
@@ -255,13 +240,13 @@ $$\text{C}_2\text{H}_4 + \text{Br}_2 \rightarrow \text{C}_2\text{H}_4\text{Br}_2
 
 The disappearance of colour is because $\text{Br}_2$ molecules (reddish-brown) are consumed and converted into colourless organic bromine compounds. This reaction is rapid and the visual change is distinct, making it the classic method for distinguishing saturated from unsaturated hydrocarbons.
 
-### 11.7.4 Addition Reactions of Alkenes — A Unified Principle
+### 11.5.4 Addition Reactions of Alkenes — A Unified Principle
 
 **Addition reactions** are the characteristic reactions of alkenes. All addition reactions follow a consistent pattern:
 
 $$\text{C} = \text{C} + \text{A} - \text{B} \rightarrow \text{C} - \text{C} \text{ (A and B on the two carbons respectively)}$$
 
-That is: **the π bond breaks, the σ bond remains intact**, and atoms or groups are added to each side of the double bond, **forming only one product**. The unsaturated compound becomes saturated.
+That is: **the second bond of the double bond breaks while the single bond remains intact**, and atoms or groups are added to each side of the double bond, **forming only one product**. The unsaturated compound becomes saturated.
 
 The syllabus requires three specific addition reactions:
 
@@ -271,7 +256,7 @@ The syllabus requires three specific addition reactions:
 
 $$\text{C}_2\text{H}_4 + \text{H}_2 \xrightarrow{\text{Ni catalyst}} \text{C}_2\text{H}_6 \quad \text{(ethane)}$$
 
-This reaction requires **nickel** as a catalyst (and appropriate heating). The H—H bond in the hydrogen molecule ($\text{H}_2$) is very strong (bond energy 436 kJ/mol). The catalyst's role is to adsorb $\text{H}_2$ molecules and weaken the H—H bond, making it easier for H atoms to add across the double bond.
+This reaction requires **nickel** as a catalyst (and appropriate heating). The H—H bond in the hydrogen molecule ($\text{H}_2$) is very strong (bond energy 436 kJ/mol), so the catalyst is needed if the reaction is to take place at a practical rate.
 
 Industrial application: **Hydrogenation** of vegetable oils (which contain unsaturated C=C double bonds) to produce semi-solid fats such as margarine.
 
@@ -281,21 +266,19 @@ $$\text{C}_2\text{H}_4 + \text{H}_2\text{O} \xrightarrow{\text{acid catalyst}} \
 
 This reaction requires **phosphoric or sulfuric acid** as a catalyst under conditions of high temperature (300°C) and high pressure (60 atm / 6000 kPa). This is an important industrial method for **producing ethanol** (alongside fermentation).
 
-From the perspective of **atom economy**, addition reactions are 100% atom efficient — **all atoms** in the reactants are incorporated into the product, with no by-products.
-
 ---
 
-## 11.8 Ethanol
+## 11.6 Alcohols
 
 Ethanol ($\text{CH}_3\text{CH}_2\text{OH}$ or $\text{C}_2\text{H}_5\text{OH}$) is one of the most important alcohols, with the hydroxyl ($-\text{OH}$) functional group.
 
-### 11.8.1 Methods of Producing Ethanol — Comparing the Two Routes
+### 11.6.1 Methods of Producing Ethanol — Comparing the Two Routes
 
 **Method 1: Fermentation**
 
 Fermentation is the traditional method of converting **renewable biological resources** (such as sugar cane, corn, grains) into ethanol. Its chemical essence is an **enzyme-catalysed reaction**.
 
-Glucose is converted to ethanol and carbon dioxide through a series of steps catalysed by enzymes (zymase, pyruvate decarboxylase, alcohol dehydrogenase, etc.) secreted by **yeast**:
+Glucose is converted to ethanol and carbon dioxide by **yeast** — the reaction is catalysed by enzymes secreted by the yeast:
 
 $$\text{C}_6\text{H}_{12}\text{O}_6 \xrightarrow{\text{yeast}, 25-35^\circ\text{C}, \text{anaerobic}} 2\text{C}_2\text{H}_5\text{OH} + 2\text{CO}_2$$
 
@@ -322,9 +305,8 @@ This is an industrial method for converting **petrochemical feedstock** (ethene)
 $$\text{C}_2\text{H}_4 + \text{H}_2\text{O} \xrightarrow{\text{acid catalyst}, 300^\circ\text{C}, 60 \text{ atm}} \text{C}_2\text{H}_5\text{OH}$$
 
 **Key conditions**:
-- **300°C**: Provides sufficient thermal energy to overcome the activation energy barrier, but should not be too high, otherwise the equilibrium shifts in the reverse (endothermic) direction
-- **6000 kPa / 60 atm**: High pressure favours the forward reaction (the direction with fewer gas molecules)
-- **Acid catalyst**: Typically phosphoric acid ($\text{H}_3\text{PO}_4$), which facilitates proton addition
+- **300°C** and **6000 kPa / 60 atm**: the temperature and pressure needed for the reaction to take place at a useful rate
+- **Acid catalyst**: typically phosphoric acid ($\text{H}_3\text{PO}_4$)
 
 | Aspect | Advantages | Disadvantages |
 |--------|------------|---------------|
@@ -337,17 +319,17 @@ $$\text{C}_2\text{H}_4 + \text{H}_2\text{O} \xrightarrow{\text{acid catalyst}, 3
 
 The two routes fundamentally contrast **renewable vs fossil resources**, **biological catalysis vs chemical catalysis**, and **batch vs continuous processing**.
 
-### 11.8.2 Combustion of Ethanol (as a Fuel)
+### 11.6.2 Combustion of Ethanol (as a Fuel)
 
 Ethanol is a liquid fuel that burns completely and cleanly:
 
 $$\text{C}_2\text{H}_5\text{OH} + 3\text{O}_2 \rightarrow 2\text{CO}_2 + 3\text{H}_2\text{O}$$
 
 Applications of ethanol as a fuel include:
-- **Fuel additive**: Blended with petrol (e.g., E10 contains 10% ethanol, E85 contains 85% ethanol) to increase octane rating and reduce exhaust emissions
+- **Fuel additive**: Blended with petrol (e.g., E10 contains 10% ethanol, E85 contains 85% ethanol) to reduce exhaust emissions
 - **Alternative fuel**: In countries such as Brazil, ethanol is produced on a large scale from sugar cane and widely used as a vehicle fuel
 
-### 11.8.3 Ethanol as a Solvent
+### 11.6.3 Ethanol as a Solvent
 
 Because the ethanol molecule contains both a polar hydroxyl group (enabling miscibility with water) and a non-polar ethyl group (enabling dissolution of many organic substances), ethanol is an **excellent polar organic solvent**, widely used in:
 - Cosmetics, perfumes, and personal care products
@@ -357,27 +339,17 @@ Because the ethanol molecule contains both a polar hydroxyl group (enabling misc
 
 ---
 
-## 11.9 Carboxylic Acids
+## 11.7 Carboxylic Acids
 
-### 11.9.1 Structure and Origin of Acidity in Carboxylic Acids
+### 11.7.1 The Carboxyl Group and the Weak Acidity of Carboxylic Acids
 
 The general formula of carboxylic acids is $\text{C}_n\text{H}_{2n+1}\text{COOH}$, with the functional group being the **carboxyl group ($-\text{COOH}$)** . The carboxyl group consists of a **carbonyl group ($\text{C}=\text{O}$)** and a **hydroxyl group ($-\text{OH}$)** .
 
-**Structural origin of acidity**:
-
-The weak **acidity** of carboxylic acids can be understood in depth through electronic effects:
-
-The oxygen of the carbonyl group (highly electronegative) attracts electrons through the **inductive effect**, reducing the electron density in the O—H bond and increasing its polarity. More importantly, when $\text{H}^+$ dissociates, the negative charge on the resulting **carboxylate ion ($\text{RCOO}^-$)** can be **delocalised** between the two oxygen atoms through **resonance**:
-
-$$\text{R}-\text{C}(=\text{O})-\text{O}^- \longleftrightarrow \text{R}-\text{C}(-\text{O}^-) = \text{O}$$
-
-This resonance stabilisation makes the carboxylate ion far more stable than the alkoxide ion ($\text{RO}^-$) of an alcohol, making carboxylic acids much stronger acids than alcohols (the hydroxyl group in alcohols does not exhibit acidity).
-
-However, carboxylic acids are **weak acids** rather than strong acids, because their dissociation in water is **partially reversible**:
+Carboxylic acids are **weak acids** rather than strong acids, because their dissociation in water is **partially reversible**:
 
 $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\text{COO}^-(aq)$$
 
-### 11.9.2 Typical Reactions of Carboxylic Acids
+### 11.7.2 Typical Reactions of Carboxylic Acids
 
 The syllabus requires three typical reactions, all reflecting the properties of carboxylic acids as **acids**:
 
@@ -404,7 +376,7 @@ $$2\text{CH}_3\text{COOH} + \text{CaCO}_3 \rightarrow (\text{CH}_3\text{COO})_2\
 
 This demonstrates that carboxylic acids are **stronger acids than carbonic acid** (acetic acid reacts with carbonates to release CO₂).
 
-### 11.9.3 Formation of Ethanoic Acid
+### 11.7.3 Formation of Ethanoic Acid
 
 The oxidation of ethanol to ethanoic acid is a classic example of the progressive oxidation: alcohol → aldehyde → carboxylic acid:
 
@@ -425,7 +397,7 @@ $$\text{C}_2\text{H}_5\text{OH} + \text{O}_2 \xrightarrow{\text{Acetobacter}} \t
 
 When ethanol (alcoholic beverages) is exposed to air, bacteria use ethanol as an energy source, carrying out oxidation reactions catalysed by enzymes to produce ethanoic acid — this is the chemical essence of how wine turns sour.
 
-### 11.9.4 Esterification
+### 11.7.4 Esterification
 
 **Esterification** is a **condensation reaction** between a **carboxylic acid** and an **alcohol**, catalysed by **concentrated sulfuric acid**:
 
@@ -440,9 +412,9 @@ $$\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \xrightarrow{\text{H}_2
 
 ---
 
-## 11.10 Polymers
+## 11.8 Polymers
 
-### 11.10.1 Basic Concepts of Polymerisation
+### 11.8.1 Basic Concepts of Polymerisation
 
 A **polymer** is a **large molecule** composed of many **repeat units** linked by chemical bonds, with molecular masses typically ranging from thousands to millions. The small starting molecules that form polymers are called **monomers**.
 
@@ -450,11 +422,9 @@ $$\text{Number of monomers} \rightarrow \text{Polymer} + \text{possible small mo
 
 The extent of polymerisation is expressed by the **degree of polymerisation ($n$)** , i.e., the number of monomer units in the polymer molecule.
 
-### 11.10.2 Addition Polymerisation
+### 11.8.2 Addition Polymerisation
 
 **Definition and characteristics**: Monomer molecules contain C=C double bonds. During polymerisation, the **double bond opens**, and monomer molecules link together to form a long chain, **with no small molecule by-products**.
-
-**Electronic-level principle**: Under the action of an initiator or heat/light, the π bond in the C=C double bond breaks, forming radicals or ionic active centres. Through **chain propagation**, monomers are sequentially added to the growing chain.
 
 **Formation of poly(ethene)** — the classic example:
 
@@ -464,11 +434,9 @@ $$n\ \text{CH}_2=\text{CH}_2 \rightarrow [-\text{CH}_2-\text{CH}_2-]_n$$
 - Repeat unit: $-\text{CH}_2-\text{CH}_2-$
 - Polymer: **Poly(ethene) / Polyethylene (PE)**
 
-Polyethylene is one of the most widely used plastics. It comes in different densities: high-density polyethylene (HDPE, for rigid bottles, pipes) and low-density polyethylene (LDPE, for films, plastic bags).
+### 11.8.3 Condensation Polymerisation
 
-### 11.10.3 Condensation Polymerisation
-
-**Definition and characteristics**: Two different types of monomers (each containing two or more reactive groups) react together, and each bond formation is accompanied by the **elimination of a small molecule** (usually water). Each step is a **substitution reaction** forming new covalent bonds.
+**Definition and characteristics**: Two different types of monomers (each containing two or more reactive groups) react together, and each bond formation is accompanied by the **elimination of a small molecule** (usually water). Each step is a **condensation reaction** forming new covalent bonds.
 
 The syllabus requires two types of condensation polymers:
 
@@ -498,7 +466,7 @@ The syllabus requires two types of condensation polymers:
 | Chain growth | Through double bond opening | Through condensation between functional groups |
 | Bond type | C—C single bonds | Amide bonds or ester bonds |
 
-### 11.10.4 Environmental Challenges of Plastics
+### 11.8.4 Environmental Challenges of Plastics
 
 The chemical stability of plastics is both an advantage (durability, corrosion resistance) and a disadvantage (difficulty degrading in the natural environment), leading to serious environmental challenges:
 
@@ -506,20 +474,16 @@ The chemical stability of plastics is both an advantage (durability, corrosion r
 Plastics can persist in landfill sites for **hundreds of years** without decomposing, occupying valuable landfill space. Even partial degradation may release microplastics into soil and groundwater.
 
 **(2) Accumulation in Oceans**
-Large quantities of plastic waste eventually reach the oceans. Ocean currents concentrate them into **ocean garbage patches** (such as the Great Pacific Garbage Patch). Marine animals (sea turtles, seabirds, fish) often mistake plastic for food and ingest it, leading to digestive tract blockages, starvation, and even death. In the ocean, plastics break down under sunlight, weathering, and wave action into **microplastics**, which enter the marine food chain.
+Large quantities of plastic waste eventually reach the oceans. Marine animals (sea turtles, seabirds, fish) often mistake plastic for food and ingest it, leading to digestive tract blockages, starvation, and even death. In the ocean, plastics break down under sunlight, weathering, and wave action into **microplastics**, which enter the marine food chain.
 
 **(3) Formation of Toxic Gases from Burning**
-Chlorine-containing plastics such as PVC (polyvinyl chloride) produce **hydrogen chloride ($\text{HCl}$)** and **dioxins** when burned. Dioxins are known **carcinogens** and **persistent organic pollutants**. Even plastics without halogens produce **carbon monoxide ($\text{CO}$)** and **polycyclic aromatic hydrocarbons (PAHs)** if combusted incompletely.
+Burning plastics produces **toxic gases**. Chlorine-containing plastics such as PVC (polyvinyl chloride) produce **hydrogen chloride ($\text{HCl}$)** when burned, and plastics burned in a limited supply of oxygen produce **carbon monoxide ($\text{CO}$)**.
 
-### 11.10.5 Closed-Loop Recycling of PET
+### 11.8.5 Converting a Polymer Back into Monomers
 
-One special advantage of PET is its ability to be **depolymerised** — under specific conditions (such as heating or treatment with chemical reagents), it can be broken back down into its original monomers, which can then be re-polymerised into new PET. This achieves a closed loop of **chemical recycling**:
+**PET can be converted back into monomers and then re-polymerised**: under the right conditions the polymer is broken down into its monomers, and these monomers are then joined together again to make new PET. This reduces plastic waste and saves the raw materials needed to make new plastic.
 
-$$\text{PET polymer} \rightleftharpoons \text{Monomers (terephthalic acid + ethylene glycol)}$$
-
-This **polymerisation-depolymerisation-repolymerisation** cycle provides a chemical pathway for the sustainable use of plastics.
-
-### 11.10.6 Proteins — Natural Polyamides
+### 11.8.6 Proteins — Natural Polyamides
 
 **Proteins** are among the most important macromolecules in living organisms. Their essence is that of **natural polyamides**.
 
@@ -543,95 +507,7 @@ This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found i
 
 ---
 
-> **Conclusion**: Topic 10 (Chemistry of the Environment) reveals the intricate web of interactions between chemistry, human activities, and Earth's ecosystems. From the microscopic level (how greenhouse gas molecules absorb infrared radiation) to the macroscopic level (how acid rain damages forests and lakes), chemistry provides the key tools for understanding environmental problems and finding solutions. Topic 11 (Organic Chemistry) showcases the boundless versatility of the carbon element — from the simplest methane to complex protein macromolecules, from fossil fuels to renewable biomass resources. The framework of organic chemistry helps us understand the chemical nature of both biological substances and synthetic materials, while also providing the theoretical foundation for developing sustainable materials and technologies.
-
----
----
-## 11.11 Cracking — Turning Long Chains into Short Chains
-
-### 11.11.1 The Purpose of Cracking
-
-**Cracking** is the process of **breaking long-chain hydrocarbons** (usually above C₁₆, of relatively low economic value) from petroleum fractionation into **shorter-chain hydrocarbons** (such as petrol C₅–C₁₂, diesel C₁₂–C₁₆, products of higher economic value) at high temperatures.
-
-Cracking is not merely **chain shortening** — more importantly, it **simultaneously produces alkenes**, which are **key raw materials** for manufacturing polymers, alcohols, and other fine chemicals in the chemical industry.
-
-### 11.11.2 Thermal Cracking
-
-**Conditions**: high temperature (about 700–900°C), high pressure (about 7000 kPa), no catalyst
-
-**Chemical essence**: at high temperatures, C—C single bonds break to form highly reactive **free radicals**, which then rearrange through chain reactions into shorter-chain hydrocarbons.
-
-$$\text{R}-\text{CH}_2-\text{CH}_2-\text{R}' \xrightarrow{\Delta} \text{R}-\text{CH}_2\cdot + \cdot\text{CH}_2-\text{R}'$$
-
-The molecular fragments then continue to undergo bond breaking and rearrangement, eventually producing a mixture of various short-chain hydrocarbons.
-
-**Product characteristics of thermal cracking**:
-- Products are **mainly alkenes** (e.g. ethene, propene, butadiene)
-- Short-chain alkanes and hydrogen are also produced
-- The product distribution is broad, with relatively low controllability
-
-**Typical reaction example**:
-
-$$\text{C}_{16}\text{H}_{34} \xrightarrow{\Delta} \text{C}_8\text{H}_{18} + \text{C}_8\text{H}_{16}$$
-
-### 11.11.3 Catalytic Cracking
-
-**Conditions**: lower temperature (about 500°C), lower pressure, using a **zeolite** catalyst
-
-**Chemical essence**: catalytic cracking proceeds via a carbocation intermediate mechanism on the zeolite catalyst. The acidic sites on the catalyst surface promote the breaking of C—C bonds.
-
-**Product characteristics of catalytic cracking**:
-- A higher proportion of the petrol fraction (C₅–C₁₂)
-- Higher alkene content, but with more branched-chain hydrocarbons than thermal cracking
-- Petrol with a **higher octane number** (because of the high branched-chain content)
-- Milder reaction conditions and higher energy efficiency
-
-### 11.11.4 Uses of Cracking Products
-
-The most important products of cracking are **alkenes**, the basic raw materials of the chemical industry:
-
-| Alkene | Main uses |
-|------|---------|
-| Ethene ($\text{C}_2\text{H}_4$) | Manufacture of polyethene, ethanol, ethane-1,2-diol, etc. |
-| Propene ($\text{C}_3\text{H}_6$) | Manufacture of polypropene, propanol, acrylonitrile, etc. |
-
----
-
-## 11.12 Multi-Substitution Products
-
-The substitution reaction of methane with chlorine under UV light does not stop at $\text{CH}_3\text{Cl}$. The products proceed successively: $\text{CH}_3\text{Cl}$ (chloromethane) → $\text{CH}_2\text{Cl}_2$ (dichloromethane) → $\text{CHCl}_3$ (trichloromethane/chloroform) → $\text{CCl}_4$ (tetrachloromethane). The reaction conditions (chlorine ratio and light intensity) affect the relative proportions of the products.
-
----
-
-## 11.13 Catalytic Hydrogenation and Hydration
-
-**Catalytic hydrogenation**:
-
-$$\text{C}_2\text{H}_4 + \text{H}_2 \xrightarrow{\text{Ni, 150°C}} \text{C}_2\text{H}_6$$
-
-Hydrogenation requires a metal catalyst (Ni, Pt, Pd). Hydrogenation converts **unsaturated compounds into saturated compounds**.
-
-**Hydration**:
-
-$$\text{C}_2\text{H}_4 + \text{H}_2\text{O} \xrightarrow{\text{conc. H}_3\text{PO}_4, 300°C, 7 \text{ MPa}} \text{C}_2\text{H}_5\text{OH}$$
-
-This is another industrial method for producing ethanol (ethene hydration), which — unlike fermentation — does not consume food crops.
-
----
-
-## 11.14 Carbohydrates and Natural Polymers
-
-### 11.14.1 The Chemical Essence of Carbohydrates
-
-**Carbohydrates** have the general formula $\text{C}_n(\text{H}_2\text{O})_m$. The most important monosaccharide is **glucose**: $\text{C}_6\text{H}_{12}\text{O}_6$.
-
-**Starch**: a natural polymer formed by the condensation polymerisation of many glucose units. Starch can be hydrolysed (with acid or enzyme catalysis) back to glucose:
-
-$$[\text{C}_6\text{H}_{10}\text{O}_5]_n + n\text{H}_2\text{O} \xrightarrow{\text{H}^+, \Delta} n\text{C}_6\text{H}_{12}\text{O}_6$$
-
-Starch gives a **blue-black colour** with iodine ($\text{I}_2$) solution — its **characteristic identification test**.
-
-### 11.14.2 Organic Reaction Types at a Glance (high-frequency exam content)
+## Organic Reaction Types at a Glance (exam review)
 
 | Reaction type | Reactants | Conditions | Products | Typical example |
 |---|---|---|---|---|
@@ -644,11 +520,10 @@ Starch gives a **blue-black colour** with iodine ($\text{I}_2$) solution — its
 | **Condensation polymerisation** | Bifunctional monomers | Acid catalyst, heat | Condensation polymer + small molecule (water) | Dicarboxylic acid + diol → polyester |
 | **Oxidation** | Primary alcohol | KMnO₄ / catalytic oxidation | Carboxylic acid | C₂H₅OH → CH₃COOH |
 | **Esterification** | Carboxylic acid + alcohol | Conc. H₂SO₄ catalyst, heat | Ester + water | CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O |
-| **Cracking** | Long-chain alkane | Thermal: ~700°C; catalytic: 400–500°C + zeolite | Short-chain alkane + alkene | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
-| **Hydrolysis** | Ester / starch / protein | Acid or enzyme catalyst | Alcohol + acid / glucose / amino acids | Starch → glucose |
+| **Cracking** | Long-chain alkane | High temperature + zeolite catalyst | Short-chain alkane + alkene | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
 | **Hydrogenation** | Alkene + H₂ | Ni catalyst | Alkane | Vegetable oil → margarine |
 
-**Tip for identifying reaction types**: watch the **functional group changes** — double bond disappears = addition; H replaced by halogen = substitution; small molecules join into a big molecule = polymerisation; a big molecule splits into small ones = cracking/hydrolysis; gain of oxygen/loss of hydrogen = oxidation.
+**Tip for identifying reaction types**: watch the **functional group changes** — double bond disappears = addition; H replaced by halogen = substitution; small molecules join into a big molecule = polymerisation; a big molecule splits into small ones = cracking; gain of oxygen/loss of hydrogen = oxidation.
 
 ## ★ Topic 11 Summary of Core Ideas
 
@@ -664,9 +539,9 @@ The knowledge system of organic chemistry can be summarised by the following fra
 | **Alkenes** | Unsaturated, addition | C=C double bond opens for addition; produces alcohols/polymers etc. |
 | **Alcohols** | Contain –OH group | Fermentation to ethanol, oxidation to carboxylic acids, esterification |
 | **Carboxylic acids** | Contain –COOH group | Weak acidity, esterification to form esters |
-| **Esters** | Fruity smell | Products of condensation reactions; can be hydrolysed |
+| **Esters** | Fruity smell | Products of esterification (a condensation reaction) |
 | **Polymers** | Addition vs condensation polymerisation | Polyethene (addition, no by-product) vs nylon/polyester (condensation, water by-product) |
-| **Natural polymers** | Proteins, starch |
+| **Natural polymers** | Proteins (natural polyamides) | Built up from amino acid monomers |
 
 ---
 
@@ -750,20 +625,5 @@ Further oxidation (by $\text{O}_2$ in air): $\text{CH}_3\text{CHO} \xrightarrow{
 **Why heat gently?**
 - Ethanol has a low boiling point (78°C); strong heating would vaporise large amounts of ethanol and ethanoic acid
 - Gentle heating keeps the reactants in the liquid phase in good contact
-
-### D. Hydrolysis of Starch and the Iodine Test
-
-**Aim**: verify that starch hydrolyses to glucose under acid catalysis, using iodine solution to monitor the progress.
-
-**Reaction**: $(\text{C}_6\text{H}_{10}\text{O}_5)_n + n\text{H}_2\text{O} \xrightarrow{\text{H}^+, \Delta} n\text{C}_6\text{H}_{12}\text{O}_6$
-
-**Procedure**:
-1. Add about 0.5 g starch and 5 cm³ water to a test tube to make a starch suspension
-2. Add a few drops of dilute $\text{HCl}$ (catalyst) and boil for 2–3 minutes
-3. Cool with water, then neutralise with $\text{NaOH}$ solution (because the subsequent Fehling's or Benedict's test must be carried out under alkaline conditions)
-4. Take a sample and add iodine solution: if the iodine **does not turn blue** (or only very pale blue), the starch has been hydrolysed into small molecules
-5. Take another sample, add Fehling's (or Benedict's) reagent and heat — a **brick-red precipitate** appears, confirming the formation of glucose
-
-**Explanation of observations**: starch turning blue-black with iodine is a characteristic test (iodine molecules fit into the helical structure of starch). During hydrolysis, the long-chain starch is broken into short-chain dextrins (turn red with iodine) → maltose → glucose (no colour with iodine).
 
 ---

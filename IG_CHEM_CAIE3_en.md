@@ -4,9 +4,9 @@
 
 ## 3.1 Formulae
 
-### 3.1.1 The Essence of Chemical Formulae: An Information Encoding System
+### 3.1.1 What a Chemical Formula Tells You
 
-A chemical formula is far more than a simple collection of symbols — it is a **sophisticated chemical information encoding system**. A complete chemical formula simultaneously carries multiple layers of information:
+A chemical formula describes the composition of a substance. It carries the following information:
 
 - **Qualitative information**: Which elements constitute the substance
 - **Quantitative information**: The ratio of the number of atoms of each element
@@ -60,10 +60,6 @@ Expressed mathematically: if the cation has a charge of $+a$ and the anion has a
 
 $$a \times (\text{number of cations}) = b \times (\text{number of anions})$$
 
-When the number of cations $= b$ and the number of anions $= a$, the total charge becomes:
-
-$$a \times b + (-b) \times a = ab - ab = 0$$
-
 **The essence of the criss-cross method**: Take the absolute values of the ion charges and swap them as subscripts, then simplify to the smallest whole-number ratio.
 
 ### 3.1.5 The Information Hierarchy of Chemical Equations
@@ -113,7 +109,7 @@ It is precisely this dual meaning that makes the chemical equation the **indispe
 
 ### 3.2.1 Why Do We Need "Relative Mass"?
 
-Atoms are extraordinarily tiny particles. Their absolute masses are on the order of $10^{-26}\text{ kg}$ to $10^{-25}\text{ kg}$. Using these absolute numerical values for everyday chemical calculations is extremely inconvenient. Therefore, chemists chose a **reference standard** and established a **relative scale**.
+Atoms are extraordinarily tiny particles, and their absolute masses are far too small to be used conveniently in chemical calculations. Chemists therefore chose a **reference standard** and built up a **relative scale**.
 
 This approach is fundamentally no different from using "light-years" rather than "metres" to measure interstellar distances, or using "grams" rather than "kilograms" to measure the mass of jewellery — it is about choosing a unit appropriate to the scale being measured.
 
@@ -126,8 +122,6 @@ $$A_r \text{ of an element} = \frac{\text{the average mass of one atom of the el
 **Four critical aspects of this definition**:
 
 **(1) Choice of Reference Standard**: The $^{12}\text{C}$ isotope (carbon-12) is chosen as the benchmark, with its mass defined as exactly 12 atomic mass units. Therefore, $\frac{1}{12}$ of the mass of one $^{12}\text{C}$ atom equals **1 atomic mass unit (amu)**.
-
-$$\text{1 amu} = \frac{1}{12} \times \text{mass of one }^{12}\text{C atom} \approx 1.66 \times 10^{-27}\text{ kg}$$
 
 **(2) The Meaning of "Average"**: In nature, the vast majority of elements exist as **mixtures of isotopes**. $A_r$ is not the atomic mass of any single isotope but rather the **weighted average atomic mass** calculated according to the natural abundances of all isotopes.
 
@@ -192,11 +186,7 @@ The **mole (mol)** is the SI base unit for the amount of substance.
 
 $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
 
-**The Origin and Significance of This Number**: The Avogadro constant is not arbitrarily chosen — it is defined such that the molar mass of $^{12}\text{C}$ is exactly 12 g/mol. In other words, $N_A$ is set at $6.02 \times 10^{23}$ precisely to ensure that:
-
-> 1 mole of any atom has a mass (in grams) numerically equal to that atom's $A_r$.
-
-This is a **man-made convenience**: it establishes a **simple, direct numerical correspondence** between the microscopic scale ($A_r$) and the macroscopic scale (measurable mass).
+**Significance of the value**: because 1 mol always contains $6.02 \times 10^{23}$ particles, the mass of 1 mol of atoms of an element, in grams, is numerically equal to its $A_r$ — which is why $n = m / M$ can be used directly.
 
 ### 3.3.3 The Core Relationship: The Triangle of Moles, Mass, and Number of Particles
 
@@ -231,17 +221,9 @@ This chain enables **bidirectional conversion between macroscopic quantities (ma
 
 Converting between gas volume and amount of substance is simpler than for solids and liquids because **under the same temperature and pressure, equal amounts of any gas occupy the same volume**.
 
-**Core Principle**: At **room temperature and pressure (r.t.p.)** — defined as 25°C (298 K) and 101 kPa (1 atm) — 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
+**Core Principle**: At **room temperature and pressure (r.t.p.)** — taken as about 20 °C and 1 atm — 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
 
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
-
-**The Physical Origin of This Law**: Under conditions far from liquefaction, the distances between gas molecules are vastly greater than the sizes of the molecules themselves. Therefore, the volume of a gas depends primarily on the **average distance between molecules** (determined by temperature and pressure), not on the size of the molecules themselves. Hence, for a given $T$ and $P$, the volume of $n$ moles of gas depends only on $n$, not on the identity of the gas.
-
-This demonstrates that:
-
-$$V \propto n \quad (\text{constant } T, P)$$
-
-which is a direct manifestation of **Avogadro's Law**.
 
 ### 3.3.5 Concentration of Solutions: Three Expressions and Their Relationships
 
@@ -321,8 +303,6 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 - If $\frac{n_A}{a} > \frac{n_B}{b}$, then B is the limiting reactant
 - If $\frac{n_A}{a} = \frac{n_B}{b}$, the reactants are in exact stoichiometric proportion (neither is in excess)
 
-**Deeper understanding**: The limiting reactant concept is a precise chemical analogy of the **barrel effect (the shortest plank determines the water capacity)**. The amount of product formed cannot exceed the maximum permitted by the limiting reactant.
-
 ### 3.3.8 Titration Calculations
 
 Titration is a precise quantitative analytical technique that determines the unknown concentration of a solution by measuring the volume of a solution of known concentration required to react completely with it.
@@ -347,9 +327,8 @@ where:
 **The Deeper Significance of This Quantitative Relationship**:
 
 Titration applies stoichiometry with great precision to **solution-phase reactions**. Its accuracy stems from:
-1. The high precision of volume measurement (a burette can be read to $\pm 0.05 \text{ cm}^3$)
-2. The sensitivity of indicators (which undergo a sharp colour change near the end-point)
-3. The certainty provided by having a known concentration for one solution
+1. The sensitivity of indicators (which undergo a sharp colour change near the end-point)
+2. The certainty provided by having a known concentration for one solution
 
 **When using titration data, all volumes must be converted to dm³**:
 
@@ -399,20 +378,11 @@ In practical chemical operations, the actual amount of product obtained is often
 
 $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}} \times 100\%$$
 
-**Deeper Understanding**:
-
-Percentage yield is an **efficiency indicator** that reflects the gap between the "ideal world" and the "real world." A 100% yield would mean that the reaction proceeded exactly as predicted by the chemical equation with no losses — this is virtually unattainable in practice.
-
-The numerical value of the yield does not, by itself, indicate whether a reaction is "good" or "bad." Consideration must be given to:
-- The equilibrium position of reversible reactions
-- The balance between economic cost and time
-- The value and potential uses of by-products
-
 ### 3.3.11 Percentage Composition by Mass
 
 **Definition**: The percentage contribution of a particular element to the total mass of a compound.
 
-$$\% \text{ of element X} = \frac{\text{total mass of X in one formula unit}}{\text{molar mass of compound}} \times 100\%$$
+$$\% \text{ of element X} = \frac{\text{mass of X in 1 mol of the compound}}{\text{molar mass of the compound}} \times 100\%$$
 
 Expressed using relative masses:
 

@@ -10,14 +10,13 @@ Chemistry is a **quantitative science**, and every experiment relies on the prec
 
 ### 12.1.2 Time Measurement Instruments
 
-**Stop-watches** are the most essential time-measuring tools in chemical kinetics experiments. Their operating principle is based on the **piezoelectric effect of quartz crystals** — when an electric field is applied, the quartz crystal vibrates at an extremely stable frequency. By counting these vibrations, precise time measurement is achieved. The smallest scale division of a stop-watch (typically 0.01 s or 0.1 s) determines the **resolution** of the measurement. However, in practical operation, human reaction delay (typically between 0.2–0.3 s) is the main factor limiting measurement precision. Therefore, when reaction rates are very fast, **data loggers** with sensors should be used for automatic timing to eliminate human error.
+**Stop-watches** are the most essential time-measuring tools in chemical kinetics experiments. The smallest scale division of a stop-watch (typically 0.01 s or 0.1 s) determines the **resolution** of the measurement. However, in practical operation, human reaction delay (typically between 0.2–0.3 s) is the main factor limiting measurement precision. Therefore, when reaction rates are very fast, **data loggers** with sensors should be used for automatic timing to eliminate human error.
 
 ### 12.1.3 Temperature Measurement Instruments
 
 **Thermometers** operate on the principle of **thermal expansion** of substances. Common **liquid-in-glass thermometers** utilise the expansion of mercury or alcohol — when temperature rises, the liquid volume increases and the column rises along the capillary tube; when temperature falls, the liquid contracts and the column descends. The **range** and **scale division** of a thermometer must match the experimental requirements:
 
 - **Ordinary thermometer**: Range $-10^\circ\text{C}$ to $110^\circ\text{C}$, scale division $1^\circ\text{C}$, suitable for routine experiments
-- **Beckmann thermometer**: Scale division up to $0.01^\circ\text{C}$, specifically designed for precise calorimetric experiments
 
 A core principle of temperature measurement is **thermal equilibrium** — the thermometer must be in full contact with the system being measured until the temperatures of both are identical. Only then does the reading represent the true temperature of the system. If the thermometer is read after being removed from the system, the reading will deviate from the true value due to the influence of the ambient temperature.
 
@@ -27,7 +26,7 @@ A core principle of temperature measurement is **thermal equilibrium** — the t
 
 **Balances** have evolved from mechanical to electronic principles. At the IGCSE level, two main types are used:
 
-**Electronic Balances (Digital Balances)** operate on the principle of **electromagnetic force compensation** — when an object is placed on the pan, a sensor detects displacement, and an electromagnetic coil generates a force equal in magnitude but opposite in direction to gravity, restoring the pan to its original position. The magnitude of this compensating current is proportional to the mass. The scale division of an electronic balance is typically $0.01\,\text{g}$ or $0.001\,\text{g}$.
+**Electronic Balances (Digital Balances)** display the mass directly on a digital readout. The scale division of an electronic balance is typically $0.01\,\text{g}$ or $0.001\,\text{g}$.
 
 When using a balance, the following principles must be understood:
 
@@ -45,7 +44,7 @@ A burette is an instrument for precisely **dispensing** variable volumes of liqu
 - The slender, uniformly-bore glass tube ensures significant changes in liquid column height per unit volume, thereby improving reading precision
 - The **stopcock** controls flow rate, with precision down to one drop (approximately $0.05\,\text{cm}^3$)
 - Readings must be taken at the **lowest point of the meniscus**; this is because the cohesive forces within water are greater than the adhesive forces between water and glass, forming a concave meniscus (mercury forms a convex meniscus)
-- Standard burettes have a capacity of $50.00\,\text{cm}^3$ with a scale division of $0.1\,\text{cm}^3$, and can be estimated to $0.01\,\text{cm}^3$
+- Standard burettes have a capacity of $50.00\,\text{cm}^3$ with a scale division of $0.1\,\text{cm}^3$; readings are recorded **to 0.05 cm³** (the second decimal place is estimated as 0 or 5)
 
 $$\text{Volume dispensed} = V_{\text{final}} - V_{\text{initial}}$$
 
@@ -153,7 +152,7 @@ Acid-base titration is a **quantitative analytical technique** whose core princi
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 
-The essence of titration is: a solution of known concentration (the **titrant**) is gradually added from a burette to a known volume of a solution of unknown concentration (the **analyte**). By observing the colour change of an **indicator**, the moment when the reaction is exactly complete is identified — this is the **stoichiometric point (equivalence point)**.
+The essence of titration is: a solution of known concentration (the **titrant**) is gradually added from a burette to a known volume of a solution of unknown concentration (the **analyte**). By observing the colour change of an **indicator**, the moment when the reaction is just complete is identified — this is the point the titration is aiming at.
 
 ### 12.2.2 Core Components of the Titration Apparatus
 
@@ -168,7 +167,7 @@ The conical flask has specific functional design considerations: its narrow neck
 
 ### 12.2.3 Principles of Titration Indicators
 
-Acid-base indicators are themselves **weak organic acids or bases**, whose molecular structures exhibit different colours between their **conjugate acid form (HIn)** and **conjugate base form (In$^-$)** . A **proton transfer equilibrium** exists between these two forms:
+Acid-base indicators are themselves **weak organic acids or bases**, whose molecular structures exhibit different colours between their **acid form (HIn)** and **base form (In$^-$)** . A **proton transfer equilibrium** exists between these two forms:
 
 $$\text{HIn}(aq) \rightleftharpoons \text{H}^+(aq) + \text{In}^-(aq)$$
 
@@ -178,19 +177,9 @@ According to Le Chatelier's principle:
 - In an acidic environment (high $[\text{H}^+]$), the equilibrium shifts left, and **Colour A** dominates
 - In an alkaline environment (low $[\text{H}^+]$), the equilibrium shifts right, and **Colour B** dominates
 
-The **colour change interval** of an indicator is determined by its dissociation constant $K_{\text{In}}$:
-
-$$K_{\text{In}} = \frac{[\text{H}^+][\text{In}^-]}{[\text{HIn}]}$$
-
-The human eye can reliably detect colour changes only when $[\text{In}^-]/[\text{HIn}] \approx 10$ or $\approx 0.1$, corresponding to a pH range of approximately:
-
-$$\text{pH} = \text{p}K_{\text{In}} \pm 1$$
-
-The core principle for selecting an indicator is: the **colour change interval** of the indicator must completely or largely fall within the **titration jump range** (the range near the equivalence point where pH changes abruptly).
-
 ### 12.2.4 Determining the End-Point
 
-The **end-point** is the moment when the indicator changes colour, while the **equivalence point** is the theoretical point at which the acid and base have exactly completely reacted. The goal of titration analysis is to make these two points **coincide as closely as possible**. The method of determining the end-point varies depending on the type of indicator:
+The **end-point** is the moment when the indicator changes colour — the experimentally observed sign that the reaction is just complete. The method of determining the end-point varies depending on the type of indicator:
 
 - **Thymolphthalein**: Colourless in acidic solutions, turns blue in alkaline solutions. The end-point is from colourless to the first appearance of a stable pale blue colour.
 - **Methyl orange**: Red in acidic solutions, yellow in alkaline solutions. The end-point is from red, through orange, to yellow.
@@ -208,7 +197,7 @@ Understanding the diverse sources of error in titration is a prerequisite for im
 - **Excessive titration speed**: Insufficient mixing and reaction time, causing end-point "drift"
 
 **Systematic Errors**:
-- **Inappropriate indicator selection**: Indicator colour change interval does not match the titration jump range
+- **Inappropriate indicator selection**: the indicator's colour change does not occur at the end-point
 - **Inaccurate titrant concentration calibration**: Insufficient purity or drying of the primary standard substance
 - **Temperature effects**: Temperature changes affect solution volume (thermal expansion/contraction) and reaction equilibrium
 - **$\text{CO}_2$ interference**: Carbon dioxide from the air dissolves in water to form carbonic acid, consuming titrant
@@ -223,35 +212,13 @@ The quantitative basis of titration analysis is **stoichiometric relationships**
 
 $$a\text{A} + b\text{B} \rightarrow \text{products}$$
 
-At the equivalence point:
+When the reaction is just complete:
 
 $$n_A : n_B = a : b$$
 
 $$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
 
 Where $c$ is concentration (mol/dm³) and $V$ is volume (dm³). This relationship is the mathematical heart of all volumetric analysis, linking a measurable physical quantity (volume) to a quantity that cannot be directly measured (concentration).
-
-### 12.2.7 Titration (pH) Curves
-
-A titration curve is a graph of **solution pH against the volume of titrant added** — the most important graphical tool in titration analysis. It converts the "acid-base neutralisation" process into a readable curve that directly determines **indicator selection**.
-
-**Basic shape of the curve**:
-- **Horizontal axis**: volume of titrant added (cm³)
-- **Vertical axis**: pH of the solution
-
-Near the equivalence point, the pH undergoes a **sharp change** (the **sharp jump / break**). The steeper and wider the vertical portion of the jump, the easier the indicator selection becomes.
-
-**Three typical titration curves** (Extended focus):
-
-| Titration type | pH at equivalence point | Break range | Suitable indicator |
-|---------|----------|---------|-----------|
-| Strong acid + strong base | pH = 7 | approx. pH 4–10 (wide) | methyl orange or phenolphthalein |
-| Strong base titrating weak acid (e.g. NaOH + CH₃COOH) | pH > 7 (approx. 8–9) | alkaline region (approx. pH 7–11) | only phenolphthalein (range 8.2–10.0) |
-| Strong acid titrating weak base (e.g. HCl + NH₃) | pH < 7 (approx. 5–6) | acidic region (approx. pH 3–7) | only methyl orange (range 3.1–4.4) |
-
-**Core principle of indicator selection**: the indicator's **colour-change range must fall completely within the sharp break range**. If the two ranges are misaligned, the end-point colour change will be unclear or impossible to judge.
-
-**Link to AO2**: Titration curve questions are regulars in Papers 3/4 — given a pH curve, you may be asked to: identify the titration type (from the equivalence-point pH and the starting pH), read the equivalence-point volume, and select an indicator from the break range. This belongs to category 2️⃣ ("graphs/curves") of the AO2 framework.
 
 ---
 
@@ -273,11 +240,7 @@ $$K = \frac{[\text{Solute}]_{\text{stationary phase}}}{[\text{Solute}]_{\text{mo
 Where $K$ is the **partition coefficient**. Substances with larger $K$ values tend to remain more in the stationary phase and therefore move more slowly; substances with smaller $K$ values tend to move more with the mobile phase and therefore move more quickly.
 
 **Capillary Action**:
-The driving force for the upward movement of the solvent along the filter paper is **capillary action**. When the filter paper is immersed in the solvent, the **adhesive forces** between the solvent molecules and the paper fibres are greater than the **cohesive forces** between the solvent molecules themselves, causing the solvent to be "sucked" into the microscopic gaps between fibres. This process is described by the **Young-Laplace equation**:
-
-$$\Delta P = \frac{2\gamma \cos\theta}{r}$$
-
-Where $\Delta P$ is the capillary pressure difference, $\gamma$ is the surface tension, $\theta$ is the contact angle, and $r$ is the capillary radius. The smaller the fibre gaps in the filter paper, the stronger the capillary action, and the faster the solvent rises.
+The driving force for the upward movement of the solvent along the filter paper is **capillary action**. When the filter paper is immersed in the solvent, the **adhesive forces** between the solvent molecules and the paper fibres are greater than the **cohesive forces** between the solvent molecules themselves, causing the solvent to be "sucked" into the microscopic gaps between fibres.
 
 ### 12.3.2 Operational Principles of Paper Chromatography
 
@@ -325,7 +288,7 @@ When the substance to be separated is itself colourless, a **locating agent** mu
 
 Paper chromatography is merely an introductory form of chromatography. The broader principles can be extended to:
 
-**Adsorption Chromatography**: Separates substances based on their differential adsorption capacity onto a solid adsorbent (such as silica gel or alumina). The adsorption process is essentially a **surface interaction** — polar interactions between active sites on the adsorbent surface and the solute molecules. The adsorption isotherm can be described by the **Langmuir adsorption model** or the **Freundlich adsorption model**.
+**Adsorption Chromatography**: Separates substances based on their differential adsorption capacity onto a solid adsorbent (such as silica gel or alumina). The adsorption process is essentially a **surface interaction** — polar interactions between active sites on the adsorbent surface and the solute molecules.
 
 **Column Chromatography**: The adsorbent is packed into a glass column, and the sample and eluent (mobile phase) are added from the top. Different components elute from the bottom of the column sequentially based on their adsorption strengths, forming an **elution curve (chromatogram)**. Each pure component collected is called a **fraction**.
 
@@ -353,27 +316,9 @@ Filtration is a technique for solid-liquid separation based on **differences in 
 **Gravity Filtration**:
 The liquid passes through the filter paper under the influence of gravity alone. The filter paper is folded into a **cone** to increase the filtration area and maintain a consistent three-layer thickness to prevent tearing. During filtration, a glass rod is used to guide the liquid toward the centre of the filter paper, preventing splashing; the filtrate should flow along the inner wall of the container to prevent splashing. The liquid level in the filter paper should be **below** the paper's edge by approximately 0.5 cm; otherwise, solid particles may creep over the edge of the filter paper due to capillary action (the "wicking effect").
 
-**Vacuum Filtration (Suction Filtration)** :
-A vacuum pump connected to the filter flask reduces the pressure inside the flask, using atmospheric pressure to force the liquid through the filter paper. According to:
-
-$$\Delta P = P_{\text{atm}} - P_{\text{vacuum}}$$
-
-The greater the pressure difference, the faster the filtration rate. Vacuum filtration is suitable when rapid separation is required or when the solid needs to be dried during the filtration process. However, caution is needed: for very fine precipitates, excessive pressure difference may cause particles to block the pores of the filter paper, actually reducing filtration efficiency.
-
 ### 12.4.4 Crystallisation
 
 Crystallisation is a method for purifying solid substances from solution based on **differences in solubility**. Its core principle is that different substances exhibit different degrees of change in solubility with temperature in the same solvent.
-
-**The Driving Force for Crystallisation — Supersaturation**:
-Crystallisation can only occur from a **supersaturated solution**. Supersaturation is a **metastable state** — the concentration of solute exceeds the equilibrium solubility at that temperature, but crystals have not yet spontaneously precipitated. As the solution is cooled or the solvent is evaporated, the driving force for the system to transition from the metastable state to thermodynamic equilibrium increases, eventually reaching a critical point where crystal nuclei begin to form.
-
-**Nucleation**:
-The first step of crystallisation is the formation of a **nucleus** — solute molecules randomly collide and aggregate in solution to form extremely small ordered assemblies. Nucleation must overcome an **energy barrier**, because the newly formed solid-liquid interface requires additional surface energy.
-
-**Crystal Growth**:
-Once nuclei are formed, solute molecules diffuse from the solution to the crystal surface and embed themselves into the crystal lattice, gradually enlarging the crystal. The rate of crystal growth is controlled by two factors:
-1. **Mass transport**: The rate of diffusion of solute from the bulk solution to the crystal surface
-2. **Surface integration**: The rate at which solute molecules find appropriate positions on the crystal surface and embed into the lattice
 
 Slow cooling yields large, pure crystals because solute molecules have sufficient time to arrange themselves in the most thermodynamically stable manner; rapid cooling results in small crystals, which may even trap impurities.
 
@@ -396,14 +341,8 @@ Simple distillation is a technique for separating **liquids from non-volatile so
 
 Fractional distillation is a technique for separating **mixtures of two or more liquids with similar boiling points**. The key component that elevates it above simple distillation is the **fractionating column**.
 
-**Physical Principle of the Fractionating Column — Theoretical Plates**:
+**Physical Principle of the Fractionating Column**:
 The fractionating column is packed with glass beads, glass rings, or stainless steel packing, providing a large surface area. As the mixed vapour rises, it encounters the cooler packing surface and undergoes **partial condensation** — the higher-boiling component condenses preferentially into liquid; as the condensate flows downward along the packing, it is **partially re-vaporised** by the rising hot vapour — the lower-boiling component vaporises preferentially. This **condensation-vaporisation cycle** repeats at each layer of packing, effectively performing multiple simple distillations in succession.
-
-Each condensation-vaporisation cycle is called a **theoretical plate**. The efficiency of a fractionating column is expressed by the **number of theoretical plates ($N$)** :
-
-$$N = \frac{L}{\text{HETP}}$$
-
-Where $L$ is the column length and $\text{HETP}$ is the **Height Equivalent to a Theoretical Plate**. The greater the number of theoretical plates, the higher the separation efficiency.
 
 **Temperature Gradient**:
 A **temperature gradient** exists from bottom to top of the fractionating column — the bottom is hottest (close to the boiling point of the liquid in the distillation flask), and the top is coolest (close to the condensation temperature of the distillate). This gradient is particularly crucial when the boiling points of the components in the mixture are close together. During fractional distillation, the thermometer reading gradually rises as the lower-boiling component is progressively distilled off.
@@ -419,12 +358,6 @@ The thermodynamic explanation for this phenomenon is: impurities disrupt the reg
 
 **Principle of Boiling Point Determination**:
 A pure substance has a fixed boiling point at constant pressure. When impurities are present, the boiling point typically **increases** (Boiling Point Elevation), because the presence of impurities lowers the vapour pressure of the solvent.
-
-According to **Raoult's Law**:
-
-$$P_{\text{solution}} = \chi_{\text{solvent}} \cdot P_{\text{pure solvent}}$$
-
-Where $\chi_{\text{solvent}}$ is the mole fraction of the solvent, and $P_{\text{pure solvent}}$ is the vapour pressure of the pure solvent. When a solute is present, $\chi_{\text{solvent}} < 1$, so $P_{\text{solution}} < P_{\text{pure solvent}}$. The solution requires a higher temperature for its vapour pressure to reach the external atmospheric pressure and thus boil.
 
 At standard atmospheric pressure, pure water boils at $100^\circ\text{C}$. If the measured value deviates from this, it indicates the presence of impurities. Notably, if the impurity is volatile, the boiling point of the mixture may be lower than that of the pure substance; if the impurity is non-volatile, the boiling point will be higher.
 
@@ -472,7 +405,7 @@ Where $\text{X} = \text{Cl}, \text{Br}, \text{I}$.
 
 The three silver halides differ in **colour and solubility**, enabling differentiation:
 
-- $\text{AgCl}$: **White** precipitate, soluble in dilute ammonia (forming $[\text{Ag(NH}_3)_2]^+$ complex ions)
+- $\text{AgCl}$: **White** precipitate, soluble in dilute ammonia
 - $\text{AgBr}$: **Cream** precipitate, partially soluble in concentrated ammonia
 - $\text{AgI}$: **Yellow** precipitate, insoluble in ammonia
 
@@ -493,7 +426,7 @@ This reaction utilises the **strong reducing power of aluminium** — aluminium 
 
 $$\text{Ba}^{2+}(aq) + \text{SO}_4^{2-}(aq) \rightarrow \text{BaSO}_4(s)$$
 
-$\text{BaSO}_4$ is an extremely insoluble white precipitate ($K_{sp} = 1.1 \times 10^{-10}$), completely insoluble even under acidic conditions. This is its key difference from $\text{BaCO}_3$ or $\text{BaSO}_3$ — while the latter two are also white precipitates, they dissolve in dilute nitric acid.
+$\text{BaSO}_4$ is an extremely insoluble white precipitate, completely insoluble even under acidic conditions. This is its key difference from $\text{BaCO}_3$ or $\text{BaSO}_3$ — while the latter two are also white precipitates, they dissolve in dilute nitric acid.
 
 The two purposes of acidifying with dilute $\text{HNO}_3$:
 1. To eliminate interference from $\text{CO}_3^{2-}$, $\text{SO}_3^{2-}$, $\text{PO}_4^{3-}$ and other ions (their precipitates with $\text{Ba}^{2+}$ are acid-soluble)
@@ -543,7 +476,7 @@ Reacts with $\text{OH}^-$ to form a **grey-green** $\text{Cr(OH)}_3$ precipitate
 
 $$\text{Cr(OH)}_3(s) + \text{OH}^-(aq) \rightarrow [\text{Cr(OH)}_4]^-(aq)$$
 
-In excess ammonia, $\text{Cr(OH)}_3$ dissolves slightly to form a purple solution (complex formation), though this is not a focus of examinations.
+In excess ammonia, $\text{Cr(OH)}_3$ does **not** dissolve; the reliable distinction from $\text{Al}^{3+}$ and $\text{Zn}^{2+}$ is made on the behaviour in excess $\text{NaOH}$, in which $\text{Cr(OH)}_3$ gives a dark green solution.
 
 **$\text{Cu}^{2+}$ (Copper(II) ions)** :
 Reacts with $\text{OH}^-$ to form a **blue** $\text{Cu(OH)}_2$ precipitate:
@@ -589,42 +522,20 @@ $$\text{Zn(OH)}_2(s) + 4\text{NH}_3(aq) \rightarrow [\text{Zn(NH}_3)_4]^{2+}(aq)
 
 Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but $\text{Zn}^{2+}$ dissolves in excess ammonia while $\text{Al}^{3+}$ does not — this is the key distinction between them.
 
-### 12.5.4 Atomic Physics Principles of Flame Tests
+### 12.5.4 Flame Tests — Observations and Interpretation
 
-The principle of the **Flame Test** involves the most fundamental form of **atomic emission spectroscopy**.
+The flame colours that must be recognised:
 
-When a metal ion or its compound is introduced into a flame, energy is transferred from the flame to the metal atoms, causing**outer-shell electrons** to **transition from the ground state to an excited state**:
+| Metal Ion | Flame Colour |
+|-----------|-------------|
+| $\text{Li}^+$ | **Crimson** (red) |
+| $\text{Na}^+$ | **Yellow** |
+| $\text{K}^+$ | **Lilac** (viewed through cobalt glass — the glass absorbs the yellow of any sodium impurity) |
+| $\text{Ca}^{2+}$ | **Orange-red** |
+| $\text{Ba}^{2+}$ | **Light green** |
+| $\text{Cu}^{2+}$ | **Blue-green** |
 
-$$\text{M}(g) + \text{Energy} \rightarrow \text{M}^*(g)$$
-
-Excited state atoms have an extremely short lifetime (approximately $10^{-8}\,\text{s}$). The electrons return to the ground state via **spontaneous emission**, releasing the excess energy:
-
-$$\text{M}^*(g) \rightarrow \text{M}(g) + h\nu$$
-
-According to **Planck's relation**, the relationship between the energy of the emitted photon and its frequency is:
-
-$$E = h\nu = \frac{hc}{\lambda}$$
-
-Where:
-- $E$ = photon energy (J)
-- $h$ = Planck's constant ($6.626 \times 10^{-34}\,\text{J}\cdot\text{s}$)
-- $\nu$ = light frequency (Hz)
-- $c$ = speed of light ($3.00 \times 10^8\,\text{m/s}$)
-- $\lambda$ = light wavelength (m)
-
-Each metallic element has a **unique electronic energy level structure** (determined by its nuclear charge and electron configuration), so the photons emitted during transitions have **characteristic wavelengths**, manifested as **characteristic flame colours**:
-
-| Metal Ion | Flame Colour | Wavelength $\lambda$ (nm) | Corresponding Transition |
-|-----------|-------------|--------------------------|------------------------|
-| $\text{Li}^+$ | **Crimson** | ~670 | $2p \rightarrow 2s$ |
-| $\text{Na}^+$ | **Yellow** | ~589 (doublet) | $3p \rightarrow 3s$ |
-| $\text{K}^+$ | **Lilac** | ~768, 404 | $4p \rightarrow 4s$ |
-| $\text{Ca}^{2+}$ | **Brick red** | ~622, 553 | $4p \rightarrow 4s$ |
-| $\text{Ba}^{2+}$ | **Apple green** | ~524, 514 | $6p \rightarrow 5d$ |
-| $\text{Cu}^{2+}$ | **Blue-green** | ~515, 450 | Multiple electron transitions |
-
-**Why is the yellow colour of sodium the brightest?**
-The two spectral lines (589.0 nm and 589.6 nm, known as the **sodium D-lines**) corresponding to the $3p \rightarrow 3s$ transition in sodium happen to fall within the region of highest human visual sensitivity. Moreover, sodium atoms have a relatively low ionisation energy and are easily excited. Therefore, even trace amounts of sodium impurity in a sample can **overwhelm the colours of other elements**. This is why **cobalt glass** must be used when observing potassium's lilac colour — cobalt glass absorbs yellow light while allowing purple light to pass through.
+**Practical point**: sodium is the most common impurity and its yellow colour overpowers the colours of other elements, so potassium's lilac colour must be observed **through cobalt glass**, which absorbs the yellow light.
 
 ### 12.5.5 Chemical Principles of Gas Identification
 
@@ -709,7 +620,7 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 | Conical flask | Conical, flat bottom | Titration reaction vessel, mixing by swirling | Can be heated (on a gauze mat); dedicated titration vessel |
 | Round-bottom flask | Spherical, round bottom | Reflux, distillation | Heat on a gauze mat or water bath; never over a naked flame directly |
 | Measuring cylinder | Cylindrical measuring vessel | Measuring liquid volumes | Must not be heated; read with the eye level with the bottom of the meniscus |
-| Burette | Long, with a stopcock | Accurate addition of measured volumes (precision 0.05 cm³) | Rinse before use; expel air bubbles; estimate readings to 0.01 cm³ |
+| Burette | Long, with a stopcock | Accurate addition of measured volumes (precision 0.05 cm³) | Rinse before use; expel air bubbles; record readings to 0.05 cm³ |
 | Pipette | Long, bulb in the middle | Accurate measurement of a fixed volume of liquid | Fill with a pipette filler; never blow out the last drop |
 | Volumetric flask | Pear-shaped, narrow neck | Preparing solutions of exact concentration | When making up to the mark, the eye must be level with the graduation line; mix well after making up |
 | Funnel | Conical | Filtration, transferring liquids | When filtering: paper flush to the funnel, liquid below the paper rim, stem against the beaker wall |

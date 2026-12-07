@@ -46,10 +46,10 @@ In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shif
 - **Thymolphthalein**: **Colourless** in acid, **blue** in alkali (pH > 10). Suitable for weak acid-strong base titrations.
 - **Universal Indicator**: A **mixture** of several indicators. It shows a gradual range of colors at different pH values and can be compared with a pH color chart for semi-quantitative measurement.
 
-### 7.1.3 碱、碱性氧化物与碱液（Alkali）的概念辨析 (Conceptual Differentiation: Base, Basic Oxide, and Alkali)
+### 7.1.3 碱、碱性氧化物与可溶性碱 (alkali) 的概念辨析 (Conceptual Differentiation: Base, Basic Oxide, and Alkali)
 **碱 (Base)**：广义上，任何能与酸反应生成盐和水的物质。大多数为金属的**氧化物**或**氢氧化物**。
 **Base**: In the broad sense, any substance that reacts with an acid to form a salt and water. Most are **oxides** or **hydroxides** of metals.
-**碱液/可溶性碱 (Alkali)**：能溶于水的碱。所有碱液都是碱，但并非所有碱都能溶于水（如 $\text{CuO}$ 是碱但不可溶，所以不是碱液）。
+**可溶性碱 (alkali)**：能溶于水的碱（syllabus 7.1 LO3：alkalis are soluble bases）。可溶性碱一定是碱，但碱不一定可溶（如 $\text{CuO}$ 是碱但不溶于水，因此不属于可溶性碱）。
 **Alkali**: A base that is **soluble in water**. All alkalis are bases, but not all bases are soluble in water (e.g., $\text{CuO}$ is a base but is insoluble, so it is not an alkali).
 **碱的特性反应**：
 - 与酸反应（中和）：
@@ -71,20 +71,6 @@ Compared to the Arrhenius theory (limited to aqueous solutions), the **Brønsted
 - **碱** = 能**接受质子** ($\text{H}^+$) 的物质
 - **Acid** = a substance that can **donate a proton** ($\text{H}^+$)
 - **Base** = a substance that can **accept a proton** ($\text{H}^+$)
-**共轭酸碱对 (Conjugate Acid-Base Pairs)** 是该理论的核心概念：
-**Conjugate Acid-Base Pairs** are the core concept of this theory:
-$$ \text{HA} \rightleftharpoons \text{H}^+ + \text{A}^- $$
-$$ \text{Acid} \quad \quad \text{Conjugate Base} $$
-每个酸都有一个对应的**共轭碱**（失去质子后的形式），每个碱都有一个对应的**共轭酸**（获得质子后的形式）。
-Every acid has a corresponding **conjugate base** (the form after losing a proton), and every base has a corresponding **conjugate acid** (the form after gaining a proton).
-**酸碱反应的实质**：**质子的转移**过程。反应中，酸将质子转移给碱。
-**The essence of acid-base reactions**: a **proton transfer** process. In a reaction, the acid transfers a proton to the base.
-$$\text{Acid}_1 + \text{Base}_2 \rightleftharpoons \text{Base}_1 + \text{Acid}_2$$
-例如水的**自电离 (Autoionization)**：
-For example, the **autoionization** of water:
-$$\text{H}_2\text{O}(l) + \text{H}_2\text{O}(l) \rightleftharpoons \text{H}_3\text{O}^+(aq) + \text{OH}^-(aq)$$
-此处一个水分子充当酸（给出质子），另一个水分子充当碱（接受质子）。这揭示了水的两性本质。
-Here, one water molecule acts as an acid (donates a proton) and another water molecule acts as a base (accepts a proton). This reveals the **amphoteric** nature of water.
 
 ### 7.1.5 强酸与弱酸的深度对比 (Deep Comparison of Strong and Weak Acids)
 强酸与弱酸的核心区别在于**电离度**——即溶质分子中实际解离为离子的比例。
@@ -113,53 +99,12 @@ $$\text{HCl}(aq) \rightarrow \text{H}^+(aq) + \text{Cl}^-(aq)$$
 **弱酸的电离**是个**平衡过程**——分子在不断电离的同时，离子也在不断重新结合：
 **Dissociation of a weak acid** is an **equilibrium process** — while molecules are continuously dissociating, ions are also continuously recombining:
 $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\text{COO}^-(aq)$$
-**浓的弱酸 vs 稀的强酸**的关键辨别：即使在相同物质的量浓度下，强酸的 pH 也远低于弱酸。但要注意的是，弱酸虽然电离度小，但**化学计量上的中和能力**（可被中和的质子总量）与同浓度的强酸相同。因为随着中和反应的进行（消耗 $\text{H}^+$），弱酸的电离平衡不断右移，**所有质子最终都会被释放**。
-**Key distinction between a concentrated weak acid and a dilute strong acid**: even at the same molar concentration, the pH of a strong acid is far lower than that of a weak acid. However, it is important to note that although a weak acid has a small degree of dissociation, its **stoichiometric neutralisation capacity** (total number of protons available for neutralisation) is the same as that of an equal concentration of a strong acid. This is because as the neutralisation reaction proceeds (consuming $\text{H}^+$), the dissociation equilibrium of the weak acid continuously shifts to the right, and **all protons are ultimately released**.
-
-### 7.1.6 pH 标度的数学本质 (The Mathematical Essence of the pH Scale)
-pH 是 $[\text{H}^+]$ 的**负对数**度量，这种对数标度的意义在于：$[\text{H}^+]$ 的跨度可达 $10^{14}$ 倍（pH 0-14），对数变换将如此宽广的范围映射到 0-14 的直观区间。
-pH is a **negative logarithmic** measure of $[\text{H}^+]$. The significance of this logarithmic scale is that $[\text{H}^+]$ spans a factor of $10^{14}$ (pH 0–14). The logarithmic transformation maps this vast range onto the intuitive 0–14 interval.
-$$\text{pH} = -\log_{10}[\text{H}^+]$$
-$$[\text{H}^+] = 10^{-\text{pH}} \text{ mol/dm}^3$$
-**水的离子积 ($K_w$)**：
-**The Ionic Product of Water ($K_w$)**:
-$$K_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14} \text{ mol}^2\text{dm}^{-6} \text{ (at 25°C)}$$
-在纯水中，$[\text{H}^+] = [\text{OH}^-] = 1.0 \times 10^{-7} \text{ mol/dm}^3$，pH = 7。
-In pure water, $[\text{H}^+] = [\text{OH}^-] = 1.0 \times 10^{-7} \text{ mol/dm}^3$, pH = 7.
-**pH 标度的深度理解**：
-- pH 每变化 1 个单位，$[\text{H}^+]$ 变化 **10 倍**
-- pH 0: $[\text{H}^+] = 1 \text{ mol/dm}^3$（如 1M 强酸）
-- pH 7: $[\text{H}^+] = 10^{-7} \text{ mol/dm}^3$（中性水）
-- pH 14: $[\text{H}^+] = 10^{-14} \text{ mol/dm}^3$（$[\text{OH}^-] = 1 \text{ mol/dm}^3$，如 1M 强碱）
-**Deep understanding of the pH scale**:
-- For each unit change in pH, $[\text{H}^+]$ changes by a factor of **10**
-- pH 0: $[\text{H}^+] = 1 \text{ mol/dm}^3$ (e.g., 1M strong acid)
-- pH 7: $[\text{H}^+] = 10^{-7} \text{ mol/dm}^3$ (neutral water)
-- pH 14: $[\text{H}^+] = 10^{-14} \text{ mol/dm}^3$ ($[\text{OH}^-] = 1 \text{ mol/dm}^3$, e.g., 1M strong alkali)
-
-### 7.1.7 pH 计（pH Meter）——精确测量 pH 的仪器（考试高频） (The pH Meter — An Instrument for Precise pH Measurement (high-frequency exam content))
-**原理**：pH 计利用一对电极（玻璃测量电极 + 参比电极）浸入溶液时产生的**电位差**与 $[\text{H}^+]$ 相关，经电路换算后直接显示 pH 数值。
-**Principle**: a pH meter uses a pair of electrodes (a glass measuring electrode + a reference electrode) immersed in the solution; the resulting **potential difference** depends on $[\text{H}^+]$ and is converted electronically into a direct pH reading.
-**优点 vs 指示剂**（P1/P2 常考对比）：
-- **精确**：可读到小数点后两位（指示剂只能区分到整数档）
-- **连续读数**：可在滴定过程中持续记录 pH 值，直接绘制 pH 曲线
-- **不消耗样品**：指示剂会与溶液反应，pH 计是物理测量
-- **适用有色/浑浊溶液**：指示剂变色在这种溶液中难以观察，pH 计不受影响
-**Advantages over indicators** (frequently compared in Papers 1/2):
-- **Precise**: reads to two decimal places (indicators only distinguish whole pH units)
-- **Continuous readings**: can record pH throughout a titration, allowing a pH curve to be plotted directly
-- **Does not consume the sample**: indicators react with the solution; the pH meter is a physical measurement
-- **Works with coloured/turbid solutions**: indicator colour changes are hard to see in such solutions; the pH meter is unaffected
-**使用要点**：
-- 使用前用**标准缓冲溶液校准**（通常 pH 4.01 / 7.00 / 10.01 三种）
-- 电极用去离子水冲洗后擦干，再浸入待测液
-- 读数稳定后再记录
-**Key points of use**:
-- **Calibrate** with standard buffer solutions before use (typically pH 4.01 / 7.00 / 10.01)
-- Rinse the electrode with deionised water, dry it, then immerse it in the test solution
-- Record the reading once it has stabilised
-**考试回答模板**（问"如何精确测量 pH"时）："使用 pH 计（pH meter），先用标准缓冲溶液校准，然后将电极浸入待测溶液，读取稳定数值。"
-**Exam answer template** (when asked "how to measure pH precisely"): "Use a pH meter; calibrate it with a standard buffer solution first, then immerse the electrode in the test solution and read the stable value."
+**强弱 ≠ 浓稀**——这是三个必须分开的判断：
+1. **强酸/弱酸**只由**电离程度**决定：强酸完全电离，弱酸部分电离。这与浓度无关——稀 $\text{HCl}$ 仍是强酸，浓 $\text{CH}_3\text{COOH}$ 仍是弱酸。
+2. **在相同浓度下**，强酸的 $[\text{H}^+]$ 更大，因此 pH 更低。
+3. **不同浓度的溶液不能直接用 pH 比较**：稀强酸的 pH 完全可能高于浓弱酸。第 2 条的比较只在同浓度下成立。
+同浓度下，两者的**化学计量中和能力**仍然相同，因为随着 $\text{H}^+$ 被消耗，弱酸的电离平衡不断右移，其质子最终全部释放。
+**Strong/weak is a different question from concentrated/dilute** — three statements that must be kept apart: (1) strong vs weak is decided by the **degree of dissociation** alone (complete vs partial), and concentration plays no part — dilute $\text{HCl}$ is still a strong acid and concentrated $\text{CH}_3\text{COOH}$ is still a weak acid; (2) **at the same concentration** the strong acid gives the larger $[\text{H}^+]$ and therefore the lower pH; (3) **solutions of different concentrations cannot be compared by pH** — a dilute strong acid may well have a *higher* pH than a concentrated weak acid, so the comparison in (2) is valid only at equal concentration. At equal concentration the **stoichiometric neutralisation capacity** is nevertheless the same for both, because as $\text{H}^+$ is consumed the weak acid's dissociation equilibrium shifts to the right and all its protons are eventually released.
 
 ## 7.2 氧化物的分类——元素性质的体现 (Classification of Oxides — A Manifestation of Elemental Properties)
 氧化物的酸碱性是元素**金属性/非金属性**的直接体现。
@@ -222,16 +167,14 @@ $$\text{Ionic solid} \xrightarrow{\text{(1) Lattice energy}} \text{Individual io
 - **Lattice energy**: must be overcome (endothermic)
 - **Hydration energy**: energy is released (exothermic)
 - **Net energy** = Hydration energy - Lattice energy
-若净能量为负（放热），溶解自发进行（可溶）；若净能量为正且足够大，则不溶。
-If the net energy is negative (exothermic), dissolution is spontaneous (soluble); if positive and sufficiently large, the substance is insoluble.
+溶解度由**盐的通用溶解度规则**（由实验归纳的经验规则）决定，而不是由某个“净能量”的正负决定——单靠能量判据无法判断是否可溶。
+Whether a salt is soluble or not is decided by the **general solubility rules for salts** (empirical rules summarised from experiment), not by the sign of a single net-energy term — a net-energy argument on its own cannot predict solubility.
 **具体规则的形成原因**（以氯盐为例）：
 - 大多数氯化物可溶：$\text{Cl}^-$ 半径适中，水合能较大
-- $\text{AgCl}$ 不溶：$\text{Ag}^+$ 与 $\text{Cl}^-$ 的晶格能异常高（因 Ag⁺ 的 d 电子参与极化作用）
-- $\text{PbCl}_2$ 微溶：类似原因，$\text{Pb}^{2+}$ 的极化能力较强
+- $\text{AgCl}$ 与 $\text{PbCl}_2$ 是“氯化物可溶”规则的**公认例外**，按溶解度规则直接记忆即可，本阶段不需要极化/晶格能的解释
 **Reasons behind specific rules** (using chlorides as an example):
 - Most chlorides are soluble: $\text{Cl}^-$ has a moderate radius and a relatively large hydration energy
-- $\text{AgCl}$ is insoluble: the lattice energy between $\text{Ag}^+$ and $\text{Cl}^-$ is exceptionally high (due to d-electron polarization by $\text{Ag}^+$)
-- $\text{PbCl}_2$ is sparingly soluble: for similar reasons, $\text{Pb}^{2+}$ has strong polarizing ability
+- $\text{AgCl}$ and $\text{PbCl}_2$ are the recognised **exceptions** to "chlorides are soluble"; they are quoted as facts of the solubility rules, with no polarisation/energy explanation required at this level
 
 ### 7.3.2 可溶性盐的制备原理 (Principles of Preparing Soluble Salts)
 **方法一：酸 + 碱（滴定法）**
@@ -285,8 +228,8 @@ If the net energy is negative (exothermic), dissolution is spontaneous (soluble)
 **沉淀法 (Precipitation)** 的核心原理：将两种可溶性盐在水中混合，使目标离子结合成**不溶性盐**析出。
 The core principle of **precipitation**: mix two soluble salts in water so that the target ions combine to form an **insoluble salt** that precipitates out.
 $$\text{Soluble salt A} + \text{Soluble salt B} \rightarrow \text{Insoluble salt} + \text{Soluble salt}$$
-**沉淀法的关键**：选择正确的可溶性反应物，使目标阳离子和阴离子在溶液中相遇时，其**离子积超过溶度积 ($K_{sp}$)**，从而形成沉淀。
-**Key to precipitation**: choose the correct soluble reactants so that when the target cation and anion meet in solution, their **ionic product exceeds the solubility product ($K_{sp}$)**, causing precipitation.
+**沉淀法的关键**：选择两种可溶性盐——一种提供目标阳离子，一种提供目标阴离子——使目标盐**不溶**从而析出沉淀。
+**Key to precipitation**: choose two soluble salts — one supplying the target cation, the other the target anion — such that the target salt is **insoluble** and therefore precipitates out.
 沉淀法的操作完整流程：
 1. 选择两种可溶性盐——一种提供所需阳离子，一种提供所需阴离子
 2. 将两种盐分别溶解于水
@@ -330,10 +273,8 @@ The **•** here does not represent a multiplication sign for a chemical bond, b
 
 ### 7.3.5 中和反应离子方程式的深层意义 (The Deep Significance of the Ionic Equation for Neutralisation)
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
-这一离子方程式的**普适性**在于：无论何种强酸与何种强碱反应，中和的**净化学反应**都是如此。所有的强酸都提供 $\text{H}^+$，所有的强碱都提供 $\text{OH}^-$，两者结合生成水，**光谱离子 (spectator ions)** 不参与反应。
+这一离子方程式的**普适性**在于：无论何种强酸与何种强碱反应，中和的**净化学反应**都是如此。所有的强酸都提供 $\text{H}^+$，所有的强碱都提供 $\text{OH}^-$，两者结合生成水，**旁观离子 (spectator ions)** 不参与反应。
 The **universality** of this ionic equation lies in the fact that regardless of which strong acid and strong base react, the **net chemical reaction** of neutralisation is always this. All strong acids provide $\text{H}^+$, all strong bases provide $\text{OH}^-$, and the two combine to form water; **spectator ions** do not participate in the reaction.
-**中和反应的放热本质**：$\text{H}^+$ 与 $\text{OH}^-$ 形成共价键，释放约 $57.3 \text{ kJ/mol}$ 的热量（标准中和焓）。
-**The exothermic nature of neutralisation**: the formation of a covalent bond between $\text{H}^+$ and $\text{OH}^-$ releases approximately $57.3 \text{ kJ/mol}$ of heat (standard enthalpy of neutralisation).
 **中和反应的应用维度**：
 - 实验室制备盐类
 - 农业中调节土壤 pH（用石灰中和酸性土壤）
@@ -361,45 +302,7 @@ The four key elements of titration:
 3. **Indicator**: undergoes a distinct colour change near the end of the reaction
 4. **Conical flask**: the reaction vessel, convenient for swirling to mix
 
-### 7.4.2 终点 (End-Point) 与等当点 (Equivalence Point) (End-Point vs Equivalence Point)
-这两个概念经常被混淆，但存在本质区别：
-These two concepts are often confused but are fundamentally different:
-- **等当点 (Equivalence Point)**：**理论上的**反应完全点——此时酸和碱的物质的量恰好满足化学方程式中的化学计量比。这是由反应本身的化学计量学决定的，不存在"误差"。
-- **终点 (End-Point)**：**实验观察到的**颜色变化点——此时指示剂变色，操作者停止滴定。终点与等当点之间存在微小差异（称为**滴定误差/titration error**）。
-- **Equivalence Point**: the **theoretical** point of complete reaction — where the amounts of acid and base exactly satisfy the stoichiometric ratio in the chemical equation. This is determined by the stoichiometry of the reaction itself; there is no "error" involved.
-- **End-Point**: the **experimentally observed** colour-change point — where the indicator changes colour and the operator stops the titration. There is a small difference between the end-point and the equivalence point (called the **titration error**).
-理想情况下，终点应**尽可能接近**等当点。选择合适的指示剂就是为了使终点 pH 范围与等当点 pH 范围重合。
-Ideally, the end-point should be **as close as possible** to the equivalence point. Choosing a suitable indicator is precisely about making the end-point pH range coincide with the equivalence-point pH.
-
-### 7.4.3 指示剂的选择原理 (Principles of Indicator Selection)
-指示剂的选择取决于**滴定类型**，因为不同类型的滴定在等当点时的 pH 不同。
-Indicator selection depends on the **titration type**, because different types of titration have different pH values at the equivalence point.
-**强酸-强碱滴定**（如 HCl + NaOH）：
-- 等当点 pH = 7（中性）
-- 等当点附近的 pH 发生**剧烈跳变**（如从 pH 4 跳到 pH 10，仅需极少量的滴定剂）
-- 可选指示剂：**甲基橙**（变色范围 pH 3.1-4.4）或**酚酞**（变色范围 pH 8.2-10.0）——两者都在 pH 跳变范围内变色
-**Strong acid – strong base titration** (e.g. HCl + NaOH):
-- Equivalence-point pH = 7 (neutral)
-- Near the equivalence point the pH undergoes a **dramatic jump** (e.g. from pH 4 to pH 10 with only a tiny amount of titrant)
-- Suitable indicators: **methyl orange** (range pH 3.1–4.4) or **phenolphthalein** (range pH 8.2–10.0) — both change colour within the pH jump
-**强酸-弱碱滴定**（如 HCl + NH₃）：
-- 等当点 pH < 7（溶液呈酸性，因为生成的铵盐 $\text{NH}_4^+$ 发生水解）
-- 应选在酸性区间变色的指示剂：**甲基橙**（pH 3.1-4.4）
-- 酚酞不适用（在酸性条件下无色，无法指示酸性等当点）
-**Strong acid – weak base titration** (e.g. HCl + NH₃):
-- Equivalence-point pH < 7 (acidic, because the ammonium salt $\text{NH}_4^+$ formed hydrolyses)
-- Use an indicator that changes colour in the acidic range: **methyl orange** (pH 3.1–4.4)
-- Phenolphthalein is unsuitable (colourless under acidic conditions, cannot indicate an acidic equivalence point)
-**弱酸-强碱滴定**（如 CH₃COOH + NaOH）：
-- 等当点 pH > 7（溶液呈碱性，因为生成的乙酸盐 $\text{CH}_3\text{COO}^-$ 发生水解）
-- 应选在碱性区间变色的指示剂：**酚酞**（pH 8.2-10.0）
-- 甲基橙不适用（变色在酸性区间，此时弱酸还远未完全中和）
-**Weak acid – strong base titration** (e.g. CH₃COOH + NaOH):
-- Equivalence-point pH > 7 (alkaline, because the ethanoate $\text{CH}_3\text{COO}^-$ formed hydrolyses)
-- Use an indicator that changes colour in the alkaline range: **phenolphthalein** (pH 8.2–10.0)
-- Methyl orange is unsuitable (it changes colour in the acidic range, when the weak acid is still far from fully neutralised)
-
-### 7.4.4 滴定操作的技术原理 (Technical Principles of Titration Procedure)
+### 7.4.2 滴定操作的技术原理 (Technical Principles of Titration Procedure)
 **滴定管读数**：滴定管是倒刻度设计（0 刻度在上方），液面呈凹液面（meniscus）。读数时视线应与**凹液面最低点**保持水平，避免**视差误差 (parallax error)**。
 **Reading the burette**: the burette has a reversed scale (the 0 mark is at the top), and the liquid surface forms a meniscus. When reading, the eye must be level with the **lowest point of the meniscus** to avoid **parallax error**.
 **半滴操作**：接近终点时，应采用"半滴"操作——谨慎旋转活塞，使滴定管尖端出现半滴溶液但不完全滴落，用锥形瓶内壁触碰使其进入反应体系。这在颜色变化极其敏锐的反应中至关重要。
@@ -407,11 +310,11 @@ Indicator selection depends on the **titration type**, because different types o
 **终点确认**：当锥形瓶中溶液在**摇匀后**出现持久的颜色变化（通常为粉红色或黄色，取决于指示剂），且再加半滴会使颜色明显加深时，即为终点。在滴定前应先进行**粗滴定 (Rough Titration)** 来大致确定终点体积范围，再进行 2-3 次**精滴定 (Accurate Titrations)**。
 **End-point confirmation**: the end-point is reached when the solution in the conical flask shows a **persistent colour change after swirling** (usually pink or yellow depending on the indicator), and one more half-drop noticeably deepens the colour. Before the accurate titrations, a **rough titration** should first be performed to find the approximate end-point volume, followed by 2–3 **accurate titrations**.
 
-### 7.4.5 滴定计算的化学计量学基础 (The Stoichiometric Basis of Titration Calculations)
+### 7.4.3 滴定计算的化学计量学基础 (The Stoichiometric Basis of Titration Calculations)
 对于反应 $a\text{Acid} + b\text{Base} \rightarrow \text{products}$：
 For the reaction $a\text{Acid} + b\text{Base} \rightarrow \text{products}$:
-在等当点：
-At the equivalence point:
+在反应恰好完全时：
+When the reaction is just complete:
 $$\frac{n_{\text{acid}}}{a} = \frac{n_{\text{base}}}{b}$$
 代入 $n = cV$：
 Substituting $n = cV$:
@@ -420,7 +323,7 @@ $$\frac{c_{\text{acid}} V_{\text{acid}}}{a} = \frac{c_{\text{base}} V_{\text{bas
 This is the **underlying formula** of all titration calculations. Volumes must be in $\text{dm}^3$:
 $$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
 
-### 7.4.6 酸碱滴定的完整操作流程 (The Complete Procedure of an Acid-Base Titration)
+### 7.4.4 酸碱滴定的完整操作流程 (The Complete Procedure of an Acid-Base Titration)
 **准备阶段**：
 1. **洗涤**：滴定管先用自来水冲洗，再用去离子水润洗 2-3 次，最后用待装溶液润洗 2-3 次（确保管内无残留水稀释溶液）
 2. **装液**：将滴定剂装入滴定管至零刻度以上，打开活塞排出尖端气泡，调整液面至零刻度
@@ -459,36 +362,6 @@ $$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
 | Air bubble at burette tip not expelled | Bubble occupies volume → reading too large → calculated concentration **too high** |
 | Too much indicator added | The indicator itself is a weak acid/base and consumes a little titrant → error |
 | Eye above/below the meniscus when reading | Volume read too small/too large |
-
-### 7.4.7 滴定曲线（Titration / pH Curves） (Titration (pH) Curves)
-滴定曲线是**溶液 pH 随滴定剂加入体积变化**的图形，是滴定分析中最重要的图像工具。它把"酸碱中和"过程转化为一条可读的曲线，直接决定**指示剂的选择**。
-A titration curve is a graph of **solution pH against the volume of titrant added** — the most important graphical tool in titration analysis. It converts the "acid-base neutralisation" process into a readable curve that directly determines **indicator selection**.
-**曲线的基本形状**：
-- **横轴**：加入滴定剂的体积（cm³）
-- **纵轴**：溶液的 pH
-**Basic shape of the curve**:
-- **Horizontal axis**: volume of titrant added (cm³)
-- **Vertical axis**: pH of the solution
-在等当点附近，pH 会发生**急剧变化**（称为**突跃**，sharp change / jump）。突跃的垂直段越陡、范围越宽，指示剂的选择就越容易。
-Near the equivalence point, the pH undergoes a **sharp change** (the **sharp jump / break**). The steeper and wider the vertical portion of the jump, the easier the indicator selection becomes.
-**三种典型滴定曲线**（Extended 重点）：
-**Three typical titration curves** (Extended focus):
-
-| 滴定类型 | 等当点 pH | 突跃范围 | 适用指示剂 |
-|---------|----------|---------|-----------|
-| 强酸 + 强碱 | pH = 7 | 约 pH 4–10（宽）| 甲基橙、酚酞均可 |
-| 强碱滴定弱酸（如 NaOH + CH₃COOH）| pH > 7（约 8–9）| 偏碱性区间（约 pH 7–11）| 只能选酚酞（变色 8.2–10.0）|
-| 强酸滴定弱碱（如 HCl + NH₃）| pH < 7（约 5–6）| 偏酸性区间（约 pH 3–7）| 只能选甲基橙（变色 3.1–4.4）|
-
-| Titration type | pH at equivalence point | Break range | Suitable indicator |
-|---------|----------|---------|-----------|
-| Strong acid + strong base | pH = 7 | approx. pH 4–10 (wide) | methyl orange or phenolphthalein |
-| Strong base titrating weak acid (e.g. NaOH + CH₃COOH) | pH > 7 (approx. 8–9) | alkaline region (approx. pH 7–11) | only phenolphthalein (range 8.2–10.0) |
-| Strong acid titrating weak base (e.g. HCl + NH₃) | pH < 7 (approx. 5–6) | acidic region (approx. pH 3–7) | only methyl orange (range 3.1–4.4) |
-**选择指示剂的核心原则**：指示剂的**变色范围**必须**完全落在突跃范围内**。若两者错开，终点颜色变化将不明显甚至无法判断。
-**Core principle of indicator selection**: the indicator's **colour-change range must fall completely within the sharp break range**. If the two ranges are misaligned, the end-point colour change will be unclear or impossible to judge.
-**与 AO2 的衔接**：滴定曲线题是 Paper 3/4 的常客——给出一条 pH 曲线，要求：判断滴定类型（看等当点 pH 和曲线起点）、读出等当点体积、从突跃范围选择指示剂。这属于 AO2 框架第 2️⃣ 类"图表/曲线"组合。
-**Link to AO2**: Titration curve questions are regulars in Papers 3/4 — given a pH curve, you may be asked to: identify the titration type (from the equivalence-point pH and the starting pH), read the equivalence-point volume, and select an indicator from the break range. This belongs to category 2️⃣ ("graphs/curves") of the AO2 framework.
 
 ## 7.5 重要酸碱反应的离子方程式总览 (Overview of the Important Ionic Equations of Acid-Base Reactions)
 理解以下离子方程式的**普适性**是掌握酸碱化学的关键。无论反应物的具体阳离子或阴离子是什么（只要可溶），净离子反应是完全相同的。
@@ -542,11 +415,7 @@ By **Le Chatelier's Principle**:
 - In acidic solution (high $[\text{H}^+]$): the equilibrium shifts left, dominated by $\text{HIn}$ (acid colour)
 - In alkaline solution (low $[\text{H}^+]$): the equilibrium shifts right, dominated by $\text{In}^-$ (base colour)
 **变色区间**：指示剂并非在某个精确的 pH 值突变，而是在一个**约 2 个 pH 单位宽**的范围内逐渐变色（$[\text{HIn}] : [\text{In}^-]$ 之比约从 10:1 变化到 1:10）。
-变色区间约为 $\text{p}K_a \pm 1$（2 个 pH 单位宽）。
 **Colour-change interval**: the indicator does not change colour at one exact pH value but gradually over a **range about 2 pH units wide**
-
-
-The colour-change interval is approximately $\text{p}K_a \pm 1$ (2 pH units wide).
 
 ### 7.6.2 常见指示剂的详细特征 (Detailed Characteristics of Common Indicators)
 **甲基橙 (Methyl Orange)**：
@@ -592,11 +461,11 @@ The colour-change interval is approximately $\text{p}K_a \pm 1$ (2 pH units wide
 **百里酚酞 (Thymolphthalein)**：
 - 酸式色：无色（pH < 9.3）
 - 碱式色：蓝色（pH > 10.5）
-- 适用滴定：弱酸-强碱滴定（当弱酸极弱时，等当点 pH 更高，酚酞变色不够明显时使用）
+- 适用滴定：弱酸-强碱滴定（当弱酸极弱时，反应恰好完全时的 pH 更高，酚酞变色不够明显，此时改用本指示剂）
 **Thymolphthalein**:
 - Acid colour: colourless (pH < 9.3)
 - Base colour: blue (pH > 10.5)
-- Suitable titration: weak acid – strong base (when the weak acid is very weak, the equivalence-point pH is higher and phenolphthalein's colour change may be insufficiently distinct)
+- Suitable titration: weak acid – strong base (when the weak acid is very weak, the pH at the point where the reaction is just complete is higher, so phenolphthalein's colour change may be insufficiently distinct)
 
 ### 7.6.3 万能指示剂 (Universal Indicator)
 万能指示剂并非单一化合物，而是**多种指示剂的精心配比混合物**。其设计原理基于**协同变色 (cooperative color change)**——各组分指示剂在不同的 pH 区间依次变色，总体呈现出从红到紫的连续色彩渐变。典型的万能指示剂配方包含：甲基橙、甲基红、溴百里酚蓝、酚酞等。
@@ -612,10 +481,9 @@ The advantage of the universal indicator is that it provides **semi-quantitative
 |------|---------|---------|
 | **酸碱定义** | 什么是酸？什么是碱？ | Arrhenius: $\text{H}^+$ 供体 / $\text{OH}^-$ 供体；Brønsted-Lowry: 质子供体 / 质子受体 |
 | **强弱之分** | 强酸与弱酸有何不同？ | 电离度：完全电离 vs 部分电离；决定了 $[\text{H}^+]$、导电性和反应速率 |
-| **pH 标度** | pH 的含义是什么？ | $-\log[\text{H}^+]$；对数标度将 $10^{-14}$ 的浓度跨度压缩到 0-14 |
 | **氧化物分类** | 氧化物如何分类？ | 酸性（非金属）、碱性（金属）、两性（过渡地带）、中性（如 CO, NO） |
 | **盐的制备** | 如何制备目标盐？ | 取决于溶解度：可溶盐用酸+过量固体法或滴定法；不可溶盐用沉淀法 |
-| **滴定分析** | 如何定量测定浓度？ | $c_A V_A / a = c_B V_B / b$；指示剂选择取决于等当点 pH |
+| **滴定分析** | 如何定量测定浓度？ | $c_A V_A / a = c_B V_B / b$；用合适的指示剂判断终点 |
 | **指示剂原理** | 为什么指示剂会变色？ | $\text{HIn} \rightleftharpoons \text{H}^+ + \text{In}^-$，酸式和碱式颜色不同 |
 
 ---

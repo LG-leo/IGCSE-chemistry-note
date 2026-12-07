@@ -10,15 +10,13 @@
 
 An **element** is a pure substance composed of **only one type of atom**, which cannot be broken down into simpler substances by chemical methods. The core of this concept lies in the fact that **the identity of an element is uniquely determined by the number of protons in the nucleus** — this is the "ID number" in the chemical world.
 
-Of the 118 known elements, approximately 94 occur naturally, while the rest are artificially created. Each element is represented by a unique **element symbol** (e.g., H, O, Fe), with the first letter capitalized and the second letter (if any) in lowercase.
+Each element is represented by a unique **element symbol** (e.g., H, O, Fe), with the first letter capitalised and the second letter (if any) in lowercase.
 
 **A key deeper understanding**: The "non-decomposability" of elements is **chemical in nature**. Elements can be transformed into other elements through **nuclear reactions** (e.g., nuclear fission, nuclear fusion), but this falls within the **realm of physics**. Chemical reactions only involve the **rearrangement of extranuclear electrons**; the nuclear structure remains intact throughout a chemical reaction.
 
 ### 2.1.2 The Nature of Compound Formation
 
 A **compound** is a pure substance formed by two or more elements **chemically bonded together**, with a **fixed composition ratio**. This "fixed ratio" originates from the **integer-ratio nature of electron sharing or transfer** that constitutes chemical bonds.
-
-The **thermodynamic driving force** behind compound formation: when atoms combine to form a compound, the total energy of the system **decreases**, making the system more stable. This is analogous to a ball rolling down from a mountaintop to a valley — the system tends toward its **lowest energy state**.
 
 The **properties of a compound are completely different from those of its constituent elements** — this is an extremely important principle. For example:
 
@@ -35,7 +33,7 @@ A **mixture** is a substance in which two or more substances are **physically mi
 
 | Dimension of Comparison | Compound | Mixture |
 |------------------------|----------|---------|
-| Component ratio | **Fixed** (Law of Definite Proportions) | Variable |
+| Component ratio | **Fixed** | Variable |
 | Properties of components | Completely changed | Remain unchanged |
 | Separation method | Requires **chemical methods** (breaking chemical bonds) | Can use **physical methods** (exploiting differences in physical properties) |
 | Energy change | Accompanied by energy change during formation (exothermic or endothermic) | No significant energy change during mixing |
@@ -50,25 +48,18 @@ A **mixture** is a substance in which two or more substances are **physically mi
 
 An atom is the smallest particle that retains the chemical properties of an element. Its structure can be likened to a **miniature solar system** — but the physical mechanism is entirely different.
 
-The **nucleus** (diameter approximately $10^{-15}$ m) concentrates **almost all the mass** of the atom ($\approx 99.97\%$), yet occupies only a tiny fraction of the atomic volume (about $10^{-12}$ of it). It contains two types of particles:
+The **nucleus** contains two types of particles:
 
 - **Proton**: carries a positive charge, relative mass $1$
 - **Neutron**: electrically neutral, relative mass $1$
 
-**Electrons** exist in the vast space outside the nucleus in the form of **probability clouds**, carrying a negative charge, with a relative mass of only $\frac{1}{1840}$.
+**Electrons** occupy the shells outside the nucleus, carrying a negative charge, with a relative mass of only $\frac{1}{1840}$.
 
 The electrical neutrality of an atom requires: **number of protons = number of electrons**.
 
-### 2.2.2 The Mystery of Electrostatic Equilibrium
+### 2.2.2 The Electrostatic Attraction That Holds the Atom Together
 
-The fundamental reason for atomic stability lies in the **delicate balance of electromagnetic forces**:
-
-- Within the nucleus, protons experience **strong electrostatic repulsion** (like charges repel), which tends to "tear" the nucleus apart
-- The **Strong Nuclear Force** overcomes this repulsion at extremely short distances, binding protons and neutrons together
-- The **electrostatic attraction** between electrons and the nucleus keeps electrons moving around the nucleus
-- The **quantum mechanical properties of electrons** (Heisenberg's Uncertainty Principle) prevent them from "falling into" the nucleus
-
-This multi-layered **balance of forces** creates the stability of the atom.
+The stability of the atom rests on the **electrostatic attraction** between the positively charged nucleus and the negatively charged electrons: this attraction keeps the electrons in their shells around the nucleus.
 
 ### 2.2.3 The Proton Number Determines Everything
 
@@ -96,17 +87,13 @@ For example, $^{12}_{6}\text{C}$ indicates:
 
 ### 2.2.5 The Electron Shell Model
 
-Electrons are arranged around the nucleus in **energy levels**, called **electron shells**. Shells are numbered from the inside outward as 1, 2, 3... (or K, L, M...).
+Electrons are arranged around the nucleus in **energy levels**, called **electron shells**. Shells are numbered from the inside outward as 1, 2, 3...
 
-**Two fundamental principles of electron filling**:
+**How electrons fill the shells**:
 
 **1. The Aufbau Principle**: Electrons preferentially fill the lowest energy shells, starting from the innermost layer and moving outward.
 
-**2. The Pauli Exclusion Principle**: Each shell has a maximum electron capacity. The $n$-th shell can hold a maximum of $2n^2$ electrons:
-
-- Shell 1: $2 \times 1^2 = 2$ electrons
-- Shell 2: $2 \times 2^2 = 8$ electrons
-- Shell 3: $2 \times 3^2 = 18$ electrons (but at IGCSE level, only 8 is used)
+**2. Shell capacities (proton numbers 1–20)**: the capacities needed at IGCSE are $2, 8, 8, 2$ — e.g. chlorine ($Z = 17$) is $2,8,7$ and calcium ($Z = 20$) is $2,8,8,2$.
 
 **IGCSE-range electron configuration**: For elements with atomic numbers 1–20, the configuration follows the **2, 8, 8** pattern.
 
@@ -174,15 +161,14 @@ The essence of a chemical reaction is the **interaction between extranuclear ele
 2. **Number of electrons** (in the case of neutral atoms)
 3. **Electron configuration** (the shell structure is identical)
 
-Therefore, all parameters that determine chemical behavior — **atomic radius, ionization energy, electron affinity, electronegativity** — are **identical** for isotopes. Their chemical reaction modes and rates are, for chemical purposes, indistinguishable.
+Therefore isotopes of the same element have the **same chemical properties** — they have the **same number of electrons** and therefore the **same electronic configuration**.
 
 ### 2.3.4 Why Physical Properties Differ
 
 Because of their **mass difference**, isotopes differ in physical properties that involve mass:
 
 - **Density**: substances formed from heavier isotopes have slightly higher densities
-- **Rate of diffusion**: lighter isotopes diffuse faster (see Graham's Law)
-- **Vibrational frequencies in infrared spectra**: mass affects bond vibration frequencies
+- **Rate of diffusion**: lighter isotopes (lower $M_r$) diffuse faster
 
 ### 2.3.5 Calculation of Relative Atomic Mass
 
@@ -210,7 +196,6 @@ Isotopes have a wide range of practical applications; the syllabus requires know
 2. **Radiotherapy**: Radioactive isotopes such as cobalt-60 emit radiation that can kill cancer cells, used in cancer treatment.
 3. **Carbon-14 dating**: After an organism dies, the carbon-14 in its body decays at a fixed rate; measuring the remaining proportion of carbon-14 allows the age of fossils or artefacts to be estimated.
 4. **Industrial thickness gauging**: Radiation from a radioactive source is absorbed as it passes through material; measuring the transmitted intensity monitors the thickness of metal sheets, paper, etc.
-5. **Uses of stable isotopes**: e.g. carbon-13 and nitrogen-15 are used in NMR to study molecular structure and trace metabolic pathways.
 
 > **Exam tip**: Multiple-choice questions often test the uses of isotopes with pictures (medical tracers, dating). Remember the three high-frequency examples: **tracers, radiotherapy, carbon-14 dating**.
 
@@ -230,20 +215,7 @@ The **fundamental driving force** for ion formation: by gaining or losing electr
 
 ### 2.4.2 The Physical Nature of the Ionic Bond
 
-An **ionic bond** is the **strong electrostatic attraction** between cations and anions. This force follows **Coulomb's Law**:
-
-$$F = k \cdot \frac{|q_1| \cdot |q_2|}{r^2}$$
-
-where:
-- $F$ = electrostatic force
-- $k$ = Coulomb constant
-- $q_1, q_2$ = charges on the two ions
-- $r$ = distance between ion centers (inter-nuclear distance)
-
-From this formula, we can deeply understand which factors affect the strength of an ionic bond:
-
-1. **The larger the ionic charge, the stronger the attraction**: for example, the attraction between $\text{Mg}^{2+}$ and $\text{O}^{2-}$ is far stronger than between $\text{Na}^+$ and $\text{Cl}^-$
-2. **The smaller the ionic radius, the stronger the attraction**: because $r$ is smaller, $r^2$ is even smaller, making the force larger
+An **ionic bond** is the **strong electrostatic attraction** between oppositely charged ions — the cations and the anions.
 
 ### 2.4.3 Electron Transfer and the Octet Rule
 
@@ -265,9 +237,7 @@ Ionic compounds do not exist as **individual ion pairs**; instead, they form a *
 
 - **Cations and anions alternate in their arrangement**, with each cation surrounded by anions and vice versa
 - The entire crystal is a gigantic **three-dimensional network** connected by ionic bonds
-- There is no concept of a "single molecule" — in the $\text{NaCl}$ lattice, each $\text{Na}^+$ is surrounded by 6 $\text{Cl}^-$ (octahedral coordination), and each $\text{Cl}^-$ is similarly surrounded by 6 $\text{Na}^+$
-
-$$\text{In the NaCl lattice: coordination number = 6}$$
+- There is no concept of a "single molecule": the lattice is one continuous arrangement of alternating positive and negative ions
 
 This arrangement **maximizes electrostatic forces in all directions**, achieving the most stable, lowest-energy state.
 
@@ -298,8 +268,6 @@ A **covalent bond** is a chemical bond formed when two atoms **share a pair of e
 
 The **fundamental driving force** for bonding is the same as for ionic bonding: **achieving the stable electron configuration of a noble gas**. However, the electron-transfer mechanism of ionic bonding is unsuitable when both atoms are non-metals — because both need to gain electrons and neither is willing to lose them. Therefore, they resolve the conflict by **sharing**.
 
-The formation of a covalent bond is accompanied by a **decrease in potential energy**: as two atoms approach each other, the nucleus of each atom attracts the electrons of the other. This **attraction** lowers the system's energy. However, if they come too close, **nucleus-nucleus repulsion** and **electron-electron repulsion** dominate, and the energy rises sharply. Thus, there exists an **optimal bond length** — the equilibrium distance at which the energy is lowest.
-
 ### 2.5.2 Types of Covalent Bonds
 
 **Single Bond**: one shared pair of electrons, represented by a single line:
@@ -312,19 +280,7 @@ The formation of a covalent bond is accompanied by a **decrease in potential ene
 **Triple Bond**: three shared pairs of electrons:
 - $\text{N} \equiv \text{N}$ (nitrogen)
 
-The higher the bond order, the greater the **bond energy**, the shorter the **bond length**, and the more stable the bond.
-
-### 2.5.3 The Three-Dimensional Shape of Covalent Molecules
-
-Molecules are **not planar**; they have specific geometric shapes in three-dimensional space. The shape is determined by the **Valence Shell Electron Pair Repulsion (VSEPR) Theory**:
-
-- **$\text{H}_2\text{O}$**: The oxygen atom has 2 bonding pairs and 2 lone pairs → tetrahedral arrangement → **V-shaped (bent)**, bond angle approximately $104.5^\circ$
-- **$\text{CH}_4$**: Carbon has 4 bonding pairs, no lone pairs → tetrahedral arrangement → **regular tetrahedron**, bond angle $109.5^\circ$
-- **$\text{NH}_3$**: Nitrogen has 3 bonding pairs and 1 lone pair → tetrahedral arrangement → **trigonal pyramidal**, bond angle approximately $107^\circ$
-
-Lone pairs of electrons exert **greater repulsion** than bonding pairs, thus compressing the bond angles.
-
-### 2.5.4 Key Principles of Dot-and-Cross Diagrams for Covalent Molecules
+### 2.5.3 Key Principles of Dot-and-Cross Diagrams for Covalent Molecules
 
 When drawing dot-and-cross diagrams for covalent molecules, the following core principles must be understood:
 
@@ -333,28 +289,15 @@ When drawing dot-and-cross diagrams for covalent molecules, the following core p
 3. The total number of electrons around each atom (including shared ones) must achieve a noble gas configuration
 4. Electrons not involved in covalent bonds exist as **lone pairs**
 
-### 2.5.5 The Nature of Intermolecular Forces
+### 2.5.4 The Nature of Intermolecular Forces
 
 Simple molecular compounds have **low melting and boiling points**. The fundamental reason lies not within the molecules (covalent bonds are strong) but in the **weak forces between molecules**.
 
-Intermolecular forces include:
-- **van der Waals forces**: weak attractions caused by instantaneous dipoles; they increase with increasing molecular mass
-- **Dipole-dipole interactions**: attractions between polar molecules
-- **Hydrogen bonding**: a relatively strong type of intermolecular force that occurs under specific conditions
+All that must be overcome on melting or boiling is the **weak intermolecular forces** between the molecules (*specific types of intermolecular forces are **not** required*).
 
 **Key insight**: When melting or boiling a simple molecular compound, one must break **intermolecular forces**, not the covalent bonds within the molecules. Intermolecular forces are far weaker than covalent bonds, hence the low melting and boiling points.
 
 **Regarding electrical conductivity**: Simple molecular compounds do not conduct electricity because the electrons within the molecule are **localized in covalent bonds**; there are no freely moving charged particles.
-
-### 2.5.6 Polar and Non-Polar Covalent Bonds
-
-When two **identical** atoms form a covalent bond (e.g., $\text{H}_2, \text{Cl}_2$), the shared electron pair is **evenly distributed**, and the bond is **non-polar**.
-
-When two **different** atoms form a covalent bond (e.g., $\text{HCl}$), the atom with greater **electronegativity** attracts the shared electron pair more strongly, causing the electron cloud to shift toward that atom, forming a **polar covalent bond**. Chlorine is more electronegative than hydrogen, so in $\text{HCl}$, chlorine carries a partial negative charge ($\delta^-$) and hydrogen carries a partial positive charge ($\delta^+$).
-
-$$\text{H}^{\delta+} — \text{Cl}^{\delta-}$$
-
-This concept is extremely important for understanding intermolecular forces and the properties of substances.
 
 ---
 
@@ -365,7 +308,7 @@ This concept is extremely important for understanding intermolecular forces and 
 **Structural features**:
 - Each carbon atom is covalently bonded to 4 neighboring carbon atoms
 - Forms a **tetrahedral** three-dimensional network
-- All C-C bonds are single bonds with equal bond lengths and bond angles of $109.5^\circ$
+- All C-C bonds are single bonds with equal bond lengths
 
 **Explanation of properties**:
 - **Extremely hard**: This is the hardest natural substance. The reason is that the entire crystal is a **gigantic covalent network**; to break it, one must simultaneously break a **vast number of covalent bonds**.
@@ -380,11 +323,11 @@ This concept is extremely important for understanding intermolecular forces and 
 **Structural features**:
 - Each carbon atom is covalently bonded to 3 neighboring carbon atoms, forming **hexagonal planar layers**
 - Each carbon atom has 1 **delocalized electron** ($\pi$ electron) that can move freely within the layer
-- Layers are held together by **van der Waals forces**, which are far weaker than the covalent bonds within the layers
+- Layers are held together by **weak forces between the layers**, which are far weaker than the covalent bonds within the layers
 - The interlayer distance is relatively large (approximately 0.335 nm)
 
 **Explanation of properties**:
-- **Can be used as a lubricant**: The van der Waals forces between layers are weak, allowing the layers to **slide easily over one another**
+- **Can be used as a lubricant**: The forces between the layers are weak, allowing the layers to **slide easily over one another**
 - **Good electrical conductivity**: Delocalized electrons can move freely within the layers, conducting electricity along the plane
 - **High melting point**: Breaking the covalent bonds within the layers requires a large amount of energy
 

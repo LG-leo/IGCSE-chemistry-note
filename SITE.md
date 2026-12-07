@@ -89,10 +89,8 @@ CI 用 Python 3.12，本机 3.9 也能跑。
 - **`---` 上方必须留空行**：一行文字紧接下一行 `---`，python-markdown 会把 `---` 当成 setext 下划线，
   把上一段变成 `<h2>`、分隔线消失。`build_docs.py` 搬运时会自动补空行并在日志里报
   `修正 setext 隐患 N 处`，但**源文件本身也要改**——GitHub 上直接读源文件看到的是错的。
-  清单里的源文件目前还剩 **10 处**（其中 4 处紧跟的是会被剔除的署名行；真正影响阅读的是
-  `IG_CHEM_CAIE11_en.md:547`、`IG_CHEM_CAIE7_en.md:670`、`IG_CHEM_CAIE9_cn.md:522`、
-  `IG_CHEM_CAIE9_cn.md:525`、`IG_CHEM_CAIE9_en.md:503`、`periodic_table_IGCSE.md:37` 这 6 处，
-  多为 `> **结语**` 引用块紧接 `---`）。
+  清单里的源文件仍有若干处（行号随内容修订而变，**以 `build_docs.py --check` 的实时输出为准**，
+  不要按本文档写死的行号去定位；多为 `> **结语**` 引用块紧接 `---`）。
 - **去掉署名行**：`这份笔记由 LG-leo 整理和维护`、`我的其他课程笔记`、`This note is maintained by`、
   `Check out my other notes` / `My other notes` 等样板行在搬运时剔除，只在 README 保留。
 - **数学必须渲染**：源码的 `$…$` / `$$…$$` 由 `pymdownx.arithmatex`（generic 模式）转成 `\(…\)` / `\[…\]`，

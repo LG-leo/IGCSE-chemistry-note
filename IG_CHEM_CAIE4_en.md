@@ -20,9 +20,7 @@ This definition embodies three key elements:
 
 ### 1.2 The Fundamental Difference Between Electrolysis and Non-Spontaneous Chemical Reactions
 
-For non-spontaneous electrochemical reactions:
-
-This means that without external energy input, the reaction **will not occur**. Electrolysis works precisely by injecting **electrical energy** to overcome this thermodynamic barrier, forcing the reaction to proceed in the "unnatural" direction.
+For a non-spontaneous electrochemical reaction, this means that without external energy input the reaction **will not occur**. Electrolysis works precisely by injecting **electrical energy** to overcome this thermodynamic barrier, forcing the reaction to proceed in the "unnatural" direction.
 
 Understood from an energy perspective:
 
@@ -38,7 +36,7 @@ A complete electrolytic cell consists of the following **three indispensable com
 
 The power supply provides **Direct Current (DC)**. This is critically important — alternating current (AC) would reverse the polarity of the electrodes periodically, making stable electrolysis impossible.
 
-The power supply establishes a **potential difference** between the two electrodes, measured in volts (V). This potential difference must be **greater than** the **decomposition voltage** required for the electrolysis reaction; otherwise, electrolysis cannot proceed.
+The power supply establishes a **potential difference** between the two electrodes, measured in volts (V). This potential difference must be **large enough to drive** the electrolysis reaction; otherwise, electrolysis cannot proceed.
 
 #### (b) Electrodes
 
@@ -151,13 +149,7 @@ $$\text{Anode oxidation: } \text{X}^{m-} \rightarrow \text{X} + me^-$$
 
 ### 4.2 Deep Principles of Molten Electrolysis
 
-In the molten state, the ionic compound's crystal lattice has been broken down, the electrostatic attraction between ions has been overcome by thermal energy, and the ions can **move freely**. When an external electric field is applied to the molten electrolyte, the ions are driven by the electric field force:
-
-$$\vec{F}_{\text{electric on cation}} = +q\vec{E} \quad \text{(toward cathode)}$$
-
-$$\vec{F}_{\text{electric on anion}} = -q\vec{E} \quad \text{(toward anode)}$$
-
-where $\vec{E}$ is the electric field strength and $q$ is the ionic charge.
+In the molten state, the ionic compound's crystal lattice has been broken down, the electrostatic attraction between ions has been overcome by thermal energy, and the ions can **move freely**, so they can carry charge through the melt once a voltage is applied.
 
 ### 4.3 The Nature of Electrode Reactions — Ionic Half-Equations
 
@@ -188,10 +180,6 @@ Here, Ox represents the oxidised form and Red represents the reduced form.
 When an ionic compound dissolves in water, besides the cations and anions provided by the compound itself, the electrolyte also contains **ions from water**:
 
 $$\text{H}_2\text{O}(l) \rightleftharpoons \text{H}^+(aq) + \text{OH}^-(aq)$$
-
-This is a **self-ionisation equilibrium**. At 25°C:
-
-$$K_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14} \text{ mol}^2\text{dm}^{-6}$$
 
 This means that in any aqueous solution, trace amounts of $\text{H}^+$ and $\text{OH}^-$ ions are always present, and they can **compete** with the electrolyte's ions for reactions at the electrodes.
 
@@ -437,13 +425,6 @@ $$\text{M}^{n+}(aq) + ne^- \rightarrow \text{M}(s)$$
 
 The $\text{M}^{n+}$ ions in solution gain electrons on the surface of the object being plated, being reduced to metal atoms that deposit uniformly as the coating.
 
-**Key kinetic factors**:
-
-- **Current density**: the current per unit area, affecting the uniformity and compactness of the coating
-- **Temperature**: affects ion diffusion rate and solution conductivity
-- **Electrolyte concentration**: affects the deposition rate
-- **Stirring**: keeps the ion concentration uniform, preventing local depletion
-
 ---
 
 ## IX. The Deep Connection Between Electrode Reactions and Redox
@@ -472,17 +453,11 @@ $$\text{--- Redox pair: Cu}^{2+} \text{ (oxidised form)}, \text{Cu} \text{ (redu
 $$2\text{Cl}^- \rightleftharpoons \text{Cl}_2 + 2e^-$$
 $$\text{--- Redox pair: Cl}_2 \text{ (oxidised form)}, \text{Cl}^- \text{ (reduced form)}$$
 
-### 9.3 Potential Relationships in the Electrolytic Cell
+---
 
-In an electrolytic cell, the applied voltage must **overcome** the cell's **back EMF**:
+# Part 2: Hydrogen–Oxygen Fuel Cells
 
-$$V_{\text{applied}} > E_{\text{decomposition}}$$
-
-The decomposition voltage is determined by the discharge potentials of the cathode and anode half-reactions. The minimum applied voltage must exceed the difference between the anode and cathode electrode potentials, plus additional energy losses in the circuit.
-
-> **Exam note**: For IGCSE you only need the qualitative statement — **electrolysis requires an external voltage larger than the natural tendency of the reactions to reverse**, and the voltage must be large enough to drive the required reactions at a reasonable rate.
-
-### 1.3 The Overall Reaction of a Hydrogen-Oxygen Fuel Cell
+## I. The Overall Reaction of a Hydrogen–Oxygen Fuel Cell
 
 The **overall reaction** of a hydrogen-oxygen fuel cell is remarkably simple — it is essentially the **reverse of the electrolysis of water**, carried out in a controlled manner:
 
@@ -490,56 +465,24 @@ $$\boxed{2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)}$$
 
 But behind this seemingly simple overall reaction, inside the fuel cell it is separated into two spatially distinct half-reactions, forcing electrons to travel through the external circuit, thereby **generating a usable electric current**.
 
-### 1.4 Acidic Electrolyte / Proton Exchange Membrane (PEM) Fuel Cell
-
-Under acidic conditions, the electrolyte is $\text{H}_2\text{SO}_4$ or a Proton Exchange Membrane (PEM) is used:
-
-**Anode reaction**:
-
-$$2\text{H}_2(g) \rightarrow 4\text{H}^+(aq) + 4e^-$$
-
-**Cathode reaction**:
-
-$$\text{O}_2(g) + 4\text{H}^+(aq) + 4e^- \rightarrow 2\text{H}_2\text{O}(l)$$
-
-**Overall reaction** (same):
-
-$$2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)$$
-
-**The critical role of the PEM**: It allows only $\text{H}^+$ to pass through, preventing electrons from passing, thus forcing electrons to travel through the external circuit to generate current.
-
-### 1.5 Electrode Structure and Catalysis
-
-The electrodes in a fuel cell are typically not simple metal plates but **porous structures** coated with **catalysts** (typically precious metals such as Pt or Pd):
-
-$$\text{Electrode} = \text{Porous carbon support} + \text{Catalyst nanoparticles (Pt/Pd)}$$
-
-Functions of the porous structure:
-1. Increases surface area, providing more active sites for reaction
-2. Allows gases ($\text{H}_2, \text{O}_2$) to diffuse to the electrode/electrolyte interface
-3. Allows product water to be expelled
-
 ---
 
-## III. Fuel Cells vs. Gasoline/Petrol Engines — A Multi-Dimensional Deep Comparison
+## II. Fuel Cells vs. Gasoline/Petrol Engines — A Multi-Dimensional Deep Comparison
 
-### 3.1 Energy Efficiency Comparison
+### 2.1 Energy Efficiency Comparison
 
 **Gasoline/Petrol Engine**:
 
-Gasoline engines operate on a **heat engine** cycle. Their efficiency is limited by the Carnot theorem:
-
-$$\eta_{\text{Carnot}} = 1 - \frac{T_{\text{cold}}}{T_{\text{hot}}}$$
-
+Gasoline engines operate on a **heat engine** cycle, so a large part of the fuel's energy is lost as waste heat:
 Typical petrol engine efficiency is about 20-30%.
 
 **Fuel Cell**:
 
-Fuel cells convert chemical energy directly into electrical energy, **bypassing the intermediate thermal energy step**, and are therefore not limited by the Carnot cycle.
+Fuel cells convert chemical energy directly into electrical energy, **bypassing the intermediate thermal energy step**, so they waste far less energy as heat.
 
 Actual fuel cell efficiency is about 40-60% (depending on operating conditions), roughly **twice that of a petrol engine**.
 
-### 3.2 Environmental Impact Comparison
+### 2.2 Environmental Impact Comparison
 
 | Aspect | Petrol Engine | Hydrogen-Oxygen Fuel Cell |
 |--------|---------------|---------------------------|
@@ -548,7 +491,7 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 | **Air pollutants** | $\text{NO}_x$ (photochemical smog), $\text{CO}$ (toxic), particulates | **Zero** |
 | **Acid rain contribution** | $\text{NO}_x$ and $\text{SO}_2$ (if sulfur-containing fuel) | **Zero** |
 
-### 3.3 Practical Application Challenges
+### 2.3 Practical Application Challenges
 
 **Disadvantages of Fuel Cells**:
 
@@ -579,20 +522,11 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 
 **Disadvantages of Petrol Engines**: Non-renewable, pollutant emissions, low efficiency, depletion of fossil fuels.
 
-### 3.4 Current Application Scenarios
-
-Despite the challenges, hydrogen-oxygen fuel cells have found practical applications in the following areas:
-
-- **Aerospace**: NASA's Space Shuttles used fuel cells to provide electrical power and drinking water (the water was drinkable for astronauts)
-- **Hydrogen fuel cell vehicles**: Toyota Mirai, Hyundai Nexo, and other commercial models
-- **Backup power**: Telecommunications base stations, hospitals, and other high-reliability applications
-- **Forklifts/materials handling equipment**: Indoor operations requiring zero-emission power sources
-
 ---
 
-## IV. A Deep Unified Perspective on Electrolysis and Fuel Cells
+## III. A Deep Unified Perspective on Electrolysis and Fuel Cells
 
-### 4.1 Symmetry Between Electrolytic Cells and Fuel Cells
+### 3.1 Symmetry Between Electrolytic Cells and Fuel Cells
 
 | Property | Electrolytic Cell | Fuel Cell |
 |----------|------------------|-----------|
@@ -603,7 +537,7 @@ Despite the challenges, hydrogen-oxygen fuel cells have found practical applicat
 | **Cathode reaction** | Reduction (cation discharge) | Reduction (oxygen reduction) |
 | **External power source** | Required | Not required (it is itself a power source) |
 
-## V. Core Summary of Electrolysis and Electrochemistry
+## IV. Core Summary of Electrolysis and Electrochemistry
 
 Electrolysis and fuel cells are two sides of the same coin in electrochemistry, unified by the fundamental process of **electron transfer at the electrode interface**:
 
@@ -623,12 +557,11 @@ $$
 \begin{aligned}
 \text{Electrolytic Cell} &: \quad \text{Electrical Energy} \rightarrow \text{Chemical Energy} \\
 \text{Fuel Cell} &: \quad \text{Chemical Energy} \rightarrow \text{Electrical Energy} \\
-\text{Voltaic/Galvanic Cell} &: \quad \text{Chemical Energy} \rightarrow \text{Electrical Energy} \\
 \text{Electroplating Cell} &: \quad \text{Electrical Energy} + \text{Anode Metal} \xrightarrow{\text{deposition}} \text{Cathode Coating}
 \end{aligned}
 $$
 
-These four types of electrochemical devices form a complete electrochemical system. They share the same fundamental physicochemical principles — **electron transfer at the solid-liquid interface** — differing only in their direction of application and form of energy conversion.
+These three types of electrochemical devices form a complete electrochemical system. They share the same fundamental physicochemical principles — **electron transfer at the solid-liquid interface** — differing only in their direction of application and form of energy conversion.
 
 ---
 ---
@@ -646,10 +579,8 @@ These four types of electrochemical devices form a complete electrochemical syst
 |------|------|------|------|
 | 1 | Insert the two graphite electrodes into the $\text{CuSO}_4$ solution and switch on the DC supply (about 6 V) | A **red solid** gradually appears on the cathode; **bubbles** appear at the anode | $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}(s)$ (cathode reduction); $4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + 4e^-$ (anode oxidation) |
 | 2 | After electrolysing for a while, switch off and remove the cathode | The cathode is coated with a **purple-red layer of copper** | The deposition of copper proves $\text{Cu}^{2+}$ is reduced at the cathode |
-| 3 | Hold a damp starch-iodide paper near the anode | The paper **turns blue** ($\text{I}^-$ oxidised to $\text{I}_2$ by $\text{O}_3/\text{O}_2$) | Confirms the anode produces oxygen (an oxidising gas) |
+| 3 | Hold a **glowing splint** just above the anode | The splint **relights** | Confirms that the gas produced at the anode is oxygen |
 | 4 | Observe the colour of the solution | The blue colour **fades gradually** | $\text{Cu}^{2+}$ concentration falls as it is deposited |
-
-**Cross-check**: if a copper electrode (active) replaces the graphite anode, the copper anode dissolves into the solution ($\text{Cu} \rightarrow \text{Cu}^{2+} + 2e^-$), replenishing the consumed $\text{Cu}^{2+}$, so the solution colour stays constant — this is the principle of **copper refining** and **electroplating**.
 
 ### B. Electrolysis of Water (Dilute Sulfuric Acid)
 
@@ -693,68 +624,5 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 $$ \text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l) \quad \text{(cathode)} $$
 
 $$ 2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^- \quad \text{(anode)} $$
-
-### D. Simple Voltaic Cell Experiment — Converting Chemical Energy into Electrical Energy
-
-**Aim**: build a simple Zn–Cu voltaic cell to observe chemical energy being converted into electrical energy and understand the link between redox reactions and the production of current.
-
-**Apparatus**: zinc strip, copper strip, $\text{CuSO}_4$ solution (0.5 mol/dm³), $\text{ZnSO}_4$ solution (0.5 mol/dm³), salt bridge (filter paper soaked in $\text{KNO}_3$ or $\text{KCl}$ solution), wires, sensitive ammeter (or small LED), two 100 mL beakers
-
-**Detailed procedure**:
-
-| Step | Operation | Observation |
-|------|------|---------|
-| 1 | Add about 50 cm³ of $\text{CuSO}_4$ solution to one beaker and $\text{ZnSO}_4$ solution to the other | Blue solution ($\text{Cu}^{2+}$) and colourless solution ($\text{Zn}^{2+}$) |
-| 2 | Insert the zinc strip into the $\text{ZnSO}_4$ solution and the copper strip into the $\text{CuSO}_4$ solution | — |
-| 3 | Connect the zinc and copper strips to the terminals of the ammeter with wires | — |
-| 4 | Observe the ammeter needle | The needle **deflects** — a current is flowing |
-| 5 | Dip the two ends of the salt bridge (filter paper soaked in $\text{KNO}_3$) into the two beakers | The deflection increases |
-| 6 | Continue observing for 10–15 minutes | The zinc strip gradually **thins** (dissolves); a **red solid** (deposited copper) appears on the copper strip; the blue $\text{CuSO}_4$ solution **fades gradually** |
-
-**Analysis of the principles**:
-
-**Negative electrode (Anode — Zn strip)**: **oxidation** occurs, zinc loses electrons:
-
-$$\text{Zn}(s) \rightarrow \text{Zn}^{2+}(aq) + 2e^-$$
-
-**Positive electrode (Cathode — Cu strip)**: **reduction** occurs, copper ions gain electrons:
-
-$$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
-
-**Overall reaction**: $\text{Zn}(s) + \text{Cu}^{2+}(aq) \rightarrow \text{Zn}^{2+}(aq) + \text{Cu}(s)$
-
-**Direction of electron flow**: Zn → wire → Cu (external circuit)
-**Direction of conventional current**: Cu → wire → Zn (opposite to electron flow)
-**Ion migration in the salt bridge**: anions ($\text{NO}_3^-$) migrate towards the $\text{ZnSO}_4$ solution; cations ($\text{K}^+$) migrate towards the $\text{CuSO}_4$ solution
-
-**Functions of the salt bridge**:
-1. **Maintain electrical neutrality**: as Zn dissolves to $\text{Zn}^{2+}$, the $\text{ZnSO}_4$ solution gains excess positive charge; as $\text{Cu}^{2+}$ deposits as Cu, the $\text{CuSO}_4$ solution gains excess negative charge. Without the salt bridge, the charge build-up would stop further electron transfer
-2. **Complete the circuit**: provides an ion-migration pathway so the internal circuit conducts
-3. **Prevent mixing**: avoids direct mixing of the $\text{CuSO}_4$ and $\text{ZnSO}_4$ solutions
-
-**Voltaic cell vs electrolytic cell**:
-
-| Feature | Voltaic Cell | Electrolytic Cell |
-|------|---------------------|-------------------------|
-| Energy conversion | **Chemical → electrical** | **Electrical → chemical** |
-| Reaction type | **Spontaneous** redox | **Non-spontaneous** (driven by an external supply) |
-| Electrode naming | Negative electrode (oxidation), positive electrode (reduction) | Anode (oxidation), cathode (reduction) |
-| Applications | Batteries, fuel cells | Electroplating, metal extraction, electrolysis |
-
-### E. Fruit Battery — A Simple Alternative Voltaic Cell
-
-**Aim**: use an everyday fruit as the electrolyte to build a simple cell and understand the basic principle of a voltaic cell.
-
-**Materials**: 1 lemon (or apple/potato), 1 zinc strip (a galvanised iron nail also works), 1 copper strip (or a copper coin), 2 wires, a small LED (or a digital clock)
-
-**Procedure**:
-1. Roll and soften the lemon (breaks the internal cell walls, releasing the fruit-juice electrolyte)
-2. Insert the zinc and copper strips about 2 cm apart in the lemon
-3. Connect the zinc and copper strips to the two ends of the LED with wires
-4. Observe whether the LED lights up (if too dim, connect several lemons in series)
-
-**Principle**: citric acid in the lemon juice acts as the electrolyte; Zn and Cu form two electrodes of different activity, making a voltaic cell.
-
-**Extension**: try different metal pairs (Zn–Fe, Fe–Cu, Mg–Cu) and observe the difference in LED brightness — the brighter the LED, the greater the cell voltage, i.e. the larger the reactivity difference between the two metals.
 
 ---

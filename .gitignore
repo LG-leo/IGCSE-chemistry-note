@@ -17,3 +17,9 @@ site/
 # 旧版自建站点的产物目录（已废弃，防误提交）
 _site/
 .site-build/
+
+# --- 版权材料，不得上传（GitHub Desktop 中右键 → Ignore file 等价于此处的规则）---
+# 剑桥官方大纲 PDF 及其逐条转录：版权归 Cambridge University Press & Assessment，
+# 仅限本地使用；不要提交、不要随 MkDocs 站点发布。
+697205-2026-2028-syllabus.pdf
+IG_chem_syllabus.md

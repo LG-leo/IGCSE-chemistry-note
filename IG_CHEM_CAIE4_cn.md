@@ -22,18 +22,11 @@ This definition embodies three key elements:
 
 ### 1.2 电解与非自发电化学反应的根本区别 (The Fundamental Difference Between Electrolysis and Non-Spontaneous Chemical Reactions)
 
-
-For non-spontaneous electrochemical reactions:
-
-
-This means that without external energy input, the reaction **will not occur**. Electrolysis works precisely by injecting **electrical energy** to overcome this thermodynamic barrier, forcing the reaction to proceed in the "unnatural" direction.
-
+For a non-spontaneous electrochemical reaction, this means that without external energy input the reaction **will not occur**. Electrolysis works precisely by injecting **electrical energy** to overcome this thermodynamic barrier, forcing the reaction to proceed in the "unnatural" direction.
 
 Understood from an energy perspective:
 
-
 $$\text{Electric Energy Input} \xrightarrow{\text{converts to}} \text{Chemical Energy (stored in products)}$$
-
 
 This is why electrolysis is a process that **converts electrical energy into chemical energy**.
 
@@ -43,8 +36,8 @@ A complete electrolytic cell consists of the following **three indispensable com
 #### (a) 电源（Power Supply / DC Source）
 电源提供**直流电 (Direct Current, DC)**。这是至关重要的——交流电会使电极极性周期性反转，无法实现稳定的电解。
 The power supply provides **Direct Current (DC)**. This is critically important — alternating current (AC) would reverse the polarity of the electrodes periodically, making stable electrolysis impossible.
-电源的作用是在两个电极之间建立**电势差 (Potential Difference)**，单位为伏特 (V)。这个电势差必须**大于**电解反应所需的**分解电压 (Decomposition Voltage)**，否则电解无法进行。
-The power supply establishes a **potential difference** between the two electrodes, measured in volts (V). This potential difference must be **greater than** the **decomposition voltage** required for the electrolysis reaction; otherwise, electrolysis cannot proceed.
+电源的作用是在两个电极之间建立**电势差 (Potential Difference)**，单位为伏特 (V)。这个电势差必须**足够大以驱动**电解反应，否则电解无法进行。
+The power supply establishes a **potential difference** between the two electrodes, measured in volts (V). This potential difference must be **large enough to drive** the electrolysis reaction; otherwise, electrolysis cannot proceed.
 #### (b) 电极（Electrodes）
 电极是浸入电解质中的**导体**，通常为**石墨（碳）**或**铂**——两者均为**惰性电极（Inert Electrodes）**，即它们本⾝不参与化学反应，仅提供电子转移的界面。
 Electrodes are **conductors** immersed in the electrolyte, typically made of **graphite (carbon)** or **platinum** — both are **inert electrodes**, meaning they themselves do not participate in the chemical reaction, but merely provide the interface for electron transfer.
@@ -155,12 +148,8 @@ $$\text{阴极还原: } \text{M}^{n+} + ne^- \rightarrow \text{M}$$
 $$\text{阳极氧化: } \text{X}^{m-} \rightarrow \text{X} + me^-$$
 
 ### 4.2 熔融态电解的深层原理 (Deep Principles of Molten Electrolysis)
-熔融态的离子化合物已不存在晶格结构，离子间的静电吸引力已被热能克服，离子可以**自由移动**。当外加电场施加于熔融电解质时，离子受电场力驱动：
-In the molten state, the ionic compound's crystal lattice has been broken down, the electrostatic attraction between ions has been overcome by thermal energy, and the ions can **move freely**. When an external electric field is applied to the molten electrolyte, the ions are driven by the electric field force:
-$$\vec{F}_{\text{electric on cation}} = +q\vec{E} \quad \text{(向阴极)}$$
-$$\vec{F}_{\text{electric on anion}} = -q\vec{E} \quad \text{(向阳极)}$$
-其中 $\vec{E}$ 为电场强度，$q$ 为离子电荷量。
-where $\vec{E}$ is the electric field strength and $q$ is the ionic charge.
+熔融态的离子化合物已不存在晶格结构，离子间的静电吸引力已被热能克服，离子可以**自由移动**，因此接通电源后离子即可定向迁移而导电。
+In the molten state, the ionic compound's crystal lattice has been broken down, the electrostatic attraction between ions has been overcome by thermal energy, and the ions can **move freely**, so they can carry charge through the melt once a voltage is applied.
 
 ### 4.3 电极反应的本质——半方程（Ionic Half-Equations） (The Nature of Electrode Reactions — Ionic Half-Equations)
 每个电极上发生的反应可以用**离子半方程**表示。这类方程必须满足：
@@ -188,12 +177,8 @@ Here, Ox represents the oxidised form and Red represents the reduced form.
 当离子化合物溶于水后，电解质中除了该化合物提供的阳离子和阴离子外，还有**来自水自身的离子**：
 When an ionic compound dissolves in water, besides the cations and anions provided by the compound itself, the electrolyte also contains **ions from water**:
 $$\text{H}_2\text{O}(l) \rightleftharpoons \text{H}^+(aq) + \text{OH}^-(aq)$$
-这是一个**自电离平衡**，在 25°C 下：
-This is a **self-ionisation equilibrium**. At 25°C:
-$$K_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14} \text{ mol}^2\text{dm}^{-6}$$
 这意味着在任何水溶液中，永远存在微量的 $\text{H}^+$ 和 $\text{OH}^-$ 离子，它们可以与电解质的离子**竞争**在电极上发生反应。
 This means that in any aqueous solution, trace amounts of $\text{H}^+$ and $\text{OH}^-$ ions are always present, and they can **compete** with the electrolyte's ions for reactions at the electrodes.
-> **衔接说明**：原 5.2 节（标准电极电势定量框架）属超纲内容，已删除。IGCSE 阶段判断放电顺序**不需要电极电势表**——直接依据**金属反应活性序**（K → Au，见 Topic 9）与**离子浓度影响**两个规则即可，具体见下文 5.3–5.5。
 
 ### 5.2 阴极放电顺序的原理 (The Principle of Cathode Discharge Order)
 在阴极，各种阳离子竞争获得电子。**谁更容易获得电子，谁就先放电**。
@@ -386,7 +371,6 @@ The anode mass **decreases** (copper gradually dissolves into the solution).
 When an active metal (such as Cu) is used as the anode, the metal's own tendency to lose electrons is **far greater** than that of the anions to discharge. Therefore, the anode metal **actively dissolves** into the solution, supplying ions.
 （Cu²⁺ 得电子的趋势比 H⁺ 强，因此在阴极优先被还原；O²⁻/OH⁻ 在阳极优先被氧化。）
 **Important conclusion**: with active electrodes, the **metal electrode itself is consumed** at the anode, while the concentration of metal ions in solution **stays constant** (the $\text{Cu}^{2+}$ dissolving from the anode exactly replenishes the $\text{Cu}^{2+}$ deposited at the cathode). This phenomenon is called the **electrode dissolution–deposition equilibrium**, and it is the basis of electroplating.
-Cu 的氧化电位更负，更容易被氧化。
 **重要结论**：当使用活性电极时，阳极的**金属电极本身被消耗**，而溶液中的金属离子浓度**保持不变**（因为从阳极溶解的 $\text{Cu}^{2+}$ 刚好补充了在阴极析出的 $\text{Cu}^{2+}$）。这种现象被称为**电极的溶解-沉积平衡**，也是电镀的基础。
 
 ## 八、电镀（Electroplating）的完整理论
@@ -430,16 +414,6 @@ The anode's coating metal atoms lose electrons and enter the solution as cations
 $$\text{M}^{n+}(aq) + ne^- \rightarrow \text{M}(s)$$
 溶液中的 $\text{M}^{n+}$ 在待镀物体表面获得电子，还原为金属原子，均匀沉积形成镀层。
 The $\text{M}^{n+}$ ions in solution gain electrons on the surface of the object being plated, being reduced to metal atoms that deposit uniformly as the coating.
-**关键动力学因素**：
-**Key kinetic factors**:
-- **电流密度 (Current Density)**：单位面积上的电流大小，影响镀层的均匀性和致密性
-- **温度**：影响离子扩散速率和溶液电导率
-- **电解液浓度**：影响沉积速率
-- **搅拌**：保证离子浓度均匀，防止局部贫化
-- **Current density**: the current per unit area, affecting the uniformity and compactness of the coating
-- **Temperature**: affects ion diffusion rate and solution conductivity
-- **Electrolyte concentration**: affects the deposition rate
-- **Stirring**: keeps the ion concentration uniform, preventing local depletion
 
 ## 九、电极反应与氧化还原的深度联系
 
@@ -470,15 +444,6 @@ $$\text{--- 氧化对: Cu}^{2+} \text{ (Oxidised form)}, \text{Cu} \text{ (Reduc
 $$2\text{Cl}^- \rightleftharpoons \text{Cl}_2 + 2e^-$$
 $$\text{--- 氧化对: Cl}_2 \text{ (Oxidised form)}, \text{Cl}^- \text{ (Reduced form)}$$
 
-### 9.3 电解池的电位关系 (Potential Relationships in the Electrolytic Cell)
-电解池中，外加电压必须**克服**电解池的**反电动势 (Back EMF)**：
-In an electrolytic cell, the applied voltage must **overcome** the cell's **back EMF**:
-$$V_{\text{applied}} > E_{\text{decomposition}}$$
-分解电压由阴极和阳极半反应的放电电势决定，外加电压必须大于两极反应电势之差，并额外克服电路中的能量损耗（溶液电阻、电极过电势等）。
-The decomposition voltage is determined by the discharge potentials of the cathode and anode half-reactions. The minimum applied voltage must exceed the difference between the anode and cathode electrode potentials, plus additional energy losses in the circuit.
-> **考点提示**：IGCSE 只需掌握定性结论——**电解必须施加足够大的外加电压才能驱动非自发反应**，电压越大反应速率越快，但也会带来更多能量浪费。
-> **Exam note**: For IGCSE you only need the qualitative statement — **electrolysis requires an external voltage larger than the natural tendency of the reactions to reverse**, and the voltage must be large enough to drive the required reactions at a reasonable rate.
-
 # 第二部分：氢氧燃料电池 (Hydrogen-Oxygen Fuel Cell)
 
 ---
@@ -487,84 +452,41 @@ The decomposition voltage is determined by the discharge potentials of the catho
 
 ### 1.1 燃料电池 vs 电解池：可逆关系 (Fuel Cells vs. Electrolytic Cells: A Reversible Relationship)
 电解池和燃料电池在能量转化方向上互为**逆过程**：
-**Electrolysis** is defined as: the process in which an **ionic compound**, when molten or in aqueous solution, undergoes **chemical decomposition** by the passage of an **electric current**.
 $$\text{电解池: } \text{Electrical Energy} \rightarrow \text{Chemical Energy}$$
-This definition embodies three key elements:
 $$\text{燃料电池: } \text{Chemical Energy} \rightarrow \text{Electrical Energy}$$
-1. **Presence of an electric current** — an external power source provides energy
-2. **Presence of an ionic compound** — providing freely moving charged particles
-3. **Occurrence of decomposition** — chemical bonds are broken, substances undergo fundamental transformation
 这种对称关系可以用下图表示：
 $$\text{H}_2\text{O}(l) \xrightarrow[\text{Fuel Cell}]{\text{Electrolysis}} \text{H}_2(g) + \frac{1}{2}\text{O}_2(g)$$
 
 ### 1.2 燃料电池不是"电池"——它不储存能量 (A Fuel Cell Does Not Store Energy)
 这是一个关键的概念区分：
-For non-spontaneous electrochemical reactions:
-- **普通电池 (Battery/Voltaic Cell)**：内部储存化学物质，化学能**有限**，耗尽后需充电或丢弃
+- **普通化学电池**：内部储存化学物质，化学能**有限**，耗尽后需充电或丢弃
 - **燃料电池 (Fuel Cell)**：需要**持续供给**燃料（氢气）和氧化剂（氧气），只要供应不断，电能输出就不停
-This means that without external energy input, the reaction **will not occur**. Electrolysis works precisely by injecting **electrical energy** to overcome this thermodynamic barrier, forcing the reaction to proceed in the "unnatural" direction.
 因此，燃料电池更类似于一个**能量转换装置**，而不是一个能量储存装置。
-Understood from an energy perspective:
-
-
-$$\text{Electric Energy Input} \xrightarrow{\text{converts to}} \text{Chemical Energy (stored in products)}$$
-
-
-This is why electrolysis is a process that **converts electrical energy into chemical energy**.
 
 ### 1.3 氢氧燃料电池的总体反应 (The Overall Reaction of a Hydrogen-Oxygen Fuel Cell)
-氢氧燃料电池的**总反应**极其简洁——就是**氢气燃烧反应的逆过程的温和版**：
+氢氧燃料电池的**总反应**极其简洁——本质上就是**电解水的逆过程**，只是以受控的方式进行：
 The **overall reaction** of a hydrogen-oxygen fuel cell is remarkably simple — it is essentially the **reverse of the electrolysis of water**, carried out in a controlled manner:
 $$\boxed{2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)}$$
 但这看似简单的总反应背后，在燃料电池内部被分解为两个空间上分离的半反应，电子被迫通过外电路，从而**产生可用的电流**。
 But behind this seemingly simple overall reaction, inside the fuel cell it is separated into two spatially distinct half-reactions, forcing electrons to travel through the external circuit, thereby **generating a usable electric current**.
 
-### 1.4 酸性电解质燃料电池 (Acidic Electrolyte / Proton Exchange Membrane (PEM) Fuel Cell)
-在酸性条件下，电解液为 $\text{H}_2\text{SO}_4$ 或使用质子交换膜（PEM）：
-Under acidic conditions, the electrolyte is $\text{H}_2\text{SO}_4$ or a Proton Exchange Membrane (PEM) is used:
-**阳极反应**：
-**Anode reaction**:
-$$2\text{H}_2(g) \rightarrow 4\text{H}^+(aq) + 4e^-$$
-**阴极反应**：
-**Cathode reaction**:
-$$\text{O}_2(g) + 4\text{H}^+(aq) + 4e^- \rightarrow 2\text{H}_2\text{O}(l)$$
-**总反应**（相同）：
-**Overall reaction** (same):
-$$2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)$$
-**质子交换膜 (PEM)** 的关键作用：只允许 $\text{H}^+$ 通过，不允许电子通过，迫使电子走外电路产生电流。
-**The critical role of the PEM**: It allows only $\text{H}^+$ to pass through, preventing electrons from passing, thus forcing electrons to travel through the external circuit to generate current.
+## 二、燃料电池 vs 汽油发动机——多维度深度比较
 
-### 1.5 电极结构与催化作用 (Electrode Structure and Catalysis)
-燃料电池的电极通常不是简单的金属板，而是**多孔结构**，涂有**催化剂**（通常是铂 Pt 或钯 Pd 等贵金属）：
-The electrodes in a fuel cell are typically not simple metal plates but **porous structures** coated with **catalysts** (typically precious metals such as Pt or Pd):
-$$\text{Electrode} = \text{Porous carbon support} + \text{Catalyst nanoparticles (Pt/Pd)}$$
-多孔结构的作用：
-1. 增大比表面积，提供更多反应活性位点
-2. 允许气体（$\text{H}_2, \text{O}_2$）扩散到电极/电解质界面
-3. 允许产物水排出
-Functions of the porous structure:
-1. Increases surface area, providing more active sites for reaction
-2. Allows gases ($\text{H}_2, \text{O}_2$) to diffuse to the electrode/electrolyte interface
-3. Allows product water to be expelled
-
-## 三、燃料电池 vs 汽油发动机——多维度深度比较
-
-### 3.1 能量效率比较 (Energy Efficiency Comparison)
+### 2.1 能量效率比较 (Energy Efficiency Comparison)
 **汽油发动机**：
 **Gasoline/Petrol Engine**:
-汽油发动机是基于**热机 (Heat Engine)** 循环的。其效率受 Carnot 定理限制：
-Gasoline engines operate on a **heat engine** cycle. Their efficiency is limited by the Carnot theorem:
-$$\eta_{\text{Carnot}} = 1 - \frac{T_{\text{cold}}}{T_{\text{hot}}}$$
+汽油发动机是基于**热机 (Heat Engine)** 循环的，燃料中很大一部分能量以废热形式排出：
+Gasoline engines operate on a **heat engine** cycle, so a large part of the fuel's energy is lost as waste heat:
 典型汽油引擎的效率约为 20-30%。
 Typical petrol engine efficiency is about 20-30%.
 **燃料电池**：
 **Fuel Cell**:
-燃料电池直接将化学能转化为电能，**不经过热能这一中间步骤**，因此不受 Carnot 限制。
-Fuel cells convert chemical energy directly into electrical energy, **bypassing the intermediate thermal energy step**, and are therefore not limited by the Carnot cycle.
+燃料电池直接将化学能转化为电能，**不经过热能这一中间步骤**，因此废热损失小得多。
+Fuel cells convert chemical energy directly into electrical energy, **bypassing the intermediate thermal energy step**, so they waste far less energy as heat.
 实际燃料电池效率约为 40-60%（取决于工作条件），是汽油发动机的 2 倍左右。
 Actual fuel cell efficiency is about 40-60% (depending on operating conditions), roughly **twice that of a petrol engine**.
 
-### 3.2 环境影响比较 (Environmental Impact Comparison)
+### 2.2 环境影响比较 (Environmental Impact Comparison)
 
 | 方面 | 汽油发动机 | 氢氧燃料电池 |
 |------|-----------|-------------|
@@ -580,8 +502,7 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 | **Air pollutants** | $\text{NO}_x$ (photochemical smog), $\text{CO}$ (toxic), particulates | **Zero** |
 | **Acid rain contribution** | $\text{NO}_x$ and $\text{SO}_2$ (if sulfur-containing fuel) | **Zero** |
 
-
-### 3.3 实际应用中的挑战 (Practical Application Challenges)
+### 2.3 实际应用中的挑战 (Practical Application Challenges)
 **燃料电池的劣势**：
 **Disadvantages of Fuel Cells**:
 1. **氢气储存与运输的困难**
@@ -614,21 +535,9 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 **汽油发动机的劣势**：不可再生、污染物排放、效率低、化石燃料耗竭。
 **Disadvantages of Petrol Engines**: Non-renewable, pollutant emissions, low efficiency, depletion of fossil fuels.
 
-### 3.4 目前的应用场景 (Current Application Scenarios)
-尽管存在挑战，氢氧燃料电池已在以下领域得到实际应用：
-Despite the challenges, hydrogen-oxygen fuel cells have found practical applications in the following areas:
-- **航天领域**：NASA 的航天飞机使用燃料电池提供电力和饮用水（水可供宇航员饮用）
-- **氢燃料电池汽车**：丰田 Mirai、现代 Nexo 等商业化车型
-- **备用电源**：电信基站、医院等对可靠性要求高的场合
-- **叉车/装卸设备**：室内作业需要零排放动力源
-- **Aerospace**: NASA's Space Shuttles used fuel cells to provide electrical power and drinking water (the water was drinkable for astronauts)
-- **Hydrogen fuel cell vehicles**: Toyota Mirai, Hyundai Nexo, and other commercial models
-- **Backup power**: Telecommunications base stations, hospitals, and other high-reliability applications
-- **Forklifts/materials handling equipment**: Indoor operations requiring zero-emission power sources
+## 三、电解与燃料电池的深层统一视角
 
-## 四、电解与燃料电池的深层统一视角
-
-### 4.1 电解池与燃料电池的对称性 (The Symmetry Between Electrolytic Cells and Fuel Cells)
+### 3.1 电解池与燃料电池的对称性 (The Symmetry Between Electrolytic Cells and Fuel Cells)
 
 | 特性 | 电解池 | 燃料电池 |
 |------|--------|---------|
@@ -639,8 +548,7 @@ Despite the challenges, hydrogen-oxygen fuel cells have found practical applicat
 | **阴极反应** | 还原（阳离子放电） | 还原（氧气还原） |
 | **外加电源** | 需要 | 不需要（本身就是电源） |
 
-
-## 五、电解与电化学的核心总结
+## 四、电解与电化学的核心总结
 
 电解和燃料电池是电化学的一体两面，统一于**电子在电极界面转移**这一根本过程：
 
@@ -660,12 +568,11 @@ $$
 \begin{aligned}
 \text{电解池 (Electrolytic Cell)} &: \quad \text{电能} \rightarrow \text{化学能} \\
 \text{燃料电池 (Fuel Cell)} &: \quad \text{化学能} \rightarrow \text{电能} \\
-\text{普通电池 (Voltaic/Galvanic Cell)} &: \quad \text{化学能} \rightarrow \text{电能} \\
 \text{电镀池 (Electroplating Cell)} &: \quad \text{电能} + \text{阳极金属} \xrightarrow{\text{沉积}} \text{阴极镀层}
 \end{aligned}
 $$
 
-这四种电化学装置构成了完整的电化学体系，它们共享相同的物理化学原理——**电子在固液界面的转移**——只是应用方向和能量转化形式不同而已。
+这三种电化学装置构成了完整的电化学体系，它们共享相同的物理化学原理——**电子在固液界面的转移**——只是应用方向和能量转化形式不同而已。
 
 ---
 
@@ -683,10 +590,8 @@ $$
 |------|------|------|------|
 | 1 | 将两石墨电极插入 $\text{CuSO}_4$ 溶液，接通直流电源（约 6V） | 阴极表面逐渐出现**红色固体**；阳极表面出现**气泡** | $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}(s)$（阴极还原）；$4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + 4e^-$（阳极氧化）|
 | 2 | 电解一段时间后断开电源，取出阴极观察 | 阴极表面覆盖一层**紫红色铜层** | 铜的析出证明 $\text{Cu}^{2+}$ 在阴极被还原 |
-| 3 | 用湿润的淀粉碘化钾试纸靠近阳极上方 | 试纸**变蓝**（$\text{I}^-$ 被 $\text{O}_3/\text{O}_2$ 氧化为 $\text{I}_2$） | 确认阳极产生的是氧气（氧化性气体）|
+| 3 | 将**带火星的木条**放在阳极上方 | 木条**复燃** | 确认阳极产生的气体是氧气 |
 | 4 | 观察溶液颜色变化 | 蓝色**逐渐变浅** | $\text{Cu}^{2+}$ 浓度因析出而降低 |
-
-**交互验证**：如果改用铜电极（活性电极）代替石墨阳极，阳极的铜会溶解进入溶液（$\text{Cu} \rightarrow \text{Cu}^{2+} + 2e^-$），补充被消耗的 $\text{Cu}^{2+}$，此时溶液颜色不变——这就是"铜的精炼"和"电镀"的原理。
 
 ### B. 电解水的实验（稀硫酸）
 
@@ -729,69 +634,6 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 
 $$ \text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l) \quad \text{(阴极)} $$
 $$ 2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^- \quad \text{(阳极)} $$
-
-### D. 简单原电池实验——将化学能转化为电能
-
-**实验目的**：通过构建简单的 Zn-Cu 原电池，观察化学能转化为电能的过程，理解氧化还原反应与电流产生的关系。
-
-**装置**：锌片、铜片、$\text{CuSO}_4$ 溶液（0.5 mol/dm³）、$\text{ZnSO}_4$ 溶液（0.5 mol/dm³）、盐桥（滤纸条浸泡在 $\text{KNO}_3$ 或 $\text{KCl}$ 溶液中）、导线、灵敏电流计（或 LED 小灯泡）、两个 100 mL 烧杯
-
-**详细步骤**：
-
-| 步序 | 操作 | 观察现象 |
-|------|------|---------|
-| 1 | 在两个烧杯中分别加入约 50 cm³ 的 $\text{CuSO}_4$ 溶液和 $\text{ZnSO}_4$ 溶液 | 蓝色溶液（$\text{Cu}^{2+}$）和无色溶液（$\text{Zn}^{2+}$）|
-| 2 | 将锌片插入 $\text{ZnSO}_4$ 溶液中，铜片插入 $\text{CuSO}_4$ 溶液中 | — |
-| 3 | 用导线将锌片和铜片分别连接到电流计的正负极 | — |
-| 4 | 观察电流计指针偏转 | 指针发生**偏转**——说明有电流产生 |
-| 5 | 将盐桥（浸泡过 $\text{KNO}_3$ 的滤纸条）两端分别插入两个烧杯中 | 电流计偏转角度增大 |
-| 6 | 持续观察 10-15 分钟 | 锌片逐渐**变薄**（溶解）；铜片表面出现**红色固体**（铜沉积）；蓝色 $\text{CuSO}_4$ 溶液颜色**逐渐变浅** |
-
-**原理分析**：
-
-**负极（Anode——Zn 片）**：发生**氧化**反应，锌失去电子：
-
-$$\text{Zn}(s) \rightarrow \text{Zn}^{2+}(aq) + 2e^-$$
-
-**正极（Cathode——Cu 片）**：发生**还原**反应，铜离子获得电子：
-
-$$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
-
-**总反应**：$\text{Zn}(s) + \text{Cu}^{2+}(aq) \rightarrow \text{Zn}^{2+}(aq) + \text{Cu}(s)$
-
-**电子流动方向**：Zn → 导线 → Cu（外电路）
-**电流方向**（传统定义）：Cu → 导线 → Zn（与电子流动方向相反）
-**盐桥中的离子迁移**：阴离子（$\text{NO}_3^-$）向 $\text{ZnSO}_4$ 溶液迁移；阳离子（$\text{K}^+$）向 $\text{CuSO}_4$ 溶液迁移
-
-**盐桥的作用**：
-1. **维持电中性**：随着 Zn 溶解为 $\text{Zn}^{2+}$，$\text{ZnSO}_4$ 溶液中正电荷过剩；$\text{Cu}^{2+}$ 沉积为 Cu，$\text{CuSO}_4$ 溶液中负电荷过剩。若没有盐桥，电荷积累会阻碍电子继续转移
-2. **完成电路**：提供离子迁移路径，使内电路导通
-3. **防止混合**：避免 $\text{CuSO}_4$ 和 $\text{ZnSO}_4$ 溶液直接混合
-
-**原电池 vs 电解池对比**：
-
-| 特征 | 原电池 (Voltaic Cell) | 电解池 (Electrolytic Cell) |
-|------|---------------------|-------------------------|
-| 能量转化 | **化学能 → 电能** | **电能 → 化学能** |
-| 反应性质 | **自发**氧化还原反应 | **非自发**反应（需外部电源驱动）|
-| 电极命名 | 负极（氧化）、正极（还原）| 阳极（氧化）、阴极（还原）|
-| 应用 | 电池、燃料电池 | 电镀、金属提取、电解 |
-
-### E. 水果电池实验——简易原电池的替代方案
-
-**实验目的**：利用日常水果作为电解质溶液，构建简易电池，理解原电池的基本原理。
-
-**材料**：柠檬（或苹果/土豆）×1、锌片（镀锌铁钉也行）×1、铜片（或铜币）×1、导线×2、LED 小灯泡（或电子表）
-
-**步骤**：
-1. 将柠檬揉软（破坏内部细胞壁，释放果汁电解质）
-2. 在柠檬上相距约 2 cm 处插入锌片和铜片
-3. 用导线将锌片和铜片分别连接到 LED 灯泡的两端
-4. 观察 LED 是否发光（如果亮度不足，可用多个柠檬串联）
-
-**原理**：柠檬汁中的柠檬酸作为电解质，Zn 和 Cu 构成两个不同活性的电极，形成原电池。
-
-**扩展**：尝试替换不同金属组合（Zn-Fe、Fe-Cu、Mg-Cu），观察 LED 亮度的差异——亮度越高说明电池的电压越大，即两种金属的反应性差异越大。
 
 ---
 ---
