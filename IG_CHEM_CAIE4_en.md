@@ -457,7 +457,7 @@ $$\text{--- Redox pair: Cl}_2 \text{ (oxidised form)}, \text{Cl}^- \text{ (reduc
 
 # Part 2: Hydrogen–Oxygen Fuel Cells
 
-## I. The Overall Reaction of a Hydrogen–Oxygen Fuel Cell
+## X. The Overall Reaction of a Hydrogen–Oxygen Fuel Cell
 
 The **overall reaction** of a hydrogen-oxygen fuel cell is remarkably simple — it is essentially the **reverse of the electrolysis of water**, carried out in a controlled manner:
 
@@ -467,7 +467,7 @@ But behind this seemingly simple overall reaction, inside the fuel cell it is se
 
 ---
 
-## II. Fuel Cells vs. Gasoline/Petrol Engines — A Multi-Dimensional Deep Comparison
+## XI. Fuel Cells vs. Gasoline/Petrol Engines — A Multi-Dimensional Deep Comparison
 
 ### 2.1 Energy Efficiency Comparison
 
@@ -524,7 +524,7 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 
 ---
 
-## III. A Deep Unified Perspective on Electrolysis and Fuel Cells
+## XII. A Deep Unified Perspective on Electrolysis and Fuel Cells
 
 ### 3.1 Symmetry Between Electrolytic Cells and Fuel Cells
 
@@ -537,7 +537,7 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 | **Cathode reaction** | Reduction (cation discharge) | Reduction (oxygen reduction) |
 | **External power source** | Required | Not required (it is itself a power source) |
 
-## IV. Core Summary of Electrolysis and Electrochemistry
+## XIII. Core Summary of Electrolysis and Electrochemistry
 
 Electrolysis and fuel cells are two sides of the same coin in electrochemistry, unified by the fundamental process of **electron transfer at the electrode interface**:
 

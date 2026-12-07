@@ -723,7 +723,18 @@ Where R represents different types of side chains.
 
 # XII. Experimental Techniques and Chemical Analysis
 
-## 12.1 Chromatography
+## 12.1 Separation and Purification
+
+| Method | Used for | Basis |
+|---|---|---|
+| Filtration | Insoluble solid from a liquid | Particle size |
+| Crystallisation | Soluble solid from its solution | Solubility falls on cooling |
+| Simple distillation | Solvent from a solution | Boiling point difference |
+| Fractional distillation | Miscible liquids with close boiling points | Repeated condensation–evaporation |
+
+**Purity**: a pure substance melts and boils over a **narrow** range; impurities lower the melting point and raise the boiling point, and **broaden** the range.
+
+## 12.2 Chromatography
 
 **$R_f$ value (Retention Factor)**:
 
@@ -731,7 +742,7 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 
 The $R_f$ value is characteristic of a substance under specific conditions and is used for **identification of unknown substances**.
 
-## 12.2 Identification of Ions
+## 12.3 Identification of Ions
 
 ### Anion Tests
 
@@ -756,7 +767,7 @@ Different metal ions produce characteristic flame colours:
 - $\text{Ba}^{2+}$: Apple green
 - $\text{Cu}^{2+}$: Blue-green
 
-## 12.3 Identification of Gases
+## 12.4 Identification of Gases
 
 | Gas | Test | Positive Result |
 |-----|------|-----------------|

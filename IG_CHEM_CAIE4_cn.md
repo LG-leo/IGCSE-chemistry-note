@@ -448,7 +448,7 @@ $$\text{--- 氧化对: Cl}_2 \text{ (Oxidised form)}, \text{Cl}^- \text{ (Reduce
 
 ---
 
-## 一、燃料电池的根本原理——从化学能到电能的直接转化
+## 十、燃料电池的根本原理——从化学能到电能的直接转化
 
 ### 1.1 燃料电池 vs 电解池：可逆关系 (Fuel Cells vs. Electrolytic Cells: A Reversible Relationship)
 电解池和燃料电池在能量转化方向上互为**逆过程**：
@@ -470,7 +470,7 @@ $$\boxed{2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)}$$
 但这看似简单的总反应背后，在燃料电池内部被分解为两个空间上分离的半反应，电子被迫通过外电路，从而**产生可用的电流**。
 But behind this seemingly simple overall reaction, inside the fuel cell it is separated into two spatially distinct half-reactions, forcing electrons to travel through the external circuit, thereby **generating a usable electric current**.
 
-## 二、燃料电池 vs 汽油发动机——多维度深度比较
+## 十一、燃料电池 vs 汽油发动机——多维度深度比较
 
 ### 2.1 能量效率比较 (Energy Efficiency Comparison)
 **汽油发动机**：
@@ -535,7 +535,7 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 **汽油发动机的劣势**：不可再生、污染物排放、效率低、化石燃料耗竭。
 **Disadvantages of Petrol Engines**: Non-renewable, pollutant emissions, low efficiency, depletion of fossil fuels.
 
-## 三、电解与燃料电池的深层统一视角
+## 十二、电解与燃料电池的深层统一视角
 
 ### 3.1 电解池与燃料电池的对称性 (The Symmetry Between Electrolytic Cells and Fuel Cells)
 
@@ -548,7 +548,7 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 | **阴极反应** | 还原（阳离子放电） | 还原（氧气还原） |
 | **外加电源** | 需要 | 不需要（本身就是电源） |
 
-## 四、电解与电化学的核心总结
+## 十三、电解与电化学的核心总结
 
 电解和燃料电池是电化学的一体两面，统一于**电子在电极界面转移**这一根本过程：
 
