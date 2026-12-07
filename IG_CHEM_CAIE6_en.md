@@ -105,6 +105,8 @@ $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With
 
 Regarding **enzymes** as biological catalysts: enzymes exhibit high specificity (lock-and-key model or induced-fit model for substrate binding to the active site). The optimum temperature and optimum pH of an enzyme are determined by the thermal stability of the enzyme protein's three-dimensional structure. Exceeding the optimal conditions leads to enzyme **denaturation** — irreversible destruction of the enzyme's three-dimensional structure and loss of activity.
 
+**The chain for every factor**: a change in concentration, pressure or surface area alters the **frequency of collisions**, while a change in temperature or the addition of a catalyst alters the **proportion of collisions with energy $\geq E_a$** (the proportion of effective collisions) — either way the **rate** changes.
+
 ### 6.2.3 Deep Principles of Measuring Reaction Rates
 
 The fundamental idea of rate measurement is to track **the change in concentration of a substance over time**. The key is to select a physical quantity that can be monitored **in real-time or intermittently**.
@@ -181,6 +183,8 @@ Le Chatelier's Principle can be stated as:
 $$ \text{System perturbed} \rightarrow \text{Shifts to counteract perturbation} \rightarrow \text{New equilibrium achieved} $$
 
 This principle is essentially a manifestation of the **Second Law of Thermodynamics** in chemical equilibrium — the system always tends to **minimize the impact of external intervention**.
+
+**The chain behind every prediction**: a change in conditions makes the **forward and reverse rates unequal**; the faster direction is the one the position of equilibrium moves towards, and the movement stops when the two rates are equal again.
 
 #### (1) Temperature Change — Perturbation at the Energy Level
 
@@ -316,6 +320,8 @@ A **Roman numeral** after the element name states its oxidation number, e.g. iro
 **Rule 5** (Priority Rules): Certain elements have relatively fixed oxidation numbers in compounds:
 - **Oxygen** is usually $-2$ ($+2$ when combined with fluorine, $-1$ in peroxides)
 - **Hydrogen** is usually $+1$ ($-1$ in metal hydrides, e.g., $\text{NaH}$)
+
+**Worked example — oxidation number of Mn in $\text{KMnO}_4$:** let it be $x$; then $(+1) + x + 4(-2) = 0$, which gives $x = +7$ — hence potassium manganate(VII).
 
 ### 6.4.3 Core Mnemonic Framework for Electron Transfer in Redox
 

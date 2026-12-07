@@ -220,6 +220,8 @@ Alkenes are called **unsaturated hydrocarbons** because their molecules contain 
 
 The **cracking** of alkanes (especially long-chain alkanes) is the main industrial method for producing alkenes. Cracking is carried out **using a high temperature and a catalyst** — typically about 600–700 °C with a zeolite catalyst.
 
+**Why these conditions**: breaking the alkane's C—C bonds needs energy, so a high temperature is needed, and a catalyst raises the rate of the breaking.
+
 **The essence of cracking**: at high temperature the long alkane molecules break up into a **shorter-chain alkane and an alkene**:
 
 $$\text{C}_{16}\text{H}_{34} \rightarrow \text{C}_8\text{H}_{18} + \text{C}_8\text{H}_{16}$$

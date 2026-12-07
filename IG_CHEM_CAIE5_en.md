@@ -225,7 +225,7 @@ $$\Delta H = \Delta H_1 + \Delta H_2 = \sum E(\text{bonds broken}) - \sum E(\tex
 
 ### 5.5.5 Understanding the Formula Through Physical Intuition
 
-Consider the reaction between hydrogen and chlorine to form hydrogen chloride:
+**Worked example**: consider the reaction between hydrogen and chlorine to form hydrogen chloride:
 
 $$\text{H}—\text{H}(g) + \text{Cl}—\text{Cl}(g) \rightarrow 2\text{H}—\text{Cl}(g)$$
 

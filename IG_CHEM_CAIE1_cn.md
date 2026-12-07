@@ -305,12 +305,12 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 根据**动能粒子理论**，气体的宏观性质由其微观粒子运动的统计行为决定。
 According to **kinetic particle theory**, the macroscopic properties of gases are determined by the statistical behavior of their microscopic particle motion.
 **温度对体积的影响**：
-- 温度升高 → 粒子的**平均动能**增大（由 $\bar{E}_k = \frac{3}{2}kT$ 决定）
+- 温度升高 → 粒子的**平均动能**增大
 - 粒子运动速度增大 → 粒子与容器壁的**碰撞力度**增强，**碰撞频率**也增大
 - 若压强保持恒定（如活塞可自由移动），则粒子需要更大的空间来维持相同的碰撞频率 → **体积膨胀**
 - 若体积固定（刚性容器），则压强增大
 **Effect of temperature on volume**:
-- Temperature increases → particles' **average kinetic energy** increases (governed by $\bar{E}_k = \frac{3}{2}kT$)
+- Temperature increases → particles' **average kinetic energy** increases
 - Particle velocity increases → **collision force** with container walls strengthens, **collision frequency** also increases
 - If pressure is held constant (e.g., a freely moving piston), particles need more space to maintain the same collision frequency → **volume expands**
 - If volume is fixed (rigid container), pressure increases
@@ -330,7 +330,7 @@ According to **kinetic particle theory**, the macroscopic properties of gases ar
 Diffusion is the spontaneous migration of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable.
 
 ### 1.5.2 分子质量对扩散速率的影响（定性）(Effect of Molecular Mass on Diffusion Rate)
-这就是扩散“跑得快”的底层逻辑：在同一温度下，质量越小的气体分子平均速度越大，扩散得越快。
+这就是扩散“跑得快”的底层逻辑：同一温度下所有气体分子的平均动能相同，因此质量越小的气体分子平均速度越大，扩散得越快。
 In the classic diffusion experiment with two reacting gases, the position of the visible reaction zone depends on which gas travels faster. For example, if NH$_3$ and HCl diffuse toward each other from opposite ends, the white smoke of NH$_4$Cl forms closer to the HCl side because NH$_3$ is lighter and travels faster.
 If CH$_4$ and HCl are compared, CH$_4$ ($M_r = 16$) is lighter than HCl ($M_r = 36.5$) and therefore diffuses faster — but no white smoke forms, because CH$_4$ does not react with HCl.
 
@@ -379,8 +379,8 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 **记忆口诀**：分子质量小跑得快，白烟靠近重的一端。
 
 ### 1.5.3 扩散速率的其他影响因素 (Other Factors Affecting Diffusion Rate)
-**温度**：温度升高 → 粒子平均动能增大 → 粒子运动速度增大 → 扩散速率加快。定量关系：
-**Temperature**: Higher temperature → higher average particle kinetic energy → higher particle velocity → faster diffusion rate. Quantitative relationship:
+**温度**：温度升高 → 粒子平均动能增大 → 粒子运动速度增大 → 扩散速率加快。
+**Temperature**: Higher temperature → higher average particle kinetic energy → higher particle velocity → faster diffusion rate.
 **介质密度**：在密度更大的介质中，粒子的平均自由程减小，碰撞更频繁，扩散速率减慢。
 **Medium density**: In a denser medium, the mean free path of particles decreases, collisions become more frequent, and diffusion slows down.
 **浓度梯度**：浓度差越大，扩散驱动力越强，扩散速率越快。

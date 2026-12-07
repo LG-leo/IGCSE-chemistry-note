@@ -102,6 +102,10 @@ $$a \times (\text{number of cations}) = b \times (\text{number of anions})$$
 
 **The essence of the criss-cross method**: Take the absolute values of the ion charges and swap them as subscripts, then simplify to the smallest whole-number ratio.
 
+**Example**: Write the formula of the compound formed from $\text{Al}^{3+}$ and $\text{SO}_4^{2-}$.
+Cross the absolute charges 3 and 2 as subscripts → 2 $\text{Al}^{3+}$ with 3 $\text{SO}_4^{2-}$: $(+3)\times 2 + (-2)\times 3 = 0$.
+Formula: $\text{Al}_2(\text{SO}_4)_3$.
+
 ### 3.1.5 The Information Hierarchy of Chemical Equations
 
 A chemical equation is a **symbolic language** for representing chemical reactions, conveying information at progressively deeper levels:
@@ -139,6 +143,10 @@ $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 1. Write the reactants and products with their formulae
 2. Balance the equation by putting coefficients in front of the formulae
 3. Add the state symbols — $(s)$, $(l)$, $(g)$, $(aq)$ — given in the information
+
+**Example**: Solid calcium carbonate is heated and forms solid calcium oxide and carbon dioxide gas. Write the equation with state symbols.
+Formulae: $\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$ (already balanced: Ca 1, C 1, O 3 on each side).
+$\text{CaCO}_3(s) \rightarrow \text{CaO}(s) + \text{CO}_2(g)$
 
 ### 3.1.6 The Dual Meaning of Coefficients in Chemical Equations
 
@@ -209,6 +217,10 @@ $$\text{(relative mass of A)} \times \text{(coefficient of A)} \propto \text{(ac
 
 This proportional relationship originates from **Dalton's Atomic Theory**: chemical reactions involve the rearrangement of atoms; atoms themselves are indestructible, and the mass of each type of atom remains unchanged before and after the reaction.
 
+**Example**: For $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$, what mass of $\text{O}_2$ reacts with 4.0 g of $\text{H}_2$?
+Relative masses: $2\text{H}_2 = 4$ and $\text{O}_2 = 32$, so the mass ratio is $1 : 8$.
+$m(\text{O}_2) = 4.0\text{ g} \times 8 = 32\text{ g}$; mass of $\text{H}_2\text{O}$ formed $= 4.0 + 32 = 36\text{ g}$ (all values to 2 s.f.).
+
 ---
 
 ## 3.3 The Mole and the Avogadro Constant
@@ -246,6 +258,11 @@ where:
 
 Molar mass $M$ is **numerically equal** to the substance's $A_r$ or $M_r$, but carries the unit g/mol.
 
+**Example (a)**: Find the amount of substance in 8.0 g of $\text{NaOH}$ ($M = 40\text{ g/mol}$).
+$n = m / M = 8.0\text{ g} \div 40\text{ g mol}^{-1} = 0.20\text{ mol}$ (2 s.f.)
+**Example (b)**: 0.25 mol of a compound has a mass of 20 g. Find its molar mass.
+$M = m / n = 20\text{ g} \div 0.25\text{ mol} = 80\text{ g mol}^{-1}$ (2 s.f.)
+
 **Number of particles calculation**:
 
 $$N = n \times N_A$$
@@ -269,6 +286,10 @@ Converting between gas volume and amount of substance is simpler than for solids
 **Core Principle**: At **room temperature and pressure (r.t.p.)** — taken as about 20 °C and 1 atm — 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
 
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
+
+**Example**: Find the volume occupied by 0.25 mol of $\text{CO}_2$ at r.t.p.
+$V = n \times 24\text{ dm}^3\text{mol}^{-1} = 0.25\text{ mol} \times 24\text{ dm}^3\text{mol}^{-1}$
+$V = 6.0\text{ dm}^3$ (2 s.f.)
 
 ### 3.3.5 Concentration of Solutions: Three Expressions and Their Relationships
 
@@ -306,6 +327,10 @@ $$1 \text{ dm} = 10 \text{ cm} \quad \Rightarrow \quad 1 \text{ dm}^3 = 10^3 \te
 
 **When substituting volume into a concentration formula, the units must be consistent**: if the concentration is expressed in $\text{mol/dm}^3$, the volume must be in $\text{dm}^3$.
 
+**Example**: 4.0 g of $\text{NaOH}$ is dissolved to make 250 cm³ of solution. Find the concentration in g/dm³ and in mol/dm³.
+$V = 250\text{ cm}^3 = 0.250\text{ dm}^3$;  $n = 4.0 \div 40 = 0.10\text{ mol}$
+$c = 4.0\text{ g} \div 0.250\text{ dm}^3 = 16\text{ g/dm}^3$;  $c = 0.10\text{ mol} \div 0.250\text{ dm}^3 = 0.40\text{ mol/dm}^3$ (2 s.f.)
+
 ### 3.3.6 Stoichiometric Relationships Between Reactants
 
 The coefficients in a chemical equation give the **mole ratio** between the substances involved.
@@ -330,6 +355,10 @@ This is the **most fundamental logic** underlying all quantitative chemical calc
 
 $$\text{mass of A} \xrightarrow{\div M_A} n_A \xrightarrow{\times \frac{\text{coefficient of B}}{\text{coefficient of A}}} n_B \xrightarrow{\times M_B} \text{mass of B}$$
 
+**Example**: $\text{Mg} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$. Find the mass of $\text{MgCl}_2$ formed from 2.4 g of Mg.
+$n(\text{Mg}) = 2.4 \div 24 = 0.10\text{ mol}$; coefficient ratio $1 : 1$, so $n(\text{MgCl}_2) = 0.10\text{ mol}$.
+$M(\text{MgCl}_2) = 24 + 2(35.5) = 95\text{ g/mol}$, so $m = 0.10 \times 95 = 9.5\text{ g}$ (2 s.f.).
+
 ### 3.3.7 The Concept of the Limiting Reactant
 
 When two or more reactants are not provided in the exact stoichiometric ratio, one reactant will **run out before the others**, thus limiting the total amount of product that can be formed.
@@ -347,6 +376,10 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 - If $\frac{n_A}{a} < \frac{n_B}{b}$, then A is the limiting reactant
 - If $\frac{n_A}{a} > \frac{n_B}{b}$, then B is the limiting reactant
 - If $\frac{n_A}{a} = \frac{n_B}{b}$, the reactants are in exact stoichiometric proportion (neither is in excess)
+
+**Example**: 2.0 mol $\text{N}_2$ is mixed with 3.0 mol $\text{H}_2$: $\text{N}_2 + 3\text{H}_2 \rightarrow 2\text{NH}_3$. Which reactant is limiting, and how much $\text{NH}_3$ forms?
+$\dfrac{n(\text{N}_2)}{1} = 2.0$ and $\dfrac{n(\text{H}_2)}{3} = 1.0$ → the smaller ratio is $\text{H}_2$, so $\text{H}_2$ is limiting.
+$n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$ (2 s.f.)
 
 ### 3.3.8 Titration Calculations
 
@@ -379,6 +412,10 @@ Titration applies stoichiometry with great precision to **solution-phase reactio
 
 $$n = c \times V_{(\text{dm}^3)} = c \times \frac{V_{(\text{cm}^3)}}{1000}$$
 
+**Example**: 25.0 cm³ of 0.100 mol/dm³ $\text{H}_2\text{SO}_4$ is neutralised by 20.0 cm³ of $\text{NaOH}$ solution. Find $c(\text{NaOH})$.
+$\dfrac{c_A V_A}{a} = \dfrac{c_B V_B}{b}$ with $a = 1$ and $b = 2$: $\dfrac{0.100 \times 25.0}{1} = \dfrac{c_B \times 20.0}{2}$.
+$2.50 = 10.0\,c_B$, so $c(\text{NaOH}) = 0.250\text{ mol/dm}^3$ (3 s.f.).
+
 ### 3.3.9 Deriving Empirical and Molecular Formulae
 
 **The Logical Chain for Deriving an Empirical Formula**:
@@ -403,6 +440,10 @@ $$\text{Molecular Formula} = (\text{Empirical Formula})_n$$
 
 where $n$ must be a positive integer (rounded to the nearest integer if necessary).
 
+**Example**: A compound contains 40.0% C, 6.7% H and 53.3% O by mass; its $M_r = 180$. Find its molecular formula.
+C $40.0/12 = 3.33$, H $6.7/1 = 6.7$, O $53.3/16 = 3.33$ → ratio $1 : 2 : 1$ → empirical formula $\text{CH}_2\text{O}$ ($M_r = 30$).
+$n = 180 / 30 = 6$, so the molecular formula is $\text{C}_6\text{H}_{12}\text{O}_6$.
+
 **Further Philosophical Reflection on the Empirical Formula**:
 
 The empirical formula reveals the **most fundamental compositional ratio** of a compound. Two different substances can share the same empirical formula (e.g., $\text{C}_2\text{H}_2$ and $\text{C}_6\text{H}_6$ both have the empirical formula $\text{CH}$). The empirical formula cannot provide information about the size of the molecule. However, its advantage is that it can be obtained **without knowing the molecular mass** — it can be determined purely through chemical analysis (such as combustion analysis).
@@ -422,6 +463,10 @@ In practical chemical operations, the actual amount of product obtained is often
 **Percentage Yield**:
 
 $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}} \times 100\%$$
+
+**Example**: The theoretical yield of a reaction is 9.5 g and the actual yield is 8.0 g. Find the percentage yield.
+$\text{Percentage yield} = \dfrac{8.0\text{ g}}{9.5\text{ g}} \times 100\%$
+$\text{Percentage yield} = 84\%$ (2 s.f.)
 
 ### 3.3.11 Percentage Composition by Mass
 
@@ -444,6 +489,10 @@ This information is practically significant for:
 
 **Verification principle**: The sum of the percentage compositions of all elements in a compound must equal 100%.
 
+**Example**: Find the percentage by mass of each element in water, $\text{H}_2\text{O}$ ($M_r = 2(1) + 16 = 18$).
+$\%\text{H} = \dfrac{2 \times 1}{18} \times 100\% = 11.1\%$;  $ \%\text{O} = \dfrac{16}{18} \times 100\% = 88.9\%$
+Check: $11.1\% + 88.9\% = 100.0\%$ (3 s.f.)
+
 ### 3.3.12 Percentage Purity
 
 **Definition**: The proportion of the target pure substance within a given sample.
@@ -461,6 +510,10 @@ $$\text{Percentage Purity} = \frac{\text{mass of pure substance in sample}}{\tex
 - **Purity** measures the **cleanliness of the product obtained**
 
 A reaction can have a high yield but produce a product of low purity (if significant side reactions occurred), or a low yield but produce a highly purified product (if rigorous separation was performed).
+
+**Example**: A 5.0 g sample contains 4.6 g of the pure substance. Find the percentage purity.
+$\text{Percentage purity} = \dfrac{4.6\text{ g}}{5.0\text{ g}} \times 100\%$
+$\text{Percentage purity} = 92\%$ (2 s.f.)
 
 ### 3.3.13 The Unified Framework of Stoichiometry
 

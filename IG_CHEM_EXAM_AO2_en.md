@@ -220,6 +220,22 @@ Given a mixture → separate by physical methods first → confirm by chemical t
 
 ---
 
+## 🧩 Four High-Frequency Bridges — Worked Examples
+
+**1. Electrolysis + stoichiometry (4.1 + 3.3)** — Molten $\text{PbBr}_2$ is electrolysed and 0.020 mol $\text{Br}_2$ forms at the anode. What mass of Pb forms at the cathode? ($A_r$: Pb = 207)
+*Route*: ① anode $2\text{Br}^- \rightarrow \text{Br}_2 + 2e^-$ → 0.040 mol electrons; ② cathode $\text{Pb}^{2+} + 2e^- \rightarrow \text{Pb}$ → $n(\text{Pb}) = 0.040/2 = 0.020$ mol; ③ $m = 0.020 \times 207 =$ **4.14 g**
+
+**2. Titration + purity (12.2 + 3.3)** — 2.00 g of impure $\text{Na}_2\text{CO}_3$ is made up to 250 cm³; 25.0 cm³ of this solution needs 20.0 cm³ of 0.100 mol/dm³ HCl. Find the percentage purity.
+*Route*: ① $\text{Na}_2\text{CO}_3 + 2\text{HCl} \rightarrow 2\text{NaCl} + \text{H}_2\text{O} + \text{CO}_2$, so $a = 1, b = 2$; ② $c_A \times 25.0/1 = 0.100 \times 20.0/2$ → $c_A = 0.0400$ mol/dm³ → 0.0100 mol in 250 cm³; ③ $m = 0.0100 \times 106 = 1.06$ g → $1.06/2.00 \times 100 =$ **53.0%**
+
+**3. Bond energy + enthalpy (5.1 + 3.3)** — $\text{H}_2 + \text{Cl}_2 \rightarrow 2\text{HCl}$, with $E(\text{H-H}) = 436$, $E(\text{Cl-Cl}) = 243$ and $E(\text{H-Cl}) = 432$ kJ/mol. Calculate ΔH.
+*Route*: ① bonds broken: $436 + 243 = 679$ kJ; ② bonds formed: $2 \times 432 = 864$ kJ; ③ $\Delta H = 679 - 864 =$ **−185 kJ/mol** (exothermic)
+
+**4. Yield + equilibrium (6.3 + 3.3)** — 2.00 mol $\text{N}_2$ reacts with excess $\text{H}_2$ by $\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3$, giving 1.60 mol $\text{NH}_3$. Find the percentage yield and predict the effect of raising the pressure.
+*Route*: ① theoretical $\text{NH}_3 = 2 \times 2.00 = 4.00$ mol; ② $1.60/4.00 \times 100 =$ **40.0%**; ③ 4 → 2 gas molecules, so higher pressure shifts the equilibrium to the right → **yield increases**
+
+---
+
 ## 🔄 Worked Example: An AO2 Thinking Workflow
 
 When facing a synoptic cross-topic question, break it down as follows:

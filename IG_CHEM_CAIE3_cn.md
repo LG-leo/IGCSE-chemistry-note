@@ -109,6 +109,10 @@ $$a \times (\text{阳离子数}) = b \times (\text{阴离子数})$$
 **交叉法（Criss-cross Method）的本质**：将离子电荷的绝对值交叉作为下标，约至最简，即得化学式。
 **The essence of the criss-cross method**: Take the absolute values of the ion charges and swap them as subscripts, then simplify to the smallest whole-number ratio.
 
+**例题 Example**：写出由 $\text{Al}^{3+}$ 与 $\text{SO}_4^{2-}$ 组成的化合物的化学式。
+电荷绝对值 3 与 2 交叉作下标 → 2 个 $\text{Al}^{3+}$ 配 3 个 $\text{SO}_4^{2-}$：$(+3)\times 2 + (-2)\times 3 = 0$。
+化学式：$\text{Al}_2(\text{SO}_4)_3$
+
 ### 3.1.5 化学方程式的信息层次 (The Information Hierarchy of Chemical Equations)
 化学方程式是化学反应的**符号化语言**，它在不同层次上传递信息：
 A chemical equation is a **symbolic language** for representing chemical reactions, conveying information at progressively deeper levels:
@@ -158,6 +162,10 @@ $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 1. Write the reactants and products with their formulae
 2. Balance the equation by putting coefficients in front of the formulae
 3. Add the state symbols — $(s)$, $(l)$, $(g)$, $(aq)$ — given in the information
+
+**例题 Example**：加热固体碳酸钙，生成固体氧化钙和二氧化碳气体。写出带状态符号的方程式。
+化学式：$\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$（两边已配平：Ca 1、C 1、O 3）。
+$\text{CaCO}_3(s) \rightarrow \text{CaO}(s) + \text{CO}_2(g)$
 
 ### 3.1.6 化学方程式中系数的含义 (The Dual Meaning of Coefficients in Chemical Equations)
 化学方程式中的系数具有**双重含义**：
@@ -224,6 +232,10 @@ $$\text{(relative mass of A)} \times \text{(coefficient of A)} \propto \text{(ac
 这种比例关系本质上源于**道尔顿的原子论**：化学反应是原子重新组合的过程，原子本身不灭，每种原子的质量在反应前后保持不变。
 This proportional relationship originates from **Dalton's Atomic Theory**: chemical reactions involve the rearrangement of atoms; atoms themselves are indestructible, and the mass of each type of atom remains unchanged before and after the reaction.
 
+**例题 Example**：对 $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$，4.0 g $\text{H}_2$ 需多少克 $\text{O}_2$？
+相对质量：$2\text{H}_2 = 4$、$\text{O}_2 = 32$，故质量比为 $1 : 8$。
+$m(\text{O}_2) = 4.0\text{ g} \times 8 = 32\text{ g}$；生成 $\text{H}_2\text{O}$ 的质量 $= 4.0 + 32 = 36\text{ g}$（均为 2 位有效数字）。
+
 ## 3.3 The Mole and the Avogadro Constant — 摩尔与阿伏伽德罗常数
 
 ### 3.3.1 摩尔概念的必要性：从微观到宏观的桥梁 (Why the Mole is Necessary: Bridging the Microscopic and Macroscopic Worlds)
@@ -275,12 +287,21 @@ $$N \xrightarrow{\div N_A} n \xrightarrow{\times M} m$$
 这一链条实现了**宏观量（质量）与微观量（粒子数）之间的双向转换**，是化学计量学的核心。
 This chain enables **bidirectional conversion between macroscopic quantities (mass) and microscopic quantities (number of particles)** — this is the very heart of stoichiometry.
 
+**例题 Example (a)**：求 8.0 g $\text{NaOH}$ 的物质的量（$M = 40\text{ g/mol}$）。
+$n = m / M = 8.0\text{ g} \div 40\text{ g mol}^{-1} = 0.20\text{ mol}$（2 位有效数字）
+**例题 Example (b)**：某化合物 0.25 mol 的质量为 20 g，求其摩尔质量。
+$M = m / n = 20\text{ g} \div 0.25\text{ mol} = 80\text{ g mol}^{-1}$（2 位有效数字）
+
 ### 3.3.4 摩尔气体体积 (Molar Gas Volume)
 气体体积与物质的量之间的换算比固体和液体更为简洁，因为**在相同温度和压强下，等量的任何气体占据相同的体积**。
 Converting between gas volume and amount of substance is simpler than for solids and liquids because **under the same temperature and pressure, equal amounts of any gas occupy the same volume**.
 **核心原理**：在**室温常压 (r.t.p.: room temperature and pressure)**——取约 20 °C、1 atm——条件下，1 mol 任何气体所占体积为 $24 \text{ dm}^3$。
 **Core Principle**: At **room temperature and pressure (r.t.p.)** — taken as about 20 °C and 1 atm — 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
+
+**例题 Example**：求 r.t.p. 下 0.25 mol $\text{CO}_2$ 所占的体积。
+$V = n \times 24\text{ dm}^3\text{mol}^{-1} = 0.25\text{ mol} \times 24\text{ dm}^3\text{mol}^{-1}$
+$V = 6.0\text{ dm}^3$（2 位有效数字）
 
 ### 3.3.5 溶液浓度：三种表达方式及其关系 (Concentration of Solutions: Three Expressions and Their Relationships)
 浓度描述的是"溶质在溶剂中的含量"，有三种常见的表达方式：
@@ -313,6 +334,10 @@ $$1 \text{ dm} = 10 \text{ cm} \quad \Rightarrow \quad 1 \text{ dm}^3 = 10^3 \te
 **将体积代入浓度公式时，单位必须统一**：若浓度单位为 $\text{mol/dm}^3$，则体积必须以 $\text{dm}^3$ 为单位。
 **When substituting volume into a concentration formula, the units must be consistent**: if the concentration is expressed in $\text{mol/dm}^3$, the volume must be in $\text{dm}^3$.
 
+**例题 Example**：4.0 g $\text{NaOH}$ 配成 250 cm³ 溶液，求以 g/dm³ 和 mol/dm³ 表示的浓度。
+$V = 250\text{ cm}^3 = 0.250\text{ dm}^3$；$n = 4.0 \div 40 = 0.10\text{ mol}$。
+$c = 4.0\text{ g} \div 0.250\text{ dm}^3 = 16\text{ g/dm}^3$；$c = 0.10\text{ mol} \div 0.250\text{ dm}^3 = 0.40\text{ mol/dm}^3$（2 位有效数字）
+
 ### 3.3.6 反应物之间的化学计量关系 (Stoichiometric Relationships Between Reactants)
 化学方程式中的系数给出了各物质之间的**物质的量之比 (mole ratio)**。
 The coefficients in a chemical equation give the **mole ratio** between the substances involved.
@@ -338,6 +363,10 @@ This is the **most fundamental logic** underlying all quantitative chemical calc
 **General pathway from mass to mass**:
 $$\text{mass of A} \xrightarrow{\div M_A} n_A \xrightarrow{\times \frac{\text{coefficient of B}}{\text{coefficient of A}}} n_B \xrightarrow{\times M_B} \text{mass of B}$$
 
+**例题 Example**：$\text{Mg} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$。求 2.4 g Mg 生成的 $\text{MgCl}_2$ 质量。
+$n(\text{Mg}) = 2.4 \div 24 = 0.10\text{ mol}$；系数比 $1 : 1$，故 $n(\text{MgCl}_2) = 0.10\text{ mol}$。
+$M(\text{MgCl}_2) = 24 + 2(35.5) = 95\text{ g/mol}$，故 $m = 0.10 \times 95 = 9.5\text{ g}$（2 位有效数字）。
+
 ### 3.3.7 限量试剂 (Limiting Reactant) 的概念 (The Concept of the Limiting Reactant)
 当两种或多种反应物的量不是严格按照化学计量比提供时，其中一种反应物将**先于其他反应物耗尽**，从而限制产物生成的总量。
 When two or more reactants are not provided in the exact stoichiometric ratio, one reactant will **run out before the others**, thus limiting the total amount of product that can be formed.
@@ -357,6 +386,10 @@ When two or more reactants are not provided in the exact stoichiometric ratio, o
 - 若 $\frac{n_A}{a} < \frac{n_B}{b}$，则 A 是限量试剂
 - 若 $\frac{n_A}{a} > \frac{n_B}{b}$，则 B 是限量试剂
 - 若 $\frac{n_A}{a} = \frac{n_B}{b}$，则恰好完全反应（无过量）
+
+**例题 Example**：2.0 mol $\text{N}_2$ 与 3.0 mol $\text{H}_2$ 混合：$\text{N}_2 + 3\text{H}_2 \rightarrow 2\text{NH}_3$。判断哪种反应物为限量试剂，并求生成的 $\text{NH}_3$ 物质的量。
+$\dfrac{n(\text{N}_2)}{1} = 2.0$，$\dfrac{n(\text{H}_2)}{3} = 1.0$ → 比值更小的是 $\text{H}_2$，故 $\text{H}_2$ 为限量试剂。
+$n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$（2 位有效数字）
 The mathematical principle behind this method is: for the reaction $a\text{A} + b\text{B} \rightarrow \text{products}$, compare $\frac{n_A}{a}$ and $\frac{n_B}{b}$:
 - If $\frac{n_A}{a} < \frac{n_B}{b}$, then A is the limiting reactant
 - If $\frac{n_A}{a} > \frac{n_B}{b}$, then B is the limiting reactant
@@ -395,6 +428,10 @@ Titration applies stoichiometry with great precision to **solution-phase reactio
 **When using titration data, all volumes must be converted to dm³**:
 $$n = c \times V_{(\text{dm}^3)} = c \times \frac{V_{(\text{cm}^3)}}{1000}$$
 
+**例题 Example**：25.0 cm³ 0.100 mol/dm³ $\text{H}_2\text{SO}_4$ 与 20.0 cm³ $\text{NaOH}$ 溶液恰好中和，求 $c(\text{NaOH})$。
+$\dfrac{c_A V_A}{a} = \dfrac{c_B V_B}{b}$，取 $a = 1$、$b = 2$：$\dfrac{0.100 \times 25.0}{1} = \dfrac{c_B \times 20.0}{2}$。
+$2.50 = 10.0\,c_B$，故 $c(\text{NaOH}) = 0.250\text{ mol/dm}^3$（3 位有效数字）。
+
 ### 3.3.9 实验式与分子式的推导原理 (Deriving Empirical and Molecular Formulae)
 **实验式推导的逻辑链条**：
 **The Logical Chain for Deriving an Empirical Formula**:
@@ -416,6 +453,10 @@ $$n = \frac{M_r(\text{molecular formula})}{M_r(\text{empirical formula})}$$
 $$\text{Molecular Formula} = (\text{Empirical Formula})_n$$
 其中 $n$ 必须为正整数（必要时四舍五入到最接近的整数）。
 where $n$ must be a positive integer (rounded to the nearest integer if necessary).
+
+**例题 Example**：某化合物质量组成为 C 40.0%、H 6.7%、O 53.3%，$M_r = 180$，求分子式。
+C $40.0/12 = 3.33$、H $6.7/1 = 6.7$、O $53.3/16 = 3.33$ → 比 $1 : 2 : 1$ → 实验式 $\text{CH}_2\text{O}$（$M_r = 30$）。
+$n = 180 / 30 = 6$，故分子式为 $\text{C}_6\text{H}_{12}\text{O}_6$。
 **关于实验式的进一步哲学思考**：
 **Further Philosophical Reflection on the Empirical Formula**:
 实验式揭示的是化合物的**最基本组成比例特征**。两种不同的物质可能具有相同的实验式（如 $\text{C}_2\text{H}_2$ 和 $\text{C}_6\text{H}_6$ 的实验式均为 $\text{CH}$），实验式无法提供分子大小的信息。但实验式的优势在于它不需要知道分子量——可以通过纯化学分析手段（如燃烧分析）直接获得。
@@ -440,6 +481,10 @@ In practical chemical operations, the actual amount of product obtained is often
 **Percentage Yield**:
 $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}} \times 100\%$$
 
+**例题 Example**：某反应理论产量 9.5 g，实际产量 8.0 g，求百分比产率。
+$\text{百分比产率} = \dfrac{8.0\text{ g}}{9.5\text{ g}} \times 100\%$
+$\text{百分比产率} = 84\%$（2 位有效数字）
+
 ### 3.3.11 百分比质量组成 (Percentage Composition by Mass)
 **定义**：化合物中某一元素的质量占化合物总质量的百分比。
 **Definition**: The percentage contribution of a particular element to the total mass of a compound.
@@ -463,6 +508,10 @@ This information is practically significant for:
 **Verification principle**: The sum of the percentage compositions of all elements in a compound must equal 100%.
 **验证原理**：化合物中所有元素的百分比之和必须等于 100%。
 
+**例题 Example**：求水 $\text{H}_2\text{O}$（$M_r = 2(1) + 16 = 18$）中各元素的质量百分比。
+$\%\text{H} = \dfrac{2 \times 1}{18} \times 100\% = 11.1\%$；$\%\text{O} = \dfrac{16}{18} \times 100\% = 88.9\%$
+验算：$11.1\% + 88.9\% = 100.0\%$（3 位有效数字）
+
 ### 3.3.12 百分比纯度 (Percentage Purity)
 **定义**：样品中目标纯物质的含量。
 **Definition**: The proportion of the target pure substance within a given sample.
@@ -485,6 +534,10 @@ $$\text{Percentage Purity} = \frac{\text{mass of pure substance in sample}}{\tex
 - **Purity** measures the **cleanliness of the product obtained**
 一个反应可以有很高的产率但产物纯度很低（生成了大量副产物），也可以有很低的产率但分离出的纯品纯度很高。
 A reaction can have a high yield but produce a product of low purity (if significant side reactions occurred), or a low yield but produce a highly purified product (if rigorous separation was performed).
+
+**例题 Example**：5.0 g 样品中含纯物质 4.6 g，求百分比纯度。
+$\text{百分比纯度} = \dfrac{4.6\text{ g}}{5.0\text{ g}} \times 100\%$
+$\text{百分比纯度} = 92\%$（2 位有效数字）
 
 ### 3.3.13 化学计量学的统一框架 (The Unified Framework of Stoichiometry)
 将所有概念整合起来，化学计量学的核心逻辑可概括为**一条主线和三个维度**：

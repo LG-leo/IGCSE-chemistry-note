@@ -1,6 +1,6 @@
 # TOPIC 2：Atoms, Elements and Compounds — 深度原理扩展
 
-> 本主题是化学学科的**基石**。从"物质由什么构成"这一最根本的问题出发，逐步建立从微观粒子到宏观物质的完整认知体系。以下将以**无例题、多原理、深层次**的方式，逐节展开详细论述。
+> 本主题是化学学科的**基石**。从"物质由什么构成"这一最根本的问题出发，逐步建立从微观粒子到宏观物质的完整认知体系。以下将以**多原理、深层次**的方式，逐节展开详细论述。
 
 ---
 
@@ -224,9 +224,14 @@ where $m_i$ is the mass number (or precise atomic mass) of the isotope, and $a_i
 这也解释了为什么氯的相对原子质量为 $35.5$——天然氯由约 75% 的 $^{35}\text{Cl}$ 和约 25% 的 $^{37}\text{Cl}$ 组成。
 This also explains why the relative atomic mass of chlorine is $35.5$ — natural chlorine consists of about 75% $^{35}\text{Cl}$ and about 25% $^{37}\text{Cl}$.
 
+**例题 Example**：天然氯含 75% $^{35}\text{Cl}$ 与 25% $^{37}\text{Cl}$，求 $A_r$。
+$A_r = \dfrac{35 \times 75 + 37 \times 25}{100} = \dfrac{2625 + 925}{100}$
+$A_r = 35.5$
+$A_r$ 无单位；35.5 保留 3 位有效数字。
+
 ### 2.3.6 同位素的应用（Simple Uses of Isotopes）
-同位素在生活与科技中有广泛的实际应用，IGCSE 考纲要求掌握**简单应用**：
-Isotopes have a wide range of practical applications; the syllabus requires knowledge of their **simple uses**:
+同位素在生活与科技中有广泛的实际应用：
+Isotopes have a wide range of practical applications:
 1. **放射性同位素作示踪剂（tracers）**：少量放射性同位素（如碘-131、磷-32）可掺入化合物中，通过探测其辐射追踪物质在体内的迁移路径，用于医学诊断（如甲状腺扫描）和农业研究（追踪肥料吸收）。
 2. **放射性治疗**：钴-60 等放射性同位素释放的射线可杀死癌细胞，用于癌症放射治疗。
 3. **碳-14 测年（carbon dating）**：生物体死亡后体内的碳-14 以固定速率衰变，通过测量剩余碳-14 的比例可估算化石或文物的年代。
@@ -327,7 +332,7 @@ The **fundamental driving force** for bonding is the same as for ionic bonding: 
 - $\text{N} \equiv \text{N}$（氮气）
 **Triple Bond**: three shared pairs of electrons:
 - $\text{N} \equiv \text{N}$ (nitrogen)
-**考纲要求的分子**：$\text{H}_2$、$\text{Cl}_2$、$\text{H}_2\text{O}$（2 个 O–H 键）、$\text{CH}_4$（4 个 C–H）、$\text{NH}_3$（3 个 N–H）、$\text{HCl}$（1 个 H–Cl 键）；Supplement：$\text{CH}_3\text{OH}$、$\text{C}_2\text{H}_4$（C=C）。
+**常见分子**：$\text{H}_2$、$\text{Cl}_2$、$\text{H}_2\text{O}$（2 个 O–H 键）、$\text{CH}_4$（4 个 C–H）、$\text{NH}_3$（3 个 N–H）、$\text{HCl}$（1 个 H–Cl 键）；Supplement：$\text{CH}_3\text{OH}$、$\text{C}_2\text{H}_4$（C=C）。
 **Molecules required by the syllabus**: $\text{H}_2$, $\text{Cl}_2$, $\text{H}_2\text{O}$ (2 O–H bonds), $\text{CH}_4$ (4 C–H), $\text{NH}_3$ (3 N–H), $\text{HCl}$ (1 H–Cl); supplement: $\text{CH}_3\text{OH}$, $\text{C}_2\text{H}_4$ (C=C).
 
 ### 2.5.3 点叉图的关键原理 (Key Principles of Dot-and-Cross Diagrams for Covalent Molecules)
@@ -345,7 +350,7 @@ When drawing dot-and-cross diagrams for covalent molecules, the following core p
 ### 2.5.4 分子间作用力的本质 (The Nature of Intermolecular Forces)
 简单分子化合物具有**低熔点和沸点**，其根本原因不在于分子内（共价键很强），而在于**分子之间**的作用力较弱。
 Simple molecular compounds have **low melting and boiling points**. The fundamental reason lies not within the molecules (covalent bonds are strong) but in the **weak forces between molecules**.
-分子间作用力就是分子之间**微弱的作用力**（考纲明确不要求具体的分子间作用力类型）。
+分子间作用力就是分子之间**微弱的作用力**。
 The intermolecular forces are simply the **weak forces between molecules** (*specific types of intermolecular forces are **not** required*).
 **关键理解**：熔化或沸腾简单分子化合物时，需要**打破分子间作用力**，而非分子内的共价键。分子间作用力远弱于共价键，因此熔沸点低。
 **Key insight**: When melting or boiling a simple molecular compound, one must break **intermolecular forces**, not the covalent bonds within the molecules. Intermolecular forces are far weaker than covalent bonds, hence the low melting and boiling points.

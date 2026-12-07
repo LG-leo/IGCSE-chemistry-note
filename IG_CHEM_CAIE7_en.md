@@ -196,6 +196,12 @@ Whether a salt is soluble or not is decided by the **general solubility rules fo
   - Re-mix the same volumes of acid and alkali (**without indicator**) to obtain a pure salt solution
   - Evaporate to crystallize to obtain solid salt
 
+**Worked example — volume of acid needed to prepare the salt**: 25.0 cm³ of 0.200 mol/dm³ $\text{NaOH}$ is just neutralised by 0.100 mol/dm³ $\text{H}_2\text{SO}_4$. Calculate the volume of acid needed.
+
+1. $n(\text{NaOH}) = c \times V = 0.200 \times 0.0250 = 5.00 \times 10^{-3}$ mol
+2. $\text{H}_2\text{SO}_4 + 2\text{NaOH} \rightarrow \text{Na}_2\text{SO}_4 + 2\text{H}_2\text{O}$, so $n(\text{H}_2\text{SO}_4) = (5.00 \times 10^{-3}) \div 2 = 2.50 \times 10^{-3}$ mol
+3. $V(\text{H}_2\text{SO}_4) = n \div c = (2.50 \times 10^{-3}) \div 0.100 = 0.0250$ dm³ $= 25.0$ cm³
+
 **Method Two: Acid + Excess Metal**
 - Applicable conditions: the metal is above hydrogen in the reactivity series and forms a soluble salt with the acid
 - Principle: the metal reacts with the acid until the acid is exhausted; excess metal can be removed by **filtration**
@@ -247,6 +253,12 @@ The complete operational procedure of precipitation:
 - $\text{CoCl}_2 \cdot 6\text{H}_2\text{O}$ — cobalt(II) chloride hexahydrate
 
 The **•** here does not represent a multiplication sign for a chemical bond, but indicates that water molecules are bound to the ions in a special way.
+
+**Worked example — finding $x$ in $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$**: 2.50 g of the hydrated crystals are heated to constant mass and 1.60 g of anhydrous $\text{CuSO}_4$ remains. Find $x$.
+
+1. $n(\text{CuSO}_4) = m \div M_r = 1.60 \div 159.5 = 1.00 \times 10^{-2}$ mol
+2. $m(\text{H}_2\text{O}) = 2.50 - 1.60 = 0.90$ g, so $n(\text{H}_2\text{O}) = 0.90 \div 18.0 = 5.00 \times 10^{-2}$ mol
+3. $x = n(\text{H}_2\text{O}) \div n(\text{CuSO}_4) = (5.00 \times 10^{-2}) \div (1.00 \times 10^{-2}) = 5.0$
 
 ### 7.3.5 The Deep Significance of the Ionic Equation for Neutralisation
 

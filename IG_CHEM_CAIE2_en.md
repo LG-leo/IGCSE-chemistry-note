@@ -1,6 +1,6 @@
 # TOPIC 2: Atoms, Elements and Compounds — In-Depth Principles Expansion
 
-> This topic is the **foundation** of chemistry. Starting from the most fundamental question — "what is matter made of" — it builds a complete cognitive framework from microscopic particles to macroscopic substances. Below is a detailed exposition, section by section, with **no example problems**, focusing on principles and in-depth explanation.
+> This topic is the **foundation** of chemistry. Starting from the most fundamental question — "what is matter made of" — it builds a complete cognitive framework from microscopic particles to macroscopic substances. Below is a detailed exposition, section by section, focusing on principles and in-depth explanation.
 
 ---
 
@@ -190,9 +190,14 @@ where $m_i$ is the mass number (or precise atomic mass) of the isotope, and $a_i
 
 This also explains why the relative atomic mass of chlorine is $35.5$ — natural chlorine consists of about 75% $^{35}\text{Cl}$ and about 25% $^{37}\text{Cl}$.
 
+**Example**: Natural chlorine is 75% $^{35}\text{Cl}$ and 25% $^{37}\text{Cl}$. Find its $A_r$.
+$A_r = \dfrac{35 \times 75 + 37 \times 25}{100} = \dfrac{2625 + 925}{100}$
+$A_r = 35.5$
+$A_r$ has no unit; 35.5 is given to 3 s.f.
+
 ### 2.3.6 Simple Uses of Isotopes
 
-Isotopes have a wide range of practical applications; the syllabus requires knowledge of their **simple uses**:
+Isotopes have a wide range of practical applications:
 
 1. **Radioactive isotopes as tracers**: Small amounts of radioactive isotopes (e.g. iodine-131, phosphorus-32) can be incorporated into compounds; their radiation is detected to trace the movement of substances in the body (medical diagnosis, e.g. thyroid scans) or in agriculture (tracking fertiliser uptake).
 2. **Radiotherapy**: Radioactive isotopes such as cobalt-60 emit radiation that can kill cancer cells, used in cancer treatment.

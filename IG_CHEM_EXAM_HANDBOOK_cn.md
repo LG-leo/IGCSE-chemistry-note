@@ -19,13 +19,20 @@ $$c_{\text{g/dm}^3} = c_{\text{mol/dm}^3} \times M$$
 ### A.4 滴定 (Titration)
 $$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
 
+**例** — $\text{Na}_2\text{CO}_3 + 2\text{HCl} \rightarrow 2\text{NaCl} + \text{H}_2\text{O} + \text{CO}_2$，故 $a = 1, b = 2$。25.0 cm³ 碳酸钠溶液需 20.0 cm³ 0.100 mol/dm³ 的 HCl：$c_A \times 25.0/1 = 0.100 \times 20.0/2$，得 $c_A =$ **0.0400 mol/dm³**。
+
 ### A.5 产率与纯度 (Yield and purity)
 $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}} \times 100\%$$
 $$\text{Percentage Purity} = \frac{\text{Mass of Pure Substance}}{\text{Total Mass of Sample}} \times 100\%$$
 $$\text{Percentage Composition} = \frac{\text{Total } A_r \text{ of element in formula}}{M_r \text{ of compound}} \times 100\%$$
 
+**例（产率）** — 2.00 mol $\text{N}_2$ 理论可生成 4.00 mol $\text{NH}_3$，实际只得到 1.60 mol：$1.60/4.00 \times 100 =$ **40.0%**。
+**例（纯度）** — 2.00 g 样品中含 1.06 g $\text{Na}_2\text{CO}_3$：$1.06/2.00 \times 100 =$ **53.0%**。
+
 ### A.6 化学能量 (Chemical energetics)
 $$\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
+
+**例** — $\text{H}_2 + \text{Cl}_2 \rightarrow 2\text{HCl}$，已知 $E(\text{H-H}) = 436$、$E(\text{Cl-Cl}) = 243$、$E(\text{H-Cl}) = 432$ kJ/mol：$\Delta H = (436 + 243) - (2 \times 432) = 679 - 864 =$ **−185 kJ/mol**（放热）。
 
 ### A.7 扩散 (Diffusion)
 相同条件下，相对分子质量 $M_r$ **越小**的气体扩散**越快**（1.2）。
@@ -38,6 +45,8 @@ $$\text{Molecular Formula} = (\text{Empirical Formula})_n$$
 
 ### A.9 色谱法 (Chromatography)
 $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled by solvent front}}$$
+
+**例** — 斑点移动 3.2 cm，溶剂前沿移动 8.0 cm：$R_f = 3.2/8.0 =$ **0.40**。
 
 ### A.10 常见元素的相对原子质量 (Relative atomic masses, $A_r$)
 

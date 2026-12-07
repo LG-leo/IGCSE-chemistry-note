@@ -97,7 +97,9 @@ $$\text{Ca}(s) + 2\text{H}_2\text{O}(l) \rightarrow \text{Ca}(\text{OH})_2(aq) +
 - Mg 与冷水反应极慢（表面有保护性 $\text{MgO}$ 层），但热水可加速反应
 - Mg reacts very slowly with cold water (protective $\text{MgO}$ layer on surface), but hot water accelerates the reaction
 反应的剧烈程度取决于金属的**还原性强度**和**生成氢氧化物的溶解度**。$\text{Ca}(\text{OH})_2$ 微溶于水，会部分覆盖钙表面，因此钙与水的反应不如钠剧烈。
+金属在反应性序列中越靠上，越容易失去电子，与水的反应就越剧烈。
 The vigor of reaction depends on the metal's **reducing strength** and the **solubility of the hydroxide formed**. $\text{Ca}(\text{OH})_2$ is slightly soluble in water and partially covers the calcium surface, making the reaction less violent than with sodium.
+The further up the reactivity series a metal lies, the more readily it loses electrons, and the more vigorously it reacts with water.
 **与蒸汽反应**（中等活泼金属）：
 **With Steam** (moderately reactive metals):
 $$ \text{Mg}(s) + \text{H}_2\text{O}(g) \rightarrow \text{MgO}(s) + \text{H}_2(g) $$

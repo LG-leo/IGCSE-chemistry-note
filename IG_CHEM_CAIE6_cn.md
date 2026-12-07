@@ -110,6 +110,9 @@ $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With
 关于**酶 (Enzymes)** 作为生物催化剂：酶具有高度专一性（底物与酶的活性位点**锁钥模型**或**诱导契合模型**），酶的最适温度和最适 pH 由酶蛋白结构的热稳定性决定，超出最适条件会导致酶的**变性（denaturation）**——酶的三维结构不可逆破坏，活性丧失。
 Regarding **enzymes** as biological catalysts: enzymes exhibit high specificity (lock-and-key model or induced-fit model for substrate binding to the active site). The optimum temperature and optimum pH of an enzyme are determined by the thermal stability of the enzyme protein's three-dimensional structure. Exceeding the optimal conditions leads to enzyme **denaturation** — irreversible destruction of the enzyme's three-dimensional structure and loss of activity.
 
+**各因素的共同链条**：浓度、压强或表面积的变化改变的是**碰撞频率**；温度的变化或加入催化剂改变的是**能量 $\geq E_a$ 的碰撞比例**（即有效碰撞比例）——两者最终都改变反应**速率**。
+The **chain for every factor**: a change in concentration, pressure or surface area alters the **frequency of collisions**, while a change in temperature or the addition of a catalyst alters the **proportion of collisions with energy $\geq E_a$** — either way the **rate** changes.
+
 ### 6.2.3 反应速率测量方法的深层原理 (Deep Principles of Measuring Reaction Rates)
 速率测量的根本思想是跟踪**某种物质浓度随时间的变化**，核心在于选择可被**实时或间歇**监测的物理量。
 The fundamental idea of rate measurement is to track **the change in concentration of a substance over time**. The key is to select a physical quantity that can be monitored **in real-time or intermittently**.
@@ -375,6 +378,8 @@ Le Chatelier's Principle can be stated as:
 $$ \text{系统受扰动} \rightarrow \text{向抵消扰动方向移动} \rightarrow \text{达到新平衡} $$
 这个原理实质上是**热力学第二定律**在化学平衡中的体现——系统总是趋向于**最小化外界干预的影响**。
 This principle is essentially a manifestation of the **Second Law of Thermodynamics** in chemical equilibrium — the system always tends to **minimize the impact of external intervention**.
+**所有预测背后的链条**：条件改变使**正反应与逆反应的速率不再相等**；速率较快的一方就是平衡移动的方向，当两者重新相等时移动停止。
+**The chain behind every prediction**: a change in conditions makes the **forward and reverse rates unequal**; the faster direction is the one the position of equilibrium moves towards, and the movement stops when the two rates are equal again.
 #### （1）温度变化 — 能量层面的扰动
 温度的本质是粒子的平均动能。升温相当于向系统**注入能量**。
 The essence of temperature is the average kinetic energy of particles. Raising the temperature is equivalent to **injecting energy** into the system.
@@ -513,6 +518,8 @@ A **Roman numeral** after the element name states its oxidation number, e.g. iro
 **规则5**（优先级规则）：某些元素的氧化数在化合物中相对固定：
 - **氧**通常为 $-2$（与氟结合时为 $+2$，过氧化物中为 $-1$）
 - **氢**通常为 $+1$（金属氢化物中为 $-1$，如 $\text{NaH}$）
+**算例——求 $\text{KMnO}_4$ 中 Mn 的氧化数**：设其为 $x$，则 $(+1) + x + 4(-2) = 0$，解得 $x = +7$；故 potassium manganate(VII) 中的罗马数字为 (VII)。
+**Worked example — oxidation number of Mn in $\text{KMnO}_4$:** let it be $x$; then $(+1) + x + 4(-2) = 0$, which gives $x = +7$ — hence potassium manganate(VII).
 **Rule 5** (Priority Rules): Certain elements have relatively fixed oxidation numbers in compounds:
 - **Oxygen** is usually $-2$ ($+2$ when combined with fluorine, $-1$ in peroxides)
 - **Hydrogen** is usually $+1$ ($-1$ in metal hydrides, e.g., $\text{NaH}$)

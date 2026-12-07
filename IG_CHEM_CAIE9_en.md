@@ -90,6 +90,8 @@ $$\text{Ca}(s) + 2\text{H}_2\text{O}(l) \rightarrow \text{Ca}(\text{OH})_2(aq) +
 
 The vigor of reaction depends on the metal's **reducing strength** and the **solubility of the hydroxide formed**. $\text{Ca}(\text{OH})_2$ is slightly soluble in water and partially covers the calcium surface, making the reaction less violent than with sodium.
 
+The further up the reactivity series a metal lies, the more readily it loses electrons, and the more vigorously it reacts with water.
+
 **With Steam** (moderately reactive metals):
 
 $$ \text{Mg}(s) + \text{H}_2\text{O}(g) \rightarrow \text{MgO}(s) + \text{H}_2(g) $$

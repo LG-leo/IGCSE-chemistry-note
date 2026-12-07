@@ -269,8 +269,8 @@ Since enthalpy is a state function (path-independent),
 $$\Delta H = \Delta H_1 + \Delta H_2 = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 
 ### 5.5.5 通过具体示例理解公式的物理直觉 (Understanding the Formula Through Physical Intuition)
-考虑氢气与氯气反应生成氯化氢：
-Consider the reaction between hydrogen and chlorine to form hydrogen chloride:
+**例题**：考虑氢气与氯气反应生成氯化氢：
+**Worked example**: consider the reaction between hydrogen and chlorine to form hydrogen chloride:
 $$\text{H}—\text{H}(g) + \text{Cl}—\text{Cl}(g) \rightarrow 2\text{H}—\text{Cl}(g)$$
 **反应中断裂的键**：
 - 1 mol H—H 键：$+436$ kJ

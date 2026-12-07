@@ -203,7 +203,7 @@ Diffusion is the spontaneous migration of particles from regions of high concent
 
 ### 1.5.2 Effect of Molecular Mass on Diffusion Rate (Qualitative)
 
-At the same temperature, the gas with the smaller $M_r$ moves at a higher average speed and therefore diffuses faster.
+At the same temperature, all gases have the same average kinetic energy, so the gas with the smaller $M_r$ moves at a higher average speed and therefore diffuses faster.
 
 In the classic diffusion experiment with two reacting gases, the position of the visible reaction zone depends on which gas travels faster. For example, if NH$_3$ and HCl diffuse toward each other from opposite ends, the white smoke of NH$_4$Cl forms closer to the HCl side because NH$_3$ is lighter and travels faster:
 
@@ -213,7 +213,7 @@ In exam questions that ask “which gas reaches the reaction zone first?” or �
 
 ### 1.5.3 Other Factors Affecting Diffusion Rate
 
-**Temperature**: Higher temperature → higher average particle kinetic energy → higher particle velocity → faster diffusion rate. Quantitative relationship:
+**Temperature**: Higher temperature → higher average particle kinetic energy → higher particle velocity → faster diffusion rate.
 
 **Medium density**: In a denser medium, the mean free path of particles decreases, collisions become more frequent, and diffusion slows down.
 

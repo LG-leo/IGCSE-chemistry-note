@@ -131,6 +131,8 @@ $$\text{Percentage error} = \frac{\text{uncertainty}}{\text{measured value}} \ti
 
 **Example**: measuring 25.0 cm³ with a ±0.5 cm³ measuring cylinder gives a percentage error of 0.5/25.0 × 100% = 2.0%. Using a ±0.06 cm³ pipette instead reduces the error to 0.24%.
 
+**Worked example — burette uncertainty on a titre**: each reading is ±0.05 cm³ and a titre needs two readings, so the total uncertainty is ±0.10 cm³; for a titre of 24.20 cm³ the percentage error is $(0.10 \div 24.20) \times 100\% = 0.41\%$.
+
 **Ways to reduce percentage error**:
 1. **Measure larger volumes/masses** (the denominator of the error increases) — e.g. use a 25.0 cm³ pipette instead of a 10.0 cm³ one
 2. **Choose more precise apparatus** (the numerator of the error decreases)
@@ -222,6 +224,13 @@ $$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
 
 Where $c$ is concentration (mol/dm³) and $V$ is volume (dm³). This relationship is the mathematical heart of all volumetric analysis, linking a measurable physical quantity (volume) to a quantity that cannot be directly measured (concentration).
 
+**Worked example — concentration from titration results**: 25.0 cm³ of $\text{NaOH}$ is titrated with 0.100 mol/dm³ $\text{HCl}$; the accurate titres are 24.10, 24.20 and 24.15 cm³. Calculate $c(\text{NaOH})$.
+
+1. mean $V(\text{HCl}) = (24.10 + 24.20 + 24.15) \div 3 = 24.15$ cm³
+2. $n(\text{HCl}) = c \times V = 0.100 \times (24.15 \div 1000) = 2.415 \times 10^{-3}$ mol
+3. $\text{HCl} + \text{NaOH} \rightarrow \text{NaCl} + \text{H}_2\text{O}$, so $n(\text{NaOH}) = 2.415 \times 10^{-3}$ mol
+4. $c(\text{NaOH}) = n \div V = (2.415 \times 10^{-3}) \div 0.0250 = 0.0966$ mol/dm³
+
 ---
 
 ## 12.3 Chromatography
@@ -274,6 +283,8 @@ The $R_f$ value essentially reflects the **proportion of the substance partition
 - $R_f \approx 0.5$: The substance is approximately equally distributed between the stationary and mobile phases
 
 The $R_f$ value is a **system-dependent parameter** — the same substance will have different $R_f$ values under different solvent systems, temperatures, and types of filter paper. Therefore, identification of a substance requires parallel experiments using **known reference standards** under **identical conditions**, comparing $R_f$ values to confirm identity.
+
+**Worked example**: the substance travels 4.2 cm from the baseline and the solvent front travels 6.0 cm, so $R_f = 4.2 \div 6.0 = 0.70$.
 
 ### 12.3.4 Chromatographic Identification of Pure Substances and Mixtures
 
@@ -357,8 +368,6 @@ A **temperature gradient** exists from bottom to top of the fractionating column
 
 **Principle of Melting Point Determination**:
 Pure substances have a very narrow melting range (typically $\leq 1^\circ\text{C}$), meaning the temperature difference between the onset and completion of melting is extremely small. If impurities are present, the melting point **decreases** (Freezing Point Depression), and the **melting range broadens** (a larger temperature difference between the start and end of melting).
-
-The thermodynamic explanation for this phenomenon is: impurities disrupt the regularity of the pure substance's crystal lattice, lowering the **escape energy barrier** for molecules within the crystal, so less thermal energy is required to break down the crystal lattice.
 
 **Principle of Boiling Point Determination**:
 A pure substance has a fixed boiling point at constant pressure. When impurities are present, the boiling point typically **increases** (Boiling Point Elevation), because the presence of impurities lowers the vapour pressure of the solvent.

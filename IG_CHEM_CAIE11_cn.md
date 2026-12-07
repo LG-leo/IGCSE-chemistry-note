@@ -242,6 +242,10 @@ Alkenes are called **unsaturated hydrocarbons** because their molecules contain 
 ### 11.5.2 烯烃的制造——裂化 (Manufacture of Alkenes — Cracking)
 烷烃（尤其是长链烷烃）的**裂化 (Cracking)** 是制造烯烃的主要工业方法。裂化在高温（约 600-700°C）和催化剂（通常为沸石/氧化铝-氧化硅）作用下进行。
 The **cracking** of alkanes (especially long-chain alkanes) is the main industrial method for producing alkenes. Cracking is carried out at high temperatures (approximately 600–700°C) in the presence of a catalyst (typically zeolite/alumina-silica).
+
+**为什么需要这些条件**：断裂烷烃中的 C—C 键需要能量，所以需要高温；催化剂则加快断裂的速率。
+**Why these conditions**: breaking the alkane's C—C bonds needs energy, so a high temperature is needed, and a catalyst raises the rate of the breaking.
+
 裂化的本质是：在高温下，C—C 单键断裂，生成一个**较短链的烷烃**和一个**烯烃**。
 The essence of cracking: at high temperature the long alkane molecules break up into a **shorter-chain alkane and an alkene** (and sometimes hydrogen).
 $$\text{C}_{16}\text{H}_{34} \rightarrow \text{C}_8\text{H}_{18} + \text{C}_8\text{H}_{16}$$

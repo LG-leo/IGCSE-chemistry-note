@@ -31,8 +31,8 @@ Elements in the same group have the **same number of outer-shell electrons (vale
   - For Groups I → VII, **group number = number of outer-shell electrons**
   - For Groups I → III, **group number = the common positive charge of ions formed by elements in that group** (e.g., Na in Group I forms $\text{Na}^+$; Mg in Group II forms $\text{Mg}^{2+}$; Al in Group III forms $\text{Al}^{3+}$)
   - For Groups V → VII, **group number = 8 − negative charge of the anion** (e.g., Cl in Group VII forms $\text{Cl}^-$; O in Group VI forms $\text{O}^{2-}$)
-这一规律源自原子为达到**稀有气体稳定电子构型**（八隅体规则）而倾向于获得或失去电子的特性。
-This pattern originates from the tendency of atoms to achieve the **stable noble gas electron configuration** (the octet rule) by gaining or losing electrons.
+这一规律源自原子为达到**稀有气体稳定电子构型**（八隅体规则）而倾向于获得或失去电子的特性。同一族元素的**最外层电子数相同**，因此它们要到达该构型所需**得失的电子数也相同**，于是形成**电荷相同**的离子、发生**同一类型的反应**。
+This pattern originates from the tendency of atoms to achieve the **stable noble gas electron configuration** (the octet rule) by gaining or losing electrons. Because they share the same number of outer-shell electrons, elements in a group must gain or lose the **same number of electrons** to reach that configuration, so they form ions of the **same charge** and undergo the **same type of reaction**.
 - **过渡元素 (Transition Elements)**：位于第 4、5、6 周期中间的 d 区元素，它们的价电子不仅包括最外层 s 电子，还包括次外层的 d 电子，这使得它们具有独特的性质（见 8.4）。
 - **Transition Elements**: Located in the d-block in the middle of Periods 4, 5, and 6. Their valence electrons include not only the outermost s electrons but also the d electrons of the penultimate shell, giving them unique properties (see Section 8.4).
 
@@ -70,11 +70,15 @@ This is the core function of the periodic table as a chemical tool: **knowing an
 - **离子电荷**：见上文 8.1.1
 - **反应类型倾向**：金属倾向于失去电子（还原剂），非金属倾向于获得电子（氧化剂）
 - **物理性质趋势**：熔点、沸点、硬度等可以通过同族已知元素的性质进行合理外推
+**算例**——$\text{X}$ 位于第三周期第 II 族：它有 3 个被占据的电子壳层和 2 个最外层电子，因此形成 $\text{X}^{2+}$，其氧化物与氯化物分别为 $\text{XO}$ 与 $\text{XCl}_2$。
+它是**金属**，所以氧化物 $\text{XO}$ 为**碱性**；它能与水反应，但不如第 I 族金属剧烈。
 - **Metallic/Non-metallic Nature**: Lower left → strongly metallic; upper right → strongly non-metallic
 - **Valence**: For main group elements I → VII, the highest positive oxidation state = group number; the highest negative oxidation state = group number − 8
 - **Ion Charge**: See Section 8.1.1
 - **Reaction Tendency**: Metals tend to lose electrons (reducing agents); non-metals tend to gain electrons (oxidizing agents)
 - **Physical Property Trends**: Melting point, boiling point, hardness, etc., can be reasonably extrapolated from known elements in the same group
+**Worked example** — $\text{X}$ is in Period 3, Group II: it has 3 occupied shells and 2 outer-shell electrons, so it forms the ion $\text{X}^{2+}$ and its oxide and chloride are $\text{XO}$ and $\text{XCl}_2$.
+It is a **metal**, so its oxide $\text{XO}$ is **basic**; it reacts with water, but less vigorously than a Group I metal.
 
 ## 8.2 第 I 族 — 碱金属 (Alkali Metals) (Group I — The Alkali Metals)
 

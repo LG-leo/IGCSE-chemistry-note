@@ -372,6 +372,22 @@ Given a mixture → separate by physical methods first → confirm by chemical t
 
 ---
 
+## 🧩 四个高频桥接——例题演示
+
+**1. 电解 + 化学计量（4.1 + 3.3）** — 电解熔融 $\text{PbBr}_2$，阳极生成 0.020 mol $\text{Br}_2$。阴极析出多少克 Pb？（$A_r$：Pb = 207）
+*解题路径*：① 阳极 $2\text{Br}^- \rightarrow \text{Br}_2 + 2e^-$ → 0.040 mol 电子；② 阴极 $\text{Pb}^{2+} + 2e^- \rightarrow \text{Pb}$ → $n(\text{Pb}) = 0.040/2 = 0.020$ mol；③ $m = 0.020 \times 207 =$ **4.14 g**
+
+**2. 滴定 + 纯度（12.2 + 3.3）** — 2.00 g 含杂质的 $\text{Na}_2\text{CO}_3$ 配成 250 cm³ 溶液；取 25.0 cm³ 需 20.0 cm³ 0.100 mol/dm³ 的 HCl。求样品的百分比纯度。
+*解题路径*：① $\text{Na}_2\text{CO}_3 + 2\text{HCl} \rightarrow 2\text{NaCl} + \text{H}_2\text{O} + \text{CO}_2$，故 $a = 1, b = 2$；② $c_A \times 25.0/1 = 0.100 \times 20.0/2$ → $c_A = 0.0400$ mol/dm³ → 250 cm³ 中含 0.0100 mol；③ $m = 0.0100 \times 106 = 1.06$ g → $1.06/2.00 \times 100 =$ **53.0%**
+
+**3. 键能 + 焓变（5.1 + 3.3）** — $\text{H}_2 + \text{Cl}_2 \rightarrow 2\text{HCl}$，已知 $E(\text{H-H}) = 436$、$E(\text{Cl-Cl}) = 243$、$E(\text{H-Cl}) = 432$ kJ/mol。求 ΔH。
+*解题路径*：① 断键吸收 $436 + 243 = 679$ kJ；② 成键放出 $2 \times 432 = 864$ kJ；③ $\Delta H = 679 - 864 =$ **−185 kJ/mol**（放热）
+
+**4. 产率 + 平衡（6.3 + 3.3）** — 2.00 mol $\text{N}_2$ 与过量 $\text{H}_2$ 按 $\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3$ 反应，实得 1.60 mol $\text{NH}_3$。求百分比产率，并预测加压对产率的影响。
+*解题路径*：① 理论产量 $\text{NH}_3 = 2 \times 2.00 = 4.00$ mol；② $1.60/4.00 \times 100 =$ **40.0%**；③ 气体分子 4 → 2，加压使平衡右移 → **产率增大**
+
+---
+
 ## 🔄 综合应用示例：AO2 思维训练流程
 
 面对一道跨主题综合题时，建议按以下步骤拆解：

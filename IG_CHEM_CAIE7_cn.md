@@ -218,6 +218,18 @@ Whether a salt is soluble or not is decided by the **general solubility rules fo
   - Precisely record the volume required to reach the endpoint
   - Re-mix the same volumes of acid and alkali (**without indicator**) to obtain a pure salt solution
   - Evaporate to crystallize to obtain solid salt
+**例题——制盐所需酸的体积**：25.0 cm³、0.200 mol/dm³ 的 $\text{NaOH}$ 恰好被 0.100 mol/dm³ 的 $\text{H}_2\text{SO}_4$ 中和，求所需酸的体积。
+
+1. $n(\text{NaOH}) = c \times V = 0.200 \times 0.0250 = 5.00 \times 10^{-3}$ mol
+2. $\text{H}_2\text{SO}_4 + 2\text{NaOH} \rightarrow \text{Na}_2\text{SO}_4 + 2\text{H}_2\text{O}$，故 $n(\text{H}_2\text{SO}_4) = (5.00 \times 10^{-3}) \div 2 = 2.50 \times 10^{-3}$ mol
+3. $V(\text{H}_2\text{SO}_4) = n \div c = (2.50 \times 10^{-3}) \div 0.100 = 0.0250$ dm³ $= 25.0$ cm³
+
+**Worked example — volume of acid needed to prepare the salt**: 25.0 cm³ of 0.200 mol/dm³ $\text{NaOH}$ is just neutralised by 0.100 mol/dm³ $\text{H}_2\text{SO}_4$. Calculate the volume of acid needed.
+
+1. $n(\text{NaOH}) = c \times V = 0.200 \times 0.0250 = 5.00 \times 10^{-3}$ mol
+2. $\text{H}_2\text{SO}_4 + 2\text{NaOH} \rightarrow \text{Na}_2\text{SO}_4 + 2\text{H}_2\text{O}$, so $n(\text{H}_2\text{SO}_4) = (5.00 \times 10^{-3}) \div 2 = 2.50 \times 10^{-3}$ mol
+3. $V(\text{H}_2\text{SO}_4) = n \div c = (2.50 \times 10^{-3}) \div 0.100 = 0.0250$ dm³ $= 25.0$ cm³
+
 **方法二：酸 + 过量金属**
 - 适用条件：金属在反应性顺序中位于氢之前，且与酸反应生成可溶性盐
 - 原理：金属与酸反应直到酸耗尽，多余的金属可通过**过滤**除去
@@ -293,6 +305,18 @@ The complete operational procedure of precipitation:
 - $\text{CoCl}_2 \cdot 6\text{H}_2\text{O}$ — cobalt(II) chloride hexahydrate
 此处的 **•** 不代表化学键乘号，而是表示水分子以特殊方式与离子结合。
 The **•** here does not represent a multiplication sign for a chemical bond, but indicates that water molecules are bound to the ions in a special way.
+
+**例题——求 $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ 中的 $x$**：2.50 g 蓝色晶体加热至恒重后剩余 1.60 g 白色无水 $\text{CuSO}_4$，求 $x$。
+
+1. $n(\text{CuSO}_4) = m \div M_r = 1.60 \div 159.5 = 1.00 \times 10^{-2}$ mol
+2. $m(\text{H}_2\text{O}) = 2.50 - 1.60 = 0.90$ g，故 $n(\text{H}_2\text{O}) = 0.90 \div 18.0 = 5.00 \times 10^{-2}$ mol
+3. $x = n(\text{H}_2\text{O}) \div n(\text{CuSO}_4) = (5.00 \times 10^{-2}) \div (1.00 \times 10^{-2}) = 5.0$
+
+**Worked example — finding $x$ in $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$**: 2.50 g of the hydrated crystals are heated to constant mass and 1.60 g of anhydrous $\text{CuSO}_4$ remains. Find $x$.
+
+1. $n(\text{CuSO}_4) = m \div M_r = 1.60 \div 159.5 = 1.00 \times 10^{-2}$ mol
+2. $m(\text{H}_2\text{O}) = 2.50 - 1.60 = 0.90$ g, so $n(\text{H}_2\text{O}) = 0.90 \div 18.0 = 5.00 \times 10^{-2}$ mol
+3. $x = n(\text{H}_2\text{O}) \div n(\text{CuSO}_4) = (5.00 \times 10^{-2}) \div (1.00 \times 10^{-2}) = 5.0$
 
 ### 7.3.5 中和反应离子方程式的深层意义 (The Deep Significance of the Ionic Equation for Neutralisation)
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$

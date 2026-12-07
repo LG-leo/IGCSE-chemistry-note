@@ -26,6 +26,8 @@ $$c_{\text{g/dm}^3} = c_{\text{mol/dm}^3} \times M$$
 
 $$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
 
+**Example** — $\text{Na}_2\text{CO}_3 + 2\text{HCl} \rightarrow 2\text{NaCl} + \text{H}_2\text{O} + \text{CO}_2$, so $a = 1, b = 2$. 25.0 cm³ of the carbonate solution needs 20.0 cm³ of 0.100 mol/dm³ HCl: $c_A \times 25.0/1 = 0.100 \times 20.0/2$, giving $c_A =$ **0.0400 mol/dm³**.
+
 ### A.5 Yield and purity
 
 $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}} \times 100\%$$
@@ -34,9 +36,14 @@ $$\text{Percentage Purity} = \frac{\text{Mass of Pure Substance}}{\text{Total Ma
 
 $$\text{Percentage Composition} = \frac{\text{Total } A_r \text{ of element in formula}}{M_r \text{ of compound}} \times 100\%$$
 
+**Example (yield)** — 2.00 mol $\text{N}_2$ gives 4.00 mol $\text{NH}_3$ in theory and 1.60 mol in practice: $1.60/4.00 \times 100 =$ **40.0%**.
+**Example (purity)** — a 2.00 g sample contains 1.06 g of $\text{Na}_2\text{CO}_3$: $1.06/2.00 \times 100 =$ **53.0%**.
+
 ### A.6 Chemical energetics
 
 $$\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
+
+**Example** — $\text{H}_2 + \text{Cl}_2 \rightarrow 2\text{HCl}$, with $E(\text{H-H}) = 436$, $E(\text{Cl-Cl}) = 243$ and $E(\text{H-Cl}) = 432$ kJ/mol: $\Delta H = (436 + 243) - (2 \times 432) = 679 - 864 =$ **−185 kJ/mol** (exothermic).
 
 ### A.7 Diffusion
 
@@ -51,6 +58,8 @@ $$\text{Molecular Formula} = (\text{Empirical Formula})_n$$
 ### A.9 Chromatography
 
 $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled by solvent front}}$$
+
+**Example** — a spot moves 3.2 cm while the solvent front moves 8.0 cm: $R_f = 3.2/8.0 =$ **0.40**.
 
 ### A.10 Relative atomic masses, $A_r$ (common elements)
 

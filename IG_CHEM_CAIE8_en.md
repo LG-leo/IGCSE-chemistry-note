@@ -26,7 +26,7 @@ Elements in the same group have the **same number of outer-shell electrons (vale
   - For Groups I → III, **group number = the common positive charge of ions formed by elements in that group** (e.g., Na in Group I forms $\text{Na}^+$; Mg in Group II forms $\text{Mg}^{2+}$; Al in Group III forms $\text{Al}^{3+}$)
   - For Groups V → VII, **group number = 8 − negative charge of the anion** (e.g., Cl in Group VII forms $\text{Cl}^-$; O in Group VI forms $\text{O}^{2-}$)
 
-This pattern originates from the tendency of atoms to achieve the **stable noble gas electron configuration** (the octet rule) by gaining or losing electrons.
+This pattern originates from the tendency of atoms to achieve the **stable noble gas electron configuration** (the octet rule) by gaining or losing electrons. Because they share the same number of outer-shell electrons, elements in a group must gain or lose the **same number of electrons** to reach that configuration, so they form ions of the **same charge** and undergo the **same type of reaction**.
 
 - **Transition Elements**: Located in the d-block in the middle of Periods 4, 5, and 6. Their valence electrons include not only the outermost s electrons but also the d electrons of the penultimate shell, giving them unique properties (see Section 8.4).
 
@@ -60,6 +60,9 @@ This is the core function of the periodic table as a chemical tool: **knowing an
 - **Ion Charge**: See Section 8.1.1
 - **Reaction Tendency**: Metals tend to lose electrons (reducing agents); non-metals tend to gain electrons (oxidizing agents)
 - **Physical Property Trends**: Melting point, boiling point, hardness, etc., can be reasonably extrapolated from known elements in the same group
+
+**Worked example** — $\text{X}$ is in Period 3, Group II: it has 3 occupied shells and 2 outer-shell electrons, so it forms the ion $\text{X}^{2+}$ and its oxide and chloride are $\text{XO}$ and $\text{XCl}_2$.
+It is a **metal**, so its oxide $\text{XO}$ is **basic**; it reacts with water, but less vigorously than a Group I metal.
 
 ---
 
