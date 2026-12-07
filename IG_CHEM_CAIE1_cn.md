@@ -35,9 +35,7 @@
 
 ---
 
-## 一、物质三态的本质：从微观到宏观的全景透视
-
-### 1.1 物质三态的定义性差异 (Defining Differences of the Three States)
+## 1.1 物质三态的定义性差异 (Defining Differences of the Three States)
 物质之所以呈现出固态、液态、气态这三种截然不同的宏观形式，根源在于**微观粒子的三大特征**：**间距**、**排列方式**和**运动模式**。这三者之间并非独立，而是紧密交织、互为因果。
 The reason matter manifests in three distinct macroscopic forms—solid, liquid, and gas—lies in three fundamental characteristics of **microscopic particles**: **separation**, **arrangement**, and **mode of motion**. These three are not independent but are tightly interwoven and mutually causal.
 
@@ -99,7 +97,7 @@ When a liquid is heated above its boiling point, the thermal kinetic energy of p
 - **可膨胀性**：若移除约束，气体将自发扩散到更大的空间。
 - **低密度**：单位体积内的粒子数远少于固体和液体。
 
-### 1.2 三态之间的相互转化：能量视角 (Interconversion Between the Three States: An Energy Perspective)
+## 1.2 三态之间的相互转化：能量视角 (Interconversion Between the Three States: An Energy Perspective)
 状态变化的本质是**热能（thermal energy）** 与**粒子内能**之间的转化。
 The essence of state changes is the transformation between **thermal energy** and **particle internal energy**.
 
@@ -177,7 +175,7 @@ The strength of intermolecular forces also matters. Water has strong hydrogen bo
 从热力学角度看，蒸发过程需要吸收液体的汽化焓，这部分能量来自液体和周围环境。液体表面高速粒子汽化时，热量从液体体系中被带走，使剩余液体温度下降。对于人体汗液或酒精来说，这正是蒸发冷却的来源。
 这也解释了为何夏天空气干燥时感觉更热：干燥空气能够接纳更多蒸发出来的水分子，使汗液持续蒸发，带走更多热量。而潮湿空气已经接近饱和，蒸发减慢，散热效果下降。
 
-### 1.3 加热与冷却曲线的深度解读 (Deep Interpretation of Heating and Cooling Curves)
+## 1.3 加热与冷却曲线的深度解读 (Deep Interpretation of Heating and Cooling Curves)
 
 ### 1.3.1 加热曲线 (Heating Curve)
 加热曲线是**温度 vs 时间（或输入热量）** 的关系图，完整描述从固态到气态的转变过程。
@@ -301,7 +299,7 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 
 ---
 
-### 1.4 气体体积与温度、压强的深度原理 (Deep Principles of Gas Volume, Temperature, and Pressure)
+## 1.4 气体体积与温度、压强的深度原理 (Deep Principles of Gas Volume, Temperature, and Pressure)
 
 ### 1.4.1 微观机制 (Microscopic Mechanism)
 根据**动能粒子理论**，气体的宏观性质由其微观粒子运动的统计行为决定。
@@ -325,7 +323,7 @@ According to **kinetic particle theory**, the macroscopic properties of gases ar
 - Volume is forced to decrease → particle separation decreases → number density (particles per unit volume) increases
 - If temperature is constant, average particle kinetic energy remains unchanged, but collision frequency increases due to higher number density, thus balancing external pressure
 
-### 1.5 扩散（Diffusion）的深度原理 (Deep Principles of Diffusion)
+## 1.5 扩散（Diffusion）的深度原理 (Deep Principles of Diffusion)
 
 ### 1.5.1 扩散的本质 (The Nature of Diffusion)
 扩散是粒子因**热运动**而从高浓度区域向低浓度区域的自发迁移过程。这不是因为粒子"知道"哪里浓度低，而是因为热运动的随机性使粒子从高密度区域向低密度区域的净迁移在统计上更可能发生。
@@ -338,7 +336,7 @@ If CH$_4$ and HCl are compared, CH$_4$ ($M_r = 16$) is lighter than HCl ($M_r = 
 
 In exam questions that ask “which gas reaches the reaction zone first?” or “where does the white smoke appear?”, the answer is: the lighter gas travels faster, and the white smoke appears closer to the heavier gas side.
 
-### 1.5.2.1 重头戏：氨气 + 盐酸的白烟实验（考试绝对主角）
+#### 1.5.2.1 重头戏：氨气 + 盐酸的白烟实验（考试绝对主角）
 
 把这个实验当成“侦探故事”来记：谁更轻，谁跑得更快，白烟就会更靠近较重那一端。
 
@@ -461,9 +459,7 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 
 ---
 
-## 二、动能粒子理论的全面展开
-
-### 2.1 理论的基本假设 (Fundamental Assumptions of the Theory)
+## 2.1 理论的基本假设 (Fundamental Assumptions of the Theory)
 动能粒子理论（Kinetic Particle Theory）是基于以下五个基本假设构建的微观模型：
 Kinetic Particle Theory is a microscopic model built on the following five basic assumptions:
 1. **物质由大量微小粒子组成**：这些粒子可以是原子、分子或离子，取决于物质的种类
@@ -477,7 +473,7 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 4. **Temperature is proportional to the average kinetic energy of particles**: The higher the temperature, the more vigorous the particle motion
 5. **Gaps exist between particles**: The differences in interparticle distances across states are enormous
 
-### 2.2 各状态下的粒子行为对比 (Comparison of Particle Behavior in Each State)
+## 2.2 各状态下的粒子行为对比 (Comparison of Particle Behavior in Each State)
 
 | 特征 | 固态 | 液态 | 气态 |
 |------|------|------|------|
@@ -497,17 +493,15 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 | Kinetic energy proportion | Smallest | Moderate | Largest |
 | Potential energy proportion | Largest | Moderate | Smallest |
 
-### 2.3 理论的应用——解释宏观现象 (Application of the Theory—Explaining Macroscopic Phenomena)
-#### 为什么固体有固定形状？
+## 2.3 理论的应用——解释宏观现象 (Application of the Theory—Explaining Macroscopic Phenomena)
+### 为什么固体有固定形状？
 固体粒子间的吸引力最强，粒子被牢牢固定在晶格点上。要改变固体形状，需要施加足够大的力来破坏晶格结构，使粒子滑移到新的位置。
-#### 为什么液体能流动？
+### 为什么液体能流动？
 液体粒子的动能足以使粒子克服部分吸引力，从而在相邻粒子间滑动和移动。但吸引力仍足够强，使粒子不会飞散开来（保持体积不变）。
-#### 为什么气体能充满容器？
+### 为什么气体能充满容器？
 气体粒子的动能远超粒子间吸引力，粒子可以自由运动到容器的任何角落。粒子对容器壁的**连续碰撞**产生了**气体压强**。
 
-## 三、蒸发与沸腾的热力学深度解析
-
-### 3.1 蒸发的微观机制 (Microscopic Mechanism of Evaporation)
+## 3.1 蒸发的微观机制 (Microscopic Mechanism of Evaporation)
 在液体表面，一些能量较高的粒子（其动能远高于平均动能）可以克服液体内部粒子的吸引力，从表面逸出进入气相。这些粒子的离开带走了一部分能量，导致剩余液体的**平均动能降低**，因此温度下降。
 At the liquid surface, some particles with higher energy (their kinetic energy far exceeding the average) can overcome the attractive forces from internal liquid particles and escape from the surface into the gas phase. The departure of these particles removes some energy, causing the **average kinetic energy of the remaining liquid** to decrease, thus lowering its temperature.
 蒸发速率受以下因素影响：
@@ -521,7 +515,7 @@ Evaporation rate is affected by the following factors:
 **湿度/浓度**：空气湿度越大 → 表面附近的水蒸气浓度越高 → 再凝结速率增大 → 净蒸发速率减小
 **Humidity/Concentration**: Higher air humidity → higher water vapor concentration near the surface → higher recondensation rate → net evaporation rate decreases
 
-### 3.2 蒸发冷却效应 (Evaporative Cooling Effect)
+## 3.2 蒸发冷却效应 (Evaporative Cooling Effect)
 蒸发是一个**吸热过程**，粒子从液态变为气态需要吸收**汽化焓**。这股能量来自液体本身和周围环境，因此液体温度下降。
 Evaporation is an **endothermic process**; particles transitioning from liquid to gas must absorb the **enthalpy of vaporization**. This energy comes from the liquid itself and the surrounding environment, thus the liquid temperature drops.
 这就是**汗液蒸发降低体温**的生理机制：人体通过汗腺分泌汗液，汗液蒸发时从皮肤吸收大量热量，从而带走多余的热能，维持体温恒定。

@@ -2,13 +2,13 @@
 
 ---
 
-# Part 1: Electrolysis
+## 4.1 Electrolysis
 
 ---
 
-## I. The Essential Definition and Underlying Principles of Electrolysis
+### 4.1.1 The Essential Definition and Underlying Principles of Electrolysis
 
-### 1.1 What is Electrolysis?
+#### What is Electrolysis?
 
 **Electrolysis** is defined as: the process in which an **ionic compound**, when molten or in aqueous solution, undergoes **chemical decomposition** by the passage of an **electric current**.
 
@@ -18,7 +18,7 @@ This definition embodies three key elements:
 2. **Presence of an ionic compound** — providing freely moving charged particles
 3. **Occurrence of decomposition** — chemical bonds are broken, substances undergo fundamental transformation
 
-### 1.2 The Fundamental Difference Between Electrolysis and Non-Spontaneous Chemical Reactions
+#### The Fundamental Difference Between Electrolysis and Non-Spontaneous Chemical Reactions
 
 For a non-spontaneous electrochemical reaction, this means that without external energy input the reaction **will not occur**. Electrolysis works precisely by injecting **electrical energy** to overcome this thermodynamic barrier, forcing the reaction to proceed in the "unnatural" direction.
 
@@ -28,17 +28,17 @@ $$\text{Electric Energy Input} \xrightarrow{\text{converts to}} \text{Chemical E
 
 This is why electrolysis is a process that **converts electrical energy into chemical energy**.
 
-### 1.3 In-Depth Analysis of the Core Components of an Electrolytic Cell
+#### In-Depth Analysis of the Core Components of an Electrolytic Cell
 
 A complete electrolytic cell consists of the following **three indispensable components**:
 
-#### (a) Power Supply (DC Source)
+**(a) Power Supply (DC Source)**
 
 The power supply provides **Direct Current (DC)**. This is critically important — alternating current (AC) would reverse the polarity of the electrodes periodically, making stable electrolysis impossible.
 
 The power supply establishes a **potential difference** between the two electrodes, measured in volts (V). This potential difference must be **large enough to drive** the electrolysis reaction; otherwise, electrolysis cannot proceed.
 
-#### (b) Electrodes
+**(b) Electrodes**
 
 Electrodes are **conductors** immersed in the electrolyte, typically made of **graphite (carbon)** or **platinum** — both are **inert electrodes**, meaning they themselves do not participate in the chemical reaction, but merely provide the interface for electron transfer.
 
@@ -51,7 +51,7 @@ Electrodes are **conductors** immersed in the electrolyte, typically made of **g
 
 **An important mnemonic**: In an electrolytic cell, **positive connects to positive, negative connects to negative** — the positive terminal of the power supply connects to the anode (positive) of the electrolytic cell, and the negative terminal of the power supply connects to the cathode (negative).
 
-#### (c) Electrolyte
+**(c) Electrolyte**
 
 The electrolyte is an **ionic compound** in a molten or aqueous state, providing the **ionic flow** that conducts charge inside the electrolytic cell.
 
@@ -68,17 +68,17 @@ Differences between molten state and aqueous state electrolytes:
 
 ---
 
-## II. The Complete Path of Charge Transfer During Electrolysis
+### 4.1.2 The Complete Path of Charge Transfer During Electrolysis
 
 This is the **core mechanism** for understanding electrolysis. The charge transfer in electrolysis is a **closed, complete circuit** composed of three sequential stages:
 
-### Stage One: Electron Flow in the External Circuit (Metal Conductor)
+#### Stage One: Electron Flow in the External Circuit (Metal Conductor)
 
 $$\text{Anode} \xrightarrow{\text{electrons flow through external circuit}} \text{Cathode}$$
 
 Electrons flow from the anode to the cathode through the metal wires (note: conventional current direction is opposite — from cathode to anode). The direction of electron flow is determined by the power supply — the power supply "pumps" electrons toward the cathode and "extracts" them from the anode.
 
-### Stage Two: Electron Gain and Loss at the Electrode Interfaces (Oxidation and Reduction)
+#### Stage Two: Electron Gain and Loss at the Electrode Interfaces (Oxidation and Reduction)
 
 This is where the **chemical changes** of electrolysis actually occur.
 
@@ -96,7 +96,7 @@ At the cathode surface, cations (positive ions) **gain** electrons from the cath
 
 $$\text{Cation} + ne^- \rightarrow \text{Neutral atom/molecule}$$
 
-### Stage Three: Ion Migration Within the Electrolyte
+#### Stage Three: Ion Migration Within the Electrolyte
 
 Inside the electrolyte solution, ions undergo **directed movement**:
 
@@ -105,15 +105,15 @@ Inside the electrolyte solution, ions undergo **directed movement**:
 
 This ion migration forms the **ionic current** inside the electrolyte, completing the entire circuit.
 
-### Unified Description of the Complete Loop
+#### Unified Description of the Complete Loop
 
 $$\boxed{\text{Power Supply} \xrightarrow{\text{drives}} \text{Electrons flow from Anode to Cathode in external circuit} \xrightarrow{\text{captured by cations at Cathode}} \xrightarrow{\text{released by anions at Anode}} \xrightarrow{\text{ion migration in electrolyte}} \text{Circuit closes}}$$
 
 ---
 
-## III. Universal Laws of Product Formation at Anode and Cathode
+### 4.1.3 Universal Laws of Product Formation at Anode and Cathode
 
-### 3.1 Cathode Product Rules
+#### Cathode Product Rules
 
 Which ions gain electrons depends on their **position in the Reactivity Series** (less reactive metal cations gain electrons more easily),
 
@@ -123,7 +123,7 @@ $$\text{At the cathode} \begin{cases} \text{Metal cation (M}^{n+}\text{)} + ne^-
 
 That is: at the cathode, either a **metal** is deposited or **hydrogen gas** is evolved.
 
-### 3.2 Anode Product Rules
+#### Anode Product Rules
 
 Oxidation occurs at the anode. Which anions lose electrons depends on their **tendency to lose electrons**.
 
@@ -135,9 +135,9 @@ That is: at the anode, either a **non-metal element** (such as a halogen) is evo
 
 ---
 
-## IV. Molten State Electrolysis — Analysis of the Simplest Case
+### 4.1.4 Molten State Electrolysis — Analysis of the Simplest Case
 
-### 4.1 Why is the Molten State the Simplest?
+#### Why is the Molten State the Simplest?
 
 When an ionic compound exists in the molten state, the electrolyte contains **only one type of cation and one type of anion** — there are no competing ions. Therefore, product prediction is **most straightforward**:
 
@@ -147,11 +147,11 @@ $$\text{Cathode reduction: } \text{M}^{n+} + ne^- \rightarrow \text{M}$$
 
 $$\text{Anode oxidation: } \text{X}^{m-} \rightarrow \text{X} + me^-$$
 
-### 4.2 Deep Principles of Molten Electrolysis
+#### Deep Principles of Molten Electrolysis
 
 In the molten state, the ionic compound's crystal lattice has been broken down, the electrostatic attraction between ions has been overcome by thermal energy, and the ions can **move freely**, so they can carry charge through the melt once a voltage is applied.
 
-### 4.3 The Nature of Electrode Reactions — Ionic Half-Equations
+#### The Nature of Electrode Reactions — Ionic Half-Equations
 
 Reactions occurring at each electrode can be represented by **ionic half-equations**. These equations must satisfy:
 
@@ -173,9 +173,9 @@ Here, Ox represents the oxidised form and Red represents the reduced form.
 
 ---
 
-## V. Aqueous Electrolysis — Deep Principles of Competitive Reactions
+### 4.1.5 Aqueous Electrolysis — Deep Principles of Competitive Reactions
 
-### 5.1 Why is Aqueous Electrolysis More Complex?
+#### Why is Aqueous Electrolysis More Complex?
 
 When an ionic compound dissolves in water, besides the cations and anions provided by the compound itself, the electrolyte also contains **ions from water**:
 
@@ -183,7 +183,7 @@ $$\text{H}_2\text{O}(l) \rightleftharpoons \text{H}^+(aq) + \text{OH}^-(aq)$$
 
 This means that in any aqueous solution, trace amounts of $\text{H}^+$ and $\text{OH}^-$ ions are always present, and they can **compete** with the electrolyte's ions for reactions at the electrodes.
 
-### 5.2 The Principle of Cathode Discharge Order
+#### The Principle of Cathode Discharge Order
 
 At the cathode, various cations compete to gain electrons. **Whichever can gain electrons more easily discharges first**.
 
@@ -202,7 +202,7 @@ $$\boxed{\text{Ag}^+ > \text{Cu}^{2+} > \text{H}^+ > \text{Fe}^{2+} > \text{Zn}^
 - If the electrolyte contains $\text{H}^+$ (from acid or water's self-ionisation) and the metal cation lies **below hydrogen** in the reactivity series (e.g. $\text{Cu}^{2+}, \text{Ag}^+$), the metal cation discharges first at the cathode, depositing the metal.
 - If the metal cation lies **at or above hydrogen** (e.g. $\text{Na}^+, \text{Ca}^{2+}, \text{K}^+, \text{Mg}^{2+}, \text{Al}^{3+}$), then $\text{H}^+$ discharges first, producing hydrogen gas, while the metal cation **remains in solution**.
 
-### 5.3 The Principle of Anode Discharge Order
+#### The Principle of Anode Discharge Order
 
 At the anode, various anions compete to lose electrons. **Whichever can lose electrons more easily discharges first**.
 
@@ -219,7 +219,7 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{oxyanions 
 - Halide ions ($\text{Cl}^-, \text{Br}^-, \text{I}^-$) discharge before $\text{OH}^-$, producing the corresponding halogen.
 - Oxyanions ($\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ etc.) are very difficult to discharge, so $\text{OH}^-$ discharges first, producing oxygen gas.
 
-### 5.4 The Concentration Effect — A Subtle but Important Correction
+#### The Concentration Effect — A Subtle but Important Correction
 
 **For the discharge of halide ions, concentration is a key variable**.
 
@@ -233,9 +233,9 @@ The principle behind this is the effect of concentration on discharge tendency: 
 
 ---
 
-## VI. In-Depth Theoretical Analysis of Typical Electrolysis Systems
+### 4.1.6 In-Depth Theoretical Analysis of Typical Electrolysis Systems
 
-### 6.1 Molten PbBr₂ Electrolysis
+#### Molten PbBr₂ Electrolysis
 
 **Electrolyte**: pure molten $\text{PbBr}_2$
 
@@ -259,7 +259,7 @@ $$\text{PbBr}_2(l) \xrightarrow{\text{electrolysis}} \text{Pb}(l) + \text{Br}_2(
 
 This is a typical **competition-free** electrolysis case; the products are completely predictable.
 
-### 6.2 Concentrated NaCl Solution Electrolysis
+#### Concentrated NaCl Solution Electrolysis
 
 **Electrolyte**: concentrated $\text{NaCl}(aq)$
 
@@ -293,7 +293,7 @@ $$2\text{Cl}^-(aq) \rightarrow \text{Cl}_2(g) + 2e^-$$
 
 $$2\text{NaCl}(aq) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} \text{H}_2(g) + \text{Cl}_2(g) + 2\text{NaOH}(aq)$$
 
-### 6.3 Dilute H₂SO₄ Solution Electrolysis
+#### Dilute H₂SO₄ Solution Electrolysis
 
 **Electrolyte**: dilute $\text{H}_2\text{SO}_4(aq)$
 
@@ -317,7 +317,7 @@ $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \tex
 
 Note that in this overall equation **$\text{H}_2\text{SO}_4$ is not actually consumed** — it only serves to **increase the conductivity** of the solution (pure water conducts almost no electricity because of its extremely low ion concentration).
 
-### 6.4 CuSO₄ Solution Electrolysis (Inert Electrodes)
+#### CuSO₄ Solution Electrolysis (Inert Electrodes)
 
 **Electrolyte**: $\text{CuSO}_4(aq)$
 
@@ -353,9 +353,9 @@ Note: $\text{H}_2\text{SO}_4$ gradually forms in the solution, so the solution b
 
 ---
 
-## VII. The Core Difference Between Active and Inert Electrodes
+### 4.1.7 The Core Difference Between Active and Inert Electrodes
 
-### 7.1 Inert Electrodes
+#### Inert Electrodes
 
 Inert electrodes **do not participate in chemical reactions**; they only provide a surface for electron exchange. Typical materials:
 
@@ -364,7 +364,7 @@ Inert electrodes **do not participate in chemical reactions**; they only provide
 
 With inert electrodes, the anode product comes from the **electrolyte's anions** or **water's $\text{OH}^-$**.
 
-### 7.2 Active Electrodes — The Copper Electrode Example
+#### Active Electrodes — The Copper Electrode Example
 
 Active electrodes **themselves participate in chemical reactions**. The most typical example is electrolysing $\text{CuSO}_4$ solution with **copper electrodes**.
 
@@ -390,9 +390,9 @@ When an active metal (such as Cu) is used as the anode, the metal's own tendency
 
 ---
 
-## VIII. The Complete Theory of Electroplating
+### 4.1.8 The Complete Theory of Electroplating
 
-### 8.1 The Purpose and Principle of Electroplating
+#### The Purpose and Principle of Electroplating
 
 **Electroplating** is a process that uses electrolysis to coat the surface of one metal object with a **thin layer of another metal**.
 
@@ -401,7 +401,7 @@ When an active metal (such as Cu) is used as the anode, the metal's own tendency
 2. **Improve corrosion resistance** (e.g. chromium- or zinc-plating to protect the base metal from oxidation)
 3. **Increase wear resistance** (e.g. chromium-plating for a harder surface)
 
-### 8.2 The Construction of an Electroplating Cell
+#### The Construction of an Electroplating Cell
 
 An electroplating cell is a **special electrolytic cell** whose design exploits the principle of active electrodes:
 
@@ -411,7 +411,7 @@ An electroplating cell is a **special electrolytic cell** whose design exploits 
 | Anode | **The coating metal** (pure metal, e.g. Ag, Cr, Ni) | Continuously dissolves, replenishing the metal ions in solution |
 | Electrolyte | **A soluble salt solution of the coating metal** | Supplies the cations of the coating metal |
 
-### 8.3 The Microscopic Process of Electroplating
+#### The Microscopic Process of Electroplating
 
 **Anode process** (coating metal dissolves):
 
@@ -427,9 +427,9 @@ The $\text{M}^{n+}$ ions in solution gain electrons on the surface of the object
 
 ---
 
-## IX. The Deep Connection Between Electrode Reactions and Redox
+### 4.1.9 The Deep Connection Between Electrode Reactions and Redox
 
-### 9.1 Oxidation and Reduction in Electrolysis
+#### Oxidation and Reduction in Electrolysis
 
 The reactions at each electrode of an electrolytic cell correspond precisely to the redox concepts:
 
@@ -439,7 +439,7 @@ The reactions at each electrode of an electrolytic cell correspond precisely to 
 | **Electron behaviour** | Loses electrons | Gains electrons |
 | **Oxidation number change** | Oxidation number **increases** | Oxidation number **decreases** |
 
-### 9.2 Conjugate Redox Pairs
+#### Conjugate Redox Pairs
 
 Each half-reaction involves a **conjugate redox pair**:
 
@@ -455,9 +455,9 @@ $$\text{--- Redox pair: Cl}_2 \text{ (oxidised form)}, \text{Cl}^- \text{ (reduc
 
 ---
 
-# Part 2: Hydrogen–Oxygen Fuel Cells
+## 4.2 Hydrogen–Oxygen Fuel Cells
 
-## X. The Overall Reaction of a Hydrogen–Oxygen Fuel Cell
+### 4.2.1 The Overall Reaction of a Hydrogen–Oxygen Fuel Cell
 
 The **overall reaction** of a hydrogen-oxygen fuel cell is remarkably simple — it is essentially the **reverse of the electrolysis of water**, carried out in a controlled manner:
 
@@ -467,9 +467,9 @@ But behind this seemingly simple overall reaction, inside the fuel cell it is se
 
 ---
 
-## XI. Fuel Cells vs. Gasoline/Petrol Engines — A Multi-Dimensional Deep Comparison
+### 4.2.2 Fuel Cells vs. Gasoline/Petrol Engines — A Multi-Dimensional Deep Comparison
 
-### 2.1 Energy Efficiency Comparison
+#### Energy Efficiency Comparison
 
 **Gasoline/Petrol Engine**:
 
@@ -482,7 +482,7 @@ Fuel cells convert chemical energy directly into electrical energy, **bypassing 
 
 Actual fuel cell efficiency is about 40-60% (depending on operating conditions), roughly **twice that of a petrol engine**.
 
-### 2.2 Environmental Impact Comparison
+#### Environmental Impact Comparison
 
 | Aspect | Petrol Engine | Hydrogen-Oxygen Fuel Cell |
 |--------|---------------|---------------------------|
@@ -491,7 +491,7 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 | **Air pollutants** | $\text{NO}_x$ (photochemical smog), $\text{CO}$ (toxic), particulates | **Zero** |
 | **Acid rain contribution** | $\text{NO}_x$ and $\text{SO}_2$ (if sulfur-containing fuel) | **Zero** |
 
-### 2.3 Practical Application Challenges
+#### Practical Application Challenges
 
 **Disadvantages of Fuel Cells**:
 
@@ -524,9 +524,9 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 
 ---
 
-## XII. A Deep Unified Perspective on Electrolysis and Fuel Cells
+### 4.2.3 A Deep Unified Perspective on Electrolysis and Fuel Cells
 
-### 3.1 Symmetry Between Electrolytic Cells and Fuel Cells
+#### Symmetry Between Electrolytic Cells and Fuel Cells
 
 | Property | Electrolytic Cell | Fuel Cell |
 |----------|------------------|-----------|
@@ -537,13 +537,13 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 | **Cathode reaction** | Reduction (cation discharge) | Reduction (oxygen reduction) |
 | **External power source** | Required | Not required (it is itself a power source) |
 
-## XIII. Core Summary of Electrolysis and Electrochemistry
+### 4.2.4 Core Summary of Electrolysis and Electrochemistry
 
 Electrolysis and fuel cells are two sides of the same coin in electrochemistry, unified by the fundamental process of **electron transfer at the electrode interface**:
 
 $$\boxed{\text{Electrochemistry Core} \rightarrow \text{Electron transfer between electrodes and ions}}$$
 
-### List of Five Core Concepts
+#### List of Five Core Concepts
 
 1. **The essence of electrolysis**: Electrical energy drives non-spontaneous chemical reactions to achieve material decomposition
 2. **Three stages of charge transfer**: Electron flow in the external circuit → Electron gain and loss at electrode interfaces → Ion migration within the electrolyte
@@ -551,7 +551,7 @@ $$\boxed{\text{Electrochemistry Core} \rightarrow \text{Electron transfer betwee
 4. **The role of electrode materials**: Inert electrodes only provide the interface; active electrodes participate in reactions (anode dissolution)
 5. **Fuel cells**: The inverse of electrolysis — chemical energy is directly converted to electrical energy, with water as the only product
 
-### Unified Framework of Energy Conversion in Electrochemistry
+#### Unified Framework of Energy Conversion in Electrochemistry
 
 $$
 \begin{aligned}

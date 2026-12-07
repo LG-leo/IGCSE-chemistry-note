@@ -36,8 +36,6 @@ This note fully covers all 12 topics of the Cambridge IGCSE Chemistry 0620 sylla
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-# I. The Essence of the Three States of Matter: A Panoramic View from Micro to Macro
-
 ## 1.1 Defining Differences of the Three States
 
 The reason matter manifests in three distinct macroscopic forms—solid, liquid, and gas—lies in three fundamental characteristics of **microscopic particles**: **separation**, **arrangement**, and **mode of motion**. These three are not independent but are tightly interwoven and mutually causal.
@@ -223,8 +221,6 @@ In exam questions that ask “which gas reaches the reaction zone first?” or �
 
 ---
 
-# II. Comprehensive Exposition of Kinetic Particle Theory
-
 ## 2.1 Fundamental Assumptions of the Theory
 
 Kinetic Particle Theory is a microscopic model built on the following five basic assumptions:
@@ -262,8 +258,6 @@ The kinetic energy of gas particles far exceeds interparticle attractive forces,
 
 ---
 
-# III. Deep Thermodynamic Analysis of Evaporation and Boiling
-
 ## 3.1 Microscopic Mechanism of Evaporation
 
 At the liquid surface, some particles with higher energy (their kinetic energy far exceeding the average) can overcome the attractive forces from internal liquid particles and escape from the surface into the gas phase. The departure of these particles removes some energy, causing the **average kinetic energy of the remaining liquid** to decrease, thus lowering its temperature.
@@ -288,7 +282,7 @@ This is the physiological mechanism by which **sweat evaporation lowers body tem
 
 ---
 
-# Concluding Thoughts
+## Concluding Thoughts
 
 Although the topic of States of Matter may seem foundational, the **Kinetic Particle Theory** it encompasses is the basis for understanding **thermodynamics, statistical mechanics, and kinetics** throughout chemistry and indeed the entire physical sciences. From the motion of microscopic particles to the emergence of macroscopic properties, from simple phase changes to complex critical phenomena, this topic lays the **intuitive foundation** and **conceptual framework** for all subsequent learning of chemical principles.
 
