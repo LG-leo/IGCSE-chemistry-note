@@ -300,6 +300,23 @@ Reduction half-equation (on the reduced X₂): $$\text{X}_2 + 2e^- \rightarrow 2
 
 Overall: $$\text{X}_2 + 2\text{Y}^- \rightarrow 2\text{X}^- + \text{Y}_2$$
 
+## Paper 2 / Paper 4 Question Types
+
+> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+| Paper 2 (MCQ) | Paper 4 (structured) |
+| --- | --- |
+| Periods and groups; metallic → non-metallic across a period | Predict properties from position; link group similarity to outer electrons and group number to ion charge |
+| Group I trends (Li, Na, K) | Describe and predict Group I properties (m.p. down, density up, reactivity up) |
+| Group VII trends; appearance at r.t.p. | Describe halogen trends (density up, reactivity down); Cl₂ pale yellow-green gas, Br₂ red-brown liquid, I₂ grey-black solid |
+| Halogen displacement | Describe and explain displacement; write the equation |
+| Transition element properties | High density and m.p., coloured compounds, catalysts, variable oxidation number (Fe²⁺/Fe³⁺) |
+| Noble gas properties | Unreactive and monatomic; explain using a full outer shell |
+| Trends in a group from data | Predict an unfamiliar element's properties from the trend |
+
+---
+
+
 ## ★ Topic 8 Summary of Core Ideas
 
 The deep logic of the Periodic Table can be summarised at the following levels:

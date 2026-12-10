@@ -339,6 +339,12 @@
   },
   {
    "group": "drills",
+   "src": "IGCSE_Chemistry_0620_P2_P4_question_types.md",
+   "dest": "extras/p2-p4-question-types.md",
+   "nav": "Paper 2 / Paper 4 题型地图（按主题）"
+  },
+  {
+   "group": "drills",
    "src": "CAIE_AO2.md",
    "dest": "extras/ao2-exam-cn.md",
    "nav": "AO2 综合题框架（中文）"

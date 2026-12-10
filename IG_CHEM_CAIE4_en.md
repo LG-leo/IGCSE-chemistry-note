@@ -563,6 +563,23 @@ $$
 
 These three types of electrochemical devices form a complete electrochemical system. They share the same fundamental physicochemical principles — **electron transfer at the solid-liquid interface** — differing only in their direction of application and form of energy conversion.
 
+## Paper 2 / Paper 4 Question Types
+
+> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+| Paper 2 (MCQ) | Paper 4 (structured) |
+| --- | --- |
+| Define electrolysis; anode, cathode, electrolyte | Describe the transfer of charge: electrons in the wire, gain and loss at the electrodes, ion movement in the electrolyte |
+| Predict the products from a molten binary compound | Electrolysis of molten PbBr₂: products and observations |
+| Predict the products from aqueous solutions (dilute and concentrated halides) | Brine (conc. NaCl) and dilute H₂SO₄ with inert electrodes: products and observations |
+| Metal or hydrogen at the cathode, non-metal at the anode | Electrolysis of CuSO₄ with carbon electrodes and with copper electrodes |
+| Electroplating: why it is done | Describe how metals are electroplated, and why |
+| Hydrogen–oxygen fuel cell: the only product is water | Advantages and disadvantages of H₂–O₂ fuel cells compared with petrol engines |
+| — | Write ionic half-equations for the reactions at the anode and at the cathode |
+
+---
+
+
 ---
 ---
 ## Appendix: Key Experimental Procedures for Electrochemistry

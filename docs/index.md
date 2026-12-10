@@ -1,6 +1,6 @@
 ---
 title: "IGCSE Chemistry 0620 笔记 · 12 个 Topic 中英双语"
-description: "Cambridge IGCSE Chemistry 0620（2026–2028）深度原理笔记：12 个主题、中英双语、44 份文档，外加 AO2 跨主题框架、速查手册与备考专项，点开即读。"
+description: "Cambridge IGCSE Chemistry 0620（2026–2028）深度原理笔记：12 个主题、中英双语、45 份文档，外加 AO2 跨主题框架、速查手册与备考专项，点开即读。"
 hide:
   - navigation
   - toc
@@ -8,7 +8,7 @@ hide:
 
 # IGCSE Chemistry 0620 笔记
 
-**12 个主题 · 44 份文档 · 中英双语 · 对齐 2026–2028 考纲 Core 与 Supplement**
+**12 个主题 · 45 份文档 · 中英双语 · 对齐 2026–2028 考纲 Core 与 Supplement**
 
 [中文版起点 :material-arrow-right:](cn/topic1.md){ .md-button .md-button--primary }
 [English start](en/topic1.md){ .md-button }
@@ -30,7 +30,7 @@ hide:
 
     ---
 
-    目前已知的118种元素中，约94种存在于自然界，其余为人造元素。每种元素用唯一的元素符号表示（如 H、O、Fe），符号首字母大写，若有第二个字母则小写。
+    电子在原子核外按能级分层排布，这些能级称为电子壳层（Electron Shells）。壳层从内到外编号为 1, 2, 3...
 
     [中文笔记](cn/topic2.md){ .md-button } · [English](en/topic2.md)
 
@@ -54,7 +54,7 @@ hide:
 
     ---
 
-    宇宙中一切变化都伴随着能量的转化。化学反应的底层驱动力，是系统趋向于最低能量状态的自然倾向——类似于水总是从高处流向低处。化学反应中所涉及的能量，主要储存于化学键（chemical bonds） 之中，以化学势能（chemical potential energy） 的形式存在。
+    宇宙中一切变化都伴随着能量的转化。化学反应中所涉及的能量，主要储存于化学键（chemical bonds） 之中，以化学势能（chemical potential energy） 的形式存在。
 
     [中文笔记](cn/topic5.md){ .md-button } · [English](en/topic5.md)
 
@@ -62,7 +62,7 @@ hide:
 
     ---
 
-    温度升高时，Boltzmann 分布曲线的峰值右移且高度降低，更重要的是右尾面积（能量 的粒子比例）呈指数级增长。这是温度对反应速率影响远大于浓度影响的根本原因。
+    催化剂通过改变反应机理、提供一条活化能更低的新路径来加速反应，催化剂不改变反应的总焓变 ，不改变反应物的本征能量差，它只降低从反应物到产物需要跨越的能垒高度。
 
     [中文笔记](cn/topic6.md){ .md-button } · [English](en/topic6.md)
 
@@ -78,7 +78,7 @@ hide:
 
     ---
 
-    元素周期表的雏形由俄国化学家 德米特里·门捷列夫 (Dmitri Mendeleev) 于 1869 年提出。门捷列夫的核心洞见在于：当时已知的元素并非杂乱无章的堆积，而是当按相对原子质量递增排列时，元素的化学性质会呈周期性重复。他做出了一个极具前瞻性的举动——大胆留出空位，预言了当时尚未发现的元素…
+    这一规律源自原子为达到稀有气体稳定电子构型（八隅体规则）而倾向于获得或失去电子的特性。同一族元素的最外层电子数相同，因此它们要到达该构型所需得失的电子数也相同，于是形成电荷相同的离子、发生同一类型的反应。
 
     [中文笔记](cn/topic8.md){ .md-button } · [English](en/topic8.md)
 
@@ -94,7 +94,7 @@ hide:
 
     ---
 
-    水是地球上最普通的物质，但其化学性质却极为特殊。水分子由两个氢原子和一个氧原子通过极性共价键结合而成，键角约为 ，呈V形（弯曲形）分子构型。
+    水是地球上最普通的物质，水分子由两个氢原子和一个氧原子构成，呈V 形（弯曲形）。O—H 键中电子共享不均匀，使水分子成为极性分子，这正是水能溶解许多离子化合物的原因。
 
     [中文笔记](cn/topic10.md){ .md-button } · [English](en/topic10.md)
 
@@ -102,7 +102,7 @@ hide:
 
     ---
 
-    有机化学是研究碳化合物的化学。碳的特殊性在于其成键能力：碳原子的最外层有 4 个电子，可通过形成4 个共价键达到稳定的八电子构型。更重要的是，碳原子之间可以形成稳定的 C—C 单键、C=C 双键甚至 C≡C 三键，并能连接成直链、支链和环状结构。这种自连 (Catenation)…
+    有机化学是研究碳化合物的化学。碳的特殊性在于其成键能力：碳原子的最外层有 4 个电子，可通过形成4 个共价键达到稳定的八电子构型。碳原子之间还可以形成稳定的 C—C 单键和 C=C 双键，并能连接成直链和支链。这种自连 (Catenation) 能力是有机物种类浩瀚如海的根本原因。
 
     [中文笔记](cn/topic11.md){ .md-button } · [English](en/topic11.md)
 
@@ -118,7 +118,7 @@ hide:
 
     ---
 
-    任何一个涉及 质量、物质的量、浓度、气体体积、产率、纯度 的主题，都可以与 化学计量（Topic 3） 组合成定量计算题。
+    任何涉及质量、物质的量、浓度、气体体积、产率或纯度的主题，都能与化学计量学（Topic 3）组合成定量计算题。
 
     [中文笔记](cn/ao2.md){ .md-button } · [English](en/ao2.md)
 
@@ -126,7 +126,7 @@ hide:
 
     ---
 
-    📚 附录：IGCSE Chemistry 0620 考试速查手册（Quick-Reference Handbook） · IGCSE Chemistry 0620
+    相同条件下，相对分子质量 越小的气体扩散越快（1.2）。
 
     [中文笔记](cn/handbook.md){ .md-button } · [English](en/handbook.md)
 
@@ -165,7 +165,7 @@ hide:
 
     ---
 
-    This means that without external energy input, the reaction will not occur.
+    For a non-spontaneous electrochemical reaction, this means that without external energy input the reaction will not occur.
 
     [English notes](en/topic4.md){ .md-button } · [中文](cn/topic4.md)
 
@@ -181,7 +181,7 @@ hide:
 
     ---
 
-    The transition state (Activated Complex) is a high-energy, extremely unstable configuration where old bonds are partially broken and new bonds are…
+    For a collision to be effective, the total kinetic energy of the colliding particles must be at least the activation energy, , so that bonds in the…
 
     [English notes](en/topic6.md){ .md-button } · [中文](cn/topic6.md)
 
@@ -197,7 +197,7 @@ hide:
 
     ---
 
-    The prototype of the periodic table was proposed by the Russian chemist Dmitri Mendeleev in 1869.
+    Thus, moving downward in the table means adding a complete electron shell.
 
     [English notes](en/topic8.md){ .md-button } · [中文](cn/topic8.md)
 
@@ -213,7 +213,7 @@ hide:
 
     ---
 
-    Water is the most common substance on Earth, yet its chemical properties are exceptionally unique.
+    Water is the most common substance on Earth, and a water molecule consists of two hydrogen atoms and one oxygen atom forming a V-shaped (bent)…
 
     [English notes](en/topic10.md){ .md-button } · [中文](cn/topic10.md)
 
@@ -245,7 +245,7 @@ hide:
 
     ---
 
-    📚 Appendix: IGCSE Chemistry 0620 Quick-Reference Handbook · IGCSE Chemistry 0620
+    Under the same conditions, a gas with the lower relative molecular mass, , diffuses faster (1.2).
 
     [English notes](en/handbook.md){ .md-button } · [中文](cn/handbook.md)
 
@@ -271,6 +271,7 @@ hide:
 - [Organic deduction (English)](extras/organic-deduction-en.md)
 - [Paper 6 模拟卷（中文）](extras/p6-mock-cn.md)
 - [Paper 6 mock exam (English)](extras/p6-mock-en.md)
+- [Paper 2 / Paper 4 题型地图（按主题）](extras/p2-p4-question-types.md)
 - [AO2 综合题框架（中文）](extras/ao2-exam-cn.md)
 - [AO2 question frameworks (English)](extras/ao2-exam-en.md)
 
@@ -281,7 +282,7 @@ hide:
 
 ## 这套笔记怎么组织
 
-- **主题即章节**：12 个主题各有一份中文、一份英文文档，两版同源同结构，`##`／`###`／`####` 三级小节标题**逐一对应**（12 个主题的中英带编号小节数全部相等）。
+- **主题即章节**：12 个主题各有一份中文、一份英文文档，两版同源同结构，小节标题一一对应。
 - **原理优先、带完整步骤**：主题页先讲机理再给结论，而不是罗列事实——《化学反应》讲碰撞理论与
   Le Chatelier 原理，《化学计量学》把摩尔、气体体积、浓度与滴定串成一条链；关键计算给出完整
   代入过程（摩尔与气体体积、滴定、焓变、产率与纯度）。多数主题页末尾另有总结性小节。
@@ -297,16 +298,8 @@ hide:
 | 习惯英文作答 / 练 Paper 4 表述 | English 版，措辞贴近 mark scheme |
 | 中英对照查漏 | 同一主题两版内容一一对应，可以并排看 |
 
-## 单文件 mega 版（仅 GitHub，不进站点）
-
-一次装下全部十二个主题的单文件版本，适合 Ctrl+F 全库检索或离线下载；因为与分主题页重复，
-**不发布到网站**：
-
-- [CAIE_CN_note.md — 中文单文件版](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/CAIE_CN_note.md)
-- [CAIE_EN_note.md — English single-file edition](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/CAIE_EN_note.md)
-
 ## 边界声明
 
 - 本笔记为个人整理，**非 CAIE 官方教材**；考纲条目与层级一律以官方 syllabus 为准。
-- 超出考纲但保留作参考的内容一律标注 `（超纲拓展）` / `(Beyond syllabus)`。
+- 正文不标注超纲取舍；考纲覆盖情况以 `IG_chem_syllabus.md` 为准逐条核对。
 - 源码、考纲摘要与构建脚本：[GitHub 仓库](https://github.com/LG-leo/IGCSE-chemistry-note) · 构建与部署说明见仓库的 `SITE.md`。

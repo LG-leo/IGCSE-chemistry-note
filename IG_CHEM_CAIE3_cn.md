@@ -591,6 +591,28 @@ Integrating all the concepts together, the core logic of stoichiometry can be su
 化学计量学的精髓不在于记住公式，而在于理解：**化学方程式中的系数比是连接所有物质的定量桥梁**。掌握了这个核心思想，任何复杂的定量问题都可以分解为若干个简单的转换步骤。
 The essence of stoichiometry is not memorising formulas; it is understanding that **the coefficient ratios in a chemical equation are the quantitative bridge connecting all substances**. Once this core idea is grasped, any complex quantitative problem can be broken down into a series of straightforward conversion steps.
 
+## Paper 2 / Paper 4 题型对照 (Question Types)
+
+> 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。
+
+| Paper 2（选择题） | Paper 4（结构题） |
+| --- | --- |
+| 配平方程式 | 由文字方程式写出带状态符号的化学方程式 |
+| 选择正确的状态符号或离子方程式 | 写出带状态符号的离子方程式 |
+| 计算 $M_r$ | 定义 $A_r$ 与 $M_r$；计算相对分子质量/式量 |
+| 求实验式 | 由质量或百分含量求实验式与分子式 |
+| 由模型或图示确定化学式 | 由已知信息推出化学方程式 |
+| 物质的量与质量互算 | 多步反应质量计算 |
+| 粒子数（阿伏加德罗常数） | 用阿伏加德罗常数求粒子数 |
+| 气体体积（r.t.p. 下 24 dm³） | 气体体积计算 |
+| 浓度 g/dm³ 与 mol/dm³；cm³ ↔ dm³ | 浓度与溶液体积计算 |
+| 限量试剂 | 判断限量试剂并计算产物量 |
+| 产率 | 产率、纯度与质量分数 |
+| — | 由滴定体积与浓度做滴定计算 |
+
+---
+
+
 ## 附：化学计量学关键实验操作指南
 
 ### A. 实验式的测定——氧化镁的合成

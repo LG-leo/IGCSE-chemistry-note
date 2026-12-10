@@ -557,6 +557,28 @@ The essence of stoichiometry is not memorising formulas; it is understanding tha
 
 **The above is a comprehensive, in-depth treatment of all content in Topic 3 (Stoichiometry), from chemical formulae to the mole concept, from gas volumes to solution concentrations, from empirical formulae to yield and purity — covering every core concept in both the Core and Supplement syllabuses.**
 
+## Paper 2 / Paper 4 Question Types
+
+> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+| Paper 2 (MCQ) | Paper 4 (structured) |
+| --- | --- |
+| Balance the equation | Write a symbol equation with state symbols from a word equation |
+| Choose the correct state symbols or ionic equation | Write an ionic equation with state symbols |
+| Calculate $M_r$ | Define $A_r$ and $M_r$; calculate $M_r$ / formula mass |
+| Work out the empirical formula | Empirical and molecular formula from masses or percentages |
+| Formula from a model or diagram | Deduce the symbol equation from information given |
+| Mole ↔ mass | Multi-step reacting-mass calculation |
+| Number of particles (Avogadro constant) | Use the Avogadro constant to find the number of particles |
+| Gas volume (24 dm³ at r.t.p.) | Gas-volume calculation |
+| Concentration in g/dm³ and mol/dm³; cm³ ↔ dm³ | Concentration and solution-volume calculation |
+| Limiting reactant | Identify the limiting reactant and calculate the amount of product |
+| Percentage yield | % yield, % purity and % composition by mass |
+| — | Titration calculation from titre volumes and concentrations |
+
+---
+
+
 ---
 ---
 ## Appendix: Key Experimental Procedures for Stoichiometry

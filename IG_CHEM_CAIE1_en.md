@@ -317,6 +317,21 @@ This is the physiological mechanism by which **sweat evaporation lowers body tem
 
 **One-page summary**: solid = close, ordered, vibrate; liquid = close, slide, fixed volume; gas = far apart, random, fills the container; melting and boiling = constant temperature, energy overcomes the forces; diffusion = the lighter gas travels faster and the white ring forms nearer the heavier gas.
 
+## Paper 2 / Paper 4 Question Types
+
+> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+| Paper 2 (MCQ) | Paper 4 (structured) |
+| --- | --- |
+| Identify the state of a substance from its melting and boiling points | Describe particle separation, arrangement and motion in solids, liquids and gases |
+| Choose the correct particle diagram for a solid, liquid or gas | Explain changes of state in terms of kinetic particle theory, including heating and cooling curves |
+| Read a heating or cooling curve | Interpret and explain a heating or cooling curve |
+| Effect of temperature or pressure on the volume of a gas | Explain gas-volume changes using particle theory |
+| Which gas diffuses faster (e.g. NH₃ / HCl) | Explain diffusion and the effect of $M_r$ on its rate |
+
+---
+
+
 ## Concluding Thoughts
 
 Although the topic of States of Matter may seem foundational, the **Kinetic Particle Theory** it encompasses is the basis for understanding **thermodynamics, statistical mechanics, and kinetics** throughout chemistry and indeed the entire physical sciences. From the motion of microscopic particles to the emergence of macroscopic properties, from simple phase changes to complex critical phenomena, this topic lays the **intuitive foundation** and **conceptual framework** for all subsequent learning of chemical principles.

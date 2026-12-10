@@ -349,6 +349,28 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 > ---
 > ---
 
+## Paper 2 / Paper 4 Question Types
+
+> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+| Paper 2 (MCQ) | Paper 4 (structured) |
+| --- | --- |
+| Metals vs non-metals: properties | Describe general properties and reactions (dilute acid, cold water or steam, oxygen) |
+| Uses of metals from their properties (Al, Cu) | Explain the uses of Al and Cu from their properties |
+| Recall the reactivity series (with C and H) | State the order of the reactivity series |
+| Reactivity order from acid or water results | Describe reactions with cold water, steam and dilute HCl; explain from position in the series |
+| Will a displacement reaction occur? | Explain displacement with aqueous ions (Mg, Zn, Fe, Cu, Ag) in terms of tendency to form positive ions |
+| — | Explain the apparent unreactivity of aluminium in terms of its oxide layer |
+| Match the extraction method to reactivity | Describe the ease of obtaining a metal from its ore, related to position in the series |
+| Blast furnace: the stages | Describe each stage; write the five symbol equations |
+| Aluminium: bauxite and electrolysis | Role of cryolite, why the carbon anodes are replaced, half-equations at each electrode |
+| Identify an alloy from a diagram; link properties to use | Define an alloy; explain why alloys are harder (different-sized atoms, layers cannot slide) |
+| Conditions for rusting | Rusting needs air (oxygen) and water; forms hydrated iron(III) oxide |
+| Barrier methods | Barrier methods; galvanising; sacrificial protection (reactivity series and electron loss) |
+
+---
+
+
 ## Appendix: Key Experimental Procedures for Metals and Electrochemistry
 
 ### A. Comparing Metal Activity — Displacement Reactions Between Metals

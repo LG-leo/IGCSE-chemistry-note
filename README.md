@@ -27,7 +27,7 @@ Cambridge IGCSE Chemistry 0620（2026–2028 考纲）的**深度原理笔记 + 
 Deep-principles notes plus exam-skill drills for Cambridge IGCSE Chemistry 0620 (2026–2028 syllabus),
 in parallel **Chinese and English** editions: mechanism first, then how it shows up in the exam paper.
 
-阅读时值得知道的三件事：
+阅读时值得知道的四件事：
 
 - **编号与中英结构已统一**：12 个主题一律「H1 只给文件标题 → `## N.x` 主节 → `### N.x.y` 子节」，
   CN 版是「中文段 + 英文段」逐段对照，两版的 `##` 与 `###` 标题数**逐一相等**（主题 1、4 曾用 `# I.`／`# Part 1`
@@ -42,6 +42,8 @@ in parallel **Chinese and English** editions: mechanism first, then how it shows
   其中 2、6、8、10 **以它收尾**，7、11 之后还接一节 `## Appendix: …关键实验操作指南`；
   主题 1 用 `## Concluding Thoughts`、主题 5 用 `## 5.7 总结：核心思想框架`；
   主题 3、4、9、12 与 7、11 一样以 `## Appendix: …` 收尾。没有一份是"直接结束"的。
+- **每个主题末尾有一张「Paper 2 / Paper 4 题型对照」表**：左列是选择题会怎么问，右列是结构题要求你写什么
+  （依据 0620 2026–2028 的学习目标归纳，是**题型地图**，不是真题）。12 个主题共 113 行，中英两侧逐行对应。
 - **考试技巧不掺在正文里**，而是拆成单独的备考专项页：选择题陷阱、有机推断、Paper 6 模拟卷、
   答题语言（命令词与答题模板）、考点总清单。
 

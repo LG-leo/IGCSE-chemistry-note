@@ -279,6 +279,21 @@ Although endothermic reactions themselves require continuous energy input, they 
   
 - **Industrial refrigeration**: Certain endothermic reactions can be used in chemical refrigerants
 
+## Paper 2 / Paper 4 Question Types
+
+> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+| Paper 2 (MCQ) | Paper 4 (structured) |
+| --- | --- |
+| Exo/endothermic from the temperature change | State exo/endothermic in terms of energy transfer to or from the surroundings |
+| Read a reaction pathway diagram | Draw and label a pathway diagram (reactants, products, ΔH, $E_a$) |
+| Sign of ΔH; what activation energy is | Define activation energy; state the sign of ΔH for each type |
+| Bond-energy calculation | Calculate ΔH from bond energies |
+| — | Explain ΔH in terms of bond breaking (endothermic) and bond making (exothermic) |
+
+---
+
+
 ---
 
 ## 5.7 Summary: The Core Conceptual Framework of Chemical Energetics

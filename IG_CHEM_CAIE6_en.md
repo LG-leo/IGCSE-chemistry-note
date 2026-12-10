@@ -363,6 +363,26 @@ $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{
 - Potassium iodide is a **reducing agent**
 - Color change: **colourless $\rightarrow$ yellow-brown** indicates the reaction has occurred
 
+## Paper 2 / Paper 4 Question Types
+
+> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+| Paper 2 (MCQ) | Paper 4 (structured) |
+| --- | --- |
+| Physical or chemical change? | Describe the differences between physical and chemical changes |
+| Interpret a volume/mass vs time graph | Sketch and interpret rate graphs; calculate rate from a gradient or tangent |
+| Effect of concentration, pressure, surface area, temperature, catalyst | Explain each effect using collision theory (particles per unit volume, collision frequency, energy ≥ $E_a$) |
+| Catalyst and enzyme statements | A catalyst lowers $E_a$; enzymes as biological catalysts |
+| Choose the apparatus (gas syringe, balance) | Describe and evaluate practical methods; plan an experiment and identify variables |
+| Reversible sign ⇌; hydrated/anhydrous CuSO₄ and CoCl₂ | Define equilibrium (equal rates, constant concentrations); explain the effect of heating and of adding water |
+| Le Chatelier: temperature, pressure, concentration, catalyst | Predict and explain the shift in equilibrium from the information given |
+| Haber and Contact: equation, sources, conditions | State equation, sources and conditions, and explain the choice (rate vs yield, safety, economics) |
+| What is oxidised/reduced; oxidation numbers; oxidising and reducing agents | Define redox three ways; assign oxidation numbers; identify the agents |
+| Colour changes with acidified KMnO₄ and KI | Describe the observations: KMnO₄ purple → colourless; KI colourless → brown (I₂) |
+
+---
+
+
 ---
 
 ## ★ Topic 6 Summary of Core Ideas

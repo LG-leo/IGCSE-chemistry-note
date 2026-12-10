@@ -140,7 +140,7 @@ NPK fertiliser packaging is often labelled with three numbers (e.g. **15-15-15**
 
 ### 10.2.4 Environmental Issues with Fertilisers
 
-Although fertilisers are crucial for increasing crop yields, overuse leads to environmental problems. Excess nitrates and phosphates enter water bodies via rainfall runoff, triggering **eutrophication**, which causes algal blooms, oxygen depletion, aquatic organism death, and other cascading effects. Additionally, nitrates can leach into groundwater, contaminating drinking water sources and posing health risks to humans (such as blue baby syndrome in infants).
+Although fertilisers are crucial for increasing crop yields, overuse leads to environmental problems. Excess nitrates and phosphates are washed into rivers and lakes by rain, where they **lead to deoxygenation of the water and damage to aquatic life**. *(The syllabus states that the details of the eutrophication process are **not** required.)*
 
 ---
 
@@ -360,6 +360,27 @@ $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{\text{chlorophyll, light energ
 The essence of this reaction is the **conversion of light energy into chemical energy**. Chlorophyll molecules absorb light at specific wavelengths (mainly red and blue-violet light), elevating electrons to higher energy states. Through a series of complex enzyme-catalysed reactions (the light-dependent and light-independent stages of photosynthesis), $\text{CO}_2$ is reduced to carbohydrates.
 
 This is a **highly endothermic** reaction, with energy supplied by sunlight.
+
+## Paper 2 / Paper 4 Question Types
+
+> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+| Paper 2 (MCQ) | Paper 4 (structured) |
+| --- | --- |
+| Composition of clean dry air (%) | — |
+| Pollutants and their effects | Source and effect of CO₂, CO, particulates, CH₄, NOₓ and SO₂ |
+| Strategies to reduce pollution | Trees, less livestock farming and fossil fuel, renewables, low-sulfur fuel, flue gas desulfurisation with CaO, catalytic converters |
+| NOₓ and catalytic converters | NOₓ forms in car engines; 2CO + 2NO → 2CO₂ + N₂ |
+| Test for water | Tests for water (anhydrous CuSO₄ / CoCl₂); purity from m.p. and b.p. |
+| What natural water contains | Beneficial and harmful substances in natural water |
+| Water treatment steps | Sedimentation, filtration, carbon, chlorination |
+| Greenhouse gases | Explain how CO₂ and CH₄ cause global warming (absorb, reflect and emit thermal energy; less lost to space) |
+| Photosynthesis | Word and symbol equation; chlorophyll and light |
+| Fertilisers | Ammonium salts and nitrates; NPK supplying N, P and K for plant growth |
+| Nitrates and phosphates in water | Deoxygenation and harm to aquatic life (eutrophication details not required) |
+
+---
+
 
 ---
 

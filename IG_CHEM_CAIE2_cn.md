@@ -480,6 +480,27 @@ When an external force is applied to a metal, the **layers of positive ions can 
 熔化需要能量破坏金属离子与电子海之间的吸引力，因此**熔沸点随金属键强弱差别很大**：汞在室温下是液体，钠的熔点为 98 ℃，铜则为 1085 ℃——金属没有统一的“高熔点”。
 Melting requires energy to overcome the attraction between the metal ions and the electron sea, so melting points **vary widely** with the strength of the metallic bond: mercury is liquid at room temperature, sodium melts at 98 °C, but copper melts at 1085 °C. There is no single "high" value for metals.
 
+## Paper 2 / Paper 4 题型对照 (Question Types)
+
+> 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。
+
+| Paper 2（选择题） | Paper 4（结构题） |
+| --- | --- |
+| 判断单质、化合物还是混合物 | 描述单质、化合物与混合物的区别 |
+| 质子、中子、电子的相对电荷与相对质量 | 说出相对电荷与相对质量；定义质子数与核子数；填写粒子表 |
+| 由符号表示（原子与离子）推出质子/中子/电子数 | 由符号表示推出各粒子数，覆盖原子与离子 |
+| 电子排布（$Z$ = 1–20）；由此判断族与周期 | 写出电子排布；把最外层电子与族、电子层与周期对应起来 |
+| 识别同位素 | 定义同位素；解释化学性质相同的原因；由丰度计算 $A_r$ |
+| 由性质判断结构类型 | 解释离子、简单分子、巨型共价与金属物质的熔沸点与导电性 |
+| 哪种物质能导电（固态/熔融/水溶液） | 解释离子化合物熔融或溶于水时导电、固态时不导电 |
+| 选出正确的点叉图 | 画点叉图：离子化合物；H₂、Cl₂、H₂O、CH₄、NH₃、HCl、CH₃OH、C₂H₄、O₂、CO₂、N₂ |
+| 写出离子化合物的化学式 | 由离子电荷或图示推出化学式；描述离子与离子键的形成 |
+| 金刚石、石墨、SiO₂ 的性质与用途 | 比较金刚石、石墨与 SiO₂，并把结构与用途（润滑剂、电极、切割工具）联系起来 |
+| 金属的性质 | 描述金属键；解释导电性、延展性与可塑性 |
+
+---
+
+
 ## ★ Topic 2 核心思想总结
 
 Topic 2 建立了一个从**原子尺度**理解物质世界的完整框架：

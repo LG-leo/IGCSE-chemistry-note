@@ -571,6 +571,29 @@ The knowledge system of organic chemistry can be summarised by the following fra
 | **Polymers** | Addition vs condensation polymerisation | Polyethene (addition, no by-product) vs nylon/polyester (condensation, water by-product) |
 | **Natural polymers** | Proteins (natural polyamides) | Built up from amino acid monomers |
 
+## Paper 2 / Paper 4 Question Types
+
+> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+| Paper 2 (MCQ) | Paper 4 (structured) |
+| --- | --- |
+| Identify the homologous series | Define homologous series; general formulae; features (−CH₂− difference, trend in properties, similar reactions) |
+| Name and draw alkanes and alkenes | Name and draw structural and displayed formulae (incl. but-1-ene, but-2-ene) |
+| Structural isomers | Define and draw structural isomers (C₄H₁₀, C₄H₈) |
+| Saturated vs unsaturated; bromine water | Test to distinguish them, and the result |
+| Fractional distillation; cracking | Fractions: trends in chain length, volatility, b.p., viscosity and uses; cracking conditions, reasons and products |
+| Alkane reactions | Combustion; monosubstitution with Cl₂ (UV light supplies the activation energy) |
+| Alkene reactions | Addition with Br₂, H₂ (Ni) and steam (acid catalyst); draw the product |
+| Functional group; name and draw alcohols and acids | Define functional group; name and draw up to four carbons (incl. propan-1-ol, propan-2-ol) |
+| Ethanol manufacture and uses | Fermentation (25–35 °C, yeast, no O₂) vs hydration (300 °C, 60 atm, acid catalyst); advantages and disadvantages |
+| Ethanoic acid; oxidation of ethanol | With metals, bases and carbonates; acidified KMnO₄ and bacterial oxidation; esters from acid + alcohol |
+| Polymer, monomer and repeat unit | Addition polymerisation of ethene; deduce the repeat unit from the monomer and vice versa |
+| Addition vs condensation | Describe the differences; draw a polyamide (diacid + diamine) and a polyester (diacid + diol) |
+| Plastics and proteins | Disposal (landfill, oceans, toxic gases on burning); natural polyamides from amino acids and the amide linkage |
+
+---
+
+
 ---
 
 ## Appendix: Key Experimental Procedures for Organic Chemistry

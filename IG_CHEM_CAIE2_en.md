@@ -418,6 +418,27 @@ When an external force is applied to a metal, the **layers of positive ions can 
 
 Melting requires energy to overcome the attraction between the metal ions and the electron sea, so melting points **vary widely** with the strength of the metallic bond: mercury is liquid at room temperature, sodium melts at 98 °C, but copper melts at 1085 °C. There is no single "high" value for metals.
 
+## Paper 2 / Paper 4 Question Types
+
+> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+| Paper 2 (MCQ) | Paper 4 (structured) |
+| --- | --- |
+| Element, compound or mixture? | Describe the differences between elements, compounds and mixtures |
+| Relative charge and mass of proton, neutron, electron | State relative charges and masses; define proton number and nucleon number; complete a particle table |
+| Protons, neutrons, electrons from the notation (atoms and ions) | Deduce the numbers of each particle from the notation, for atoms and ions |
+| Electronic configuration ($Z$ = 1–20); group and period from it | Give the electronic configuration; link outer electrons to group and shells to period |
+| Spot the isotope | Define isotopes; explain why they have the same chemical properties; calculate $A_r$ from abundances |
+| Identify the structure type from its properties | Explain m.p./b.p. and conductivity of ionic, simple molecular, giant covalent and metallic substances |
+| Which substance conducts (solid / molten / aqueous) | Explain why ionic compounds conduct when molten or aqueous but not when solid |
+| Pick the correct dot-and-cross diagram | Draw dot-and-cross diagrams: ionic compounds; H₂, Cl₂, H₂O, CH₄, NH₃, HCl, CH₃OH, C₂H₄, O₂, CO₂, N₂ |
+| Write the formula of an ionic compound | Deduce the formula from ion charges or from a diagram; describe the formation of ions and ionic bonds |
+| Properties and uses of diamond, graphite and SiO₂ | Compare diamond, graphite and SiO₂; link structure to uses (lubricant, electrode, cutting tools) |
+| Properties of metals | Describe metallic bonding; explain conductivity, malleability and ductility |
+
+---
+
+
 ---
 
 ## ★ Topic 2 Summary of Core Ideas

@@ -332,6 +332,21 @@ Although endothermic reactions themselves require continuous energy input, they 
 - **工业制冷**：某些吸热反应可用于化学制冷剂
 - **Industrial refrigeration**: Certain endothermic reactions can be used in chemical refrigerants
 
+## Paper 2 / Paper 4 题型对照 (Question Types)
+
+> 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。
+
+| Paper 2（选择题） | Paper 4（结构题） |
+| --- | --- |
+| 由温度变化判断吸热还是放热 | 用能量向环境传递或从环境吸收来表述吸热与放热 |
+| 读反应历程图 | 画出并标注反应历程图（反应物、产物、ΔH、$E_a$） |
+| ΔH 的符号；什么是活化能 | 定义活化能；说出两类反应的 ΔH 符号 |
+| 由键能计算 | 由键能计算 ΔH |
+| — | 用断键吸热、成键放热解释 ΔH |
+
+---
+
+
 ## 5.7 总结：化学能量学的核心思想框架 (Summary: The Core Conceptual Framework of Chemical Energetics)
 理解化学能量学需要把握以下三个层次：
 Understanding chemical energetics requires grasping the following three levels:

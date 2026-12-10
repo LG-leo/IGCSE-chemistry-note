@@ -146,8 +146,8 @@ NPK 肥料包装上通常标有三位数字（如 **15-15-15**），表示 N、P
 NPK fertiliser packaging is often labelled with three numbers (e.g. **15-15-15**) giving the relative amounts of N, P and K. (The P₂O₅ / K₂O convention used on the label is not required.)
 
 ### 10.2.4 肥料的环境问题 (Environmental Issues with Fertilisers)
-虽然肥料对提高农作物产量至关重要，但过度使用会带来环境问题。过量的硝酸盐和磷酸盐会随雨水径流进入水体，引发**水体富营养化**，造成藻类过度繁殖、水体缺氧、水生生物死亡等连锁反应。此外，硝酸盐还可能渗入地下水，污染饮用水源，对人体健康（如婴儿蓝婴综合症）构成威胁。
-Although fertilisers are crucial for increasing crop yields, overuse leads to environmental problems. Excess nitrates and phosphates enter water bodies via rainfall runoff, triggering **eutrophication**, which causes algal blooms, oxygen depletion, aquatic organism death, and other cascading effects. Additionally, nitrates can leach into groundwater, contaminating drinking water sources and posing health risks to humans (such as blue baby syndrome in infants).
+虽然肥料对提高农作物产量至关重要，但过度使用会带来环境问题。过量的硝酸盐和磷酸盐随雨水径流进入江河湖泊，**导致水体缺氧、危害水生生物**。*（考纲明确说明：富营养化过程的具体细节不作要求。）*
+Although fertilisers are crucial for increasing crop yields, overuse leads to environmental problems. Excess nitrates and phosphates are washed into rivers and lakes by rain, where they **lead to deoxygenation of the water and damage to aquatic life**. *(The syllabus states that the details of the eutrophication process are **not** required.)*
 
 ## 10.3 空气质量与气候（Air Quality and Climate）
 
@@ -356,6 +356,27 @@ $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{\text{叶绿素, 光能}} \tex
 The essence of this reaction is the **conversion of light energy into chemical energy**. Chlorophyll molecules absorb light at specific wavelengths (mainly red and blue-violet light), elevating electrons to higher energy states. Through a series of complex enzyme-catalysed reactions (the light-dependent and light-independent stages of photosynthesis), $\text{CO}_2$ is reduced to carbohydrates.
 这是一个**高度吸能**的反应，能量来自太阳光。
 This is a **highly endothermic** reaction, with energy supplied by sunlight.
+
+## Paper 2 / Paper 4 题型对照 (Question Types)
+
+> 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。
+
+| Paper 2（选择题） | Paper 4（结构题） |
+| --- | --- |
+| 洁净干燥空气的组成（%） | — |
+| 污染物及其危害 | CO₂、CO、颗粒物、CH₄、NOₓ、SO₂ 的来源与危害 |
+| 减少污染的対策 | 植树、减少畜牧与化石燃料、可再生能源、低硫燃料、CaO 烟气脱硫、催化转化器 |
+| NOₓ 与催化转化器 | NOₓ 在汽车发动机中生成；2CO + 2NO → 2CO₂ + N₂ |
+| 检验水 | 检验水的两种方法（无水 CuSO₄ / CoCl₂）；由熔沸点判断纯度 |
+| 天然水里有什么 | 天然水中对生物有益与有害的物质 |
+| 自来水处理步骤 | 沉降、过滤、活性炭、氯消毒 |
+| 温室气体 | 解释 CO₂ 与 CH₄ 如何造成全球变暖（吸收、反射与发射热能；减少向太空散失） |
+| 光合作用 | 文字与符号方程式；叶绿素与光照 |
+| 肥料 | 铵盐与硝酸盐；NPK 提供 N、P、K 促进生长 |
+| 水中的硝酸盐与磷酸盐 | 导致水体缺氧、危害水生生物（不要求富营养化细节） |
+
+---
+
 
 ## ★ Topic 10 核心思想总结
 

@@ -1,9 +1,34 @@
-# IGCSE Chemistry (0620) Supplement: question types by topic
+# Paper 2 / Paper 4 题型地图（按主题） · Question types by topic
 
-**Paper 2** = 40 MCQs (Extended) | **Paper 4** = structured theory (Extended)
+> **中文**：这一页把 0620（2026–2028）的学习目标翻译成「考题会怎么问」，分成 Paper 2（选择题）与 Paper 4（结构题）两列。
+> 它是**题型地图，不是真题**。下面 T1–T21 是按**考纲小节**做的细分，不是官方编号；官方只有 12 个 Topic，
+> 折叠关系见下一张表。每个主题页末尾还各有一张按官方 12 Topic 折叠的**中英对照版**，读主题时不必回这里翻。
+>
+> **English**: this page turns the 0620 (2026–2028) learning outcomes into "how the paper asks it",
+> split into Paper 2 (MCQ) and Paper 4 (structured). It is a map of question **types**, not real questions.
+> The T1–T21 numbering below is a finer split of the syllabus **sections**; the official syllabus has 12 topics only.
+> Every topic page also ends with a bilingual table folded into those 12 topics.
 
-**Source:** checked against the official 0620 syllabus for 2026-2028 (version 2, Aug 2026). It has no substantial content change from 2023-2025.
-**Note:** this is a map of question *types*, not copies of real questions. The T1-T21 numbering is my own split of the 12 official topics. The syllabus section is in brackets after each topic title.
+**Scale**: Paper 2 = 40 MCQs (Extended) · Paper 4 = structured theory (Extended).
+**Source**: checked against the official 0620 syllabus for 2026–2028; no substantial content change from 2023–2025.
+
+## 21 sections → official 12 topics
+
+| Official topic (its page in this site) | Sections on this page |
+| --- | --- |
+| 1 States of matter | T1 |
+| 2 Atoms, elements and compounds | T2, T3 |
+| 3 Stoichiometry | T4, T5 |
+| 4 Electrochemistry | T6 |
+| 5 Chemical energetics | T7 |
+| 6 Chemical reactions | T1（末行 physical/chemical change）, T8, T9, T10 |
+| 7 Acids, bases and salts | T11, T12（salt rows） |
+| 8 The Periodic Table | T13 |
+| 9 Metals | T14, T15 |
+| 10 Chemistry of the environment | T16, T17 |
+| 11 Organic chemistry | T18, T19, T20 |
+| 12 Experimental techniques and chemical analysis | T21, T12（titration/apparatus rows） |
+
 
 ---
 

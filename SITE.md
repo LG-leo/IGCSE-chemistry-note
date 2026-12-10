@@ -7,8 +7,8 @@
 `periodic table of the elements.html`）是唯一内容源；`docs/` 下的网页由脚本生成，**不要手改**。
 与姊妹仓库 `IGCSE-Biology_CUP_CAIE-Note` 同一套做法。
 
-规模（`python tools/build_docs.py --check` 的实测输出）：**42 个源文件 → 44 个页面 + 首页**，
-nav 45 条（44 页 + 首页），`site/` 约 12 MB。
+规模（`python tools/build_docs.py --check` 的实测输出）：**43 个源文件 → 45 个页面 + 首页**，
+nav 46 条（45 页 + 首页），`site/` 约 12 MB。
 
 ## 目录职责
 
@@ -58,6 +58,7 @@ CI 用 Python 3.12，本机 3.9 也能跑。
 | 专项训练 | `extras/mcq-traps-{cn,en}.md` | `IG_CAIE_CHEMISTRY_MCQ_TRAPS_{cn,en}.md` |
 | 专项训练 | `extras/organic-deduction-{cn,en}.md` | `IG_CAIE_CHEMISTRY_ORGANIC_DEDUCTION_{cn,en}.md` |
 | 专项训练 | `extras/p6-mock-{cn,en}.md` | `IG_CAIE_CHEMISTRY_P6_MOCK_{cn,en}.md` |
+| 专项训练 | `extras/p2-p4-question-types.md` | `IGCSE_Chemistry_0620_P2_P4_question_types.md`（Paper 2/4 题型地图，21 段 → 官方 12 Topic） |
 | 专项训练 | `extras/ao2-exam-{cn,en}.md` | `CAIE_AO2.md`、`CAIE_AO2_EN.md` |
 | 答题语言 | `extras/exam-language.md`、`extras/exam-language-en.md` | `IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md`、`IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_en.md` |
 

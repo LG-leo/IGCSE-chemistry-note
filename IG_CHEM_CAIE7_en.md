@@ -441,6 +441,26 @@ A complete cognitive framework for acid-base-salt chemistry:
 | **Titration analysis** | How do you determine concentration quantitatively? | $c_A V_A / a = c_B V_B / b$; a suitable indicator marks the end-point |
 | **Indicator principle** | Why do indicators change colour? | $\text{HIn} \rightleftharpoons \text{H}^+ + \text{In}^-$, acid and base forms have different colours |
 
+## Paper 2 / Paper 4 Question Types
+
+> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+| Paper 2 (MCQ) | Paper 4 (structured) |
+| --- | --- |
+| Products of acid + metal / base / carbonate | Write equations for acid + metal, acid + base and acid + carbonate |
+| Indicator colours (litmus, methyl orange, thymolphthalein, universal indicator) | Describe indicator colours in acid and alkali; compare pH using universal indicator |
+| Bases vs alkalis; base + ammonium salt | Base + ammonium salt → NH₃; H⁺ and OH⁻ in solution; H⁺ + OH⁻ → H₂O |
+| Strong vs weak acid | Define by dissociation; HCl (→) vs ethanoic acid (⇌); compare pH, conductivity and rate |
+| Brønsted–Lowry | Define an acid as a proton donor and a base as a proton acceptor |
+| Classify oxides | Acidic (SO₂, CO₂), basic (CuO, CaO) and amphoteric (Al₂O₃, ZnO) with equations |
+| Choose a preparation method; solubility rules | Describe preparing a soluble salt by titration, or with excess metal, base or carbonate |
+| Hydrated vs anhydrous | Define water of crystallisation (CuSO₄·5H₂O, CoCl₂·6H₂O) |
+| Solute, solvent, solution, saturated, residue, filtrate | Define these terms |
+| — | Prepare an insoluble salt by precipitation and write the ionic equation |
+
+---
+
+
 ---
 
 ## Appendix: Key Experimental Procedures for Acids, Bases and Salts

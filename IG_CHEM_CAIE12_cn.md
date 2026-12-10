@@ -675,6 +675,26 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 > **结语**：Topic 12 (Experimental Techniques and Chemical Analysis) 是整个 IGCSE Chemistry 中实践性最强、与日常化学实验联系最紧密的板块。从最基本的测量原理，到精密的滴定分析，再到系统的离子鉴定方案，每一项技术背后都蕴含着深刻的物理化学原理——**分配平衡** ($R_f$ 值的本质)、**沉淀-溶解平衡**（离子鉴定的基础）、**酸碱质子转移**（滴定与指示剂的灵魂）、以及**原子能级跃迁**（焰色测试的物理根源）。理解这些原理的内在逻辑，远比机械记忆操作步骤更为重要——它让你在面对任何未知样品时，都能从第一性原理出发，设计出可靠的鉴定方案。
 > **Concluding Remarks**: Topic 12 (Experimental Techniques and Chemical Analysis) is the most practically oriented section of the entire IGCSE Chemistry syllabus and the one most closely connected to everyday laboratory chemistry. From the most fundamental principles of measurement, through precise titration analysis, to systematic ion identification schemes, every technique is underpinned by profound physicochemical principles — **partition equilibrium** (the essence of $R_f$ values), **precipitation-dissolution equilibrium** (the basis of ion identification), **acid-base proton transfer** (the soul of titration and indicators), and **atomic energy level transitions** (the physical origin of flame tests). Understanding the internal logic of these principles is far more important than rote memorisation of operational procedures — it equips you, when faced with any unknown sample, to design a reliable identification scheme starting from first principles.
 
+## Paper 2 / Paper 4 题型对照 (Question Types)
+
+> 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。
+
+| Paper 2（选择题） | Paper 4（结构题） |
+| --- | --- |
+| 命名仪器（秒表、温度计、天平、滴定管、移液管、量筒、气体注射器） | 命名仪器；说明各方法的优缺点 |
+| 选择分离方法 | 描述并解释溶剂、过滤、结晶、简单蒸馏与分馏；针对给定混合物提出方法 |
+| 读色谱图 | 有色与无色物质的色谱（定位剂）；计算 $R_f$ |
+| 纯度 | 用熔点、沸点信息判断纯度 |
+| 滴定的步骤与装置；终点 | 描述滴定（滴定管、移液管、指示剂、终点） |
+| 气体检验 | NH₃、CO₂、Cl₂、H₂、O₂、SO₂ 的检验 |
+| 阴离子检验 | 碳酸根、Cl⁻/Br⁻/I⁻、硝酸根（铝箔+NaOH）、硫酸根、亚硫酸根 |
+| 阳离子检验 | 用 NaOH 与氨水检验 Al³⁺、NH₄⁺、Ca²⁺、Cr³⁺、Cu²⁺、Fe²⁺、Fe³⁺、Zn²⁺ |
+| 焰色试验 | Li⁺、Na⁺、K⁺、Ca²⁺、Ba²⁺、Cu²⁺ |
+| — | 由滴定体积与浓度做滴定计算 |
+
+---
+
+
 ## 附：实验综合指南
 
 ### A. 中学化学常用玻璃仪器与用途

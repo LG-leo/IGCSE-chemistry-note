@@ -624,6 +624,26 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 
 > **Concluding Remarks**: Topic 12 (Experimental Techniques and Chemical Analysis) is the most practically oriented section of the entire IGCSE Chemistry syllabus and the one most closely connected to everyday laboratory chemistry. From the most fundamental principles of measurement, through precise titration analysis, to systematic ion identification schemes, every technique is underpinned by profound physicochemical principles — **partition equilibrium** (the essence of $R_f$ values), **precipitation-dissolution equilibrium** (the basis of ion identification), **acid-base proton transfer** (the soul of titration and indicators), and **atomic energy level transitions** (the physical origin of flame tests). Understanding the internal logic of these principles is far more important than rote memorisation of operational procedures — it equips you, when faced with any unknown sample, to design a reliable identification scheme starting from first principles.
 
+## Paper 2 / Paper 4 Question Types
+
+> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+| Paper 2 (MCQ) | Paper 4 (structured) |
+| --- | --- |
+| Name the apparatus (stopwatch, thermometer, balance, burette, pipette, cylinder, gas syringe) | Name apparatus; suggest advantages and disadvantages of methods |
+| Choose a separation method | Describe and explain solvent, filtration, crystallisation, simple and fractional distillation; suggest a technique for a given mixture |
+| Interpret a chromatogram | Chromatography of coloured and colourless substances (locating agent); calculate $R_f$ |
+| Purity | Assess purity using melting point and boiling point information |
+| Titration step and apparatus; end-point | Describe a titration (burette, pipette, indicator, end-point) |
+| Gas tests | Tests for NH₃, CO₂, Cl₂, H₂, O₂ and SO₂ |
+| Anion tests | Carbonate, Cl⁻/Br⁻/I⁻, nitrate (Al foil + NaOH), sulfate, sulfite |
+| Cation tests | NaOH and NH₃(aq) for Al³⁺, NH₄⁺, Ca²⁺, Cr³⁺, Cu²⁺, Fe²⁺, Fe³⁺ and Zn²⁺ |
+| Flame tests | Li⁺, Na⁺, K⁺, Ca²⁺, Ba²⁺ and Cu²⁺ |
+| — | Titration calculation from titre volumes and concentrations |
+
+---
+
+
 ---
 
 ## Appendix: Comprehensive Experimental Guide
