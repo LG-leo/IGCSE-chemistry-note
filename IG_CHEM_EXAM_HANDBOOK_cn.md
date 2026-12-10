@@ -126,6 +126,9 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | 哈伯法为何用 450°C 而不用更低温度？ | **Compromise**: lower temperature gives higher yield but rate is too slow; 450°C gives a **reasonable rate** with acceptable yield. |
 | 哈伯法为何用高压？ | Forward reaction produces **fewer gas molecules** (4→2) → high pressure shifts equilibrium **to the right**, increasing yield. |
 | 催化剂会改变平衡位置吗？ | **No** — catalyst speeds up both forward and reverse reactions **equally**; equilibrium position is unchanged. |
+| 表面积如何影响速率？ | 颗粒越小 → **表面积越大** → 暴露粒子越多 → **碰撞频率增大**。 |
+| 压强如何影响速率（气体）？ | 压强增大 → 粒子间距变小 → **单位体积粒子数增多** → **碰撞频率增大**。 |
+| 酶为何称为生物催化剂？ | 它们**降低活化能**、具**专一性**、在**温和温度/pH**下工作，高温会使其**变性失活**。 |
 
 | Question | Standard answer |
 |------|---------|
@@ -135,6 +138,9 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Why does the Haber process use 450°C rather than lower? | **Compromise**: lower temperature gives higher yield but rate is too slow; 450°C gives a **reasonable rate** with acceptable yield. |
 | Why does the Haber process use high pressure? | Forward reaction produces **fewer gas molecules** (4→2) → high pressure shifts equilibrium **to the right**, increasing yield. |
 | Does a catalyst affect the equilibrium position? | **No** — catalyst speeds up both forward and reverse reactions **equally**; equilibrium position is unchanged. |
+| How does surface area affect rate? | Smaller pieces → **larger surface area** → more particles exposed → **collision frequency increases**. |
+| How does pressure affect rate (gases)? | Higher pressure → particles closer together → **more particles per unit volume** → **collision frequency increases**. |
+| Why are enzymes called biological catalysts? | They **lower the activation energy** of reactions in living cells; they are **specific**, work at **moderate temperature/pH**, and are **denatured** (destroyed) by high temperature. |
 
 ### B.5 氧化还原 (Redox)
 
@@ -231,6 +237,24 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Causes of acid rain | $\text{SO}_2$ and $\text{NO}_x$ dissolve in rainwater, forming $\text{H}_2\text{SO}_4$ and $\text{HNO}_3$. |
 | Role of a catalytic converter | Converts CO → $\text{CO}_2$, $\text{NO}_x$ → $\text{N}_2$, unburnt hydrocarbons → $\text{CO}_2 + \text{H}_2\text{O}$. |
 | Photosynthesis equation | $6\text{CO}_2 + 6\text{H}_2\text{O} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2$ |
+
+### B.11 关键定义（T5–T8） (Key definitions)
+
+| 问题 | 标准答法 |
+|---|---|
+| 焓变 ΔH 的定义 | 反应过程中与环境之间**转移的热能**；放热为**负**，吸热为**正**。 |
+| 断键吸热、成键放热 | 断键需**输入能量**，成键**释放能量**；成键释放的能量**大于**断键吸收的能量时反应放热。 |
+| 水合物 (hydrated) | **与水化学结合**（含结晶水）的物质。 |
+| 无水物 (anhydrous) | **不含水**的物质。 |
+| 结晶水 (water of crystallisation) | 水合晶体中**所含的水分子**，如 CuSO₄·5H₂O 与 CoCl₂·6H₂O。 |
+
+| Question | Standard answer |
+|---|---|
+| Define enthalpy change, ΔH | The **thermal energy transferred** to or from the surroundings during a reaction; **negative** for exothermic, **positive** for endothermic. |
+| Why is bond breaking endothermic and bond making exothermic? | Energy must be **supplied to break** bonds; energy is **released when bonds form**. A reaction is exothermic when the energy released forming bonds **exceeds** the energy taken in breaking bonds. |
+| Define a hydrated substance | A substance **chemically combined with water** (water of crystallisation). |
+| Define an anhydrous substance | A substance that **contains no water**. |
+| Define water of crystallisation | The **water molecules present in hydrated crystals**, e.g. CuSO₄·5H₂O and CoCl₂·6H₂O. |
 
 ---
 
@@ -638,14 +662,14 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 |---|---|---|---|
 | **石蕊** litmus | 红 | 紫 | 蓝 |
 | **百里酚酞** thymolphthalein | 无色 | 无色 | 蓝 |
-| **甲基橙** methyl orange | 红 | 橙 | 黄 |
+| **甲基橙** methyl orange | 红 | 黄 | 黄 |
 | **万能指示剂** universal indicator | 红 | 绿 | 紫 |
 
 | Indicator | Colour in acid | Colour in a neutral solution | Colour in alkali |
 |---|---|---|---|
 | **Litmus** | Red | Purple | Blue |
 | **Thymolphthalein** | Colourless | Colourless | Blue |
-| **Methyl orange** | Red | Orange | Yellow |
+| **Methyl orange** | Red | Yellow | Yellow |
 | **Universal indicator** | Red | Green | Purple |
 
 **用法**：选择在该滴定的终点处颜色变化最容易观察的指示剂。

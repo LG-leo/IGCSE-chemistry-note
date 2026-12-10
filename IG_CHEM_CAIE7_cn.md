@@ -54,7 +54,7 @@ In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shif
 ### 7.1.3 碱、碱性氧化物与可溶性碱 (alkali) 的概念辨析 (Conceptual Differentiation: Base, Basic Oxide, and Alkali)
 **碱 (Base)**：广义上，任何能与酸反应生成盐和水的物质。大多数为金属的**氧化物**或**氢氧化物**。
 **Base**: In the broad sense, any substance that reacts with an acid to form a salt and water. Most are **oxides** or **hydroxides** of metals.
-**可溶性碱 (alkali)**：能溶于水的碱（syllabus 7.1 LO3：alkalis are soluble bases）。可溶性碱一定是碱，但碱不一定可溶（如 $\text{CuO}$ 是碱但不溶于水，因此不属于可溶性碱）。
+**可溶性碱 (alkali)**：能溶于水的碱（考纲定义：alkalis are soluble bases）。可溶性碱一定是碱，但碱不一定可溶（如 $\text{CuO}$ 是碱但不溶于水，因此不属于可溶性碱）。
 **Alkali**: A base that is **soluble in water**. All alkalis are bases, but not all bases are soluble in water (e.g., $\text{CuO}$ is a base but is insoluble, so it is not an alkali).
 **碱的特性反应**：
 - 与酸反应（中和）：
@@ -318,10 +318,10 @@ The **•** here does not represent a multiplication sign for a chemical bond, b
 2. $m(\text{H}_2\text{O}) = 2.50 - 1.60 = 0.90$ g, so $n(\text{H}_2\text{O}) = 0.90 \div 18.0 = 5.00 \times 10^{-2}$ mol
 3. $x = n(\text{H}_2\text{O}) \div n(\text{CuSO}_4) = (5.00 \times 10^{-2}) \div (1.00 \times 10^{-2}) = 5.0$
 
-### 7.3.5 中和反应离子方程式的深层意义 (The Deep Significance of the Ionic Equation for Neutralisation)
+### 7.3.5 中和反应的离子方程式 (The Ionic Equation for Neutralisation)
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
-这一离子方程式的**普适性**在于：无论何种强酸与何种强碱反应，中和的**净化学反应**都是如此。所有的强酸都提供 $\text{H}^+$，所有的强碱都提供 $\text{OH}^-$，两者结合生成水，**旁观离子 (spectator ions)** 不参与反应。
-The **universality** of this ionic equation lies in the fact that regardless of which strong acid and strong base react, the **net chemical reaction** of neutralisation is always this. All strong acids provide $\text{H}^+$, all strong bases provide $\text{OH}^-$, and the two combine to form water; **spectator ions** do not participate in the reaction.
+强酸都提供 $\text{H}^+$，强碱都提供 $\text{OH}^-$，**旁观离子**不参与反应；因此这一个方程式可代表所有强酸-强碱中和，详见 §7.5.1。
+Every strong acid supplies $\text{H}^+$ and every strong base supplies $\text{OH}^-$; the **spectator ions** take no part. This one equation therefore describes **all** strong acid–strong base neutralisations — the equation itself is discussed again in §7.5.1.
 **中和反应的应用维度**：
 - 实验室制备盐类
 - 农业中调节土壤 pH（用石灰中和酸性土壤）
@@ -430,7 +430,7 @@ For soluble basic oxides (e.g. $\text{Na}_2\text{O}$), the oxide first reacts wi
 $$\text{2H}^+(aq) + \text{CaCO}_3(s) \rightarrow \text{Ca}^{2+}(aq) + \text{H}_2\text{O}(l) + \text{CO}_2(g)$$
 $$\text{2H}^+(aq) + \text{CO}_3^{2-}(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g) \quad \text{(for soluble carbonates)}$$
 碳酸盐与酸反应的驱动力在于：生成的 $\text{H}_2\text{CO}_3$ 极不稳定，立即分解为 $\text{H}_2\text{O}$ 和 $\text{CO}_2$（气体逸出），使反应彻底进行。
-The carbonate-acid reaction proceeds rapidly because the $\text{H}_2\text{CO}_3$ formed is extremely unstable and
+The carbonate-acid reaction proceeds rapidly because the $\text{H}_2\text{CO}_3$ formed is extremely unstable and decomposes rapidly into water and carbon dioxide, so the reaction goes to completion.
 
 ### 7.5.4 酸 + 金属（活泼金属） (Acid + Metal (Reactive Metals))
 $$\text{Mg}(s) + 2\text{H}^+(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{H}_2(g)$$
@@ -479,20 +479,8 @@ By **Le Chatelier's Principle**:
 - Colour-change interval: pH 3.1 – 4.4
 - Suitable titrations: strong acid – weak base, strong acid – strong base
 - Note: in alkaline solution it is yellow, not orange — the name "methyl orange" comes from its transitional colour (orange) near neutrality, not the stable colour at either end
-**酚酞 (Phenolphthalein)**：
-- 化学本质：三苯甲烷类化合物，弱酸
-- 酸式色：**无色**（pH < 8.2）
-- 碱式色：**粉红色/紫红色**（pH > 10.0）
-- 变色区间：pH 8.2 – 10.0
-- 适用滴定：弱酸-强碱滴定、强酸-强碱滴定
-- 在强碱性条件（pH > 12）下，粉红色会因进一步结构转变而缓慢褪去——这是因为酚酞分子在浓碱中形成了无色的三价阴离子形式
-**Phenolphthalein**:
-- Chemical nature: a triphenylmethane compound, a weak acid
-- Acid colour: **colourless** (pH < 8.2)
-- Base colour: **pink / magenta** (pH > 10.0)
-- Colour-change interval: pH 8.2 – 10.0
-- Suitable titrations: weak acid – strong base, strong acid – strong base
-- In strongly alkaline conditions (pH > 12), the pink colour slowly fades due to a further structural change — the phenolphthalein molecule forms a colourless triply charged anion in concentrated alkali
+**其他指示剂**：实验室中有时也用酚酞（酸中无色、碱中粉红），但它**不是**本考纲列出的指示剂——考纲只列石蕊、百里酚酞、甲基橙。
+**Other indicators.** Phenolphthalein (colourless in acid, pink in alkali) is sometimes met in the laboratory, but it is **not** one of the indicators named in this syllabus — those are litmus, thymolphthalein and methyl orange.
 **石蕊 (Litmus)**：
 - 天然来源：从地衣中提取的混合物
 - 酸式色：**红色**（pH < 5）
@@ -508,15 +496,15 @@ By **Le Chatelier's Principle**:
 **百里酚酞 (Thymolphthalein)**：
 - 酸式色：无色（pH < 9.3）
 - 碱式色：蓝色（pH > 10.5）
-- 适用滴定：弱酸-强碱滴定（当弱酸极弱时，反应恰好完全时的 pH 更高，酚酞变色不够明显，此时改用本指示剂）
+- 适用滴定：弱酸-强碱滴定（当弱酸极弱时，终点 pH 更高，百里酚酞在约 pH 9.5–10.5 的蓝色→无色变化更易观察）
 **Thymolphthalein**:
 - Acid colour: colourless (pH < 9.3)
 - Base colour: blue (pH > 10.5)
-- Suitable titration: weak acid – strong base (when the weak acid is very weak, the pH at the point where the reaction is just complete is higher, so phenolphthalein's colour change may be insufficiently distinct)
+- Suitable titration: weak acid – strong base (when the weak acid is very weak the end-point pH is higher still, and thymolphthalein's change over about pH 9.5 – 10.5 is easier to see than an indicator that changes at a lower pH)
 
 ### 7.6.3 万能指示剂 (Universal Indicator)
-万能指示剂并非单一化合物，而是**多种指示剂的精心配比混合物**。其设计原理基于**协同变色 (cooperative color change)**——各组分指示剂在不同的 pH 区间依次变色，总体呈现出从红到紫的连续色彩渐变。典型的万能指示剂配方包含：甲基橙、甲基红、溴百里酚蓝、酚酞等。
-The universal indicator is not a single compound but a **carefully formulated mixture of several indicators**. Its design principle is based on **cooperative colour change** — each component indicator changes colour successively in a different pH interval, producing an overall continuous colour gradient from red to purple. A typical universal indicator formulation includes methyl orange, methyl red, bromothymol blue, phenolphthalein, etc.
+万能指示剂并非单一化合物，而是**多种指示剂的精心配比混合物**。其设计原理基于**协同变色 (cooperative color change)**——各组分指示剂在不同的 pH 区间依次变色，总体呈现出从红到紫的连续色彩渐变。典型的万能指示剂配方包含：甲基橙、甲基红、溴百里酚蓝等。
+The universal indicator is not a single compound but a **carefully formulated mixture of several indicators**. Its design principle is based on **cooperative colour change** — each component indicator changes colour successively in a different pH interval, producing an overall continuous colour gradient from red to purple. A typical universal indicator formulation includes methyl orange, methyl red and bromothymol blue, etc.
 万能指示剂的优势在于提供了**半定量的 pH 信息**——通过与标准色卡比对，可以估测 pH 值精确到约 0.5 个单位。
 The advantage of the universal indicator is that it provides **semi-quantitative pH information** — by comparing with a standard colour chart, the pH can be estimated to about 0.5 of a unit.
 
@@ -588,7 +576,7 @@ $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ 晶体在完全蒸干时会失去结�
 **关键要点**：
 - $\text{AgNO}_3$ 应避免接触皮肤（会在皮肤上留下黑色斑痕——$\text{Ag}^+$ 被还原为 $\text{Ag}$）
 - $\text{AgCl}$ 见光会分解为银和氯气（$2\text{AgCl} \rightarrow 2\text{Ag} + \text{Cl}_2$），因此应避光保存
-- 洗涤沉淀时用**少量多次**的原则，效率高于大量水少次教
+- 洗涤沉淀时用**少量多次**的原则，效率高于大量水少次数
 
 ### C. 粗盐提纯实验
 
@@ -633,14 +621,14 @@ $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ 晶体在完全蒸干时会失去结�
 1. **洗涤滴定管**：先用自来水冲洗，再用去离子水润洗 2-3 次，最后用待装的 $\text{HCl}$ 溶液润洗 2-3 次（每次约 5 cm³，旋转使液体浸润全管壁，从尖嘴排出）
 2. **装液排气**：将 $\text{HCl}$ 溶液装入滴定管至 0 刻度以上，打开活塞排出尖嘴中的气泡，调整液面至 0.00 cm³
 3. **移取 $\text{NaOH}$ 溶液**：用移液管准确量取 25.00 cm³ $\text{NaOH}$ 溶液，转移至锥形瓶中
-4. **加入指示剂**：向锥形瓶中加入 2-3 滴酚酞指示剂——溶液变为**粉红色**
+4. **加入指示剂**：向锥形瓶中加入 2-3 滴**百里酚酞**指示剂——碱性的 $\text{NaOH}$ 溶液变为**蓝色**
 
 **（2）滴定过程**
 
 5. 将锥形瓶置于滴定管下方，锥形瓶底垫白色瓷板（便于观察颜色变化）
 6. 左手控制滴定管活塞（逐滴滴入 $\text{HCl}$），右手摇动锥形瓶（使溶液充分混合）
-7. 当接近终点时（粉红色变浅但摇匀后立即恢复），改为**半滴操作**——缓慢旋转活塞使半滴溶液悬在尖嘴口，用锥形瓶内壁触碰使其进入溶液
-8. 当溶液颜色从粉红色刚好变为**无色**（摇匀后 30 秒不褪色）时，记录滴定管读数
+7. 当接近终点时（蓝色变浅但摇匀后立即恢复），改为**半滴操作**——缓慢旋转活塞使半滴溶液悬在尖嘴口，用锥形瓶内壁触碰使其进入溶液
+8. 当溶液颜色从蓝色刚好变为**无色**（摇匀后 30 秒内不返蓝）时，记录滴定管读数
 
 **（3）平行实验**
 
@@ -654,7 +642,7 @@ $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ 晶体在完全蒸干时会失去结�
 | 滴定管未用 $\text{HCl}$ 润洗 | $V_{\text{酸}}$ 偏大 | $c_{\text{碱}}$ 偏大 |
 | 锥形瓶用 $\text{NaOH}$ 润洗 | $V_{\text{酸}}$ 偏大 | $c_{\text{碱}}$ 偏大 |
 | 滴定管尖嘴有气泡未排出 | $V_{\text{酸}}$ 偏大 | $c_{\text{碱}}$ 偏大 |
-| 终点判断过早（粉红未完全消失） | $V_{\text{酸}}$ 偏小 | $c_{\text{碱}}$ 偏小 |
+| 终点判断过早（蓝色未完全消失） | $V_{\text{酸}}$ 偏小 | $c_{\text{碱}}$ 偏小 |
 | 终点判断过晚（过量加入） | $V_{\text{酸}}$ 偏大 | $c_{\text{碱}}$ 偏大 |
 | 读数时俯视凹液面 | $V_{\text{酸}}$ 偏小 | $c_{\text{碱}}$ 偏小 |
 | 读数时仰视凹液面 | $V_{\text{酸}}$ 偏大 | $c_{\text{碱}}$ 偏大 |

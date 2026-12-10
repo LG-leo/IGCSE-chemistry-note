@@ -48,12 +48,15 @@ A **mixture** is a substance in which two or more substances are **physically mi
 
 An atom is the smallest particle that retains the chemical properties of an element. Its structure can be likened to a **miniature solar system** — but the physical mechanism is entirely different.
 
-The **nucleus** contains two types of particles:
+The **nucleus** contains two types of particle (protons and neutrons); the electrons occupy the shells outside it. Their relative charges and relative masses are:
 
-- **Proton**: carries a positive charge, relative mass $1$
-- **Neutron**: electrically neutral, relative mass $1$
+| Particle | Relative charge | Relative mass |
+|---|---|---|
+| **Proton** | $+1$ | $1$ |
+| **Neutron** | $0$ (electrically neutral) | $1$ |
+| **Electron** | $-1$ | $\frac{1}{1840}$ (negligible) |
 
-**Electrons** occupy the shells outside the nucleus, carrying a negative charge, with a relative mass of only $\frac{1}{1840}$.
+**Electrons** occupy the shells outside the nucleus; their relative mass is so small that the mass of an atom is taken as the mass of its nucleus.
 
 The electrical neutrality of an atom requires: **number of protons = number of electrons**.
 
@@ -93,11 +96,11 @@ Electrons are arranged around the nucleus in **energy levels**, called **electro
 
 **1. The Aufbau Principle**: Electrons preferentially fill the lowest energy shells, starting from the innermost layer and moving outward.
 
-**2. Shell capacities (proton numbers 1–20)**: the capacities needed at IGCSE are $2, 8, 8, 2$ — e.g. chlorine ($Z = 17$) is $2,8,7$ and calcium ($Z = 20$) is $2,8,8,2$.
+**2. Shell capacities**: the shells hold up to $2, 8, 8, 18$ electrons — e.g. chlorine ($Z = 17$) is $2,8,7$.
 
 **Concrete configurations**: K ($Z = 19$) is $2,8,8,1$, Ca ($Z = 20$) is $2,8,8,2$, Al ($Z = 13$) is $2,8,3$.
 
-**IGCSE-range electron configuration**: For elements with atomic numbers 1–20, the configuration follows the **2, 8, 8** pattern.
+**IGCSE-range electron configuration**: up to $Z = 20$ only the first four shells are used, so the configurations are $2,8,1$ (Na) … $2,8,8,1$ (K) and $2,8,8,2$ (Ca). Never write K as $2,8,8$ — the 19th electron opens a fourth shell.
 
 ### 2.2.6 The Deep Connection Between Electron Configuration and the Periodic Table
 
@@ -204,7 +207,7 @@ Isotopes have a wide range of practical applications:
 3. **Carbon-14 dating**: After an organism dies, the carbon-14 in its body decays at a fixed rate; measuring the remaining proportion of carbon-14 allows the age of fossils or artefacts to be estimated.
 4. **Industrial thickness gauging**: Radiation from a radioactive source is absorbed as it passes through material; measuring the transmitted intensity monitors the thickness of metal sheets, paper, etc.
 
-> **Exam tip**: Multiple-choice questions often test the uses of isotopes with pictures (medical tracers, dating). Remember the three high-frequency examples: **tracers, radiotherapy, carbon-14 dating**.
+> **Scope note**: these uses are background only. Topic 2.3 of the 2026–2028 syllabus examines only the definition and notation of isotopes, why isotopes of an element have the same chemical properties, and the calculation of $A_r$ from isotopic abundances — the uses above are **not** a syllabus learning outcome.
 
 ---
 
@@ -238,6 +241,12 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 
 - Draw **only the outer shell** of each atom or ion
 - Put each ion in **square brackets** with its charge written outside, e.g. $[\text{Na}]^+$ and $[\text{Cl}]^-$
+
+**Worked pattern for a metal + non-metal pair (MgO)**: Mg ($2,8,2$) loses **two** electrons and O ($2,6$) gains **two**, so no sharing and no criss-cross is needed — the *numbers* of electrons no longer match atom-for-atom.
+
+1. Draw Mg as a circle with 2 outer crosses and O as a circle with 6 outer dots.
+2. Move **both** crosses from Mg onto O. Mg is left with an empty third shell (write $[\text{Mg}]^{2+}$, configuration $2,8$); O now has 8 outer electrons ($[\text{O}]^{2-}$).
+3. Write the ions side by side with the charges outside the brackets: the formula is MgO, because $2+$ balances $2-$ with a $1:1$ ratio. The same method gives $[\text{Mg}]^{2+}$ with two $[\text{Cl}]^-$, i.e. $\text{MgCl}_2$.
 
 ### 2.4.4 The Giant Ionic Lattice Structure
 
@@ -290,7 +299,7 @@ The **fundamental driving force** for bonding is the same as for ionic bonding: 
 **Triple Bond**: three shared pairs of electrons:
 - $\text{N} \equiv \text{N}$ (nitrogen)
 
-**Molecules required by the syllabus**: $\text{H}_2$, $\text{Cl}_2$, $\text{H}_2\text{O}$ (2 O–H bonds), $\text{CH}_4$ (4 C–H), $\text{NH}_3$ (3 N–H), $\text{HCl}$ (1 H–Cl); supplement: $\text{CH}_3\text{OH}$, $\text{C}_2\text{H}_4$ (C=C).
+**Molecules required by the syllabus** — Core: $\text{H}_2$, $\text{Cl}_2$, $\text{H}_2\text{O}$ (2 O–H bonds), $\text{CH}_4$ (4 C–H), $\text{NH}_3$ (3 N–H), $\text{HCl}$ (1 H–Cl); Supplement: $\text{CH}_3\text{OH}$, $\text{C}_2\text{H}_4$ (C=C), $\text{O}_2$ (O=O), $\text{CO}_2$ (O=C=O), $\text{N}_2$ (N≡N).
 
 ### 2.5.3 Key Principles of Dot-and-Cross Diagrams for Covalent Molecules
 
@@ -300,6 +309,16 @@ When drawing dot-and-cross diagrams for covalent molecules, the following core p
 2. **A shared pair consists of one electron from each atom** (in a normal covalent bond)
 3. The total number of electrons around each atom (including shared ones) must achieve a noble gas configuration
 4. Electrons not involved in covalent bonds exist as **lone pairs**
+
+**Worked pattern 1 — H₂O**: O ($2,6$) needs 2 more electrons, each H ($1$) needs 1. Draw O in the centre with 6 outer dots, place one H on each side contributing one cross, and let **one dot + one cross** form each shared pair.
+
+- O then has 8 outer electrons (2 shared pairs + **2 lone pairs**), each H has 2.
+- Draw the shared pairs **between** the atoms and the lone pairs on the side of the O away from the bonds.
+
+**Worked pattern 2 — CH₄**: C ($2,4$) needs 4 more electrons and each of the 4 H atoms needs 1, so there are **4 single bonds** and **no lone pairs** on carbon.
+
+- Arrange the four H atoms around C; each bond is one cross (from H) + one dot (from C).
+- C ends with 8 outer electrons, each H with 2. The same logic gives **N≡N** (3 shared pairs, 1 lone pair per N) and **O=C=O** (2 double bonds, 2 lone pairs per O).
 
 ### 2.5.4 The Nature of Intermolecular Forces
 
@@ -395,9 +414,9 @@ The mechanism of thermal conduction: delocalized electrons move rapidly through 
 
 When an external force is applied to a metal, the **layers of positive ions can slide relative to one another**, but the metallic bond is not broken. The reason is that the **electron sea is fluid** — even when the ions change positions, the delocalized electrons can still redistribute themselves around the ions, maintaining the electrostatic attraction. This contrasts sharply with the brittleness of ionic compounds.
 
-**(4) High Melting and Boiling Points**
+**(4) Melting and Boiling Points**
 
-Metallic bonds are **strong interactions**; melting requires a large amount of energy to overcome the attraction between the metal ions and the electron sea.
+Melting requires energy to overcome the attraction between the metal ions and the electron sea, so melting points **vary widely** with the strength of the metallic bond: mercury is liquid at room temperature, sodium melts at 98 °C, but copper melts at 1085 °C. There is no single "high" value for metals.
 
 ---
 

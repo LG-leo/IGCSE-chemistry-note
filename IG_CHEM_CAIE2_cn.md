@@ -55,14 +55,14 @@ A **mixture** is a substance in which two or more substances are **physically mi
 ### 2.2.1 原子的内部世界 (The Inner World of the Atom)
 原子是保持元素化学性质的最小粒子，其结构可以类比为**一个微缩的太阳系**——但物理机制完全不同。
 An atom is the smallest particle that retains the chemical properties of an element. Its structure can be likened to a **miniature solar system** — but the physical mechanism is entirely different.
-**原子核**内含两种粒子：
-The **nucleus** contains two types of particles:
-- **质子（Proton）**：带正电荷，相对质量 $1$
-- **中子（Neutron）**：电中性，相对质量 $1$
-- **Proton**: carries a positive charge, relative mass $1$
-- **Neutron**: electrically neutral, relative mass $1$
-**电子（Electron）** 在核外的壳层中运动，带负电荷，相对质量仅为 $\frac{1}{1840}$。
-**Electrons** occupy the shells outside the nucleus, carrying a negative charge, with a relative mass of only $\frac{1}{1840}$.
+**原子核**内含两种粒子，电子在核外运动。三者的相对电荷与相对质量如下表：
+The **nucleus** contains two types of particles; the electrons occupy the shells outside it. Their relative charges and relative masses are:
+
+| 粒子 Particle | 相对电荷 Relative charge | 相对质量 Relative mass |
+|---|---|---|
+| 质子 Proton | $+1$ | $1$ |
+| 中子 Neutron | $0$（电中性 neutral） | $1$ |
+| 电子 Electron | $-1$ | $\frac{1}{1840}$（可忽略 negligible） |
 原子整体的电中性要求：**质子数 = 电子数**。
 The electrical neutrality of an atom requires: **number of protons = number of electrons**.
 
@@ -101,13 +101,13 @@ Electrons are arranged around the nucleus in **energy levels**, called **electro
 **How electrons fill the shells**:
 **1. 能量最低原理**：电子优先填充能量最低的壳层，从内层开始逐层向外填充。
 **1. The Aufbau Principle**: Electrons preferentially fill the lowest energy shells, starting from the innermost layer and moving outward.
-**2. 各壳层容量（原子序数 1–20）**：IGCSE 用到的容量为 $2, 8, 8, 2$——例如氯（$Z = 17$）为 $2,8,7$，钙（$Z = 20$）为 $2,8,8,2$。
-**2. Shell capacities (proton numbers 1–20)**: the capacities needed at IGCSE are $2, 8, 8, 2$ — e.g. chlorine ($Z = 17$) is $2,8,7$ and calcium ($Z = 20$) is $2,8,8,2$.
+**2. 各壳层容量**：各壳层最多容纳 $2, 8, 8, 18$ 个电子——例如氯（$Z = 17$）为 $2,8,7$。
+**2. Shell capacities**: the shells hold up to $2, 8, 8, 18$ electrons — e.g. chlorine ($Z = 17$) is $2,8,7$.
 **具体实例**：钾（$Z = 19$）为 $2,8,8,1$，钙（$Z = 20$）为 $2,8,8,2$，铝（$Z = 13$）为 $2,8,3$。
 **Concrete configurations**: K ($Z = 19$) is $2,8,8,1$, Ca ($Z = 20$) is $2,8,8,2$, Al ($Z = 13$) is $2,8,3$.
 
-**IGCSE 范围的电子排布**：对于原子序数 1-20 的元素，排布遵循 **2, 8, 8** 模式。
-**IGCSE-range electron configuration**: For elements with atomic numbers 1–20, the configuration follows the **2, 8, 8** pattern.
+**IGCSE 范围的电子排布**：$Z \le 20$ 只用到前四个壳层，故排布为 $2,8,1$（Na）……$2,8,8,1$（K）、$2,8,8,2$（Ca）。**K 不能写成 $2,8,8$**——第 19 个电子开启了第四壳层。
+**IGCSE-range electron configuration**: up to $Z = 20$ only the first four shells are used: $2,8,1$ (Na) … $2,8,8,1$ (K), $2,8,8,2$ (Ca). Never write K as $2,8,8$ — the 19th electron opens a fourth shell.
 
 ### 2.2.6 电子排布与周期表的深层关联 (The Deep Connection Between Electron Configuration and the Periodic Table)
 元素周期表的精妙结构直接源于**电子壳层的排布规律**：
@@ -117,33 +117,31 @@ The exquisite structure of the Periodic Table directly stems from the **rules of
 - 如 Na（$2,8,1$）在第三周期，因为有 3 个壳层被占据
 - 在同一周期内从左到右，**最外层电子数逐渐增加**，导致金属性减弱、非金属性增强
 **The Essence of a Period**:
+- **The period number** = the **number of electron shells occupied** in that element's atoms
+- For example, Na ($2,8,1$) is in Period 3 because it has 3 occupied shells
+- Moving from left to right within a period, the **number of outer-shell electrons gradually increases**, causing a decrease in metallic character and an increase in non-metallic character
+
 **族（Group）的本质**：
 - **主族数（I-VII）** = **最外层电子数**
 - 同族元素的最外层电子数相同，因此**化学性质相似**
 - 例如：第 I 族元素（Li, Na, K）最外层均为 1 个电子，都倾向于失去这 1 个电子形成 +1 价阳离子
-- **The period number** = the **number of electron shells occupied** in that element's atoms
-- For example, Na ($2,8,1$) is in Period 3 because it has 3 occupied shells
-- Moving from left to right within a period, the **number of outer-shell electrons gradually increases**, causing a decrease in metallic character and an increase in non-metallic character
+**The Essence of a Group**:
+- **The main group number (I–VII)** = the **number of outer-shell electrons**
+- Elements in the same group have the same number of outer-shell electrons, and therefore **similar chemical properties**
+- For example: Group I elements (Li, Na, K) all have 1 outer-shell electron, and all tend to lose this electron to form +1 cations
+
 **第 VIII 族（稀有气体）的特殊地位**：
 - 最外层电子全满（He 为 2，其他为 8）
 - 这种**满电子壳层构型**在能量上**极其稳定**
 - 因此稀有气体**极不活泼**，几乎不形成化学键
 - 其他元素通过**失去、获得或共享电子**来达到类似稀有气体的电子构型——这就是**八隅体规则（Octet Rule）** 的本质
-**The Essence of a Group**:
-$$ \text{八隅体规则：原子倾向于获得、失去或共享电子，使最外层达到 8 个电子（或 2 个电子，如 H, He）} $$
-- **The main group number (I–VII)** = the **number of outer-shell electrons**
-- Elements in the same group have the same number of outer-shell electrons, and therefore **similar chemical properties**
-- For example: Group I elements (Li, Na, K) all have 1 outer-shell electron, and all tend to lose this electron to form +1 cations
-
-
 **The Special Status of Group VIII (Noble Gases)**:
-
-
 - The outermost shell is completely filled (He has 2; others have 8)
 - This **filled-shell configuration** is **extremely stable** in terms of energy
 - Therefore, noble gases are **highly unreactive**, forming almost no chemical bonds
 - Other elements achieve a similar noble gas configuration by **losing, gaining, or sharing electrons** — this is the essence of the **Octet Rule**
 
+$$ \text{八隅体规则：原子倾向于获得、失去或共享电子，使最外层达到 8 个电子（或 2 个电子，如 H, He）} $$
 
 $$ \text{The Octet Rule: Atoms tend to gain, lose, or share electrons to achieve 8 outer-shell electrons (or 2, for H and He)} $$
 
@@ -217,7 +215,7 @@ $$A_r = \frac{\sum (\text{mass of isotope}_i \times \% \text{ abundance of isoto
 用更数学化的方式表达：
 Expressed more mathematically:
 $$A_r = \frac{m_1 \times a_1 + m_2 \times a_2 + m_3 \times a_3 + \cdots}{a_1 + a_2 + a_3 + \cdots}$$
-其中 $a_i$ 是同位素的质量数（或精确原子质量），$a_i$ 是该同位素的丰度（百分比或分数形式）。
+其中 $m_i$ 是该同位素的质量数（或精确质量），$a_i$ 是该同位素的丰度（百分比或分数形式）。
 where $m_i$ is the mass number (or precise atomic mass) of the isotope, and $a_i$ is the abundance of that isotope (as a percentage or fraction).
 **加权平均的直观理解**：想象一个班级里，有的学生体重 12 kg，有的体重 13 kg，有的体重 14 kg。如果 98.9% 的学生是 12 kg，1.1% 是 13 kg，那么"平均体重"会非常接近 12 kg，而不是三个数字的简单平均。同位素的情况与此完全相同。
 **An intuitive understanding of weighted averages**: Imagine a class where some students weigh 12 kg, some weigh 13 kg, and some weigh 14 kg. If 98.9% of the students weigh 12 kg and only 1.1% weigh 13 kg, the "average weight" will be very close to 12 kg, not the simple average of the three numbers. The situation with isotopes is exactly the same.
@@ -240,8 +238,8 @@ Isotopes have a wide range of practical applications:
 2. **Radiotherapy**: Radioactive isotopes such as cobalt-60 emit radiation that can kill cancer cells, used in cancer treatment.
 3. **Carbon-14 dating**: After an organism dies, the carbon-14 in its body decays at a fixed rate; measuring the remaining proportion of carbon-14 allows the age of fossils or artefacts to be estimated.
 4. **Industrial thickness gauging**: Radiation from a radioactive source is absorbed as it passes through material; measuring the transmitted intensity monitors the thickness of metal sheets, paper, etc.
-> **考点提示**：选择题常以"同位素的应用"配图出题（如医学示踪、测年），记住**示踪剂、放疗、碳-14 测年**三个高频例子即可。
-> **Exam tip**: Multiple-choice questions often test the uses of isotopes with pictures (medical tracers, dating). Remember the three high-frequency examples: **tracers, radiotherapy, carbon-14 dating**.
+> **范围说明**：以上用途仅为背景知识。2026–2028 考纲 2.3 只考同位素的定义与符号、同位素化学性质相同的原因、以及由丰度计算 $A_r$——**同位素的用途不是考纲要求**。
+> **Scope note**: these uses are background only. Topic 2.3 of the 2026–2028 syllabus examines only the definition and notation of isotopes, why isotopes of an element have the same chemical properties, and the calculation of $A_r$ from isotopic abundances — the uses above are **not** a syllabus learning outcome.
 
 ## 2.4 离子与离子键（Ions and Ionic Bonds）
 
@@ -272,6 +270,12 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 **The core of a dot-and-cross diagram**: using dots and crosses to represent electrons from different atoms, clearly showing the **transfer process** and the final electron configuration of each ion. The brilliance of this diagrammatic method is that it shows not only the result but also the **origin and destination of the electrons**.
 - 只画出每个原子或离子的**最外层**电子
 - 将每个离子写在**方括号**内，电荷标在括号右上角，如 $[\text{Na}]^+$、$[\text{Cl}]^-$
+
+**金属 + 非金属配对的示范（MgO）**：Mg（$2,8,2$）失去**两个**电子，O（$2,6$）得到**两个**电子，电子数不再一对一匹配。
+
+1. 画 Mg 圆（外层 2 个叉）与 O 圆（外层 6 个点）。
+2. 把 Mg 的**两个**叉都移到 O 上。Mg 剩下空的第三壳层，写成 $[\text{Mg}]^{2+}$（排布 $2,8$）；O 外层满 8 个，写成 $[\text{O}]^{2-}$。
+3. 两离子并列写出，$2+$ 与 $2-$ 在 $1:1$ 时平衡，故化学式为 MgO；同理写成 $[\text{Mg}]^{2+}$ 与两个 $[\text{Cl}]^-$，即 $\text{MgCl}_2$。
 
 ### 2.4.4 离子化合物的巨晶格结构 (The Giant Ionic Lattice Structure)
 离子化合物并不以**单个离子对**的形式存在，而是形成**巨大的三维晶格（Giant Ionic Lattice）**。
@@ -332,8 +336,8 @@ The **fundamental driving force** for bonding is the same as for ionic bonding: 
 - $\text{N} \equiv \text{N}$（氮气）
 **Triple Bond**: three shared pairs of electrons:
 - $\text{N} \equiv \text{N}$ (nitrogen)
-**常见分子**：$\text{H}_2$、$\text{Cl}_2$、$\text{H}_2\text{O}$（2 个 O–H 键）、$\text{CH}_4$（4 个 C–H）、$\text{NH}_3$（3 个 N–H）、$\text{HCl}$（1 个 H–Cl 键）；Supplement：$\text{CH}_3\text{OH}$、$\text{C}_2\text{H}_4$（C=C）。
-**Molecules required by the syllabus**: $\text{H}_2$, $\text{Cl}_2$, $\text{H}_2\text{O}$ (2 O–H bonds), $\text{CH}_4$ (4 C–H), $\text{NH}_3$ (3 N–H), $\text{HCl}$ (1 H–Cl); supplement: $\text{CH}_3\text{OH}$, $\text{C}_2\text{H}_4$ (C=C).
+**考纲要求的分子**——Core：$\text{H}_2$、$\text{Cl}_2$、$\text{H}_2\text{O}$（2 个 O–H 键）、$\text{CH}_4$（4 个 C–H）、$\text{NH}_3$（3 个 N–H）、$\text{HCl}$（1 个 H–Cl 键）；Supplement：$\text{CH}_3\text{OH}$、$\text{C}_2\text{H}_4$（C=C）、$\text{O}_2$（O=O）、$\text{CO}_2$（O=C=O）、$\text{N}_2$（N≡N）。
+**Molecules required by the syllabus** — Core: $\text{H}_2$, $\text{Cl}_2$, $\text{H}_2\text{O}$ (2 O–H bonds), $\text{CH}_4$ (4 C–H), $\text{NH}_3$ (3 N–H), $\text{HCl}$ (1 H–Cl); Supplement: $\text{CH}_3\text{OH}$, $\text{C}_2\text{H}_4$ (C=C), $\text{O}_2$ (O=O), $\text{CO}_2$ (O=C=O), $\text{N}_2$ (N≡N).
 
 ### 2.5.3 点叉图的关键原理 (Key Principles of Dot-and-Cross Diagrams for Covalent Molecules)
 绘制共价分子的点叉图时，需要理解的核心原则：
@@ -347,10 +351,20 @@ When drawing dot-and-cross diagrams for covalent molecules, the following core p
 3. The total number of electrons around each atom (including shared ones) must achieve a noble gas configuration
 4. Electrons not involved in covalent bonds exist as **lone pairs**
 
+**示范 1 —— H₂O**：O（$2,6$）还需 2 个电子，每个 H（$1$）还需 1 个。O 画在中间、外层 6 个点，两侧各放一个 H（提供 1 个叉），**一个点 + 一个叉**构成一对共用电子对。
+
+- O 最终有 8 个外层电子（2 对共用 + **2 对孤对**），每个 H 有 2 个。
+- 共用电子对画在两原子**之间**，孤对画在背离成键方向的一侧。
+
+**示范 2 —— CH₄**：C（$2,4$）还需 4 个电子，4 个 H 各需 1 个，故有 **4 个单键**、碳上**无孤对**。
+
+- 4 个 H 围绕 C 排布；每根键由一个叉（来自 H）+ 一个点（来自 C）组成。
+- C 最终 8 个外层电子，每个 H 有 2 个。同一逻辑可写 **N≡N**（3 对共用、每个 N 1 对孤对）与 **O=C=O**（2 个双键、每个 O 2 对孤对）。
+
 ### 2.5.4 分子间作用力的本质 (The Nature of Intermolecular Forces)
 简单分子化合物具有**低熔点和沸点**，其根本原因不在于分子内（共价键很强），而在于**分子之间**的作用力较弱。
 Simple molecular compounds have **low melting and boiling points**. The fundamental reason lies not within the molecules (covalent bonds are strong) but in the **weak forces between molecules**.
-分子间作用力就是分子之间**微弱的作用力**。
+分子间作用力就是分子之间**微弱的作用力**（考纲不要求具体的分子间作用力类型）。
 The intermolecular forces are simply the **weak forces between molecules** (*specific types of intermolecular forces are **not** required*).
 **关键理解**：熔化或沸腾简单分子化合物时，需要**打破分子间作用力**，而非分子内的共价键。分子间作用力远弱于共价键，因此熔沸点低。
 **Key insight**: When melting or boiling a simple molecular compound, one must break **intermolecular forces**, not the covalent bonds within the molecules. Intermolecular forces are far weaker than covalent bonds, hence the low melting and boiling points.
@@ -359,7 +373,7 @@ The intermolecular forces are simply the **weak forces between molecules** (*spe
 
 ## 2.6 巨型共价结构（Giant Covalent Structures）
 
-### 2.6.1 钻石（Diamond）
+### 2.6.1 金刚石（Diamond）
 **结构特征**：
 - 每个碳原子通过**共价键**与 4 个相邻碳原子相连
 - 形成**正四面体**三维网络
@@ -377,7 +391,7 @@ The intermolecular forces are simply the **weak forces between molecules** (*spe
 - **High melting point** (approximately 3550°C): For the same reason as above — melting requires providing enough energy to break the enormous number of covalent bonds
 - **Non-conductive**: All outer-shell electrons are **localized in covalent bonds**; there are no freely moving electrons
 **用途与结构的关联**：
-- 切割工具：利用其极端的**硬度**，钻石刀刃可以切开几乎任何物质
+- 切割工具：利用其极端的**硬度**，金刚石刀刃可以切开几乎任何物质
 **Connection between use and structure**:
 - Cutting tools: exploiting its extreme **hardness**; diamond-edged tools can cut through almost any substance
 
@@ -407,8 +421,8 @@ The intermolecular forces are simply the **weak forces between molecules** (*spe
 - Lubricant: exploiting the ease of interlayer sliding
 - Electrodes: exploiting its **electrical conductivity** and **chemical stability** (does not react with the electrolyte)
 
-### 2.6.3 钻石与石墨的对比启示 (The Contrast Between Diamond and Graphite — A Revelation)
-钻石和石墨都由**纯碳**组成，但性质天差地别。这一对比深刻说明了化学中的一个核心原理：**结构决定性质（Structure Determines Properties）**。同样的原子，仅仅因为排列方式不同，就能产生性质迥异的物质。这就是**同素异形体（Allotropes）** 的概念。
+### 2.6.3 金刚石与石墨的对比启示 (The Contrast Between Diamond and Graphite — A Revelation)
+金刚石和石墨都由**纯碳**组成，但性质天差地别。这一对比深刻说明了化学中的一个核心原理：**结构决定性质（Structure Determines Properties）**。同样的原子，仅仅因为排列方式不同，就能产生性质迥异的物质。这就是**同素异形体（Allotropes）** 的概念。
 Diamond and graphite are both composed of **pure carbon**, yet their properties are vastly different. This contrast profoundly illustrates a core principle of chemistry: **structure determines properties**. The same atoms, simply arranged differently, can produce substances with radically different properties. This is the concept of **allotropes**.
 
 ### 2.6.4 二氧化硅（Silicon(IV) Oxide, $\text{SiO}_2$） (Silicon(IV) Oxide ($\text{SiO}_2$))
@@ -420,7 +434,7 @@ Diamond and graphite are both composed of **pure carbon**, yet their properties 
 - Each silicon atom is covalently bonded to 4 oxygen atoms
 - Each oxygen atom is bonded to 2 silicon atoms (acting as a "bridge")
 - Forms a three-dimensional covalent network
-**与钻石的相似性**：
+**与金刚石的相似性**：
 - 均为**巨型共价结构**
 - 均为**极硬、高熔点**
 - 均为**不导电**
@@ -461,10 +475,10 @@ The mechanism of thermal conduction: delocalized electrons move rapidly through 
 **(3) Ductility and Malleability**
 当外力施加于金属时，**正离子层可以相对滑动**，但金属键不会被破坏。原因在于**电子海是流动的**——即使离子位置改变，离域电子依然能够围绕离子重新分布，保持静电吸引力不变。这与离子化合物的脆性形成鲜明对比。
 When an external force is applied to a metal, the **layers of positive ions can slide relative to one another**, but the metallic bond is not broken. The reason is that the **electron sea is fluid** — even when the ions change positions, the delocalized electrons can still redistribute themselves around the ions, maintaining the electrostatic attraction. This contrasts sharply with the brittleness of ionic compounds.
-**（4）高熔点和沸点**
-**(4) High Melting and Boiling Points**
-金属键是**强相互作用**，熔化需要大量能量来破坏金属离子与电子海之间的吸引力。
-Metallic bonds are **strong interactions**; melting requires a large amount of energy to overcome the attraction between the metal ions and the electron sea.
+**（4）熔点和沸点**
+**(4) Melting and Boiling Points**
+熔化需要能量破坏金属离子与电子海之间的吸引力，因此**熔沸点随金属键强弱差别很大**：汞在室温下是液体，钠的熔点为 98 ℃，铜则为 1085 ℃——金属没有统一的“高熔点”。
+Melting requires energy to overcome the attraction between the metal ions and the electron sea, so melting points **vary widely** with the strength of the metallic bond: mercury is liquid at room temperature, sodium melts at 98 °C, but copper melts at 1085 °C. There is no single "high" value for metals.
 
 ## ★ Topic 2 核心思想总结
 
@@ -477,7 +491,7 @@ Topic 2 建立了一个从**原子尺度**理解物质世界的完整框架：
 | **2.3** | 同一元素有不同质量？ | 同位素：质子数相同，中子数不同，化学性质相同 |
 | **2.4** | 金属与非金属如何结合？ | 电子转移 → 形成离子 → 静电引力形成离子键 → 巨晶格 |
 | **2.5** | 非金属之间如何结合？ | 电子共享 → 共价键 → 形成分子 → 弱分子间作用力 |
-| **2.6** | 碳的两种面貌为何不同？ | 同种原子，不同排列 → 钻石（三维网络）vs 石墨（层状+离域电子）|
+| **2.6** | 碳的两种面貌为何不同？ | 同种原子，不同排列 → 金刚石（三维网络）vs 石墨（层状+离域电子）|
 | **2.7** | 金属为什么独特？ | 正离子 + 离域电子海 → 导电导热延展的综合性能 |
 
 **贯穿全章的核心理念**：化学键的形成源于原子对**稳定电子构型**的追求，而不同的键合方式（离子键、共价键、金属键）造就了不同物质的宏观性质。理解**微观结构与宏观性质之间的因果关系**，是掌握化学思维的关键。

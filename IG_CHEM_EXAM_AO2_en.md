@@ -80,12 +80,12 @@ Given a structure diagram → deduce properties → match uses.
 
 Given a series of test results on an unknown → deduce the components → write ionic equations.
 
-| Test result chain | Topics involved | Deduced conclusion |
-|-----------|---------|---------|
-| Flame test **yellow** (Na⁺) + acidified AgNO₃ gives a **white** precipitate (Cl⁻) + acid gives a gas that turns limewater **milky** (CO₃²⁻) | 12.5 | Mixture contains NaCl and Na₂CO₃ |
-| NaOH gives a **white** precipitate that **dissolves in excess NaOH** (amphoteric) + no characteristic flame colour + the precipitate is **insoluble in excess ammonia** | 12.5 | Al³⁺ (Zn²⁺ would dissolve in excess ammonia) |
-| NaOH gives a **red-brown** precipitate (Fe³⁺) + yellow flame (Na⁺) | 12.5 | Fe³⁺ and Na⁺ present (e.g. a mixture of FeCl₃ and NaCl) |
-| Acid gives a gas that turns limewater **milky** + Ba(NO₃)₂ after acidification gives a **white** precipitate insoluble in acid | 12.5 | Contains CO₃²⁻ and SO₄²⁻ (e.g. Na₂CO₃ + Na₂SO₄) |
+| Test result chain | Topics involved | Deduced conclusion | Ionic equation to write |
+|-----------|---------|---------|---------|
+| Flame test **yellow** (Na⁺) + acidified AgNO₃ gives a **white** precipitate (Cl⁻) + acid gives a gas that turns limewater **milky** (CO₃²⁻) | 12.5 | Mixture contains NaCl and Na₂CO₃ | $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$ |
+| NaOH gives a **white** precipitate that **dissolves in excess NaOH** (amphoteric) + no characteristic flame colour + the precipitate is **insoluble in excess ammonia** | 12.5 | Al³⁺ (Zn²⁺ would dissolve in excess ammonia) | $\text{Al}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Al(OH)}_3(s)$ |
+| NaOH gives a **red-brown** precipitate (Fe³⁺) + yellow flame (Na⁺) | 12.5 | Fe³⁺ and Na⁺ present (e.g. a mixture of FeCl₃ and NaCl) | $\text{Fe}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Fe(OH)}_3(s)$ |
+| Acid gives a gas that turns limewater **milky** + Ba(NO₃)₂ after acidification gives a **white** precipitate insoluble in acid | 12.5 | Contains CO₃²⁻ and SO₄²⁻ (e.g. Na₂CO₃ + Na₂SO₄) | $\text{CO}_3^{2-}(aq) + 2\text{H}^+(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g)$; $\text{Ba}^{2+}(aq) + \text{SO}_4^{2-}(aq) \rightarrow \text{BaSO}_4(s)$ |
 
 ---
 
@@ -191,7 +191,7 @@ The first AO2 requirement: **translate information from one form to another** (t
 |---------|---------|------|-----------|
 | Data table → graph | 6.2 + 12.1 | Plot rate experiment data | Axes labelled with quantity and unit, points plotted, line of best fit |
 | Graph → verbal trend | 6.2 | Describe and explain the curve | First "as X increases, Y increases/decreases", then explain why |
-| Graph → conclusion | 12.4 | Read the plateau of a melting or boiling curve | Quote specific values from the graph |
+| Graph → conclusion | 1.1 + 12.4 | Read the plateau of a melting or boiling curve | Quote specific values from the graph |
 
 ---
 

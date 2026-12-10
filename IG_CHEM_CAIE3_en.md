@@ -16,7 +16,7 @@ A chemical formula describes the composition of a substance. It carries the foll
 Chemical formulae exist at two core levels: the **Molecular Formula** and the **Empirical Formula**.
 
 **Formulae you must know**:
-Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$.
+Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and all the halogens — $\text{F}_2$, $\text{Cl}_2$, $\text{Br}_2$, $\text{I}_2$.
 
 | Substance | Formula |
 |---|---|
@@ -69,7 +69,7 @@ The molecular formula **presupposes that the substance exists as discrete molecu
 
 ### 3.1.3 Empirical Formula
 
-**Definition**: The empirical formula represents the **simplest whole-number ratio** of the different atoms in a compound.
+**Definition**: The empirical formula represents the **simplest whole-number ratio** of the different atoms **or ions** in a compound.
 
 The empirical formula does not answer the question "how many atoms are in one molecule?" but rather "what is the simplest proportional relationship between these atoms?"
 
@@ -135,7 +135,13 @@ State symbols provide **phase information** about the reaction, which is essenti
 **Level 5 — Ionic Equation**:
 For reactions occurring in aqueous solution, soluble ionic compounds are dissociated into their constituent ions, and **spectator ions** (ions that do not participate in the reaction) are cancelled out. Only the ions that actually participate in the chemical change are shown.
 
-The profound significance of the ionic equation is that it reveals the **chemical essence** of the reaction — regardless of the specific form of the reactants, as long as the participating ions are the same, the ionic equation is identical. This is why the essence of all neutralisation reactions is:
+The profound significance of the ionic equation is that it reveals the **chemical essence** of the reaction — regardless of the specific form of the reactants, as long as the participating ions are the same, the ionic equation is identical.
+
+**Two worked procedures**
+- *Precipitation* — $\text{AgNO}_3(aq) + \text{NaCl}(aq) \rightarrow \text{AgCl}(s) + \text{NaNO}_3(aq)$. Split the soluble salts into ions: $\text{Ag}^+ + \text{NO}_3^- + \text{Na}^+ + \text{Cl}^- \rightarrow \text{AgCl}(s) + \text{Na}^+ + \text{NO}_3^-$. $\text{Na}^+$ and $\text{NO}_3^-$ appear unchanged on both sides (spectator ions), so cancel them: $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$.
+- *Metal + acid* — $\text{Mg}(s) + 2\text{HCl}(aq) \rightarrow \text{MgCl}_2(aq) + \text{H}_2(g)$ becomes $\text{Mg}(s) + 2\text{H}^+(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{H}_2(g)$; $\text{Cl}^-$ is the spectator ion and the metal is written as the atom, not as an ion.
+
+This is why the essence of all neutralisation reactions is:
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 
@@ -291,9 +297,9 @@ $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 $V = n \times 24\text{ dm}^3\text{mol}^{-1} = 0.25\text{ mol} \times 24\text{ dm}^3\text{mol}^{-1}$
 $V = 6.0\text{ dm}^3$ (2 s.f.)
 
-### 3.3.5 Concentration of Solutions: Three Expressions and Their Relationships
+### 3.3.5 Concentration of Solutions: Two Expressions and Their Conversion
 
-Concentration describes "how much solute is contained in a given amount of solvent." There are three common ways to express it:
+Concentration describes **how much solute is dissolved in a given volume of solution** (not in a given amount of solvent). Two expressions are used:
 
 **(1) Mass Concentration (g/dm³)**
 
@@ -385,7 +391,7 @@ $n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$ (2 s.f.)
 
 Titration is a precise quantitative analytical technique that determines the unknown concentration of a solution by measuring the volume of a solution of known concentration required to react completely with it.
 
-**Basic Principle**: At the **end-point**, the acid and base have exactly neutralised each other.
+**Basic Principle**: at the end-point the acid and the base have reacted completely in the mole ratio shown by the equation; the indicator is chosen so that this point coincides with the colour change.
 
 For the reaction: $a\text{A} + b\text{B} \rightarrow \text{products}$
 
@@ -631,8 +637,8 @@ $$\text{Empirical formula} = \text{MgO}$$
 - Not cooled in a desiccator — anhydrous $\text{CuSO}_4$ absorbs moisture from the air → $m_{\text{anhydrous}}$ too large → $x$ too small
 - Heating too strongly causes $\text{CuSO}_4$ to decompose (forming CuO and $\text{SO}_3$) → $m_{\text{anhydrous}}$ too small → $x$ too large
 
-### C. Determining the Oxygen Content of Water — Electrolysis Experiment
+### C. Note on the Electrolysis of Water
 
-See the electrolysis-of-water experiment in Topic 4 (not repeated here).
+The electrolysis of water (Topic 4) can be used to show **qualitatively** that water contains hydrogen and oxygen — the gas volume ratio is 2 : 1 — but it is **not** used as a quantitative determination of the oxygen content of water.
 
 ---

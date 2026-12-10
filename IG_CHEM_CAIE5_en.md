@@ -61,7 +61,7 @@ Enthalpy (H)
   ↑
   |    ┌──── Reactants
   |    │
-  |    │      ↘        ──── Activated Complex (Transition State)
+  |    │      ↘        ──── top of the barrier
   |    │        ↘      │
   |    │          ↘    │  Eₐ (Activation Energy)
   |    │            ↘  │
@@ -77,9 +77,9 @@ Enthalpy (H)
 Key features:
 - **Reactants**: The energy level at the start of the reaction
 - **Products**: The energy level at the end of the reaction (lower than reactants)
-- **Activation Energy ($E_a$)** : The energy difference from reactants to the transition state
+- **Activation Energy ($E_a$)** : The energy difference from the reactants to the top of the barrier
 - **Enthalpy Change ($\Delta H$)** : The energy difference between products and reactants (negative)
-- **Transition State**: The highest energy point, where old bonds are partially broken and new bonds are partially formed
+- **Top of the barrier**: the highest point of the curve, where old bonds are partially broken and new bonds are partially formed
 
 ### 5.3.3 Energy Diagram for Endothermic Reactions
 
@@ -107,7 +107,9 @@ Enthalpy (H)
 Key differences:
 - The energy level of products is **higher** than that of reactants
 - $\Delta H$ is **positive**
-- The transition state is still at the highest energy point
+- The top of the barrier is still the highest energy point
+
+> **Exam note**: a Paper 4 diagram only has to be labelled with **reactants, products, ΔH and Eₐ** — the name of the top of the barrier is not required.
 
 ---
 
@@ -117,7 +119,7 @@ Key differences:
 
 **Activation Energy ($E_a$)** is the **minimum energy barrier** that must be overcome for a chemical reaction to occur. More precisely, it is the **minimum kinetic energy** that reactant molecules must possess for their collisions to result in effective bond rearrangement.
 
-$$E_a = E_{\text{transition state}} - E_{\text{reactants}}$$
+$$E_a = E_{\text{top of the barrier}} - E_{\text{reactants}}$$
 
 ### 5.4.2 Why is Activation Energy Necessary?
 
@@ -180,6 +182,8 @@ It is worth noting that the same type of chemical bond has slightly different st
 
 Therefore, chemistry commonly uses **Mean Bond Enthalpy**, which is the **average** of bond energies of the same bond type across different molecules. Mean bond enthalpies provide convenience for approximate calculations, but this also means there may be minor discrepancies between calculated results and precise experimental values.
 
+> **Exam note**: in an exam the mean bond energies are **given in the question** — you are never asked to work out an average yourself.
+
 ### 5.5.3 The Energy Balance of Bond Breaking and Bond Formation
 
 This is the **most central principle** of chemical energy, and it requires deep understanding:
@@ -219,7 +223,7 @@ $$\text{Reactants} \xrightarrow{\text{Step 1: Break all bonds}} \text{Individual
 - Step 1 enthalpy change $\Delta H_1 = +\sum E(\text{bonds broken})$ (endothermic)
 - Step 2 enthalpy change $\Delta H_2 = -\sum E(\text{bonds formed})$ (exothermic)
 
-Since enthalpy is a state function (path-independent),
+Adding the two steps gives the same overall change (the route taken does not matter),
 
 $$\Delta H = \Delta H_1 + \Delta H_2 = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 

@@ -5,10 +5,8 @@
 ## 10.1 水（Water）
 
 ### 10.1.1 水的化学本质与分子结构 (The Chemical Nature and Molecular Structure of Water)
-水是地球上最普通的物质，但其化学性质却极为特殊。水分子由两个氢原子和一个氧原子通过**极性共价键**结合而成，呈**V形（弯曲形）**分子构型。
-Water is the most common substance on Earth, yet its chemical properties are exceptionally unique. A water molecule consists of two hydrogen atoms and one oxygen atom joined by **polar covalent bonds**, forming a **V-shaped (bent) molecular geometry**.
-水的极性的根源在于**电负性差异**：氧原子的电负性远大于氢原子，因此在 O—H 共价键中，共用电子对**偏向**氧原子一侧，使氧原子带有部分负电荷 ($\delta^-$)，氢原子带有部分正电荷 ($\delta^+$)。这种电荷分布的不均匀使水分子成为**极性分子**。
-The origin of water's polarity lies in **electronegativity differences**: the electronegativity of oxygen is much greater than that of hydrogen. Therefore, in the O—H covalent bond, the shared electron pair is **pulled** towards the oxygen atom, giving the oxygen atom a partial negative charge ($\delta^-$) and each hydrogen atom a partial positive charge ($\delta^+$). This uneven charge distribution makes water a **polar molecule**.
+水是地球上最普通的物质，水分子由两个氢原子和一个氧原子构成，呈**V 形（弯曲形）**。O—H 键中电子共享不均匀，使水分子成为**极性分子**，这正是水能溶解许多离子化合物的原因。
+Water is the most common substance on Earth, and a water molecule consists of two hydrogen atoms and one oxygen atom forming a **V-shaped (bent)** molecule. The uneven sharing of electrons in the O—H bonds makes water a **polar** molecule, which is why it dissolves so many ionic substances.
 
 ### 10.1.2 水的检测——化学方法的原理 (Testing for Water — The Principles of Chemical Methods)
 教学大纲要求掌握两种化学检测水的测试方法，其原理都是基于**水合反应 (Hydration)** 导致的**颜色变化**。
@@ -26,8 +24,8 @@ $$\text{白色} \rightarrow \text{蓝色}$$
 Anhydrous cobalt(II) chloride is a blue solid (or blue test paper). Upon contact with water, a hydration reaction occurs:
 $$\text{CoCl}_2(s) + 6\text{H}_2\text{O}(l) \rightarrow \text{CoCl}_2 \cdot 6\text{H}_2\text{O}(s)$$
 $$\text{蓝色} \rightarrow \text{粉红色}$$
-同样，这是 $\text{Co}^{2+}$ 离子的配位环境改变导致的颜色变化。在无水状态下，$\text{Co}^{2+}$ 离子的配位环境呈蓝色；当六个水分子与 $\text{Co}^{2+}$ 配位形成 $[\text{Co}(\text{H}_2\text{O})_6]^{2+}$ 后，配合物呈粉红色。这一反应是**可逆**的——加热水合氯化钴可使水分子脱去，颜色由粉红变回蓝色：
-Again, this is a colour change caused by a change in the coordination environment of the $\text{Co}^{2+}$ ion. In the anhydrous state, the $\text{Co}^{2+}$ ion's coordination environment appears blue. When six water molecules coordinate with $\text{Co}^{2+}$ to form $[\text{Co}(\text{H}_2\text{O})_6]^{2+}$, the complex appears pink. This reaction is **reversible** — heating the hydrated cobalt chloride drives off the water molecules, and the colour changes back from pink to blue:
+同样，颜色变化就是**无水（蓝）→ 水合（粉红）**。这一反应是**可逆**的——加热水合氯化钴可使水分子脱去，颜色由粉红变回蓝色：
+Again, the change is simply **blue (anhydrous) → pink (hydrated)**. The reaction is **reversible** — heating the hydrated cobalt chloride drives off the water, and the colour changes back from pink to blue:
 $$\text{CoCl}_2 \cdot 6\text{H}_2\text{O}(s) \xrightarrow{\Delta} \text{CoCl}_2(s) + 6\text{H}_2\text{O}(g)$$
 因此这两种物质既是水的指示剂，也可用于检测水合/无水状态。
 Thus, both substances serve as indicators for water and can also be used to detect hydrated/anhydrous states.
@@ -101,7 +99,7 @@ Water is directed into settling tanks where the flow velocity is reduced, allowi
 **Step 2: Carbon Treatment**
 目的：**去除异味和异色**
 **Purpose**: **Removal of tastes and odours**
-水通过活性炭（Activated Carbon）层。活性炭具有极大的**比表面积**，其表面大量的微孔结构通过**物理吸附 (Physical Adsorption)** 作用吸附水中的有机分子、余氯残余以及产生异味的化合物。这是**表面吸附**过程，不是化学反应。
+水通过活性炭（Activated Carbon）层。活性炭具有极大的**比表面积**，其表面大量的微孔结构通过**物理吸附 (Physical Adsorption)** 作用吸附水中的有机分子和产生异味的化合物（表面吸附）。余氯也会在这一步被除去，但它是与碳发生**化学反应**，不是吸附。
 Water passes through a bed of **Activated Carbon**. Activated carbon has an extremely large **specific surface area**, and its extensive network of micropores adsorbs organic molecules, residual chlorine, and odour-causing compounds through **physical adsorption** — a surface phenomenon, not a chemical reaction.
 **第三步：氯化消毒 (Chlorination)**
 **Step 3: Chlorination**
@@ -144,8 +142,8 @@ Nitrates (e.g., $\text{NaNO}_3, \text{NH}_4\text{NO}_3$) supply $\text{NO}_3^-$ 
 - **N** sources: ammonium salts, nitrates, urea, etc.
 - **P** sources: phosphates (e.g., calcium phosphate, ammonium phosphate)
 - **K** sources: potassium salts (e.g., potassium chloride $\text{KCl}$, potassium sulfate $\text{K}_2\text{SO}_4$)
-NPK 肥料包装上通常标有三位数字如 **15-15-15**，分别表示 N、P₂O₅、K₂O 的百分比含量。
-NPK fertiliser packaging is typically labelled with three numbers, such as **15-15-15**, representing the percentage content of N, P₂O₅, and K₂O respectively.
+NPK 肥料包装上通常标有三位数字（如 **15-15-15**），表示 N、P、K 的相对含量（包装上 P₂O₅/K₂O 的折算方式不作要求）。
+NPK fertiliser packaging is often labelled with three numbers (e.g. **15-15-15**) giving the relative amounts of N, P and K. (The P₂O₅ / K₂O convention used on the label is not required.)
 
 ### 10.2.4 肥料的环境问题 (Environmental Issues with Fertilisers)
 虽然肥料对提高农作物产量至关重要，但过度使用会带来环境问题。过量的硝酸盐和磷酸盐会随雨水径流进入水体，引发**水体富营养化**，造成藻类过度繁殖、水体缺氧、水生生物死亡等连锁反应。此外，硝酸盐还可能渗入地下水，污染饮用水源，对人体健康（如婴儿蓝婴综合症）构成威胁。
@@ -270,11 +268,8 @@ After being heated, the Earth's surface, like any hot object, radiates energy ou
 **Step 3: Greenhouse Gases Absorb and Re-Radiate Heat**
 温室气体分子（$\text{CO}_2, \text{CH}_4$ 等）的分子结构使其能选择性地**吸收**特定波长的**红外辐射**。当吸收热量后，这些分子被激发到更高的振动能级，随后以**红外辐射的形式重新发射能量**。这些辐射能量一部分射向太空，但**一部分被重新辐射回地球表面**，从而减少了地球向太空的热量净损失。这就是温室效应的本质——**减少热量散失至太空**。
 The molecular structures of greenhouse gases ($\text{CO}_2, \text{CH}_4$, etc.) allow them to selectively **absorb** specific wavelengths of **infrared radiation**. After absorbing heat, these molecules are excited to higher vibrational energy levels. They then **re-emit energy in the form of infrared radiation**. Some of this radiation goes out into space, but **some is re-radiated back towards the Earth's surface**, thereby reducing the net loss of heat from Earth to space. This is the essence of the greenhouse effect — **reducing heat loss to space**.
-用能量平衡的观点来看：
-Expressed in terms of energy balance:
-$$\text{净地表温度} \propto \text{吸收的太阳辐射} - \text{向太空的净热辐射}$$
-温室气体浓度的增加，减少了等式右边的第二项（向太空的净热辐射），因此净效应是地表温度升高。
-Increasing greenhouse gas concentrations reduces the second term on the right (net heat radiation to space), so the net effect is a rise in surface temperature.
+用能量平衡的观点来看：平衡时地球吸收的能量等于它向太空辐射的能量，这个收支平衡决定了地表温度。温室气体浓度增加后，**向太空的净热辐射减少**，收支只能在**更高的地表温度**下重新达到平衡——地球升温，直到射出的辐射重新等于入射能量。
+Expressed as an energy balance: at equilibrium the energy absorbed by the Earth equals the energy it radiates to space, and this balance fixes the surface temperature. Increasing greenhouse gas concentrations **reduce the net heat radiation to space**, so the balance is restored only at a **higher surface temperature**.
 $\text{CO}_2$ 是**直线形 (linear)** 三原子分子；单个 $\text{CH}_4$ 分子吸收红外辐射的能力更强，但其大气浓度远低于 $\text{CO}_2$。
 $\text{CO}_2$ is a **linear** triatomic molecule; a $\text{CH}_4$ molecule absorbs infrared radiation even more strongly, although its atmospheric concentration is much lower than that of $\text{CO}_2$.
 
@@ -301,8 +296,7 @@ The combustion of fossil fuels (coal, oil, natural gas) is the main human source
 **(4) Increasing Use of Hydrogen and Renewable Energy**
 - **氢能**：氢气燃烧的唯一产物是水，**完全零碳排放**：
   $$2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$$
-- **Hydrogen energy**: The only product of hydrogen combustion is water — **completely carbon-free**:
-  $$2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$$
+- **Hydrogen energy**: The only product of hydrogen combustion is water — **completely carbon-free**.
 - **可再生能源**：风能、太阳能、水能、地热能等不涉及燃烧，因此不产生 $\text{CO}_2$。它们将自然界中持续存在的能量流转化为可利用的电能或热能。
 - **Renewable energy**: Wind, solar, hydroelectric, and geothermal energy involve no combustion and therefore produce no $\text{CO}_2$. They convert naturally occurring energy flows into usable electrical or thermal energy.
 #### 针对酸雨的策略
@@ -315,10 +309,8 @@ Catalytic converters installed in vehicle exhaust systems use precious metals su
 - **氧化 $\text{CO}$**：将一氧化碳氧化为 $\text{CO}_2$
   $$2\text{CO} + \text{O}_2 \xrightarrow{\text{催化剂}} 2\text{CO}_2$$
 - **氧化未燃烧的碳氢化合物**：转化为 $\text{CO}_2$ 和 $\text{H}_2\text{O}$
-- **Reducing $\text{NO}_x$**: Converting $\text{NO}$ to harmless $\text{N}_2$
-  $$2\text{CO} + 2\text{NO} \xrightarrow{\text{catalyst}} 2\text{CO}_2 + \text{N}_2$$
-- **Oxidising $\text{CO}$**: Converting carbon monoxide to $\text{CO}_2$
-  $$2\text{CO} + \text{O}_2 \xrightarrow{\text{catalyst}} 2\text{CO}_2$$
+- **Reducing $\text{NO}_x$**: Converting $\text{NO}$ to harmless $\text{N}_2$.
+- **Oxidising $\text{CO}$**: Converting carbon monoxide to $\text{CO}_2$.
 - **Oxidising unburnt hydrocarbons**: Converting them to $\text{CO}_2$ and $\text{H}_2\text{O}$
 催化转化器通过**同时进行氧化和还原反应**，将三种主要污染物转化为无害物质，是控制汽车尾气污染的关键技术。
 By **simultaneously carrying out oxidation and reduction reactions**, the catalytic converter converts three major pollutants into harmless substances, making it a key technology for controlling vehicle exhaust emissions.

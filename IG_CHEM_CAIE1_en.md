@@ -1,4 +1,4 @@
-# Cambridge IGCSE Chemistry 0620 — Deep Principles Notes (Complete Extended Edition)
+## Cambridge IGCSE Chemistry 0620 — Deep Principles Notes (Complete Extended Edition)
 
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources.
 - Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -31,9 +31,7 @@ This note fully covers all 12 topics of the Cambridge IGCSE Chemistry 0620 sylla
 ---
 
 # TOPIC 1: States of Matter — Deep Comprehensive Principles
-- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
-- 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
-- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+
 ---
 
 ## 1.1 Defining Differences of the Three States
@@ -127,7 +125,7 @@ These two concepts are often confused, but they have essential differences:
 
 This is why dry, windy conditions enhance evaporative cooling. Dry air carries away vapor molecules and keeps the concentration near the liquid surface low, so more fast-moving molecules can escape. In contrast, humid air already contains many vapor molecules, increasing the chance that escaping molecules will recondense and reducing net evaporation.
 
-The strength of intermolecular forces also matters. Water has strong hydrogen bonding, so it evaporates more slowly than ethanol. Ethanol molecules have weaker attractions and a higher vapor pressure at room temperature, so they evaporate faster and produce a stronger cooling effect on the skin.
+The strength of the forces between molecules also matters. Water molecules attract each other much more strongly than ethanol molecules, so water evaporates more slowly than ethanol. Ethanol molecules have weaker attractions and a higher vapor pressure at room temperature, so they evaporate faster and produce a stronger cooling effect on the skin.
 
 ---
 
@@ -178,6 +176,23 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 
 **Reading the curve** (cooling): the first plateau is the **condensation point** and the second is the **freezing point**; these are the same temperatures as the boiling point and the melting point.
 
+### 1.3.3 Measuring a Heating and Cooling Curve — Stearic Acid
+
+**Aim**: record the temperature of stearic acid as it is heated and then cooled, and locate the melting and freezing plateaus on the curve.
+
+**Apparatus and key points**: a test tube of stearic acid standing in a water bath (heated evenly, no local overheating); the thermometer bulb in the **middle** of the acid, not touching the tube wall; read the temperature every 30 s.
+
+**Procedure**:
+1. Heat the water bath and record the temperature every 30 s until the acid is completely melted, then for about 2 more minutes.
+2. Lift the tube out of the water and let it cool in air — never plunge it into cold water, because uneven contraction can crack the tube.
+3. Keep recording every 30 s until the acid has solidified.
+
+**Reading the curve**: the flat section on heating gives the melting point; the flat section on cooling gives the freezing point, and the two are the same temperature. The plateaus exist because the energy gained or lost changes the arrangement of the particles, not their average kinetic energy.
+
+**Two standard answers**:
+- "Why does the temperature stay constant while the acid melts?" — *Energy is used to overcome the forces between the particles and change the state, not to increase their average kinetic energy.*
+- "How do you know that melting is complete?" — *The temperature starts to rise again, because the energy supplied now increases the kinetic energy of the particles.*
+
 ## 1.4 Deep Principles of Gas Volume, Temperature, and Pressure
 
 ### 1.4.1 Microscopic Mechanism
@@ -221,7 +236,7 @@ In exam questions that ask “which gas reaches the reaction zone first?” or �
 
 ---
 
-## 2.1 Fundamental Assumptions of the Theory
+## 1.6 Fundamental Assumptions of the Theory
 
 Kinetic Particle Theory is a microscopic model built on the following five basic assumptions:
 
@@ -231,18 +246,16 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 4. **Temperature is proportional to the average kinetic energy of particles**: The higher the temperature, the more vigorous the particle motion
 5. **Gaps exist between particles**: The differences in interparticle distances across states are enormous
 
-## 2.2 Comparison of Particle Behavior in Each State
+## 1.7 Comparison of Particle Behavior in Each State
 
 | Feature | Solid | Liquid | Gas |
 |---------|-------|--------|-----|
-| Particle separation | Very short (~particle diameter) | Slightly longer (~1.5× diameter) | Very long (~10× diameter) |
+| Particle separation | Very short (~particle diameter) | Slightly longer than in a solid | Very long (~10× diameter) |
 | Particle arrangement | Ordered lattice | Short-range order | Completely disordered |
 | Particle motion | Vibration only | Vibration + sliding + slow migration | High-speed linear motion |
 | Attractive force strength | Strongest | Moderate | Negligible |
-| Kinetic energy proportion | Smallest | Moderate | Largest |
-| Potential energy proportion | Largest | Moderate | Smallest |
 
-## 2.3 Application of the Theory—Explaining Macroscopic Phenomena
+## 1.8 Application of the Theory—Explaining Macroscopic Phenomena
 
 ### Why do solids have fixed shapes?
 
@@ -258,7 +271,7 @@ The kinetic energy of gas particles far exceeds interparticle attractive forces,
 
 ---
 
-## 3.1 Microscopic Mechanism of Evaporation
+## 1.9 Microscopic Mechanism of Evaporation
 
 At the liquid surface, some particles with higher energy (their kinetic energy far exceeding the average) can overcome the attractive forces from internal liquid particles and escape from the surface into the gas phase. The departure of these particles removes some energy, causing the **average kinetic energy of the remaining liquid** to decrease, thus lowering its temperature.
 
@@ -272,7 +285,7 @@ Evaporation rate is affected by the following factors:
 
 **Humidity/Concentration**: Higher air humidity → higher water vapor concentration near the surface → higher recondensation rate → net evaporation rate decreases
 
-## 3.2 Evaporative Cooling Effect
+## 1.10 Evaporative Cooling Effect
 
 Evaporation is an **endothermic process**; particles transitioning from liquid to gas must absorb energy equal to the **latent heat of vaporization**. This energy comes from the liquid itself and the surrounding environment, thus the liquid temperature drops.
 
@@ -280,13 +293,32 @@ This is the physiological mechanism by which **sweat evaporation lowers body tem
 
 ---
 
----
+## 1.11 Answer Templates and Common Confusions (States of Matter and Diffusion)
+
+**Three core statements**
+- Solid: particles close together and regularly arranged, vibrating only — fixed shape and volume.
+- Liquid: particles close but able to slide past one another — fixed volume, no fixed shape.
+- Gas: particles far apart and moving randomly — fills any container.
+
+**The one sentence that matters**: during a change of state the energy supplied is used to overcome the forces between the particles, which is why the temperature stays constant during melting or boiling.
+
+**Templates**
+1. Why is the temperature constant during melting? — *Energy is used to overcome the forces between the particles and increase their potential energy, not their average kinetic energy, so the temperature does not change.*
+2. Why do melting and boiling absorb energy? — *The particles have to be pulled apart against the attractive forces between them.*
+3. Why can a liquid flow? — *Its particles have enough energy to slide past one another, but the forces still hold them together, so the volume stays fixed.*
+4. Why can a gas be compressed? — *There is a lot of empty space between the gas particles.*
+5. Why does gas pressure rise when temperature rises? — *The particles move faster, so they hit the container walls more often and more forcefully.*
+6. Why does a lighter gas diffuse faster? — *At the same temperature all gases have the same average kinetic energy, so the molecules with the smaller Mᵣ move faster.*
+7. Why does the NH₃/HCl ring form nearer the HCl end? — *NH₃ (Mᵣ = 17) is lighter than HCl (Mᵣ = 36.5), so it travels further and the reaction zone is closer to the heavier gas.*
+
+**Common confusions**
+- Evaporation happens at the surface at any temperature; boiling happens throughout the liquid at its boiling point.
+- The white ring is made of solid NH₄Cl particles, not water vapour.
+
+**One-page summary**: solid = close, ordered, vibrate; liquid = close, slide, fixed volume; gas = far apart, random, fills the container; melting and boiling = constant temperature, energy overcomes the forces; diffusion = the lighter gas travels faster and the white ring forms nearer the heavier gas.
 
 ## Concluding Thoughts
 
 Although the topic of States of Matter may seem foundational, the **Kinetic Particle Theory** it encompasses is the basis for understanding **thermodynamics, statistical mechanics, and kinetics** throughout chemistry and indeed the entire physical sciences. From the motion of microscopic particles to the emergence of macroscopic properties, from simple phase changes to complex critical phenomena, this topic lays the **intuitive foundation** and **conceptual framework** for all subsequent learning of chemical principles.
 
 When understanding these principles, the most important thing is to establish a **microscopic–macroscopic connection** mindset: behind every macroscopic phenomenon lies a definite microscopic particle behavior as its support. Once you master this way of thinking, chemistry is no longer a collection of isolated facts to be memorized by rote, but a logically self-consistent, progressively unfolding **knowledge system**.
-
----
----

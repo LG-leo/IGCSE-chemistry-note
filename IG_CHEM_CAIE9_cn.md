@@ -31,8 +31,8 @@ This explains why different metals have vastly different melting points and hard
 **Electrical Conductivity**: Under an applied electric field, **delocalized electrons** in the metal can flow directionally, forming an electric current. Delocalized electrons are therefore called an "electron gas" or "free electron gas."
 **导热性**：当金属的一端被加热时，该端的金属离子振动加剧（动能增大）。**离域电子**与振动离子碰撞获得额外动能，快速移动到金属的其他区域，再通过碰撞把能量传给其他离子。
 **Thermal Conductivity**: When one end of a metal is heated, the metal ions at that end vibrate more intensely (their kinetic energy increases). The **delocalized electrons** collide with the vibrating ions, gain extra kinetic energy, travel rapidly to other regions of the metal and transfer that energy to other ions by collision.
-金属是**优良的热导体和电导体**，这正是"电子海"模型的直接证据。但金属并非所有固体中导热最好的——金刚石（非金属的巨共价结构）的导热能力比任何金属都强。
-Metals are **good thermal and electrical conductors** — a direct piece of evidence for the "electron sea" model. They are not, however, the best conductors of heat among *all* solids: diamond, a non-metallic giant covalent solid, conducts heat better than any metal.
+金属是**优良的热导体和电导体**，这正是"电子海"模型的直接证据。
+Metals are **good thermal and electrical conductors** — a direct piece of evidence for the "electron sea" model.
 **非金属**一般是**导电性差**的，因为它们没有离域电子。
 **Non-metals** are generally **poor conductors** of electricity, because they have no delocalized electrons.
 
@@ -58,7 +58,7 @@ In sharp contrast:
 **金属**：由于金属键的存在，大多数金属具有中等到高的熔点。但碱金属（金属键弱）的熔点较低，钨（金属键极强）的熔点极高。
 **Metals**: Due to metallic bonding, most metals have moderate to high melting points. However, alkali metals (weak metallic bonding) have low melting points, while tungsten (extremely strong metallic bonding) has an exceptionally high melting point.
 **非金属**：非金属之间的键合模式多样：
-- 分子型非金属（如 $\text{I}_2, \text{S}_8, \text{P}_4$）：分子内共价键很强，但分子间仅靠弱的范德华力，因此熔点低
+- 分子型非金属（如 $\text{I}_2, \text{S}_8, \text{P}_4$）：分子内共价键很强，但分子间仅靠弱的分子间作用力（不要求具体类型），因此熔点低
 - 大分子/网状非金属（如金刚石 C，石墨 C）：共价键在整个晶体中延伸（巨共价结构），因此熔点极高
 **Non-Metals**: Bonding patterns among non-metals vary:
 - Molecular non-metals (e.g., $\text{I}_2$, $\text{S}_8$, $\text{P}_4$): Strong intramolecular covalent bonds but weak intermolecular van der Waals forces → low melting points
@@ -92,6 +92,8 @@ Metal-water reactions are also redox processes, where the metal reduces $\text{H
 - K、Na、Ca 与冷水剧烈反应：
 **With Cold Water** (very reactive metals):
 - K, Na, Ca react vigorously with cold water:
+$$2\text{K}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{KOH}(aq) + \text{H}_2(g)$$
+
 $$2\text{Na}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{NaOH}(aq) + \text{H}_2(g)$$
 $$\text{Ca}(s) + 2\text{H}_2\text{O}(l) \rightarrow \text{Ca}(\text{OH})_2(aq) + \text{H}_2(g)$$
 - Mg 与冷水反应极慢（表面有保护性 $\text{MgO}$ 层），但热水可加速反应
@@ -142,7 +144,7 @@ $$2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$$
 ### 9.3.1 合金的定义与分类 (Definition and Classification of Alloys)
 合金是一种**金属与其他元素（可以是金属或非金属）的混合物**，通常通过将各组分熔融后混合、冷却得到。
 An alloy is a **mixture of a metal with other elements (which can be metallic or non-metallic)** , typically produced by melting the components together and cooling.
-合金不是化合物——各组分之间不形成固定的化学计量比，也不形成离子键或共价键。合金是一种**固溶体 (Solid Solution)** 或**金属间化合物 (Intermetallic Compound)** 的混合体。
+合金是**混合物**而非化合物——各组分之间没有固定的化学计量比。从结构上看它是**固溶体 (Solid Solution)**（或含少量金属间化合物相），在考纲层面一律按混合物处理。
 An alloy is not a compound—the components do not form a fixed stoichiometric ratio, nor do they form ionic or covalent bonds. An alloy is a **solid solution** or a mixture of **intermetallic compounds**.
 
 ### 9.3.2 合金为什么更硬更强（syllabus 9.3.5）(Why Alloys Are Harder and Stronger)
@@ -160,6 +162,14 @@ In an alloy the atoms of the added element are of **different sizes** from those
 - C 的加入增加了硬度（形成碳化物）
 - 因此不锈钢既**坚硬又耐腐蚀**
 - 因为既坚硬又耐锈蚀，不锈钢用于制造**餐具 (cutlery)**
+
+### 9.3.4 如何识读合金结构示意图 (Reading Diagrams of Alloy Structure)
+
+示意图用圆圈表示原子层。区分要点只有两条：
+- **纯金属**：所有圆圈**大小相同**、排列成**规则的行**；原子层可以滑动，因此较软、易延展。
+- **合金**：圆圈**大小不同**（加入元素的原子尺寸不同）；原子层被扭曲，**不能再相互滑过**，因此更硬更强。
+
+因此，当题目给出一组点阵示意图时，**原子大小不止一种、排列被扰乱**的那幅是合金；**只有一种原子、排列整齐**的那幅是纯金属。
 **Stainless Steel** — Alloy of Fe + Cr + Ni + C:
 - Pure iron rusts when exposed to air (forms loose, flaky $\text{Fe}_2\text{O}_3\cdot x\text{H}_2\text{O}$ that does not protect the interior)
 - Adding Cr (at least 10.5%) causes Cr to preferentially form a dense, self-repairing $\text{Cr}_2\text{O}_3$ film on the surface
@@ -209,7 +219,7 @@ When fresh aluminum is exposed to air, a layer of $\text{Al}_2\text{O}_3$ approx
 3. **Strongly adherent to the substrate**—does not flake off
 4. **Self-repairing**—if the surface is scratched, the exposed fresh aluminum immediately forms a new oxide layer
 5. **Chemically inert**—does not react with water, most acids (except strong acids like HCl that can dissolve it), or common atmospheric substances
-这层氧化膜使铝在**实际应用**中具有极好的抗腐蚀性，尽管从热力学角度看铝应非常活泼。只有当这层氧化膜被破坏（如用 HgCl₂ 处理表面形成铝汞齐，或与强碱反应）时，铝才会展现出其真实的活泼性质。
+这层氧化膜使铝在**实际应用**中具有极好的抗腐蚀性，尽管从热力学角度看铝应非常活泼。只有当这层氧化膜被破坏（如与强碱反应）时，铝才会展现出其真实的活泼性质。
 This oxide layer gives aluminum excellent **practical corrosion resistance**, despite being thermodynamically quite reactive. Only when this oxide layer is compromised (e.g., by treating with HgCl₂ to form an aluminum amalgam, or by reaction with strong alkali) does aluminum reveal its true reactive nature.
 
 ## 9.5 金属的腐蚀与防护 (Corrosion of Metals and Its Prevention)
@@ -217,20 +227,10 @@ This oxide layer gives aluminum excellent **practical corrosion resistance**, de
 ### 9.5.1 铁生锈的电化学机理 (The Electrochemical Mechanism of Rusting)
 **生锈 (Rusting)** 特指铁和钢的腐蚀过程，与其他金属（如铜生绿锈、铝生氧化膜）的腐蚀有本质区别。铁锈的结构松散、多孔、吸水，因此**不能保护内部金属**，反而会持续吸收水分和氧气，使腐蚀不断向内部扩展。
 **Rusting** specifically refers to the corrosion of iron and steel, which is fundamentally different from corrosion of other metals (such as copper turning green or aluminum forming an oxide layer). Rust has a loose, porous, water-absorbing structure that **cannot protect the underlying metal**; instead, it continuously absorbs moisture and oxygen, allowing corrosion to spread progressively inward.
-生锈是一个**电化学过程**，需要在铁的表面建立**原电池 (Electrochemical Cell)**：
-Rusting is an **electrochemical process** that requires the establishment of a **galvanic cell** on the iron surface:
-当铁的表面同时存在**氧气**和**水**时，会发生以下反应：
-When **oxygen** and **water** are simultaneously present on an iron surface, the following reactions occur:
-**阳极区（铁失去电子，发生氧化）**：
-**Anodic region (iron loses electrons, oxidation occurs)** :
-$$\text{Fe}(s) \rightarrow \text{Fe}^{2+}(aq) + 2e^-$$
-**阴极区（氧气获得电子，发生还原）**：
-**Cathodic region (oxygen gains electrons, reduction occurs)** :
-$$\text{O}_2(g) + 2\text{H}_2\text{O}(l) + 4e^- \rightarrow 4\text{OH}^-(aq)$$
-**后续反应**：
-**Subsequent reactions**:
-$$\text{Fe}^{2+}(aq) + 2\text{OH}^-(aq) \rightarrow \text{Fe}(\text{OH})_2(s)$$
-$$\text{Fe}(\text{OH})_2(s) + \text{O}_2(g) \rightarrow \text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}(s) \qquad \text{（示意式，未配平；} x \approx 1\text{-}3\text{）}$$
+生锈是一个**电化学过程**：当铁表面同时存在氧气和水时，铁在阳极区失去电子（$\text{Fe} \rightarrow \text{Fe}^{2+} + 2e^-$），氧气和水在阴极区获得电子（$\text{O}_2 + 2\text{H}_2\text{O} + 4e^- \rightarrow 4\text{OH}^-$）。生成的 $\text{Fe}^{2+}$ 再与 $\text{OH}^-$ 结合为 $\text{Fe}(\text{OH})_2$，并进一步被氧化：
+$$4\text{Fe}(\text{OH})_2(s) + \text{O}_2(g) + 2\text{H}_2\text{O}(l) \rightarrow 4\text{Fe}(\text{OH})_3(s)$$
+
+生成的 $\text{Fe}(\text{OH})_3$ 随后逐渐失水，得到铁锈：
 铁锈是**水合氧化铁(III)**，其化学式可写作 $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$，其中 $x$ 的值不定（取决于环境湿度），通常介于 1 到 3 之间。
 Rust is **hydrated iron(III) oxide**, and its formula can be written as $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$, where $x$ is variable (dependent on environmental humidity), typically between 1 and 3.
 生锈需要**同时具备三个条件**：
@@ -390,33 +390,6 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 **能量消耗**：电解法炼铝消耗的电能非常大，因此铝冶炼厂通常建在有丰富且廉价电力供应的地方（如水电站附近）。
 **Energy Consumption**: Electrolytic extraction of aluminium consumes a very large amount of electrical energy, so aluminium smelters are typically located near sources of abundant, cheap electricity (such as hydroelectric power stations).
 
-## 9.7 金属与水的反应——反应性序列的定量比较 (Reactions of Metals with Water — Quantitative Comparison via the Reactivity Series)
-
-金属与水的反应是检验金属反应性强弱的重要判据：
-The reaction of metals with water is an important criterion for testing the reactivity of metals:
-
-### 9.7.1 极活泼金属（K, Na, Ca）——常温下与水剧烈反应 (Very Reactive Metals (K, Na, Ca) — Violent Reaction with Water at Room Temperature)
-$$\text{2K}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{KOH}(aq) + \text{H}_2(g)$$
-反应特点：剧烈放热，热足以点燃产生的氢气（K 以上的金属）。
-Reaction features: violently exothermic; the heat is enough to ignite the hydrogen produced (for K and above).
-$$\text{Ca}(s) + 2\text{H}_2\text{O}(l) \rightarrow \text{Ca(OH)}_2(aq) + \text{H}_2(g)$$
-钙的反应比钠温和（放热较少，不熔化），但比镁剧烈得多。生成的 $\text{Ca(OH)}_2$ 微溶，使溶液先变浑浊（乳白色）。
-Calcium reacts more gently than sodium (less heat released, no melting) but far more vigorously than magnesium. The $\text{Ca(OH)}_2$ produced is slightly soluble, making the solution first turn milky/cloudy.
-
-### 9.7.2 中等活泼金属（Mg, Zn）——需热水或蒸汽 (Moderately Reactive Metals (Mg, Zn) — Need Hot Water or Steam)
-镁与冷水反应非常缓慢（表面有 $\text{MgO}$ 膜保护），但与**热水**反应明显加快：
-Magnesium reacts with cold water very slowly (protected by a surface $\text{MgO}$ film), but reacts noticeably faster with **hot water**:
-$$\text{Mg}(s) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{热水}} \text{Mg(OH)}_2(aq) + \text{H}_2(g)$$
-与**蒸汽**反应：
-With **steam**:
-$$\text{Mg}(s) + \text{H}_2\text{O}(g) \rightarrow \text{MgO}(s) + \text{H}_2(g)$$
-锌与蒸汽反应需要在更高的温度下进行：
-Zinc reacts with steam at a higher temperature:
-$$\text{Zn}(s) + \text{H}_2\text{O}(g) \rightarrow \text{ZnO}(s) + \text{H}_2(g)$$
-
-### 9.7.3 低反应性金属（Fe 及以下）——不与水直接反应 (Less Reactive Metals (Fe and Below) — No Direct Reaction with Water)
-铁在常温常压下不与纯水反应（铁锈需要同时有 O₂ 和 H₂O）。铜、银、金**完全不与水反应**，即使高温蒸汽也不反应。
-Iron does not react with pure water at room temperature and pressure (rusting requires both $\text{O}_2$ and $\text{H}_2\text{O}$). Copper, silver, and gold **do not react with water at all**, even with steam at high temperature.
 > **结语**：Topic 8 和 Topic 9 的核心主线是**电子（尤其是价电子的行为）主导一切**。周期表中元素的位置由其电子排布决定，元素的化学性质由其得失电子的难易决定，金属键的本质是电子的离域，反应性序列反映的是金属失去电子的趋势，腐蚀是电子的流动，提取是通过外加能量夺回电子。掌握这条主线，周期表和金属化学就不再是零散的知识点，而是一个逻辑自洽的整体框架。
 >
 > ---
@@ -446,6 +419,8 @@ Iron does not react with pure water at room temperature and pressure (rusting re
 | 4 | 将铜片放入 $\text{AgNO}_3$ 溶液中 | 铜片表面出现**银白色固体**；溶液逐渐变蓝 | Cu > Ag（Cu 置换出 Ag，生成 $\text{Cu}^{2+}$ 使溶液变蓝）|
 | 5 | 将锌片放入 $\text{FeSO}_4$ 溶液中 | 锌片表面出现灰黑色固体 | Zn > Fe（Zn 置换出 Fe）|
 | 6 | 将锌片放入 $\text{AgNO}_3$ 溶液中 | 锌片表面出现大量银白色固体（银树）| Zn > Ag（Zn 置换出 Ag，反应剧烈）|
+| 7 | 将镁条放入 $\text{ZnSO}_4$ 溶液中 | 缓慢出现灰黑色固体；反应明显不如 Zn + $\text{CuSO}_4$ 剧烈 | Mg > Zn（Mg 置换出 Zn）|
+| 8 | 将镁条放入 $\text{FeSO}_4$ 溶液中 | 出现灰黑色固体，试管发热 | Mg > Fe（Mg 置换出 Fe）|
 
 **基于实验现象构建的反应性序列**：
 

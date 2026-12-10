@@ -41,22 +41,9 @@ Collision theory is the **microscopic kinetic foundation** for explaining reacti
 
 For a collision to be effective, the total kinetic energy of the colliding particles must be at least the **activation energy, $E_a$**, so that bonds in the reactant particles can break.
 
-**Premise Three: The essence of activation energy $E_a$.** Activation energy is the **minimum energy barrier** that reactants must overcome to transition from a stable state to the transition state. Understood from an energy diagram:
+**Premise Three: Activation energy, $E_a$.** Activation energy is the **minimum energy that colliding particles must have in order to react** — the energy needed to break the bonds in the reactant particles.
 
-$$\text{Reactants} \xrightarrow{E_a} [\text{Transition State}]^\ddagger \rightarrow \text{Products}$$
-
-The transition state (Activated Complex) is a **high-energy, extremely unstable** configuration where old bonds are partially broken and new bonds are partially formed. The transition state **cannot be isolated** — it collapses toward products the moment it forms.
-
-**Energy Distribution and the Boltzmann Distribution**:
-
-At a given temperature, the kinetic energy of particles in a system is not uniformly distributed but follows the **Maxwell-Boltzmann distribution curve**. This curve:
-- Horizontal axis: kinetic energy
-- Vertical axis: proportion of particles with that kinetic energy
-- **Total area under the curve** = total number of particles (constant)
-- **Rightward shift** of the curve indicates increased average kinetic energy
-- Only particles in the region where $E \geq E_a$ (the right tail of the curve) can undergo effective collisions
-
-When temperature increases, the Boltzmann distribution curve's **peak shifts right and lowers**, and more importantly, the **area of the right tail (proportion of particles with energy $\geq E_a$) grows exponentially**. This is the fundamental reason why temperature has a far greater impact on reaction rate than concentration.
+**Energy distribution: only fast-enough collisions work.** At a fixed temperature the particles of a system do not all have the same kinetic energy — some move slowly, some move fast. Raising the temperature raises the average kinetic energy and, much more importantly, sharply increases the **proportion of particles whose energy is at least $E_a$**, so the proportion of effective collisions rises. This is why temperature has a far bigger effect on reaction rate than concentration does.
 
 ### 6.2.2 In-Depth Mechanistic Analysis of Factors Affecting Rate
 
@@ -132,7 +119,7 @@ The fundamental idea of rate measurement is to track **the change in concentrati
 - Curve becoming **horizontal** indicates the reaction has finished
 - Comparing curves under different conditions: steeper slope = faster rate; shorter time to reach horizontal = faster completion of the reaction
 
-### 6.2.3.1 Comparison Table of Rate-Measuring Methods (high-frequency exam content)
+#### 6.2.3.1 Comparison Table of Rate-Measuring Methods (high-frequency exam content)
 
 | Method | Quantity measured | Suitable reactions | Apparatus | Advantages | Limitations |
 |---|---|---|---|---|---|
@@ -142,6 +129,21 @@ The fundamental idea of rate measurement is to track **the change in concentrati
 | **Disappearing cross method** | Time for precipitate to obscure a cross | Na₂S₂O₃ + HCl (S precipitate) | Paper with cross + stopwatch | Simple; low cost | Measures single time points only; needs repeats |
 
 **Selection principle**: the quantity measured must be **monotonically related** to the concentration change of a reactant/product and observable in real time; use the disappearing cross for turbidity reactions and the gas syringe for gas-producing reactions.
+
+### 6.2.4 Worked Example of a Rate Experiment: CaCO₃ + HCl
+
+**Reaction**: $\text{CaCO}_3(s) + 2\text{HCl}(aq) \rightarrow \text{CaCl}_2(aq) + \text{H}_2\text{O}(l) + \text{CO}_2(g)$
+
+**Apparatus A — gas syringe**: conical flask + rubber bung + delivery tube → gas syringe. Drop the marble chips in, add a measured volume of acid, bung immediately, and read the syringe every 10 s; plot volume of $\text{CO}_2$ against time.
+
+**Apparatus B — mass loss**: stand the conical flask on a balance, plug the mouth with cotton wool (gas must escape, spray must not), and record the mass every minute; plot mass against time.
+
+**Variables**: to test concentration keep the mass and chip size of the $\text{CaCO}_3$ and the volume of acid the same and change only the acid concentration; to test surface area keep the acid the same and use one lump, small chips, then powder.
+
+**Handling the data**:
+- Draw a tangent at $t = 0$ — its gradient is the **initial rate** (the rate is fastest at the start and falls to zero).
+- The **final volume of $\text{CO}_2$ must be the same** for every run in which the amount of $\text{CaCO}_3$ is the same, because the same number of moles of gas is produced; a smaller final volume means either incomplete reaction or a leaking apparatus.
+- Powdered $\text{CaCO}_3$ gives the steepest initial gradient and reaches the final volume soonest.
 
 ---
 
@@ -219,11 +221,11 @@ Define the change in the number of gas molecules: $$\Delta n_g = (c+d) - (a+b)$$
 
 #### (3) Concentration Change — Perturbation of Material Proportions
 
-Increasing the concentration of a substance = disrupting the equilibrium concentration of that substance, causing the rate of the reaction that **consumes that substance** to increase, until the concentration ratio at the new equilibrium once again satisfies the equilibrium constant.
+Increasing the concentration of a substance = disrupting the equilibrium concentration of that substance, causing the rate of the reaction that **consumes that substance** to increase, until a new equilibrium is reached, at which the two rates are equal again.
 
 #### (4) The Boundary of a Catalyst's Role
 
-Catalysts **simultaneously and equally** lower the activation energies of both forward and reverse reactions, thus proportionally accelerating both forward and reverse rates. They help the system **reach equilibrium faster**, but **do not change the equilibrium position** (i.e., they do not change the equilibrium constant $K_c$ or the equilibrium concentration ratios of substances).
+Catalysts **simultaneously and equally** lower the activation energies of both forward and reverse reactions, thus proportionally accelerating both forward and reverse rates. They help the system **reach equilibrium faster**, but **do not change the equilibrium position** (the equilibrium concentrations of the substances are unchanged).
 
 ### 6.3.4 The Deep Principles of the Haber Process and Contact Process
 
@@ -263,7 +265,7 @@ $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 **Condition Selection**:
 - **450°C**: similar compromise strategy to the Haber process
 - **2 atm (low pressure)**: unlike the Haber process, low pressure is used here. Reasons:
-  1. Even at atmospheric pressure, the conversion of $\text{SO}_2$ to $\text{SO}_3$ already exceeds 95% (the equilibrium constant at 450°C is already large)
+  1. Even at atmospheric pressure, the conversion of $\text{SO}_2$ to $\text{SO}_3$ already exceeds 95% (the equilibrium yield at 450°C is already high)
   2. High pressure increases equipment costs with negligible benefit
   3. In the subsequent step, $\text{SO}_3$ is dissolved in $\text{H}_2\text{SO}_4$ to form oleum; continuously removing the product further shifts equilibrium to the right
 - **$\text{V}_2\text{O}_5$ catalyst**: lowers activation energy, allowing the reaction to proceed at an acceptable temperature
@@ -274,7 +276,7 @@ $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 
 | Reaction / process | Catalyst | Key points |
 |---|---|---|
-| Haber process (ammonia synthesis) | **Iron** (Fe, with small amounts of promoters) | Lowers activation energy so an acceptable rate is maintained at 400–450°C |
+| Haber process (ammonia synthesis) | **Iron** (Fe, with small amounts of promoters) | Lowers activation energy so an acceptable rate is maintained at 450 °C |
 | Contact process (SO₂ → SO₃) | **Vanadium(V) oxide** (V₂O₅) | Speeds up oxidation of SO₂ at 450°C |
 | Decomposition of hydrogen peroxide (laboratory demo) | **Manganese(IV) oxide** (MnO₂) | Classic demonstration; MnO₂ is not consumed |
 | Biological catalysts | **Enzymes** | Highly efficient, specific, work at room temperature and pressure |

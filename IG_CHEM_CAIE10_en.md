@@ -6,9 +6,7 @@
 
 ### 10.1.1 The Chemical Nature and Molecular Structure of Water
 
-Water is the most common substance on Earth, yet its chemical properties are exceptionally unique. A water molecule consists of two hydrogen atoms and one oxygen atom joined by **polar covalent bonds**, forming a **V-shaped (bent) molecular geometry**.
-
-The origin of water's polarity lies in **electronegativity differences**: the electronegativity of oxygen is much greater than that of hydrogen. Therefore, in the O—H covalent bond, the shared electron pair is **pulled** towards the oxygen atom, giving the oxygen atom a partial negative charge ($\delta^-$) and each hydrogen atom a partial positive charge ($\delta^+$). This uneven charge distribution makes water a **polar molecule**.
+Water is the most common substance on Earth, and a water molecule consists of two hydrogen atoms and one oxygen atom forming a **V-shaped (bent)** molecule. The uneven sharing of electrons in the O—H bonds makes water a **polar** molecule, which is why it dissolves so many ionic substances.
 
 ### 10.1.2 Testing for Water — The Principles of Chemical Methods
 
@@ -28,7 +26,7 @@ Anhydrous cobalt(II) chloride is a blue solid (or blue test paper). Upon contact
 $$\text{CoCl}_2(s) + 6\text{H}_2\text{O}(l) \rightarrow \text{CoCl}_2 \cdot 6\text{H}_2\text{O}(s)$$
 $$\text{Blue} \rightarrow \text{Pink}$$
 
-Again, this is a colour change caused by a change in the coordination environment of the $\text{Co}^{2+}$ ion. In the anhydrous state, the $\text{Co}^{2+}$ ion's coordination environment appears blue. When six water molecules coordinate with $\text{Co}^{2+}$ to form $[\text{Co}(\text{H}_2\text{O})_6]^{2+}$, the complex appears pink. This reaction is **reversible** — heating the hydrated cobalt chloride drives off the water molecules, and the colour changes back from pink to blue:
+Again, the change is simply **blue (anhydrous) → pink (hydrated)**. The reaction is **reversible** — heating the hydrated cobalt chloride drives off the water, and the colour changes back from pink to blue:
 
 $$\text{CoCl}_2 \cdot 6\text{H}_2\text{O}(s) \xrightarrow{\Delta} \text{CoCl}_2(s) + 6\text{H}_2\text{O}(g)$$
 
@@ -97,7 +95,7 @@ Water is directed into settling tanks where the flow velocity is reduced, allowi
 
 **Purpose**: **Removal of tastes and odours**
 
-Water passes through a bed of **Activated Carbon**. Activated carbon has an extremely large **specific surface area**, and its extensive network of micropores adsorbs organic molecules, residual chlorine, and odour-causing compounds through **physical adsorption** — a surface phenomenon, not a chemical reaction.
+Water passes through a bed of **Activated Carbon**. Activated carbon has an extremely large **specific surface area**, and its extensive network of micropores **adsorbs** organic molecules and odour-causing compounds (a surface phenomenon). Residual chlorine is also removed at this stage, but by **reaction** with the carbon rather than by adsorption.
 
 **Step 3: Chlorination**
 
@@ -138,7 +136,7 @@ Nitrates (e.g., $\text{NaNO}_3, \text{NH}_4\text{NO}_3$) supply $\text{NO}_3^-$ 
 - **P** sources: phosphates (e.g., calcium phosphate, ammonium phosphate)
 - **K** sources: potassium salts (e.g., potassium chloride $\text{KCl}$, potassium sulfate $\text{K}_2\text{SO}_4$)
 
-NPK fertiliser packaging is typically labelled with three numbers, such as **15-15-15**, representing the percentage content of N, P₂O₅, and K₂O respectively.
+NPK fertiliser packaging is often labelled with three numbers (e.g. **15-15-15**) giving the relative amounts of N, P and K. (The P₂O₅ / K₂O convention used on the label is not required.)
 
 ### 10.2.4 Environmental Issues with Fertilisers
 
@@ -275,11 +273,7 @@ After being heated, the Earth's surface, like any hot object, radiates energy ou
 
 The molecular structures of greenhouse gases ($\text{CO}_2, \text{CH}_4$, etc.) allow them to selectively **absorb** specific wavelengths of **infrared radiation**. After absorbing heat, these molecules are excited to higher vibrational energy levels. They then **re-emit energy in the form of infrared radiation**. Some of this radiation goes out into space, but **some is re-radiated back towards the Earth's surface**, thereby reducing the net loss of heat from Earth to space. This is the essence of the greenhouse effect — **reducing heat loss to space**.
 
-Expressed in terms of energy balance:
-
-$$\text{Net surface temperature} \propto \text{Absorbed solar radiation} - \text{Net heat radiation to space}$$
-
-Increasing greenhouse gas concentrations reduces the second term on the right (net heat radiation to space), so the net effect is a rise in surface temperature.
+Expressed as an energy balance: at equilibrium the energy absorbed by the Earth equals the energy it radiates to space, and this balance fixes the surface temperature. Increasing greenhouse gas concentrations **reduce the net heat radiation to space**, so the balance is restored only at a **higher surface temperature** — the Earth warms until the outgoing radiation again matches the incoming energy.
 
 $\text{CO}_2$ is a **linear triatomic molecule**; a $\text{CH}_4$ molecule absorbs infrared radiation even more strongly, although its atmospheric concentration is much lower than that of $\text{CO}_2$.
 

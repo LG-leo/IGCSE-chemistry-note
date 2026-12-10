@@ -1,4 +1,4 @@
-> # TOPIC 8: The Periodic Table — A Deep Dive
+# TOPIC 8: The Periodic Table — A Deep Dive
 
 ---
 
@@ -24,7 +24,7 @@ Elements in the same group have the **same number of outer-shell electrons (vale
 - **Main Group Elements**: Groups I, II, III, IV, V, VI, VII, VIII
   - For Groups I → VII, **group number = number of outer-shell electrons**
   - For Groups I → III, **group number = the common positive charge of ions formed by elements in that group** (e.g., Na in Group I forms $\text{Na}^+$; Mg in Group II forms $\text{Mg}^{2+}$; Al in Group III forms $\text{Al}^{3+}$)
-  - For Groups V → VII, **group number = 8 − negative charge of the anion** (e.g., Cl in Group VII forms $\text{Cl}^-$; O in Group VI forms $\text{O}^{2-}$)
+  - For Groups V → VII, **group number = 8 − size of the charge on the anion** (e.g., Cl in Group VII forms $\text{Cl}^-$, charge −1, so 8 − 1 = 7; O in Group VI forms $\text{O}^{2-}$, so 8 − 2 = 6)
 
 This pattern originates from the tendency of atoms to achieve the **stable noble gas electron configuration** (the octet rule) by gaining or losing electrons. Because they share the same number of outer-shell electrons, elements in a group must gain or lose the **same number of electrons** to reach that configuration, so they form ions of the **same charge** and undergo the **same type of reaction**.
 
@@ -56,7 +56,7 @@ This principle serves as the **unified explanatory framework** for all vertical 
 This is the core function of the periodic table as a chemical tool: **knowing an element's position in the table (period number + group number) allows for accurate prediction of numerous properties.**
 
 - **Metallic/Non-metallic Nature**: Lower left → strongly metallic; upper right → strongly non-metallic
-- **Valence**: For main group elements I → VII, the highest positive oxidation state = group number; the highest negative oxidation state = group number − 8
+- **Valence**: for main group elements I → VII the number of outer-shell electrons, and hence the usual valency, equals the group number
 - **Ion Charge**: See Section 8.1.1
 - **Reaction Tendency**: Metals tend to lose electrons (reducing agents); non-metals tend to gain electrons (oxidizing agents)
 - **Physical Property Trends**: Melting point, boiling point, hardness, etc., can be reasonably extrapolated from known elements in the same group
@@ -143,7 +143,7 @@ Halogens exist as **diatomic molecules ($\text{X}_2$)** , because two halogen at
 
 $$\text{X} \cdot + \cdot \text{X} \rightarrow \text{X} : \text{X}$$
 
-The intermolecular forces are **London Dispersion Forces**, which strengthen as the number of electrons in the molecule increases.
+The **weak intermolecular forces** between the molecules strengthen as the number of electrons in the molecule increases.
 
 ### 8.3.2 In-Depth Explanation of Physical Property Trends Downward
 
@@ -242,7 +242,7 @@ From the perspective of **Electron Affinity**, when a noble gas gains an electro
 
 Unlike most gaseous non-metallic elements (e.g., $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$) which exist as diatomic molecules, noble gases exist as **monatomic gases**.
 
-The reason: Noble gases already have a stable electron configuration, so atoms do not form covalent bonds with each other (since covalent bond formation requires electron sharing to achieve an octet for both atoms—they already have one). Only extremely weak **London Dispersion Forces** exist between noble gas atoms, so they exist as single atoms and can be liquefied only at very low temperatures.
+The reason: Noble gases already have a stable electron configuration, so atoms do not form covalent bonds with each other (since covalent bond formation requires electron sharing to achieve an octet for both atoms—they already have one). Only extremely **weak intermolecular forces** exist between noble gas atoms, so they exist as single atoms and can be liquefied only at very low temperatures.
 
 ### 8.5.3 Practical Uses of Noble Gases
 

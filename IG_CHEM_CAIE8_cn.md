@@ -26,7 +26,7 @@ Elements in the same group have the **same number of outer-shell electrons (vale
 - **主族元素 (Main Group Elements)**：I, II, III, IV, V, VI, VII, VIII 族
   - 对于 I → VII 族，**族号 = 最外层电子数**
   - 对于 I → III 族，**族号 = 该族元素形成阳离子时的常见电荷数**（例如 Na 在 I 族，形成 $\text{Na}^+$；Mg 在 II 族，形成 $\text{Mg}^{2+}$；Al 在 III 族，形成 $\text{Al}^{3+}$）
-  - 对于 V → VII 族，**族号 = 8 − 阴离子电荷数**（例如 Cl 在 VII 族，形成 $\text{Cl}^-$；O 在 VI 族，形成 $\text{O}^{2-}$）
+  - 对于 V → VII 族，**族号 = 8 − 阴离子电荷数（取绝对值）**（例如 Cl 在 VII 族，形成 $\text{Cl}^-$，8 − 1 = 7；O 在 VI 族，形成 $\text{O}^{2-}$，8 − 2 = 6）
 - **Main Group Elements**: Groups I, II, III, IV, V, VI, VII, VIII
   - For Groups I → VII, **group number = number of outer-shell electrons**
   - For Groups I → III, **group number = the common positive charge of ions formed by elements in that group** (e.g., Na in Group I forms $\text{Na}^+$; Mg in Group II forms $\text{Mg}^{2+}$; Al in Group III forms $\text{Al}^{3+}$)
@@ -37,7 +37,7 @@ This pattern originates from the tendency of atoms to achieve the **stable noble
 - **Transition Elements**: Located in the d-block in the middle of Periods 4, 5, and 6. Their valence electrons include not only the outermost s electrons but also the d electrons of the penultimate shell, giving them unique properties (see Section 8.4).
 
 ### 8.1.2 周期趋势：从左到右的渐变 (Periodic Trends: The Gradual Shift from Left to Right)
-**金属性 → 非金属性的渐变**是周期表最核心的水平趋势：从左到右，元素的金属性逐渐减弱、非金属性逐渐增强（syllabus 8.1）。
+**金属性 → 非金属性的渐变**是周期表最核心的水平趋势：从左到右，元素的金属性逐渐减弱、非金属性逐渐增强。
 The change from **metallic to non-metallic character** is the most important horizontal trend in the periodic table: going from left to right across a period, elements become **less metallic and more non-metallic**.
 金属与非金属的**分界线**大致沿着 B–Si–As–Te–At（硼、硅、砷、碲、砹）的对角线。分界线附近的元素往往具有**两性**特征。
 The **boundary** between metals and non-metals roughly follows the diagonal line B–Si–As–Te–At (boron, silicon, arsenic, tellurium, astatine). Elements near this boundary often exhibit **amphoteric** behavior.
@@ -66,14 +66,14 @@ This principle serves as the **unified explanatory framework** for all vertical 
 这是周期表作为化学工具的核心功能：**已知一个元素在周期表中的位置（周期号 + 族号），可以精确预测其大量性质**。
 This is the core function of the periodic table as a chemical tool: **knowing an element's position in the table (period number + group number) allows for accurate prediction of numerous properties.**
 - **金属/非金属性质**：位于左下方 → 金属性强；位于右上方 → 非金属性强
-- **化合价**：I → VII 主族元素，最高正价 = 族号；最高负价 = 族号 − 8
+- **化合价**：I → VII 主族元素的最外层电子数（＝常见化合价）等于族号
 - **离子电荷**：见上文 8.1.1
 - **反应类型倾向**：金属倾向于失去电子（还原剂），非金属倾向于获得电子（氧化剂）
 - **物理性质趋势**：熔点、沸点、硬度等可以通过同族已知元素的性质进行合理外推
 **算例**——$\text{X}$ 位于第三周期第 II 族：它有 3 个被占据的电子壳层和 2 个最外层电子，因此形成 $\text{X}^{2+}$，其氧化物与氯化物分别为 $\text{XO}$ 与 $\text{XCl}_2$。
 它是**金属**，所以氧化物 $\text{XO}$ 为**碱性**；它能与水反应，但不如第 I 族金属剧烈。
 - **Metallic/Non-metallic Nature**: Lower left → strongly metallic; upper right → strongly non-metallic
-- **Valence**: For main group elements I → VII, the highest positive oxidation state = group number; the highest negative oxidation state = group number − 8
+- **Valence**: for main group elements I → VII the number of outer-shell electrons, and hence the usual valency, equals the group number
 - **Ion Charge**: See Section 8.1.1
 - **Reaction Tendency**: Metals tend to lose electrons (reducing agents); non-metals tend to gain electrons (oxidizing agents)
 - **Physical Property Trends**: Melting point, boiling point, hardness, etc., can be reasonably extrapolated from known elements in the same group
@@ -173,8 +173,8 @@ Halogens therefore exhibit an extremely strong **tendency to gain electrons**, m
 卤素以**双原子分子** ($\text{X}_2$) 形式存在，因为两个卤素原子之间通过共用一对电子形成**单共价键**：
 Halogens exist as **diatomic molecules ($\text{X}_2$)** , because two halogen atoms share one pair of electrons to form a **single covalent bond**:
 $$\text{X} \cdot + \cdot \text{X} \rightarrow \text{X} : \text{X}$$
-分子间作用力是**伦敦色散力 (London Dispersion Forces)**，这种力随分子中电子数目的增加而增强。
-The intermolecular forces are **London Dispersion Forces**, which strengthen as the number of electrons in the molecule increases.
+分子间是**弱分子间作用力**，这种力随分子中电子数目的增加而增强。
+The **weak intermolecular forces** between the molecules strengthen as the number of electrons in the molecule increases.
 
 ### 8.3.2 物理性质向下趋势的深度解释 (In-Depth Explanation of Physical Property Trends Downward)
 **（1）室温下的状态变化**
@@ -231,7 +231,7 @@ Definition of transition elements: **Elements that have partially filled d-elect
 在过渡元素中，最外层 s 电子比次外层 d 电子更容易失去，因此过渡金属通常先失去最外层 s 电子形成阳离子。
 
 ### 8.4.2 有色化合物 (Coloured Compounds)
-过渡元素的化合物常呈现颜色，这是 syllabus 8.4 明确列出的性质之一，与主族金属化合物的常见情况不同。
+过渡元素的化合物常呈现颜色，这是考纲对过渡元素列出的性质之一，与主族金属化合物的常见情况不同。
 Transition element compounds are often **coloured**, unlike most compounds of main-group metals.
 常见例子（IGCSE 层面）：$\text{Cu}^{2+}$ 化合物呈**蓝色**；$\text{Fe}^{3+}$ 化合物呈**红棕色**；$\text{Fe}^{2+}$ 化合物呈**浅绿色**。
 Examples (IGCSE level): $\text{Cu}^{2+}$ compounds appear **blue**; $\text{Fe}^{3+}$ compounds appear **red-brown**; $\text{Fe}^{2+}$ compounds appear **pale green**.
@@ -281,8 +281,8 @@ From the perspective of **Electron Affinity**, when a noble gas gains an electro
 ### 8.5.2 单原子存在的解释 (Explanation of Monatomic Existence)
 与大多数气态非金属元素（如 $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$）以双原子分子形式存在不同，稀有气体以**单原子气体 (Monatomic Gas)** 形式存在。
 Unlike most gaseous non-metallic elements (e.g., $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$) which exist as diatomic molecules, noble gases exist as **monatomic gases**.
-原因在于：稀有气体的电子构型已经达到稳定状态，原子之间不会形成共价键（因为形成共价键需要共享电子以双方都达到八隅体，而它们已经达到了）。稀有气体原子之间仅存在极弱的**伦敦色散力**，因此它们以单原子形式存在，且在低温下即可液化。
-The reason: Noble gases already have a stable electron configuration, so atoms do not form covalent bonds with each other (since covalent bond formation requires electron sharing to achieve an octet for both atoms—they already have one). Only extremely weak **London Dispersion Forces** exist between noble gas atoms, so they exist as single atoms and can be liquefied only at very low temperatures.
+原因在于：稀有气体的电子构型已经达到稳定状态，原子之间不会形成共价键（因为形成共价键需要共享电子以双方都达到八隅体，而它们已经达到了）。稀有气体原子之间仅存在极弱的**分子间作用力**，因此它们以单原子形式存在，且在低温下即可液化。
+The reason: Noble gases already have a stable electron configuration, so atoms do not form covalent bonds with each other (since covalent bond formation requires electron sharing to achieve an octet for both atoms—they already have one). Only extremely **weak intermolecular forces** exist between noble gas atoms, so they exist as single atoms and can be liquefied only at very low temperatures.
 
 ### 8.5.3 稀有气体的实际用途 (Practical Uses of Noble Gases)
 

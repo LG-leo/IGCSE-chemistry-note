@@ -28,7 +28,7 @@ This explains why different metals have vastly different melting points and hard
 
 **Thermal Conductivity**: When one end of a metal is heated, the metal ions at that end vibrate more intensely (their kinetic energy increases). The **delocalized electrons** collide with the vibrating ions, gain extra kinetic energy, travel rapidly to other regions of the metal and transfer that energy to other ions by collision.
 
-Metals are **good thermal and electrical conductors** — a direct piece of evidence for the "electron sea" model. They are not, however, the best conductors of heat among *all* solids: diamond, a non-metallic giant covalent solid, conducts heat better than any metal.
+Metals are **good thermal and electrical conductors** — a direct piece of evidence for the "electron sea" model.
 
 **Non-metals** are generally **poor conductors** of electricity, because they have no delocalized electrons.
 
@@ -50,7 +50,7 @@ In sharp contrast:
 **Metals**: Due to metallic bonding, most metals have moderate to high melting points. However, alkali metals (weak metallic bonding) have low melting points, while tungsten (extremely strong metallic bonding) has an exceptionally high melting point.
 
 **Non-Metals**: Bonding patterns among non-metals vary:
-- Molecular non-metals (e.g., $\text{I}_2$, $\text{S}_8$, $\text{P}_4$): Strong intramolecular covalent bonds but weak intermolecular van der Waals forces → low melting points
+- Molecular non-metals (e.g., $\text{I}_2$, $\text{S}_8$, $\text{P}_4$): Strong intramolecular covalent bonds but weak intermolecular forces (specific types not required) → low melting points
 - Macromolecular/network non-metals (e.g., diamond C, graphite C): Covalent bonds extend throughout the entire crystal (giant covalent structures) → extremely high melting points
 
 **Boiling points** follow the same pattern: metals generally have high boiling points, whereas molecular non-metals have low ones.
@@ -81,6 +81,8 @@ Metal-water reactions are also redox processes, where the metal reduces $\text{H
 
 **With Cold Water** (very reactive metals):
 - K, Na, Ca react vigorously with cold water:
+
+$$2\text{K}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{KOH}(aq) + \text{H}_2(g)$$
 
 $$2\text{Na}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{NaOH}(aq) + \text{H}_2(g)$$
 
@@ -140,7 +142,7 @@ $$2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$$
 
 An alloy is a **mixture of a metal with other elements (which can be metallic or non-metallic)** , typically produced by melting the components together and cooling.
 
-An alloy is not a compound—the components do not form a fixed stoichiometric ratio, nor do they form ionic or covalent bonds. An alloy is a **solid solution** or a mixture of **intermetallic compounds**.
+An alloy is a **mixture**, not a compound: the components do not have a fixed stoichiometric ratio. Structurally it is a **solid solution** (or contains small amounts of intermetallic phases); for syllabus purposes it is treated as a mixture.
 
 ### 9.3.2 Why Alloys Are Harder and Stronger (Syllabus 9.3.5)
 
@@ -158,6 +160,14 @@ In an alloy the atoms of the added element are of **different sizes** from those
 - C increases hardness (by forming carbides)
 - Consequently, stainless steel is both **hard and corrosion-resistant**
 - Because it is hard and resistant to rusting, stainless steel is used in **cutlery**
+
+### 9.3.4 Reading Diagrams of Alloy Structure
+
+A diagram of a metal or alloy shows the atoms as circles packed in layers. Two features are used to tell them apart:
+- **Pure metal**: all the circles are the **same size** and are arranged in **regular rows**; the layers can slide, so the metal is soft and malleable.
+- **Alloy**: the circles are of **different sizes** (the added element is a different atom); the layers are distorted and **can no longer slide over each other**, so the alloy is harder and stronger.
+
+So when a question shows several lattice diagrams, the alloy is the one with **more than one size of atom** (and a disrupted, less regular pattern); the pure metal is the one with a single size of atom in neat layers.
 
 ---
 
@@ -196,7 +206,7 @@ When fresh aluminum is exposed to air, a layer of $\text{Al}_2\text{O}_3$ approx
 4. **Self-repairing**—if the surface is scratched, the exposed fresh aluminum immediately forms a new oxide layer
 5. **Chemically inert**—does not react with water, most acids (except strong acids like HCl that can dissolve it), or common atmospheric substances
 
-This oxide layer gives aluminum excellent **practical corrosion resistance**, despite being thermodynamically quite reactive. Only when this oxide layer is compromised (e.g., by treating with HgCl₂ to form an aluminum amalgam, or by reaction with strong alkali) does aluminum reveal its true reactive nature.
+This oxide layer gives aluminum excellent **practical corrosion resistance**, despite being thermodynamically quite reactive. Only when this oxide layer is removed (e.g. by reaction with strong alkali) does aluminum reveal its true reactive nature.
 
 ---
 
@@ -206,23 +216,11 @@ This oxide layer gives aluminum excellent **practical corrosion resistance**, de
 
 **Rusting** specifically refers to the corrosion of iron and steel, which is fundamentally different from corrosion of other metals (such as copper turning green or aluminum forming an oxide layer). Rust has a loose, porous, water-absorbing structure that **cannot protect the underlying metal**; instead, it continuously absorbs moisture and oxygen, allowing corrosion to spread progressively inward.
 
-Rusting is an **electrochemical process** that requires the establishment of a **galvanic cell** on the iron surface:
+Rusting is an **electrochemical process**: where oxygen and water are both present on an iron surface, iron loses electrons at an anodic site ($\text{Fe} \rightarrow \text{Fe}^{2+} + 2e^-$) while oxygen and water gain them at a cathodic site ($\text{O}_2 + 2\text{H}_2\text{O} + 4e^- \rightarrow 4\text{OH}^-$). The $\text{Fe}^{2+}$ then gives $\text{Fe}(\text{OH})_2$, which is oxidised further:
 
-When **oxygen** and **water** are simultaneously present on an iron surface, the following reactions occur:
+$$4\text{Fe}(\text{OH})_2(s) + \text{O}_2(g) + 2\text{H}_2\text{O}(l) \rightarrow 4\text{Fe}(\text{OH})_3(s)$$
 
-**Anodic region (iron loses electrons, oxidation occurs)** :
-
-$$\text{Fe}(s) \rightarrow \text{Fe}^{2+}(aq) + 2e^-$$
-
-**Cathodic region (oxygen gains electrons, reduction occurs)** :
-
-$$\text{O}_2(g) + 2\text{H}_2\text{O}(l) + 4e^- \rightarrow 4\text{OH}^-(aq)$$
-
-**Subsequent reactions**:
-
-$$\text{Fe}^{2+}(aq) + 2\text{OH}^-(aq) \rightarrow \text{Fe}(\text{OH})_2(s)$$
-
-$$\text{Fe}(\text{OH})_2(s) + \text{O}_2(g) \rightarrow \text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}(s) \qquad \text{(schematic equation, not balanced; } x \approx 1\text{–}3\text{)}$$
+The $\text{Fe}(\text{OH})_3$ then gradually loses water, giving rust:
 
 Rust is **hydrated iron(III) oxide**, and its formula can be written as $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$, where $x$ is variable (dependent on environmental humidity), typically between 1 and 3.
 
@@ -346,40 +344,6 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 
 ---
 
-## 9.7 Reactions of Metals with Water — Quantitative Comparison via the Reactivity Series
-
-The reaction of metals with water is an important criterion for testing the reactivity of metals:
-
-### 9.7.1 Very Reactive Metals (K, Na, Ca) — Violent Reaction with Water at Room Temperature
-
-$$\text{2K}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{KOH}(aq) + \text{H}_2(g)$$
-
-Reaction features: violently exothermic; the heat is enough to ignite the hydrogen produced (for K and above).
-
-$$\text{Ca}(s) + 2\text{H}_2\text{O}(l) \rightarrow \text{Ca(OH)}_2(aq) + \text{H}_2(g)$$
-
-Calcium reacts more gently than sodium (less heat released, no melting) but far more vigorously than magnesium. The $\text{Ca(OH)}_2$ produced is slightly soluble, making the solution first turn milky/cloudy.
-
-### 9.7.2 Moderately Reactive Metals (Mg, Zn) — Need Hot Water or Steam
-
-Magnesium reacts with cold water very slowly (protected by a surface $\text{MgO}$ film), but reacts noticeably faster with **hot water**:
-
-$$\text{Mg}(s) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{hot water}} \text{Mg(OH)}_2(aq) + \text{H}_2(g)$$
-
-With **steam**:
-
-$$\text{Mg}(s) + \text{H}_2\text{O}(g) \rightarrow \text{MgO}(s) + \text{H}_2(g)$$
-
-Zinc reacts with steam at a higher temperature:
-
-$$\text{Zn}(s) + \text{H}_2\text{O}(g) \rightarrow \text{ZnO}(s) + \text{H}_2(g)$$
-
-### 9.7.3 Less Reactive Metals (Fe and Below) — No Direct Reaction with Water
-
-Iron does not react with pure water at room temperature and pressure (rusting requires both $\text{O}_2$ and $\text{H}_2\text{O}$). Copper, silver, and gold **do not react with water at all**, even with steam at high temperature.
-
----
-
 > **Conclusion**: The central thread running through Topic 8 and Topic 9 is that **electrons (especially the behavior of valence electrons) govern everything**. An element's position in the periodic table is determined by its electron configuration; its chemical properties are determined by the ease with which it loses or gains electrons; the essence of metallic bonding is electron delocalization; the reactivity series reflects a metal's tendency to lose electrons; corrosion is the flow of electrons; and extraction is about applying external energy to reclaim electrons. Mastering this thread transforms the periodic table and metal chemistry from scattered pieces of knowledge into a logically self-consistent framework.
 >
 > ---
@@ -405,6 +369,8 @@ Iron does not react with pure water at room temperature and pressure (rusting re
 | 4 | Put a copper strip into $\text{AgNO}_3$ solution | **Silvery-white solid** appears on the copper surface; solution gradually turns blue | Cu > Ag (Cu displaces Ag; $\text{Cu}^{2+}$ formed turns the solution blue) |
 | 5 | Put a zinc strip into $\text{FeSO}_4$ solution | Grey-black solid appears on the zinc surface | Zn > Fe (Zn displaces Fe) |
 | 6 | Put a zinc strip into $\text{AgNO}_3$ solution | Much silvery-white solid appears on the zinc surface (silver tree) | Zn > Ag (Zn displaces Ag, vigorous reaction) |
+| 7 | Put a magnesium ribbon into $\text{ZnSO}_4$ solution | Grey-black solid slowly appears; the reaction is much less vigorous than Zn + $\text{CuSO}_4$ | Mg > Zn (Mg displaces Zn) |
+| 8 | Put a magnesium ribbon into $\text{FeSO}_4$ solution | Grey-black solid appears; the tube warms up | Mg > Fe (Mg displaces Fe) |
 
 **Reactivity series built from the observations**:
 

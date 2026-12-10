@@ -107,7 +107,7 @@ This ion migration forms the **ionic current** inside the electrolyte, completin
 
 #### Unified Description of the Complete Loop
 
-$$\boxed{\text{Power Supply} \xrightarrow{\text{drives}} \text{Electrons flow from Anode to Cathode in external circuit} \xrightarrow{\text{captured by cations at Cathode}} \xrightarrow{\text{released by anions at Anode}} \xrightarrow{\text{ion migration in electrolyte}} \text{Circuit closes}}$$
+$$\boxed{\text{Anions release }e^-\text{ at the Anode} \rightarrow \text{electrons travel through the external circuit} \rightarrow \text{cations gain }e^-\text{ at the Cathode} \rightarrow \text{ions migrate in the electrolyte} \rightarrow \text{circuit closed}}$$
 
 ---
 
@@ -584,7 +584,7 @@ These three types of electrochemical devices form a complete electrochemical sys
 
 ### B. Electrolysis of Water (Dilute Sulfuric Acid)
 
-**Aim**: verify that water is composed of hydrogen and oxygen (mass ratio H:O = 1:8).
+**Aim**: verify the 2 : 1 volume ratio of hydrogen to oxygen produced from water, from which the mass ratio H : O = 1 : 8 can be deduced.
 
 **Apparatus**: Hoffman voltameter (or substitute: DC supply, graphite electrodes, trough of dilute $\text{H}_2\text{SO}_4$, two inverted test tubes filled with solution)
 
@@ -605,7 +605,7 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 **Common sources of error**:
 - Oxygen is slightly more soluble in water than hydrogen, so the collected $\text{O}_2$ volume is slightly below the theoretical value
 - The anode may produce a little $\text{CO}_2$ (if carbon electrodes are used, carbon can be oxidised by $\text{O}_2$)
-- If $\text{NaCl}$ is used instead of $\text{H}_2\text{SO}_4$ to enhance conductivity, the anode produces $\text{Cl}_2$ rather than $\text{O}_2$
+- If $\text{NaCl}$ is used instead of $\text{H}_2\text{SO}_4$ to enhance conductivity, the anode produces $\text{Cl}_2$ rather than $\text{O}_2$, provided enough NaCl is added to make the chloride concentration high
 
 ### C. Electrolysis of Molten Lead(II) Bromide (Demonstration)
 

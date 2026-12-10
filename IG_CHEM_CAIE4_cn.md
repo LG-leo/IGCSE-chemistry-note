@@ -39,7 +39,7 @@ The power supply provides **Direct Current (DC)**. This is critically important 
 电源的作用是在两个电极之间建立**电势差 (Potential Difference)**，单位为伏特 (V)。这个电势差必须**足够大以驱动**电解反应，否则电解无法进行。
 The power supply establishes a **potential difference** between the two electrodes, measured in volts (V). This potential difference must be **large enough to drive** the electrolysis reaction; otherwise, electrolysis cannot proceed.
 **(b) 电极（Electrodes）**
-电极是浸入电解质中的**导体**，通常为**石墨（碳）**或**铂**——两者均为**惰性电极（Inert Electrodes）**，即它们本⾝不参与化学反应，仅提供电子转移的界面。
+电极是浸入电解质中的**导体**，通常为**石墨（碳）**或**铂**——两者均为**惰性电极（Inert Electrodes）**，即它们本身不参与化学反应，仅提供电子转移的界面。
 Electrodes are **conductors** immersed in the electrolyte, typically made of **graphite (carbon)** or **platinum** — both are **inert electrodes**, meaning they themselves do not participate in the chemical reaction, but merely provide the interface for electron transfer.
 **两极的定义与命名**：
 **Definitions and polarities of the two electrodes**:
@@ -113,7 +113,7 @@ $$\text{Cation} + ne^- \rightarrow \text{Neutral atom/molecule}$$
 
 #### 完整回路的统一描述
 
-$$\boxed{\text{电源} \xrightarrow{\text{推动}} \text{电子在外电路从Anode流向Cathode} \xrightarrow{\text{在Cathode被阳离子捕获}} \xrightarrow{\text{阴离子在Anode释放电子}} \xrightarrow{\text{离子在电解质中迁移}} \text{回路闭合}}$$
+$$\boxed{\text{阴离子在 Anode 释放 }e^- \rightarrow \text{电子经外电路流向 Cathode} \rightarrow \text{阳离子在 Cathode 获得 }e^- \rightarrow \text{离子在电解质中迁移} \rightarrow \text{回路闭合}}$$
 
 ---
 
@@ -369,7 +369,6 @@ The anode mass **decreases** (copper gradually dissolves into the solution).
 **Core principle**:
 当使用活性金属（如 Cu）做阳极时，金属本身失去电子的倾向**远大于**阴离子放电的倾向。因此，阳极金属**主动溶解**进入溶液，形成了离子。
 When an active metal (such as Cu) is used as the anode, the metal's own tendency to lose electrons is **far greater** than that of the anions to discharge. Therefore, the anode metal **actively dissolves** into the solution, supplying ions.
-（Cu²⁺ 得电子的趋势比 H⁺ 强，因此在阴极优先被还原；O²⁻/OH⁻ 在阳极优先被氧化。）
 **Important conclusion**: with active electrodes, the **metal electrode itself is consumed** at the anode, while the concentration of metal ions in solution **stays constant** (the $\text{Cu}^{2+}$ dissolving from the anode exactly replenishes the $\text{Cu}^{2+}$ deposited at the cathode). This phenomenon is called the **electrode dissolution–deposition equilibrium**, and it is the basis of electroplating.
 **重要结论**：当使用活性电极时，阳极的**金属电极本身被消耗**，而溶液中的金属离子浓度**保持不变**（因为从阳极溶解的 $\text{Cu}^{2+}$ 刚好补充了在阴极析出的 $\text{Cu}^{2+}$）。这种现象被称为**电极的溶解-沉积平衡**，也是电镀的基础。
 
@@ -440,9 +439,9 @@ $$\text{Ox} + ne^- \rightleftharpoons \text{Red}$$
 例如：
 For example:
 $$\text{Cu}^{2+} + 2e^- \rightleftharpoons \text{Cu}$$
-$$\text{--- 氧化对: Cu}^{2+} \text{ (Oxidised form)}, \text{Cu} \text{ (Reduced form)}$$
+$$\text{--- 氧化还原对: Cu}^{2+} \text{ (氧化态 Oxidised form)}, \text{Cu} \text{ (还原态 Reduced form)}$$
 $$2\text{Cl}^- \rightleftharpoons \text{Cl}_2 + 2e^-$$
-$$\text{--- 氧化对: Cl}_2 \text{ (Oxidised form)}, \text{Cl}^- \text{ (Reduced form)}$$
+$$\text{--- 氧化还原对: Cl}_2 \text{ (氧化态 Oxidised form)}, \text{Cl}^- \text{ (还原态 Reduced form)}$$
 
 ## 4.2 氢氧燃料电池 (Hydrogen-Oxygen Fuel Cell)
 
@@ -456,12 +455,6 @@ $$\text{电解池: } \text{Electrical Energy} \rightarrow \text{Chemical Energy}
 $$\text{燃料电池: } \text{Chemical Energy} \rightarrow \text{Electrical Energy}$$
 这种对称关系可以用下图表示：
 $$\text{H}_2\text{O}(l) \xrightarrow[\text{Fuel Cell}]{\text{Electrolysis}} \text{H}_2(g) + \frac{1}{2}\text{O}_2(g)$$
-
-#### 燃料电池不是"电池"——它不储存能量 (A Fuel Cell Does Not Store Energy)
-这是一个关键的概念区分：
-- **普通化学电池**：内部储存化学物质，化学能**有限**，耗尽后需充电或丢弃
-- **燃料电池 (Fuel Cell)**：需要**持续供给**燃料（氢气）和氧化剂（氧气），只要供应不断，电能输出就不停
-因此，燃料电池更类似于一个**能量转换装置**，而不是一个能量储存装置。
 
 #### 氢氧燃料电池的总体反应 (The Overall Reaction of a Hydrogen-Oxygen Fuel Cell)
 氢氧燃料电池的**总反应**极其简洁——本质上就是**电解水的逆过程**，只是以受控的方式进行：
@@ -595,7 +588,7 @@ $$
 
 ### B. 电解水的实验（稀硫酸）
 
-**实验目的**：验证水由氢和氧元素组成（质量比 H:O = 1:8）。
+**实验目的**：验证水电解所得氢气与氧气的体积比为 2 : 1，进而推出元素质量比 H : O = 1 : 8。
 
 **装置**：Hoffman 电解器（或代用装置：直流电源、石墨电极、装有稀 $\text{H}_2\text{SO}_4$ 的水槽、两支倒扣的装满溶液的试管）
 

@@ -260,11 +260,11 @@ The **•** here does not represent a multiplication sign for a chemical bond, b
 2. $m(\text{H}_2\text{O}) = 2.50 - 1.60 = 0.90$ g, so $n(\text{H}_2\text{O}) = 0.90 \div 18.0 = 5.00 \times 10^{-2}$ mol
 3. $x = n(\text{H}_2\text{O}) \div n(\text{CuSO}_4) = (5.00 \times 10^{-2}) \div (1.00 \times 10^{-2}) = 5.0$
 
-### 7.3.5 The Deep Significance of the Ionic Equation for Neutralisation
+### 7.3.5 The Ionic Equation for Neutralisation
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 
-The **universality** of this ionic equation lies in the fact that regardless of which strong acid and strong base react, the **net chemical reaction** of neutralisation is always this. All strong acids provide $\text{H}^+$, all strong bases provide $\text{OH}^-$, and the two combine to form water; **spectator ions** do not participate in the reaction.
+Every strong acid supplies $\text{H}^+$ and every strong base supplies $\text{OH}^-$; the **spectator ions** take no part. This one equation therefore describes **all** strong acid–strong base neutralisations — the equation itself is discussed again in §7.5.1.
 
 **Application dimensions of neutralisation**:
 - Laboratory preparation of salts
@@ -361,7 +361,7 @@ $$\text{2H}^+(aq) + \text{CaCO}_3(s) \rightarrow \text{Ca}^{2+}(aq) + \text{H}_2
 
 $$\text{2H}^+(aq) + \text{CO}_3^{2-}(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g) \quad \text{(for soluble carbonates)}$$
 
-The carbonate-acid reaction proceeds rapidly because the $\text{H}_2\text{CO}_3$ formed is extremely unstable and
+The carbonate-acid reaction proceeds rapidly because the $\text{H}_2\text{CO}_3$ formed is extremely unstable and decomposes rapidly into water and carbon dioxide, so the reaction goes to completion.
 
 ### 7.5.4 Acid + Metal (Reactive Metals)
 
@@ -406,13 +406,7 @@ By **Le Chatelier's Principle**:
 - Suitable titrations: strong acid – weak base, strong acid – strong base
 - Note: in alkaline solution it is yellow, not orange — the name "methyl orange" comes from its transitional colour (orange) near neutrality, not the stable colour at either end
 
-**Phenolphthalein**:
-- Chemical nature: a triphenylmethane compound, a weak acid
-- Acid colour: **colourless** (pH < 8.2)
-- Base colour: **pink / magenta** (pH > 10.0)
-- Colour-change interval: pH 8.2 – 10.0
-- Suitable titrations: weak acid – strong base, strong acid – strong base
-- In strongly alkaline conditions (pH > 12), the pink colour slowly fades due to a further structural change — the phenolphthalein molecule forms a colourless triply charged anion in concentrated alkali
+**Other indicators.** Phenolphthalein (colourless in acid, pink in alkali) is sometimes met in the laboratory, but it is **not** one of the indicators named in this syllabus — those are litmus, thymolphthalein and methyl orange.
 
 **Litmus**:
 - Natural source: a mixture extracted from lichens
@@ -424,11 +418,11 @@ By **Le Chatelier's Principle**:
 **Thymolphthalein**:
 - Acid colour: colourless (pH < 9.3)
 - Base colour: blue (pH > 10.5)
-- Suitable titration: weak acid – strong base (when the weak acid is very weak, the pH at the point where the reaction is just complete is higher, so phenolphthalein's colour change may be insufficiently distinct)
+- Suitable titration: weak acid – strong base (when the weak acid is very weak the end-point pH is higher still, and thymolphthalein's change over about pH 9.5 – 10.5 is easier to see than an indicator that changes at a lower pH)
 
 ### 7.6.3 Universal Indicator
 
-The universal indicator is not a single compound but a **carefully formulated mixture of several indicators**. Its design principle is based on **cooperative colour change** — each component indicator changes colour successively in a different pH interval, producing an overall continuous colour gradient from red to purple. A typical universal indicator formulation includes methyl orange, methyl red, bromothymol blue, phenolphthalein, etc.
+The universal indicator is not a single compound but a **carefully formulated mixture of several indicators**. Its design principle is based on **cooperative colour change** — each component indicator changes colour successively in a different pH interval, producing an overall continuous colour gradient from red to purple. A typical universal indicator formulation includes methyl orange, methyl red and bromothymol blue, etc.
 
 The advantage of the universal indicator is that it provides **semi-quantitative pH information** — by comparing with a standard colour chart, the pH can be estimated to about 0.5 of a unit.
 
@@ -547,14 +541,14 @@ $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ loses its water of crystallisation on 
 1. **Rinse the burette**: first with tap water, then 2–3 times with deionised water, finally 2–3 times with the $\text{HCl}$ solution to be used (about 5 cm³ each time, rotating to wet the whole inner wall, draining from the tip)
 2. **Fill and expel air**: fill the burette with $\text{HCl}$ above the 0 mark, open the stopcock to expel the air bubble at the tip, adjust the meniscus to 0.00 cm³
 3. **Transfer the $\text{NaOH}$ solution**: use the pipette to accurately transfer 25.00 cm³ of $\text{NaOH}$ solution into the conical flask
-4. **Add indicator**: add 2–3 drops of phenolphthalein to the conical flask — the solution turns **pink**
+4. **Add indicator**: add 2–3 drops of **thymolphthalein** to the conical flask — the alkaline $\text{NaOH}$ solution turns **blue**
 
 **(2) Titration process**
 
 5. Place the conical flask under the burette on a white tile (for easier observation of the colour change)
 6. Control the burette stopcock with the left hand (adding $\text{HCl}$ dropwise), swirl the conical flask with the right hand (to mix the solution thoroughly)
-7. Near the end-point (pink fades but recovers immediately on swirling), switch to **half-drop operation** — rotate the stopcock slowly so half a drop hangs at the tip, touch it against the inner wall of the conical flask
-8. When the colour changes from pink to just **colourless** (no fading within 30 s of swirling), record the burette reading
+7. Near the end-point (the blue fades but returns immediately on swirling), switch to **half-drop operation** — rotate the stopcock slowly so half a drop hangs at the tip, touch it against the inner wall of the conical flask
+8. When the colour changes from blue to just **colourless** (no blue returning within 30 s of swirling), record the burette reading
 
 **(3) Parallel experiments**
 
@@ -568,7 +562,7 @@ $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ loses its water of crystallisation on 
 | Burette not rinsed with $\text{HCl}$ | $V_{\text{acid}}$ too large | $c_{\text{base}}$ too large |
 | Conical flask rinsed with $\text{NaOH}$ | $V_{\text{acid}}$ too large | $c_{\text{base}}$ too large |
 | Air bubble at burette tip not expelled | $V_{\text{acid}}$ too large | $c_{\text{base}}$ too large |
-| End-point judged too early (pink not fully gone) | $V_{\text{acid}}$ too small | $c_{\text{base}}$ too small |
+| End-point judged too early (blue not fully gone) | $V_{\text{acid}}$ too small | $c_{\text{base}}$ too small |
 | End-point judged too late (excess added) | $V_{\text{acid}}$ too large | $c_{\text{base}}$ too large |
 | Eye above the meniscus when reading | $V_{\text{acid}}$ too small | $c_{\text{base}}$ too small |
 | Eye below the meniscus when reading | $V_{\text{acid}}$ too large | $c_{\text{base}}$ too large |
@@ -579,16 +573,3 @@ $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ loses its water of crystallisation on 
 - **Near the end-point, rinse the inner wall of the conical flask with the wash bottle** — adhering droplets may not have been mixed in
 - When reading the burette, keep the eye level with the **lowest point of the meniscus**
 
----
-
-> **Comprehensive Summary of Both Topics**:
-> 
-> **Topic 6 (Chemical Reactions)** is essentially understood through three dimensions: (1) **Physical vs chemical changes** — judging whether matter has changed at the molecular level; (2) **Reaction rate** — from collision theory, how temperature, concentration, pressure, surface area, and catalysts affect particle behavior at the microscopic level; (3) **Reversibility and equilibrium** — Le Chatelier's Principle as a thermodynamic intuition guiding us to predict how condition changes affect equilibrium, with the Haber and Contact processes providing a window into the strategic trade-off between rate and equilibrium in industrial chemistry; (4) **Redox** — from oxygen gain/loss to electron transfer to oxidation numbers, this triple progressive definition is a master key for understanding "who gets oxidised and who gets reduced" in the chemical world.
-> 
-> **Topic 7 (Acids, Bases and Salts)** proceeds from the characteristic properties of acids and bases, passes through the theoretical evolution from Arrhenius to Brønsted-Lowry, delves into the essence of strong vs weak dissociation and the logarithmic mysteries of the pH scale; then extends to the connection between oxide acidity/basicity and Periodic trends; and finally lands on salt preparation as the applied endpoint, integrating solubility rules, the chemistry of water of crystallisation, and the principles of precipitation into a unified framework.
->
-> ---
-> ---
-> # TOPIC 8: The Periodic Table — A Deep Dive
-
----

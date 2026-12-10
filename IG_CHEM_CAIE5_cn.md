@@ -60,7 +60,7 @@ In the energy diagram for an exothermic reaction:
   ↑
   |    ┌──── 反应物 (Reactants)
   |    │
-  |    │      ↘        ──── 过渡态 (Transition State)
+  |    │      ↘        ──── 能垒最高点
   |    │        ↘      │
   |    │          ↘    │  Eₐ (活化能)
   |    │            ↘  │
@@ -77,7 +77,7 @@ Enthalpy (H)
   ↑
   |    ┌──── Reactants
   |    │
-  |    │      ↘        ──── Activated Complex (Transition State)
+  |    │      ↘        ──── top of the barrier
   |    │        ↘      │
   |    │          ↘    │  Eₐ (Activation Energy)
   |    │            ↘  │
@@ -92,15 +92,15 @@ Enthalpy (H)
 关键特征标记：
 - **反应物（Reactants）**：反应起始的能量水平
 - **生成物（Products）**：反应结束的能量水平（低于反应物）
-- **活化能（Activation Energy, $E_a$）**：反应发生所需的最小能量
+- **活化能（Activation Energy, $E_a$）**：从反应物到能垒最高点所需的能量
 - **焓变（$\Delta H$）**：生成物与反应物之间的能量差（负值）
-- **过渡态（Transition State）**：反应路径中的能量最高点
+- **能垒最高点（过渡态）**：反应路径中的能量最高点
 Key features:
 - **Reactants**: The energy level at the start of the reaction
 - **Products**: The energy level at the end of the reaction (lower than reactants)
-- **Activation Energy ($E_a$)** : The energy difference from reactants to the transition state
+- **Activation Energy ($E_a$)** : The energy difference from the reactants to the top of the barrier
 - **Enthalpy Change ($\Delta H$)** : The energy difference between products and reactants (negative)
-- **Transition State**: The highest energy point, where old bonds are partially broken and new bonds are partially formed
+- **Top of the barrier**: the highest point of the curve, where old bonds are partially broken and new bonds are partially formed
 
 ### 5.3.3 吸热反应的能量图 (Energy Diagram for Endothermic Reactions)
 在吸热反应的能量图中：
@@ -144,18 +144,20 @@ Enthalpy (H)
 关键区别：
 - 生成物能量水平**高于**反应物
 - $\Delta H$ 为**正值**
-- 过渡态的能量仍然是最高的
+- 能垒最高点仍是能量最高处
+
+> **考试提示**：Paper 4 画图只需标注**反应物、生成物、ΔH、Eₐ**，不必写“过渡态”这个名称。
 Key differences:
 - The energy level of products is **higher** than that of reactants
 - $\Delta H$ is **positive**
-- The transition state is still at the highest energy point
+- The top of the barrier is still the highest energy point
 
 ## 5.4 活化能（Activation Energy）—— 反应发生的能量门槛 (Activation Energy — The Energy Threshold for Reactions)
 
 ### 5.4.1 活化能的本质定义 (The Essential Definition of Activation Energy)
 **活化能（Activation Energy, $E_a$）** 是使化学反应能够发生所**必须克服的最小能量障碍**。更精确地说，它是反应物分子必须具备的**最低动能**，使其碰撞能够导致有效的化学键重组。
 **Activation Energy ($E_a$)** is the **minimum energy barrier** that must be overcome for a chemical reaction to occur. More precisely, it is the **minimum kinetic energy** that reactant molecules must possess for their collisions to result in effective bond rearrangement.
-$$E_a = E_{\text{transition state}} - E_{\text{reactants}}$$
+$$E_a = E_{\text{top of the barrier}} - E_{\text{reactants}}$$
 
 ### 5.4.2 为什么需要活化能？ (Why is Activation Energy Necessary?)
 这是化学中一个深刻的问题：如果放热反应在能量上是有利的（生成物能量更低），为什么反应不会自动发生？答案在于**动力学障碍（kinetic barrier）**。
@@ -226,6 +228,8 @@ It is worth noting that the same type of chemical bond has slightly different st
 | $\text{C}_2\text{H}_6$ | 412 |
 | $\text{C}_6\text{H}_6$ | 410 |
 因此化学中常使用**平均键能（Mean Bond Enthalpy）**，它是同类型键在不同分子中键能的**平均值**。平均键能提供了近似计算的便利，但也意味着计算结果与精确实验值可能存在微小偏差。
+
+> **考试提示**：考试题面会**直接给出**平均键能，不会要求你自己求平均。
 Therefore, chemistry commonly uses **Mean Bond Enthalpy**, which is the **average** of bond energies of the same bond type across different molecules. Mean bond enthalpies provide convenience for approximate calculations, but this also means there may be minor discrepancies between calculated results and precise experimental values.
 
 ### 5.5.3 断键与成键的能量平衡 (The Energy Balance of Bond Breaking and Bond Formation)
@@ -264,8 +268,8 @@ $$\text{Reactants} \xrightarrow{\text{Step 1: 断裂所有键}} \text{Individual
 - Step 2 的焓变 $\Delta H_2 = -\sum E(\text{bonds formed})$（放热）
 - Step 1 enthalpy change $\Delta H_1 = +\sum E(\text{bonds broken})$ (endothermic)
 - Step 2 enthalpy change $\Delta H_2 = -\sum E(\text{bonds formed})$ (exothermic)
-由于焓是状态函数（与路径无关），反应的总焓变等于各步骤焓变之和：
-Since enthalpy is a state function (path-independent),
+两步相加即得总焓变（与路径无关）：
+Adding the two steps gives the same overall change (the route taken does not matter),
 $$\Delta H = \Delta H_1 + \Delta H_2 = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 
 ### 5.5.5 通过具体示例理解公式的物理直觉 (Understanding the Formula Through Physical Intuition)

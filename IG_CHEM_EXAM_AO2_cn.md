@@ -132,12 +132,12 @@ Given a structure diagram → deduce properties → match uses.
 
 给定未知物的一系列检验结果 → 推断成分 → 写离子方程式。
 
-| 检验结果链 | 涉及主题 | 推断结论 |
-|-----------|---------|---------|
-| 焰色**黄色**（Na⁺）+ 酸化 AgNO₃ 得**白色**沉淀（Cl⁻）+ 加酸放出使石灰水**变浑浊**的气体（CO₃²⁻）| 12.5 | 混合物含 NaCl 与 Na₂CO₃ |
-| NaOH 得**白色**沉淀且**溶于过量 NaOH**（两性）+ 无特征焰色 + 沉淀**不溶于过量氨水** | 12.5 | Al³⁺（Zn²⁺ 会溶于过量氨水）|
-| NaOH 得**红棕色**沉淀（Fe³⁺）+ 焰色黄色（Na⁺）| 12.5 | 含 Fe³⁺ 与 Na⁺（如 FeCl₃ 与 NaCl 的混合物）|
-| 加酸放出使石灰水**变浑浊**的气体 + 酸化后 Ba(NO₃)₂ 得**不溶于酸**的白色沉淀 | 12.5 | 含 CO₃²⁻ 与 SO₄²⁻（如 Na₂CO₃ + Na₂SO₄）|
+| 检验结果链 | 涉及主题 | 推断结论 | 应写的离子方程式 |
+|-----------|---------|---------|---------|
+| 焰色**黄色**（Na⁺）+ 酸化 AgNO₃ 得**白色**沉淀（Cl⁻）+ 加酸放出使石灰水**变浑浊**的气体（CO₃²⁻）| 12.5 | 混合物含 NaCl 与 Na₂CO₃ | $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$ |
+| NaOH 得**白色**沉淀且**溶于过量 NaOH**（两性）+ 无特征焰色 + 沉淀**不溶于过量氨水** | 12.5 | Al³⁺（Zn²⁺ 会溶于过量氨水）| $\text{Al}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Al(OH)}_3(s)$ |
+| NaOH 得**红棕色**沉淀（Fe³⁺）+ 焰色黄色（Na⁺）| 12.5 | 含 Fe³⁺ 与 Na⁺（如 FeCl₃ 与 NaCl 的混合物）| $\text{Fe}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Fe(OH)}_3(s)$ |
+| 加酸放出使石灰水**变浑浊**的气体 + 酸化后 Ba(NO₃)₂ 得**不溶于酸**的白色沉淀 | 12.5 | 含 CO₃²⁻ 与 SO₄²⁻（如 Na₂CO₃ + Na₂SO₄）| $\text{CO}_3^{2-}(aq) + 2\text{H}^+(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g)$；$\text{Ba}^{2+}(aq) + \text{SO}_4^{2-}(aq) \rightarrow \text{BaSO}_4(s)$ |
 
 Given a series of test results on an unknown → deduce the components → write ionic equations.
 
@@ -318,7 +318,7 @@ AO2 的第一项要求：**把信息从一种形式转换成另一种形式**（
 |---------|---------|------|-----------|
 | 数据表 → 图像 | 6.2 + 12.1 | 把速率实验数据作图 | 坐标轴标注物理量与单位、描点、画最佳拟合线 |
 | 图像 → 文字趋势 | 6.2 | 描述并解释曲线 | 先写"随 X 增大，Y 增大/减小"，再解释原因 |
-| 图像 → 结论 | 12.4 | 读取熔沸点曲线的平台 | 引用图中的具体数值 |
+| 图像 → 结论 | 1.1 + 12.4 | 读取熔沸点曲线的平台 | 引用图中的具体数值 |
 
 The first AO2 requirement: **translate information from one form to another** (text ↔ table ↔ graph).
 

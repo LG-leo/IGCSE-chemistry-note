@@ -19,7 +19,7 @@ A chemical formula describes the composition of a substance. It carries the foll
 Chemical formulae exist at two core levels: the **Molecular Formula** and the **Empirical Formula**.
 
 **必须掌握的化学式**：
-双原子元素：$\text{H}_2$、$\text{O}_2$、$\text{N}_2$、$\text{Cl}_2$。
+双原子元素：$\text{H}_2$、$\text{O}_2$、$\text{N}_2$，以及全部卤素单质 $\text{F}_2$、$\text{Cl}_2$、$\text{Br}_2$、$\text{I}_2$。
 Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$.
 
 | 物质 Substance | 化学式 Formula |
@@ -75,8 +75,8 @@ For example, if a molecule has the molecular formula $\text{C}_2\text{H}_6\text{
 The molecular formula **presupposes that the substance exists as discrete molecules**. For covalently bonded substances that exist as molecules (such as water $\text{H}_2\text{O}$, methane $\text{CH}_4$, ethanol $\text{C}_2\text{H}_5\text{OH}$), the molecular formula precisely describes the atomic composition of each molecule.
 
 ### 3.1.3 实验式 (Empirical Formula)
-**定义**：实验式表示化合物中各原子的**最简单的整数比**。
-**Definition**: The empirical formula represents the **simplest whole-number ratio** of the different atoms in a compound.
+**定义**：实验式表示化合物中各原子（或离子）的**最简单的整数比**。
+**Definition**: The empirical formula represents the **simplest whole-number ratio** of the different atoms **or ions** in a compound.
 实验式不回答"一个分子里有多少原子"，而是回答"这些原子之间最简单的数量比例是多少"。
 The empirical formula does not answer the question "how many atoms are in one molecule?" but rather "what is the simplest proportional relationship between these atoms?"
 实验式的哲学本质是：**将比例约至最简**。分子式是实验式的整数倍。
@@ -148,7 +148,13 @@ State symbols provide **phase information** about the reaction, which is essenti
 对于水溶液中的反应，将可溶性离子化合物拆解为实际存在的离子形式，消去**旁观离子 (Spectator Ions)**，仅展示实际参与反应的离子。
 **Level 5 — Ionic Equation**:
 For reactions occurring in aqueous solution, soluble ionic compounds are dissociated into their constituent ions, and **spectator ions** (ions that do not participate in the reaction) are cancelled out. Only the ions that actually participate in the chemical change are shown.
-离子方程式的核心意义在于：它揭示了反应的**化学本质**——无论反应物的具体形式是什么，只要参与反应的离子相同，其离子方程式就相同。这正是中和反应本质为 $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$ 的原因。
+离子方程式的核心意义在于：它揭示了反应的**化学本质**——无论反应物的具体形式是什么，只要参与反应的离子相同，其离子方程式就相同。
+
+**两个示范流程**
+- *沉淀型*——$\text{AgNO}_3(aq) + \text{NaCl}(aq) \rightarrow \text{AgCl}(s) + \text{NaNO}_3(aq)$。把可溶盐拆成离子：$\text{Ag}^+ + \text{NO}_3^- + \text{Na}^+ + \text{Cl}^- \rightarrow \text{AgCl}(s) + \text{Na}^+ + \text{NO}_3^-$。$\text{Na}^+$、$\text{NO}_3^-$ 两边未变（旁观离子），消去后得 $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$。
+- *金属 + 酸*——$\text{Mg}(s) + 2\text{HCl}(aq) \rightarrow \text{MgCl}_2(aq) + \text{H}_2(g)$ 写成 $\text{Mg}(s) + 2\text{H}^+(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{H}_2(g)$；$\text{Cl}^-$ 是旁观离子，金属以原子形式书写。
+
+这正是中和反应本质为 $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$ 的原因。
 The profound significance of the ionic equation is that it reveals the **chemical essence** of the reaction — regardless of the specific form of the reactants, as long as the participating ions are the same, the ionic equation is identical. This is why the essence of all neutralisation reactions is:
 
 
@@ -242,7 +248,7 @@ $m(\text{O}_2) = 4.0\text{ g} \times 8 = 32\text{ g}$；生成 $\text{H}_2\text{
 化学反应的粒子在微观层面发生，但实验操作在宏观层面进行。我们需要一个**换算因子**来连接这两个世界。
 Chemical reactions occur at the microscopic level, but experimental operations are performed at the macroscopic level. We need a **conversion factor** to connect these two worlds.
 我们面临的基本矛盾是：
-- 一个 $\text{H}_2\text{O}$ 分子和质量为 $3 \times 10^{-23}\text{ g}$（人类无法直接操作）
+- 一个 $\text{H}_2\text{O}$ 分子的质量约为 $3 \times 10^{-23}\text{ g}$（人类无法直接操作）
 - 一瓶水质量为 18 g（人类可以直接称量）
 The fundamental contradiction we face is:
 - One $\text{H}_2\text{O}$ molecule has a mass of approximately $3 \times 10^{-23}\text{ g}$ (impossible for humans to handle directly)
@@ -303,9 +309,9 @@ $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 $V = n \times 24\text{ dm}^3\text{mol}^{-1} = 0.25\text{ mol} \times 24\text{ dm}^3\text{mol}^{-1}$
 $V = 6.0\text{ dm}^3$（2 位有效数字）
 
-### 3.3.5 溶液浓度：三种表达方式及其关系 (Concentration of Solutions: Three Expressions and Their Relationships)
-浓度描述的是"溶质在溶剂中的含量"，有三种常见的表达方式：
-Concentration describes "how much solute is contained in a given amount of solvent." There are three common ways to express it:
+### 3.3.5 溶液浓度：两种表达方式及其换算 (Concentration of Solutions: Two Expressions and Their Conversion)
+浓度描述的是**一定体积溶液中所含溶质的量**（不是“一定量溶剂中的含量”），常用两种表达方式：
+Concentration describes **how much solute is dissolved in a given volume of solution** (not in a given amount of solvent). Two expressions are used:
 **（1）质量浓度 (Concentration in g/dm³)**
 **(1) Mass Concentration (g/dm³)**
 $$c_{\text{mass}} = \frac{m_{\text{solute (g)}}}{V_{\text{solution (dm}^3\text{)}}}$$
@@ -398,8 +404,8 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 ### 3.3.8 滴定计算 (Titration Calculations)
 滴定是一种精密的定量分析技术，通过测量一种已知浓度溶液与另一种未知浓度溶液完全反应所需的体积，从而确定未知浓度。
 Titration is a precise quantitative analytical technique that determines the unknown concentration of a solution by measuring the volume of a solution of known concentration required to react completely with it.
-**基本原理**：在**终点 (end-point)** 处，酸碱恰好完全中和。
-**Basic Principle**: At the **end-point**, the acid and base have exactly neutralised each other.
+**基本原理**：在终点 (end-point) 处，酸与碱已按方程式所示物质的量之比完全反应；指示剂的选择就是要使这一时刻与颜色变化同时发生。
+**Basic Principle**: at the end-point the acid and the base have reacted completely in the mole ratio shown by the equation; the indicator is chosen so that this point coincides with the colour change.
 对于反应：$a\text{A} + b\text{B} \rightarrow \text{products}$
 For the reaction: $a\text{A} + b\text{B} \rightarrow \text{products}$
 在滴定终点处，两种反应物的物质的量满足**化学计量关系**：
@@ -580,14 +586,10 @@ Integrating all the concepts together, the core logic of stoichiometry can be su
                            (c×V)
 ```
 **这个框架告诉我们的最重要道理是**：所有定量化学问题最终都归结为——**通过化学方程式找到各物质的物质的量关系**，然后将其转换为我们需要的具体物理量（质量、体积、浓度、粒子数等）。
-**The Most Important Lesson This Framework Teaches Us**:
+**The Most Important Lesson This Framework Teaches Us**: every quantitative chemistry problem ultimately reduces to this — **find the mole ratio between substances via the balanced chemical equation, then convert to the required physical quantity (mass, volume, concentration, number of particles, etc.)**.
+
 化学计量学的精髓不在于记住公式，而在于理解：**化学方程式中的系数比是连接所有物质的定量桥梁**。掌握了这个核心思想，任何复杂的定量问题都可以分解为若干个简单的转换步骤。
-Every quantitative chemistry problem ultimately reduces to this: **find the mole ratio between substances via the balanced chemical equation, then convert to the required physical quantity (mass, volume, concentration, number of particles, etc.).**
-**以上是对 Topic 3 (Stoichiometry) 全部内容的深度原理扩展，涵盖从化学式到摩尔概念、从气体体积到溶液浓度、从实验式到产率纯度等所有核心概念，完整覆盖 Core 和 Supplement 的全部要求。**
-The essence of stoichiometry is not memorising formulas; it is understanding that: **the coefficient ratios in a chemical equation are the quantitative bridge connecting all substances**. Once this core idea is grasped, any complex quantitative problem can be broken down into a series of straightforward conversion steps.
-
-
-**The above is a comprehensive, in-depth treatment of all content in Topic 3 (Stoichiometry), from chemical formulae to the mole concept, from gas volumes to solution concentrations, from empirical formulae to yield and purity — covering every core concept in both the Core and Supplement syllabuses.**
+The essence of stoichiometry is not memorising formulas; it is understanding that **the coefficient ratios in a chemical equation are the quantitative bridge connecting all substances**. Once this core idea is grasped, any complex quantitative problem can be broken down into a series of straightforward conversion steps.
 
 ## 附：化学计量学关键实验操作指南
 
@@ -664,8 +666,8 @@ $$\text{实验式} = \text{MgO}$$
 - 冷却时未放入干燥器，无水 $\text{CuSO}_4$ 吸收空气中的水分 → $m_{\text{无水}}$ 偏大 → $x$ 偏小
 - 加热过猛导致 $\text{CuSO}_4$ 分解（生成 $\text{CuO}$ 和 $\text{SO}_3$）→ $m_{\text{无水}}$ 偏小 → $x$ 偏大
 
-### C. 水中氧含量的测定——电解法实验
+### C. 关于电解水的说明
 
-见 Topic 4 电解水实验（此处不再重复）。
+Topic 4 的电解水实验可用于**定性**说明水中含氢和氧（气体体积比 2 : 1），但**不**用作水中氧含量的定量测定。
 
 ---

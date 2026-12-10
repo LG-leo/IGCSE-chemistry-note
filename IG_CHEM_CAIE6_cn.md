@@ -38,30 +38,10 @@ Collision theory is the **microscopic kinetic foundation** for explaining reacti
 **Premise One: Reactions require collisions.** Molecules/ions/atoms must encounter each other in space to interact. However, not all collisions are effective.
 **前提二：有效碰撞必须具备足够的能量。** 碰撞粒子的总动能必须达到或超过**活化能 $E_a$**，反应物中的化学键才能断裂。
 **Premise Two: Effective collisions must have enough energy.** The total kinetic energy of the colliding particles must be at least the **activation energy, $E_a$**, so that bonds in the reactant particles can break.
-**前提三：活化能 $E_a$ 的本质。** 活化能是反应物分子发生有效碰撞所需的**最小能量**。只有能量达到或超过 $E_a$ 的碰撞才能导致化学键的断裂和新键的形成。
-**Premise Three: The essence of activation energy $E_a$.** Activation energy is the **minimum energy barrier** that reactants must overcome to transition from a stable state to the transition state. Understood from an energy diagram:
-**能量分布与 Boltzmann 分布**：
-$$\text{Reactants} \xrightarrow{E_a} [\text{Transition State}]^\ddagger \rightarrow \text{Products}$$
-在给定温度下，体系中粒子的动能并非均匀分布，而是遵循 **Maxwell-Boltzmann 分布曲线**。该曲线：
-- 横轴：动能
-- 纵轴：具有该动能的粒子比例
-- **曲线下的总面积** = 粒子总数（恒定）
-- 曲线**向右偏移**表示平均动能增大
-- 只有曲线中 $E \geq E_a$ 的区域（曲线右尾）对应的粒子才能发生有效碰撞
-The transition state (Activated Complex) is a **high-energy, extremely unstable** configuration where old bonds are partially broken and new bonds are partially formed. The transition state **cannot be isolated** — it collapses toward products the moment it forms.
-温度升高时，Boltzmann 分布曲线的**峰值右移且高度降低**，更重要的是**右尾面积（能量 $\geq E_a$ 的粒子比例）呈指数级增长**。这是温度对反应速率影响远大于浓度影响的根本原因。
-**Energy Distribution and the Boltzmann Distribution**:
-
-
-At a given temperature, the kinetic energy of particles in a system is not uniformly distributed but follows the **Maxwell-Boltzmann distribution curve**. This curve:
-- Horizontal axis: kinetic energy
-- Vertical axis: proportion of particles with that kinetic energy
-- **Total area under the curve** = total number of particles (constant)
-- **Rightward shift** of the curve indicates increased average kinetic energy
-- Only particles in the region where $E \geq E_a$ (the right tail of the curve) can undergo effective collisions
-
-
-When temperature increases, the Boltzmann distribution curve's **peak shifts right and lowers**, and more importantly, the **area of the right tail (proportion of particles with energy $\geq E_a$) grows exponentially**. This is the fundamental reason why temperature has a far greater impact on reaction rate than concentration.
+**前提三：活化能 $E_a$。** 活化能是碰撞粒子为发生反应所必须具有的**最小能量**，即使反应物中的化学键断裂所需的能量。
+**Premise Three: Activation energy, $E_a$.** Activation energy is the **minimum energy that colliding particles must have in order to react** — the energy needed to break the bonds in the reactant particles.
+**能量分布：只有能量足够的碰撞才有效。** 同一温度下粒子的动能并不相同（有快有慢）。升温既提高平均动能，更重要的是**大幅提高能量达到 $E_a$ 的粒子所占比例**，因此有效碰撞比例上升——这是温度对速率的影响远大于浓度的原因。
+**Energy distribution: only fast-enough collisions work.** At a fixed temperature the particles of a system do not all have the same kinetic energy. Raising the temperature raises the average kinetic energy and, much more importantly, sharply increases the **proportion of particles whose energy is at least $E_a$**. This is why temperature has a far bigger effect on reaction rate than concentration does.
 
 ### 6.2.2 各因素影响速率的微观机理深度解析 (In-Depth Mechanistic Analysis of Factors Affecting Rate)
 #### （1）浓度 — 频率维度
@@ -151,7 +131,7 @@ The fundamental idea of rate measurement is to track **the change in concentrati
 - Curve becoming **horizontal** indicates the reaction has finished
 - Comparing curves under different conditions: steeper slope = faster rate; shorter time to reach horizontal = faster completion of the reaction
 
-### 6.2.3.1 测速实验方法对照总表（考试高频） (Comparison Table of Rate-Measuring Methods (high-frequency exam content))
+#### 6.2.3.1 测速实验方法对照总表（考试高频） (Comparison Table of Rate-Measuring Methods (high-frequency exam content))
 
 | 方法 | 测量量 | 适用反应 | 仪器 | 优点 | 局限 |
 |---|---|---|---|---|---|
@@ -199,144 +179,6 @@ The fundamental idea of rate measurement is to track **the change in concentrati
 - 比较不同条件下的**最终气体体积**——应相同（因为 $\text{CaCO}_3$ 的量相同），证明反应进行完全
 - 若最终体积不同，说明有反应物未完全反应或实验装置漏气
 
-#### （二）硫代硫酸钠与盐酸反应——沉淀消失法/浊度法
-
-**反应**：$\text{Na}_2\text{S}_2\text{O}_3(aq) + 2\text{HCl}(aq) \rightarrow 2\text{NaCl}(aq) + \text{S}(s) + \text{SO}_2(g) + \text{H}_2\text{O}(l)$
-
-**目的**：研究温度对反应速率的影响。
-
-**原理**：反应生成的硫单质（$\text{S}$）不溶于水，形成**黄色浑浊**。随着反应进行，浑浊度逐渐增大直至完全看不清底部的标记。用**到达标记消失所需的时间**来衡量反应速率。
-
-**装置**：锥形瓶（或烧杯）+ 温度计 + 秒表 + 加热设备（水浴）
-
-**装置说明**：在烧杯底部用记号笔画一个"十"字标记（或使用白色纸片上画黑色十字，垫在烧杯下方）。从反应物混合开始计时，到十字标记完全看不见时停止计时。
-
-**详细步骤**：
-
-1. 用移液管量取一定体积（如 40 cm³）的 $\text{Na}_2\text{S}_2\text{O}_3$ 溶液（0.1 mol/dm³）加入锥形瓶
-2. 将锥形瓶放入水浴中加热/冷却至目标温度（如 20°C, 30°C, 40°C, 50°C）
-3. 量取 10 cm³ 的 $\text{HCl}$（1.0 mol/dm³）——与硫代硫酸钠溶液温度相同
-4. 将盐酸快速倒入硫代硫酸钠溶液中，同时启动秒表
-5. 从烧杯上方垂直向下观察十字标记
-6. 当十字标记完全消失时，停止计时
-7. 重复实验 2-3 次取平均值，确保结果可重复
-
-**数据处理**：
-- 以**温度**为横轴、**反应时间**为纵轴绘图
-- 或以**温度**为横轴、**$1/\text{时间}$**（代表相对速率）为纵轴绘图
-- 观察温度对速率的指数影响
-
-**安全注意事项**：反应产生 $\text{SO}_2$ 气体（刺激性气味），应在通风良好处进行。
-
-**常见控制变量**：
-
-| 需保持恒定的量 | 改变的量 |
-|--------------|---------|
-| 两种溶液的浓度和体积 | 反应温度 |
-| 烧杯的尺寸和形状 | — |
-| 十字标记的大小和位置 | — |
-| 观察者（同一人完成所有实验）| — |
-
-**定量推导**：反应时间与速率的反比关系
-
-由于反应产生的硫达到足以遮盖十字标记的"临界量"是固定的，因此：
-
-$$ \text{Rate} \propto \frac{1}{\text{time}} $$
-
-例如：温度为 20°C 时反应需 120 秒，40°C 时需 30 秒，则 40°C 时的速率是 20°C 时的 4 倍。
-
-**温度升高 10°C 规则**：理论上每升高 10°C，反应速率约翻倍。这个实验可用于验证此规则。
-
-#### （三）镁条与酸反应——气体体积法
-
-**反应**：$\text{Mg}(s) + 2\text{HCl}(aq) \rightarrow \text{MgCl}_2(aq) + \text{H}_2(g)$
-
-**目的**：研究酸浓度对反应速率的影响。
-
-**装置**：锥形瓶 + 橡皮塞 + 导管 + 气体注射器（或倒扣量筒/排水集气法）
-
-**步骤**：
-1. 将 3 cm 长的镁条放入锥形瓶
-2. 加入 20 cm³ 稀盐酸，立即塞紧橡皮塞
-3. 每 15 秒记录 $\text{H}_2$ 体积，直到反应结束（不再产生气体）
-4. 使用不同浓度的盐酸重复实验
-
-**变量控制**：镁条长度和质量必须一致（可事先称量）；盐酸体积相同。
-
-**注意**：反应速率较快，建议预实验确定合适的读数间隔。
-
-#### （四）过氧化氢催化分解实验——催化剂对反应速率的影响
-
-**反应**：$2\text{H}_2\text{O}_2(aq) \xrightarrow{\text{MnO}_2} 2\text{H}_2\text{O}(l) + \text{O}_2(g)$
-
-**目的**：观察催化剂（$\text{MnO}_2$）对 $\text{H}_2\text{O}_2$ 分解速率的影响，理解催化剂降低活化能的原理。
-
-**装置**：锥形瓶 + 橡皮塞 + 导管 + 气体注射器（或倒扣量筒/排水集气法）+ 秒表
-
-**对比实验设计**：
-
-| 实验 | 操作 | 观察现象 | 结论 |
-|------|------|---------|------|
-| A（无催化剂）| 向锥形瓶中加入 10 cm³ 3% $\text{H}_2\text{O}_2$ 溶液，接上气体收集装置 | 气泡产生极慢，数分钟内只有少量 $\text{O}_2$ 生成 | 无催化剂时反应极慢 |
-| B（加催化剂）| 向锥形瓶中加入 10 cm³ 3% $\text{H}_2\text{O}_2$ 溶液，再加入约 0.5 g $\text{MnO}_2$ 粉末 | 立即产生大量气泡，气体快速收集 | $\text{MnO}_2$ 大幅加快了反应速率 |
-| C（催化剂的回收）| 反应结束后过滤 $\text{MnO}_2$，用蒸馏水洗涤、干燥，再次用于实验 | 再次使用仍能催化 $\text{H}_2\text{O}_2$ 分解 | 催化剂在反应前后**质量与化学性质不变** |
-
-**扩展实验**——比较不同催化剂的效果：
-
-取三支试管各加入 5 cm³ 3% $\text{H}_2\text{O}_2$ 溶液，分别加入少量 $\text{MnO}_2$、$\text{FeCl}_3$ 溶液和 $\text{Fe}_2\text{O}_3$ 粉末，观察气泡产生的快慢。
-
-**现象记录**：
-- $\text{MnO}_2$ 效果最好，气泡最剧烈
-- $\text{FeCl}_3$ 溶液中等
-- $\text{Fe}_2\text{O}_3$ 粉末较差
-
-**结论**：不同催化剂对同一反应的催化效率不同，说明催化剂具有**选择性**。
-
-**安全注意事项**：高浓度 $\text{H}_2\text{O}_2$（>30%）具有腐蚀性和强氧化性，对皮肤有漂白灼伤作用。实验室中使用的是 3% 或 6% 的安全浓度。$\text{MnO}_2$ 粉末应小心取用，避免粉尘吸入。
-
-**实验设计思维**：
-
-这是一个典型的"控制变量"实验设计——除催化剂的有无/种类外，所有其他条件（温度、$\text{H}_2\text{O}_2$ 浓度和体积、收集装置等）均保持相同，这样才能将速率差异归因于催化剂。
-
-#### （五）可逆反应的实验观察
-
-**实验 A：水合硫酸铜的脱水与水合（可逆过程）**
-
-$$\text{CuSO}_4 \cdot 5\text{H}_2\text{O}(s) \rightleftharpoons \text{CuSO}_4(s) + 5\text{H}_2\text{O}(g)$$
-
-**正向（脱水）**：将少量蓝色 $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ 晶体放入试管中加热——蓝色晶体→白色粉末，试管口出现水珠。
-
-**逆向（水合）**：冷却后向白色 $\text{CuSO}_4$ 中滴加几滴水——白色→蓝色，同时放热（触觉感知）。
-
-**结论**：这是一个典型的可逆反应，正向吸热（脱水），逆向放热（水合）。加热使平衡向吸热方向移动（脱水），冷却/加水使平衡向放热方向移动（水合）。
-
-**实验 B：氯化铵的热分解**
-
-$$\text{NH}_4\text{Cl}(s) \rightleftharpoons \text{NH}_3(g) + \text{HCl}(g)$$
-
-将少量 $\text{NH}_4\text{Cl}$ 固体放入试管中加热，观察现象：
-- 试管底部白色固体**减少**（分解为气体）
-- 试管**上端冷处**出现白色固体（气体在上端重新结合为 $\text{NH}_4\text{Cl}$ 固体）
-- 用湿润的红色石蕊试纸放在试管口——**变蓝**（$\text{NH}_3$ 是碱性气体）
-
-**结论**：加热 $\text{NH}_4\text{Cl}$ 使其分解为 $\text{NH}_3$ 和 $\text{HCl}$ 气体；气体在冷端重新化合生成 $\text{NH}_4\text{Cl}$。这是一个可逆反应的直观演示——反应方向由温度决定。
-
-**实验 C：二氧化氮与四氧化二氮的平衡**
-
-$$2\text{NO}_2(g) \rightleftharpoons \text{N}_2\text{O}_4(g) \quad \Delta H = -58 \text{ kJ/mol}$$
-（红棕色气体）→←（无色气体）
-
-**操作**：取两支密封试管，其中充满 $\text{NO}_2$ 气体（红棕色）。将一支放入热水浴中，另一支放入冰水浴中。
-
-**观察**：
-- 热水浴中的试管：颜色**加深**（红棕色变深——平衡向 $\text{NO}_2$ 方向移动，吸热方向）
-- 冰水浴中的试管：颜色**变浅**（几乎无色——平衡向 $\text{N}_2\text{O}_4$ 方向移动，放热方向）
-
-**结论**：
-- 升温 → 平衡向吸热方向（生成 $\text{NO}_2$）移动
-- 降温 → 平衡向放热方向（生成 $\text{N}_2\text{O}_4$）移动
-- 这是验证 Le Chatelier 原理最直观的实验
-
 ---
 
 ## 6.3 可逆反应与化学平衡 (Reversible Reactions and Chemical Equilibrium)
@@ -352,7 +194,8 @@ The symbol $\rightleftharpoons$ represents reversibility, which is fundamentally
 - $\rightleftharpoons$: The reaction proceeds **in both directions**; reactants and products coexist
 可逆性的微观本质：当产物分子的能量状态足够接近反应物时，产物分子间的碰撞也足以触发逆向反应，即逆反应的活化能不是无限大。
 The microscopic essence of reversibility: when the energy state of the product molecules is sufficiently close to that of the reactants, collisions between product molecules can also trigger the reverse reaction — i.e., the activation energy for the reverse reaction is not infinitely large.
-**水合 ⇌ 无水（氯化钴）**：将粉红色的 $\text{CoCl}_2\cdot6\text{H}_2\text{O}$ 加热，失去水变为蓝色的无水 $\text{CoCl}_2$；加水后又变回粉红色。
+**水合 ⇌ 无水（考纲限定：硫酸铜与氯化钴）**：加热蓝色的 $\text{CuSO}_4\cdot5\text{H}_2\text{O}$ 驱走水，留下白色无水 $\text{CuSO}_4$，加水又变回蓝色；加热粉红色的 $\text{CoCl}_2\cdot6\text{H}_2\text{O}$ 得到蓝色无水 $\text{CoCl}_2$，加水又变回粉红色。
+**Hydrated ⇌ anhydrous (limited to copper(II) sulfate and cobalt(II) chloride):** heating blue $\text{CuSO}_4\cdot5\text{H}_2\text{O}$ leaves white anhydrous $\text{CuSO}_4$, and adding water turns it blue again; heating pink $\text{CoCl}_2\cdot6\text{H}_2\text{O}$ gives blue anhydrous $\text{CoCl}_2$, and adding water turns it pink again.
 
 ### 6.3.2 动态平衡的严格定义 (The Rigorous Definition of Dynamic Equilibrium)
 **封闭系统 (Closed System)** 中，物质不能逸出或进入，但能量可交换。
@@ -413,11 +256,11 @@ Define the change in the number of gas molecules: $$\Delta n_g = (c+d) - (a+b)$$
 **重要注意**：若反应前后气体分子数相等（$\Delta n_g = 0$），压强变化**不影响**平衡位置。
 **Important note**: if the number of gas molecules is equal before and after the reaction ($\Delta n_g = 0$), a change in pressure **does not affect** the equilibrium position.
 #### （3）浓度变化 — 物质比例的扰动
-增加某物质浓度 = 打破该物质的平衡浓度，使反应在**消耗该物质**的方向上速率增大，直到重新建立平衡时的浓度比满足平衡常数。
-Increasing the concentration of a substance = disrupting the equilibrium concentration of that substance, causing the rate of the reaction that **consumes that substance** to increase, until the concentration ratio at the new equilibrium once again satisfies the equilibrium constant.
+增加某物质浓度 = 打破该物质的平衡浓度，使反应在**消耗该物质**的方向上速率增大，直到重新建立平衡（此时正逆反应速率再次相等）。
+Increasing the concentration of a substance = disrupting the equilibrium concentration of that substance, causing the rate of the reaction that **consumes that substance** to increase, until a new equilibrium is reached, at which the two rates are equal again.
 #### （4）催化剂的作用边界
-催化剂**同时且等量**降低正逆反应的活化能，因此同时等比例加快正逆反应速率。它帮助系统**更快达到平衡**，但**不改变平衡位置**（即不改变平衡常数 $K_c$ 和各物质的平衡浓度比例）。
-Catalysts **simultaneously and equally** lower the activation energies of both forward and reverse reactions, thus proportionally accelerating both forward and reverse rates. They help the system **reach equilibrium faster**, but **do not change the equilibrium position** (i.e., they do not change the equilibrium constant $K_c$ or the equilibrium concentration ratios of substances).
+催化剂**同时且等量**降低正逆反应的活化能，因此同时等比例加快正逆反应速率。它帮助系统**更快达到平衡**，但**不改变平衡位置**（各物质的平衡浓度不变）。
+Catalysts **simultaneously and equally** lower the activation energies of both forward and reverse reactions, thus proportionally accelerating both forward and reverse rates. They help the system **reach equilibrium faster**, but **do not change the equilibrium position** (the equilibrium concentrations of the substances are unchanged).
 
 ### 6.3.4 哈伯法（Haber Process）与接触法（Contact Process）的深层原理 (The Deep Principles of the Haber Process and Contact Process)
 这两个工业过程是**速率与平衡博弈**的经典案例。
@@ -461,20 +304,41 @@ $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 **条件选择**：
 - **450°C**：与哈伯法类似的折中策略
 - **2 atm（低压）**：相比哈伯法，此处采用低压而非高压。原因在于：
-  1. 即使在常压下，$\text{SO}_2$ 到 $\text{SO}_3$ 的转化率已可达 95% 以上（平衡常数在 450°C 时已很大）
+  1. 即使在常压下，$\text{SO}_2$ 到 $\text{SO}_3$ 的转化率已可达 95% 以上（450°C 时平衡产率已很高）
   2. 高压增加了设备成本且收益甚微
   3. 后续步骤中，$\text{SO}_3$ 溶于 $\text{H}_2\text{SO}_4$ 生成发烟硫酸，不断移走产物使平衡进一步右移
 - **$\text{V}_2\text{O}_5$ 催化剂**：降低活化能，使反应在可接受的温度下顺利进行
 **Condition Selection**:
 - **450°C**: similar compromise strategy to the Haber process
 - **2 atm (low pressure)**: unlike the Haber process, low pressure is used here. Reasons:
-  1. Even at atmospheric pressure, the conversion of $\text{SO}_2$ to $\text{SO}_3$ already exceeds 95% (the equilibrium constant at 450°C is already large)
+  1. Even at atmospheric pressure, the conversion of $\text{SO}_2$ to $\text{SO}_3$ already exceeds 95% (the equilibrium yield at 450°C is already high)
   2. High pressure increases equipment costs with negligible benefit
   3. In the subsequent step, $\text{SO}_3$ is dissolved in $\text{H}_2\text{SO}_4$ to form oleum; continuously removing the product further shifts equilibrium to the right
 - **$\text{V}_2\text{O}_5$ catalyst**: lowers activation energy, allowing the reaction to proceed at an acceptable temperature
 **原料来源**：$\text{SO}_2$ 来自燃烧硫或焙烧硫化物矿石（如黄铁矿 $\text{FeS}_2$）；$\text{O}_2$ 来自空气。
 **安全性考量**：$\text{SO}_2$ 是有毒气体，$\text{SO}_3$ 腐蚀性极强，设备密封和安全防护是关键。$\text{SO}_3$ 不能直接溶于水（会形成酸雾，腐蚀设备），而是溶于浓硫酸中形成发烟硫酸。
 **Safety considerations**: $\text{SO}_2$ is a toxic gas; $\text{SO}_3$ is highly corrosive. Equipment sealing and safety protection are critical. $\text{SO}_3$ cannot be dissolved directly in water (it forms an acid mist that corrodes equipment); instead, it is dissolved in concentrated sulfuric acid to form oleum.
+
+### 6.3.5 工业催化剂一览 (Industrial Catalysts at a Glance)
+
+| 反应/过程 | 催化剂 | 要点 |
+|---|---|---|
+| 哈伯法（合成氨） | **铁**（Fe） | 降低 $E_a$，使 450 °C 下仍有可接受的速率 |
+| 接触法（$\text{SO}_2 \rightarrow \text{SO}_3$） | **五氧化二钒**（$\text{V}_2\text{O}_5$） | 加快 450 °C 下 $\text{SO}_2$ 的氧化 |
+| 过氧化氢分解（课堂演示） | **二氧化锰**（$\text{MnO}_2$） | 经典演示；$\text{MnO}_2$ 不被消耗 |
+| 生物催化剂 | **酶** | 高效、专一，常温常压下起作用 |
+
+| Reaction / process | Catalyst | Key points |
+|---|---|---|
+| Haber process (ammonia synthesis) | **Iron** (Fe) | Lowers activation energy so an acceptable rate is maintained at 450 °C |
+| Contact process (SO₂ → SO₃) | **Vanadium(V) oxide** (V₂O₅) | Speeds up oxidation of SO₂ at 450 °C |
+| Decomposition of hydrogen peroxide (laboratory demo) | **Manganese(IV) oxide** (MnO₂) | MnO₂ is not consumed |
+| Biological catalysts | **Enzymes** | Highly efficient, specific, work at room temperature and pressure |
+
+**两条铁律**：催化剂**不改变平衡位置、不提高产率**（正逆反应同等加快）；催化剂**不被消耗、可回收**，只需少量。
+**Two iron rules**: a catalyst **does not change the position of equilibrium and does not raise the yield** (forward and reverse are speeded up equally); a catalyst is **not consumed and can be recovered**, and only a small amount is needed.
+
+---
 
 ## 6.4 氧化还原反应（Redox）— 电子转移的宇宙语言 (Redox Reactions — The Universal Language of Electron Transfer)
 
@@ -526,8 +390,6 @@ A **Roman numeral** after the element name states its oxidation number, e.g. iro
 
 ### 6.4.3 核心方程记忆法 (Core Mnemonic Framework for Electron Transfer in Redox)
 氧化还原中电子转移的总框架：
-$$\text{Loss of Electrons} = \text{Oxidation} \quad (\text{LEO})$$
-$$\text{Gain of Electrons} = \text{Reduction} \quad (\text{GER})$$
 $$\text{Loss of Electrons} = \text{Oxidation} \quad (\text{LEO})$$
 $$\text{Gain of Electrons} = \text{Reduction} \quad (\text{GER})$$
 i.e., **LEO the Lion says GER**.

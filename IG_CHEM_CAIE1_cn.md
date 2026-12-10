@@ -1,4 +1,4 @@
-# Cambridge IGCSE Chemistry 0620 — 核心原理深度解析笔记（完整扩展版）
+## Cambridge IGCSE Chemistry 0620 — 核心原理深度解析笔记（完整扩展版）
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -48,7 +48,7 @@ In a solid, the **attractive forces** between particles (atoms, molecules, or io
 - **运动模式**：粒子仅在固定位置附近做**振动（vibration）**，振动幅度随温度升高而增大。
 **Structural characteristics**:
 - **Particle separation**: Extremely small; particles are nearly in contact, with equilibrium distances roughly equal to the sum of their particle radii.
-- **Mode of motion**: Particles only **vibrate** around fixed positions, with three vibrational degrees of freedom. Vibration amplitude increases with temperature.
+- **Mode of motion**: Particles only **vibrate** around fixed positions. Vibration amplitude increases with temperature.
 **宏观表现**：
 - **固定形状**：因为粒子不能自由移动，固体可以抵抗剪切应力，保持自身的几何形状。
 - **固定体积**：粒子间距基本恒定，压缩性极小。
@@ -167,10 +167,10 @@ These two concepts are often confused, but they have essential differences:
 - Is a **cooling process**: the particles with the highest kinetic energy (fastest-moving particles) are most likely to escape from the surface into the gas phase. The departure of these high-energy particles removes high kinetic energy, **lowering the average kinetic energy of the remaining liquid**, thus decreasing its temperature. This is why blowing on sweat makes you feel cool, and why wiping skin with alcohol produces a cooling sensation.
 - At any temperature, a small fraction of the particles have far more kinetic energy than the average, and those are the ones that can escape from the surface.
 - Evaporation rate is affected by temperature, surface area, air flow, and humidity.
-更进一步，液体的蒸发能力与其分子间作用力强弱有关。水分子的氢键较强，蒸发较慢；酒精分子的分子间作用力相对较弱，表面蒸气压更高，因此酒精在相同温度下更容易蒸发，带走更多热能。
+更进一步，液体的蒸发能力与其分子间作用力强弱有关。水分子之间的作用力较强，蒸发较慢；酒精分子之间的作用力相对较弱，表面蒸气压更高，因此酒精在相同温度下更容易蒸发，带走更多热能。
 This is why dry, windy conditions enhance evaporative cooling. Dry air carries away vapor molecules and keeps the concentration near the liquid surface low, so more fast-moving molecules can escape. In contrast, humid air already contains many vapor molecules, increasing the chance that escaping molecules will recondense and reducing net evaporation.
 这个过程还与液体的蒸气压有关：在相同温度下，蒸气压高的液体分子更容易成汽，蒸发更快。乙醇的蒸气压高于水，所以它在皮肤上挥发得更快，感觉更凉。
-The strength of intermolecular forces also matters. Water has strong hydrogen bonding, so it evaporates more slowly than ethanol. Ethanol molecules have weaker attractions and a higher vapor pressure at room temperature, so they evaporate faster and produce a stronger cooling effect on the skin.
+The strength of the forces between molecules also matters. Water molecules attract each other much more strongly than ethanol molecules, so water evaporates more slowly than ethanol. Ethanol molecules have weaker attractions and a higher vapor pressure at room temperature, so they evaporate faster and produce a stronger cooling effect on the skin.
 若题目问“为什么酒精比水挥发得快？”标准答法是：*Because alcohol molecules have weaker intermolecular forces and therefore a higher vapor pressure at room temperature, so the fastest particles escape more easily.*
 从热力学角度看，蒸发过程需要吸收液体的汽化焓，这部分能量来自液体和周围环境。液体表面高速粒子汽化时，热量从液体体系中被带走，使剩余液体温度下降。对于人体汗液或酒精来说，这正是蒸发冷却的来源。
 这也解释了为何夏天空气干燥时感觉更热：干燥空气能够接纳更多蒸发出来的水分子，使汗液持续蒸发，带走更多热量。而潮湿空气已经接近饱和，蒸发减慢，散热效果下降。
@@ -307,7 +307,7 @@ According to **kinetic particle theory**, the macroscopic properties of gases ar
 **温度对体积的影响**：
 - 温度升高 → 粒子的**平均动能**增大
 - 粒子运动速度增大 → 粒子与容器壁的**碰撞力度**增强，**碰撞频率**也增大
-- 若压强保持恒定（如活塞可自由移动），则粒子需要更大的空间来维持相同的碰撞频率 → **体积膨胀**
+- 若压强保持恒定（如活塞可自由移动），则体积膨胀、单位体积内粒子数下降，碰撞频率随之回落，直到压强与外压相等 → **体积膨胀**
 - 若体积固定（刚性容器），则压强增大
 **Effect of temperature on volume**:
 - Temperature increases → particles' **average kinetic energy** increases
@@ -336,7 +336,7 @@ If CH$_4$ and HCl are compared, CH$_4$ ($M_r = 16$) is lighter than HCl ($M_r = 
 
 In exam questions that ask “which gas reaches the reaction zone first?” or “where does the white smoke appear?”, the answer is: the lighter gas travels faster, and the white smoke appears closer to the heavier gas side.
 
-#### 1.5.2.1 重头戏：氨气 + 盐酸的白烟实验（考试绝对主角）
+**白烟实验：氨气 + 盐酸（考试绝对主角）**
 
 把这个实验当成“侦探故事”来记：谁更轻，谁跑得更快，白烟就会更靠近较重那一端。
 
@@ -346,12 +346,7 @@ In exam questions that ask “which gas reaches the reaction zone first?” or �
 
 $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 
-**课本图 1.12 最关键的秘密——为什么白环不在正中间？**
-
-> 课本图：
->
-> HCl ----|---------------NH₃
-> 
+**关键：为什么白环不在正中间？**
 
 - **左边（HCl）**：相对分子质量 $= 1 + 35.5 = 36.5$，像“大胖子”，跑得慢。
 - **右边（NH₃）**：相对分子质量 $= 14 + 1 \times 3 = 17$，像“小瘦子”，跑得快。
@@ -386,80 +381,7 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 **浓度梯度**：浓度差越大，扩散驱动力越强，扩散速率越快。
 **Concentration gradient**: A larger concentration difference provides a stronger driving force for diffusion, resulting in a faster diffusion rate.
 
-### 1.5.4 高频答题模板（状态变化与扩散）
-#### 1. 先记住三个“状态核心结论”
-- **固态**：粒子很近、排列有序、只能振动、形状和体积都固定。
-- **液态**：粒子较近、能滑动、体积固定、形状可变。
-- **气态**：粒子很远、乱动、能充满容器、体积和形状都不固定。
-
-#### 2. 状态变化最重要的一句话
-- 物质变态时，热能不是“直接变成温度”，而是用来**克服粒子间吸引力**。
-- 所以在**熔化和沸腾**时，温度保持不变。
-
-#### 3. 最常见的“考题答法模板”
-
-**① 为什么加热时温度不变？**
-- 因为输入的热能用于**克服粒子间的吸引力**，增加粒子势能，而不是增加粒子平均动能，所以温度不变。
-
-**② 为什么熔化/沸腾需要吸热？**
-- 因为要把粒子从较稳定的状态拉开，打破粒子间作用力，所以需要吸收热能。
-
-**③ 为什么液体可以流动？**
-- 因为粒子有足够能量在彼此之间滑动，但仍受吸引力限制，因而不会像气体那样散开。
-
-**④ 为什么气体能压缩？**
-- 因为气体粒子之间有很大空间，施加压力时可以让粒子更靠近。
-
-**⑤ 为什么气体压强随温度升高而增大？**
-- 因为温度升高后粒子运动更快，碰撞容器壁更频繁、更猛烈，压强增大。
-
-**⑥ 为什么轻气体扩散更快？**
-- 因为同温下，较轻的气体粒子平均速度更大，扩散速率更快。
-
-**⑦ 为什么 NH₃ 与 HCl 的白烟偏向 HCl 一侧？**
-- 因为 NH₃ 分子更轻，扩散更快，所以它先跑得更远，反应区更靠近较重的 HCl 一侧。
-
-#### 4. 最容易混淆的几个点
-
-**① 蒸发和沸腾**
-- 蒸发：只在表面发生，在任何温度下都可以发生。
-- 沸腾：在整个液体内部发生，只在沸点时发生。
-
-**② 熔化和升华**
-- 熔化：固体变液体。
-- 升华：固体直接变气体。
-- 二氧化碳是典型升华物质。
-
-**③ 白烟不是水蒸气**
-- 白烟是两种气体反应生成的固体微粒，如 NH₄Cl。
-
-#### 5. 你可以直接拿来背的“快速对照表”
-
-| 物质类型 | 微观结构 | 需要克服的主要作用 | 熔沸点特点 |
-|---|---|---|---|
-| 离子化合物 | 巨晶格 | 离子键 | 高（如 NaCl 801℃） |
-| 金属 | 金属晶格 | 金属键 | 差别很大（Na 98℃、Cu 1085℃） |
-| 简单分子 | 分子间独立存在 | 分子间作用力 | 低 |
-| 巨型共价结构 | 连续共价网络 | 共价键 | 很高（如金刚石） |
-
-#### 6. 这一节最值得拿高分的“考试思维”
-考试常常不是单纯问“是什么”，而是问“为什么”。所以你要学会从“微观粒子行为”倒推“宏观性质”：
-- 看到“熔沸点高低” → 先想“需要打破什么作用力”
-- 看到“扩散快慢” → 先想“粒子质量和速度”
-- 看到“温度不变” → 先想“热能去做势能变化”
-- 看到“压强变化” → 先想“粒子碰撞频率和力度”
-
-#### 7. 终极压缩版：Topic 1 一页背诵版
-- 固体：粒子近，排列有序，只能振动。
-- 液体：粒子较近，能滑动，体积固定。
-- 气体：粒子很远，乱动，充满容器。
-- 熔化和沸腾时：温度不变，热能用于克服作用力。
-- 扩散：轻气体快，重气体慢。
-- 白烟实验：NH₃ 比 HCl 更轻，所以更快到达中间并生成白烟。
-
----
-
-## 2.1 理论的基本假设 (Fundamental Assumptions of the Theory)
+## 1.6 理论的基本假设 (Fundamental Assumptions of the Theory)
 动能粒子理论（Kinetic Particle Theory）是基于以下五个基本假设构建的微观模型：
 Kinetic Particle Theory is a microscopic model built on the following five basic assumptions:
 1. **物质由大量微小粒子组成**：这些粒子可以是原子、分子或离子，取决于物质的种类
@@ -473,16 +395,14 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 4. **Temperature is proportional to the average kinetic energy of particles**: The higher the temperature, the more vigorous the particle motion
 5. **Gaps exist between particles**: The differences in interparticle distances across states are enormous
 
-## 2.2 各状态下的粒子行为对比 (Comparison of Particle Behavior in Each State)
+## 1.7 各状态下的粒子行为对比 (Comparison of Particle Behavior in Each State)
 
 | 特征 | 固态 | 液态 | 气态 |
 |------|------|------|------|
-| 粒子间距 | 极短（~粒子直径） | 稍长（~1.5倍直径） | 很长（~10倍直径） |
+| 粒子间距 | 极短（~粒子直径） | 略大于固态 | 很长（~10倍直径） |
 | 粒子排列 | 有序晶格 | 短程有序 | 完全无序 |
 | 粒子运动 | 仅振动 | 振动+滑动+缓慢迁移 | 高速直线运动 |
 | 吸引力强度 | 最强 | 中等 | 可忽略 |
-| 动能占比 | 最小 | 中等 | 最大 |
-| 势能占比 | 最大 | 中等 | 最小 |
 
 | Feature | Solid | Liquid | Gas |
 |---------|-------|--------|-----|
@@ -493,7 +413,7 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 | Kinetic energy proportion | Smallest | Moderate | Largest |
 | Potential energy proportion | Largest | Moderate | Smallest |
 
-## 2.3 理论的应用——解释宏观现象 (Application of the Theory—Explaining Macroscopic Phenomena)
+## 1.8 理论的应用——解释宏观现象 (Application of the Theory—Explaining Macroscopic Phenomena)
 ### 为什么固体有固定形状？
 固体粒子间的吸引力最强，粒子被牢牢固定在晶格点上。要改变固体形状，需要施加足够大的力来破坏晶格结构，使粒子滑移到新的位置。
 ### 为什么液体能流动？
@@ -501,7 +421,7 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 ### 为什么气体能充满容器？
 气体粒子的动能远超粒子间吸引力，粒子可以自由运动到容器的任何角落。粒子对容器壁的**连续碰撞**产生了**气体压强**。
 
-## 3.1 蒸发的微观机制 (Microscopic Mechanism of Evaporation)
+## 1.9 蒸发的微观机制 (Microscopic Mechanism of Evaporation)
 在液体表面，一些能量较高的粒子（其动能远高于平均动能）可以克服液体内部粒子的吸引力，从表面逸出进入气相。这些粒子的离开带走了一部分能量，导致剩余液体的**平均动能降低**，因此温度下降。
 At the liquid surface, some particles with higher energy (their kinetic energy far exceeding the average) can overcome the attractive forces from internal liquid particles and escape from the surface into the gas phase. The departure of these particles removes some energy, causing the **average kinetic energy of the remaining liquid** to decrease, thus lowering its temperature.
 蒸发速率受以下因素影响：
@@ -515,11 +435,36 @@ Evaporation rate is affected by the following factors:
 **湿度/浓度**：空气湿度越大 → 表面附近的水蒸气浓度越高 → 再凝结速率增大 → 净蒸发速率减小
 **Humidity/Concentration**: Higher air humidity → higher water vapor concentration near the surface → higher recondensation rate → net evaporation rate decreases
 
-## 3.2 蒸发冷却效应 (Evaporative Cooling Effect)
+## 1.10 蒸发冷却效应 (Evaporative Cooling Effect)
 蒸发是一个**吸热过程**，粒子从液态变为气态需要吸收**汽化焓**。这股能量来自液体本身和周围环境，因此液体温度下降。
 Evaporation is an **endothermic process**; particles transitioning from liquid to gas must absorb the **enthalpy of vaporization**. This energy comes from the liquid itself and the surrounding environment, thus the liquid temperature drops.
 这就是**汗液蒸发降低体温**的生理机制：人体通过汗腺分泌汗液，汗液蒸发时从皮肤吸收大量热量，从而带走多余的热能，维持体温恒定。
 This is the physiological mechanism by which **sweat evaporation lowers body temperature**: the human body secretes sweat through sweat glands; as sweat evaporates, it absorbs a large amount of heat from the skin, thereby removing excess thermal energy and maintaining a constant body temperature.
+
+## 1.11 高频答题模板（状态变化与扩散）
+**三个“状态核心结论”**
+- **固态**：粒子很近、排列有序、只能振动，形状和体积都固定。
+- **液态**：粒子较近、能滑动，体积固定、形状可变。
+- **气态**：粒子很远、运动无序，能充满容器，体积和形状都不固定。
+
+**状态变化最重要的一句话**
+状态变化时，热量用于**克服粒子间作用力**（增加势能），所以在熔化和沸腾时温度保持不变。
+
+**考题答法模板**
+1. **为什么加热时温度不变？**——输入的热能用于克服粒子间的吸引力、增加粒子势能，而不是增加平均动能，所以温度不变。
+2. **为什么熔化/沸腾需要吸热？**——要把粒子从较稳定的排列中拉开，必须克服粒子间作用力。
+3. **为什么液体能流动？**——粒子有足够能量彼此滑动，但仍受吸引力束缚，因此体积不变。
+4. **为什么气体能被压缩？**——气体粒子之间有很大空隙。
+5. **为什么气体压强随温度升高而增大？**——粒子运动更快，碰撞容器壁更频繁、更猛烈。
+6. **为什么轻气体扩散更快？**——同温下各气体平均动能相同，$M_r$ 越小平均速度越大。
+7. **为什么 NH₃ 与 HCl 的白烟偏向 HCl 一侧？**——NH₃（$M_r=17$）比 HCl（$M_r=36.5$）轻、跑得快，反应区更靠近较重的一侧。
+
+**最容易混淆的两点**
+- **蒸发 vs 沸腾**：蒸发只在液体表面、任何温度都可发生；沸腾在液体内部、只在沸点发生。
+- **白烟不是水蒸气**：白烟是反应生成的 NH₄Cl 固体微粒。
+
+**一页背诵版**
+固体近、有序、振动；液体近、滑动、体积固定；气体远、无序、充满容器；熔化与沸腾温度不变、热量用于克服作用力；扩散轻气快，白烟靠近较重一端。
 
 ---
 
@@ -528,6 +473,3 @@ This is the physiological mechanism by which **sweat evaporation lowers body tem
 States of Matter 这一主题虽然看似基础，但其所涵盖的**动能粒子理论**是理解化学乃至整个物理科学中**热力学、统计力学和动力学**的基础。从微观粒子的运动到宏观性质的涌现，从简单的相变到复杂的临界现象，物质状态这一主题为后续所有化学原理的学习奠定了**直觉基础**和**概念框架**。
 
 理解这些原理时，最重要的是建立**微观—宏观联系**的思维方式：任何一个宏观现象背后，都有确定的微观粒子行为作为支撑。掌握了这种思维方式，化学就不再是一堆需要死记硬背的孤立事实，而是一个逻辑自洽、层层递进的**知识体系**。
-
----
----

@@ -41,7 +41,7 @@ Because the **functional group is the same**, the **types and patterns of chemic
 
 **Alkanes**: $\text{C}_n\text{H}_{2n+2}$
 
-Alkanes are **saturated hydrocarbons**: all the carbon—carbon bonds in the molecule are **single bonds**, and all of the bonding in alkanes is single covalent. Since there is no functional group in the traditional sense (or one could say the C—H and C—C single bonds themselves are the functional groups), alkanes have relatively low chemical reactivity.
+Alkanes are **saturated hydrocarbons**: all the carbon—carbon bonds in the molecule are **single bonds**, and all of the bonding in alkanes is single covalent. Alkanes have **no functional group**; their general behaviour follows from a skeleton built only from C—C and C—H single bonds, which makes them relatively unreactive.
 
 **Alkenes**: $\text{C}_n\text{H}_{2n}$
 
@@ -70,6 +70,8 @@ In organic chemistry, the same molecule can be described using different levels 
 **Structural Formula**: Describes the **unambiguous** way atoms are connected in the molecule. For example, $\text{CH}_3\text{CH}_2\text{CH}_2\text{CH}_3$ and $\text{CH}_3\text{CH}(\text{CH}_3)\text{CH}_3$. Structural formulae can distinguish between isomers, e.g. $\text{CH}_2=\text{CH}_2$, $\text{CH}_3\text{CH}_2\text{OH}$ and $\text{CH}_3\text{COOCH}_3$.
 
 **Displayed Formula**: Shows all atoms and all bonds, displaying **every atom and every covalent bond** in the molecule as a complete diagram.
+
+To convert a condensed formula into a displayed formula: (1) write the carbon skeleton in a row, (2) join each pair of neighbouring carbons by a line for every bond they share, (3) add an H (or the stated atom) at the end of every unused bond, so that each carbon ends up with four bonds. Example — $\text{C}_2\text{H}_5\text{Cl}$ becomes CH₃—CH₂—Cl drawn out with all five C—H bonds, the C—C bond and the C—Cl bond shown; $\text{C}_2\text{H}_4\text{Br}_2$ is drawn as Br—CH₂—CH₂—Br with every bond shown.
 
 ### 11.1.5 Structural Isomerism
 
@@ -218,7 +220,7 @@ Alkenes are called **unsaturated hydrocarbons** because their molecules contain 
 
 ### 11.5.2 Manufacture of Alkenes — Cracking
 
-The **cracking** of alkanes (especially long-chain alkanes) is the main industrial method for producing alkenes. Cracking is carried out **using a high temperature and a catalyst** — typically about 600–700 °C with a zeolite catalyst.
+The **cracking** of alkanes (especially long-chain alkanes) is the main industrial method for producing alkenes. Cracking is carried out **using a high temperature and a catalyst** (the syllabus does not require the exact temperature or the name of the catalyst).
 
 **Why these conditions**: breaking the alkane's C—C bonds needs energy, so a high temperature is needed, and a catalyst raises the rate of the breaking.
 
@@ -248,7 +250,7 @@ This is an important and practical test, and the chemical principle behind it is
 
 **Procedure**: Add **orange-red/reddish-brown** **bromine water ($\text{Br}_2(aq)$)** to the substance being tested.
 
-**Alkane (saturated)**: The colour of the bromine water remains unchanged ($\text{Br}_2$ does not dissolve in alkanes, and no reaction occurs).
+**Alkane (saturated)**: No reaction occurs, so the orange colour of the bromine water does not fade. Bromine is, however, more soluble in the alkane than in water, so it is **extracted** into the organic layer, which turns orange-red while the aqueous layer becomes paler.
 
 **Alkene (unsaturated)**: The **reddish-brown colour of bromine water rapidly disappears**, becoming colourless.
 
@@ -396,10 +398,10 @@ This demonstrates that carboxylic acids are **stronger acids than carbonic acid*
 
 ### 11.7.3 Formation of Ethanoic Acid
 
-The oxidation of ethanol to ethanoic acid is a classic example of the progressive oxidation: alcohol → aldehyde → carboxylic acid:
+The oxidation of ethanol gives ethanoic acid; the overall change required is:
 
-$$\text{CH}_3\text{CH}_2\text{OH} \xrightarrow{[\text{O}]} \text{CH}_3\text{CHO} \xrightarrow{[\text{O}]} \text{CH}_3\text{COOH}$$
-$$\text{Ethanol} \rightarrow \text{Ethanal} \rightarrow \text{Ethanoic acid}$$
+$$\text{CH}_3\text{CH}_2\text{OH} + 2[\text{O}] \rightarrow \text{CH}_3\text{COOH} + \text{H}_2\text{O}$$
+$$\text{Ethanol} \rightarrow \text{Ethanoic acid}$$
 
 **Method 1: Chemical Oxidation**
 
@@ -472,7 +474,7 @@ The syllabus requires two types of condensation polymers:
 - **Reaction**: Carboxyl groups react with hydroxyl groups to form **ester bonds ($-\text{CO}-\text{O}-$)** , eliminating water molecules
 - **Repeat unit structure**: $[-\text{CO}-\text{C}_6\text{H}_4-\text{CO}-\text{O}-(\text{CH}_2)_2-\text{O}-]$
 
-**PET (Polyethylene Terephthalate)** is used for plastic bottles (drinks bottles) and polyester fibres (clothing).
+**PET** is used for plastic bottles (drinks bottles) and polyester fibres (clothing). (The full name is not required.)
 
 **Comparison of Addition vs Condensation Polymerisation**:
 
@@ -480,7 +482,7 @@ The syllabus requires two types of condensation polymers:
 |---------|:----------------------:|:---------------------------:|
 | Monomer type | Unsaturated monomers with C=C double bonds | Two monomers with different functional groups |
 | By-product | **None** | **Small molecule by-product** (e.g., water) |
-| Product composition | Same empirical formula as monomer (repeat unit = monomer) | Composition differs from simple sum of monomers |
+| Product composition | Repeat unit has the same molecular formula as the monomer, but no C=C | Composition differs from simple sum of monomers |
 | Chain growth | Through double bond opening | Through condensation between functional groups |
 | Bond type | C—C single bonds | Amide bonds or ester bonds |
 
@@ -523,6 +525,14 @@ $$[-\text{NH}-\text{CHR}-\text{CO}-]_n$$
 
 This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found in synthetic polyamides. Therefore, proteins are truly **natural polyamides**.
 
+### 11.8.7 Deducing Repeat Units
+
+**From an alkene to an addition polymer:** (1) open the C=C; (2) draw a bond out of each of the two carbons to join the next unit; (3) put the unit in square brackets with $n$ outside. For propene, $\text{CH}_3-\text{CH}=\text{CH}_2$ gives the repeat unit $[-\text{CH}(\text{CH}_3)-\text{CH}_2-]_n$.
+
+**From a polymer back to the monomer(s):** take one repeat unit out of the brackets, remove the two "joining" bonds and close the C—C back into a C=C — e.g. $[-\text{CH}_2-\text{CH}(\text{Cl})-]_n$ comes from chloroethene, $\text{CH}_2=\text{CHCl}$.
+
+**For condensation polymers:** (1) identify the two functional groups at the linkages ($-\text{COO}-$ or $-\text{CONH}-$); (2) break each linkage by adding —OH to the acid side and —H to the alcohol/amine side; (3) the two fragments are the monomers, and the —OH plus —H that were added form the water eliminated. For example, the ester linkage in PET splits into a dicarboxylic acid and a diol.
+
 ---
 
 ## Organic Reaction Types at a Glance (exam review)
@@ -536,9 +546,9 @@ This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found i
 | **Addition (hydration)** | Alkene + H₂O | H₃PO₄ catalyst, heat + pressure | Alcohol | C₂H₄ + H₂O → C₂H₅OH |
 | **Addition polymerisation** | Alkene monomers | High temperature/pressure + catalyst | Addition polymer | nC₂H₄ → poly(ethene) |
 | **Condensation polymerisation** | Bifunctional monomers | Acid catalyst, heat | Condensation polymer + small molecule (water) | Dicarboxylic acid + diol → polyester |
-| **Oxidation** | Primary alcohol | KMnO₄ / catalytic oxidation | Carboxylic acid | C₂H₅OH → CH₃COOH |
+| **Oxidation** | Ethanol | KMnO₄ / acidified, or bacterial oxidation | Carboxylic acid | C₂H₅OH → CH₃COOH |
 | **Esterification** | Carboxylic acid + alcohol | Conc. H₂SO₄ catalyst, heat | Ester + water | CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O |
-| **Cracking** | Long-chain alkane | High temperature + zeolite catalyst | Short-chain alkane + alkene | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
+| **Cracking** | Long-chain alkane | High temperature + catalyst | Short-chain alkane + alkene | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
 | **Hydrogenation** | Alkene + H₂ | Ni catalyst | Alkane | Vegetable oil → margarine |
 
 **Tip for identifying reaction types**: watch the **functional group changes** — double bond disappears = addition; H replaced by halogen = substitution; small molecules join into a big molecule = polymerisation; a big molecule splits into small ones = cracking; gain of oxygen/loss of hydrogen = oxidation.
@@ -569,7 +579,7 @@ The knowledge system of organic chemistry can be summarised by the following fra
 
 **Aim**: use the bromine water decolourisation reaction to distinguish alkanes from alkenes and understand the characteristic reaction of the unsaturated bond.
 
-**Apparatus**: test tubes ×2, dropping pipette, bromine water (or $\text{Br}_2$ in $\text{CCl}_4$)
+**Apparatus**: test tubes ×2, dropping pipette, bromine water
 
 **Reaction**: alkenes undergo **addition** with $\text{Br}_2$, decolourising bromine water; alkanes do not react with $\text{Br}_2$ in the absence of light.
 
@@ -608,7 +618,7 @@ Step 2 (oxidation): $\text{CH}_3\text{CH}_2\text{OH} + \text{CuO} \rightarrow \t
 
 Overall: $2\text{CH}_3\text{CH}_2\text{OH} + \text{O}_2 \xrightarrow{\text{Cu, }\Delta} 2\text{CH}_3\text{CHO} + 2\text{H}_2\text{O}$
 
-Further oxidation (by $\text{O}_2$ in air): $\text{CH}_3\text{CHO} \xrightarrow{\text{O}_2} \text{CH}_3\text{COOH}$
+Further oxidation (by $\text{O}_2$ in air): $2\text{CH}_3\text{CHO} + \text{O}_2 \rightarrow 2\text{CH}_3\text{COOH}$
 
 ### C. Esterification Experiment — Preparation of Ethyl Ethanoate
 
@@ -623,7 +633,7 @@ Further oxidation (by $\text{O}_2$ in air): $\text{CH}_3\text{CHO} \xrightarrow{
 | Step | Operation | Purpose |
 |------|------|------|
 | 1 | Add 3 cm³ ethanol, 2 cm³ glacial ethanoic acid, and 1 cm³ concentrated $\text{H}_2\text{SO}_4$ to a test tube and mix | Conc. $\text{H}_2\text{SO}_4$ acts as **catalyst** and **dehydrating agent** (absorbs the water formed, shifting the equilibrium to the right) |
-| 2 | Set up a reflux apparatus (delivery tube from the test tube, its end dipping into a tube of saturated $\text{Na}_2\text{CO}_3$ solution) | To cool the ester vapour and condense it to a liquid |
+| 2 | Heat the tube and lead the vapour through a delivery tube into a second tube of saturated $\text{Na}_2\text{CO}_3$ solution, with the tube end **just above** the liquid surface (never dipping into it) | To condense the ester vapour to a liquid; keeping the tube above the surface prevents suck-back when heating stops |
 | 3 | Heat the mixture gently for 3–5 minutes | Supplies activation energy, speeds up the reaction |
 | 4 | Observe the surface of the liquid in the receiving tube | **Oily droplets** appear (ethyl ethanoate is less dense than water and floats on the surface) |
 | 5 | Smell the receiving liquid carefully (never inhale directly from the tube mouth!) | A **fruity smell** (characteristic of ethyl ethanoate) |

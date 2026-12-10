@@ -43,7 +43,7 @@ Volume measurement is one of the most precise operations in chemical experiments
 A burette is an instrument for precisely **dispensing** variable volumes of liquid. Its design is based on the following principles:
 - The slender, uniformly-bore glass tube ensures significant changes in liquid column height per unit volume, thereby improving reading precision
 - The **stopcock** controls flow rate, with precision down to one drop (approximately $0.05\,\text{cm}^3$)
-- Readings must be taken at the **lowest point of the meniscus**; this is because the cohesive forces within water are greater than the adhesive forces between water and glass, forming a concave meniscus (mercury forms a convex meniscus)
+- Readings must be taken at the **lowest point of the meniscus**; water forms a concave meniscus because the **adhesive forces between water and glass are greater than the cohesive forces between water molecules**, so the water creeps up the wall of the tube (mercury is the opposite — cohesion beats adhesion, giving a convex meniscus)
 - Standard burettes have a capacity of $50.00\,\text{cm}^3$ with a scale division of $0.1\,\text{cm}^3$; readings are recorded **to 0.05 cm³** (the second decimal place is estimated as 0 or 5)
 
 $$\text{Volume dispensed} = V_{\text{final}} - V_{\text{initial}}$$
@@ -52,7 +52,7 @@ $$\text{Volume dispensed} = V_{\text{final}} - V_{\text{initial}}$$
 A volumetric pipette is an instrument for precisely **transferring** a fixed volume of liquid. Its principle utilises **siphoning action** — after liquid is drawn above the calibration mark, controlling the sealing of the fingertip allows the liquid level to slowly descend to the mark. At this point, the pipette contains precisely the calibrated volume. When released, the liquid flows out by gravity. The small amount remaining at the tip **must not be blown out**, because the pipette's calibration already accounts for this residual amount. Common sizes include $10.00\,\text{cm}^3$, $20.00\,\text{cm}^3$, and $25.00\,\text{cm}^3$.
 
 **Measuring Cylinder**:
-Measuring cylinders are used for approximate volume measurements. Their design is based on the **reverse application of Archimedes' displacement principle** — a given volume of liquid occupies a height proportional to it in a cylindrical container. The scale division of a measuring cylinder is much larger than that of a burette or volumetric pipette, typically $1\,\text{cm}^3$ or $0.5\,\text{cm}^3$, making it suitable for operations not requiring high precision. When in use, it must be placed on a level surface and read vertically, with the line of sight level with the lowest point of the meniscus (**parallax elimination**).
+Measuring cylinders are used for approximate volume measurements. Their design is simply **geometry**: the tube has a uniform cross-section, so the volume of liquid is proportional to the height of the column ($V = \pi r^2 h$) and the volume can be read directly from a scale. The scale division of a measuring cylinder is much larger than that of a burette or volumetric pipette, typically $1\,\text{cm}^3$ or $0.5\,\text{cm}^3$, making it suitable for operations not requiring high precision. When in use, it must be placed on a level surface and read vertically, with the line of sight level with the lowest point of the meniscus (**parallax elimination**).
 
 **Gas Syringe**:
 A gas syringe is a specialised instrument for measuring **gas volumes**. Its core structure is a sealed glass barrel with a plunger. When gas enters the syringe through tubing, it pushes the plunger outward, and the volume is read from the scale. The greatest advantage of the gas syringe is that it allows **real-time monitoring** of gas production within a **closed system**, making it suitable for reaction rate studies. Typical capacities are $100\,\text{cm}^3$ or $50\,\text{cm}^3$, with a scale division of $1\,\text{cm}^3$.
@@ -188,6 +188,8 @@ The **end-point** is the moment when the indicator changes colour — the experi
 - **Thymolphthalein**: Colourless in acidic solutions, turns blue in alkaline solutions. The end-point is from colourless to the first appearance of a stable pale blue colour.
 - **Methyl orange**: Red in acidic solutions, yellow in alkaline solutions. The end-point is from red, through orange, to yellow.
 
+**Choosing a suitable indicator**: the indicator must change colour **within the sharp pH change at the end-point** (the near-vertical section of the titration curve), so that the colour change and the complete reaction almost coincide. If the indicator changes outside that range, the colour change comes before or after the reaction is complete and the titre is wrong.
+
 A key operational technique: when approaching the end-point, the titrant should be added **"half-drop by half-drop"** — first open the stopcock to let half a drop hang at the tip of the burette, touch this half-drop to the inner wall of the conical flask, then rinse the wall with deionised water and swirl. This operation significantly improves the precision of locating the end-point.
 
 ### 12.2.5 Physicochemical Sources of Titration Errors
@@ -295,7 +297,7 @@ On a chromatogram:
 
 ### 12.3.5 Principles for Detecting Colourless Substances
 
-When the substance to be separated is itself colourless, a **locating agent** must be used to make the spots visible. The principle of a locating agent is typically based on **chemical reaction colour development** — by spraying or dipping, the locating agent reacts with the substance to produce a coloured compound. For example, amino acids can be detected by spraying with ninhydrin and heating; the principle is that ninhydrin reacts with the amino group ($-\text{NH}_2$) of the amino acid to produce a purple compound. Another key characteristic of locating agents is **non-selectivity** — they should react with all members of the same series, not just with individual substances.
+When the substance to be separated is itself colourless, a **locating agent** must be used to make the spots visible. The principle of a locating agent is typically based on **chemical reaction colour development** — by spraying or dipping, the locating agent reacts with the substance to produce a coloured compound, so that the spots become visible (the identity of the agent used is not required). A key characteristic of locating agents is **non-selectivity** — they should react with all members of the same series, not just with individual substances.
 
 ### 12.3.6 Broader Principles of Chromatography
 
@@ -315,7 +317,7 @@ Paper chromatography is merely an introductory form of chromatography. The broad
 
 The ultimate goal of separating a mixture is to **purify** the target component from other substances. The essence of all separation methods is to exploit **differences in physical properties** among the components of a mixture by applying some driving force to achieve spatial separation. These physical properties include: **solubility**, **boiling point**, **particle size**, **density**, **polarity**, **volatility**, **magnetism**, and **electrical charge**, among others.
 
-**Choosing the method**: insoluble solid from a liquid → **filtration**; a dissolved solid recovered from its solution → **crystallisation**; two liquids with a large boiling-point difference ($\geq 40\,^\circ\text{C}$) → **simple distillation**; two liquids with close boiling points → **fractional distillation**; one component soluble in a chosen solvent → **dissolving in a suitable solvent**.
+**Choosing the method**: insoluble solid from a liquid → **filtration**; a dissolved solid recovered from its solution → **crystallisation**; two liquids with a large boiling-point difference (about $40\,^\circ\text{C}$ or more — a working rule, not a syllabus figure) → **simple distillation**; two liquids with close boiling points → **fractional distillation**; one component soluble in a chosen solvent → **dissolving in a suitable solvent**.
 
 **Magnetic Separation**: a method that exploits **differences in magnetism** between components. Iron, nickel, and cobalt (and their alloys) are ferromagnetic and are attracted by a magnet, whereas other common substances (sand, salt, plastic) are not. Typical application: separating iron filings from sand (e.g. the "sand + salt + iron filings" question in AO2 category 1️⃣6️⃣) — first use a **magnet** to remove the iron filings (physical separation), then dissolve the salt in water and **filter** (sand remains as the residue), and finally recover the salt by **evaporation/crystallisation**. Note that magnetic separation is a **physical method** — it does not change chemical properties; if the question asks you to "confirm a substance is iron", you must additionally use a chemical test (e.g. reaction with dilute acid producing hydrogen).
 
@@ -367,10 +369,10 @@ A **temperature gradient** exists from bottom to top of the fractionating column
 **Melting Point** and **Boiling Point** are the most fundamental physical constants of a substance and are core indicators for judging purity.
 
 **Principle of Melting Point Determination**:
-Pure substances have a very narrow melting range (typically $\leq 1^\circ\text{C}$), meaning the temperature difference between the onset and completion of melting is extremely small. If impurities are present, the melting point **decreases** (Freezing Point Depression), and the **melting range broadens** (a larger temperature difference between the start and end of melting).
+Pure substances have a very narrow melting range (typically $\leq 1^\circ\text{C}$), meaning the temperature difference between the onset and completion of melting is extremely small. If impurities are present, the melting point **decreases** (melting point depression), and the **melting range broadens** (a larger temperature difference between the start and end of melting).
 
 **Principle of Boiling Point Determination**:
-A pure substance has a fixed boiling point at constant pressure. When impurities are present, the boiling point typically **increases** (Boiling Point Elevation), because the presence of impurities lowers the vapour pressure of the solvent.
+A pure substance has a fixed boiling point at constant pressure. When a **non-volatile** impurity is present, the boiling point typically **increases** (boiling point elevation), because the impurity lowers the vapour pressure of the solvent.
 
 At standard atmospheric pressure, pure water boils at $100^\circ\text{C}$. If the measured value deviates from this, it indicates the presence of impurities. Notably, if the impurity is volatile, the boiling point of the mixture may be lower than that of the pure substance; if the impurity is non-volatile, the boiling point will be higher.
 
@@ -382,7 +384,7 @@ At standard atmospheric pressure, pure water boils at $100^\circ\text{C}$. If th
 
 The purpose of qualitative analysis is to determine **which** ions or molecules are present in a sample, not their quantities. Its methodological foundation is **characteristic chemical reactions** — each ion (or gas), when reacted with a specific reagent, produces a product with **unique observable features**. These features can be: **the colour of a precipitate**, **the release of a gas**, **a colour change**, or **a flame colour**.
 
-A well-designed qualitative analysis scheme typically employs **logical elimination** — first using group reagents to classify ions into broad categories, then within each category using specific reagents to confirm each ion individually. This systematic analytical strategy originates from the classical qualitative analysis scheme developed by Fresenius.
+A well-designed qualitative analysis scheme typically employs **logical elimination** — first using group reagents to classify ions into broad categories, then within each category using specific reagents to confirm each ion individually. This systematic analytical strategy follows the classical qualitative analysis scheme.
 
 **Exam technique: the qualitative analysis notes table**:
 Paper 6 (Alternative to Practical) **provides a complete qualitative analysis notes table** with the paper, listing the tests, reagents, and expected observations for all cations, anions, and gases. This means:
@@ -406,7 +408,7 @@ The $\text{CaCO}_3$ formed is a white insoluble precipitate, causing the limewat
 
 $$\text{CaCO}_3(s) + \text{H}_2\text{O}(l) + \text{CO}_2(g) \rightarrow \text{Ca}^{2+}(aq) + 2\text{HCO}_3^-(aq)$$
 
-This is because calcium carbonate is converted into soluble **calcium hydrogencarbonate**. This reversible process demonstrates the principle that **"acid salts are generally more soluble than normal salts"** .
+This is because calcium carbonate is converted into soluble **calcium hydrogencarbonate**. Note that this is a **special case**, not a general rule: an acid salt is not always more soluble than the normal salt (e.g. $\text{NaHCO}_3$ is far less soluble than $\text{Na}_2\text{CO}_3$).
 
 #### Halide Ions ($\text{Cl}^-$, $\text{Br}^-$, $\text{I}^-$)
 
@@ -429,7 +431,7 @@ The purpose of adding dilute nitric acid is to **eliminate interfering ions**. M
 
 **Principle**: In strongly alkaline conditions, nitrate is **reduced** to ammonia gas by an active metal (aluminium):
 
-$$\text{3NO}_3^-(aq) + 8\text{Al}(s) + 5\text{OH}^-(aq) + 2\text{H}_2\text{O}(l) \rightarrow 3\text{NH}_3(g) + 8\text{AlO}_2^-(aq)$$
+$$3\text{NO}_3^-(aq) + 8\text{Al}(s) + 5\text{OH}^-(aq) + 18\text{H}_2\text{O}(l) \rightarrow 3\text{NH}_3(g) + 8[\text{Al}(\text{OH})_4]^-(aq)$$
 
 This reaction utilises the **strong reducing power of aluminium** — aluminium dissolves in alkaline solution to form $[\text{Al(OH)}_4]^-$, simultaneously releasing electrons. These electrons reduce $\text{N(V)}$ in $\text{NO}_3^-$ to $\text{N(-III)}$ (i.e., $\text{NH}_3$). The ammonia gas produced is tested with damp red litmus paper, which turns blue (alkaline).
 
@@ -479,10 +481,10 @@ Reacts with $\text{OH}^-$ to release ammonia gas:
 
 $$\text{NH}_4^+(aq) + \text{OH}^-(aq) \rightarrow \text{NH}_3(g) + \text{H}_2\text{O}(l)$$
 
-This is a reaction where a **weak base is displaced by a strong base**. Ammonia gas has a characteristic pungent odour and turns damp red litmus paper blue. Heating accelerates the reaction because the solubility of ammonia in water decreases with increasing temperature.
+This is a reaction where a **weak base is displaced by a strong base**. Ammonia gas has a characteristic pungent odour and turns damp red litmus paper blue. Heating accelerates the reaction because the solubility of ammonia in water decreases with increasing temperature. With aqueous ammonia there is **no precipitate** — the evidence is the smell of ammonia and the blue litmus, not a precipitate.
 
 **$\text{Ca}^{2+}$ (Calcium ions)** :
-Reacts with $\text{OH}^-$ to form a white $\text{Ca(OH)}_2$ precipitate. $\text{Ca(OH)}_2$ is classified as "slightly soluble" ($0.16\,\text{g}/100\,\text{g}\,\text{H}_2\text{O}$ at $20^\circ\text{C}$). Therefore, the precipitate is typically less dense than $\text{Mg(OH)}_2$ and may require higher concentrations to be clearly observable.
+Reacts with $\text{OH}^-$ to form a white $\text{Ca(OH)}_2$ precipitate. $\text{Ca(OH)}_2$ is classified as "slightly soluble" ($0.16\,\text{g}/100\,\text{g}\,\text{H}_2\text{O}$ at $20^\circ\text{C}$). Therefore, the precipitate is typically less dense than $\text{Mg(OH)}_2$ and may require higher concentrations to be clearly observable; with aqueous ammonia **no precipitate (or only a very faint one) is seen**.
 
 **$\text{Cr}^{3+}$ (Chromium(III) ions)** :
 Reacts with $\text{OH}^-$ to form a **grey-green** $\text{Cr(OH)}_3$ precipitate. $\text{Cr(OH)}_3$ is also amphoteric, dissolving in excess $\text{NaOH}$ to form a green solution of $[\text{Cr(OH)}_4]^-$ (or $\text{CrO}_2^-$):
@@ -511,7 +513,7 @@ Reacts with $\text{OH}^-$ to form a **dull green** $\text{Fe(OH)}_2$ precipitate
 
 $$\text{Fe}^{2+}(aq) + 2\text{OH}^-(aq) \rightarrow \text{Fe(OH)}_2(s)$$
 
-$\text{Fe(OH)}_2$ is unstable in air and is rapidly oxidised by oxygen to reddish-brown $\text{Fe(OH)}_3$:
+With aqueous ammonia the same **dull green** $\text{Fe(OH)}_2$ precipitate forms, and it is **insoluble in excess** ammonia. $\text{Fe(OH)}_2$ is unstable in air and is rapidly oxidised by oxygen to reddish-brown $\text{Fe(OH)}_3$:
 
 $$4\text{Fe(OH)}_2(s) + \text{O}_2(g) + 2\text{H}_2\text{O}(l) \rightarrow 4\text{Fe(OH)}_3(s)$$
 
@@ -522,7 +524,7 @@ Reacts with $\text{OH}^-$ to form a **reddish-brown** $\text{Fe(OH)}_3$ precipit
 
 $$\text{Fe}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Fe(OH)}_3(s)$$
 
-$\text{Fe(OH)}_3$ does **not** react with excess $\text{NaOH}$ or $\text{NH}_3$ (it is not amphoteric), distinguishing it from other trivalent cations. Reddish-brown is a strongly characteristic colour of $\text{Fe(III)}$.
+With aqueous ammonia the same **reddish-brown** $\text{Fe(OH)}_3$ precipitate forms. $\text{Fe(OH)}_3$ does **not** react with excess $\text{NaOH}$ or $\text{NH}_3$ (it is not amphoteric), which distinguishes it from $\text{Al}^{3+}$ and $\text{Cr}^{3+}$. Reddish-brown is a strongly characteristic colour of $\text{Fe(III)}$.
 
 **$\text{Zn}^{2+}$ (Zinc ions)** :
 Reacts with $\text{OH}^-$ to form a **white** $\text{Zn(OH)}_2$ precipitate. $\text{Zn(OH)}_2$ is an amphoteric hydroxide, dissolving in excess $\text{NaOH}$:
@@ -756,16 +758,18 @@ Suitable for gases **less dense than air**: $\text{H}_2$, $\text{NH}_3$, $\text{
 - $\text{H}_2$: hold a lighted splint at the mouth — **a squeaky pop**
 - $\text{NH}_3$: hold a damp red litmus paper at the mouth — **it turns blue**
 
-**E.3 Quick reference: laboratory preparation and collection of common gases**
+**E.3 Quick reference: choice of collection method**
 
-| Gas | Laboratory preparation reaction | Collection method | Test for fullness/identification |
-|------|-------------|---------|---------|
-| $\text{O}_2$ | $2\text{H}_2\text{O}_2 \xrightarrow{\text{MnO}_2} 2\text{H}_2\text{O} + \text{O}_2$ or $2\text{KMnO}_4 \xrightarrow{\Delta} \text{K}_2\text{MnO}_4 + \text{MnO}_2 + \text{O}_2$ | Over water or upward delivery | Glowing splint relights |
-| $\text{H}_2$ | $\text{Zn} + \text{H}_2\text{SO}_4 \rightarrow \text{ZnSO}_4 + \text{H}_2$ | Over water or downward delivery | Lighted splint: squeaky pop |
-| $\text{CO}_2$ | $\text{CaCO}_3 + 2\text{HCl} \rightarrow \text{CaCl}_2 + \text{H}_2\text{O} + \text{CO}_2$ | Upward delivery | Limewater turns milky |
-| $\text{NH}_3$ | $2\text{NH}_4\text{Cl} + \text{Ca(OH)}_2 \xrightarrow{\Delta} \text{CaCl}_2 + 2\text{H}_2\text{O} + 2\text{NH}_3$ | Downward delivery | Damp red litmus turns blue |
-| $\text{Cl}_2$ | $\text{MnO}_2 + 4\text{HCl} \xrightarrow{\Delta} \text{MnCl}_2 + 2\text{H}_2\text{O} + \text{Cl}_2$ | Upward delivery | Starch-iodide paper turns blue |
-| $\text{SO}_2$ | $\text{Na}_2\text{SO}_3 + \text{H}_2\text{SO}_4 \rightarrow \text{Na}_2\text{SO}_4 + \text{H}_2\text{O} + \text{SO}_2$ | Upward delivery | Purple $\text{KMnO}_4$ decolourised |
+| Gas | Collection method | Test for fullness / identification |
+|------|---------|---------|
+| $\text{O}_2$ | Over water or upward delivery | Glowing splint relights |
+| $\text{H}_2$ | Over water or downward delivery | Lighted splint: squeaky pop |
+| $\text{CO}_2$ | Upward delivery | Limewater turns milky |
+| $\text{NH}_3$ | Downward delivery | Damp red litmus turns blue |
+| $\text{Cl}_2$ | Upward delivery | Starch-iodide paper turns blue |
+| $\text{SO}_2$ | Upward delivery | Purple $\text{KMnO}_4$ decolourised |
+
+The syllabus does not require the reagents or equations used to prepare each gas — only the choice of apparatus and collection method, and the test used to identify the gas.
 
 ### F. Detailed Procedure for Chromatography
 

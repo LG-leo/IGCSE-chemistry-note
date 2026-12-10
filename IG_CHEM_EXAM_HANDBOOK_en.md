@@ -116,6 +116,9 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Why does the Haber process use 450°C rather than lower? | **Compromise**: lower temperature gives higher yield but rate is too slow; 450°C gives a **reasonable rate** with acceptable yield. |
 | Why does the Haber process use high pressure? | Forward reaction produces **fewer gas molecules** (4→2) → high pressure shifts equilibrium **to the right**, increasing yield. |
 | Does a catalyst affect the equilibrium position? | **No** — catalyst speeds up both forward and reverse reactions **equally**; equilibrium position is unchanged. |
+| How does surface area affect rate? | Smaller pieces → **larger surface area** → more particles exposed → **collision frequency increases**. |
+| How does pressure affect rate (gases)? | Higher pressure → particles closer together → **more particles per unit volume** → **collision frequency increases**. |
+| Why are enzymes called biological catalysts? | They **lower the activation energy** of reactions in living cells; they are **specific**, work at **moderate temperature/pH**, and are **denatured** (destroyed) by high temperature. |
 
 ### B.5 Redox
 
@@ -170,6 +173,16 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Causes of acid rain | $\text{SO}_2$ and $\text{NO}_x$ dissolve in rainwater, forming $\text{H}_2\text{SO}_4$ and $\text{HNO}_3$. |
 | Role of a catalytic converter | Converts CO → $\text{CO}_2$, $\text{NO}_x$ → $\text{N}_2$, unburnt hydrocarbons → $\text{CO}_2 + \text{H}_2\text{O}$. |
 | Photosynthesis equation | $6\text{CO}_2 + 6\text{H}_2\text{O} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2$ |
+
+### B.11 Key definitions (T5–T8)
+
+| Question | Standard answer |
+|---|---|
+| Define enthalpy change, ΔH | The **thermal energy transferred** to or from the surroundings during a reaction; **negative** for exothermic, **positive** for endothermic. |
+| Why is bond breaking endothermic and bond making exothermic? | Energy must be **supplied to break** bonds; energy is **released when bonds form**. A reaction is exothermic when the energy released forming bonds **exceeds** the energy taken in breaking bonds. |
+| Define a hydrated substance | A substance **chemically combined with water** (water of crystallisation). |
+| Define an anhydrous substance | A substance that **contains no water**. |
+| Define water of crystallisation | The **water molecules present in hydrated crystals**, e.g. CuSO₄·5H₂O and CoCl₂·6H₂O. |
 
 ---
 
@@ -411,7 +424,7 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 |---|---|---|---|
 | **Litmus** | Red | Purple | Blue |
 | **Thymolphthalein** | Colourless | Colourless | Blue |
-| **Methyl orange** | Red | Orange | Yellow |
+| **Methyl orange** | Red | Yellow | Yellow |
 | **Universal indicator** | Red | Green | Purple |
 
 **How to use**: pick the indicator whose colour change is easiest to see at the end-point of that titration.

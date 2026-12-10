@@ -46,8 +46,8 @@ Because the **functional group is the same**, the **types and patterns of chemic
 ### 11.1.2 四大关键同系列的通式与官能团 (General Formulae and Functional Groups of the Four Key Series)
 **烷烃 (Alkanes)**：$\text{C}_n\text{H}_{2n+2}$
 **Alkanes**: $\text{C}_n\text{H}_{2n+2}$
-烷烃是**饱和烃**：分子中所有 C—C 键都是**单键**，即烷烃中的成键全部为单共价键。由于无官能团，烷烃的化学反应性较低。
-Alkanes are **saturated hydrocarbons**: all the carbon—carbon bonds in the molecule are **single bonds**, and all of the bonding in alkanes is single covalent. Since there is no functional group in the traditional sense, alkanes have relatively low chemical reactivity.
+烷烃是**饱和烃**：分子中所有 C—C 键都是**单键**，即烷烃中的成键全部为单共价键。烷烃**没有官能团**，其通性来自全部由 C—C 与 C—H 单键构成的骨架，因此化学反应性较低。
+Alkanes are **saturated hydrocarbons**: all the carbon—carbon bonds in the molecule are **single bonds**, and all of the bonding in alkanes is single covalent. Alkanes have **no functional group**; their general behaviour follows from a skeleton built only from C—C and C—H single bonds, which makes them relatively unreactive.
 **烯烃 (Alkenes)**：$\text{C}_n\text{H}_{2n}$
 **Alkenes**: $\text{C}_n\text{H}_{2n}$
 烯烃含有一个**碳碳双键 ($\text{C}=\text{C}$)**，这是其官能团。烯烃的成键中包含一个碳碳双键，因此烯烃是**不饱和烃**。双键中的第二个键较弱，在反应中优先断裂，这使烯烃比烷烃**活泼得多**，主要发生**加成反应**。
@@ -76,6 +76,8 @@ In organic chemistry, the same molecule can be described using different levels 
 **结构式 (Structural Formula)**：以**不模糊的方式**描述原子之间的连接方式。例如 $\text{CH}_3\text{CH}_2\text{CH}_2\text{CH}_3$ 和 $\text{CH}_3\text{CH}(\text{CH}_3)\text{CH}_3$。结构式可区分同分异构体。
 **Structural Formula**: Describes the **unambiguous** way atoms are connected in the molecule. For example, $\text{CH}_3\text{CH}_2\text{CH}_2\text{CH}_3$ and $\text{CH}_3\text{CH}(\text{CH}_3)\text{CH}_3$. Structural formulae can distinguish between isomers, e.g. $\text{CH}_2=\text{CH}_2$, $\text{CH}_3\text{CH}_2\text{OH}$ and $\text{CH}_3\text{COOCH}_3$.
 **显示式 (Displayed Formula)**：画出所有原子和所有键，显示分子中**每一个原子和每一条共价键**的完整图形。
+
+把缩简式改写成显示式的步骤：(1) 把碳骨架排成一行；(2) 相邻两个碳之间按共用键数画线；(3) 在每一条"空余"的键端补上 H（或指定的原子），使每个碳都连满 4 根键。例如 $\text{C}_2\text{H}_5\text{Cl}$ 画成 CH₃—CH₂—Cl 并画出全部 C—H、C—C、C—Cl 键；$\text{C}_2\text{H}_4\text{Br}_2$ 画成 Br—CH₂—CH₂—Br 并画出全部键。
 **Displayed Formula**: Shows all atoms and all bonds, displaying **every atom and every covalent bond** in the molecule as a complete diagram.
 
 ### 11.1.5 结构异构 (Structural Isomerism)
@@ -240,8 +242,8 @@ The characteristic functional group of alkenes is the **carbon-carbon double bon
 Alkenes are called **unsaturated hydrocarbons** because their molecules contain fewer hydrogen atoms than the corresponding alkanes ($\text{C}_n\text{H}_{2n}$ vs $\text{C}_n\text{H}_{2n+2}$). The term "unsaturated" means that the double bond can accept additional atoms to become "saturated."
 
 ### 11.5.2 烯烃的制造——裂化 (Manufacture of Alkenes — Cracking)
-烷烃（尤其是长链烷烃）的**裂化 (Cracking)** 是制造烯烃的主要工业方法。裂化在高温（约 600-700°C）和催化剂（通常为沸石/氧化铝-氧化硅）作用下进行。
-The **cracking** of alkanes (especially long-chain alkanes) is the main industrial method for producing alkenes. Cracking is carried out at high temperatures (approximately 600–700°C) in the presence of a catalyst (typically zeolite/alumina-silica).
+烷烃（尤其是长链烷烃）的**裂化 (Cracking)** 是制造烯烃的主要工业方法。裂化在**高温**和**催化剂**作用下进行（具体温度与催化剂名称不作要求）。
+The **cracking** of alkanes (especially long-chain alkanes) is the main industrial method for producing alkenes. Cracking is carried out **using a high temperature and a catalyst** (the syllabus does not require the exact temperature or the name of the catalyst).
 
 **为什么需要这些条件**：断裂烷烃中的 C—C 键需要能量，所以需要高温；催化剂则加快断裂的速率。
 **Why these conditions**: breaking the alkane's C—C bonds needs energy, so a high temperature is needed, and a catalyst raises the rate of the breaking.
@@ -277,8 +279,8 @@ $$\text{C}_n\text{H}_{2n+2} \rightarrow \text{C}_n\text{H}_{2n} + \text{H}_2$$
 This is an important and practical test, and the chemical principle behind it is worth understanding in depth.
 **操作**：向待测物质中加入**橙红色/红棕色**的**溴水 (Bromine Water, $\text{Br}_2(aq)$)**。
 **Procedure**: Add **orange-red/reddish-brown** **bromine water ($\text{Br}_2(aq)$)** to the substance being tested.
-**烷烃（饱和）**：溴水颜色不变（$\text{Br}_2$ 不溶于烷烃，且无反应）。
-**Alkane (saturated)**: The colour of the bromine water remains unchanged ($\text{Br}_2$ does not dissolve in alkanes, and no reaction occurs).
+**烷烃（饱和）**：不发生反应，溴水的橙色不褪。但溴在烷烃中的溶解度大于在水中，会被**萃取**进有机层，使有机层呈橙红色、水层颜色变浅。
+**Alkane (saturated)**: No reaction occurs, so the orange colour of the bromine water does not fade. Bromine is, however, more soluble in the alkane than in water, so it is **extracted** into the organic layer, which turns orange-red while the aqueous layer becomes paler.
 **烯烃（不饱和）**：溴水的**红棕色迅速褪去**，变为无色。
 **Alkene (unsaturated)**: The **reddish-brown colour of bromine water rapidly disappears**, becoming colourless.
 **原理**：烯烃的双键与溴分子发生**加成反应**，双键的两个碳原子各加一个溴原子，生成无色的**二溴代烷**：
@@ -335,7 +337,7 @@ The advantages and disadvantages of fermentation can be understood across multip
 
 | 角度 | 优点 | 缺点 |
 |------|------|------|
-| 原料 | 可再生、来源广泛（糖类作物、淀粉） | 与粮食供应竞争，可能影响食品价格 |
+| 原料 | 可再生、来源广泛（糖类作物、谷物） | 与粮食供应竞争，可能影响食品价格 |
 | 能源 | 能耗较低（常温常压） | — |
 | 产物纯度 | — | 产物为稀乙醇溶液（约 8-15%），需蒸馏提纯 |
 | 速率 | — | 反应慢，需要数天 |
@@ -439,10 +441,10 @@ $$2\text{CH}_3\text{COOH} + \text{CaCO}_3 \rightarrow (\text{CH}_3\text{COO})_2\
 This demonstrates that carboxylic acids are **stronger acids than carbonic acid** (acetic acid reacts with carbonates to release CO₂).
 
 ### 11.7.3 乙酸的生成 (Formation of Ethanoic Acid)
-**乙醇氧化为乙酸**是醇→醛→羧酸氧化递进关系的典范：
-The oxidation of ethanol to ethanoic acid is a classic example of the progressive oxidation: alcohol → aldehyde → carboxylic acid:
-$$\text{CH}_3\text{CH}_2\text{OH} \xrightarrow{[\text{O}]} \text{CH}_3\text{CHO} \xrightarrow{[\text{O}]} \text{CH}_3\text{COOH}$$
-$$\text{乙醇} \rightarrow \text{乙醛} \rightarrow \text{乙酸}$$
+**乙醇氧化为乙酸**的整体变化是：
+The oxidation of ethanol gives ethanoic acid; the overall change required is:
+$$\text{CH}_3\text{CH}_2\text{OH} + 2[\text{O}] \rightarrow \text{CH}_3\text{COOH} + \text{H}_2\text{O}$$
+$$\text{乙醇} \rightarrow \text{乙酸}$$
 **方法一：化学氧化**
 **Method 1: Chemical Oxidation**
 使用**酸化高锰酸钾 ($\text{KMnO}_4/\text{H}^+$)** 作为氧化剂。该氧化剂中的 $\text{MnO}_4^-$ 离子（紫红色）在反应中被还原为 $\text{Mn}^{2+}$（几乎无色），因此反应过程中**紫红色褪去**可作为反应进程的指示：
@@ -516,8 +518,8 @@ The syllabus requires two types of condensation polymers:
 - **Monomers**: A **dicarboxylic acid** (containing two $-\text{COOH}$ groups) and a **diol** (containing two $-\text{OH}$ groups)
 - **Reaction**: Carboxyl groups react with hydroxyl groups to form **ester bonds ($-\text{CO}-\text{O}-$)** , eliminating water molecules
 - **Repeat unit structure**: $[-\text{CO}-\text{C}_6\text{H}_4-\text{CO}-\text{O}-(\text{CH}_2)_2-\text{O}-]$
-**PET (Polyethylene Terephthalate)** 用于塑料瓶（饮料瓶）和聚酯纤维（衣物）。
-**PET (Polyethylene Terephthalate)** is used for plastic bottles (drinks bottles) and polyester fibres (clothing).
+**PET** 用于塑料瓶（饮料瓶）和聚酯纤维（衣物）。（全名不作要求。）
+**PET** is used for plastic bottles (drinks bottles) and polyester fibres (clothing). (The full name is not required.)
 **加成聚合 vs 缩合聚合的对比**：
 **Comparison of Addition vs Condensation Polymerisation**:
 
@@ -608,7 +610,7 @@ $$[-\text{CH}(\text{CH}_3)-\text{CH}_2-]_n$$
 | **加成**（水合） | 烯烃 + H₂O | H₃PO₄ 催化，加热加压 | 醇 | C₂H₄ + H₂O → C₂H₅OH |
 | **加聚** | 烯烃单体 | 高温高压 + 催化剂 | 加成聚合物 | nC₂H₄ → poly(ethene) |
 | **缩聚** | 双官能团单体 | 酸催化，加热 | 缩聚物 + 小分子（水） | 二元酸 + 二元醇 → 聚酯 |
-| **氧化** | 伯醇 | KMnO₄/催化剂氧化 | 羧酸 | C₂H₅OH → CH₃COOH |
+| **氧化** | 乙醇 | KMnO₄/酸化 或 细菌氧化 | 羧酸 | C₂H₅OH → CH₃COOH |
 | **酯化** | 羧酸 + 醇 | 浓 H₂SO₄ 催化，加热 | 酯 + 水 | CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O |
 | **裂化** Cracking | 长链烷烃 | 高温 + 沸石催化剂 | 短链烷烃 + 烯烃 | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
 | **加氢** Hydrogenation | 烯烃 + H₂ | Ni 催化 | 烷烃 | 植物油 → 人造黄油 |
@@ -622,7 +624,7 @@ $$[-\text{CH}(\text{CH}_3)-\text{CH}_2-]_n$$
 | **Addition (hydration)** | Alkene + H₂O | H₃PO₄ catalyst, heat + pressure | Alcohol | C₂H₄ + H₂O → C₂H₅OH |
 | **Addition polymerisation** | Alkene monomers | High temperature/pressure + catalyst | Addition polymer | nC₂H₄ → poly(ethene) |
 | **Condensation polymerisation** | Bifunctional monomers | Acid catalyst, heat | Condensation polymer + small molecule (water) | Dicarboxylic acid + diol → polyester |
-| **Oxidation** | Primary alcohol | KMnO₄ / catalytic oxidation | Carboxylic acid | C₂H₅OH → CH₃COOH |
+| **Oxidation** | Ethanol | KMnO₄ / acidified, or bacterial oxidation | Carboxylic acid | C₂H₅OH → CH₃COOH |
 | **Esterification** | Carboxylic acid + alcohol | Conc. H₂SO₄ catalyst, heat | Ester + water | CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O |
 | **Cracking** | Long-chain alkane | High temperature + zeolite catalyst | Short-chain alkane + alkene | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
 | **Hydrogenation** | Alkene + H₂ | Ni catalyst | Alkane | Vegetable oil → margarine |
@@ -655,7 +657,7 @@ $$[-\text{CH}(\text{CH}_3)-\text{CH}_2-]_n$$
 
 **实验目的**：利用溴水褪色反应区分烷烃和烯烃，理解不饱和键的特征反应。
 
-**装置**：试管×2、滴管、溴水（或 $\text{Br}_2$ 的 $\text{CCl}_4$ 溶液）
+**装置**：试管×2、滴管、溴水
 
 **反应**：烯烃与 $\text{Br}_2$ 发生**加成反应**使溴水褪色；烷烃与 $\text{Br}_2$ 在无光照时不反应。
 
@@ -694,7 +696,7 @@ $$[-\text{CH}(\text{CH}_3)-\text{CH}_2-]_n$$
 
 总反应：$2\text{CH}_3\text{CH}_2\text{OH} + \text{O}_2 \xrightarrow{\text{Cu, }\Delta} 2\text{CH}_3\text{CHO} + 2\text{H}_2\text{O}$
 
-进一步氧化（空气中 $\text{O}_2$）：$\text{CH}_3\text{CHO} \xrightarrow{\text{O}_2} \text{CH}_3\text{COOH}$
+进一步氧化（空气中 $\text{O}_2$）：$2\text{CH}_3\text{CHO} + \text{O}_2 \rightarrow 2\text{CH}_3\text{COOH}$
 
 ### C. 酯化反应实验——制备乙酸乙酯
 
@@ -709,7 +711,7 @@ $$[-\text{CH}(\text{CH}_3)-\text{CH}_2-]_n$$
 | 步序 | 操作 | 目的 |
 |------|------|------|
 | 1 | 在试管中加入 3 cm³ 乙醇、2 cm³ 冰乙酸和 1 cm³ 浓 $\text{H}_2\text{SO}_4$，混合均匀 | 浓 $\text{H}_2\text{SO}_4$ 作**催化剂**和**吸水剂**（吸收生成的水，使平衡右移）|
-| 2 | 组装回流装置（试管口连接导管，导管末端伸入盛有饱和 $\text{Na}_2\text{CO}_3$ 溶液的试管中） | 冷却酯蒸气，使其冷凝为液体 |
+| 2 | 加热试管，蒸气经导管导入盛有饱和 $\text{Na}_2\text{CO}_3$ 溶液的接收试管，导管末端**悬在液面上方**（不可伸入液面） | 冷却酯蒸气使其冷凝为液体；导管悬于液面上方可防止停止加热时倒吸 |
 | 3 | 用小火加热反应混合物 3-5 分钟 | 提供活化能，加速反应 |
 | 4 | 观察接收试管中液体表面的变化 | 出现**油状液滴**（乙酸乙酯密度小于水，浮于液面）|
 | 5 | 小心闻接收液的气味（切勿直接对着试管口猛吸！）| 有**果香味**（乙酸乙酯的特征气味）|
