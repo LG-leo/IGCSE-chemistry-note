@@ -210,13 +210,11 @@ For oxyanions (such as $\text{SO}_4^{2-}, \text{NO}_3^-$), their structures are 
 
 $$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
 
-**Anode discharge order**:
-
-$$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{oxyanions (SO}_4^{2-}, \text{NO}_3^- \text{etc.)}}$$
+**Anode products with inert electrodes**
 
 **Key conclusions**:
 
-- Halide ions ($\text{Cl}^-, \text{Br}^-, \text{I}^-$) discharge before $\text{OH}^-$, producing the corresponding halogen.
+- Concentrated aqueous NaCl gives chlorine at an inert anode. Dilute aqueous NaCl gives oxygen in the syllabus model.
 - Oxyanions ($\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ etc.) are very difficult to discharge, so $\text{OH}^-$ discharges first, producing oxygen gas.
 
 #### The Concentration Effect — A Subtle but Important Correction
@@ -225,7 +223,7 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{oxyanions 
 
 In a **high-concentration (concentrated)** chloride solution, the $\text{Cl}^-$ concentration is high enough to allow it to discharge before $\text{OH}^-$.
 
-But in a **low-concentration (dilute)** chloride solution, the $\text{OH}^-$ concentration becomes competitive with that of $\text{Cl}^-$, and $\text{OH}^-$ may discharge instead.
+In dilute sodium chloride solution, oxidation of water produces oxygen at the inert anode.
 
 The principle behind this is the effect of concentration on discharge tendency: the higher the ion concentration, the more readily that ion participates in discharge. The discharge order is jointly determined by the reactivity series and the ion concentrations in solution.
 
@@ -497,7 +495,7 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 
 1. **Difficulty in hydrogen storage and transport**
 
-    Hydrogen is the **least dense gas** (0.08988 g/L at r.t.p.), with an extremely low energy density per unit volume. It must be stored via:
+    Hydrogen has low density at r.t.p. (2 ÷ 24 ≈ 0.083 g dm⁻³). Storage options include
     - **High-pressure compression** (700 bar or higher)
     - **Cryogenic liquefaction** (-253°C)
     - **Metal hydride storage**
@@ -533,7 +531,7 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 | **Energy conversion** | Electrical → Chemical | Chemical → Electrical |
 | **Reaction spontaneity** | Non-spontaneous | Spontaneous |
 | **Electrode polarities** | Anode (+), Cathode (-) | Anode (-), Cathode (+) |
-| **Anode reaction** | Oxidation (anion discharge) | Oxidation (fuel oxidation) |
+| **Anode reaction** | Oxidation, e.g. Cu → Cu²⁺ + 2e⁻ at a copper anode in CuSO₄(aq) | Oxidation of fuel |
 | **Cathode reaction** | Reduction (cation discharge) | Reduction (oxygen reduction) |
 | **External power source** | Required | Not required (it is itself a power source) |
 

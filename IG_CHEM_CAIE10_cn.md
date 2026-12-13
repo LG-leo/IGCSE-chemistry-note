@@ -198,8 +198,9 @@ $$\text{CH}_4 + \frac{3}{2}\text{O}_2 \rightarrow \text{CO} + 2\text{H}_2\text{O
 更一般地，对于碳含量高的燃料（如煤）：
 More generally, for carbon-rich fuels such as coal:
 $$\text{C} + \frac{1}{2}\text{O}_2 \rightarrow \text{CO}$$
-$\text{CO}$ 是**无色、无味、有毒**的气体。其毒性机制是：$\text{CO}$ 与血液中的**血红蛋白 (Hemoglobin)** 的结合能力远强于氧气。$\text{CO}$ 一旦与血红蛋白结合形成**碳氧血红蛋白 (Carboxyhemoglobin)**，就会占据本该与 $\text{O}_2$ 结合的位置，导致血液的**携氧能力大幅下降**，使组织和器官缺氧。轻度中毒引起头痛、头晕，重度中毒可在几分钟内致命。
-$\text{CO}$ is a **colourless, odourless, toxic** gas. Its toxicity mechanism is: $\text{CO}$ binds to **haemoglobin** in the blood far more strongly than oxygen does. Once $\text{CO}$ binds to haemoglobin to form **carboxyhaemoglobin**, it occupies the sites that should carry $\text{O}_2$, drastically **reducing the blood's oxygen-carrying capacity**, leading to oxygen deprivation in tissues and organs. Mild poisoning causes headaches and dizziness; severe poisoning can be fatal within minutes.
+一氧化碳是**有毒气体**。**选读**　它与血红蛋白结合，降低血液的携氧能力。
+
+Carbon monoxide is a **toxic gas**. **Background** — It binds to haemoglobin and reduces the oxygen-carrying capacity of blood.
 **颗粒物 (Particulates)** 是未燃烧的碳颗粒（烟尘），颗粒极小，可深入肺部，**增加呼吸系统疾病（如哮喘、支气管炎）和肺癌的风险**。
 **Particulates** are unburned carbon particles (soot) that are fine enough to penetrate deep into the lungs, **increasing the risk of respiratory diseases (such as asthma, bronchitis) and lung cancer**.
 #### （三）甲烷 ($\text{CH}_4$)
@@ -352,8 +353,9 @@ Word equation: carbon dioxide + water → glucose + oxygen.
 符号方程式：
 Symbol equation:
 $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{\text{叶绿素, 光能}} \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2$$
-这一反应的本质是**光能转化为化学能**。叶绿素分子吸收特定波长的光（主要是红光和蓝紫光），激发电子到高能态，通过一系列复杂的酶促反应（光合作用的光反应和暗反应阶段），将 $\text{CO}_2$ 还原为碳水化合物。
-The essence of this reaction is the **conversion of light energy into chemical energy**. Chlorophyll molecules absorb light at specific wavelengths (mainly red and blue-violet light), elevating electrons to higher energy states. Through a series of complex enzyme-catalysed reactions (the light-dependent and light-independent stages of photosynthesis), $\text{CO}_2$ is reduced to carbohydrates.
+光合作用中，植物利用叶绿素吸收的光能，将二氧化碳和水转化为葡萄糖和氧气。
+
+In photosynthesis, plants use light energy absorbed by chlorophyll to convert carbon dioxide and water into glucose and oxygen.
 这是一个**高度吸能**的反应，能量来自太阳光。
 This is a **highly endothermic** reaction, with energy supplied by sunlight.
 

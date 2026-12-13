@@ -1,6 +1,6 @@
 # AO2 Cross-Topic Combination Framework: A Guide to Common Exam Question Types
 
-> AO2 (Handling information and problem-solving) is a heavily weighted assessment dimension in the IGCSE Chemistry examination. Structured questions very often **combine knowledge points from multiple topics**. The "bridges" below classify every possible cross-topic combination, helping you quickly identify the links between exam points when facing a synoptic question.
+> AO2 covers handling information and problem-solving. These examples illustrate common ways to combine topics. Other combinations are possible.
 
 ---
 
@@ -85,7 +85,7 @@ Given a series of test results on an unknown → deduce the components → write
 | Flame test **yellow** (Na⁺) + acidified AgNO₃ gives a **white** precipitate (Cl⁻) + acid gives a gas that turns limewater **milky** (CO₃²⁻) | 12.5 | Mixture contains NaCl and Na₂CO₃ | $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$ |
 | NaOH gives a **white** precipitate that **dissolves in excess NaOH** (amphoteric) + no characteristic flame colour + the precipitate is **insoluble in excess ammonia** | 12.5 | Al³⁺ (Zn²⁺ would dissolve in excess ammonia) | $\text{Al}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Al(OH)}_3(s)$ |
 | NaOH gives a **red-brown** precipitate (Fe³⁺) + yellow flame (Na⁺) | 12.5 | Fe³⁺ and Na⁺ present (e.g. a mixture of FeCl₃ and NaCl) | $\text{Fe}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Fe(OH)}_3(s)$ |
-| Acid gives a gas that turns limewater **milky** + Ba(NO₃)₂ after acidification gives a **white** precipitate insoluble in acid | 12.5 | Contains CO₃²⁻ and SO₄²⁻ (e.g. Na₂CO₃ + Na₂SO₄) | $\text{CO}_3^{2-}(aq) + 2\text{H}^+(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g)$; $\text{Ba}^{2+}(aq) + \text{SO}_4^{2-}(aq) \rightarrow \text{BaSO}_4(s)$ |
+| Acid gives a gas that turns limewater **milky** + a fresh portion acidified with dilute nitric acid then treated with aqueous Ba(NO₃)₂ gives a **white** precipitate insoluble in acid | 12.5 | Contains CO₃²⁻ and SO₄²⁻ (e.g. Na₂CO₃ + Na₂SO₄) | $\text{CO}_3^{2-}(aq) + 2\text{H}^+(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g)$; $\text{Ba}^{2+}(aq) + \text{SO}_4^{2-}(aq) \rightarrow \text{BaSO}_4(s)$ |
 
 ---
 
@@ -209,13 +209,13 @@ Flow-chart completion: raw material → intermediate → product, with condition
 
 ## 1️⃣6️⃣ Combinations Linked by "Distinguishing Physical vs Chemical Properties"
 
-Given a mixture → separate by physical methods first → confirm by chemical tests.
+Choose a method according to what must be recovered. Physical separation preserves both substances. Selective reaction with acid recovers copper but converts zinc into dissolved Zn²⁺.
 
-| Mixture | Topics involved | Physical separation steps | Chemical confirmation |
+| Mixture | Topics involved | Separation steps | Chemical confirmation |
 |--------|---------|------------|---------|
 | Sand + salt | 12.4 | Add water, filter (sand as the residue), then crystallise the filtrate | Salt gives a yellow flame (Na⁺) |
 | Ethanol + water | 12.4 + 11.6 | Fractional distillation (boiling-point difference) | Ethanol burns; acidified potassium manganate(VII) turns from purple to colourless |
-| Copper + zinc powders | 9.4 + 12.5 | Add excess dilute hydrochloric acid to dissolve the zinc, then filter off the copper | Zinc gives H₂ with dilute acid, copper does not; zinc gives a white precipitate with NaOH that dissolves in excess |
+| Copper + zinc powders | 9.4 + 12.5 | Add dilute HCl until zinc dissolves. Filter to recover copper. | Zinc releases H₂. A sample of the filtrate gives a white precipitate with NaOH that dissolves in excess NaOH. |
 | Excess copper(II) oxide + copper(II) sulfate solution | 7.3 + 12.4 | Filter off the excess insoluble base, then crystallise the filtrate | Blue filtrate → blue crystals of hydrated copper(II) sulfate |
 
 ---

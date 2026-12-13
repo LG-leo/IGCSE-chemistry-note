@@ -1,6 +1,6 @@
 # AO2 跨主题组合框架：考试常见题型联动指南
 
-> AO2（信息处理与问题解决，Handling information and problem-solving）是 IGCSE 化学考试中权重很高的考查维度。结构化大题常常**把多个主题的知识点组合在一起**。下面这些"桥梁"把可能的跨主题组合归类，帮助你在遇到综合题时快速识别考点之间的连接。
+> AO2 考查信息处理与问题解决能力。下列例子展示常见的跨主题组合，实际试题还可有其他组合。
 
 ---
 
@@ -137,7 +137,7 @@ Given a structure diagram → deduce properties → match uses.
 | 焰色**黄色**（Na⁺）+ 酸化 AgNO₃ 得**白色**沉淀（Cl⁻）+ 加酸放出使石灰水**变浑浊**的气体（CO₃²⁻）| 12.5 | 混合物含 NaCl 与 Na₂CO₃ | $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$ |
 | NaOH 得**白色**沉淀且**溶于过量 NaOH**（两性）+ 无特征焰色 + 沉淀**不溶于过量氨水** | 12.5 | Al³⁺（Zn²⁺ 会溶于过量氨水）| $\text{Al}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Al(OH)}_3(s)$ |
 | NaOH 得**红棕色**沉淀（Fe³⁺）+ 焰色黄色（Na⁺）| 12.5 | 含 Fe³⁺ 与 Na⁺（如 FeCl₃ 与 NaCl 的混合物）| $\text{Fe}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Fe(OH)}_3(s)$ |
-| 加酸放出使石灰水**变浑浊**的气体 + 酸化后 Ba(NO₃)₂ 得**不溶于酸**的白色沉淀 | 12.5 | 含 CO₃²⁻ 与 SO₄²⁻（如 Na₂CO₃ + Na₂SO₄）| $\text{CO}_3^{2-}(aq) + 2\text{H}^+(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g)$；$\text{Ba}^{2+}(aq) + \text{SO}_4^{2-}(aq) \rightarrow \text{BaSO}_4(s)$ |
+| 加酸放出使石灰水**变浑浊**的气体 + 另取一份样品，用稀硝酸酸化后加 Ba(NO₃)₂ 溶液 得**不溶于酸**的白色沉淀 | 12.5 | 含 CO₃²⁻ 与 SO₄²⁻（如 Na₂CO₃ + Na₂SO₄）| $\text{CO}_3^{2-}(aq) + 2\text{H}^+(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g)$；$\text{Ba}^{2+}(aq) + \text{SO}_4^{2-}(aq) \rightarrow \text{BaSO}_4(s)$ |
 
 Given a series of test results on an unknown → deduce the components → write ionic equations.
 
@@ -146,7 +146,7 @@ Given a series of test results on an unknown → deduce the components → write
 | Flame test **yellow** (Na⁺) + acidified AgNO₃ gives a **white** precipitate (Cl⁻) + acid gives a gas that turns limewater **milky** (CO₃²⁻) | 12.5 | Mixture contains NaCl and Na₂CO₃ |
 | NaOH gives a **white** precipitate that **dissolves in excess NaOH** (amphoteric) + no characteristic flame colour + the precipitate is **insoluble in excess ammonia** | 12.5 | Al³⁺ (Zn²⁺ would dissolve in excess ammonia) |
 | NaOH gives a **red-brown** precipitate (Fe³⁺) + yellow flame (Na⁺) | 12.5 | Fe³⁺ and Na⁺ present (e.g. a mixture of FeCl₃ and NaCl) |
-| Acid gives a gas that turns limewater **milky** + Ba(NO₃)₂ after acidification gives a **white** precipitate insoluble in acid | 12.5 | Contains CO₃²⁻ and SO₄²⁻ (e.g. Na₂CO₃ + Na₂SO₄) |
+| Acid gives a gas that turns limewater **milky** + a fresh portion acidified with dilute nitric acid then treated with aqueous Ba(NO₃)₂ gives a **white** precipitate insoluble in acid | 12.5 | Contains CO₃²⁻ and SO₄²⁻ (e.g. Na₂CO₃ + Na₂SO₄) |
 
 ---
 
@@ -352,22 +352,22 @@ Flow-chart completion: raw material → intermediate → product, with condition
 
 ## 1️⃣6️⃣ 通过"物理性质 vs 化学性质鉴别"连接的组合（Combinations Linked by "Distinguishing Physical vs Chemical Properties"）
 
-给定混合物 → 先用物理方法分离 → 再用化学检验确认。
+按回收目标选择方法。物理分离可保留原物质。用稀盐酸选择性溶解锌可回收铜，锌则以 Zn²⁺ 留在溶液中。
 
-| 混合物 | 涉及主题 | 物理分离步骤 | 化学确认 |
+| 混合物 | 涉及主题 | 分离步骤 | 化学确认 |
 |--------|---------|------------|---------|
 | 沙 + 盐 | 12.4 | 加水溶解，过滤（沙为滤渣），再把滤液结晶 | 焰色黄色（Na⁺）|
 | 乙醇 + 水 | 12.4 + 11.6 | 分馏（沸点差）| 乙醇可燃；酸化高锰酸钾由紫变无色 |
-| 铜粉 + 锌粉 | 9.4 + 12.5 | 加过量稀盐酸溶解锌，过滤得铜 | 锌与稀酸产生 H₂，铜不反应；锌与 NaOH 生成溶于过量的白色沉淀 |
+| 铜粉 + 锌粉 | 9.4 + 12.5 | 加稀盐酸使锌溶解，过滤回收铜 | 锌与酸反应放出 H₂。取滤液加入 NaOH 溶液，生成白色沉淀，过量时沉淀溶解。 |
 | 过量氧化铜 + 硫酸铜溶液 | 7.3 + 12.4 | 滤去过量不溶碱，再把滤液结晶 | 蓝色滤液 → 蓝色水合硫酸铜晶体 |
 
-Given a mixture → separate by physical methods first → confirm by chemical tests.
+Choose a method according to what must be recovered. Physical separation preserves both substances. Selective reaction with acid recovers copper but converts zinc into dissolved Zn²⁺.
 
-| Mixture | Topics involved | Physical separation steps | Chemical confirmation |
+| Mixture | Topics involved | Separation steps | Chemical confirmation |
 |--------|---------|------------|---------|
 | Sand + salt | 12.4 | Add water, filter (sand as the residue), then crystallise the filtrate | Salt gives a yellow flame (Na⁺) |
 | Ethanol + water | 12.4 + 11.6 | Fractional distillation (boiling-point difference) | Ethanol burns; acidified potassium manganate(VII) turns from purple to colourless |
-| Copper + zinc powders | 9.4 + 12.5 | Add excess dilute hydrochloric acid to dissolve the zinc, then filter off the copper | Zinc gives H₂ with dilute acid, copper does not; zinc gives a white precipitate with NaOH that dissolves in excess |
+| Copper + zinc powders | 9.4 + 12.5 | Add dilute HCl until zinc dissolves. Filter to recover copper. | Zinc releases H₂. A sample of the filtrate gives a white precipitate with NaOH that dissolves in excess NaOH. |
 | Excess copper(II) oxide + copper(II) sulfate solution | 7.3 + 12.4 | Filter off the excess insoluble base, then crystallise the filtrate | Blue filtrate → blue crystals of hydrated copper(II) sulfate |
 
 ---

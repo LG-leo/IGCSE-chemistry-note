@@ -165,13 +165,9 @@ This is one of the profound questions in chemistry: if an exothermic reaction is
 考虑一个放热反应：
 Consider an exothermic reaction:
 $$\text{A} + \text{B} \rightarrow \text{C} + \text{D} \quad (\Delta H < 0)$$
-在反应发生之前，反应物分子 A 和 B 中的化学键是稳定的。要使反应发生，必须：
-1. 先**打破** A 和 B 内部的旧化学键（需要输入能量，该能量即为活化能的核心部分）
-2. 然后才能形成 C 和 D 中的新化学键（释放能量）
-Before the reaction can occur, the chemical bonds in reactants A and B are stable. For the reaction to happen:
-这个过程类似于推一个球翻越一个山头：即使山的另一侧是更低的谷底（能量更低），球也需要先被推到山顶才能滚下去。**活化能就是这个"山头的高度"**。
-1. The **old bonds** within A and B must first be **broken** (requiring energy input — this is the core part of the activation energy)
-2. Then the **new bonds** in C and D can be **formed** (releasing energy)
+断键吸能，成键放能。放热反应中，成键释放的能量大于断键吸收的能量。比较两项总量可求 ΔH，无法据此推断各键变化的先后。活化能是碰撞粒子发生反应所需的最低能量。
+
+Breaking bonds absorbs energy. Forming bonds releases energy. For an exothermic reaction, more energy is released than absorbed. These energy totals give ΔH without specifying the order of bond changes. Activation energy is the minimum energy colliding particles must have to react.
 
 
 This is analogous to pushing a ball over a hill: even if the valley on the other side is lower (lower energy), the ball must first be pushed to the top of the hill before it can roll down. **Activation energy is the height of this "hill."**
@@ -184,7 +180,7 @@ $$\text{Without catalyst:} \quad \text{Reactants} \xrightarrow{\text{high } E_a}
 
 $$\text{With catalyst:} \quad \text{Reactants} \xrightarrow{\text{low } E_a'} \text{Products}$$
 
-催化剂降低活化能的机制包括：
+**选读**　催化剂提供活化能较低的途径，具体机制举例如下。
 - 提供反应物分子吸附的表面，使分子在催化剂表面**定向排列**，增加有效碰撞概率
 - 与反应物形成**中间体（intermediate）**，这些中间体后续分解所需的能量更低
 

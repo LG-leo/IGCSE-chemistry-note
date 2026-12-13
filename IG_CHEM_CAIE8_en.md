@@ -135,7 +135,7 @@ All alkali metal chlorides ($\text{NaCl}$, $\text{KCl}$, etc.) are white solids,
 
 ### 8.3.1 Atomic Structure Characteristics of Halogens
 
-The common structural feature of halogens (fluorine F, chlorine Cl, bromine Br, iodine I, astatine At) is: **7 electrons in the outermost shell** (electron configuration $ns^2np^5$), located in the p-block. Each halogen atom needs only **1 more electron** to reach the stable noble gas electron configuration (octet).
+Halogen atoms have seven outer electrons. Each gains one electron to form a halide ion with a full outer shell.
 
 Halogens therefore exhibit an extremely strong **tendency to gain electrons**, making them typical **non-metals** and **oxidizing agents**.
 
@@ -199,7 +199,7 @@ Definition of transition elements: **Elements that have partially filled d-elect
 
 Transition element compounds are often **coloured**, unlike most compounds of main-group metals.
 
-Examples (IGCSE level): $\text{Cu}^{2+}$ compounds appear **blue**; $\text{Fe}^{3+}$ compounds appear **red-brown**; $\text{Fe}^{2+}$ compounds appear **pale green**.
+Colour depends on the compound and its state. Anhydrous copper(II) sulfate is white and its aqueous solution is blue. With NaOH(aq), Fe²⁺ gives a green precipitate of Fe(OH)₂ and Fe³⁺ gives a red-brown precipitate of Fe(OH)₃.
 
 ### 8.4.3 The Principle of Variable Oxidation States
 

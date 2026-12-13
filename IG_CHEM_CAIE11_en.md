@@ -57,9 +57,9 @@ The functional group of carboxylic acids is the **carboxyl group ($-\text{COOH}$
 
 ### 11.1.3 Saturated and Unsaturated Compounds
 
-**Saturated Compound**: All carbon atoms in the molecule are connected by **single bonds** only, and each carbon atom is bonded to the maximum number of hydrogen atoms. Saturated compounds **cannot undergo addition**; their characteristic reactions are **substitution** (one atom or group replacing another), **combustion**, and — for long chains — **cracking**.
+**Saturated compounds** have only single bonds between carbon atoms. Alkanes are saturated hydrocarbons.
 
-**Unsaturated Compound**: The molecule contains at least one **carbon-carbon double bond**, so the carbon atoms do not have the maximum number of hydrogen atoms. Unsaturated compounds can undergo **addition reactions** (adding atoms across the double bond, converting unsaturation to saturation).
+**Unsaturated compounds** have at least one carbon–carbon multiple bond. In alkenes, addition takes place across C=C.
 
 ### 11.1.4 Types of Chemical Formula
 
@@ -67,11 +67,19 @@ In organic chemistry, the same molecule can be described using different levels 
 
 **Molecular Formula**: Indicates only the **total number of atoms of each element** in the molecule, e.g., $\text{C}_4\text{H}_{10}$. The molecular formula cannot distinguish between isomers.
 
-**Structural Formula**: Describes the **unambiguous** way atoms are connected in the molecule. For example, $\text{CH}_3\text{CH}_2\text{CH}_2\text{CH}_3$ and $\text{CH}_3\text{CH}(\text{CH}_3)\text{CH}_3$. Structural formulae can distinguish between isomers, e.g. $\text{CH}_2=\text{CH}_2$, $\text{CH}_3\text{CH}_2\text{OH}$ and $\text{CH}_3\text{COOCH}_3$.
+A **structural formula** specifies how atoms are connected. CH₂=CH₂, CH₃CH₂OH and CH₃COOCH₃ are examples with different molecular formulae. Butane (CH₃CH₂CH₂CH₃) and 2-methylpropane (CH₃CH(CH₃)CH₃) are structural isomers because both have formula C₄H₁₀ but different connectivity.
 
 **Displayed Formula**: Shows all atoms and all bonds, displaying **every atom and every covalent bond** in the molecule as a complete diagram.
 
-To convert a condensed formula into a displayed formula: (1) write the carbon skeleton in a row, (2) join each pair of neighbouring carbons by a line for every bond they share, (3) add an H (or the stated atom) at the end of every unused bond, so that each carbon ends up with four bonds. Example — $\text{C}_2\text{H}_5\text{Cl}$ becomes CH₃—CH₂—Cl drawn out with all five C—H bonds, the C—C bond and the C—Cl bond shown; $\text{C}_2\text{H}_4\text{Br}_2$ is drawn as Br—CH₂—CH₂—Br with every bond shown.
+Adding bromine to ethene gives BrCH₂CH₂Br (left). The formula C₂H₄Br₂ also allows CH₃CHBr₂ (right). Show every atom and bond in a displayed formula.
+
+~~~text
+   H H             H H
+   | |             | |
+Br-C-C-Br        H-C-C-Br
+   | |             | |
+   H H             H Br
+~~~
 
 ### 11.1.5 Structural Isomerism
 
@@ -119,6 +127,21 @@ This "functional group determines properties, carbon chain affects physical prop
 | $-\text{CH}_3$ / $-\text{C}_2\text{H}_5$ | methyl / ethyl | meth- / eth- + -yl |
 
 **Position numbering**: number the chain from the end that gives the C=C double bond or the –OH group the lowest number — $\text{CH}_3\text{CH}_2\text{CH}=\text{CH}_2$ is but-1-ene ($\text{CH}_3\text{CH}=\text{CH}\text{CH}_3$ is but-2-ene), and $\text{CH}_3\text{CH}(\text{OH})\text{CH}_3$ is propan-2-ol.
+
+Number from the end nearer the –OH group.
+
+~~~text
+butan-1-ol                 butan-2-ol
+CH₃CH₂CH₂CH₂OH             CH₃CH(OH)CH₂CH₃
+
+  H H H H                    H H H H
+  | | | |                    | | | |
+H-C-C-C-C-O-H              H-C-C-C-C-H
+  | | | |                    | | | |
+  H H H H                    H O H H
+                               |
+                               H
+~~~
 
 **Esters**: the alkyl group from the alcohol comes first, then the acid part ending in -oate — ethanol + ethanoic acid → **ethyl ethanoate** ($\text{CH}_3\text{COOC}_2\text{H}_5$).
 

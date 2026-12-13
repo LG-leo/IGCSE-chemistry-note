@@ -213,15 +213,15 @@ Isotopes have a wide range of practical applications:
 
 ## 2.4 Ions and Ionic Bonds
 
-### 2.4.1 The Thermodynamic Driving Force for Ion Formation
+### 2.4.1 Formation of ions
 
 An **ion** is a charged particle formed when an atom (or group of atoms) **loses or gains electrons**.
 
-The **fundamental driving force** for ion formation: by gaining or losing electrons, atoms achieve a **more stable electron configuration** — that is, the **filled-shell configuration of a noble gas**. This configuration is at the **lowest energy state** and is therefore thermodynamically favorable.
+Na⁺ and Cl⁻ have full outer shells. This pattern has exceptions, including Fe²⁺ and Fe³⁺.
 
-**Cations**: formed when atoms lose electrons, carrying a positive charge. Metals tend to form cations because they have few outer-shell electrons, and the **ionization energy** required to remove them is relatively low.
+**Cations** form when atoms lose electrons, e.g. Na → Na⁺ + e⁻.
 
-**Anions**: formed when atoms gain electrons, carrying a negative charge. Non-metals tend to form anions because they have many outer-shell electrons, and the **energy release** (electron affinity) when gaining an additional electron is relatively large.
+**Anions** form when atoms gain electrons, e.g. Cl + e⁻ → Cl⁻.
 
 ### 2.4.2 The Physical Nature of the Ionic Bond
 
@@ -245,8 +245,14 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 **Worked pattern for a metal + non-metal pair (MgO)**: Mg ($2,8,2$) loses **two** electrons and O ($2,6$) gains **two**, so no sharing and no criss-cross is needed — the *numbers* of electrons no longer match atom-for-atom.
 
 1. Draw Mg as a circle with 2 outer crosses and O as a circle with 6 outer dots.
-2. Move **both** crosses from Mg onto O. Mg is left with an empty third shell (write $[\text{Mg}]^{2+}$, configuration $2,8$); O now has 8 outer electrons ($[\text{O}]^{2-}$).
-3. Write the ions side by side with the charges outside the brackets: the formula is MgO, because $2+$ balances $2-$ with a $1:1$ ratio. The same method gives $[\text{Mg}]^{2+}$ with two $[\text{Cl}]^-$, i.e. $\text{MgCl}_2$.
+2. Transfer both crosses to O. Draw eight crosses in the new outer shell of Mg²⁺ (2,8) and six dots plus two crosses in the outer shell of O²⁻ (2,8).
+3. Enclose each ion in brackets and show its charge. MgO has a 1:1 ratio. In MgCl₂ each chlorine atom gains one electron. Show all three ions and their outer electrons.
+
+~~~text
+[   ××   ]²⁺   [   ••   ]⁻   [   ••   ]⁻
+[ ××Mg×× ]     [ ••Cl•× ]    [ ••Cl•× ]
+[   ××   ]     [   ••   ]    [   ••   ]
+~~~
 
 ### 2.4.4 The Giant Ionic Lattice Structure
 
@@ -285,7 +291,7 @@ To melt or boil an ionic compound, one must **overcome a vast number of ionic bo
 
 A **covalent bond** is a chemical bond formed when two atoms **share a pair of electrons**. In contrast to the **electron transfer** of ionic bonding, the core of covalent bonding is **electron sharing**.
 
-The **fundamental driving force** for bonding is the same as for ionic bonding: **achieving the stable electron configuration of a noble gas**. However, the electron-transfer mechanism of ionic bonding is unsuitable when both atoms are non-metals — because both need to gain electrons and neither is willing to lose them. Therefore, they resolve the conflict by **sharing**.
+In H₂ each atom shares one electron with the other. The shared pair fills the first shell of each hydrogen atom.
 
 ### 2.5.2 Types of Covalent Bonds
 

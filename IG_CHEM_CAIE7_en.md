@@ -95,10 +95,10 @@ $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\tex
 **Strong/weak is a different question from concentrated/dilute** — three statements that must be kept apart:
 
 1. **Strong vs weak** is decided by the **degree of dissociation** alone: a strong acid is completely dissociated, a weak acid is partially dissociated. Concentration plays no part — dilute $\text{HCl}$ is still a strong acid, and concentrated $\text{CH}_3\text{COOH}$ is still a weak acid.
-2. **At the same concentration**, the strong acid gives the larger $[\text{H}^+]$ and therefore the lower pH.
-3. **Solutions of different concentrations cannot be compared by pH.** A dilute strong acid may well have a *higher* pH than a concentrated weak acid; the comparison in (2) is valid only at equal concentration.
+2. At equal molar concentrations, HCl has a higher hydrogen ion concentration and lower pH than ethanoic acid.
+3. pH compares solution acidity. When concentrations differ, pH alone cannot establish acid strength.
 
-At equal concentration the **stoichiometric neutralisation capacity** is nevertheless the same for both, because as $\text{H}^+$ is consumed the weak acid's dissociation equilibrium shifts to the right and all its protons are eventually released.
+Equal volumes of equimolar HCl and ethanoic acid each neutralise the same amount of NaOH because both acids are monoprotic. Complete neutralisation of 1 mol H₂SO₄ requires 2 mol NaOH.
 
 ## 7.2 Classification of Oxides — A Manifestation of Elemental Properties
 

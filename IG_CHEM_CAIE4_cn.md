@@ -204,14 +204,12 @@ At the anode, various anions compete to lose electrons. **Whichever can lose ele
 对于含氧阴离子的情况（如 $\text{SO}_4^{2-}, \text{NO}_3^-$），这些离子的结构非常**稳定**，极难被氧化。因此，在水溶液中，$\text{OH}^-$ 离子会比它们先被氧化：
 For oxyanions (such as $\text{SO}_4^{2-}, \text{NO}_3^-$), their structures are very **stable** and extremely difficult to oxidise. Therefore, in aqueous solution, $\text{OH}^-$ ions are oxidised before them:
 $$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
-**阳极放电顺序**：
-**Anode discharge order**:
-$$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{含氧阴离子 (SO}_4^{2-}, \text{NO}_3^- \text{等)}}$$
+**惰性阳极的产物 (Anode products with inert electrodes)**
 **关键结论**：
 **Key conclusions**:
-- 卤素离子（$\text{Cl}^-, \text{Br}^-, \text{I}^-$）优先于 $\text{OH}^-$ 放电，生成相应的卤素单质。
+- 惰性阳极电解浓 NaCl 溶液得到氯气，按大纲模型电解稀 NaCl 溶液得到氧气。
 - 含氧阴离子（$\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ 等）很难放电，因此 $\text{OH}^-$ 优先放电，析出氧气。
-- Halide ions ($\text{Cl}^-, \text{Br}^-, \text{I}^-$) discharge before $\text{OH}^-$, producing the corresponding halogen.
+- Concentrated aqueous NaCl gives chlorine at an inert anode. Dilute aqueous NaCl gives oxygen in the syllabus model.
 - Oxyanions ($\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ etc.) are very difficult to discharge, so $\text{OH}^-$ discharges first, producing oxygen gas.
 
 #### 浓度效应——一个微妙但重要的修正 (The Concentration Effect — A Subtle but Important Correction)
@@ -219,8 +217,8 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{含氧阴�
 **For the discharge of halide ions, concentration is a key variable**.
 在**高浓度（浓溶液）** 的氯化物中，$\text{Cl}^-$ 的浓度很高，足以使其优先于 $\text{OH}^-$ 放电。
 In a **high-concentration (concentrated)** chloride solution, the $\text{Cl}^-$ concentration is high enough to allow it to discharge before $\text{OH}^-$.
-但在**低浓度（稀溶液）** 的氯化物中，$\text{OH}^-$ 的浓度与 $\text{Cl}^-$ 相比变得具有竞争力，此时 $\text{OH}^-$ 可能优先放电。
-But in a **low-concentration (dilute)** chloride solution, the $\text{OH}^-$ concentration becomes competitive with that of $\text{Cl}^-$, and $\text{OH}^-$ may discharge instead.
+稀 NaCl 溶液在惰性阳极上发生水的氧化，产生氧气。
+In dilute sodium chloride solution, oxidation of water produces oxygen at the inert anode.
 这背后的原理是浓度对放电倾向的影响：**浓度越高，该离子越容易参与放电**。放电顺序由反应性序列和离子浓度**共同决定**。
 The principle behind this is the effect of concentration on discharge tendency: the higher the ion concentration, the more readily that ion participates in discharge. The discharge order is jointly determined by the reactivity series and the ion concentrations in solution.
 > **考点提示**：这正是"电解**浓** NaCl 溶液阳极得 $\text{Cl}_2$，而电解**稀** NaCl 溶液阳极可能得 $\text{O}_2$"的原因——P1/P2 经典陷阱。
@@ -500,11 +498,11 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 **Disadvantages of Fuel Cells**:
 1. **氢气储存与运输的困难**
 1. **Difficulty in hydrogen storage and transport**
-   氢气是**密度最低的气体**（0.08988 g/L at r.t.p.），单位体积能量密度极低。必须通过：
+   氢气在室温常压下密度很低（2 ÷ 24 ≈ 0.083 g dm⁻³），储存方式包括
    - **高压压缩**（700 bar 或更高）
    - **低温液化**（-253°C）
    - **金属氢化物储存**
-    Hydrogen is the **least dense gas** (0.08988 g/L at r.t.p.), with an extremely low energy density per unit volume. It must be stored via:
+    Hydrogen has low density at r.t.p. (2 ÷ 24 ≈ 0.083 g dm⁻³). Storage options include
     - **High-pressure compression** (700 bar or higher)
     - **Cryogenic liquefaction** (-253°C)
     - **Metal hydride storage**
@@ -537,7 +535,7 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 | **能量转化** | 电能 → 化学能 | 化学能 → 电能 |
 | **反应自发性** | 非自发 | 自发 |
 | **电极极性** | 阳极 (+), 阴极 (-) | 阳极 (-), 阴极 (+) |
-| **阳极反应** | 氧化（阴离子放电） | 氧化（燃料氧化） |
+| **阳极反应** | 氧化，例如电解硫酸铜溶液时铜阳极发生 Cu → Cu²⁺ + 2e⁻ | 燃料氧化 |
 | **阴极反应** | 还原（阳离子放电） | 还原（氧气还原） |
 | **外加电源** | 需要 | 不需要（本身就是电源） |
 

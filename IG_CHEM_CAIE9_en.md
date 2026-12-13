@@ -236,7 +236,7 @@ None can be omitted. This explains why iron objects can remain rust-free for mil
 **Barrier Methods** involve covering the iron surface with a protective layer that **physically excludes oxygen and water**. These are the most common and economical anti-rust methods.
 
 Common barrier coatings:
-- **Paint/Coating**: The most widely used, but once scratched or peeled, the exposed iron corrodes more rapidly (because the scratch becomes a small anodic region, while the surrounding intact painted area becomes a large cathodic region—corrosion concentrates at the scratch)
+- **Paint** excludes oxygen and water. A scratch exposes iron, which can then rust.
 - **Grease/Oil**: Commonly used for moving mechanical parts, but attracts dust
 - **Plastic Coating**: e.g., PVC coating on handles—good durability
 - **Plating with other metals** (e.g., tin-plating/"tinplate"): Very effective as long as the coating is intact; but once damaged, the exposed iron will corrode
@@ -290,6 +290,8 @@ The form in which a metal occurs naturally and the method by which it is extract
 The essence of this correspondence is **energy**. The more reactive a metal, the more stable its compounds, and the more energy is required to reduce them to the elemental state. Carbon reduction (chemical reduction) obtains its energy from burning carbon; electrolysis uses electrical energy, which can provide a much greater energy input.
 
 ### 9.6.2 Blast Furnace Iron Extraction — The Five Required Processes
+
+**Practice.** Name two gases leaving the top of a blast furnace. Nitrogen enters with the hot air. Carbon dioxide forms when carbon monoxide reduces iron(III) oxide.
 
 1. **Burning of carbon (coke)** — the coke burns in the hot air blast, **providing heat** and producing carbon dioxide:
    $$\text{C}(s) + \text{O}_2(g) \rightarrow \text{CO}_2(g)$$

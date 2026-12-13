@@ -243,15 +243,18 @@ Isotopes have a wide range of practical applications:
 
 ## 2.4 离子与离子键（Ions and Ionic Bonds）
 
-### 2.4.1 离子形成的热力学驱动力 (The Thermodynamic Driving Force for Ion Formation)
+### 2.4.1 离子的形成 (Formation of ions)
 **离子（Ion）** 是原子（或原子团）通过**失去或获得电子**而形成的带电粒子。
 An **ion** is a charged particle formed when an atom (or group of atoms) **loses or gains electrons**.
-离子形成的**根本驱动力**：原子通过得失电子，达到**更稳定的电子构型**——即**稀有气体的满电子壳层构型**。这种构型在能量上处于**最低状态**，因此是热力学有利的。
-The **fundamental driving force** for ion formation: by gaining or losing electrons, atoms achieve a **more stable electron configuration** — that is, the **filled-shell configuration of a noble gas**. This configuration is at the **lowest energy state** and is therefore thermodynamically favorable.
-**阳离子（Cation）**：原子失去电子形成，带正电。金属元素倾向于形成阳离子，因为它们最外层电子较少，失去电子的**电离能**相对较低。
-**Cations**: formed when atoms lose electrons, carrying a positive charge. Metals tend to form cations because they have few outer-shell electrons, and the **ionization energy** required to remove them is relatively low.
-**阴离子（Anion）**：原子获得电子形成，带负电。非金属元素倾向于形成阴离子，因为它们最外层电子较多，获得额外电子的**能量释放**（电子亲和能）较大。
-**Anions**: formed when atoms gain electrons, carrying a negative charge. Non-metals tend to form anions because they have many outer-shell electrons, and the **energy release** (electron affinity) when gaining an additional electron is relatively large.
+Na⁺ 和 Cl⁻ 的最外层已排满。此规律有例外，例如 Fe²⁺ 和 Fe³⁺。
+
+Na⁺ and Cl⁻ have full outer shells. This pattern has exceptions, including Fe²⁺ and Fe³⁺.
+**阳离子**由原子失去电子形成，例如 Na → Na⁺ + e⁻。
+
+**Cations** form when atoms lose electrons, e.g. Na → Na⁺ + e⁻.
+**阴离子**由原子得到电子形成，例如 Cl + e⁻ → Cl⁻。
+
+**Anions** form when atoms gain electrons, e.g. Cl + e⁻ → Cl⁻.
 
 ### 2.4.2 离子键的物理本质 (The Physical Nature of the Ionic Bond)
 **离子键（Ionic Bond）** 是**带相反电荷的离子之间强大的静电吸引力（Electrostatic Attraction）**。
@@ -274,8 +277,14 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 **金属 + 非金属配对的示范（MgO）**：Mg（$2,8,2$）失去**两个**电子，O（$2,6$）得到**两个**电子，电子数不再一对一匹配。
 
 1. 画 Mg 圆（外层 2 个叉）与 O 圆（外层 6 个点）。
-2. 把 Mg 的**两个**叉都移到 O 上。Mg 剩下空的第三壳层，写成 $[\text{Mg}]^{2+}$（排布 $2,8$）；O 外层满 8 个，写成 $[\text{O}]^{2-}$。
-3. 两离子并列写出，$2+$ 与 $2-$ 在 $1:1$ 时平衡，故化学式为 MgO；同理写成 $[\text{Mg}]^{2+}$ 与两个 $[\text{Cl}]^-$，即 $\text{MgCl}_2$。
+2. 将两个叉移给 O。Mg²⁺ 和 O²⁻ 的排布均为 2,8。Mg²⁺ 的新最外层画八个叉，O²⁻ 的最外层画六个点和两个叉。
+3. 给每个离子加方括号并标电荷。MgO 中离子比为 1:1。MgCl₂ 中两个氯原子各得一个电子，画出三个离子及其最外层电子。
+
+~~~text
+[   ××   ]²⁺   [   ••   ]⁻   [   ••   ]⁻
+[ ××Mg×× ]     [ ••Cl•× ]    [ ••Cl•× ]
+[   ××   ]     [   ••   ]    [   ••   ]
+~~~
 
 ### 2.4.4 离子化合物的巨晶格结构 (The Giant Ionic Lattice Structure)
 离子化合物并不以**单个离子对**的形式存在，而是形成**巨大的三维晶格（Giant Ionic Lattice）**。
@@ -318,8 +327,9 @@ To melt or boil an ionic compound, one must **overcome a vast number of ionic bo
 ### 2.5.1 共价键的本质 (The Nature of the Covalent Bond)
 **共价键（Covalent Bond）** 是两个原子之间**共用一对电子**而形成的化学键。与离子键的**电子转移**不同，共价键的核心是**电子共享**。
 A **covalent bond** is a chemical bond formed when two atoms **share a pair of electrons**. In contrast to the **electron transfer** of ionic bonding, the core of covalent bonding is **electron sharing**.
-键合的本质驱动力仍然与离子键相同：**达到稀有气体的稳定电子构型**。但离子键的转移方式不适合于两个非金属原子之间——因为它们都需要获得电子，谁也不愿失去。因此，它们采取**共享**的方式来解决矛盾。
-The **fundamental driving force** for bonding is the same as for ionic bonding: **achieving the stable electron configuration of a noble gas**. However, the electron-transfer mechanism of ionic bonding is unsuitable when both atoms are non-metals — because both need to gain electrons and neither is willing to lose them. Therefore, they resolve the conflict by **sharing**.
+H₂ 中两个氢原子各提供一个电子组成共用电子对，使各自的第一层排满。
+
+In H₂ each atom shares one electron with the other. The shared pair fills the first shell of each hydrogen atom.
 
 ### 2.5.2 共价键的类型 (Types of Covalent Bonds)
 **单键（Single Bond）**：一对共用电子，用一条短线表示：

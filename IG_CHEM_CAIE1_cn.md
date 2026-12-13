@@ -245,6 +245,8 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 
 **读图要点**（冷却）：第一个平台对应的温度是**冷凝点**，第二个平台对应的温度是**凝固点**，分别等于沸点与熔点。
 
+**练习**　氟的熔点为 −220°C，沸点为 −188°C。由于 −220°C < −200°C < −188°C，氟在 −200°C 时呈液态。
+
 ### 1.3.3 加热/冷却曲线的实验测定——以硬脂酸为例
 
 **实验目的**：通过加热和冷却硬脂酸（stearic acid），测定其熔点和凝固点，绘制完整的加热/冷却曲线，理解状态变化中的温度平台现象。
@@ -363,7 +365,7 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 
 若比较 HCl 与 CH₄，CH₄（$M_r = 16$）更轻、扩散更快 —— 但两者不生成白烟，因为 CH₄ 不与 HCl 反应。
 
-一个更完整的理解是：扩散速率不仅取决于分子质量，还取决于**分子平均自由程**和**碰撞频率**。在气体中，轻分子虽然速度更快，但也更容易与空气分子碰撞；由于平均自由程不随质量剧变，质量差成为主导因素，因此轻分子总体上仍然扩散更快。
+**拓展**　一个更完整的理解是：扩散速率不仅取决于分子质量，还取决于**分子平均自由程**和**碰撞频率**。在气体中，轻分子虽然速度更快，但也更容易与空气分子碰撞；由于平均自由程不随质量剧变，质量差成为主导因素，因此轻分子总体上仍然扩散更快。
 
 在考试中，如果题目问“为什么 NH₃ 的白烟靠近 HCl 端？”标准答法是：*Because NH₃ molecules are lighter than HCl molecules, so they travel faster and the reaction front forms closer to the heavier HCl side.*
 
@@ -376,8 +378,8 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 ### 1.5.3 扩散速率的其他影响因素 (Other Factors Affecting Diffusion Rate)
 **温度**：温度升高 → 粒子平均动能增大 → 粒子运动速度增大 → 扩散速率加快。
 **Temperature**: Higher temperature → higher average particle kinetic energy → higher particle velocity → faster diffusion rate.
-**介质密度**：在密度更大的介质中，粒子的平均自由程减小，碰撞更频繁，扩散速率减慢。
-**Medium density**: In a denser medium, the mean free path of particles decreases, collisions become more frequent, and diffusion slows down.
+**拓展**　**介质密度**：在密度更大的介质中，粒子的平均自由程减小，碰撞更频繁，扩散速率减慢。
+**Optional background** — **Medium density**: In a denser medium, the mean free path of particles decreases, collisions become more frequent, and diffusion slows down.
 **浓度梯度**：浓度差越大，扩散驱动力越强，扩散速率越快。
 **Concentration gradient**: A larger concentration difference provides a stronger driving force for diffusion, resulting in a faster diffusion rate.
 

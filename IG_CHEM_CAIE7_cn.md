@@ -106,10 +106,10 @@ $$\text{HCl}(aq) \rightarrow \text{H}^+(aq) + \text{Cl}^-(aq)$$
 $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\text{COO}^-(aq)$$
 **强弱 ≠ 浓稀**——这是三个必须分开的判断：
 1. **强酸/弱酸**只由**电离程度**决定：强酸完全电离，弱酸部分电离。这与浓度无关——稀 $\text{HCl}$ 仍是强酸，浓 $\text{CH}_3\text{COOH}$ 仍是弱酸。
-2. **在相同浓度下**，强酸的 $[\text{H}^+]$ 更大，因此 pH 更低。
-3. **不同浓度的溶液不能直接用 pH 比较**：稀强酸的 pH 完全可能高于浓弱酸。第 2 条的比较只在同浓度下成立。
-同浓度下，两者的**化学计量中和能力**仍然相同，因为随着 $\text{H}^+$ 被消耗，弱酸的电离平衡不断右移，其质子最终全部释放。
-**Strong/weak is a different question from concentrated/dilute** — three statements that must be kept apart: (1) strong vs weak is decided by the **degree of dissociation** alone (complete vs partial), and concentration plays no part — dilute $\text{HCl}$ is still a strong acid and concentrated $\text{CH}_3\text{COOH}$ is still a weak acid; (2) **at the same concentration** the strong acid gives the larger $[\text{H}^+]$ and therefore the lower pH; (3) **solutions of different concentrations cannot be compared by pH** — a dilute strong acid may well have a *higher* pH than a concentrated weak acid, so the comparison in (2) is valid only at equal concentration. At equal concentration the **stoichiometric neutralisation capacity** is nevertheless the same for both, because as $\text{H}^+$ is consumed the weak acid's dissociation equilibrium shifts to the right and all its protons are eventually released.
+2. 相同物质的量浓度下，盐酸比乙酸溶液的氢离子浓度大，pH 更低。
+3. pH 可以比较溶液的酸性。浓度不同时，不能仅凭 pH 判断酸本身的强弱。
+
+等体积、等物质的量浓度的盐酸和乙酸均为一元酸，完全中和所需 NaOH 的量相同。完全中和 1 mol H₂SO₄ 则需 2 mol NaOH。
 
 ## 7.2 氧化物的分类——元素性质的体现 (Classification of Oxides — A Manifestation of Elemental Properties)
 氧化物的酸碱性是元素**金属性/非金属性**的直接体现。

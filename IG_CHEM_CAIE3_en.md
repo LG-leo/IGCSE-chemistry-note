@@ -464,7 +464,7 @@ In practical chemical operations, the actual amount of product obtained is often
 
 **Theoretical Yield**: The maximum amount of product that could be obtained based on the chemical equation — calculated assuming that all of the limiting reactant is completely converted to product.
 
-**Actual Yield**: The mass of product actually obtained from the experiment.
+**Actual yield** is the quantity of product obtained. Compare it with the theoretical yield of the same product using matching units, e.g. grams for both or moles for both.
 
 **Percentage Yield**:
 
@@ -646,7 +646,9 @@ $$\text{Empirical formula} = \text{MgO}$$
 3. Heat gently with a small flame (blue crystals → white powder), guarding against splashing
 4. Once completely white, cool in a desiccator to room temperature (prevents anhydrous $\text{CuSO}_4$ absorbing moisture from the air)
 5. Weigh total $m_3$
-6. Repeat heat-cool-weigh cycles until **constant mass** (two weighings differing by no more than 0.01 g)
+6. Heat, cool and reweigh until successive masses agree to the precision of the balance.
+
+**Practice.** A hydrate loses only water. For 0.005 mol of anhydrous salt, 0.63 g of water was lost. Water lost = 0.63 ÷ 18 = 0.035 mol. The ratio of water to salt is 0.035 ÷ 0.005 = 7, so x = 7 in salt·xH₂O.
 
 **Calculation**:
 - $m_{\text{crystals}} = m_2 - m_1$

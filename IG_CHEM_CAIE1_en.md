@@ -189,6 +189,8 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 
 **Reading the curve**: the flat section on heating gives the melting point; the flat section on cooling gives the freezing point, and the two are the same temperature. The plateaus exist because the energy gained or lost changes the arrangement of the particles, not their average kinetic energy.
 
+**Practice.** Fluorine melts at −220°C and boils at −188°C. At −200°C it is liquid because −220°C < −200°C < −188°C.
+
 **Two standard answers**:
 - "Why does the temperature stay constant while the acid melts?" — *Energy is used to overcome the forces between the particles and change the state, not to increase their average kinetic energy.*
 - "How do you know that melting is complete?" — *The temperature starts to rise again, because the energy supplied now increases the kinetic energy of the particles.*
@@ -230,7 +232,7 @@ In exam questions that ask “which gas reaches the reaction zone first?” or �
 
 **Temperature**: Higher temperature → higher average particle kinetic energy → higher particle velocity → faster diffusion rate.
 
-**Medium density**: In a denser medium, the mean free path of particles decreases, collisions become more frequent, and diffusion slows down.
+**Optional background** — **Medium density**: In a denser medium, the mean free path of particles decreases, collisions become more frequent, and diffusion slows down.
 
 **Concentration gradient**: A larger concentration difference provides a stronger driving force for diffusion, resulting in a faster diffusion rate.
 

@@ -62,10 +62,10 @@ The functional group of alcohols is the **hydroxyl group ($-\text{OH}$)** . The 
 The functional group of carboxylic acids is the **carboxyl group ($-\text{COOH}$)** , which consists of a carbonyl group ($\text{C}=\text{O}$) and a hydroxyl group ($-\text{OH}$). Due to the electron-withdrawing effect of the carbonyl group, the O—H bond polarity is enhanced, making H more easily dissociable as $\text{H}^+$. Therefore, carboxylic acids exhibit **weak acidity**.
 
 ### 11.1.3 饱和与不饱和化合物 (Saturated and Unsaturated Compounds)
-**饱和化合物 (Saturated Compound)**：分子中所有碳原子之间均为**单键**连接，每个碳原子达到最大数量的氢原子。饱和化合物**不能发生加成反应**；其特征反应是**取代反应**（一个原子或基团替换另一个）、**燃烧**，以及长链的**裂化**。
-**Saturated Compound**: All carbon atoms in the molecule are connected by **single bonds** only, and each carbon atom is bonded to the maximum number of hydrogen atoms. Saturated compounds **cannot undergo addition**; their characteristic reactions are **substitution** (one atom or group replacing another), **combustion**, and — for long chains — **cracking**.
-**不饱和化合物 (Unsaturated Compound)**：分子中至少含有一个**碳碳双键**，碳原子未能达到最大氢数量。不饱和化合物能发生**加成反应**（在双键处加原子，使不饱和变为饱和）。
-**Unsaturated Compound**: The molecule contains at least one **carbon-carbon double bond**, so the carbon atoms do not have the maximum number of hydrogen atoms. Unsaturated compounds can undergo **addition reactions** (adding atoms across the double bond, converting unsaturation to saturation).
+**饱和化合物**的碳碳键均为单键，例如烷烃。
+**Saturated compounds** have only single bonds between carbon atoms. Alkanes are saturated hydrocarbons.
+**不饱和化合物**至少含有一个碳碳多重键。烯烃可在 C=C 处发生加成反应。
+**Unsaturated compounds** have at least one carbon–carbon multiple bond. In alkenes, addition takes place across C=C.
 
 ### 11.1.4 化学式的类型 (Types of Chemical Formula)
 
@@ -73,11 +73,20 @@ The functional group of carboxylic acids is the **carboxyl group ($-\text{COOH}$
 In organic chemistry, the same molecule can be described using different levels of chemical formulae, ranging from simple to detailed:
 **分子式 (Molecular Formula)**：仅表示分子中**各元素原子的总数**，如 $\text{C}_4\text{H}_{10}$。分子式无法区分同分异构体。
 **Molecular Formula**: Indicates only the **total number of atoms of each element** in the molecule, e.g., $\text{C}_4\text{H}_{10}$. The molecular formula cannot distinguish between isomers.
-**结构式 (Structural Formula)**：以**不模糊的方式**描述原子之间的连接方式。例如 $\text{CH}_3\text{CH}_2\text{CH}_2\text{CH}_3$ 和 $\text{CH}_3\text{CH}(\text{CH}_3)\text{CH}_3$。结构式可区分同分异构体。
-**Structural Formula**: Describes the **unambiguous** way atoms are connected in the molecule. For example, $\text{CH}_3\text{CH}_2\text{CH}_2\text{CH}_3$ and $\text{CH}_3\text{CH}(\text{CH}_3)\text{CH}_3$. Structural formulae can distinguish between isomers, e.g. $\text{CH}_2=\text{CH}_2$, $\text{CH}_3\text{CH}_2\text{OH}$ and $\text{CH}_3\text{COOCH}_3$.
+**结构式**明确表示原子如何连接。CH₂=CH₂、CH₃CH₂OH、CH₃COOCH₃ 是分子式各异的三个例子。丁烷与 2-甲基丙烷的分子式同为 C₄H₁₀，连接方式不同，互为结构异构体。
+
+A **structural formula** specifies how atoms are connected. CH₂=CH₂, CH₃CH₂OH and CH₃COOCH₃ are examples with different molecular formulae. Butane (CH₃CH₂CH₂CH₃) and 2-methylpropane (CH₃CH(CH₃)CH₃) are structural isomers because both have formula C₄H₁₀ but different connectivity.
 **显示式 (Displayed Formula)**：画出所有原子和所有键，显示分子中**每一个原子和每一条共价键**的完整图形。
 
-把缩简式改写成显示式的步骤：(1) 把碳骨架排成一行；(2) 相邻两个碳之间按共用键数画线；(3) 在每一条"空余"的键端补上 H（或指定的原子），使每个碳都连满 4 根键。例如 $\text{C}_2\text{H}_5\text{Cl}$ 画成 CH₃—CH₂—Cl 并画出全部 C—H、C—C、C—Cl 键；$\text{C}_2\text{H}_4\text{Br}_2$ 画成 Br—CH₂—CH₂—Br 并画出全部键。
+乙烯与溴加成得到左图的 BrCH₂CH₂Br。仅凭 C₂H₄Br₂ 也可画出右图的 CH₃CHBr₂。显示式须画全每个原子和每条键。
+
+~~~text
+   H H             H H
+   | |             | |
+Br-C-C-Br        H-C-C-Br
+   | |             | |
+   H H             H Br
+~~~
 **Displayed Formula**: Shows all atoms and all bonds, displaying **every atom and every covalent bond** in the molecule as a complete diagram.
 
 ### 11.1.5 结构异构 (Structural Isomerism)
@@ -123,6 +132,21 @@ This "functional group determines properties, carbon chain affects physical prop
 | $-\text{CH}_3$ / $-\text{C}_2\text{H}_5$ | methyl / ethyl（甲基 / 乙基） | meth- / eth- + -yl |
 
 **位置编号**：从使 C=C 双键或 –OH 位次最小的那一端开始编号——$\text{CH}_3\text{CH}_2\text{CH}=\text{CH}_2$ 为 but-1-ene（丁-1-烯；$\text{CH}_3\text{CH}=\text{CH}\text{CH}_3$ 为 but-2-ene），$\text{CH}_3\text{CH}(\text{OH})\text{CH}_3$ 为 propan-2-ol（丙-2-醇）。
+
+从靠近 –OH 的一端编号。
+
+~~~text
+butan-1-ol                 butan-2-ol
+CH₃CH₂CH₂CH₂OH             CH₃CH(OH)CH₂CH₃
+
+  H H H H                    H H H H
+  | | | |                    | | | |
+H-C-C-C-C-O-H              H-C-C-C-C-H
+  | | | |                    | | | |
+  H H H H                    H O H H
+                               |
+                               H
+~~~
 
 **酯**：先写来自醇的烷基，再写以 -oate 结尾的酸部分——乙醇 + 乙酸 → **ethyl ethanoate**（乙酸乙酯，$\text{CH}_3\text{COOC}_2\text{H}_5$）。
 

@@ -166,8 +166,9 @@ All alkali metal chlorides ($\text{NaCl}$, $\text{KCl}$, etc.) are white solids,
 ## 8.3 第 VII 族 — 卤素 (Halogens) (Group VII — The Halogens)
 
 ### 8.3.1 卤素的原子结构特征 (Atomic Structure Characteristics of Halogens)
-卤素（氟 F、氯 Cl、溴 Br、碘 I、砹 At）的共同结构特征是：**最外层有 7 个电子**（电子构型为 $ns^2np^5$），位于 p 区。每个卤素原子只需**获得 1 个电子**即可达到稀有气体的稳定电子构型（八隅体）。
-The common structural feature of halogens (fluorine F, chlorine Cl, bromine Br, iodine I, astatine At) is: **7 electrons in the outermost shell** (electron configuration $ns^2np^5$), located in the p-block. Each halogen atom needs only **1 more electron** to reach the stable noble gas electron configuration (octet).
+卤素原子最外层有七个电子，得到一个电子形成最外层排满的卤离子。
+
+Halogen atoms have seven outer electrons. Each gains one electron to form a halide ion with a full outer shell.
 因此卤素表现出极强的**得到电子的倾向**，是典型的**非金属**和**氧化剂**。
 Halogens therefore exhibit an extremely strong **tendency to gain electrons**, making them typical **non-metals** and **oxidizing agents**.
 卤素以**双原子分子** ($\text{X}_2$) 形式存在，因为两个卤素原子之间通过共用一对电子形成**单共价键**：
@@ -233,8 +234,9 @@ Definition of transition elements: **Elements that have partially filled d-elect
 ### 8.4.2 有色化合物 (Coloured Compounds)
 过渡元素的化合物常呈现颜色，这是考纲对过渡元素列出的性质之一，与主族金属化合物的常见情况不同。
 Transition element compounds are often **coloured**, unlike most compounds of main-group metals.
-常见例子（IGCSE 层面）：$\text{Cu}^{2+}$ 化合物呈**蓝色**；$\text{Fe}^{3+}$ 化合物呈**红棕色**；$\text{Fe}^{2+}$ 化合物呈**浅绿色**。
-Examples (IGCSE level): $\text{Cu}^{2+}$ compounds appear **blue**; $\text{Fe}^{3+}$ compounds appear **red-brown**; $\text{Fe}^{2+}$ compounds appear **pale green**.
+颜色取决于具体物质及其状态。无水硫酸铜为白色，硫酸铜溶液为蓝色。加入 NaOH 溶液，Fe²⁺ 生成绿色 Fe(OH)₂ 沉淀，Fe³⁺ 生成红棕色 Fe(OH)₃ 沉淀。
+
+Colour depends on the compound and its state. Anhydrous copper(II) sulfate is white and its aqueous solution is blue. With NaOH(aq), Fe²⁺ gives a green precipitate of Fe(OH)₂ and Fe³⁺ gives a red-brown precipitate of Fe(OH)₃.
 
 ### 8.4.3 可变氧化态的原理 (The Principle of Variable Oxidation States)
 过渡元素之所以可呈现多种氧化态，根本原因在于**d 电子和 s 电子的能量相近**，都可以部分或全部参与成键。

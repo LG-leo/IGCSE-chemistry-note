@@ -141,8 +141,8 @@ The fundamental idea of rate measurement is to track **the change in concentrati
 **Variables**: to test concentration keep the mass and chip size of the $\text{CaCO}_3$ and the volume of acid the same and change only the acid concentration; to test surface area keep the acid the same and use one lump, small chips, then powder.
 
 **Handling the data**:
-- Draw a tangent at $t = 0$ — its gradient is the **initial rate** (the rate is fastest at the start and falls to zero).
-- The **final volume of $\text{CO}_2$ must be the same** for every run in which the amount of $\text{CaCO}_3$ is the same, because the same number of moles of gas is produced; a smaller final volume means either incomplete reaction or a leaking apparatus.
+- Draw a tangent at t = 0. For gas volume or cumulative mass lost, use its gradient. For mass remaining, take the negative of the gradient to obtain a positive rate of mass loss.
+- At the same temperature and pressure, equal amounts of CaCO₃ give equal final volumes if enough HCl is present and all gas is collected. At completion, n(CO₂) = min[n(CaCO₃), n(HCl)/2]. With 0.010 mol CaCO₃ at r.t.p., 0.010 mol HCl gives 120 cm³ of CO₂, whereas 0.020 mol HCl gives 240 cm³. Check the limiting reactant before attributing a lower plateau to gas loss.
 - Powdered $\text{CaCO}_3$ gives the steepest initial gradient and reaches the final volume soonest.
 
 ---

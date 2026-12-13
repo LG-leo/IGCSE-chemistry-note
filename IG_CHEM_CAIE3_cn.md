@@ -481,8 +481,9 @@ In practical chemical operations, the actual amount of product obtained is often
 - Experimental errors
 **理论产量 (Theoretical Yield)**：基于化学方程式计算——假设所有限量试剂完全转化为产物——所能得到的最大产物量。
 **Theoretical Yield**: The maximum amount of product that could be obtained based on the chemical equation — calculated assuming that all of the limiting reactant is completely converted to product.
-**实际产量 (Actual Yield)**：实验实际操作中实际获得的产物质量。
-**Actual Yield**: The mass of product actually obtained from the experiment.
+**实际产量**是实验获得的产物量。与同一产物的理论产量比较时，两者都用质量或都用物质的量，单位一致。
+
+**Actual yield** is the quantity of product obtained. Compare it with the theoretical yield of the same product using matching units, e.g. grams for both or moles for both.
 **百分比产率**：
 **Percentage Yield**:
 $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}} \times 100\%$$
@@ -675,7 +676,9 @@ $$\text{实验式} = \text{MgO}$$
 3. 用小火缓慢加热（蓝色晶体 → 白色粉末），注意防止溅出
 4. 完全变白后放入干燥器中冷却至室温（防止无水 $\text{CuSO}_4$ 吸收空气中的水分）
 5. 称量总质量 $m_3$
-6. 重复加热-冷却-称量至**恒重**（两次称量相差不超过 0.01 g）
+6. 反复加热、冷却、称量，直到连续两次读数在天平精度范围内相同。
+
+**练习**　某水合盐加热时仅失去结晶水。得到 0.005 mol 无水盐，失水 0.63 g。水的物质的量为 0.63 ÷ 18 = 0.035 mol，水与盐的物质的量之比为 7:1，因此每个化学式单位含 7 个水分子。
 
 **计算**：
 - $m_{\text{晶体}} = m_2 - m_1$

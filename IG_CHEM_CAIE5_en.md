@@ -129,10 +129,7 @@ Consider an exothermic reaction:
 
 $$\text{A} + \text{B} \rightarrow \text{C} + \text{D} \quad (\Delta H < 0)$$
 
-Before the reaction can occur, the chemical bonds in reactants A and B are stable. For the reaction to happen:
-
-1. The **old bonds** within A and B must first be **broken** (requiring energy input — this is the core part of the activation energy)
-2. Then the **new bonds** in C and D can be **formed** (releasing energy)
+Breaking bonds absorbs energy. Forming bonds releases energy. For an exothermic reaction, more energy is released than absorbed. These energy totals give ΔH without specifying the order of bond changes. Activation energy is the minimum energy colliding particles must have to react.
 
 This is analogous to pushing a ball over a hill: even if the valley on the other side is lower (lower energy), the ball must first be pushed to the top of the hill before it can roll down. **Activation energy is the height of this "hill."**
 
@@ -144,7 +141,7 @@ $$\text{Without catalyst:} \quad \text{Reactants} \xrightarrow{\text{high } E_a}
 
 $$\text{With catalyst:} \quad \text{Reactants} \xrightarrow{\text{low } E_a'} \text{Products}$$
 
-Mechanisms by which catalysts lower activation energy include:
+**Optional background** — Examples of how catalysts can provide a lower-energy pathway include
 - Providing a surface for reactant molecules to adsorb, allowing them to **align in a specific orientation**, increasing the probability of effective collisions
 - Forming **intermediates** with reactants that subsequently decompose with lower energy requirements
 - Altering the electronic structure of reactants, making bonds easier to break

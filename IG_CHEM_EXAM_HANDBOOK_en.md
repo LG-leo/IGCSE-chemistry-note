@@ -110,7 +110,7 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 
 | Question | Standard answer |
 |------|---------|
-| How does temperature affect rate? | Higher temperature → more particles have energy **≥ activation energy** → greater proportion of **effective/successful collisions**. |
+| How does temperature affect rate? | Particles gain kinetic energy and move faster. They collide more often and a greater fraction have energy ≥ Eₐ. More successful collisions occur per second. |
 | How does concentration affect rate? | Higher concentration → more particles per unit volume → **collision frequency increases**. |
 | How does a catalyst work? | Provides an **alternative reaction pathway** with **lower activation energy**. |
 | Why does the Haber process use 450°C rather than lower? | **Compromise**: lower temperature gives higher yield but rate is too slow; 450°C gives a **reasonable rate** with acceptable yield. |
@@ -160,7 +160,7 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Question | Standard answer |
 |------|---------|
 | How to distinguish alkanes from alkenes? | Add **bromine water**: alkane → no change (stays orange/brown); alkene → **decolourises** (addition reaction). |
-| Saturated vs unsaturated | Saturated: all C–C **single bonds**; Unsaturated: contains C=C **double bond(s)**. |
+| Saturated vs unsaturated | Saturated molecules have only single bonds between carbon atoms. Unsaturated molecules have at least one carbon–carbon multiple bond, e.g. C=C in alkenes. |
 | Purpose of cracking | Break long-chain alkanes into **shorter, more useful** alkanes and alkenes. |
 | Requirement for addition polymerisation | The monomer must contain a C=C **double bond**. |
 | Feature of condensation polymerisation | Two different functional groups react, **eliminating a small molecule** (e.g. water) each time a link forms. |

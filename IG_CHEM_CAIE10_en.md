@@ -196,7 +196,7 @@ More generally, for carbon-rich fuels such as coal:
 
 $$\text{C} + \frac{1}{2}\text{O}_2 \rightarrow \text{CO}$$
 
-$\text{CO}$ is a **colourless, odourless, toxic** gas. Its toxicity mechanism is: $\text{CO}$ binds to **haemoglobin** in the blood far more strongly than oxygen does. Once $\text{CO}$ binds to haemoglobin to form **carboxyhaemoglobin**, it occupies the sites that should carry $\text{O}_2$, drastically **reducing the blood's oxygen-carrying capacity**, leading to oxygen deprivation in tissues and organs. Mild poisoning causes headaches and dizziness; severe poisoning can be fatal within minutes.
+Carbon monoxide is a **toxic gas**. **Background** — It binds to haemoglobin and reduces the oxygen-carrying capacity of blood.
 
 **Particulates** are unburned carbon particles (soot) that are fine enough to penetrate deep into the lungs, **increasing the risk of respiratory diseases (such as asthma, bronchitis) and lung cancer**.
 
@@ -357,7 +357,7 @@ Symbol equation:
 
 $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{\text{chlorophyll, light energy}} \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2$$
 
-The essence of this reaction is the **conversion of light energy into chemical energy**. Chlorophyll molecules absorb light at specific wavelengths (mainly red and blue-violet light), elevating electrons to higher energy states. Through a series of complex enzyme-catalysed reactions (the light-dependent and light-independent stages of photosynthesis), $\text{CO}_2$ is reduced to carbohydrates.
+In photosynthesis, plants use light energy absorbed by chlorophyll to convert carbon dioxide and water into glucose and oxygen.
 
 This is a **highly endothermic** reaction, with energy supplied by sunlight.
 

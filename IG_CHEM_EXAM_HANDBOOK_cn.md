@@ -120,7 +120,7 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 
 | 问题 | 标准答法 |
 |------|---------|
-| 温度如何影响速率？ | Higher temperature → more particles have energy **≥ activation energy** → greater proportion of **effective/successful collisions**. |
+| 升温如何影响速率？ | 粒子平均动能增大，移动加快，碰撞更频繁。能量达到或超过活化能的粒子比例增大，每秒有效碰撞次数增加。 |
 | 浓度如何影响速率？ | Higher concentration → more particles per unit volume → **collision frequency increases**. |
 | 催化剂如何起作用？ | Provides an **alternative reaction pathway** with **lower activation energy**. |
 | 哈伯法为何用 450°C 而不用更低温度？ | **Compromise**: lower temperature gives higher yield but rate is too slow; 450°C gives a **reasonable rate** with acceptable yield. |
@@ -132,7 +132,7 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 
 | Question | Standard answer |
 |------|---------|
-| How does temperature affect rate? | Higher temperature → more particles have energy **≥ activation energy** → greater proportion of **effective/successful collisions**. |
+| How does temperature affect rate? | Particles gain kinetic energy and move faster. They collide more often and a greater fraction have energy ≥ Eₐ. More successful collisions occur per second. |
 | How does concentration affect rate? | Higher concentration → more particles per unit volume → **collision frequency increases**. |
 | How does a catalyst work? | Provides an **alternative reaction pathway** with **lower activation energy**. |
 | Why does the Haber process use 450°C rather than lower? | **Compromise**: lower temperature gives higher yield but rate is too slow; 450°C gives a **reasonable rate** with acceptable yield. |
@@ -209,7 +209,7 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | 问题 | 标准答法 |
 |------|---------|
 | 如何区分烷烃与烯烃？ | Add **bromine water**: alkane → no change (stays orange/brown); alkene → **decolourises** (addition reaction). |
-| 饱和与不饱和 | Saturated: all C–C **single bonds**; Unsaturated: contains C=C **double bond(s)**. |
+| 饱和与不饱和 | 饱和分子中的碳碳键均为单键。不饱和分子至少有一个碳碳多重键，例如烯烃中的 C=C。 |
 | 裂解的目的 | Break long-chain alkanes into **shorter, more useful** alkanes and alkenes. |
 | 加聚反应的条件要求 | The monomer must contain a C=C **double bond**. |
 | 缩聚反应的特征 | Two different functional groups react, **eliminating a small molecule** (e.g. water) each time a link forms. |
@@ -217,7 +217,7 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | Question | Standard answer |
 |------|---------|
 | How to distinguish alkanes from alkenes? | Add **bromine water**: alkane → no change (stays orange/brown); alkene → **decolourises** (addition reaction). |
-| Saturated vs unsaturated | Saturated: all C–C **single bonds**; Unsaturated: contains C=C **double bond(s)**. |
+| Saturated vs unsaturated | Saturated molecules have only single bonds between carbon atoms. Unsaturated molecules have at least one carbon–carbon multiple bond, e.g. C=C in alkenes. |
 | Purpose of cracking | Break long-chain alkanes into **shorter, more useful** alkanes and alkenes. |
 | Requirement for addition polymerisation | The monomer must contain a C=C **double bond**. |
 | Feature of condensation polymerisation | Two different functional groups react, **eliminating a small molecule** (e.g. water) each time a link forms. |

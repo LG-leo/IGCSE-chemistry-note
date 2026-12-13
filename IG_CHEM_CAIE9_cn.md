@@ -248,12 +248,12 @@ None can be omitted. This explains why iron objects can remain rust-free for mil
 **屏障法 (Barrier Methods)** 通过在铁表面覆盖一层保护层，**物理隔绝氧气和水**，是目前最常用也最经济的防锈方法。
 **Barrier Methods** involve covering the iron surface with a protective layer that **physically excludes oxygen and water**. These are the most common and economical anti-rust methods.
 常见屏障层：
-- **油漆/涂料**：最常用，但一旦出现划痕或剥落，暴露的铁会加速腐蚀（因为划痕处形成小阳极区，周围完整油漆区形成大阴极区，腐蚀集中在划痕处）
+- **油漆**隔绝氧气和水。漆层破损后，露出的铁接触水和氧气便可能生锈。
 - **油脂/润滑油**：常用于机械活动部件，但会沾灰
 - **塑料涂层**：如手柄上的 PVC 涂层，耐久性好
 - **镀其他金属**（如镀锡"马口铁"）：只要镀层完整，非常有效；但一旦破损，铁会暴露并腐蚀
 Common barrier coatings:
-- **Paint/Coating**: The most widely used, but once scratched or peeled, the exposed iron corrodes more rapidly (because the scratch becomes a small anodic region, while the surrounding intact painted area becomes a large cathodic region—corrosion concentrates at the scratch)
+- **Paint** excludes oxygen and water. A scratch exposes iron, which can then rust.
 - **Grease/Oil**: Commonly used for moving mechanical parts, but attracts dust
 - **Plastic Coating**: e.g., PVC coating on handles—good durability
 - **Plating with other metals** (e.g., tin-plating/"tinplate"): Very effective as long as the coating is intact; but once damaged, the exposed iron will corrode
@@ -318,6 +318,8 @@ The form in which a metal occurs naturally and the method by which it is extract
 The essence of this correspondence is **energy**. The more reactive a metal, the more stable its compounds, and the more energy is required to reduce them to the elemental state. Carbon reduction (chemical reduction) obtains its energy from burning carbon; electrolysis uses electrical energy, which can provide a much greater energy input.
 
 ### 9.6.2 高炉炼铁——Syllabus 要求的五个过程 (Blast Furnace Iron Extraction — The Five Required Processes)
+
+**练习**　举出两种从高炉顶部排出的气体。氮气来自鼓入的热空气，二氧化碳可由一氧化碳还原氧化铁产生。
 
 1. **焦炭（碳）燃烧** —— 焦炭在鼓入的热空气中燃烧，**提供热量**并生成二氧化碳：
    $$\text{C}(s) + \text{O}_2(g) \rightarrow \text{CO}_2(g)$$

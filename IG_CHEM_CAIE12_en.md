@@ -237,7 +237,7 @@ Where $c$ is concentration (mol/dm³) and $V$ is volume (dm³). This relationshi
 
 ## 12.3 Chromatography
 
-### 12.3.1 Physicochemical Principles of Chromatographic Separation
+### 12.3.1 Physicochemical Principles of Chromatographic Separation (optional background)
 
 Chromatography is a class of separation techniques based on **differences in the distribution of components between a stationary phase and a mobile phase**. At the IGCSE level, the focus is on **paper chromatography**, whose core principles involve several layers:
 
@@ -266,7 +266,7 @@ The sample solution is spotted onto a **baseline** approximately 1–2 cm from t
 The filter paper is placed in a sealed chromatography tank, with the solvent level below the baseline. This condition is extremely critical — if the solvent level is above the baseline, the sample would directly dissolve into the solvent reservoir rather than being carried along the filter paper, rendering separation meaningless. The purpose of the sealed environment is to **saturate** the air inside the tank with solvent vapour, preventing excessive evaporation of solvent from the filter paper and ensuring the mobile phase continues to move upward steadily.
 
 **The Essence of Separation**:
-The fundamental reason why different components in a mixture travel different distances along the chromatography direction is that each component has a **different partition coefficient $K$** between the stationary and mobile phases. This difference can originate from:
+**Optional background** — The fundamental reason why different components in a mixture travel different distances along the chromatography direction is that each component has a **different partition coefficient $K$** between the stationary and mobile phases. This difference can originate from:
 
 1. **Polarity differences**: The more polar a substance, the stronger its interaction with the stationary phase (polar water molecules), resulting in shorter travel distance (smaller $R_f$)
 2. **Molecular size**: Smaller molecules dissolve more readily in the mobile phase and migrate with it
@@ -299,7 +299,7 @@ On a chromatogram:
 
 When the substance to be separated is itself colourless, a **locating agent** must be used to make the spots visible. The principle of a locating agent is typically based on **chemical reaction colour development** — by spraying or dipping, the locating agent reacts with the substance to produce a coloured compound, so that the spots become visible (the identity of the agent used is not required). A key characteristic of locating agents is **non-selectivity** — they should react with all members of the same series, not just with individual substances.
 
-### 12.3.6 Broader Principles of Chromatography
+### 12.3.6 Broader Principles of Chromatography (optional background)
 
 Paper chromatography is merely an introductory form of chromatography. The broader principles can be extended to:
 
@@ -481,7 +481,7 @@ Reacts with $\text{OH}^-$ to release ammonia gas:
 
 $$\text{NH}_4^+(aq) + \text{OH}^-(aq) \rightarrow \text{NH}_3(g) + \text{H}_2\text{O}(l)$$
 
-This is a reaction where a **weak base is displaced by a strong base**. Ammonia gas has a characteristic pungent odour and turns damp red litmus paper blue. Heating accelerates the reaction because the solubility of ammonia in water decreases with increasing temperature. With aqueous ammonia there is **no precipitate** — the evidence is the smell of ammonia and the blue litmus, not a precipitate.
+To test for NH₄⁺, add aqueous sodium hydroxide and warm gently. Ammonia turns damp red litmus paper blue. Aqueous ammonia would itself give this result.
 
 **$\text{Ca}^{2+}$ (Calcium ions)** :
 Reacts with $\text{OH}^-$ to form a white $\text{Ca(OH)}_2$ precipitate. $\text{Ca(OH)}_2$ is classified as "slightly soluble" ($0.16\,\text{g}/100\,\text{g}\,\text{H}_2\text{O}$ at $20^\circ\text{C}$). Therefore, the precipitate is typically less dense than $\text{Mg(OH)}_2$ and may require higher concentrations to be clearly observable; with aqueous ammonia **no precipitate (or only a very faint one) is seen**.
@@ -547,12 +547,12 @@ The flame colours that must be recognised:
 |-----------|-------------|
 | $\text{Li}^+$ | **Crimson** (red) |
 | $\text{Na}^+$ | **Yellow** |
-| $\text{K}^+$ | **Lilac** (viewed through cobalt glass — the glass absorbs the yellow of any sodium impurity) |
+| K⁺ | **Lilac** |
 | $\text{Ca}^{2+}$ | **Orange-red** |
 | $\text{Ba}^{2+}$ | **Light green** |
 | $\text{Cu}^{2+}$ | **Blue-green** |
 
-**Practical point**: sodium is the most common impurity and its yellow colour overpowers the colours of other elements, so potassium's lilac colour must be observed **through cobalt glass**, which absorbs the yellow light.
+**Optional aid** — Cobalt glass can reduce interference from the yellow sodium flame when observing potassium.
 
 ### 12.5.5 Chemical Principles of Gas Identification
 
@@ -793,7 +793,7 @@ The syllabus does not require the reagents or equations used to prepare each gas
 
 ### F. Detailed Procedure for Chromatography
 
-**F.1 Principles of paper chromatography**
+**F.1 Principles of paper chromatography** (optional background)
 
 **Chromatography** is a separation technique based on **partition equilibrium**. Its core principle: different substances have different partition coefficients between the **stationary phase** and the **mobile phase**, so they migrate at different rates during the flow, achieving separation.
 

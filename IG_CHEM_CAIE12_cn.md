@@ -283,7 +283,7 @@ Where $c$ is concentration (mol/dm³) and $V$ is volume (dm³). This relationshi
 
 ## 12.3 Chromatography — 色谱法
 
-### 12.3.1 色谱分离的物理化学原理 (Physicochemical Principles of Chromatographic Separation)
+### 12.3.1 色谱分离的物理化学原理 (Physicochemical Principles of Chromatographic Separation)（选读）
 色谱法是一类基于**组分在固定相与流动相之间分配差异**的分离技术。在 IGCSE 层面聚焦于**纸色谱 (paper chromatography)**，其核心原理涉及以下几个层面：
 Chromatography is a class of separation techniques based on **differences in the distribution of components between a stationary phase and a mobile phase**. At the IGCSE level, the focus is on **paper chromatography**, whose core principles involve several layers:
 **分配平衡 (Partition Equilibrium)**：
@@ -313,9 +313,9 @@ The sample solution is spotted onto a **baseline** approximately 1–2 cm from t
 **Development**:
 The filter paper is placed in a sealed chromatography tank, with the solvent level below the baseline. This condition is extremely critical — if the solvent level is above the baseline, the sample would directly dissolve into the solvent reservoir rather than being carried along the filter paper, rendering separation meaningless. The purpose of the sealed environment is to **saturate** the air inside the tank with solvent vapour, preventing excessive evaporation of solvent from the filter paper and ensuring the mobile phase continues to move upward steadily.
 **分离的本质**：
-混合物中各组分沿着层析方向移动的距离不同，根本原因是各组分在固定相与流动相之间的**分配系数 $K$ 不同**。这一差异可以源于：
+**选读**　混合物中各组分沿着层析方向移动的距离不同，根本原因是各组分在固定相与流动相之间的**分配系数 $K$ 不同**。这一差异可以源于：
 **The Essence of Separation**:
-The fundamental reason why different components in a mixture travel different distances along the chromatography direction is that each component has a **different partition coefficient $K$** between the stationary and mobile phases. This difference can originate from:
+**Optional background** — The fundamental reason why different components in a mixture travel different distances along the chromatography direction is that each component has a **different partition coefficient $K$** between the stationary and mobile phases. This difference can originate from:
 1. **极性差异**：极性越大的物质与固定相（极性水分子）的相互作用越强，因此移动距离较短（$R_f$ 较小）
 2. **分子大小**：较小的分子更容易溶解在流动相中并随其迁移
 3. **氢键能力**：能与固定相形成氢键的基团（如 $-\text{OH}$）会减缓移动速度
@@ -355,7 +355,7 @@ On a chromatogram:
 当待分离物质本身为无色时，必须使用**定位剂 (locating agent)** 使斑点显现。定位剂的作用原理通常是**化学反应显色**——通过喷雾或浸渍使定位剂与物质反应生成有颜色的产物。（具体使用何种显色剂不作要求。）定位剂的另一个关键特性是**非选择性**——它应当能与同系列中所有成员反应，而不是只与个别物质反应。
 When the substance to be separated is itself colourless, a **locating agent** must be used to make the spots visible. The principle of a locating agent is typically based on **chemical reaction colour development** — by spraying or dipping, the locating agent reacts with the substance to produce a coloured compound. For example, amino acids can be detected by spraying with ninhydrin and heating; the principle is that ninhydrin reacts with the amino group ($-\text{NH}_2$) of the amino acid to produce a purple compound. Another key characteristic of locating agents is **non-selectivity** — they should react with all members of the same series, not just with individual substances.
 
-### 12.3.6 色谱法的更广泛原理 (Broader Principles of Chromatography)
+### 12.3.6 色谱法的更广泛原理 (Broader Principles of Chromatography)（选读）
 纸色谱只是色谱法的一个入门形式。更广义的色谱原理可以推广到：
 Paper chromatography is merely an introductory form of chromatography. The broader principles can be extended to:
 **吸附色谱 (Adsorption Chromatography)**：利用固体吸附剂（如硅胶、氧化铝）对物质的不同吸附能力进行分离。吸附过程本质上是一个**表面相互作用**——吸附剂表面的活性位点与溶质分子之间的极性相互作用。
@@ -539,8 +539,9 @@ Reaction with ammonia: $\text{Al(OH)}_3$ does **not** dissolve in excess ammonia
 **$\text{NH}_4^+$ (Ammonium ions)** :
 Reacts with $\text{OH}^-$ to release ammonia gas:
 $$\text{NH}_4^+(aq) + \text{OH}^-(aq) \rightarrow \text{NH}_3(g) + \text{H}_2\text{O}(l)$$
-这是**弱碱被强碱置换**的反应。氨气具有特征性刺激性气味，能使湿润红色石蕊试纸变蓝。加热可加速反应，因为氨气在水中的溶解度随温度升高而降低。改用**氨水**时**不产生沉淀**——判断依据是氨的气味与红色石蕊变蓝，而不是沉淀。
-This is a reaction where a **weak base is displaced by a strong base**. Ammonia gas has a characteristic pungent odour and turns damp red litmus paper blue. Heating accelerates the reaction because the solubility of ammonia in water decreases with increasing temperature. With aqueous ammonia there is **no precipitate** — the evidence is the smell of ammonia and the blue litmus, not a precipitate.
+检验 NH₄⁺ 时，取新样品加入 NaOH 溶液并温热。逸出的氨气使湿润的红色石蕊试纸变蓝。氨水本身也能产生这一现象，不能用作该检验的试剂。
+
+To test for NH₄⁺, add aqueous sodium hydroxide and warm gently. Ammonia turns damp red litmus paper blue. Aqueous ammonia would itself give this result.
 **$\text{Ca}^{2+}$（钙离子）**：
 与 $\text{OH}^-$ 反应生成白色 $\text{Ca(OH)}_2$ 沉淀。$\text{Ca(OH)}_2$ 的溶解度属于"微溶"级别（$0.16\,\text{g}/100\,\text{g}\,\text{H}_2\text{O}$ at $20^\circ\text{C}$），因此沉淀通常不如 $\text{Mg(OH)}_2$ 致密，可能需要较高浓度才能观察到明显沉淀；改用**氨水**时**不产生沉淀（或仅有极浅的浑浊）**。
 **$\text{Ca}^{2+}$ (Calcium ions)** :
@@ -602,7 +603,7 @@ Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but
 |---------|---------|
 | $\text{Li}^+$ | **深红色 (crimson)** |
 | $\text{Na}^+$ | **黄色 (yellow)** |
-| $\text{K}^+$ | **紫色 (lilac)**（透过**钴玻璃**观察——钴玻璃吸收钠杂质产生的黄光） |
+| K⁺ | **淡紫色 (lilac)** |
 | $\text{Ca}^{2+}$ | **橙红色 (orange-red)** |
 | $\text{Ba}^{2+}$ | **浅绿色 (light green)** |
 | $\text{Cu}^{2+}$ | **蓝绿色 (blue-green)** |
@@ -611,12 +612,13 @@ Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but
 |-----------|-------------|
 | $\text{Li}^+$ | **Crimson** (red) |
 | $\text{Na}^+$ | **Yellow** |
-| $\text{K}^+$ | **Lilac** (viewed through cobalt glass — the glass absorbs the yellow of any sodium impurity) |
+| K⁺ | **Lilac** |
 | $\text{Ca}^{2+}$ | **Orange-red** |
 | $\text{Ba}^{2+}$ | **Light green** |
 | $\text{Cu}^{2+}$ | **Blue-green** |
-**实操要点**：钠是最常见的杂质，其黄色会掩盖其他元素的颜色，因此观察钾的紫色时必须透过**钴玻璃 (cobalt glass)**——钴玻璃吸收黄光而允许紫光通过。
-**Practical point**: sodium is the most common impurity and its yellow colour overpowers the colours of other elements, so potassium's lilac colour must be observed **through cobalt glass**, which absorbs the yellow light.
+**选用**　钠的黄焰干扰观察时，可用钴玻璃辅助观察钾的焰色。
+
+**Optional aid** — Cobalt glass can reduce interference from the yellow sodium flame when observing potassium.
 
 ### 12.5.5 气体鉴定的化学原理 (Chemical Principles of Gas Identification)
 #### 氨气 ($\text{NH}_3$)
@@ -842,7 +844,7 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 
 ### F. 色谱法的详细操作步骤
 
-**F.1 纸色谱 (Paper Chromatography) 原理**
+**F.1 纸色谱 (Paper Chromatography) 原理**（选读）
 
 **色谱法 (Chromatography)** 是一种基于**分配平衡**的分离技术。其核心原理是：不同物质在**固定相 (Stationary Phase)** 和**移动相 (Mobile Phase)** 之间的分配系数不同，因此在流动过程中迁移速率不同，从而实现分离。
 
