@@ -199,6 +199,16 @@ The relative reactivity of a metal can be described in terms of its **tendency t
 因此，较活泼的金属可以把较不活泼的金属从其盐溶液中**置换**出来（见附录 A）。
 A more reactive metal therefore **displaces** a less reactive metal from a solution of its ions (see the Appendix).
 
+**由实验结果排反应性。** 表中“有”表示行中的金属能从列中的溶液置换出另一种金属；“—”表示未测。
+
+| 加入的金属 | X 的盐溶液 | Y 的盐溶液 | Z 的盐溶液 |
+|---|---|---|---|
+| X | — | 有 | — |
+| Y | 无 | — | 有 |
+| Z | — | 无 | — |
+
+X 置换 Y，Y 置换 Z，所以 X > Y > Z。两条证据已足够排序。若各溶液的盐不同，应选都能溶解的盐，并用相同条件比较。
+
 ### 9.4.3 铝的"表观不反应性"及其本质 (Aluminum's "Apparent Unreactivity" and Its Essence)
 铝在反应性序列中位于镁和锌之间，是相当活泼的金属。但我们在日常经验中观察到铝似乎不与水或稀酸发生明显反应，甚至可以用铝锅烧水而不被腐蚀。
 Aluminum sits between magnesium and zinc in the reactivity series, making it a fairly reactive metal. Yet in everyday experience, we observe that aluminum does not appear to react noticeably with water or dilute acids—we can even cook with aluminum pots without them corroding.
@@ -212,15 +222,17 @@ $$4\text{Al}(s) + 3\text{O}_2(g) \rightarrow 2\text{Al}_2\text{O}_3(s)$$
 2. **致密无孔隙**——O₂ 和 H₂O 分子无法扩散通过
 3. **与基底结合极强**——不会剥落
 4. **自修复**——如果表面被刮伤，暴露的新铝会立即形成新的氧化膜
-5. **化学惰性**——不与水、大多数酸（除强酸如 HCl 可溶解它）和大气中的常见物质反应
+5. **通常有保护作用**：在适当条件下，酸或碱可使氧化层溶解。
 When fresh aluminum is exposed to air, a layer of $\text{Al}_2\text{O}_3$ approximately 4 nm thick forms **instantly**. This layer has the following critical characteristics:
 1. **Extremely thin**—visible light can pass through, so aluminum still appears to have a metallic luster
 2. **Dense and non-porous**—O₂ and H₂O molecules cannot diffuse through
 3. **Strongly adherent to the substrate**—does not flake off
 4. **Self-repairing**—if the surface is scratched, the exposed fresh aluminum immediately forms a new oxide layer
-5. **Chemically inert**—does not react with water, most acids (except strong acids like HCl that can dissolve it), or common atmospheric substances
+5. **Protective under ordinary conditions**. Acids or alkalis can dissolve the oxide layer under suitable conditions.
 这层氧化膜使铝在**实际应用**中具有极好的抗腐蚀性，尽管从热力学角度看铝应非常活泼。只有当这层氧化膜被破坏（如与强碱反应）时，铝才会展现出其真实的活泼性质。
 This oxide layer gives aluminum excellent **practical corrosion resistance**, despite being thermodynamically quite reactive. Only when this oxide layer is compromised (e.g., by treating with HgCl₂ to form an aluminum amalgam, or by reaction with strong alkali) does aluminum reveal its true reactive nature.
+
+**题设变化。** 如果铝片放入锌盐溶液后先无明显变化，氧化铝表层阻碍了溶液与金属铝接触。题目若说明该层后来被去除，裸露的铝可以失去电子，溶液中的 Zn²⁺ 得到电子并析出锌。用活泼性判断能否置换，用表面状态解释为什么开始时观察不到。
 
 ## 9.5 金属的腐蚀与防护 (Corrosion of Metals and Its Prevention)
 
@@ -359,6 +371,22 @@ The iron produced is molten at the temperature of the furnace and is tapped off 
 
 Uses of slag: although it is a "waste product" of ironmaking, slag can be used in cement production and as road fill.
 
+**高炉示意（上下位置）**
+
+~~~text
+          iron ore + coke + limestone
+                       ↓
+                ┌────────────┐
+ waste gases ↑  │   rising   │
+                │     CO     │
+   hot air  →   │            │   ← hot air
+                │    slag    │   → slag outlet
+                │ molten iron│  → iron outlet
+                └────────────┘
+~~~
+
+赤铁矿是矿石，氧化铁(III)是其中被还原的化合物，一氧化碳是气态还原剂。用两条式子解释石灰石除杂时，先写 CaCO₃ → CaO + CO₂，再写 CaO + SiO₂ → CaSiO₃。
+
 ### 9.6.3 铝的电解提取——能量与材料的挑战 (Electrolytic Extraction of Aluminum — Energy and Material Challenges)
 铝是地壳中含量最丰富的金属元素（约 8% 的土壤），但直到 1886 年 Hall-Héroult 法发明之前，铝一直比黄金还贵。核心难点在于：**铝的反应性极强，无法用碳还原其氧化物**。
 Aluminum is the most abundant metallic element in the Earth's crust (about 8% of soil), yet before the Hall-Héroult process was developed in 1886, aluminum was more expensive than gold. The core difficulty is: **aluminum is too reactive to be reduced from its oxide by carbon.**
@@ -400,6 +428,8 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 >
 > ---
 > ---
+
+**原料与作用。** 铝土矿是矿石，纯化所得氧化铝是要电解的化合物。冰晶石溶解氧化铝，使混合物能在比纯氧化铝熔点更低的温度下电解。答“为什么换碳阳极”时，写明生成的氧与碳反应生成二氧化碳，碳随之消耗。
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 

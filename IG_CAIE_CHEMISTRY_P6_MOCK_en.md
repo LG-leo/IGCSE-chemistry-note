@@ -2,7 +2,7 @@
 
 **Candidate instructions**
 - Time: 1 hour. Total: 40 marks.
-- This is a **self-written mock** in the exact format of CAIE 0620/0971 Paper 6 (Alternative to Practical). It is NOT an official past paper.
+- This is a self-written 40-mark practice paper for Paper 6 experimental skills.
 - Answer all questions. For calculations, show your working.
 - The Qualitative Analysis Notes (ions and gases) would be provided with the real paper.
 
@@ -54,7 +54,7 @@ Three gas jars are labelled A, B and C and contain, in random order: oxygen, car
 
 (a) Describe a test, using limewater, to identify which jar contains carbon dioxide, and state the positive result. [2]
 
-(b) Describe how to distinguish between the remaining two gases using a burning splint, and state the positive results. [3]
+(b) Describe how to distinguish between the remaining two gases using the appropriate splint tests, and state the positive results. [3]
 
 (c) A fourth gas, ammonia, is added to the set. Describe the test for ammonia and state the positive result. [2]
 
@@ -93,7 +93,7 @@ Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)
 - *Reject: "amount of thiosulfate" without specifying volume.*
 
 (c) [3]
-| Concentration of sodium thiosulfate / g dm⁻³ | Time taken for cross to disappear / s | Rate = 1/time / s⁻¹ |
+| Concentration of sodium thiosulfate / g dm⁻³ | Time taken for cross to disappear / s | 1/time / s⁻¹ |
 |---|---|---|
 | 5.0 | | |
 | 10.0 | | |
@@ -149,15 +149,13 @@ Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)
 - *Reject: "turns white" without milky/cloudy. Reject: "add limewater" (must be bubbling through).*
 
 (b) [3]
-- Insert a burning (lighted) splint into each jar (1)
-- Hydrogen: squeaky pop (1)
-- Oxygen: splint relights / burns more brightly (1)
-- *Reject: glowing splint for H₂. Allow: relights for oxygen with a glowing splint as an alternative for that gas only.*
+- Specify a lighted splint for hydrogen and a glowing splint for oxygen (1).
+- Hydrogen gives a squeaky pop with a lighted splint (1).
+- Oxygen relights a glowing splint (1).
 
 (c) [2]
-- Damp red litmus paper turns blue (1)
-- (Or: fumes with concentrated HCl give white smoke — allow.)
-- The gas has a pungent/characteristic smell (1) — *allow as second mark only if litmus test also given.*
+- Test with damp red litmus paper (1).
+- The paper turns blue (1).
 
 (d) [1]
 - Hydrogen does NOT relight a glowing splint (it gives a squeaky pop with a lighted splint), so a glowing splint can only identify oxygen. (1)
@@ -195,3 +193,9 @@ Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)
 | ecf | error carried forward — follow through from an earlier mistake |
 
 **Total: 40 marks.**
+
+## Additional practice — Plan a chromatography experiment (outside the 40 marks)
+
+You have one unknown blue dye and two reference blue dyes. Plan a paper chromatography experiment to test whether the unknown may contain both reference dyes. Explain how you will make the comparison fair and what result supports the conclusion.
+
+**Answer.** Spot all three samples separately on a pencil baseline on the same paper. Keep the baseline above the solvent and mark the solvent front immediately after development. Compare the positions of the unknown’s spots with the references on the same paper. A spot aligning with each reference supports the conclusion that both dyes may be present. An extra spot indicates a further component.

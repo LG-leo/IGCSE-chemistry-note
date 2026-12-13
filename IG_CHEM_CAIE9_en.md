@@ -189,6 +189,16 @@ The relative reactivity of a metal can be described in terms of its **tendency t
 
 A more reactive metal therefore **displaces** a less reactive metal from a solution of its ions (see the Appendix).
 
+**Rank metals from evidence.** “Yes” means the solid metal in that row displaces the metal in the column. A dash means untested.
+
+| Solid metal | X salt solution | Y salt solution | Z salt solution |
+|---|---|---|---|
+| X | — | Yes | — |
+| Y | No | — | Yes |
+| Z | — | No | — |
+
+X displaces Y and Y displaces Z, so X > Y > Z. These two results suffice even though X was never tested with Z. Use soluble salts and comparable conditions.
+
 ### 9.4.3 Aluminum's "Apparent Unreactivity" and Its Essence
 
 Aluminum sits between magnesium and zinc in the reactivity series, making it a fairly reactive metal. Yet in everyday experience, we observe that aluminum does not appear to react noticeably with water or dilute acids—we can even cook with aluminum pots without them corroding.
@@ -204,9 +214,11 @@ When fresh aluminum is exposed to air, a layer of $\text{Al}_2\text{O}_3$ approx
 2. **Dense and non-porous**—O₂ and H₂O molecules cannot diffuse through
 3. **Strongly adherent to the substrate**—does not flake off
 4. **Self-repairing**—if the surface is scratched, the exposed fresh aluminum immediately forms a new oxide layer
-5. **Chemically inert**—does not react with water, most acids (except strong acids like HCl that can dissolve it), or common atmospheric substances
+5. **Protective under ordinary conditions**. Acids or alkalis can dissolve the oxide layer under suitable conditions.
 
 This oxide layer gives aluminum excellent **practical corrosion resistance**, despite being thermodynamically quite reactive. Only when this oxide layer is removed (e.g. by reaction with strong alkali) does aluminum reveal its true reactive nature.
+
+**Explain a delayed displacement.** If aluminium initially shows no visible change in zinc salt solution, its oxide layer limits contact between the metal and the solution. If the question says the layer is later removed, exposed aluminium can lose electrons and Zn²⁺ can gain electrons to form zinc. Reactivity predicts whether displacement is possible. The condition of the surface explains the delay.
 
 ---
 
@@ -312,6 +324,22 @@ The iron produced is molten at the temperature of the furnace and is tapped off 
 
 Uses of slag: although it is a "waste product" of ironmaking, slag can be used in cement production and as road fill.
 
+**Blast furnace sketch (relative positions)**
+
+~~~text
+          iron ore + coke + limestone
+                       ↓
+                ┌────────────┐
+ waste gases ↑  │   rising   │
+                │     CO     │
+   hot air  →   │            │   ← hot air
+                │    slag    │   → slag outlet
+                │ molten iron│  → iron outlet
+                └────────────┘
+~~~
+
+Hematite is the ore, iron(III) oxide is the compound reduced, and carbon monoxide is the gaseous reducing agent. For the two equations showing how limestone removes silica, start with CaCO₃ → CaO + CO₂ and then write CaO + SiO₂ → CaSiO₃.
+
 ### 9.6.3 Electrolytic Extraction of Aluminum — Energy and Material Challenges
 
 Aluminum is the most abundant metallic element in the Earth's crust (about 8% of soil), yet before the Hall-Héroult process was developed in 1886, aluminum was more expensive than gold. The core difficulty is: **aluminum is too reactive to be reduced from its oxide by carbon.**
@@ -350,6 +378,8 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 >
 > ---
 > ---
+
+**Materials and their roles.** Bauxite is the ore and purified aluminium oxide is the compound electrolysed. Molten cryolite dissolves the aluminium oxide, allowing electrolysis at a lower temperature than the melting point of pure aluminium oxide. The carbon anodes are consumed because oxygen produced at them reacts with carbon to form carbon dioxide.
 
 ## Paper 2 / Paper 4 Question Types
 

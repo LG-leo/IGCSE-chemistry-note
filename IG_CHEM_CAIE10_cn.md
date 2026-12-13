@@ -111,6 +111,8 @@ $$\text{Cl}_2(aq) + \text{H}_2\text{O}(l) \rightleftharpoons \text{HCl}(aq) + \t
 水中生成的含氯物种（主要是次氯酸 $\text{HOCl}$）能杀灭细菌、病毒等病原体，因此氯化消毒是保证饮用水微生物安全的步骤。
 The chlorine species formed in the water, mainly hypochlorous acid ($\text{HOCl}$), kills bacteria, viruses and other pathogens, so chlorination is the step that makes the drinking water microbiologically safe.
 
+**由现象选处理步骤。** 悬浮物用沉降和过滤除去，味道和气味用活性炭去除，有害微生物用氯化处理。如果需要判断某液体是否是纯水，可测它在标准大气压下的熔点（0 °C）和沸点（100 °C）。无水硫酸铜变蓝只说明样品含水。
+
 ## 10.2 肥料（Fertilisers）
 
 ### 10.2.1 植物生长的必需元素 (Essential Elements for Plant Growth)
@@ -313,8 +315,8 @@ Catalytic converters installed in vehicle exhaust systems use precious metals su
 - **Reducing $\text{NO}_x$**: Converting $\text{NO}$ to harmless $\text{N}_2$.
 - **Oxidising $\text{CO}$**: Converting carbon monoxide to $\text{CO}_2$.
 - **Oxidising unburnt hydrocarbons**: Converting them to $\text{CO}_2$ and $\text{H}_2\text{O}$
-催化转化器通过**同时进行氧化和还原反应**，将三种主要污染物转化为无害物质，是控制汽车尾气污染的关键技术。
-By **simultaneously carrying out oxidation and reduction reactions**, the catalytic converter converts three major pollutants into harmless substances, making it a key technology for controlling vehicle exhaust emissions.
+催化转化器通过**同时进行氧化和还原反应**，将三种主要污染物转化为直接毒性较低的产物，是控制汽车尾气污染的关键技术。
+By **simultaneously carrying out oxidation and reduction reactions**, the catalytic converter converts several pollutants into products of lower immediate toxicity, making it a key technology for controlling vehicle exhaust emissions.
 **（2）使用低硫燃料 (Low-sulfur Fuels)**
 **(2) Using Low-Sulfur Fuels**
 通过**加氢脱硫 (Hydrodesulfurization)** 等工艺，在精炼石油过程中去除燃料中的硫化合物，从而在源头上减少 $\text{SO}_2$ 的生成。现代车用燃料的硫含量已远低于过去。
@@ -344,6 +346,8 @@ In this reaction:
 - **$\text{NO}$ is reduced** to $\text{N}_2$ (reduction)
 - This is a **redox reaction**, with the catalyst surface providing active sites for reactant adsorption and reaction
 
+**由来源写到产物。** 烃燃料不完全燃烧产生有毒的 CO；发动机内高温使空气中的 N₂ 和 O₂ 反应生成 NO。催化转化器中 CO 与 NO 反应生成 CO₂ 和 N₂。若题目已经给了酸雨，NOₓ 的另外两个影响是光化学烟雾和呼吸系统问题。
+
 ### 10.3.6 光合作用——碳循环的关键环节 (Photosynthesis — The Key Link in the Carbon Cycle)
 光合作用是地球上最重要的化学反应之一，它将**无机碳**（$\text{CO}_2$）转化为**有机碳**（葡萄糖），同时释放氧气。这一过程构成了**碳循环 (Carbon Cycle)** 的核心环节。
 Photosynthesis is one of the most important chemical reactions on Earth. It converts **inorganic carbon** ($\text{CO}_2$) into **organic carbon** (glucose) while releasing oxygen. This process forms the core of the **Carbon Cycle**.
@@ -372,7 +376,7 @@ This is a **highly endothermic** reaction, with energy supplied by sunlight.
 | 检验水 | 检验水的两种方法（无水 CuSO₄ / CoCl₂）；由熔沸点判断纯度 |
 | 天然水里有什么 | 天然水中对生物有益与有害的物质 |
 | 自来水处理步骤 | 沉降、过滤、活性炭、氯消毒 |
-| 温室气体 | 解释 CO₂ 与 CH₄ 如何造成全球变暖（吸收、反射与发射热能；减少向太空散失） |
+| 温室气体 | 解释 CO₂ 与 CH₄ 如何造成全球变暖（吸收和再发射红外辐射；减少向太空散失） |
 | 光合作用 | 文字与符号方程式；叶绿素与光照 |
 | 肥料 | 铵盐与硝酸盐；NPK 提供 N、P、K 促进生长 |
 | 水中的硝酸盐与磷酸盐 | 导致水体缺氧、危害水生生物（不要求富营养化细节） |

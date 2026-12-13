@@ -89,6 +89,8 @@ Br-C-C-Br        H-C-C-Br
 ~~~
 **Displayed Formula**: Shows all atoms and all bonds, displaying **every atom and every covalent bond** in the molecule as a complete diagram.
 
+**同一组成，不同连接。** C₃H₇OH 可以表示 CH₃CH₂CH₂OH（propan-1-ol）或 CH₃CH(OH)CH₃（propan-2-ol）。要唯一确定是哪一个，就写明 —OH 的位置。若要求显示式，画出每个 C、H、O 和所有键。
+
 ### 11.1.5 结构异构 (Structural Isomerism)
 **结构异构体 (Structural Isomers)**：分子式相同但**结构式不同**的化合物。异构现象的存在是因为碳原子的连接方式有多种可能性。
 **Structural Isomers**: Compounds that have the **same molecular formula but different structural formulae**. Isomerism exists because carbon atoms can be connected in different ways.
@@ -254,6 +256,17 @@ Products: **Chloromethane** and **hydrogen chloride**.
 需要注意的是，教学大纲要求仅涉及**单取代 (Monosubstitution)** 产物。在实际反应中，如果氯气充足，多个 H 原子可被依次取代，生成 $\text{CH}_2\text{Cl}_2$（二氯甲烷）、$\text{CHCl}_3$（三氯甲烷/氯仿）、$\text{CCl}_4$（四氯化碳/四氯甲烷）。
 Note: The syllabus only requires knowledge of **monosubstitution** products. In practice, if chlorine is in excess, multiple H atoms can be successively substituted, producing $\text{CH}_2\text{Cl}_2$ (dichloromethane), $\text{CHCl}_3$ (trichloromethane/chloroform), and $\text{CCl}_4$ (tetrachloromethane/carbon tetrachloride).
 
+**找单氯产物。** 保留丙烷骨架。两端等价；中间碳是另一种取代位置。分别在这两个位置把一个 H 换成 Cl：
+
+~~~text
+    H   H   H         H   Cl  H
+    |   |   |         |   |   |
+Cl--C---C---C--H   H--C---C---C--H
+    |   |   |         |   |   |
+    H   H   H         H   H   H
+  1-chloropropane  2-chloropropane
+~~~
+
 ## 11.5 烯烃 (Alkenes)
 
 ### 11.5.1 烯烃的结构与不饱和性 (Structure and Unsaturation of Alkenes)
@@ -297,6 +310,8 @@ $$\text{C}_n\text{H}_{2n+2} \rightarrow \text{C}_n\text{H}_{2n} + \text{H}_2$$
 |------|---------|
 | Ethene ($\text{C}_2\text{H}_4$) | Manufacture of poly(ethene), ethanol, ethane-1,2-diol, etc. |
 | Propene ($\text{C}_3\text{H}_6$) | Manufacture of poly(propene), propanol, etc. |
+
+**给了产物比例时。** 若 C₁₀H₂₂ 裂化只生成乙烯和一种烷烃，物质的量比为 2:1，先写出 2C₂H₄。扣除 4 个 C 和 8 个 H，余下 C₆H₁₄。配平式为 C₁₀H₂₂ → 2C₂H₄ + C₆H₁₄。
 
 ### 11.5.3 饱和与不饱和的区分——溴水测试 (Distinguishing Saturated from Unsaturated — The Bromine Water Test)
 这是一个重要且实用的检测方法，其化学原理值得深入了解。
@@ -419,6 +434,8 @@ Applications of ethanol as a fuel include:
 - **Fuel additive**: Blended with petrol (e.g., E10 contains 10% ethanol, E85 contains 85% ethanol) to reduce exhaust emissions
 - **Alternative fuel**: In countries such as Brazil, ethanol is produced on a large scale from sugar cane and widely used as a vehicle fuel
 
+**按题给产物配平。** 若题目指定乙醇不完全燃烧只生成 CO 和水，先配 C 和 H，再数产物中的 5 个 O；乙醇本身提供 1 个，剩余 4 个由 2O₂ 提供：C₂H₅OH + 2O₂ → 2CO + 3H₂O。
+
 ### 11.6.3 乙醇作为溶剂 (Ethanol as a Solvent)
 由于乙醇分子既有极性羟基（可与水混溶），又有非极性乙基（可溶解许多有机物），因此乙醇是一种**优良的极性有机溶剂**，广泛用于：
 - 化妆品、香水、个人护理产品
@@ -497,6 +514,20 @@ $$\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \xrightarrow{\text{H}_2
 **酯 (Ester)** 的通式为 $\text{RCOOR}'$，其中 R 来自羧酸，R' 来自醇。酯类通常具有**芳香气味**，天然水果的香味大多来自酯类化合物。
 **Esters** have the general formula $\text{RCOOR}'$, where R comes from the carboxylic acid and R' from the alcohol. Esters typically have **pleasant, fruity odours** — the fragrances of natural fruits mostly come from ester compounds.
 
+**从结构追踪酯的两边。** 乙酸与 propan-2-ol 形成 CH₃C(=O)OCH(CH₃)₂ 和水。连接氧仍接在醇原来的第二个碳上。由酯反推时，按 —C(=O)—O— 拆出酸侧和醇侧。总碳数为 4 时，按酸侧:醇侧列 1:3、2:2、3:1，再检查允许的 —OH 位置；1:3 一组有 propan-1-ol 和 propan-2-ol 两种起始醇。
+
+下图是乙酸异丙酯的显示式。先定位 C=O，再沿单键 O 找到醇侧的中间碳。
+
+~~~text
+    H   O       H   H
+    |   ║       |   |
+H---C---C---O---C---C---H
+    |           |   |
+    H       H---C-H H
+                |
+                H
+~~~
+
 ## 11.8 聚合物 (Polymers)
 
 ### 11.8.1 聚合的基本概念 (Basic Concepts of Polymerisation)
@@ -520,8 +551,8 @@ $$n\ \text{CH}_2=\text{CH}_2 \rightarrow [-\text{CH}_2-\text{CH}_2-]_n$$
 - Polymer: **Poly(ethene) / Polyethylene (PE)**
 
 ### 11.8.3 缩合聚合 (Condensation Polymerisation)
-**定义与特征**：两种不同的单体（每种含两个或以上的反应基团）之间发生反应，每次键合时**脱去一个小分子**（通常是水）。每一步都是**缩合反应 (condensation reaction)**，形成新的共价键。
-**Definition and characteristics**: Two different types of monomers (each containing two or more reactive groups) react together, and each bond formation is accompanied by the **elimination of a small molecule** (usually water). Each step is a **condensation reaction** forming new covalent bonds.
+**定义与特征**：含有两个或以上反应基团的单体相互连接，每次键合时**脱去一个小分子**（通常是水）。每一步都是**缩合反应 (condensation reaction)**，形成新的共价键。
+**Definition and characteristics**: Monomers with two or more reactive groups link together, and each bond formation is accompanied by the **elimination of a small molecule** (usually water). Each step is a **condensation reaction** forming new covalent bonds.
 教学大纲要求两类缩合聚合物：
 The syllabus requires two types of condensation polymers:
 **（1）聚酰胺 (Polyamide)——尼龙 (Nylon) 的示例**
@@ -557,7 +588,7 @@ The syllabus requires two types of condensation polymers:
 
 | Feature | Addition Polymerisation | Condensation Polymerisation |
 |---------|:----------------------:|:---------------------------:|
-| Monomer type | Unsaturated monomers with C=C double bonds | Two monomers with different functional groups |
+| Monomer type | Unsaturated monomers with C=C double bonds | Reactive groups on one or more types of monomer |
 | By-product | **None** | **Small molecule by-product** (e.g., water) |
 | Product composition | Same empirical formula as monomer (repeat unit = monomer) | Composition differs from simple sum of monomers |
 | Chain growth | Through double bond opening | Through condensation between functional groups |
@@ -596,11 +627,13 @@ The R group (side chain) differs among different amino acids, determining the ch
 $$\text{H}_2\text{N}-\text{CHR}_1-\text{COOH} + \text{H}_2\text{N}-\text{CHR}_2-\text{COOH} \rightarrow \text{H}_2\text{N}-\text{CHR}_1-\text{CO}-\text{NH}-\text{CHR}_2-\text{COOH} + \text{H}_2\text{O}$$
 多个氨基酸通过肽键连接形成**多肽链 (Polypeptide Chain)**。蛋白质由一条或多条多肽链经过复杂的折叠和组装而成。
 Multiple amino acids linked by peptide bonds form a **polypeptide chain**. Proteins consist of one or more polypeptide chains that undergo complex folding and assembly.
-蛋白质的结构可以用重复单元表示为：
-The structure of proteins can be represented by the repeat unit:
+蛋白质共有以下主链骨架，各残基的 R 可以不同。
+The common backbone can be written as follows. R can vary from residue to residue:
 $$[-\text{NH}-\text{CHR}-\text{CO}-]_n$$
 这与合成聚酰胺的酰胺键结构完全一致——$\text{CO}-\text{NH}$ 键。因此，蛋白质是名副其实的**天然聚酰胺**。
 This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found in synthetic polyamides. Therefore, proteins are truly **natural polyamides**.
+
+**分开数残基、R 种类和肽键。** H₂N–CH(R₁)–CO–NH–CH(R₂)–CO–NH–CH(R₁)–COOH 是由 3 个氨基酸残基组成的线性短肽，只有 2 种 R。两条新形成的 —C(=O)—NH— 各对应一个水分子，所以形成这条短肽时生成 2 个 H₂O。补画氨基酸时，中心 C 连 H、R、NH₂ 和 C(=O)–OH。
 
 ### 11.8.7 重复单元的推导方法 (Deducing Repeat Units)
 
@@ -620,6 +653,21 @@ $$[-\text{CH}(\text{CH}_3)-\text{CH}_2-]_n$$
 2. 从酸中去掉 $\text{OH}$，从胺/醇中去掉 $\text{H}$
 3. 剩余部分连接，形成酯键或酰胺键
 4. 被去掉的 $\text{OH}$ 和 $\text{H}$ 结合为水
+
+**画连续两个单元。** 题目要求一段分子时，把单元接成一条链，并画出两端继续延伸的键。以下分别示范有侧基的加成聚合物和聚酯；检查相邻单元边界的键。
+
+~~~text
+    CH3      CH3
+     |        |
+–CH2–CH––CH2–CH–
+  unit 1   unit 2
+
+        O     O         O     O
+        ║     ║         ║     ║
+–O–R–O––C––S––C––O–R–O––C––S––C–
+~~~
+
+R 和 S 代表题目给出的二醇及二羧酸的碳链；每处酯键的 C、双键 O 和单键 O 均画出。
 
 ---
 

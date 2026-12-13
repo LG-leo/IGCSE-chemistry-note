@@ -66,19 +66,21 @@ This principle serves as the **unified explanatory framework** for all vertical 
 这是周期表作为化学工具的核心功能：**已知一个元素在周期表中的位置（周期号 + 族号），可以精确预测其大量性质**。
 This is the core function of the periodic table as a chemical tool: **knowing an element's position in the table (period number + group number) allows for accurate prediction of numerous properties.**
 - **金属/非金属性质**：位于左下方 → 金属性强；位于右上方 → 非金属性强
-- **化合价**：I → VII 主族元素的最外层电子数（＝常见化合价）等于族号
+- **主族原子的最外层电子数**：按 I–VII 的标法等于族号。简单离子的电荷需按成离子规律判断，例如 Cl 有 7 个最外层电子，Cl⁻ 的电荷为 −1。
 - **离子电荷**：见上文 8.1.1
 - **反应类型倾向**：金属倾向于失去电子（还原剂），非金属倾向于获得电子（氧化剂）
 - **物理性质趋势**：熔点、沸点、硬度等可以通过同族已知元素的性质进行合理外推
 **算例**——$\text{X}$ 位于第三周期第 II 族：它有 3 个被占据的电子壳层和 2 个最外层电子，因此形成 $\text{X}^{2+}$，其氧化物与氯化物分别为 $\text{XO}$ 与 $\text{XCl}_2$。
 它是**金属**，所以氧化物 $\text{XO}$ 为**碱性**；它能与水反应，但不如第 I 族金属剧烈。
 - **Metallic/Non-metallic Nature**: Lower left → strongly metallic; upper right → strongly non-metallic
-- **Valence**: for main group elements I → VII the number of outer-shell electrons, and hence the usual valency, equals the group number
+- **Outer-shell electrons**: for main-group atoms labelled I–VII, the group gives the outer-shell electron count. Use electron loss or gain to deduce the charge on a simple ion. Cl has seven outer electrons and forms Cl⁻.
 - **Ion Charge**: See Section 8.1.1
 - **Reaction Tendency**: Metals tend to lose electrons (reducing agents); non-metals tend to gain electrons (oxidizing agents)
 - **Physical Property Trends**: Melting point, boiling point, hardness, etc., can be reasonably extrapolated from known elements in the same group
 **Worked example** — $\text{X}$ is in Period 3, Group II: it has 3 occupied shells and 2 outer-shell electrons, so it forms the ion $\text{X}^{2+}$ and its oxide and chloride are $\text{XO}$ and $\text{XCl}_2$.
 It is a **metal**, so its oxide $\text{XO}$ is **basic**; it reacts with water, but less vigorously than a Group I metal.
+
+**从线索查周期表。** 12 个质子的原子用原子序数 12 查得 Mg。中性原子有 17 个电子也有 17 个质子，查得 Cl。某卤素的双原子分子 Mᵣ 为 160，则每个原子的 Aᵣ 约为 80，查得 Br，分子为 Br₂。题目问元素符号时写 Br。
 
 ## 8.2 第 I 族 — 碱金属 (Alkali Metals) (Group I — The Alkali Metals)
 
@@ -140,6 +142,16 @@ $$2\text{M}(s) + \text{Cl}_2(g) \rightarrow 2\text{MCl}(s)$$
 This is a vigorous redox reaction: the alkali metal (reducing agent) loses electrons and is oxidised; chlorine (oxidising agent) gains electrons and is reduced. The vigour of the reaction increases from Li → Cs, because the further down the group the more easily the metal loses its outermost electron.
 所有碱金属氯化物（$\text{NaCl}$, $\text{KCl}$ 等）均为白色固体，易溶于水，形成无色中性溶液。其中 $\text{NaCl}$（食盐）是所有碱金属化合物中日常最熟悉的一个。
 All alkali metal chlorides ($\text{NaCl}$, $\text{KCl}$, etc.) are white solids, readily soluble in water, forming colourless neutral solutions. $\text{NaCl}$ (common salt) is the most familiar alkali metal compound in daily life.
+
+**与冷水反应的观察。** Li、Na、K 都生成氢气和相应的金属氢氧化物，反应通常逐渐剧烈。以下用于判断题目中的实验现象。
+
+| 金属 | 常见观察 |
+|---|---|
+| Li | 浮在水面，冒气泡，金属逐渐变小 |
+| Na | 浮在水面，气泡较多，常熔成小球并移动 |
+| K | 反应比 Na 剧烈，可能出现淡紫色火焰 |
+
+通式为 2M(s) + 2H₂O(l) → 2MOH(aq) + H₂(g)。百里酚酞在所得碱性溶液中显蓝色。氢气检验用点燃的木条，听到爆鸣声。
 
 ### 8.2.4 碱金属的化合物及用途 (Alkali Metal Compounds and Their Uses)
 
@@ -250,6 +262,8 @@ Taking iron (Fe) as an example:
 - $\text{Fe}^{2+}$ (loses both 4s electrons): $[\text{Ar}]\,3d^6$
 - $\text{Fe}^{3+}$ (loses both 4s electrons plus one 3d electron): $[\text{Ar}]\,3d^5$
 
+**由名称写化学式。** 铜(I)中的 (I) 表示 Cu 的氧化数为 +1，氧化物中的 O²⁻ 需要两个 Cu⁺，因此写 Cu₂O。镍(II)离子 Ni²⁺ 需要两个硝酸根，所以写 Ni(NO₃)₂。罗马数字用于名称，化学式的下标由电荷配比决定。另见 Topic 3 §3.1.4 和 Topic 6 §6.4.2。
+
 ### 8.4.4 催化活性 (Catalytic Activity)
 过渡元素及其化合物是优良的催化剂，既可以是元素本身，也可以是化合物——如哈伯法中的铁、氨氧化中的铂、接触法制硫酸中的 $\text{V}_2\text{O}_5$（把 $\text{SO}_2$ 氧化为 $\text{SO}_3$）。
 Transition elements and their compounds are excellent catalysts, both as elements and in compounds — iron in the Haber process, platinum in the oxidation of ammonia, and $\text{V}_2\text{O}_5$ in the Contact process for sulfuric acid (where $\text{SO}_2$ is oxidised to $\text{SO}_3$).
@@ -259,6 +273,19 @@ Transition elements and their compounds are excellent catalysts, both as element
 The high density of transition elements stems from **closely packed metallic crystal lattices** and **large atomic masses**. Their atomic radii in the same period first decrease then slightly increase from left to right, remaining relatively small overall, while atomic mass continues to increase—resulting in small atomic volumes with large masses → high density.
 高熔点的根源在于**金属键强度极大**。过渡金属的金属键不仅涉及 s 电子的离域化，还涉及 d 电子的参与。d 电子可以形成额外的共价性键合成分——**d 轨道重叠**增强了原子间的结合力。因此，破坏过渡金属的金属晶格需要大量热能。钨 (W) 的熔点高达 3422°C，是所有金属中最高的。
 The root cause of high melting points lies in the **extremely strong metallic bonding**. Transition metal bonding involves not only delocalized s-electrons but also d-electrons. d-Electrons can form additional covalent-like bonding components—**d-orbital overlap** enhances the binding force between atoms. Therefore, disrupting the transition metal lattice requires substantial thermal energy. Tungsten (W) has the highest melting point of all metals at 3422°C.
+
+**与第 I 族金属比较。**
+
+| 观察或性质 | 第 I 族金属 | 常见过渡金属 |
+|---|---|---|
+| 密度、熔点 | 通常较低 | 通常较高 |
+| 硬度、机械强度 | 通常较软、较不坚固 | 通常较硬、较坚固 |
+| 导电性 | 能导电 | 能导电 |
+| 化学性质 | 常形成 +1 离子 | 常有可变氧化数；一些金属及其化合物可作催化剂 |
+
+若题目已给出熔点和沸点，可选密度和硬度作为另外两项物理差异。若题目要求相同点，可从导电性等共同金属性质作答。
+
+**用混合线索查元素。** 若题给某离子有 24 个电子、带 +3 电荷时，中性原子有 24 + 3 = 27 个电子，按原子序数 27 查到 Co。若题目给了候选符号表，也可按其他章节的线索筛选，例如 Fe 是哈伯法催化剂，Zn 与 Cu 可形成黄铜。候选项能否重复照题干规定。
 
 ## 8.5 稀有气体 (Noble Gases)
 
@@ -285,6 +312,8 @@ From the perspective of **Electron Affinity**, when a noble gas gains an electro
 Unlike most gaseous non-metallic elements (e.g., $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$) which exist as diatomic molecules, noble gases exist as **monatomic gases**.
 原因在于：稀有气体的电子构型已经达到稳定状态，原子之间不会形成共价键（因为形成共价键需要共享电子以双方都达到八隅体，而它们已经达到了）。稀有气体原子之间仅存在极弱的**分子间作用力**，因此它们以单原子形式存在，且在低温下即可液化。
 The reason: Noble gases already have a stable electron configuration, so atoms do not form covalent bonds with each other (since covalent bond formation requires electron sharing to achieve an octet for both atoms—they already have one). Only extremely **weak intermolecular forces** exist between noble gas atoms, so they exist as single atoms and can be liquefied only at very low temperatures.
+
+**从卤离子查等电子稀有气体。** Br 是第 4 周期元素，中性 Br 原子有 35 个电子，占据 4 层。Br⁻ 多一个电子，有 36 个电子，因此与原子序数 36 的 Kr 有相同的电子排布。利用周期表的原子序数即可解答。
 
 ### 8.5.3 稀有气体的实际用途 (Practical Uses of Noble Gases)
 
@@ -345,6 +374,18 @@ Oxidation half-equation (on the oxidised Y⁻): $$2\text{Y}^- \rightarrow \text{
 Reduction half-equation (on the reduced X₂): $$\text{X}_2 + 2e^- \rightarrow 2\text{X}^-$$
 总体：$$\text{X}_2 + 2\text{Y}^- \rightarrow 2\text{X}^- + \text{Y}_2$$
 Overall: $$\text{X}_2 + 2\text{Y}^- \rightarrow 2\text{X}^- + \text{Y}_2$$
+
+**物态跟着题设走。** 若题目写“通入氯气”，写 Cl₂(g) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(aq)。若题目写“加入氯水”，反应物为 Cl₂(aq)，其余物态在这一情景中相同。溶液里的溴可呈橙棕色；单质溴在室温常压下是红棕色液体。
+
+**由实验结果排顺序。** 下列结果只描述是否观察到置换。先用“发生置换”的一格确定加入的卤素比该列离子所对应的卤素活泼，再用“无置换”核查。
+
+| 加入的卤素 | Cl⁻ 溶液 | Br⁻ 溶液 | I⁻ 溶液 |
+|---|---|---|---|
+| A | 无置换 | 发生 | 发生 |
+| B | 无置换 | 无置换 | 无置换 |
+| C | 无置换 | 无置换 | 发生 |
+
+由此排出 A > C > B，对应氯、溴、碘。若题目给出趋势并让你预测排得更靠下的卤素，可预测它更难从溶液中置换上方元素。
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 

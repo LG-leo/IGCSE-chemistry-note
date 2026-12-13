@@ -84,7 +84,7 @@ Any two different experimental methods can be compared for **advantages/disadvan
 
 | 组合 | 涉及主题 | 比较维度 |
 |------|---------|---------|
-| 氢作为燃料 | 4.1 + 4.2 + 10.3 | 电解水制氢不排放 CO₂；氢氧燃料电池唯一化学产物是水；与汽油比较成本、储存与 CO₂ 排放 |
+| 氢作为燃料 | 4.1 + 4.2 + 10.3 | 电解水制氢的全流程 CO₂ 排放取决于电力来源；氢氧燃料电池唯一化学产物是水；与汽油比较成本、储存与 CO₂ 排放 |
 | 废塑料的处理方案 | 11.8 + 10.3 | 填埋、在海洋中累积、燃烧产生有毒气体，或把 PET 转化回单体再聚合 |
 | 防锈方法 | 4.1 + 9.5 + 9.3 | 电镀（美观但复杂）vs 牺牲阳极保护（可靠但需更活泼的金属）vs 制成合金（永久但改变材料性质）|
 | 燃料的选择 | 4.2 + 11.3 + 11.6 | 氢（零碳但难储存）vs 汽油（能量密度高但污染）vs 发酵乙醇（可再生但与粮食竞争）|
@@ -93,7 +93,7 @@ Comparisons and decisions involving **cost, efficiency, pollution, and sustainab
 
 | Combination | Topics involved | Comparison dimensions |
 |------|---------|---------|
-| Hydrogen as a fuel | 4.1 + 4.2 + 10.3 | Electrolysis of water gives H₂ with no CO₂ emission; a hydrogen–oxygen fuel cell gives water as the only chemical product; compare with petrol on cost, storage and CO₂ output |
+| Hydrogen as a fuel | 4.1 + 4.2 + 10.3 | Life-cycle CO₂ emissions from making H₂ by electrolysis depend on the electricity source; a hydrogen–oxygen fuel cell gives water as the only chemical product; compare with petrol on cost, storage and CO₂ output |
 | Plastic disposal options | 11.8 + 10.3 | Landfill, accumulation in oceans, toxic gases from burning, or converting PET back into monomers and re-polymerising |
 | Rust prevention methods | 4.1 + 9.5 + 9.3 | Electroplating (aesthetic but complex) vs sacrificial protection (reliable but needs a more reactive metal) vs alloying (permanent but changes material properties) |
 | Fuel selection | 4.2 + 11.3 + 11.6 | Hydrogen (zero carbon but hard to store) vs petrol (high energy density but polluting) vs ethanol from fermentation (renewable but competes with food) |
@@ -134,7 +134,7 @@ Given a structure diagram → deduce properties → match uses.
 
 | 检验结果链 | 涉及主题 | 推断结论 | 应写的离子方程式 |
 |-----------|---------|---------|---------|
-| 焰色**黄色**（Na⁺）+ 酸化 AgNO₃ 得**白色**沉淀（Cl⁻）+ 加酸放出使石灰水**变浑浊**的气体（CO₃²⁻）| 12.5 | 混合物含 NaCl 与 Na₂CO₃ | $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$ |
+| 焰色**黄色**（Na⁺）+ 酸化 AgNO₃ 得**白色**沉淀（Cl⁻）+ 加酸放出使石灰水**变浑浊**的气体（CO₃²⁻）| 12.5 | 支持存在 Na⁺、Cl⁻ 和 CO₃²⁻ | $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$ |
 | NaOH 得**白色**沉淀且**溶于过量 NaOH**（两性）+ 无特征焰色 + 沉淀**不溶于过量氨水** | 12.5 | Al³⁺（Zn²⁺ 会溶于过量氨水）| $\text{Al}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Al(OH)}_3(s)$ |
 | NaOH 得**红棕色**沉淀（Fe³⁺）+ 焰色黄色（Na⁺）| 12.5 | 含 Fe³⁺ 与 Na⁺（如 FeCl₃ 与 NaCl 的混合物）| $\text{Fe}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Fe(OH)}_3(s)$ |
 | 加酸放出使石灰水**变浑浊**的气体 + 另取一份样品，用稀硝酸酸化后加 Ba(NO₃)₂ 溶液 得**不溶于酸**的白色沉淀 | 12.5 | 含 CO₃²⁻ 与 SO₄²⁻（如 Na₂CO₃ + Na₂SO₄）| $\text{CO}_3^{2-}(aq) + 2\text{H}^+(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g)$；$\text{Ba}^{2+}(aq) + \text{SO}_4^{2-}(aq) \rightarrow \text{BaSO}_4(s)$ |
@@ -143,7 +143,7 @@ Given a series of test results on an unknown → deduce the components → write
 
 | Test result chain | Topics involved | Deduced conclusion |
 |-----------|---------|---------|
-| Flame test **yellow** (Na⁺) + acidified AgNO₃ gives a **white** precipitate (Cl⁻) + acid gives a gas that turns limewater **milky** (CO₃²⁻) | 12.5 | Mixture contains NaCl and Na₂CO₃ |
+| Flame test **yellow** (Na⁺) + acidified AgNO₃ gives a **white** precipitate (Cl⁻) + acid gives a gas that turns limewater **milky** (CO₃²⁻) | 12.5 | Na⁺, Cl⁻ and CO₃²⁻ are present |
 | NaOH gives a **white** precipitate that **dissolves in excess NaOH** (amphoteric) + no characteristic flame colour + the precipitate is **insoluble in excess ammonia** | 12.5 | Al³⁺ (Zn²⁺ would dissolve in excess ammonia) |
 | NaOH gives a **red-brown** precipitate (Fe³⁺) + yellow flame (Na⁺) | 12.5 | Fe³⁺ and Na⁺ present (e.g. a mixture of FeCl₃ and NaCl) |
 | Acid gives a gas that turns limewater **milky** + a fresh portion acidified with dilute nitric acid then treated with aqueous Ba(NO₃)₂ gives a **white** precipitate insoluble in acid | 12.5 | Contains CO₃²⁻ and SO₄²⁻ (e.g. Na₂CO₃ + Na₂SO₄) |
@@ -261,6 +261,12 @@ Any experiment with repeated measurements can require **designing a data table**
 | Water of crystallisation determination | 7.3 + 12.1 | Columns for the successive masses of the crucible and contents | Heat to constant mass, then calculate the differences |
 
 ---
+
+**真题式训练**
+
+- 定量结晶（Topic 3 + 12）：由剩余水量和溶解度求仍溶解的质量，再用原溶质量减去它得到晶体质量。
+- 置换矩阵（Topic 9）：每次置换给出一组大小关系，再把这些关系连成反应性顺序。空格若表示未做实验，不能当成无反应。
+- 蛋白质结构（Topic 11）：先标出各残基的 R，数不同 R；再数形成的肽键，每条对应一个生成的水分子。
 
 ## 1️⃣2️⃣ 通过"误差分析与实验改进"连接的组合（Combinations Linked by "Error Analysis and Experimental Improvement"）
 

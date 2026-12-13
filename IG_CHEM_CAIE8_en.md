@@ -56,13 +56,15 @@ This principle serves as the **unified explanatory framework** for all vertical 
 This is the core function of the periodic table as a chemical tool: **knowing an element's position in the table (period number + group number) allows for accurate prediction of numerous properties.**
 
 - **Metallic/Non-metallic Nature**: Lower left → strongly metallic; upper right → strongly non-metallic
-- **Valence**: for main group elements I → VII the number of outer-shell electrons, and hence the usual valency, equals the group number
+- **Outer-shell electrons**: for main-group atoms labelled I–VII, the group gives the outer-shell electron count. Use electron loss or gain to deduce the charge on a simple ion. Cl has seven outer electrons and forms Cl⁻.
 - **Ion Charge**: See Section 8.1.1
 - **Reaction Tendency**: Metals tend to lose electrons (reducing agents); non-metals tend to gain electrons (oxidizing agents)
 - **Physical Property Trends**: Melting point, boiling point, hardness, etc., can be reasonably extrapolated from known elements in the same group
 
 **Worked example** — $\text{X}$ is in Period 3, Group II: it has 3 occupied shells and 2 outer-shell electrons, so it forms the ion $\text{X}^{2+}$ and its oxide and chloride are $\text{XO}$ and $\text{XCl}_2$.
 It is a **metal**, so its oxide $\text{XO}$ is **basic**; it reacts with water, but less vigorously than a Group I metal.
+
+**Look up an element from a clue.** Twelve protons give atomic number 12, so the element is Mg. A neutral atom with 17 electrons also has 17 protons, so it is Cl. A diatomic halogen molecule with Mᵣ = 160 has an Aᵣ of approximately 80 per atom. The element is Br and the molecule is Br₂. Write Br if asked for the element symbol.
 
 ---
 
@@ -116,6 +118,16 @@ $$2\text{M}(s) + \text{Cl}_2(g) \rightarrow 2\text{MCl}(s)$$
 This is a vigorous redox reaction: the alkali metal (reducing agent) loses electrons and is oxidised; chlorine (oxidising agent) gains electrons and is reduced. The vigour of the reaction increases from Li → Cs, because the further down the group the more easily the metal loses its outermost electron.
 
 All alkali metal chlorides ($\text{NaCl}$, $\text{KCl}$, etc.) are white solids, readily soluble in water, forming colourless neutral solutions. $\text{NaCl}$ (common salt) is the most familiar alkali metal compound in daily life.
+
+**Observations with cold water.** Li, Na and K form hydrogen and the corresponding metal hydroxide. Their reactions are generally more vigorous down the group.
+
+| Metal | Typical observations |
+|---|---|
+| Li | Floats, fizzes and gets smaller |
+| Na | Floats, fizzes more vigorously, and often melts into a moving ball |
+| K | Reacts more vigorously than Na and may give a lilac flame |
+
+The general equation is 2M(s) + 2H₂O(l) → 2MOH(aq) + H₂(g). The alkaline solution turns thymolphthalein blue. A sample of hydrogen gives a squeaky pop with a lighted splint.
 
 ### 8.2.4 Alkali Metal Compounds and Their Uses
 
@@ -210,6 +222,8 @@ Taking iron (Fe) as an example:
 - $\text{Fe}^{2+}$ (loses both 4s electrons): $[\text{Ar}]\,3d^6$
 - $\text{Fe}^{3+}$ (loses both 4s electrons plus one 3d electron): $[\text{Ar}]\,3d^5$
 
+**From names to formulae.** The (I) in copper(I) gives oxidation number +1 for copper. Two Cu⁺ balance O²⁻, giving Cu₂O. Nickel(II) nitrate needs two NO₃⁻ ions per Ni²⁺, giving Ni(NO₃)₂. Roman numerals belong in the names. Set the formula subscripts by charge balance. See Topic 3 §3.1.4 and Topic 6 §6.4.2.
+
 ### 8.4.4 Catalytic Activity
 
 Transition elements and their compounds are excellent catalysts, both as elements and in compounds — iron in the Haber process, platinum in the oxidation of ammonia, and $\text{V}_2\text{O}_5$ in the Contact process for sulfuric acid (where $\text{SO}_2$ is oxidised to $\text{SO}_3$).
@@ -219,6 +233,19 @@ Transition elements and their compounds are excellent catalysts, both as element
 The high density of transition elements stems from **closely packed metallic crystal lattices** and **large atomic masses**. Their atomic radii in the same period first decrease then slightly increase from left to right, remaining relatively small overall, while atomic mass continues to increase—resulting in small atomic volumes with large masses → high density.
 
 The root cause of high melting points lies in the **extremely strong metallic bonding**. Transition metal bonding involves not only delocalized s-electrons but also d-electrons. d-Electrons can form additional covalent-like bonding components—**d-orbital overlap** enhances the binding force between atoms. Therefore, disrupting the transition metal lattice requires substantial thermal energy. Tungsten (W) has the highest melting point of all metals at 3422°C.
+
+**Compare Group I and transition metals.**
+
+| Property | Group I metals | Typical transition metals |
+|---|---|---|
+| Density and melting point | Generally lower | Generally higher |
+| Hardness and strength | Generally softer and weaker | Generally harder and stronger |
+| Electrical conductivity | Conduct electricity | Conduct electricity |
+| Chemical properties | Commonly form +1 ions | Often show variable oxidation numbers; some metals and compounds are catalysts |
+
+If melting and boiling points are already given in the question, density and hardness are separate physical differences. If asked for a similarity, use shared metallic properties such as electrical conductivity.
+
+**Identify elements from mixed clues.** A 3+ ion with 24 electrons came from a neutral atom with 24 + 3 = 27 electrons. Atomic number 27 identifies Co. When given a list of candidate symbols, use other topics too. Fe is the Haber catalyst and Zn forms brass with Cu. Follow the question's instructions on whether a symbol may be reused.
 
 ---
 
@@ -243,6 +270,8 @@ From the perspective of **Electron Affinity**, when a noble gas gains an electro
 Unlike most gaseous non-metallic elements (e.g., $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$) which exist as diatomic molecules, noble gases exist as **monatomic gases**.
 
 The reason: Noble gases already have a stable electron configuration, so atoms do not form covalent bonds with each other (since covalent bond formation requires electron sharing to achieve an octet for both atoms—they already have one). Only extremely **weak intermolecular forces** exist between noble gas atoms, so they exist as single atoms and can be liquefied only at very low temperatures.
+
+**Find a noble gas with the same electron arrangement.** Br is in period 4. Its neutral atom has 35 electrons in four occupied shells. Br⁻ gains one electron, giving 36 electrons, the same arrangement as neutral Kr with atomic number 36. Use the atomic numbers in the periodic table.
 
 ### 8.5.3 Practical Uses of Noble Gases
 
@@ -299,6 +328,18 @@ Oxidation half-equation (on the oxidised Y⁻): $$2\text{Y}^- \rightarrow \text{
 Reduction half-equation (on the reduced X₂): $$\text{X}_2 + 2e^- \rightarrow 2\text{X}^-$$
 
 Overall: $$\text{X}_2 + 2\text{Y}^- \rightarrow 2\text{X}^- + \text{Y}_2$$
+
+**Take state symbols from the conditions.** For chlorine gas bubbled through bromide solution, write Cl₂(g) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(aq). If aqueous chlorine is added, write Cl₂(aq) with the other states unchanged in this example. Dissolved bromine can appear orange-brown. Pure bromine is a red-brown liquid at room temperature and pressure.
+
+**Infer the order from results.** If displacement occurs, the added halogen is more reactive than the halogen corresponding to the ion in that column.
+
+| Added halogen | Cl⁻ solution | Br⁻ solution | I⁻ solution |
+|---|---|---|---|
+| A | None | Displacement | Displacement |
+| B | None | None | None |
+| C | None | None | Displacement |
+
+The order is A > C > B, giving chlorine, bromine and iodine. If a question supplies the trend and asks for a prediction about a lower member, predict that it is less able to displace a member above it.
 
 ## Paper 2 / Paper 4 Question Types
 

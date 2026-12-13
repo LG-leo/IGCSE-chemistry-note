@@ -6,10 +6,10 @@
 
 ## Part 1 — The Deduction Strategy (5 steps)
 
-**Step 1: Identify the functional group from reactions**
+**Step 1: Identify the functional group from the combined evidence**
 - Decolourises bromine water → **C=C** (alkene) or C≡C
 - Reacts with sodium carbonate → **carboxylic acid** (−COOH)
-- Turns acidified K₂Cr₂O₇ green / KMnO₄ colourless → **alcohol** (being oxidised)
+- Turns acidified K₂Cr₂O₇ green / KMnO₄ colourless → evidence of oxidation; use the other observations to identify the functional group
 - Forms an ester with an acid (conc. H₂SO₄) → **alcohol**
 - Hydrolyses in acid/alkali to two products → **ester** or amide
 - Does NOT react with bromine water or sodium carbonate → **alkane** (or fully saturated)
@@ -24,7 +24,7 @@
 - Mr of an acid CₙH₂ₙO₂ = 14n + 32. Mr = 60 → n = 2 → ethanoic acid.
 
 **Step 4: Use isomer clues**
-- Only ONE product from oxidation → primary alcohol (→ aldehyde → acid), not a secondary alcohol.
+- A confirmed carboxylic-acid oxidation product is evidence for a primary alcohol among the candidates.
 - Does not oxidise (no reaction with KMnO₄) → tertiary alcohol (out of IGCSE scope, but a possible "suggest" answer).
 - With one C=C, check E/Z or position isomers only if the question gives additional evidence (e.g. "gives only one monochloro product").
 
@@ -59,11 +59,11 @@ Compound X has the formula C₂H₆O. It reacts with sodium to give hydrogen, an
 (d) Write the equation for the oxidation (structural formulae). [1]
 
 ### Q2 (5 marks)
-Compound Y has Mr = 60 and the formula C₃H₈O. Y does NOT decolourise bromine water, and does not react with sodium carbonate, but is oxidised by acidified KMnO₄.
+Y is an unbranched alcohol with the formula C₃H₈O. On complete oxidation it gives an organic product that reacts with sodium carbonate to release CO₂.
 
-(a) Show that Y is an alcohol (use Mr). [2]
-(b) Write the structural formula of Y. [1]
-(c) Y is oxidised in two steps. Name the intermediate and the final product. [2]
+(a) Calculate the relative molecular mass of Y and name its functional group. [2]
+(b) Give the structural formula of Y. [1]
+(c) Name the final organic product and give its structural formula. [2]
 
 ### Q3 (5 marks)
 Compound Z, C₃H₆O₂, reacts with sodium carbonate producing bubbles of a gas that turns limewater milky. Z does not decolourise bromine water.
@@ -81,7 +81,7 @@ Ethene is converted to compound P in one step, and P is converted to Q by oxidat
 (c) Name Q and write the equation P → Q. [2]
 
 ### Q5 (4 marks)
-A hydrocarbon A has the formula C₅H₁₀. It decolourises bromine water.
+Hydrocarbon A has the formula C₅H₁₀. Its displayed formula shows five carbons in one chain and a single C=C at the end. It decolourises bromine water.
 (a) Show that A is an alkene (not an alkane). [1]
 (b) Name the homologous series of A. [1]
 (c) A reacts with bromine. Name the product and state the reaction type. [2]
@@ -102,16 +102,13 @@ Compound R, C₂H₄O₂, is a liquid at room temperature. R reacts with magnesi
 (a) ethanol (1)
 (b) hydroxyl / alcohol group −OH (1)
 (c) ethanoic acid (1)
-(d) CH₃CH₂OH + [O] → CH₃COOH + H₂O (1)
-- *Allow: C₂H₅OH + [O] → CH₃COOH + H₂O. Reject: unbalanced or missing [O].*
+(d) CH₃CH₂OH + 2[O] → CH₃COOH + H₂O (1)
+- *Allow: C₂H₅OH + 2[O] → CH₃COOH + H₂O. Reject: unbalanced or missing [O].*
 
 ### Q2 (5)
-(a) Mr(C₃H₈O) = 3×12 + 8×1 + 16 = 60 ✓ (1). General formula of alcohol = CₙH₂ₙ₊₂O: n=3 → C₃H₈O (1).
-- *Allow: "Mr = 14n + 18 = 60 → n = 3" for both marks.*
-(b) CH₃CH₂CH₂OH (propan-1-ol) (1)
-- *Allow: CH₃CH(OH)CH₃ (propan-2-ol) — both are oxidisable (secondary gives ketone, but IGCSE accepts propan-2-ol as an alcohol that reacts; award the mark for any C₃H₈O alcohol structure).*
-(c) Intermediate: propanal (CH₃CH₂CHO) (1); final: propanoic acid (CH₃CH₂COOH) (1).
-- *Only applies if propan-1-ol chosen in (b). ecf if propan-2-ol: intermediate = propanone, final = no further oxidation (accept "propanone").*
+(a) Mᵣ = 3 × 12 + 8 × 1 + 16 = 60 (1); hydroxyl group (1).
+(b) CH₃CH₂CH₂OH, propan-1-ol (1). The carboxylic-acid product distinguishes this from propan-2-ol.
+(c) Propanoic acid (1); CH₃CH₂COOH (1).
 
 ### Q3 (5)
 (a) carboxylic acid (−COOH) (1)
@@ -123,12 +120,12 @@ Compound R, C₂H₄O₂, is a liquid at room temperature. R reacts with magnesi
 (a) addition / hydration (1); steam + phosphoric acid catalyst (or excess steam, high temp, catalyst) (1)
 - *Allow: "hydration of ethene". Accept "catalyst = H₃PO₄, temperature ~300 °C, high pressure" for the condition mark.*
 (b) ethanol (1); CH₃CH₂OH (1)
-(c) ethanoic acid (1); CH₃CH₂OH + [O] → CH₃COOH + H₂O (1)
+(c) ethanoic acid (1); CH₃CH₂OH + 2[O] → CH₃COOH + H₂O (1)
 - *Allow: two-step via ethanal.*
 
 ### Q5 (4)
-(a) Alkane formula would be C₅H₁₂; A has 2 H fewer → contains a C=C (1)
-- *Allow: "C₅H₁₀ fits CₙH₂ₙ (alkene), not CₙH₂ₙ₊₂ (alkane)".*
+(a) The given structure has a C=C bond, consistent with the bromine-water result (1)
+
 (b) alkenes (1)
 (c) 1,2-dibromopentane (or dibromopentane) (1); addition (1)
 

@@ -181,7 +181,7 @@ Ionic equation:  Zn(s) + 2H⁺(aq) → Zn²⁺(aq) + H₂(g)
 | 离子 | 试剂 | 现象 |
 |---|---|---|
 | CO₃²⁻ | 稀酸（稀盐酸） | 冒泡（effervescence），气体使石灰水变浑浊 |
-| SO₄²⁻ | 稀硝酸 + Ba(NO₃)₂ / BaCl₂ | 白色沉淀（不溶于稀酸） |
+| SO₄²⁻ | 稀硝酸 + Ba(NO₃)₂(aq) | 白色沉淀（不溶于稀酸） |
 | Cl⁻ | 稀硝酸 + AgNO₃ | 白色沉淀 AgCl |
 | Br⁻ | 同上 | 淡黄色（cream）沉淀 AgBr |
 | I⁻ | 同上 | 黄色沉淀 AgI |

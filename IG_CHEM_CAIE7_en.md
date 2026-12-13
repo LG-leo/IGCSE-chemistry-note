@@ -100,6 +100,17 @@ $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\tex
 
 Equal volumes of equimolar HCl and ethanoic acid each neutralise the same amount of NaOH because both acids are monoprotic. Complete neutralisation of 1 mol H₂SO₄ requires 2 mol NaOH.
 
+**From acid to anion to salt name.**
+
+| Acid | Corresponding anion | Ending of salt name |
+|---|---|---|
+| Hydrochloric acid, HCl | Cl⁻ | chloride |
+| Nitric acid, HNO₃ | NO₃⁻ | nitrate |
+| Sulfuric acid, H₂SO₄ (complete neutralisation) | SO₄²⁻ | sulfate |
+| Ethanoic acid, CH₃COOH (partial dissociation) | CH₃COO⁻ | ethanoate |
+
+Calcium reacts with ethanoic acid to form calcium ethanoate. Two CH₃COO⁻ ions balance Ca²⁺, giving Ca(CH₃COO)₂.
+
 ## 7.2 Classification of Oxides — A Manifestation of Elemental Properties
 
 The acidity/basicity of oxides is a direct reflection of an element's **metallic/non-metallic character**.
@@ -150,6 +161,12 @@ The $\text{Al-O}$ bond in $\text{Al}_2\text{O}_3$ has **partial covalent** chara
 $$\text{Al}_2\text{O}_3 + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2\text{O} \quad (\text{acts as base})$$
 
 $$\text{Al}_2\text{O}_3 + 2\text{OH}^- \rightarrow 2\text{AlO}_2^- + \text{H}_2\text{O} \quad (\text{acts as acid})$$
+
+**Use the ions supplied in the question.** If the question gives Na⁺ and ZnO₂²⁻, balance one ZnO₂²⁻ with two Na⁺ to obtain Na₂ZnO₂. For ZnO reacting with dilute nitric acid, Zn²⁺ and NO₃⁻ give Zn(NO₃)₂. Work out the formula first, then balance the equation and add states:
+
+ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
+
+The coefficient 2 accounts for both nitrate groups in the salt and both hydrogen atoms in water. Use the complex ion formula supplied in the question.
 
 ---
 
@@ -219,6 +236,13 @@ Whether a salt is soluble or not is decided by the **general solubility rules fo
 - Observing the endpoint: when $\text{CO}_2$ bubbles are no longer produced, the reaction is complete
 - Excess carbonate is removed by filtration
 
+**Quantitative crystallisation.** At constant temperature, a salt dissolves up to 40 g per 100 cm³ of water. Initially, 24 g is dissolved in 100 cm³ of water. Assume no salt is lost during evaporation.
+1. Saturation is first reached when 24 ÷ 40 × 100 = 60 cm³ of water remains. Further evaporation starts crystallisation.
+2. When 35 cm³ of water remains, 40 × 35 ÷ 100 = 14 g of salt remains dissolved.
+3. The mass crystallised from the original solution is 24 − 14 = 10 g.
+
+This solubility is stated per volume of **water**. If the question gives a limit per volume of **solution**, use the solution volume on that basis.
+
 ### 7.3.3 Preparation of Insoluble Salts — The Precipitation Method
 
 The core principle of **precipitation**: mix two soluble salts in water so that the target ions combine to form an **insoluble salt** that precipitates out.
@@ -234,6 +258,10 @@ The complete operational procedure of precipitation:
 4. **Filtration** to collect the precipitate
 5. **Washing** the precipitate (using deionized water to remove residual soluble impurities)
 6. **Drying** the precipitate (in an oven at low temperature or air-dried naturally)
+
+**Choose starting salts from the target precipitate.** In a written question about BaSO₄, choose a soluble source of Ba²⁺ and a soluble source of SO₄²⁻, such as Ba(NO₃)₂ and Na₂SO₄. Barium carbonate is insoluble, so it cannot act as the soluble barium salt in this question. The net ionic equation is Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s). To obtain the pure solid from the mixture, filter, wash the residue with a little distilled water to remove soluble impurities, then dry.
+
+**Related application: a few drops of ammonia versus excess ammonia.** A few drops of aqueous ammonia can give white Zn(OH)₂ with Zn²⁺. The precipitate redissolves in excess ammonia. Adding a little Zn²⁺ solution directly to excess ammonia may leave no lasting precipitate. Cr³⁺ gives grey-green Cr(OH)₃ with a few drops of aqueous ammonia. See the ion-test table in Topic 12.
 
 ### 7.3.4 Deep Analysis of Water of Crystallisation and Hydrated Salts
 
@@ -259,6 +287,15 @@ The **•** here does not represent a multiplication sign for a chemical bond, b
 1. $n(\text{CuSO}_4) = m \div M_r = 1.60 \div 159.5 = 1.00 \times 10^{-2}$ mol
 2. $m(\text{H}_2\text{O}) = 2.50 - 1.60 = 0.90$ g, so $n(\text{H}_2\text{O}) = 0.90 \div 18.0 = 5.00 \times 10^{-2}$ mol
 3. $x = n(\text{H}_2\text{O}) \div n(\text{CuSO}_4) = (5.00 \times 10^{-2}) \div (1.00 \times 10^{-2}) = 5.0$
+
+**Use colour to identify hydration.**
+
+| Anhydrous salt | Before water is added | After water is added | How to recover the anhydrous salt |
+|---|---|---|---|
+| CuSO₄ | White | Blue | Heat to remove water of crystallisation |
+| CoCl₂ | Blue | Pink | Heat to remove water of crystallisation |
+
+A blue anhydrous chloride that turns pink with water points to CoCl₂, so the metal is cobalt. If asked for the formula of the hydrated crystals, give CoCl₂·6H₂O. This colour change is a test for the presence of water. See Topic 10 for water testing.
 
 ### 7.3.5 The Ionic Equation for Neutralisation
 
@@ -292,7 +329,7 @@ The four key elements of titration:
 
 **Half-drop operation**: near the end-point, use the "half-drop" technique — carefully rotate the stopcock so that half a drop hangs at the burette tip without falling, then touch the inner wall of the conical flask so it enters the reaction system. This is crucial in reactions where the colour change is extremely sensitive.
 
-**End-point confirmation**: the end-point is reached when the solution in the conical flask shows a **persistent colour change after swirling** (usually pink or yellow depending on the indicator), and one more half-drop noticeably deepens the colour. Before the accurate titrations, a **rough titration** should first be performed to find the approximate end-point volume, followed by 2–3 **accurate titrations**.
+**End-point confirmation**: the end-point is reached when the solution in the conical flask shows a **persistent colour change after swirling** (the colour depends on the indicator and titration direction). Before the accurate titrations, a **rough titration** should first be performed to find the approximate end-point volume, followed by 2–3 **accurate titrations**.
 
 ### 7.4.3 The Stoichiometric Basis of Titration Calculations
 
@@ -404,7 +441,7 @@ By **Le Chatelier's Principle**:
 - Base colour: **yellow** (pH > 4.4)
 - Colour-change interval: pH 3.1 – 4.4
 - Suitable titrations: strong acid – weak base, strong acid – strong base
-- Note: in alkaline solution it is yellow, not orange — the name "methyl orange" comes from its transitional colour (orange) near neutrality, not the stable colour at either end
+- Note: in alkaline solution it is yellow, not orange — the name "methyl orange" comes from its orange colour within its acidic transition range, not the stable colour at either end
 
 **Other indicators.** Phenolphthalein (colourless in acid, pink in alkali) is sometimes met in the laboratory, but it is **not** one of the indicators named in this syllabus — those are litmus, thymolphthalein and methyl orange.
 
@@ -425,6 +462,8 @@ By **Le Chatelier's Principle**:
 The universal indicator is not a single compound but a **carefully formulated mixture of several indicators**. Its design principle is based on **cooperative colour change** — each component indicator changes colour successively in a different pH interval, producing an overall continuous colour gradient from red to purple. A typical universal indicator formulation includes methyl orange, methyl red and bromothymol blue, etc.
 
 The advantage of the universal indicator is that it provides **semi-quantitative pH information** — by comparing with a standard colour chart, the pH can be estimated to about 0.5 of a unit.
+
+**Decide the colour-change direction in a titration.** Adding acid from a burette to alkali in the flask takes thymolphthalein from blue to colourless. Methyl orange starts yellow, moves towards orange in its transition range at the end-point, and becomes red with excess acid. If acid and alkali swap places, work out the direction from the new starting solution. Universal indicator changes colour over a broad series of pH ranges, making a single consistent end-point difficult to identify.
 
 ---
 

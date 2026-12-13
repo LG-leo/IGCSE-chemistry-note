@@ -40,7 +40,7 @@ Collision theory is the **microscopic kinetic foundation** for explaining reacti
 **Premise Two: Effective collisions must have enough energy.** The total kinetic energy of the colliding particles must be at least the **activation energy, $E_a$**, so that bonds in the reactant particles can break.
 **前提三：活化能 $E_a$。** 活化能是碰撞粒子为发生反应所必须具有的**最小能量**，即使反应物中的化学键断裂所需的能量。
 **Premise Three: Activation energy, $E_a$.** Activation energy is the **minimum energy that colliding particles must have in order to react** — the energy needed to break the bonds in the reactant particles.
-**能量分布：只有能量足够的碰撞才有效。** 同一温度下粒子的动能并不相同（有快有慢）。升温既提高平均动能，更重要的是**大幅提高能量达到 $E_a$ 的粒子所占比例**，因此有效碰撞比例上升——这是温度对速率的影响远大于浓度的原因。
+**能量分布：只有能量足够的碰撞才有效。** 同一温度下粒子的动能并不相同（有快有慢）。升温既提高平均动能，更重要的是**大幅提高能量达到 $E_a$ 的粒子所占比例**，因此有效碰撞比例上升。
 **Energy distribution: only fast-enough collisions work.** At a fixed temperature the particles of a system do not all have the same kinetic energy. Raising the temperature raises the average kinetic energy and, much more importantly, sharply increases the **proportion of particles whose energy is at least $E_a$**. This is why temperature has a far bigger effect on reaction rate than concentration does.
 
 ### 6.2.2 各因素影响速率的微观机理深度解析 (In-Depth Mechanistic Analysis of Factors Affecting Rate)
@@ -71,8 +71,8 @@ Crushing a solid into smaller pieces $\rightarrow$ total surface area is **inver
 Temperature's effect on rate is a **deep energy effect**, encompassing two levels of change:
 **层面一**：粒子平均动能增大 $\rightarrow$ 运动速度加快 $\rightarrow$ 碰撞频率增大（线性影响）
 **Level One**: Average particle kinetic energy increases $\rightarrow$ particles move faster $\rightarrow$ collision frequency increases (linear effect)
-**层面二**（**主导因素**）：更多粒子获得 $\geq E_a$ 的能量 $\rightarrow$ 有效碰撞比例呈**指数增长**
-**Level Two** (**dominant factor**): More particles acquire energy $\geq E_a$ $\rightarrow$ proportion of effective collisions increases **exponentially**
+**层面二**：更多粒子获得 $\geq E_a$ 的能量 $\rightarrow$ 达到活化能的碰撞比例增大
+**Level Two**: More particles acquire energy $\geq E_a$ $\rightarrow$ a greater proportion of collisions meet the activation energy
 #### （5）催化剂 — 路径改变维度
 催化剂通过**改变反应机理**、**提供一条活化能更低的新路径**来加速反应，催化剂**不改变反应的总焓变 $\Delta H$**，**不改变反应物的本征能量差**，它只降低从反应物到产物需要跨越的能垒高度。
 Catalysts accelerate reactions by **changing the reaction mechanism** and **providing a new pathway with a lower activation energy**. Catalysts **do not change the total enthalpy change $\Delta H$** of the reaction; they **do not change the intrinsic energy difference** between reactants and products. They only lower the energy barrier that must be crossed from reactants to products.
@@ -90,8 +90,16 @@ $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With
 关于**酶 (Enzymes)** 作为生物催化剂：酶具有高度专一性（底物与酶的活性位点**锁钥模型**或**诱导契合模型**），酶的最适温度和最适 pH 由酶蛋白结构的热稳定性决定，超出最适条件会导致酶的**变性（denaturation）**——酶的三维结构不可逆破坏，活性丧失。
 Regarding **enzymes** as biological catalysts: enzymes exhibit high specificity (lock-and-key model or induced-fit model for substrate binding to the active site). The optimum temperature and optimum pH of an enzyme are determined by the thermal stability of the enzyme protein's three-dimensional structure. Exceeding the optimal conditions leads to enzyme **denaturation** — irreversible destruction of the enzyme's three-dimensional structure and loss of activity.
 
-**各因素的共同链条**：浓度、压强或表面积的变化改变的是**碰撞频率**；温度的变化或加入催化剂改变的是**能量 $\geq E_a$ 的碰撞比例**（即有效碰撞比例）——两者最终都改变反应**速率**。
+**各因素的共同链条**：浓度、压强或表面积的变化改变的是**碰撞频率**；升温也会增加碰撞频率。温度的变化或加入催化剂会改变**能量 $\geq E_a$ 的碰撞比例**（即有效碰撞比例）——两者最终都改变反应**速率**。
 The **chain for every factor**: a change in concentration, pressure or surface area alters the **frequency of collisions**, while a change in temperature or the addition of a catalyst alters the **proportion of collisions with energy $\geq E_a$** — either way the **rate** changes.
+
+**分开判断两个碰撞量。** 每次只改变一项条件。
+
+| 改变 | 粒子碰撞频率 | 达到活化能的碰撞比例 |
+|---|---|---|
+| 同温下增大反应物浓度 | 增加 | 基本不变 |
+| 升温 | 增加 | 增加 |
+| 同温下加入催化剂 | 课程模型中基本不变 | 增加，因为新途径的活化能更低 |
 
 ### 6.2.3 反应速率测量方法的深层原理 (Deep Principles of Measuring Reaction Rates)
 速率测量的根本思想是跟踪**某种物质浓度随时间的变化**，核心在于选择可被**实时或间歇**监测的物理量。
@@ -178,6 +186,19 @@ The fundamental idea of rate measurement is to track **the change in concentrati
 - 在 t = 0 处作切线。气体体积或累计失重取切线斜率，剩余质量取斜率的相反数，得到正的失重速率。
 - 同温同压下，等量 CaCO₃ 在盐酸足量、完全反应且气体全部收集时终体积相同。反应结束时 n(CO₂) = min[n(CaCO₃), n(HCl)/2]。室温常压下固定 0.010 mol CaCO₃，使用 0.010 mol 或 0.020 mol HCl 分别得到 120 cm³ 或 240 cm³ CO₂。平台偏低时先检查限量试剂，再排查漏气。
 
+**画第二条产气曲线。** A、B 用等量的同一限量试剂，B 的反应温度较高。两份气体都在同一温度和压强下量体积。B 初段更陡、更早到平台；两条曲线的终体积相同。如果题问某时刻的瞬时速率，在该时刻作切线，沿切线取两点计算 ΔV/Δt。
+
+下表是可用于作图的模拟数据，两条平台应画在同一高度。
+
+| 时间 / s | 0 | 10 | 20 | 30 | 40 | 60 | 70 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A 收集气体 / cm³ | 0 | 15 | 29 | 40 | 47 | 50 | 50 |
+| B 收集气体 / cm³ | 0 | 32 | 46 | 50 | 50 | 50 | 50 |
+
+![较快和较慢的产气曲线最后到达同一体积](assets/images/topic6-rate-curves.png)
+
+**以 H₂O₂ 分解为例。** 初始浓度最高，速率最快；随后 H₂O₂ 浓度下降，碰撞变少；若反应完全，速率降到零时 H₂O₂ 已耗尽。用棉塞瓶称量时，O₂ 离开导致质量下降。升温题分别写粒子平均动能增加、碰撞更频繁、达到活化能的碰撞比例变大。
+
 ---
 
 ## 6.3 可逆反应与化学平衡 (Reversible Reactions and Chemical Equilibrium)
@@ -186,13 +207,13 @@ The fundamental idea of rate measurement is to track **the change in concentrati
 并非所有反应都能进行完全。**可逆反应**的根本特征是反应的正逆两个方向**在相同条件下可同时发生**，反应不能进行到"彻底"，而是趋向于一个**动态平衡**状态。
 Not all reactions proceed to completion. **Reversible reactions** are fundamentally characterized by the fact that the forward and reverse directions **can occur simultaneously under the same conditions**; the reaction does not go to "completion" but instead tends toward a **dynamic equilibrium** state.
 用符号 $\rightleftharpoons$ 表示可逆性，这与通常反应箭头 $\rightarrow$ 有本质区别：
-- $\rightarrow$：反应**几乎完全**向右进行，反应物几乎耗尽
+- $\rightarrow$：表示方程所写的反应方向。若要判断实际转化率，需另有条件或测量数据。
 - $\rightleftharpoons$：反应**双向进行**，反应物和产物共存
 The symbol $\rightleftharpoons$ represents reversibility, which is fundamentally different from the usual reaction arrow $\rightarrow$:
-- $\rightarrow$: The reaction proceeds **almost completely** to the right; reactants are nearly exhausted
+- $\rightarrow$: Shows the direction written in the equation. Actual conversion requires evidence about the conditions or measurements.
 - $\rightleftharpoons$: The reaction proceeds **in both directions**; reactants and products coexist
-可逆性的微观本质：当产物分子的能量状态足够接近反应物时，产物分子间的碰撞也足以触发逆向反应，即逆反应的活化能不是无限大。
-The microscopic essence of reversibility: when the energy state of the product molecules is sufficiently close to that of the reactants, collisions between product molecules can also trigger the reverse reaction — i.e., the activation energy for the reverse reaction is not infinitely large.
+从方程识别两类信息：⇌ 表示反应可逆；若给的是正反应 ΔH，正负号分别表示正反应吸热或放热。
+Read reversibility from the ⇌ arrow. Read whether the forward reaction is endothermic or exothermic from the sign of its ΔH.
 **水合 ⇌ 无水（考纲限定：硫酸铜与氯化钴）**：加热蓝色的 $\text{CuSO}_4\cdot5\text{H}_2\text{O}$ 驱走水，留下白色无水 $\text{CuSO}_4$，加水又变回蓝色；加热粉红色的 $\text{CoCl}_2\cdot6\text{H}_2\text{O}$ 得到蓝色无水 $\text{CoCl}_2$，加水又变回粉红色。
 **Hydrated ⇌ anhydrous (limited to copper(II) sulfate and cobalt(II) chloride):** heating blue $\text{CuSO}_4\cdot5\text{H}_2\text{O}$ leaves white anhydrous $\text{CuSO}_4$, and adding water turns it blue again; heating pink $\text{CoCl}_2\cdot6\text{H}_2\text{O}$ gives blue anhydrous $\text{CoCl}_2$, and adding water turns it pink again.
 
@@ -261,6 +282,18 @@ Increasing the concentration of a substance = disrupting the equilibrium concent
 催化剂**同时且等量**降低正逆反应的活化能，因此同时等比例加快正逆反应速率。它帮助系统**更快达到平衡**，但**不改变平衡位置**（各物质的平衡浓度不变）。
 Catalysts **simultaneously and equally** lower the activation energies of both forward and reverse reactions, thus proportionally accelerating both forward and reverse rates. They help the system **reach equilibrium faster**, but **do not change the equilibrium position** (the equilibrium concentrations of the substances are unchanged).
 
+**先区分压缩瞬间和达到新平衡后。** 将含棕色 NO₂ 的气体压缩时，瞬间相同数目的 NO₂ 分子挤在更小的体积内，颜色加深。随后 N₂O₄(g) ⇌ 2NO₂(g) 的平衡偏向气体物质的量较少的一侧。例如 2HI(g) ⇌ I₂(g) + H₂(g) 两侧气体系数和相等。压缩会使 I₂(g) 的浓度上升、颜色加深，平衡位置保持原样。
+
+**水溶液平衡。** 2H⁺(aq) + 2CrO₄²⁻(aq) ⇌ Cr₂O₇²⁻(aq) + H₂O(l)。这个体系没有气体，课程模型下加压不改变平衡位置。加碱时 OH⁻ 与 H⁺ 结合生成水，H⁺ 浓度降低，平衡向左移动。两侧 Cr 的氧化数均为 +6，这个变化不属于氧化还原。
+
+**分别判断速率和平衡。** 对正反应放热、从三份气体变成一份气体的反应，逐项判断：
+
+| 条件变化 | 产物的平衡产率 | 正反应速率的即时变化 |
+|---|---|---|
+| 降温 | 升高 | 降低 |
+| 等温膨胀使压强降低 | 降低 | 降低 |
+| 移除催化剂 | 无变化 | 降低 |
+
 ### 6.3.4 哈伯法（Haber Process）与接触法（Contact Process）的深层原理 (The Deep Principles of the Haber Process and Contact Process)
 这两个工业过程是**速率与平衡博弈**的经典案例。
 These two industrial processes are classic examples of the **trade-off between rate and equilibrium**.
@@ -282,12 +315,12 @@ $$\text{N}_2(g) + 3\text{H}_2(g) \rightleftharpoons 2\text{NH}_3(g) \quad \Delta
 - High pressure $\rightarrow$ increases rate and favors yield, but equipment costs and safety risks increase
 **条件选择的博弈逻辑**：
 - **450°C**：折中温度——既保证足够快的反应速率，又维持尚可的产率（~15% 转化率）
-- **200 atm**：高压推动平衡向氨方向移动，同时加快速率（但不过高以避免极端安全风险）
+- **20 000 kPa（约 200 atm）**：高压推动平衡向氨方向移动，同时加快速率（但不过高以避免极端安全风险）
 - **铁催化剂**：降低 $E_a$，加速达到平衡，使较低温度下的反应成为可能
 - **循环工艺**：未反应的 $\text{N}_2$ 和 $\text{H}_2$ 被回收再利用，不断分离出 $\text{NH}_3$ 使平衡持续向右移动（通过勒夏特列原理中"移走产物"的策略）
 **The Logic of Condition Selection**:
 - **450°C**: a compromise temperature — ensures a sufficiently fast reaction rate while maintaining an acceptable yield (~15% conversion)
-- **200 atm**: high pressure pushes equilibrium toward ammonia and also increases rate (but not excessively high to avoid extreme safety risks)
+- **20 000 kPa (about 200 atm)**: high pressure pushes equilibrium toward ammonia and also increases rate (but not excessively high to avoid extreme safety risks)
 - **Iron catalyst**: lowers $E_a$, accelerates reaching equilibrium, making the reaction feasible at lower temperatures
 - **Recycling process**: unreacted $\text{N}_2$ and $\text{H}_2$ are recovered and reused; $\text{NH}_3$ is continuously removed to keep the equilibrium shifting to the right (the Le Chatelier strategy of "removing products")
 **原料来源**：$\text{N}_2$ 来自空气；$\text{H}_2$ 主要来自甲烷的蒸汽重整 (steam reforming of methane)。
@@ -302,14 +335,14 @@ $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 - $\Delta n_g = 2 - (2+1) = -1$: high pressure favors $\text{SO}_3$ yield
 **条件选择**：
 - **450°C**：与哈伯法类似的折中策略
-- **2 atm（低压）**：相比哈伯法，此处采用低压而非高压。原因在于：
+- **200 kPa（约 2 atm）**：相比哈伯法，此处采用低压而非高压。原因在于：
   1. 即使在常压下，$\text{SO}_2$ 到 $\text{SO}_3$ 的转化率已可达 95% 以上（450°C 时平衡产率已很高）
   2. 高压增加了设备成本且收益甚微
   3. 后续步骤中，$\text{SO}_3$ 溶于 $\text{H}_2\text{SO}_4$ 生成发烟硫酸，不断移走产物使平衡进一步右移
 - **$\text{V}_2\text{O}_5$ 催化剂**：降低活化能，使反应在可接受的温度下顺利进行
 **Condition Selection**:
 - **450°C**: similar compromise strategy to the Haber process
-- **2 atm (low pressure)**: unlike the Haber process, low pressure is used here. Reasons:
+- **200 kPa (about 2 atm)**: unlike the Haber process, low pressure is used here. Reasons:
   1. Even at atmospheric pressure, the conversion of $\text{SO}_2$ to $\text{SO}_3$ already exceeds 95% (the equilibrium yield at 450°C is already high)
   2. High pressure increases equipment costs with negligible benefit
   3. In the subsequent step, $\text{SO}_3$ is dissolved in $\text{H}_2\text{SO}_4$ to form oleum; continuously removing the product further shifts equilibrium to the right
@@ -387,6 +420,8 @@ A **Roman numeral** after the element name states its oxidation number, e.g. iro
 - **Oxygen** is usually $-2$ ($+2$ when combined with fluorine, $-1$ in peroxides)
 - **Hydrogen** is usually $+1$ ($-1$ in metal hydrides, e.g., $\text{NaH}$)
 
+**多原子离子与括号。** Cr₂O₇²⁻ 中所有原子的氧化数之和为 −2。设每个 Cr 为 x，则 2x + 7(−2) = −2，得 x = +6。Al(NO₃)₃ 中，一个 Al³⁺ 由三个 NO₃⁻ 平衡；在单个 NO₃⁻ 中设 N 为 y，有 y + 3(−2) = −1，得 y = +5。
+
 ### 6.4.3 核心方程记忆法 (Core Mnemonic Framework for Electron Transfer in Redox)
 氧化还原中电子转移的总框架：
 $$\text{Loss of Electrons} = \text{Oxidation} \quad (\text{LEO})$$
@@ -463,7 +498,7 @@ $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{
 | **变化本质** | 物理变化 vs 化学变化 | 化学键是否断裂/形成 |
 | **反应速率** | 反应有多快？为什么？ | 碰撞频率 × 有效碰撞比例，由浓度/温度/表面积/催化剂调控 |
 | **化学平衡** | 反应能走多远？条件改变时如何？ | Le Chatelier 原理——系统向抵消扰动的方向移动 |
-| **工业应用** | 如何将原理应用于生产？ | Haber 法（450°C, 200 atm, Fe）和接触法（450°C, 2 atm, V₂O₅）体现了速率-产率-成本的工程智慧 |
+| **工业应用** | 如何将原理应用于生产？ | Haber 法（450°C, 20 000 kPa, Fe）和接触法（450°C, 200 kPa, V₂O₅）体现了速率-产率-成本的工程智慧 |
 | **氧化还原** | 电子去了哪里？ | 氧化失电子，还原得电子；氧化数变化是普适判断标准 |
 
 ---

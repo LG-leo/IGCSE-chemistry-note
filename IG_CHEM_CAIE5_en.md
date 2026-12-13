@@ -56,23 +56,9 @@ The sign convention requires emphasis on **physical intuition**:
 
 In the energy diagram for an exothermic reaction:
 
-```
-Enthalpy (H)
-  ↑
-  |    ┌──── Reactants
-  |    │
-  |    │      ↘        ──── top of the barrier
-  |    │        ↘      │
-  |    │          ↘    │  Eₐ (Activation Energy)
-  |    │            ↘  │
-  |    │              ↘│
-  |    │                ───────── Products
-  |    │                          │
-  |    └──────────────────────────┘──→ Reaction Coordinate
-  |                        ↓
-  |                    ΔH < 0
-  |                  (Energy Released)
-```
+![Exothermic profile: products below reactants](assets/images/topic5-exothermic-profile.png)
+
+R marks the reactants and P the products. Measure Eₐ up from the reactant level to the peak. Draw ΔH from the reactant level to the product level.
 
 Key features:
 - **Reactants**: The energy level at the start of the reaction
@@ -85,24 +71,9 @@ Key features:
 
 In the energy diagram for an endothermic reaction:
 
-```
-Enthalpy (H)
-  ↑
-  |                      ──── Products
-  |                     ↗│
-  |                    ↗ │
-  |                   ↗  │
-  |            ┌────↗    │  Eₐ (Activation Energy)
-  |            │  ↗      │
-  |            │↗         │
-  |    ────────┘           │
-  |    Reactants           │
-  |      │                 │
-  |      └─────────────────┴──→ Reaction Coordinate
-  |      ↑
-  |    ΔH > 0
-  |  (Energy Absorbed)
-```
+![Endothermic profile: products above reactants](assets/images/topic5-endothermic-profile.png)
+
+R marks the reactants and P the products. Measure Eₐ up from the reactant level to the peak. Draw ΔH from the reactant level to the product level.
 
 Key differences:
 - The energy level of products is **higher** than that of reactants
@@ -110,6 +81,15 @@ Key differences:
 - The top of the barrier is still the highest energy point
 
 > **Exam note**: a Paper 4 diagram only has to be labelled with **reactants, products, ΔH and Eₐ** — the name of the top of the barrier is not required.
+
+**Complete the diagram.** For A → B, forward ΔH = −35 kJ/mol and Eₐ = 90 kJ/mol. Add A, B, Eₐ and ΔH.
+
+![Unlabelled reaction profile](assets/images/topic5-blank-profile.png)
+
+<details class="note">
+<summary>Answer</summary>
+<p>A is on the higher left plateau and B is on the right. Set A at 0, the peak at +90 and B at −35. Draw Eₐ upwards from A to the peak and ΔH downwards from A to B.</p>
+</details>
 
 ---
 
@@ -120,6 +100,8 @@ Key differences:
 **Activation Energy ($E_a$)** is the **minimum energy barrier** that must be overcome for a chemical reaction to occur. More precisely, it is the **minimum kinetic energy** that reactant molecules must possess for their collisions to result in effective bond rearrangement.
 
 $$E_a = E_{\text{top of the barrier}} - E_{\text{reactants}}$$
+
+**Use the same profile in reverse.** The reverse reaction starts at the original product level and climbs to the same peak. Hence ΔH(reverse) = −ΔH(forward) and Eₐ(reverse) = Eₐ(forward) − ΔH(forward). In the diagram exercise above, reverse ΔH is +35 kJ/mol and reverse Eₐ is 90 − (−35) = +125 kJ/mol. Include both plus signs when asked for signed values.
 
 ### 5.4.2 Why is Activation Energy Necessary?
 
@@ -205,7 +187,7 @@ $$\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 
 Where:
 - $\sum E(\text{bonds broken})$ = total energy required to break all bonds in the reactants (positive, endothermic)
-- $\sum E(\text{bonds formed})$ = total energy released in forming all bonds in the products (negative, but absolute values are used in the formula)
+- The total energy released on bond formation is entered as a positive magnitude and subtracted in the equation for ΔH.
 
 Another common way of writing it:
 
@@ -248,6 +230,8 @@ $\Delta H < 0$, so this reaction is **exothermic**.
 - Forming new bonds releases 862 kJ
 - Net release of $862 - 679 = 183$ kJ of energy to the surroundings
 
+**Work backwards to find a bond energy.** For H₂(g) + Br₂(g) → 2HBr(g), take ΔH = −103 kJ/mol, E(H–H) = 436 kJ/mol and E(Br–Br) = 193 kJ/mol. For the amounts in the equation, breaking one mole each of H–H and Br–Br requires 629 kJ. Bond formation releases 629 − (−103) = 732 kJ. Two moles of H–Br bonds form, so E(H–Br) = 732 ÷ 2 = **366 kJ/mol**.
+
 ---
 
 ## 5.6 The Macroscopic Impact and Applications of Energy Change
@@ -285,7 +269,7 @@ Although endothermic reactions themselves require continuous energy input, they 
 | Exo/endothermic from the temperature change | State exo/endothermic in terms of energy transfer to or from the surroundings |
 | Read a reaction pathway diagram | Draw and label a pathway diagram (reactants, products, ΔH, $E_a$) |
 | Sign of ΔH; what activation energy is | Define activation energy; state the sign of ΔH for each type |
-| Bond-energy calculation | Calculate ΔH from bond energies |
+| Bond-energy calculation | Calculate ΔH from bond energies or use ΔH to find an unknown bond energy |
 | — | Explain ΔH in terms of bond breaking (endothermic) and bond making (exothermic) |
 
 ---
@@ -310,7 +294,7 @@ Understanding chemical energetics requires grasping the following three levels:
 - Activation energy $E_a$ is the energy threshold for a reaction to occur
 - Only molecular collisions with energy $\geq E_a$ can initiate a reaction
 - Catalysts accelerate reactions by providing a pathway with lower $E_a$
-- Temperature increases exponentially increase the proportion of effective collisions by altering the energy distribution
+- Raising the temperature increases the proportion of collisions with energy at or above the activation energy.
 
 These three levels are interconnected and build upon each other, together forming the complete theoretical system of chemical energetics. Mastering the logical relationships between them is the key to genuinely understanding chemical dynamics.
 

@@ -560,7 +560,7 @@ $$\text{CaO} + \text{SiO}_2 \rightarrow \text{CaSiO}_3$$
 
 ### Extraction of Aluminium (Electrolysis)
 
-Bauxite ($\text{Al}_2\text{O}_3$) is dissolved in molten cryolite ($\text{Na}_3\text{AlF}_6$) to lower the melting point.
+Bauxite is the ore. Purified aluminium oxide is dissolved in molten cryolite to lower the operating temperature.
 
 Cathode reaction:
 
@@ -584,6 +584,8 @@ The carbon anodes react with the oxygen produced, forming $\text{CO}_2$, so they
 
 **Purity test**: Pure water melts at 0°C and boils at 100°C. Impurities alter these physical constants.
 
+Sedimentation and filtration remove suspended solids, carbon removes tastes and odours, and chlorination kills microbes. Distilled water contains fewer chemical impurities. Ammonium salts and nitrates are fertilisers. NPK fertilisers supply nitrogen, phosphorus and potassium.
+
 ## 10.2 Composition of Air and Air Pollutants
 
 **Composition of clean, dry air**:
@@ -597,12 +599,12 @@ The carbon anodes react with the oxygen produced, forming $\text{CO}_2$, so they
 - $\text{CO}$: Incomplete combustion of carbon-containing fuels → **toxic gas**
 - Particulates: Incomplete combustion → **respiratory problems**
 - $\text{CH}_4$: Decomposition of vegetation, animal digestion → **global warming**
-- $\text{NO}_x$: Car engines (high temperature) → **acid rain, photochemical smog**
+- $\text{NO}_x$: Car engines (high temperature) → **acid rain, photochemical smog and respiratory problems**
 - $\text{SO}_2$: Combustion of fossil fuels containing sulfur compounds → **acid rain**
 
 ## 10.3 The Greenhouse Effect
 
-Greenhouse gases ($\text{CO}_2, \text{CH}_4$) **absorb and reflect** the **thermal radiation** emitted from the Earth's surface, reducing heat loss to space and causing global warming.
+CO₂ and CH₄ absorb infrared radiation emitted by the Earth and re-emit it in all directions. Some returns towards the surface, reducing energy loss to space.
 
 ## 10.4 Photosynthesis
 

@@ -181,7 +181,7 @@ Ionic equation:  Zn(s) + 2H⁺(aq) → Zn²⁺(aq) + H₂(g)
 | Ion | Reagent | Observation |
 |---|---|---|
 | CO₃²⁻ | Dilute acid (dilute HCl) | Effervescence; gas turns limewater milky |
-| SO₄²⁻ | Dilute nitric acid, then Ba(NO₃)₂ / BaCl₂ | White precipitate (insoluble in dilute acid) |
+| SO₄²⁻ | Dilute nitric acid, then Ba(NO₃)₂(aq) | White precipitate (insoluble in dilute acid) |
 | Cl⁻ | Dilute nitric acid, then AgNO₃ | White precipitate (AgCl) |
 | Br⁻ | Same | Cream precipitate (AgBr) |
 | I⁻ | Same | Yellow precipitate (AgI) |

@@ -207,7 +207,7 @@ A) O₂  B) N₂  C) CO₂  D) H₂
 
 **Q45** Which formula represents an alkane?
 A) C₅H₁₀  B) C₅H₁₂  C) C₅H₈  D) C₅H₁₀O
-**Answer: B** — alkanes: CₙH₂ₙ₊₂ → C₅H₁₂. **Trap**: A (C₅H₁₀ is an alkene — one less pair of H).
+**Answer: B** — alkanes: CₙH₂ₙ₊₂ → C₅H₁₂. **Trap**: A (C₅H₁₀ could be an open-chain alkene or a cycloalkane).
 
 **Q46** Propene decolourises bromine water because it:
 A) is a saturated hydrocarbon  B) undergoes addition across the C=C bond  C) undergoes substitution  D) evaporates

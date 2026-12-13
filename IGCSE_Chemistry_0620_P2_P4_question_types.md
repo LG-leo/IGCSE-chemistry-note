@@ -196,6 +196,7 @@
 | Link alloy properties to use | Explain why alloys are harder (different-sized atoms; layers can't slide) |
 | Conditions for rusting | Rusting needs air (oxygen) and water; forms hydrated iron(III) oxide |
 | Barrier methods | Barrier methods; galvanising; sacrificial protection (reactivity series and electron loss) |
+| Ore, reductant or electrolyte | Label blast furnace or aluminium cell; explain the roles of coke, limestone, and cryolite; write the required equations |
 
 ## T16 Water, air and pollution (syllabus 10.1, 10.3)
 
@@ -213,7 +214,7 @@
 
 | Paper 2 | Paper 4 |
 | -- | -- |
-| Greenhouse gases | Explain how CO₂ and CH₄ cause global warming (absorb, reflect, emit thermal energy; less lost to space) |
+| Greenhouse gases | Explain how CO₂ and CH₄ cause global warming (absorb and re-emit infrared radiation; some returns towards Earth, reducing heat loss to space) |
 | Photosynthesis: reactants, products | Word and symbol equation (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂); chlorophyll and light |
 | Ammonium salts and nitrates as fertilisers | NPK fertilisers: N, P, K for plant growth |
 | Nitrates/phosphates in water | They cause deoxygenation and harm aquatic life (full eutrophication details not required) |
@@ -228,7 +229,7 @@
 | Saturated vs unsaturated; bromine water test | Test to distinguish and the result |
 | Fractional distillation | Fractions: property trends (chain length, volatility, b.p., viscosity) and uses |
 | Cracking | Cracking conditions (high T, catalyst); reasons; products |
-| Alkane reactions | Combustion; monosubstitution with Cl₂ (UV light supplies Ea) |
+| Alkane reactions | Combustion; monosubstitution with Cl₂ (UV light supplies Ea); draw the distinct monochloro structures |
 | Alkene reactions | Addition with Br₂, H₂ (Ni), steam (acid catalyst); draw the product |
 
 ## T19 Alcohols, carboxylic acids and esters (syllabus 11.2, 11.6, 11.7)
@@ -249,22 +250,22 @@
 | -- | -- |
 | Define polymer/monomer; poly(ethene) | Describe addition polymerisation of ethene |
 | Addition vs condensation | Describe the differences between addition and condensation polymerisation |
-| Identify monomer/repeat unit | Deduce polymer repeat unit from monomer(s) and vice versa |
+| Identify monomer/repeat unit | Deduce polymer repeat unit from monomer(s) and vice versa; draw a connected section with the stated number of units |
 | Nylon vs polyester | Draw polyamide (diacid + diamine) and polyester (diacid + diol); structures of nylon and PET |
 | Plastics and disposal | Landfill, ocean accumulation, toxic gases on burning; PET can be recycled to monomers |
-| Proteins | Natural polyamides from amino acids; draw the amide linkage |
+| Proteins | Natural polyamides from amino acids; count distinct side chains and peptide links |
 
 ## T21 Experimental techniques and analysis (syllabus 12)
 
 | Paper 2 | Paper 4 |
 | -- | -- |
 | Name apparatus (stop-watch, thermometer, balance, burette, pipette, cylinder, gas syringe) | Name apparatus; suggest advantages/disadvantages of methods |
-| Choose a separation method | Describe/explain solvent, filtration, crystallisation, simple and fractional distillation; suggest a technique |
+| Choose a separation method | Describe/explain solvent, filtration, crystallisation, simple and fractional distillation; calculate mass remaining dissolved and mass crystallised from given solubility |
 | Interpret a chromatogram | Chromatography of coloured and colourless substances (locating agent); calculate Rf |
 | Purity | Assess purity using m.p./b.p. |
 | Gas tests | NH₃, CO₂, Cl₂, H₂, O₂, SO₂ |
 | Anion tests | Carbonate, Cl⁻/Br⁻/I⁻, nitrate (Al foil + NaOH), sulfate, sulfite |
-| Cation tests | NaOH and NH₃(aq) for Al³⁺, NH₄⁺, Ca²⁺, Cr³⁺, Cu²⁺, Fe²⁺, Fe³⁺, Zn²⁺; flame tests Li⁺, Na⁺, K⁺, Ca²⁺, Ba²⁺, Cu²⁺ |
+| Cation tests | NaOH and NH₃(aq) for Al³⁺, NH₄⁺, Ca²⁺, Cr³⁺, Cu²⁺, Fe²⁺, Fe³⁺, Zn²⁺; compare reagent in excess and reversed addition; flame tests Li⁺, Na⁺, K⁺, Ca²⁺, Ba²⁺, Cu²⁺ |
 
 ---
 

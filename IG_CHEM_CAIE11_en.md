@@ -81,6 +81,8 @@ Br-C-C-Br        H-C-C-Br
    H H             H Br
 ~~~
 
+**One composition, different connectivity.** C₃H₇OH can describe CH₃CH₂CH₂OH (propan-1-ol) or CH₃CH(OH)CH₃ (propan-2-ol). Specify the position of –OH to identify the compound. For a displayed formula, draw every C, H and O atom and every bond.
+
 ### 11.1.5 Structural Isomerism
 
 **Structural Isomers**: Compounds that have the **same molecular formula but different structural formulae**. Isomerism exists because carbon atoms can be connected in different ways.
@@ -229,6 +231,17 @@ Products: **Chloromethane** and **hydrogen chloride**.
 
 Note: the syllabus requires knowledge of the **monosubstitution** product only.
 
+**Find the monochloro products.** Keep the propane skeleton. Its two ends are equivalent and the middle carbon is a second substitution site. Replace one H by Cl at each distinct site:
+
+~~~text
+    H   H   H         H   Cl  H
+    |   |   |         |   |   |
+Cl--C---C---C--H   H--C---C---C--H
+    |   |   |         |   |   |
+    H   H   H         H   H   H
+  1-chloropropane  2-chloropropane
+~~~
+
 ---
 
 ## 11.5 Alkenes
@@ -266,6 +279,8 @@ $$\text{C}_n\text{H}_{2n+2} \rightarrow \text{C}_n\text{H}_{2n} + \text{H}_2$$
 |------|---------|
 | Ethene ($\text{C}_2\text{H}_4$) | Manufacture of poly(ethene), ethanol, ethane-1,2-diol, etc. |
 | Propene ($\text{C}_3\text{H}_6$) | Manufacture of poly(propene), propanol, etc. |
+
+**Use a given product ratio.** If C₁₀H₂₂ cracks into ethene and one alkane in a 2:1 mole ratio, put 2C₂H₄ on the product side first. Subtract four C and eight H atoms to give C₆H₁₄. The balanced equation is C₁₀H₂₂ → 2C₂H₄ + C₆H₁₄.
 
 ### 11.5.3 Distinguishing Saturated from Unsaturated — The Bromine Water Test
 
@@ -372,6 +387,8 @@ Applications of ethanol as a fuel include:
 - **Fuel additive**: Blended with petrol (e.g., E10 contains 10% ethanol, E85 contains 85% ethanol) to reduce exhaust emissions
 - **Alternative fuel**: In countries such as Brazil, ethanol is produced on a large scale from sugar cane and widely used as a vehicle fuel
 
+**Balance using the stated products.** If incomplete combustion of ethanol gives only CO and water, balance C and H first. The products contain five O atoms. Ethanol supplies one and 2O₂ supplies the other four: C₂H₅OH + 2O₂ → 2CO + 3H₂O.
+
 ### 11.6.3 Ethanol as a Solvent
 
 Because the ethanol molecule contains both a polar hydroxyl group (enabling miscibility with water) and a non-polar ethyl group (enabling dissolution of many organic substances), ethanol is an **excellent polar organic solvent**, widely used in:
@@ -453,8 +470,21 @@ $$\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \xrightarrow{\text{H}_2
 
 **Esters** have the general formula $\text{RCOOR}'$, where R comes from the carboxylic acid and R' from the alcohol. Esters typically have **pleasant, fruity odours** — the fragrances of natural fruits mostly come from ester compounds.
 
----
+**Track both sides of an ester.** Ethanoic acid and propan-2-ol form CH₃C(=O)OCH(CH₃)₂ and water. The oxygen still attaches to the alcohol’s second carbon. Work backwards by splitting –C(=O)–O– into its acid and alcohol portions. For four carbons in total, list acid:alcohol splits of 1:3, 2:2 and 3:1, then check the permitted –OH positions. The 1:3 split can use either propan-1-ol or propan-2-ol.
 
+This displayed formula shows propan-2-yl ethanoate. Locate the C=O, then follow the single-bonded O to the alcohol’s middle carbon.
+
+~~~text
+    H   O       H   H
+    |   ║       |   |
+H---C---C---O---C---C---H
+    |           |   |
+    H       H---C-H H
+                |
+                H
+~~~
+
+---
 ## 11.8 Polymers
 
 ### 11.8.1 Basic Concepts of Polymerisation
@@ -479,7 +509,7 @@ $$n\ \text{CH}_2=\text{CH}_2 \rightarrow [-\text{CH}_2-\text{CH}_2-]_n$$
 
 ### 11.8.3 Condensation Polymerisation
 
-**Definition and characteristics**: Two different types of monomers (each containing two or more reactive groups) react together, and each bond formation is accompanied by the **elimination of a small molecule** (usually water). Each step is a **condensation reaction** forming new covalent bonds.
+**Definition and characteristics**: Monomers with two or more reactive groups link together, and each bond formation is accompanied by the **elimination of a small molecule** (usually water). Each step is a **condensation reaction** forming new covalent bonds.
 
 The syllabus requires two types of condensation polymers:
 
@@ -503,7 +533,7 @@ The syllabus requires two types of condensation polymers:
 
 | Feature | Addition Polymerisation | Condensation Polymerisation |
 |---------|:----------------------:|:---------------------------:|
-| Monomer type | Unsaturated monomers with C=C double bonds | Two monomers with different functional groups |
+| Monomer type | Unsaturated monomers with C=C double bonds | Reactive groups on one or more types of monomer |
 | By-product | **None** | **Small molecule by-product** (e.g., water) |
 | Product composition | Repeat unit has the same molecular formula as the monomer, but no C=C | Composition differs from simple sum of monomers |
 | Chain growth | Through double bond opening | Through condensation between functional groups |
@@ -542,11 +572,13 @@ $$\text{H}_2\text{N}-\text{CHR}_1-\text{COOH} + \text{H}_2\text{N}-\text{CHR}_2-
 
 Multiple amino acids linked by peptide bonds form a **polypeptide chain**. Proteins consist of one or more polypeptide chains that undergo complex folding and assembly.
 
-The structure of proteins can be represented by the repeat unit:
+The common backbone can be written as follows. R can vary from residue to residue:
 
 $$[-\text{NH}-\text{CHR}-\text{CO}-]_n$$
 
 This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found in synthetic polyamides. Therefore, proteins are truly **natural polyamides**.
+
+**Count residues, distinct R groups and peptide bonds separately.** H₂N–CH(R₁)–CO–NH–CH(R₂)–CO–NH–CH(R₁)–COOH is a linear peptide with three residues and two different R groups. Its two new –C(=O)–NH– links account for two water molecules. In a displayed amino acid, bond the central C to H, R, NH₂ and C(=O)–OH.
 
 ### 11.8.7 Deducing Repeat Units
 
@@ -555,6 +587,21 @@ This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found i
 **From a polymer back to the monomer(s):** take one repeat unit out of the brackets, remove the two "joining" bonds and close the C—C back into a C=C — e.g. $[-\text{CH}_2-\text{CH}(\text{Cl})-]_n$ comes from chloroethene, $\text{CH}_2=\text{CHCl}$.
 
 **For condensation polymers:** (1) identify the two functional groups at the linkages ($-\text{COO}-$ or $-\text{CONH}-$); (2) break each linkage by adding —OH to the acid side and —H to the alcohol/amine side; (3) the two fragments are the monomers, and the —OH plus —H that were added form the water eliminated. For example, the ester linkage in PET splits into a dicarboxylic acid and a diol.
+
+**Draw a continuous two-unit section.** Connect the two units in one chain and show continuation bonds at both ends. These examples show a side group in an addition polymer and the links in a polyester. Check the bond across the boundary between units.
+
+~~~text
+    CH3      CH3
+     |        |
+–CH2–CH––CH2–CH–
+  unit 1   unit 2
+
+        O     O         O     O
+        ║     ║         ║     ║
+–O–R–O––C––S––C––O–R–O––C––S––C–
+~~~
+
+R and S are the carbon skeletons of the given diol and dicarboxylic acid. Each ester link shows the carbonyl C, double-bonded O and single-bonded O.
 
 ---
 

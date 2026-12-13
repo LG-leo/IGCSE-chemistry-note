@@ -221,7 +221,7 @@ The **end-point** is the moment when the indicator changes colour — the experi
 - **甲基橙 (Methyl orange)**：在酸性溶液中红色，在碱性溶液中黄色。终点是从红色经橙色变为黄色。
 
 **如何为给定滴定选择合适指示剂**：指示剂的变色范围必须落在**终点附近 pH 的突跃范围**内，这样颜色变化与反应恰好完全几乎同时发生；若变色范围落在突跃之外，颜色变化会早于或晚于反应终点，滴定体积即出错。
-- **Thymolphthalein**: Colourless in acidic solutions, turns blue in alkaline solutions. The end-point is from colourless to the first appearance of a stable pale blue colour.
+- **Thymolphthalein**: Colourless in acidic solutions, turns blue in alkaline solutions. When alkali is added to acid, look for the first persistent pale blue. If acid is added to alkali, the blue disappears.
 - **Methyl orange**: Red in acidic solutions, yellow in alkaline solutions. The end-point is from red, through orange, to yellow.
 操作中的关键技巧：当接近终点时，应当 **"半滴半滴"地加入**滴定剂——先打开活栓让半滴液体挂在滴定管尖端，用锥形瓶内壁接触这半滴液体，再用洗瓶冲洗内壁并摇匀。这种操作大幅提高了终点的精确定位能力。
 A key operational technique: when approaching the end-point, the titrant should be added **"half-drop by half-drop"** — first open the stopcock to let half a drop hang at the tip of the burette, touch this half-drop to the inner wall of the conical flask, then rinse the wall with deionised water and swirl. This operation significantly improves the precision of locating the end-point.
@@ -328,13 +328,13 @@ The filter paper is placed in a sealed chromatography tank, with the solvent lev
 The **$R_f$ value (Retention Factor / Retardation Factor)** is a characteristic constant describing the migration behaviour of a substance in a specific chromatographic system:
 $$R_f = \frac{\text{色斑中心到基线的距离}}{\text{溶剂前沿到基线的距离}}$$
 $R_f$ 值本质上反映了物质在**两种不混溶相之间分配**的比例。$R_f$ 总是介于 0 和 1 之间：
-The $R_f$ value essentially reflects the **proportion of the substance partitioned between two immiscible phases**. $R_f$ always lies between 0 and 1:
+The $R_f$ value describes how far a spot travels relative to the solvent front. $R_f$ always lies between 0 and 1:
 - $R_f \approx 0$：物质被强烈吸附在固定相上，几乎不随流动相移动
 - $R_f \approx 1$：物质几乎完全溶解在流动相中，随溶剂前沿一起移动
-- $R_f \approx 0.5$：物质在固定相和流动相间大致均等分配
+- $R_f \approx 0.5$：斑点走过的距离约是溶剂前沿的一半。
 - $R_f \approx 0$: The substance is strongly adsorbed to the stationary phase and hardly moves with the mobile phase
 - $R_f \approx 1$: The substance is almost completely dissolved in the mobile phase and moves with the solvent front
-- $R_f \approx 0.5$: The substance is approximately equally distributed between the stationary and mobile phases
+- $R_f \approx 0.5$: The spot travels about half as far as the solvent front
 $R_f$ 值是**系统依赖性参数**——同一个物质在不同的溶剂体系、不同的温度、不同的滤纸类型下，$R_f$ 值都不同。因此，鉴定物质时必须使用**已知标准物质 (reference standard)** 在**完全相同条件**下进行平行实验，通过对比 $R_f$ 值来确认物质身份。
 The $R_f$ value is a **system-dependent parameter** — the same substance will have different $R_f$ values under different solvent systems, temperatures, and types of filter paper. Therefore, identification of a substance requires parallel experiments using **known reference standards** under **identical conditions**, comparing $R_f$ values to confirm identity.
 
@@ -343,13 +343,25 @@ The $R_f$ value is a **system-dependent parameter** — the same substance will 
 
 ### 12.3.4 纯物质与混合物的色谱鉴别 (Chromatographic Identification of Pure Substances and Mixtures)
 在色谱图上：
-- **纯物质**：在特定条件下只产生**一个斑点**，对应唯一的 $R_f$ 值
+- **纯物质**：在该条件下观察到一个斑点，符合纯物质的表现；不同组分也可能重叠，对应唯一的 $R_f$ 值
 - **混合物**：产生**多个斑点**，每个斑点对应一个组分
 - **未知物鉴定**：如果未知物与已知标准物在相同条件下具有相同的 $R_f$ 值，则可初步判断二者为同一物质
 On a chromatogram:
-- **Pure substance**: Produces only **one spot** under specific conditions, corresponding to a single unique $R_f$ value
+- **Pure substance**: One spot is consistent with a pure substance under those conditions. Different compounds can overlap.
 - **Mixture**: Produces **multiple spots**, each spot corresponding to one component
 - **Unknown identification**: If an unknown substance and a known standard have the same $R_f$ value under identical conditions, they can be preliminarily identified as the same substance
+
+**读图练习。** 基线为 0 cm，溶剂前沿在 6.0 cm。参照 A、B 分别在 2.4、4.2 cm，未知样品两处都有斑点。
+
+~~~text
+6.0 cm |---------------------- solvent front
+4.2 cm |          ●     ●
+2.4 cm |    ●           ●
+0.0 cm |---------------------- baseline
+            A     B     ?
+~~~
+
+未知样品与 A、B 在同一条件下对齐，说明含有至少两种组分；Rf 分别为 0.40 和 0.70。
 
 ### 12.3.5 无色物质的检测原理 (Principles for Detecting Colourless Substances)
 当待分离物质本身为无色时，必须使用**定位剂 (locating agent)** 使斑点显现。定位剂的作用原理通常是**化学反应显色**——通过喷雾或浸渍使定位剂与物质反应生成有颜色的产物。（具体使用何种显色剂不作要求。）定位剂的另一个关键特性是**非选择性**——它应当能与同系列中所有成员反应，而不是只与个别物质反应。
@@ -395,6 +407,8 @@ The liquid passes through the filter paper under the influence of gravity alone.
 Crystallisation is a method for purifying solid substances from solution based on **differences in solubility**. Its core principle is that different substances exhibit different degrees of change in solubility with temperature in the same solvent.
 缓慢冷却可以获得大而纯的晶体，因为溶质分子有足够时间按热力学最稳定方式排列；快速冷却则导致细小晶体形成，甚至可能包裹杂质。
 Slow cooling yields large, pure crystals because solute molecules have sufficient time to arrange themselves in the most thermodynamically stable manner; rapid cooling results in small crystals, which may even trap impurities.
+
+**定量结晶。** 某盐在恒温下的溶解度为每 100 g 水可溶 40 g 盐。某溶液含 24 g 盐。蒸发到剩 60 g 水时达到饱和（24 ÷ 40 × 100）；若最后只剩 30 g 水，最多仍溶解 12 g（40 × 30 ÷ 100），析出 12 g（24 − 12）。先识别题目给的是每份溶剂的溶解度，还是每份溶液的浓度。
 
 ### 12.4.5 简单蒸馏 (Simple Distillation)
 简单蒸馏是利用**沸点差异**分离**液体与不挥发性固体**或**沸点相差很大（经验上约 $40^\circ\text{C}$ 以上，非考纲数值）的两种液体**的技术。其物理原理如下：
@@ -594,6 +608,8 @@ $$\text{Zn(OH)}_2(s) + 4\text{NH}_3(aq) \rightarrow [\text{Zn(NH}_3)_4]^{2+}(aq)
 $\text{Zn}^{2+}$ 与 $\text{Al}^{3+}$ 均可溶于过量 $\text{NaOH}$，但 $\text{Zn}^{2+}$ 溶于过量氨水而 $\text{Al}^{3+}$ 不溶，这是区分二者的关键。
 Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but $\text{Zn}^{2+}$ dissolves in excess ammonia while $\text{Al}^{3+}$ does not — this is the key distinction between them.
 
+**比较滴加顺序。** 少量氨水滴入 Zn²⁺ 溶液时形成白色 Zn(OH)₂ 沉淀；继续加氨水至过量，沉淀溶解。反过来把很少量 Zn²⁺ 滴入已有过量氨的溶液，可能看不到沉淀。若问 Cr³⁺ 与氨水的产物，写“灰绿色的氢氧化铬(III)沉淀”，把颜色和化合物名称都写出。
+
 ### 12.5.4 焰色测试 (Flame Tests) — 观察与判断
 
 **操作**：把**铂丝或镍铬丝**蘸取**浓盐酸**后灼烧，直至火焰无色（以此洗净金属丝），再蘸取样品（或其溶液），伸入无色火焰中，记录火焰颜色。
@@ -676,6 +692,8 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 **The Trade-off between Specificity and Sensitivity**: An ideal identification reaction should possess both **high specificity** (only the target ion produces the phenomenon) and **high sensitivity** (detectable even in trace amounts). In practice, multiple mutually corroborating reactions are often required.
 > **结语**：Topic 12 (Experimental Techniques and Chemical Analysis) 是整个 IGCSE Chemistry 中实践性最强、与日常化学实验联系最紧密的板块。从最基本的测量原理，到精密的滴定分析，再到系统的离子鉴定方案，每一项技术背后都蕴含着深刻的物理化学原理——**分配平衡** ($R_f$ 值的本质)、**沉淀-溶解平衡**（离子鉴定的基础）、**酸碱质子转移**（滴定与指示剂的灵魂）、以及**原子能级跃迁**（焰色测试的物理根源）。理解这些原理的内在逻辑，远比机械记忆操作步骤更为重要——它让你在面对任何未知样品时，都能从第一性原理出发，设计出可靠的鉴定方案。
 > **Concluding Remarks**: Topic 12 (Experimental Techniques and Chemical Analysis) is the most practically oriented section of the entire IGCSE Chemistry syllabus and the one most closely connected to everyday laboratory chemistry. From the most fundamental principles of measurement, through precise titration analysis, to systematic ion identification schemes, every technique is underpinned by profound physicochemical principles — **partition equilibrium** (the essence of $R_f$ values), **precipitation-dissolution equilibrium** (the basis of ion identification), **acid-base proton transfer** (the soul of titration and indicators), and **atomic energy level transitions** (the physical origin of flame tests). Understanding the internal logic of these principles is far more important than rote memorisation of operational procedures — it equips you, when faced with any unknown sample, to design a reliable identification scheme starting from first principles.
+
+**综合题按证据作答。** 每项取新样。淡紫色火焰支持存在 K⁺；加 MgCO₃ 放气且该气体使石灰水变浑浊，支持原液呈酸性，因为碳酸根来自所加试剂；稀硝酸酸化后加 Ba(NO₃)₂(aq) 出现白色沉淀，支持存在 SO₄²⁻。沉淀净离子式为 Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)。
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 

@@ -53,7 +53,7 @@ Comparisons and decisions involving **cost, efficiency, pollution, and sustainab
 
 | Combination | Topics involved | Comparison dimensions |
 |------|---------|---------|
-| Hydrogen as a fuel | 4.1 + 4.2 + 10.3 | Electrolysis of water gives H₂ with no CO₂ emission; a hydrogen–oxygen fuel cell gives water as the only chemical product; compare with petrol on cost, storage and CO₂ output |
+| Hydrogen as a fuel | 4.1 + 4.2 + 10.3 | Life-cycle CO₂ emissions from making H₂ by electrolysis depend on the electricity source; a hydrogen–oxygen fuel cell gives water as the only chemical product; compare with petrol on cost, storage and CO₂ output |
 | Plastic disposal options | 11.8 + 10.3 | Landfill, accumulation in oceans, toxic gases from burning, or converting PET back into monomers and re-polymerising |
 | Rust prevention methods | 4.1 + 9.5 + 9.3 | Electroplating (aesthetic but complex) vs sacrificial protection (reliable but needs a more reactive metal) vs alloying (permanent but changes material properties) |
 | Fuel selection | 4.2 + 11.3 + 11.6 | Hydrogen (zero carbon but hard to store) vs petrol (high energy density but polluting) vs ethanol from fermentation (renewable but competes with food) |
@@ -82,7 +82,7 @@ Given a series of test results on an unknown → deduce the components → write
 
 | Test result chain | Topics involved | Deduced conclusion | Ionic equation to write |
 |-----------|---------|---------|---------|
-| Flame test **yellow** (Na⁺) + acidified AgNO₃ gives a **white** precipitate (Cl⁻) + acid gives a gas that turns limewater **milky** (CO₃²⁻) | 12.5 | Mixture contains NaCl and Na₂CO₃ | $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$ |
+| Flame test **yellow** (Na⁺) + acidified AgNO₃ gives a **white** precipitate (Cl⁻) + acid gives a gas that turns limewater **milky** (CO₃²⁻) | 12.5 | Na⁺, Cl⁻ and CO₃²⁻ are present | $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$ |
 | NaOH gives a **white** precipitate that **dissolves in excess NaOH** (amphoteric) + no characteristic flame colour + the precipitate is **insoluble in excess ammonia** | 12.5 | Al³⁺ (Zn²⁺ would dissolve in excess ammonia) | $\text{Al}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Al(OH)}_3(s)$ |
 | NaOH gives a **red-brown** precipitate (Fe³⁺) + yellow flame (Na⁺) | 12.5 | Fe³⁺ and Na⁺ present (e.g. a mixture of FeCl₃ and NaCl) | $\text{Fe}^{3+}(aq) + 3\text{OH}^-(aq) \rightarrow \text{Fe(OH)}_3(s)$ |
 | Acid gives a gas that turns limewater **milky** + a fresh portion acidified with dilute nitric acid then treated with aqueous Ba(NO₃)₂ gives a **white** precipitate insoluble in acid | 12.5 | Contains CO₃²⁻ and SO₄²⁻ (e.g. Na₂CO₃ + Na₂SO₄) | $\text{CO}_3^{2-}(aq) + 2\text{H}^+(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g)$; $\text{Ba}^{2+}(aq) + \text{SO}_4^{2-}(aq) \rightarrow \text{BaSO}_4(s)$ |
@@ -154,6 +154,12 @@ Any experiment with repeated measurements can require **designing a data table**
 | Water of crystallisation determination | 7.3 + 12.1 | Columns for the successive masses of the crucible and contents | Heat to constant mass, then calculate the differences |
 
 ---
+
+**Past-paper-style applications**
+
+- Quantitative crystallisation (Topics 3 and 12): calculate how much solute stays dissolved from the water remaining and the solubility. Subtract that from the original solute mass to find the mass of crystals.
+- Displacement matrix (Topic 9): each positive result establishes a pairwise order. Combine these orders. An untested cell gives no evidence of no reaction.
+- Protein structures (Topic 11): count distinct R groups, then count new peptide links. Each new link forms one water molecule.
 
 ## 1️⃣2️⃣ Combinations Linked by "Error Analysis and Experimental Improvement"
 

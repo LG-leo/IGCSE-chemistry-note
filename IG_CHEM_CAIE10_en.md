@@ -107,6 +107,8 @@ $$\text{Cl}_2(aq) + \text{H}_2\text{O}(l) \rightleftharpoons \text{HCl}(aq) + \t
 
 The chlorine species formed in the water, mainly hypochlorous acid ($\text{HOCl}$), kills bacteria, viruses and other pathogens, so chlorination is the step that makes the drinking water microbiologically safe.
 
+**Choose a treatment from the problem.** Use sedimentation and filtration for suspended solids, activated carbon for tastes and odours, and chlorination to kill harmful microbes. To assess whether a liquid is pure water, compare its melting and boiling points with 0 °C and 100 °C at standard atmospheric pressure. Anhydrous copper(II) sulfate turning blue shows that water is present.
+
 ---
 
 ## 10.2 Fertilisers
@@ -318,7 +320,7 @@ Catalytic converters installed in vehicle exhaust systems use precious metals su
   $$2\text{CO} + \text{O}_2 \xrightarrow{\text{catalyst}} 2\text{CO}_2$$
 - **Oxidising unburnt hydrocarbons**: Converting them to $\text{CO}_2$ and $\text{H}_2\text{O}$
 
-By **simultaneously carrying out oxidation and reduction reactions**, the catalytic converter converts three major pollutants into harmless substances, making it a key technology for controlling vehicle exhaust emissions.
+By **simultaneously carrying out oxidation and reduction reactions**, the catalytic converter converts several pollutants into products of lower immediate toxicity, making it a key technology for controlling vehicle exhaust emissions.
 
 **(2) Using Low-Sulfur Fuels**
 
@@ -347,6 +349,8 @@ In this reaction:
 - **$\text{NO}$ is reduced** to $\text{N}_2$ (reduction)
 - This is a **redox reaction**, with the catalyst surface providing active sites for reactant adsorption and reaction
 
+**Link the source to the converter products.** Incomplete combustion of hydrocarbons produces toxic CO. In a hot engine, nitrogen and oxygen in the air react to form NO. In the catalytic converter, CO reacts with NO to form CO₂ and N₂. Two effects of nitrogen oxides besides acid rain are photochemical smog and respiratory problems.
+
 ### 10.3.6 Photosynthesis — The Key Link in the Carbon Cycle
 
 Photosynthesis is one of the most important chemical reactions on Earth. It converts **inorganic carbon** ($\text{CO}_2$) into **organic carbon** (glucose) while releasing oxygen. This process forms the core of the **Carbon Cycle**.
@@ -374,7 +378,7 @@ This is a **highly endothermic** reaction, with energy supplied by sunlight.
 | Test for water | Tests for water (anhydrous CuSO₄ / CoCl₂); purity from m.p. and b.p. |
 | What natural water contains | Beneficial and harmful substances in natural water |
 | Water treatment steps | Sedimentation, filtration, carbon, chlorination |
-| Greenhouse gases | Explain how CO₂ and CH₄ cause global warming (absorb, reflect and emit thermal energy; less lost to space) |
+| Greenhouse gases | Explain how CO₂ and CH₄ cause global warming (absorb and re-emit infrared radiation; less lost to space) |
 | Photosynthesis | Word and symbol equation; chlorophyll and light |
 | Fertilisers | Ammonium salts and nitrates; NPK supplying N, P and K for plant growth |
 | Nitrates and phosphates in water | Deoxygenation and harm to aquatic life (eutrophication details not required) |

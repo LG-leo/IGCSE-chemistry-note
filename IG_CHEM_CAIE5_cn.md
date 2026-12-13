@@ -55,40 +55,9 @@ The sign convention requires emphasis on **physical intuition**:
 ### 5.3.2 放热反应的能量图 (Energy Diagram for Exothermic Reactions)
 在放热反应的能量图中：
 In the energy diagram for an exothermic reaction:
-```
-焓 (H)
-  ↑
-  |    ┌──── 反应物 (Reactants)
-  |    │
-  |    │      ↘        ──── 能垒最高点
-  |    │        ↘      │
-  |    │          ↘    │  Eₐ (活化能)
-  |    │            ↘  │
-  |    │              ↘│
-  |    │                ───────── 生成物 (Products)
-  |    │                          │
-  |    └──────────────────────────┘──→ 反应坐标
-  |                        ↓
-  |                    ΔH < 0
-  |                  (能量释放)
-```
-```
-Enthalpy (H)
-  ↑
-  |    ┌──── Reactants
-  |    │
-  |    │      ↘        ──── top of the barrier
-  |    │        ↘      │
-  |    │          ↘    │  Eₐ (Activation Energy)
-  |    │            ↘  │
-  |    │              ↘│
-  |    │                ───────── Products
-  |    │                          │
-  |    └──────────────────────────┘──→ Reaction Coordinate
-  |                        ↓
-  |                    ΔH < 0
-  |                  (Energy Released)
-```
+![放热反应途径：生成物低于反应物](assets/images/topic5-exothermic-profile.png)
+
+R 表示反应物，P 表示生成物。图中的 Eₐ 从反应物水平向上量到峰顶；ΔH 从反应物水平指向生成物水平。
 关键特征标记：
 - **反应物（Reactants）**：反应起始的能量水平
 - **生成物（Products）**：反应结束的能量水平（低于反应物）
@@ -105,42 +74,9 @@ Key features:
 ### 5.3.3 吸热反应的能量图 (Energy Diagram for Endothermic Reactions)
 在吸热反应的能量图中：
 In the energy diagram for an endothermic reaction:
-```
-焓 (H)
-  ↑
-  |                      ──── 生成物 (Products)
-  |                     ↗│
-  |                    ↗ │
-  |                   ↗  │
-  |             ┌────↗   │  Eₐ (活化能)
-  |             │  ↗     │
-  |             │↗       │
-  |       ──────┘        │
-  |    反应物             │
-  |      │               │
-  |      └───────────────┴────→ 反应坐标
-  |      ↑
-  |    ΔH > 0
-  |  (能量吸收)
-```
-```
-Enthalpy (H)
-  ↑
-  |                      ──── Products
-  |                     ↗│
-  |                    ↗ │
-  |                   ↗  │
-  |             ┌────↗   │  Eₐ (Activation Energy)
-  |             │  ↗     │
-  |             │↗       │
-  |       ──────┘        │
-  |    Reactants         │
-  |      │               │
-  |      └───────────────┴──→ Reaction Coordinate
-  |      ↑
-  |    ΔH > 0
-  |  (Energy Absorbed)
-```
+![吸热反应途径：生成物高于反应物](assets/images/topic5-endothermic-profile.png)
+
+R 表示反应物，P 表示生成物。图中的 Eₐ 从反应物水平向上量到峰顶；ΔH 从反应物水平指向生成物水平。
 关键区别：
 - 生成物能量水平**高于**反应物
 - $\Delta H$ 为**正值**
@@ -152,12 +88,23 @@ Key differences:
 - $\Delta H$ is **positive**
 - The top of the barrier is still the highest energy point
 
+**补图自测。** 正反应 A → B 的 ΔH = −35 kJ/mol，Eₐ = 90 kJ/mol。在图上补 A、B、Eₐ 和 ΔH。
+
+![未标注的反应能量图](assets/images/topic5-blank-profile.png)
+
+<details class="note">
+<summary>参考答案</summary>
+<p>A 在较高的左平台，B 在右平台。以 A 为 0，峰在 +90，B 在 −35。Eₐ 向上从 A 指到峰，ΔH 向下从 A 指到 B。</p>
+</details>
+
 ## 5.4 活化能（Activation Energy）—— 反应发生的能量门槛 (Activation Energy — The Energy Threshold for Reactions)
 
 ### 5.4.1 活化能的本质定义 (The Essential Definition of Activation Energy)
 **活化能（Activation Energy, $E_a$）** 是使化学反应能够发生所**必须克服的最小能量障碍**。更精确地说，它是反应物分子必须具备的**最低动能**，使其碰撞能够导致有效的化学键重组。
 **Activation Energy ($E_a$)** is the **minimum energy barrier** that must be overcome for a chemical reaction to occur. More precisely, it is the **minimum kinetic energy** that reactant molecules must possess for their collisions to result in effective bond rearrangement.
 $$E_a = E_{\text{top of the barrier}} - E_{\text{reactants}}$$
+
+**同一反应路径的逆向计算。** 逆反应从原生成物水平出发，峰顶仍在同一高度。因此 ΔH(逆) = −ΔH(正)，Eₐ(逆) = Eₐ(正) − ΔH(正)。上例的逆反应 ΔH 为 +35 kJ/mol，Eₐ 为 90 − (−35) = +125 kJ/mol。若题目要求带符号，两个值都写出正号。
 
 ### 5.4.2 为什么需要活化能？ (Why is Activation Energy Necessary?)
 这是化学中一个深刻的问题：如果放热反应在能量上是有利的（生成物能量更低），为什么反应不会自动发生？答案在于**动力学障碍（kinetic barrier）**。
@@ -248,10 +195,10 @@ For a chemical reaction, bonds in the reactants are **broken**, and bonds in the
 $$\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 其中：
 - $\sum E(\text{bonds broken})$ = 断裂所有反应物化学键所需的总能量（正值，吸热）
-- $\sum E(\text{bonds formed})$ = 形成所有生成物化学键所释放的总能量（负值，但公式中用绝对值代入）
+- $\sum E(\text{bonds formed})$ = 生成物成键时释放的总能量。以正数代入，并从断键吸收量中减去
 Where:
 - $\sum E(\text{bonds broken})$ = total energy required to break all bonds in the reactants (positive, endothermic)
-- $\sum E(\text{bonds formed})$ = total energy released in forming all bonds in the products (negative, but absolute values are used in the formula)
+- The total energy released on bond formation is entered as a positive magnitude and subtracted in the equation for ΔH.
 另一种常见的写法是：
 Another common way of writing it:
 $$\Delta H = \sum (\text{reactant bond energies}) - \sum (\text{product bond energies})$$
@@ -297,6 +244,8 @@ $\Delta H < 0$, so this reaction is **exothermic**.
 - Input 679 kJ to break the old bonds in the reactants
 - Forming new bonds releases 862 kJ
 - Net release of $862 - 679 = 183$ kJ of energy to the surroundings
+
+**反求一种键能。** H₂(g) + Br₂(g) → 2HBr(g)，取 ΔH = −103 kJ/mol、E(H–H) = 436 kJ/mol、E(Br–Br) = 193 kJ/mol。按配平方程，断一份 H–H 和一份 Br–Br，吸收 629 kJ；成键释放量为 629 − (−103) = 732 kJ。生成两份 H–Br 键，因此该键能是 732 ÷ 2 = **366 kJ/mol**。这里的 732 kJ 是按方程所写比例完全反应时的能量释放量。
 
 ## 5.6 能量变化的宏观影响与应用 (The Macroscopic Impact and Applications of Energy Change)
 
@@ -360,7 +309,7 @@ Understanding chemical energetics requires grasping the following three levels:
 - 活化能 $E_a$ 是反应发生的能量门槛
 - 只有能量 $\geq E_a$ 的分子碰撞才能引发反应
 - 催化剂通过提供更低 $E_a$ 的路径来加速反应
-- 温度升高通过改变能量分布来指数级增加有效碰撞比例
+- 温度升高改变粒子的能量分布，具有足够能量发生反应的碰撞所占比例增加
 
 这三个层次相互联系、层层递进，共同构成了化学能量学的完整理论体系。掌握它们的内在逻辑关系，是真正理解化学动力学的关键所在。
 

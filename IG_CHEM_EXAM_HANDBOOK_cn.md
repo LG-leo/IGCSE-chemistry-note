@@ -295,7 +295,7 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 | $\text{O}_2$ | Glowing splint | Relights |
 | $\text{CO}_2$ | Limewater | Turns milky |
 | $\text{NH}_3$ | Damp red litmus paper | Turns blue |
-| $\text{Cl}_2$ | Damp litmus paper | Turns red then bleaches |
+| $\text{Cl}_2$ | Damp litmus paper | Bleaches |
 | $\text{SO}_2$ | Acidified $\text{KMnO}_4$ | Purple decolourised |
 
 ### C.3 工业重要反应 (Important industrial reactions)
@@ -414,7 +414,7 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 |------|---------|---------|
 | $\text{Li}^+$ | **深红色（crimson）** | Li = red |
 | $\text{Na}^+$ | **黄色** | Na = sodium lamp = yellow |
-| $\text{K}^+$ | **淡紫色（lilac）** | K = purple（透过蓝色钴玻璃观察）|
+| $\text{K}^+$ | **淡紫色（lilac）** | 考纲颜色为淡紫色|
 | $\text{Ca}^{2+}$ | **砖红色** | Ca = brick |
 | $\text{Ba}^{2+}$ | **苹果绿** | Ba = green |
 | $\text{Cu}^{2+}$ | **蓝绿色** | Cu = blue-green |
@@ -423,7 +423,7 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 |------|---------|---------|
 | $\text{Li}^+$ | **Crimson** | Li = red |
 | $\text{Na}^+$ | **Yellow** | Na = sodium lamp = yellow |
-| $\text{K}^+$ | **Lilac** | K = purple (view through cobalt glass) |
+| $\text{K}^+$ | **Lilac** | Syllabus colour: lilac |
 | $\text{Ca}^{2+}$ | **Brick red** | Ca = brick |
 | $\text{Ba}^{2+}$ | **Apple green** | Ba = green |
 | $\text{Cu}^{2+}$ | **Blue-green** | Cu = blue-green |
@@ -594,7 +594,7 @@ $$\boxed{\text{I}^- > \text{Br}^- > \text{Cl}^- > \text{OH}^- > \text{SO}_4^{2-}
 | Iodine at r.t.p. | **Grey-black solid** |
 | Anhydrous $\text{CuSO}_4$ + water | White → **blue** |
 | Anhydrous $\text{CoCl}_2$ + water | Blue → **pink** |
-| $\text{Cl}_2$ bleaching litmus paper | Red → **white** (turns red first, then bleaches) |
+| $\text{Cl}_2$ bleaching litmus paper | Bleaches to **white** |
 | $\text{SO}_2$ + acidified $\text{KMnO}_4$ | **Purple → colourless** |
 | Bromine water + alkene | **Orange-brown → colourless** |
 | Potassium iodide + oxidising agent | **Colourless → brown/yellow** |

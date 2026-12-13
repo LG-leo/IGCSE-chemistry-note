@@ -19,7 +19,7 @@ Any experiment producing **data changing with time or conditions** can be combin
 
 - Heating curve (1.1) + latent heat + kinetic particle theory explanation (1.2)
 - Rate curves (6.2) + comparing curves at different temperatures / concentrations + collision theory
-- Titration curve (7.1) + indicator selection + inference of pKa at half-neutralisation point (weak acid)
+- Titration readings (12.2) + endpoint volume + concentration calculation (3.3)
 - Solubility curve (3.3 / 7.3) + choice of crystallisation method
 - Cooling curve (5.1) + supercooling + heat released on crystallisation
 
@@ -28,7 +28,7 @@ Any two different experimental methods can be compared for advantages and disadv
 
 - Measuring reaction rate: gas-syringe method vs balance method vs photometric method (6.2 + 12.1)
 - Salt preparation: titration vs excess-solid method vs precipitation (7.3 + 12.2 / 12.4)
-- Testing water purity: boiling point vs chromatography vs ion tests (10.1 + 12.5)
+- Assessing water purity from melting and boiling points; distinguish this from chemical tests for the presence of water (10.1 + 12.5)
 - Gas tests: identification flow for different gases (12.5) with equations (e.g. CO₂ with limewater vs absorbing into NaOH solution and weighing)
 
 ## 4️⃣ Combinations linked through "industrial / environmental decisions"
@@ -50,8 +50,8 @@ Given a structural diagram, deduce properties, then match to uses.
 ## 6️⃣ Combinations linked through "ion-test logic trees"
 Given a series of test results on an unknown, deduce its composition (12.5), then write the equations (3.1 / 7.1), or use it to explain a reaction (6.4).
 
-- Unknown salt + flame test (Na⁺) + precipitate (Cl⁻ → white AgCl) + gas (CO₃²⁻) → identified as a mixture of NaCl and Na₂CO₃
-- Unknown solution + precipitate on adding alkali which dissolves in excess (Al³⁺ / Zn²⁺) + no flame colour → possibly Zn²⁺
+- Unknown salt + flame test (Na⁺) + precipitate (Cl⁻ → white AgCl) + gas that turns limewater milky after adding acid (CO₃²⁻) → evidence of Na⁺, Cl⁻ and CO₃²⁻; identify individual salts only if other evidence is given
+- Unknown solution + precipitate on adding alkali which dissolves in excess (Al³⁺ / Zn²⁺) + no flame colour → Al³⁺ or Zn²⁺; test a fresh portion with excess aqueous ammonia to distinguish them
 
 ## 7️⃣ Combinations linked through "prediction from periodic table position"
 Given the behaviour of an unknown element (e.g. reaction with water, type of compound formed), use its position in the Periodic Table to predict its other properties and compare with known elements.
@@ -85,6 +85,12 @@ Any experiment producing multiple readings may require designing a results table
 - Titration (12.2) + handling anomalous results: discard inconsistent burette readings, average only concordant ones
 - Temperature-change measurement (5.1) + table design: initial/final temperature and temperature rise, units °C, reading precision matched to the apparatus
 
+**Past-paper-style applications**
+
+- Quantitative crystallisation (Topics 3 and 12): calculate how much solute stays dissolved from the water remaining and the solubility. Subtract that from the original solute mass to find the mass of crystals.
+- Displacement matrix (Topic 9): each positive result establishes a pairwise order. Combine these orders. An untested cell gives no evidence of no reaction.
+- Protein structures (Topic 11): count distinct R groups, then count new peptide links. Each new link forms one water molecule.
+
 ## 1️⃣2️⃣ Combinations linked through "error analysis and experimental improvements"
 Any quantitative experiment can require calculating percentage error, distinguishing systematic vs random error, and suggesting improvements.
 
@@ -111,7 +117,7 @@ Given a flow chart from raw material to product (with some steps missing), compl
 
 - Bauxite → alumina → aluminium (9.6): electrolysis of molten alumina (cryolite added to lower the melting point and reduce energy cost)
 - Crude oil → fractional distillation → cracking → polymers (11.3 / 11.8): product and conditions for each step
-- Ammonia → nitric acid / fertilisers (10.2 / 10.3): Haber process linked to Contact process, multi-step catalytic oxidation
+- Blast furnace (9.6): link the carbon monoxide used to reduce iron oxide with the burning of coke and the subsequent reaction with carbon dioxide.
 
 ## 1️⃣6️⃣ Combinations linked through "physical vs chemical tests for identification"
 Given a mixture or unknown substance, first separate/distinguish by physical methods, then confirm by chemical tests.

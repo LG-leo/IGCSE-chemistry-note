@@ -1,7 +1,7 @@
 # IGCSE Chemistry 0620 — 考点总清单 Key Points Checklist（双语 Bilingual）
 
-> **说明 Notes**：本清单仅列出考纲考点，一一列举，不做原理展开。ⓒ = Core（必考）；ⓔ = Extended（拓展，仅 Extended 路线考生需掌握）。按官方大纲 12 大主题组织。
-> This checklist lists every syllabus point only, with no expansion. ⓒ = Core (compulsory); ⓔ = Extended / Supplement (required only for the Extended route). Organised by the 12 official syllabus topics.
+> **说明 Notes**：本清单按考纲主题整理复习条目，不做原理展开。ⓒ = Core（必考）；ⓔ = Supplement（Extended 路线需掌握的补充内容）。按官方大纲 12 大主题组织。
+> This checklist organises revision points by syllabus topic, with no expansion. ⓒ = Core (compulsory); ⓔ = Extended / Supplement (required only for the Extended route). Organised by the 12 official syllabus topics.
 
 ---
 
@@ -209,16 +209,20 @@
 
 ## Topic 9: Metals — 金属
 
-- [ ] ⓒ 金属的物理性质（导电、导热、延展性、光泽、高密度）—— physical properties of metals
+- [ ] ⓒ 金属与非金属：比较导热、导电、可锻性、延展性、熔点和沸点 —— compare thermal and electrical conductivity, malleability, ductility, melting and boiling points
 - [ ] ⓒ 金属用途与性质的对应 —— matching metal uses to properties
-- [ ] ⓒ 合金：定义与例子（钢、黄铜、青铜）—— alloys: definition and examples (steel, brass, bronze)
+- [ ] ⓒ 合金为金属与其他元素的混合物；黄铜（铜、锌）、不锈钢（铁与铬、镍、碳等）；识别合金示意图并解释不锈钢餐具的选材 —— define alloys, identify brass/stainless steel and alloy diagrams, relate stainless steel to cutlery
+- [ ] ⓔ 不同大小的原子使金属层较难滑动，解释合金的硬度和强度 —— explain alloy hardness and strength from the disruption of layers
 - [ ] ⓒ 反应活性序：K Na Ca Mg Al C Zn Fe H Cu Ag Au —— the reactivity series (including carbon and hydrogen)
-- [ ] ⓒ 用活性序预测反应是否发生（置换、与酸反应）—— predicting reactions using the reactivity series
+- [ ] ⓒ 金属与冷水、水蒸气、稀盐酸、氧气的反应；由实验数据推断活泼性 —— metal reactions and ordering from experimental results
+- [ ] ⓔ 水溶液中的金属置换与形成阳离子的倾向；氧化膜导致铝表现不活泼 —— explain displacement by cation formation and aluminium passivation
 - [ ] ⓒ 铁生锈的条件：水 + 氧气，缺一不可 —— rusting requires both water and oxygen
-- [ ] ⓒ 防锈方法：涂层、镀锌、牺牲阳极保护、合金 —— rust prevention: coating, galvanising, sacrificial protection, alloys
+- [ ] ⓒ 涂漆、涂油、包塑，隔绝氧气或水 —— barrier methods: painting, greasing and plastic coating
+- [ ] ⓔ 镀锌作屏障及牺牲保护；结合反应性与电子得失解释 —— galvanising, sacrificial protection and electron loss
 - [ ] ⓒ 金属提取原则：活性序在碳之上用电解，在碳之下用碳还原 —— extraction: above carbon → electrolysis; below carbon → reduction with carbon
 - [ ] ⓒ 高炉炼铁：原料（铁矿石、焦炭、石灰石、热空气）及各自作用 —— blast furnace: raw materials and their roles
-- [ ] ⓒ 铝的提取：电解熔融氧化铝 + 冰晶石（降熔点）—— extraction of aluminium: electrolysis of molten Al₂O₃ with cryolite
+- [ ] ⓒ 铝土矿是铝的主要矿石；铝用电解法提取 —— bauxite is the main ore; aluminium is extracted by electrolysis
+- [ ] ⓔ 冰晶石的作用、两极半方程、碳阳极消耗；高炉五步的化学方程式 —— cryolite, half-equations, carbon-anode consumption and the five blast-furnace equations
 - [ ] ⓒ 贵金属（金、银）天然存在 —— unreactive metals (gold, silver) found native
 - [ ] ⓒ 金属回收的环境意义 —— environmental benefits of recycling metals
 
@@ -227,10 +231,10 @@
 ## Topic 10: Chemistry of the Environment — 环境化学
 
 ### Water — 水
-- [ ] ⓒ 天然水的净化：沉降、过滤、氯化消毒 —— purification of water: sedimentation, filtration, chlorination
-- [ ] ⓒ 暂时硬度与永久硬度：成因与区别 —— temporary vs permanent hardness: causes and differences
-- [ ] ⓒ 硬水的软化：煮沸（暂时）、添加碳酸钠 —— softening hard water: boiling (temporary), adding sodium carbonate
-- [ ] ⓒ 水的纯度检验：沸点、对无水硫酸铜变蓝 —— testing purity of water: boiling point, anhydrous CuSO₄ turns blue
+- [ ] ⓒ 水处理：沉降和过滤除固体，碳除异味，氯化杀死微生物 —— sedimentation, filtration, carbon treatment and chlorination
+- [ ] ⓒ 天然水可含溶解氧、金属化合物、塑料、污水、有害微生物、硝酸盐、磷酸盐；区分益处与危害 —— constituents of natural water, their benefits and hazards
+- [ ] ⓒ 蒸馏水含较少化学杂质，适合做实验 —— distilled water contains fewer chemical impurities than tap water
+- [ ] ⓒ 有水：无水 CoCl₂ 蓝→粉红，或无水 CuSO₄ 白→蓝。纯度：比较熔点和沸点 —— chemical tests for water and physical tests for its purity
 
 ### Fertilisers — 化肥
 - [ ] ⓒ 氮、磷、钾（NPK）肥的作用 —— roles of nitrogen, phosphorus and potassium (NPK) fertilisers
@@ -244,8 +248,10 @@
 - [ ] ⓒ 污染物对健康的危害 —— health effects of pollutants
 - [ ] ⓒ 酸雨：成因（SO₂、NOₓ）与危害 —— acid rain: causes (SO₂, NOₓ) and effects
 - [ ] ⓒ 减少污染：催化转化器、洗气装置 —— reducing pollution: catalytic converters, scrubbing
-- [ ] ⓒ 温室效应与气候变化：CO₂ 的来源与影响 —— greenhouse effect and climate change: sources and effects of CO₂
-- [ ] ⓒ 碳循环：光合作用、呼吸、燃烧、分解 —— the carbon cycle: photosynthesis, respiration, combustion, decomposition
+- [ ] ⓒ CO₂ 和 CH₄ 的来源、气候影响和减排策略 —— sources of CO₂/CH₄, climate effects and mitigation
+- [ ] ⓔ 温室效应：吸收和再发射热辐射，减少热量向太空散失；解释 NOₓ 的形成与催化去除 —— greenhouse mechanism; formation and catalytic removal of nitrogen oxides
+- [ ] ⓒ 光合作用的文字方程式、叶绿素与光能 —— photosynthesis word equation, chlorophyll and light
+- [ ] ⓔ 光合作用的符号方程式 —— photosynthesis symbol equation
 - [ ] ⓒ 完全燃烧与不完全燃烧 —— complete vs incomplete combustion
 
 ---
@@ -254,50 +260,53 @@
 
 ### Fundamentals — 基础
 - [ ] ⓒ 碳的四价成键特性 —— carbon's four covalent bonds
-- [ ] ⓒ 同系列的定义与特征 —— definition and features of a homologous series
+- [ ] ⓒ 同系列成员有同一官能团和相似化学性质 —— define a homologous series
+- [ ] ⓔ 同系列同通式、相邻成员相差 CH₂、物理性质有趋势 —— general formula, CH₂ increment and physical trends
 - [ ] ⓒ 通式：烷烃 CₙH₂ₙ₊₂、烯烃 CₙH₂ₙ、醇 CₙH₂ₙ₊₁OH、羧酸 CₙH₂ₙ₊₁COOH —— general formulae: alkanes, alkenes, alcohols, carboxylic acids
 - [ ] ⓒ 官能团：C=C、–OH、–COOH —— functional groups: C=C, –OH, –COOH
 - [ ] ⓒ 饱和与不饱和 —— saturated vs unsaturated
-- [ ] ⓒ 化学式类型：分子式、结构式、显示式 —— molecular, structural and displayed formulae
-- [ ] ⓒ 同分异构体：定义与简单例子 —— isomers: definition and simple examples
+- [ ] ⓒ 画和读显示式，表示所有原子和键 —— draw and interpret displayed formulae
+- [ ] ⓔ 结构式说明原子的连接方式 —— structural formulae specify connectivity
+- [ ] ⓔ 同分异构体：定义与简单例子 —— isomers: definition and simple examples
 - [ ] ⓒ 命名：meth/eth/prop/but 前缀 + 后缀 —— naming: meth/eth/prop/but prefixes + suffixes
-- [ ] ⓒ 有机化合物由名称写结构式、由结构式写名称 —— formula ↔ name conversions
+- [ ] ⓔ 命名并绘制最多四个碳的指定非支链有机物（含位置异构体），及范围内的酯 —— name/draw specified unbranched compounds up to C₄ and the prescribed esters
 
 ### Fuels — 燃料
 - [ ] ⓒ 石油分馏：利用沸点差异的物理分离 —— fractional distillation of petroleum (physical separation by boiling point)
-- [ ] ⓒ 各馏分及用途：LPG、汽油、煤油、柴油、润滑油、石蜡、沥青 —— fractions and uses: LPG, petrol, kerosene, diesel, lubricating oil, wax, bitumen
+- [ ] ⓒ 馏分及用途：炼厂气供暖烹饪、汽油供汽车、石脑油作化工原料、煤油作航空燃料、柴油供柴油机、燃料油供船舶及供暖、润滑油馏分制润滑剂/蜡/抛光剂、沥青铺路 —— uses of all eight petroleum fractions
 - [ ] ⓒ 裂化：目的（长链 → 短链、提高汽油产量）—— cracking: purpose
-- [ ] ⓔ 热裂化与催化裂化的对比 —— thermal vs catalytic cracking
+- [ ] ⓒ 高温、催化剂裂化长链烷烃，可制取烯烃和氢气 —— cracking at high temperature with a catalyst
 
 ### Alkanes — 烷烃
 - [ ] ⓒ 烷烃的燃烧反应 —— combustion of alkanes
-- [ ] ⓒ 烷烃与卤素的取代反应（紫外光条件）—— substitution with halogens (UV light)
+- [ ] ⓒ 烷烃可与氯发生取代 —— alkanes can react with chlorine
+- [ ] ⓔ UV 提供活化能；定义取代并画单氯产物 —— UV provides activation energy; define substitution and draw monochloro products
 - [ ] ⓒ 烷烃相对不活泼 —— relative unreactivity of alkanes
 
 ### Alkenes — 烯烃
-- [ ] ⓒ 烯烃的加成反应：加氢、加卤素、加水 —— addition reactions: hydrogenation, halogenation, hydration
+- [ ] ⓔ 烯烃与溴、氢气（Ni）、水蒸气（酸催化剂）加成并画产物 —— addition reactions and product structures
 - [ ] ⓒ 溴水检验 C=C：橙棕色 → 无色 —— test for C=C with bromine water (orange-brown → colourless)
-- [ ] ⓒ 加成聚合：单体 → 聚合物 —— addition polymerisation (monomer → polymer)
-- [ ] ⓒ 由聚合物推单体、由单体推聚合物 —— deduce monomer from polymer and vice versa
+- [ ] ⓒ 乙烯加成聚合成聚乙烯 —— addition polymerisation of ethene
+- [ ] ⓔ 由聚合物推单体、由单体推聚合物 —— deduce monomer from polymer and vice versa
 
 ### Alcohols — 醇
 - [ ] ⓒ 乙醇的制备：发酵法（糖 + 酵母）—— fermentation (sugar + yeast)
 - [ ] ⓒ 乙烯水合法制乙醇（工业路线）—— hydration of ethene (industrial route)
 - [ ] ⓒ 乙醇的燃烧（作燃料）—— combustion of ethanol (as fuel)
-- [ ] ⓒ 乙醇氧化生成羧酸 —— oxidation of ethanol to carboxylic acid
+- [ ] ⓔ 乙醇用酸化 KMnO₄ 或经细菌氧化得到乙酸 —— ethanol oxidation to ethanoic acid
 - [ ] ⓒ 乙醇作溶剂 —— ethanol as a solvent
 
 ### Carboxylic Acids — 羧酸
 - [ ] ⓒ 羧酸的弱酸性 —— weak acidity of carboxylic acids
-- [ ] ⓒ 酯化反应：羧酸 + 醇 → 酯 + 水（浓 H₂SO₄ 催化）—— esterification (carboxylic acid + alcohol → ester + water, conc. H₂SO₄)
+- [ ] ⓔ 酯化反应：羧酸 + 醇 → 酯 + 水（浓 H₂SO₄ 催化）—— esterification (carboxylic acid + alcohol → ester + water, conc. H₂SO₄)
 
 ### Polymers — 聚合物
 - [ ] ⓔ 缩合聚合：双官能团单体、放出小分子 —— condensation polymerisation (bifunctional monomers, small molecule eliminated)
 - [ ] ⓒ 塑料的环境问题：不可降解、焚烧污染 —— environmental issues of plastics (non-biodegradable, toxic fumes when burned)
-- [ ] ⓒ 塑料回收 —— recycling plastics
-- [ ] ⓒ 天然聚合物：蛋白质、淀粉、脂肪 —— natural polymers: proteins, starch, fats
-- [ ] ⓒ 氨基酸 → 蛋白质（聚酰胺）—— amino acids → proteins (polyamides)
-- [ ] ⓒ 葡萄糖 → 淀粉 / 纤维素 —— glucose → starch / cellulose
+- [ ] ⓔ PET 可转回单体再聚合 —— PET can be converted back to monomers and re-polymerised
+- [ ] ⓔ 由二羧酸与二胺/二醇推断尼龙/聚酯；识别酰胺键、酯键和重复单元 —— derive polyamides/polyesters and identify their linkages and repeat units
+- [ ] ⓔ 蛋白质为天然聚酰胺；画氨基酸和含肽键的链段 —— proteins as natural polyamides; draw amino acids and peptide links
+
 
 ---
 
@@ -319,7 +328,7 @@
 
 ### Chromatography — 色谱法
 - [ ] ⓒ 色谱法原理：不同组分在固定相/流动相中分配不同 —— principle of chromatography (different partitioning between stationary and mobile phases)
-- [ ] ⓒ Rf 值计算 —— calculating Rf values
+- [ ] ⓔ Rf 值计算；无色物质使用显色剂 —— calculate Rf and use a locating agent for colourless substances
 - [ ] ⓒ 色谱法判断纯度与混合物分离 —— using chromatography to test purity and separate mixtures
 
 ### Separation and Purification — 分离与提纯
@@ -331,16 +340,17 @@
 - [ ] ⓒ 分离方法的选择依据 —— choosing the correct separation technique
 
 ### Identification of Ions and Gases — 离子与气体检验
-- [ ] ⓒ 气体检验：H₂（爆鸣）、O₂（带火星木条复燃）、CO₂（石灰水变浑浊）、NH₃（湿润红色石蕊变蓝）、Cl₂（湿润淀粉碘化钾试纸变蓝）、SO₂（酸性高锰酸钾褪色）—— gas tests: H₂, O₂, CO₂, NH₃, Cl₂, SO₂
-- [ ] ⓒ 焰色反应：Li（红）、Na（黄）、K（紫，透过蓝色钴玻璃）、Ca（砖红）、Cu（蓝绿）—— flame tests: Li, Na, K, Ca, Cu
-- [ ] ⓒ 加 NaOH 检验阳离子：Cu²⁺（蓝沉淀）、Fe²⁺（绿沉淀）、Fe³⁺（红棕沉淀）、Al³⁺（白沉淀，过量溶解）、NH₄⁺（加热放出氨气）—— cations with NaOH: Cu²⁺, Fe²⁺, Fe³⁺, Al³⁺, NH₄⁺
+- [ ] ⓒ 气体检验：H₂ 点燃木条爆鸣，O₂ 带火星木条复燃，CO₂ 石灰水浑浊，NH₃ 湿润红色石蕊变蓝，Cl₂ 湿润石蕊褪色，SO₂ 使酸化高锰酸钾褪色 —— standard tests for the six gases
+- [ ] ⓒ 焰色：Li 红、Na 黄、K 淡紫、Ca 橙红、Ba 淡绿、Cu 蓝绿 —— flame tests for Li⁺, Na⁺, K⁺, Ca²⁺, Ba²⁺ and Cu²⁺
+- [ ] ⓒ 用少量和过量 NaOH(aq) / NH₃(aq) 区分 Al³⁺、Ca²⁺、Cr³⁺、Cu²⁺、Fe²⁺、Fe³⁺、Zn²⁺；NH₄⁺ 加 NaOH 温热检验放出的氨 —— cation tests with a few drops and then excess reagent; ammonium test
 - [ ] ⓒ 碳酸根检验：加酸 → 气体使石灰水变浑浊 —— carbonate test (acid → CO₂ → limewater)
-- [ ] ⓒ 硫酸根检验：加硝酸酸化 + BaCl₂ → 白色沉淀 —— sulfate test (acidified BaCl₂ → white precipitate)
+- [ ] ⓒ 硫酸根：稀硝酸酸化，再加硝酸钡溶液，白色沉淀 —— sulfate test: dilute nitric acid then aqueous barium nitrate
+- [ ] ⓒ 亚硫酸根：酸化高锰酸钾由紫色变无色 —— sulfite: acidified potassium manganate(VII) decolourises
 - [ ] ⓒ 卤离子检验：加 AgNO₃ + 稀硝酸 → Cl⁻（白）、Br⁻（浅黄）、I⁻（黄）—— halide tests (AgNO₃ + dilute nitric acid)
 - [ ] ⓒ 硝酸根检验：加铝粉 + NaOH 加热 → 氨气 —— nitrate test (aluminium + NaOH, heat → ammonia)
-- [ ] ⓒ 使用考试提供的定性分析表 —— using the qualitative analysis notes provided in the exam
+- [ ] ⓒ Paper 5/6 提供定性分析说明表 —— qualitative analysis notes are supplied in Papers 5 and 6
 
 ---
 
-*本清单覆盖 IGCSE Chemistry 0620 / 0971 全部考纲考点。备考时可逐条勾选自查。*
-*This checklist covers all syllabus points for IGCSE Chemistry 0620 / 0971. Tick each point as you master it.*
+*本清单按 IGCSE Chemistry 0620 考纲组织。备考时可逐条勾选自查。*
+*This checklist follows the IGCSE Chemistry 0620 syllabus. Tick each point as you master it.*

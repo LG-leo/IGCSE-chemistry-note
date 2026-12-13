@@ -111,6 +111,17 @@ $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\tex
 
 等体积、等物质的量浓度的盐酸和乙酸均为一元酸，完全中和所需 NaOH 的量相同。完全中和 1 mol H₂SO₄ 则需 2 mol NaOH。
 
+**从酸名推阴离子和盐名。**
+
+| 酸 | 对应阴离子 | 写盐的英文名称时使用 |
+|---|---|---|
+| HCl 盐酸 | Cl⁻ | chloride |
+| HNO₃ 硝酸 | NO₃⁻ | nitrate |
+| H₂SO₄ 硫酸（完全中和） | SO₄²⁻ | sulfate |
+| CH₃COOH 乙酸（部分电离） | CH₃COO⁻ | ethanoate |
+
+例如钙与乙酸反应时，Ca²⁺ 与两个 CH₃COO⁻ 配成 Ca(CH₃COO)₂，名称为乙酸钙（calcium ethanoate）。
+
 ## 7.2 氧化物的分类——元素性质的体现 (Classification of Oxides — A Manifestation of Elemental Properties)
 氧化物的酸碱性是元素**金属性/非金属性**的直接体现。
 The acidity/basicity of oxides is a direct reflection of an element's **metallic/non-metallic character**.
@@ -155,6 +166,12 @@ The $\text{Al-O}$ bond in $\text{Al}_2\text{O}_3$ has **partial covalent** chara
 - When reacting with an alkali: $\text{Al}_2\text{O}_3$ acts as an **acid**, reacting with $\text{OH}^-$ to form **aluminate ($\text{AlO}_2^-$)** and water
 $$\text{Al}_2\text{O}_3 + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2\text{O} \quad (\text{acts as base})$$
 $$\text{Al}_2\text{O}_3 + 2\text{OH}^- \rightarrow 2\text{AlO}_2^- + \text{H}_2\text{O} \quad (\text{acts as acid})$$
+
+**由题给离子写符号方程式。** 若题目给出 Na⁺ 和 ZnO₂²⁻，先用 2 个 Na⁺ 配 1 个 ZnO₂²⁻，得 Na₂ZnO₂。若题目改问 ZnO 与稀硝酸，盐由 Zn²⁺ 与 NO₃⁻ 组成。先确定 Zn(NO₃)₂，再配平并标物态：
+
+ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
+
+检查式中的 2 同时满足硝酸根数目与水中的两个氢原子。若题目给定一种复合阴离子，按题给符号配比。
 
 ## 7.3 盐的制备——溶解性与反应路径 (Preparation of Salts — Solubility and Reaction Pathways)
 
@@ -259,6 +276,13 @@ Whether a salt is soluble or not is decided by the **general solubility rules fo
 - Observing the endpoint: when $\text{CO}_2$ bubbles are no longer produced, the reaction is complete
 - Excess carbonate is removed by filtration
 
+**定量结晶。** 某盐在固定温度的溶解度为每 100 cm³ 水可溶解 40 g。起初 24 g 盐完全溶解在 100 cm³ 水中。设蒸发时盐没有流失，始终在同一温度下比较溶解上限：
+1. 剩余水量降到 24 ÷ 40 × 100 = 60 cm³ 时，溶液刚达到饱和，继续蒸发便开始析晶。
+2. 若剩余水量降到 35 cm³，余液中可溶的盐为 40 × 35 ÷ 100 = 14 g。
+3. 由初始溶液析出的晶体为 24 − 14 = 10 g。
+
+这道题的单位按**水的体积**给出。如果题目用每 100 cm³ 溶液，直接按**溶液体积**代入对应数据。
+
 ### 7.3.3 不可溶性盐的制备——沉淀法 (Preparation of Insoluble Salts — The Precipitation Method)
 **沉淀法 (Precipitation)** 的核心原理：将两种可溶性盐在水中混合，使目标离子结合成**不溶性盐**析出。
 The core principle of **precipitation**: mix two soluble salts in water so that the target ions combine to form an **insoluble salt** that precipitates out.
@@ -279,6 +303,10 @@ The complete operational procedure of precipitation:
 4. **Filtration** to collect the precipitate
 5. **Washing** the precipitate (using deionized water to remove residual soluble impurities)
 6. **Drying** the precipitate (in an oven at low temperature or air-dried naturally)
+
+**从目标沉淀选择原料。** 纸笔题若要求生成 BaSO₄，先分别找含 Ba²⁺ 和 SO₄²⁻ 的可溶盐，例如 Ba(NO₃)₂ 和 Na₂SO₄。BaCO₃ 本身难溶，不能作为这道题的可溶钡盐。净离子式为 Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)。若问从混合物得到纯固体，可按“过滤收集→用少量蒸馏水洗涤以除去可溶杂质→干燥”写。
+
+**跨章应用：少量氨水与过量氨水。** 题给 Zn²⁺ 时，少量氨水可出现白色 Zn(OH)₂ 沉淀，过量氨水使它重新溶解。把少量 Zn²⁺ 溶液直接滴入过量氨水时，可能看不到持久的沉淀。Cr³⁺ 与少量氨水形成灰绿色 Cr(OH)₃。检验表见 Topic 12。
 
 ### 7.3.4 结晶水与含水盐的深度分析 (Deep Analysis of Water of Crystallisation and Hydrated Salts)
 **水合 (Hydration)**：某些离子化合物在结晶过程中，将水分子**以固定比例**结合到晶体结构中。这些水分子并非"湿的"水，而是以氢键或配位键**化学结合**在晶格中。
@@ -318,6 +346,15 @@ The **•** here does not represent a multiplication sign for a chemical bond, b
 2. $m(\text{H}_2\text{O}) = 2.50 - 1.60 = 0.90$ g, so $n(\text{H}_2\text{O}) = 0.90 \div 18.0 = 5.00 \times 10^{-2}$ mol
 3. $x = n(\text{H}_2\text{O}) \div n(\text{CuSO}_4) = (5.00 \times 10^{-2}) \div (1.00 \times 10^{-2}) = 5.0$
 
+**由颜色反推水合状态。**
+
+| 无水盐 | 加水前 | 加水后 | 如何恢复无水盐 |
+|---|---|---|---|
+| CuSO₄ | 白色 | 蓝色 | 加热除去结晶水 |
+| CoCl₂ | 蓝色 | 粉红色 | 加热除去结晶水 |
+
+若给出“蓝色无水氯化物遇水变粉红”，线索指向 CoCl₂，所含金属是钴。若题问水合晶体的式子，写 CoCl₂·6H₂O。颜色变化可作为检验水存在的证据，水的其他检验见 Topic 10。
+
 ### 7.3.5 中和反应的离子方程式 (The Ionic Equation for Neutralisation)
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 强酸都提供 $\text{H}^+$，强碱都提供 $\text{OH}^-$，**旁观离子**不参与反应；因此这一个方程式可代表所有强酸-强碱中和，详见 §7.5.1。
@@ -354,8 +391,8 @@ The four key elements of titration:
 **Reading the burette**: the burette has a reversed scale (the 0 mark is at the top), and the liquid surface forms a meniscus. When reading, the eye must be level with the **lowest point of the meniscus** to avoid **parallax error**.
 **半滴操作**：接近终点时，应采用"半滴"操作——谨慎旋转活塞，使滴定管尖端出现半滴溶液但不完全滴落，用锥形瓶内壁触碰使其进入反应体系。这在颜色变化极其敏锐的反应中至关重要。
 **Half-drop operation**: near the end-point, use the "half-drop" technique — carefully rotate the stopcock so that half a drop hangs at the burette tip without falling, then touch the inner wall of the conical flask so it enters the reaction system. This is crucial in reactions where the colour change is extremely sensitive.
-**终点确认**：当锥形瓶中溶液在**摇匀后**出现持久的颜色变化（通常为粉红色或黄色，取决于指示剂），且再加半滴会使颜色明显加深时，即为终点。在滴定前应先进行**粗滴定 (Rough Titration)** 来大致确定终点体积范围，再进行 2-3 次**精滴定 (Accurate Titrations)**。
-**End-point confirmation**: the end-point is reached when the solution in the conical flask shows a **persistent colour change after swirling** (usually pink or yellow depending on the indicator), and one more half-drop noticeably deepens the colour. Before the accurate titrations, a **rough titration** should first be performed to find the approximate end-point volume, followed by 2–3 **accurate titrations**.
+**终点确认**：当锥形瓶中溶液在**摇匀后**出现持久的颜色变化（颜色由指示剂和滴定方向决定）时即可记录终点。在滴定前应先进行**粗滴定 (Rough Titration)** 来大致确定终点体积范围，再进行 2-3 次**精滴定 (Accurate Titrations)**。
+**End-point confirmation**: the end-point is reached when the solution in the conical flask shows a **persistent colour change after swirling** (the colour depends on the indicator and titration direction). Before the accurate titrations, a **rough titration** should first be performed to find the approximate end-point volume, followed by 2–3 **accurate titrations**.
 
 ### 7.4.3 滴定计算的化学计量学基础 (The Stoichiometric Basis of Titration Calculations)
 对于反应 $a\text{Acid} + b\text{Base} \rightarrow \text{products}$：
@@ -471,14 +508,14 @@ By **Le Chatelier's Principle**:
 - 碱式色：**黄色**（pH > 4.4）
 - 变色区间：pH 3.1 – 4.4
 - 适用滴定：强酸-弱碱滴定、强酸-强碱滴定
-- 注意：在碱性溶液中呈黄色，不是橙色——"甲基橙"的名称来自其在中性附近的过渡色（橙色），而非其任一端的稳定色
+- 注意：在碱性溶液中呈黄色，不是橙色——"甲基橙"的名称来自其在酸性变色范围内的过渡色（橙色），而非其任一端的稳定色
 **Methyl Orange**:
 - Chemical nature: an azo dye, a weak base (its sodium salt ionises in aqueous solution)
 - Acid colour: **red** (pH < 3.1)
 - Base colour: **yellow** (pH > 4.4)
 - Colour-change interval: pH 3.1 – 4.4
 - Suitable titrations: strong acid – weak base, strong acid – strong base
-- Note: in alkaline solution it is yellow, not orange — the name "methyl orange" comes from its transitional colour (orange) near neutrality, not the stable colour at either end
+- Note: in alkaline solution it is yellow, not orange — the name "methyl orange" comes from its orange colour within its acidic transition range, not the stable colour at either end
 **其他指示剂**：实验室中有时也用酚酞（酸中无色、碱中粉红），但它**不是**本考纲列出的指示剂——考纲只列石蕊、百里酚酞、甲基橙。
 **Other indicators.** Phenolphthalein (colourless in acid, pink in alkali) is sometimes met in the laboratory, but it is **not** one of the indicators named in this syllabus — those are litmus, thymolphthalein and methyl orange.
 **石蕊 (Litmus)**：
@@ -507,6 +544,8 @@ By **Le Chatelier's Principle**:
 The universal indicator is not a single compound but a **carefully formulated mixture of several indicators**. Its design principle is based on **cooperative colour change** — each component indicator changes colour successively in a different pH interval, producing an overall continuous colour gradient from red to purple. A typical universal indicator formulation includes methyl orange, methyl red and bromothymol blue, etc.
 万能指示剂的优势在于提供了**半定量的 pH 信息**——通过与标准色卡比对，可以估测 pH 值精确到约 0.5 个单位。
 The advantage of the universal indicator is that it provides **semi-quantitative pH information** — by comparing with a standard colour chart, the pH can be estimated to about 0.5 of a unit.
+
+**判断滴定的变色方向。** 酸从滴定管加入装有碱液的锥形瓶时，百里酚酞从蓝色变为无色。甲基橙起始呈黄色，随酸加入变为橙色附近的终点色；加过量酸会进一步变红。把酸和碱的位置互换时，颜色变化方向也要按初态重新判断。万能指示剂在多个 pH 区间连续变色，难以提供容易重复判断的单一终点。
 
 ## ★ Topic 7 核心思想总结
 

@@ -185,7 +185,7 @@ According to Le Chatelier's principle:
 
 The **end-point** is the moment when the indicator changes colour — the experimentally observed sign that the reaction is just complete. The method of determining the end-point varies depending on the type of indicator:
 
-- **Thymolphthalein**: Colourless in acidic solutions, turns blue in alkaline solutions. The end-point is from colourless to the first appearance of a stable pale blue colour.
+- **Thymolphthalein**: Colourless in acidic solutions, turns blue in alkaline solutions. When alkali is added to acid, look for the first persistent pale blue. If acid is added to alkali, the blue disappears.
 - **Methyl orange**: Red in acidic solutions, yellow in alkaline solutions. The end-point is from red, through orange, to yellow.
 
 **Choosing a suitable indicator**: the indicator must change colour **within the sharp pH change at the end-point** (the near-vertical section of the titration curve), so that the colour change and the complete reaction almost coincide. If the indicator changes outside that range, the colour change comes before or after the reaction is complete and the titre is wrong.
@@ -278,11 +278,11 @@ The **$R_f$ value (Retention Factor / Retardation Factor)** is a characteristic 
 
 $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled by solvent front}}$$
 
-The $R_f$ value essentially reflects the **proportion of the substance partitioned between two immiscible phases**. $R_f$ always lies between 0 and 1:
+The $R_f$ value describes how far a spot travels relative to the solvent front. $R_f$ always lies between 0 and 1:
 
 - $R_f \approx 0$: The substance is strongly adsorbed to the stationary phase and hardly moves with the mobile phase
 - $R_f \approx 1$: The substance is almost completely dissolved in the mobile phase and moves with the solvent front
-- $R_f \approx 0.5$: The substance is approximately equally distributed between the stationary and mobile phases
+- $R_f \approx 0.5$: The spot travels about half as far as the solvent front
 
 The $R_f$ value is a **system-dependent parameter** — the same substance will have different $R_f$ values under different solvent systems, temperatures, and types of filter paper. Therefore, identification of a substance requires parallel experiments using **known reference standards** under **identical conditions**, comparing $R_f$ values to confirm identity.
 
@@ -291,9 +291,21 @@ The $R_f$ value is a **system-dependent parameter** — the same substance will 
 ### 12.3.4 Chromatographic Identification of Pure Substances and Mixtures
 
 On a chromatogram:
-- **Pure substance**: Produces only **one spot** under specific conditions, corresponding to a single unique $R_f$ value
+- **Pure substance**: One spot is consistent with a pure substance under those conditions. Different compounds can overlap.
 - **Mixture**: Produces **multiple spots**, each spot corresponding to one component
 - **Unknown identification**: If an unknown substance and a known standard have the same $R_f$ value under identical conditions, they can be preliminarily identified as the same substance
+
+**Read a chromatogram.** The baseline is at 0 cm and the solvent front is at 6.0 cm. Standards A and B have spots at 2.4 and 4.2 cm respectively. The unknown has a spot at both heights.
+
+~~~text
+6.0 cm |---------------------- solvent front
+4.2 cm |          ●     ●
+2.4 cm |    ●           ●
+0.0 cm |---------------------- baseline
+            A     B     ?
+~~~
+
+The unknown matches A and B under these conditions and contains at least two components. Their Rf values are 0.40 and 0.70.
 
 ### 12.3.5 Principles for Detecting Colourless Substances
 
@@ -338,6 +350,8 @@ The liquid passes through the filter paper under the influence of gravity alone.
 Crystallisation is a method for purifying solid substances from solution based on **differences in solubility**. Its core principle is that different substances exhibit different degrees of change in solubility with temperature in the same solvent.
 
 Slow cooling yields large, pure crystals because solute molecules have sufficient time to arrange themselves in the most thermodynamically stable manner; rapid cooling results in small crystals, which may even trap impurities.
+
+**Calculate crystallisation.** At a fixed temperature, 100 g of water can dissolve 40 g of a salt. A solution contains 24 g of that salt. It reaches saturation when 60 g of water remains (24 ÷ 40 × 100). When just 30 g of water remains, 12 g stays dissolved (40 × 30 ÷ 100) and 12 g crystallises (24 − 12). Check whether the data refer to the amount of solvent or the amount of solution.
 
 ### 12.4.5 Simple Distillation
 
@@ -537,6 +551,8 @@ $$\text{Zn(OH)}_2(s) + 4\text{NH}_3(aq) \rightarrow [\text{Zn(NH}_3)_4]^{2+}(aq)
 
 Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but $\text{Zn}^{2+}$ dissolves in excess ammonia while $\text{Al}^{3+}$ does not — this is the key distinction between them.
 
+**Compare the order of addition.** Adding a little aqueous ammonia to Zn²⁺ solution forms a white Zn(OH)₂ precipitate. Adding excess ammonia dissolves it. If a small amount of Zn²⁺ is added to a solution already containing excess ammonia, no precipitate may be visible. For Cr³⁺ with aqueous ammonia, “a grey-green precipitate of chromium(III) hydroxide” gives both the colour and the compound name.
+
 ### 12.5.4 Flame Tests — Observations and Interpretation
 
 **Procedure**: dip a **platinum or nichrome wire** in **concentrated hydrochloric acid**, heat it in the flame until the flame is colourless (this cleans the wire), then dip the wire in the sample (or its solution), hold it in the non-luminous flame and record the flame colour.
@@ -623,6 +639,8 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 ---
 
 > **Concluding Remarks**: Topic 12 (Experimental Techniques and Chemical Analysis) is the most practically oriented section of the entire IGCSE Chemistry syllabus and the one most closely connected to everyday laboratory chemistry. From the most fundamental principles of measurement, through precise titration analysis, to systematic ion identification schemes, every technique is underpinned by profound physicochemical principles — **partition equilibrium** (the essence of $R_f$ values), **precipitation-dissolution equilibrium** (the basis of ion identification), **acid-base proton transfer** (the soul of titration and indicators), and **atomic energy level transitions** (the physical origin of flame tests). Understanding the internal logic of these principles is far more important than rote memorisation of operational procedures — it equips you, when faced with any unknown sample, to design a reliable identification scheme starting from first principles.
+
+**Answer from the evidence.** Use a fresh portion for each test. A lilac flame is evidence of K⁺. If added MgCO₃ releases a gas that turns limewater milky, the original solution is acidic; the carbonate came from the reagent. A white precipitate after acidifying with dilute nitric acid and adding Ba(NO₃)₂(aq) supports the presence of SO₄²⁻. The net ionic equation is Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s).
 
 ## Paper 2 / Paper 4 Question Types
 

@@ -518,6 +518,10 @@ def render_page(entry: dict, lines: list, problems: Problems, stats: dict,
 
     title = (title or entry.get("nav") or Path(entry["dest"]).stem).strip()
     body = "\n".join(lines) + "\n"
+    # Topic sources are at the repository root, while generated pages can be nested.
+    depth = len(Path(entry["dest"]).parent.parts)
+    body = re.sub(r"(!\[[^]\n]*\]\()(?=assets/)",
+                  lambda match: match[1] + "../" * depth, body)
     lang = entry["group"] if entry["group"] in ("cn", "en") else None
     head = front_matter(title, describe(lines, "%s · IGCSE Chemistry 0620" % title, lang))
 

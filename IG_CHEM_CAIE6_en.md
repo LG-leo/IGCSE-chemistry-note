@@ -76,7 +76,7 @@ Temperature's effect on rate is a **deep energy effect**, encompassing two level
 
 **Level One**: Average particle kinetic energy increases $\rightarrow$ particles move faster $\rightarrow$ collision frequency increases (linear effect)
 
-**Level Two** (**dominant factor**): More particles acquire energy $\geq E_a$ $\rightarrow$ proportion of effective collisions increases **exponentially**
+**Level Two**: More particles acquire energy $\geq E_a$ $\rightarrow$ a greater proportion of collisions meet the activation energy
 
 #### (5) Catalysts — The Pathway-Changing Dimension
 
@@ -93,6 +93,14 @@ $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With
 Regarding **enzymes** as biological catalysts: enzymes exhibit high specificity (lock-and-key model or induced-fit model for substrate binding to the active site). The optimum temperature and optimum pH of an enzyme are determined by the thermal stability of the enzyme protein's three-dimensional structure. Exceeding the optimal conditions leads to enzyme **denaturation** — irreversible destruction of the enzyme's three-dimensional structure and loss of activity.
 
 **The chain for every factor**: a change in concentration, pressure or surface area alters the **frequency of collisions**, while a change in temperature or the addition of a catalyst alters the **proportion of collisions with energy $\geq E_a$** (the proportion of effective collisions) — either way the **rate** changes.
+
+**Compare collision frequency and the energy threshold.** Change one condition at a time.
+
+| Change | Frequency of particle collisions | Proportion of collisions meeting the activation energy |
+|---|---|---|
+| Increase reactant concentration at constant temperature | Increases | Approximately unchanged |
+| Raise the temperature | Increases | Increases |
+| Add a catalyst at constant temperature | Approximately unchanged in the course model | Increases because the alternative pathway has lower activation energy |
 
 ### 6.2.3 Deep Principles of Measuring Reaction Rates
 
@@ -145,6 +153,17 @@ The fundamental idea of rate measurement is to track **the change in concentrati
 - At the same temperature and pressure, equal amounts of CaCO₃ give equal final volumes if enough HCl is present and all gas is collected. At completion, n(CO₂) = min[n(CaCO₃), n(HCl)/2]. With 0.010 mol CaCO₃ at r.t.p., 0.010 mol HCl gives 120 cm³ of CO₂, whereas 0.020 mol HCl gives 240 cm³. Check the limiting reactant before attributing a lower plateau to gas loss.
 - Powdered $\text{CaCO}_3$ gives the steepest initial gradient and reaches the final volume soonest.
 
+**Sketch a second gas-volume curve.** A and B use the same amount of a limiting reactant. B reacts at a higher temperature. Both gas volumes are measured at the same temperature and pressure. B starts steeper and levels off sooner. Both curves have the same final volume. At a specified time, draw a tangent and use two points on that tangent to find ΔV/Δt.
+
+| Time / s | 0 | 10 | 20 | 30 | 40 | 60 | 70 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Gas collected in A / cm³ | 0 | 15 | 29 | 40 | 47 | 50 | 50 |
+| Gas collected in B / cm³ | 0 | 32 | 46 | 50 | 50 | 50 | 50 |
+
+![Faster and slower gas-volume curves reaching the same final volume](assets/images/topic6-rate-curves.png)
+
+**Hydrogen peroxide decomposition.** The concentration of H₂O₂ is highest at the start and falls as it reacts, lowering the collision frequency. When decomposition is complete the H₂O₂ has been used up. If a flask with a cotton-wool plug is weighed, its mass decreases as oxygen escapes. For a higher temperature, explain the higher average kinetic energy, higher collision frequency and larger proportion of collisions meeting the activation energy.
+
 ---
 
 ## 6.3 Reversible Reactions and Chemical Equilibrium
@@ -154,10 +173,10 @@ The fundamental idea of rate measurement is to track **the change in concentrati
 Not all reactions proceed to completion. **Reversible reactions** are fundamentally characterized by the fact that the forward and reverse directions **can occur simultaneously under the same conditions**; the reaction does not go to "completion" but instead tends toward a **dynamic equilibrium** state.
 
 The symbol $\rightleftharpoons$ represents reversibility, which is fundamentally different from the usual reaction arrow $\rightarrow$:
-- $\rightarrow$: The reaction proceeds **almost completely** to the right; reactants are nearly exhausted
+- $\rightarrow$: Shows the direction written in the equation. Actual conversion requires evidence about the conditions or measurements.
 - $\rightleftharpoons$: The reaction proceeds **in both directions**; reactants and products coexist
 
-The microscopic essence of reversibility: when the energy state of the product molecules is sufficiently close to that of the reactants, collisions between product molecules can also trigger the reverse reaction — i.e., the activation energy for the reverse reaction is not infinitely large.
+Read reversibility from the ⇌ arrow. Read whether the forward reaction is endothermic or exothermic from the sign of its ΔH.
 
 **Hydrated ⇌ anhydrous (limited to copper(II) sulfate and cobalt(II) chloride):** heating blue $\text{CuSO}_4\cdot5\text{H}_2\text{O}$ drives off the water and leaves white anhydrous $\text{CuSO}_4$, and adding water turns it blue again; heating pink $\text{CoCl}_2\cdot6\text{H}_2\text{O}$ gives blue anhydrous $\text{CoCl}_2$, and adding water turns it pink again.
 
@@ -227,6 +246,18 @@ Increasing the concentration of a substance = disrupting the equilibrium concent
 
 Catalysts **simultaneously and equally** lower the activation energies of both forward and reverse reactions, thus proportionally accelerating both forward and reverse rates. They help the system **reach equilibrium faster**, but **do not change the equilibrium position** (the equilibrium concentrations of the substances are unchanged).
 
+**Check the instant of compression before considering the new equilibrium.** When gas containing brown NO₂ is compressed, the same number of NO₂ molecules immediately occupy a smaller volume, deepening the colour. The N₂O₄(g) ⇌ 2NO₂(g) equilibrium subsequently shifts towards the side with fewer moles of gas. In 2HI(g) ⇌ I₂(g) + H₂(g), the gas coefficients sum to the same value on each side. Compression increases the concentration of purple iodine vapour and deepens the colour while leaving the equilibrium position unchanged.
+
+**Aqueous equilibrium.** In 2H⁺(aq) + 2CrO₄²⁻(aq) ⇌ Cr₂O₇²⁻(aq) + H₂O(l) there are no gases. Increasing pressure has no effect on the equilibrium position in the course model. Adding alkali removes H⁺ because OH⁻ and H⁺ form water. The fall in H⁺ concentration shifts the equilibrium left. Chromium is +6 on both sides, so there is no redox change.
+
+**Separate rate and equilibrium.** Consider an exothermic forward reaction whose gas coefficients sum to three on the left and one on the right.
+
+| Change | Equilibrium yield of product | Immediate forward-rate change |
+|---|---|---|
+| Lower temperature | Increases | Decreases |
+| Lower pressure by expansion at constant temperature | Decreases | Decreases |
+| Remove catalyst | No change | Decreases |
+
 ### 6.3.4 The Deep Principles of the Haber Process and Contact Process
 
 These two industrial processes are classic examples of the **trade-off between rate and equilibrium**.
@@ -248,7 +279,7 @@ $$\text{N}_2(g) + 3\text{H}_2(g) \rightleftharpoons 2\text{NH}_3(g) \quad \Delta
 
 **The Logic of Condition Selection**:
 - **450°C**: a compromise temperature — ensures a sufficiently fast reaction rate while maintaining an acceptable yield (~15% conversion)
-- **200 atm**: high pressure pushes equilibrium toward ammonia and also increases rate (but not excessively high to avoid extreme safety risks)
+- **20 000 kPa (about 200 atm)**: high pressure pushes equilibrium toward ammonia and also increases rate (but not excessively high to avoid extreme safety risks)
 - **Iron catalyst**: lowers $E_a$, accelerates reaching equilibrium, making the reaction feasible at lower temperatures
 - **Recycling process**: unreacted $\text{N}_2$ and $\text{H}_2$ are recovered and reused; $\text{NH}_3$ is continuously removed to keep the equilibrium shifting to the right (the Le Chatelier strategy of "removing products")
 
@@ -264,7 +295,7 @@ $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 
 **Condition Selection**:
 - **450°C**: similar compromise strategy to the Haber process
-- **2 atm (low pressure)**: unlike the Haber process, low pressure is used here. Reasons:
+- **200 kPa (about 2 atm)**: unlike the Haber process, low pressure is used here. Reasons:
   1. Even at atmospheric pressure, the conversion of $\text{SO}_2$ to $\text{SO}_3$ already exceeds 95% (the equilibrium yield at 450°C is already high)
   2. High pressure increases equipment costs with negligible benefit
   3. In the subsequent step, $\text{SO}_3$ is dissolved in $\text{H}_2\text{SO}_4$ to form oleum; continuously removing the product further shifts equilibrium to the right
@@ -324,6 +355,8 @@ A **Roman numeral** after the element name states its oxidation number, e.g. iro
 - **Hydrogen** is usually $+1$ ($-1$ in metal hydrides, e.g., $\text{NaH}$)
 
 **Worked example — oxidation number of Mn in $\text{KMnO}_4$:** let it be $x$; then $(+1) + x + 4(-2) = 0$, which gives $x = +7$ — hence potassium manganate(VII).
+
+**Polyatomic ions and brackets.** All oxidation numbers in Cr₂O₇²⁻ sum to −2. If each Cr is x, then 2x + 7(−2) = −2, giving x = +6. In Al(NO₃)₃, three NO₃⁻ ions balance Al³⁺. In one NO₃⁻ ion, y + 3(−2) = −1, so N is +5.
 
 ### 6.4.3 Core Mnemonic Framework for Electron Transfer in Redox
 
@@ -394,7 +427,7 @@ The topic of chemical reactions builds a complete system for understanding "how 
 | **Nature of change** | Physical vs chemical change | Whether chemical bonds are broken/formed |
 | **Rate of reaction** | How fast is the reaction? Why? | Collision frequency × fraction of effective collisions, controlled by concentration/temperature/surface area/catalyst |
 | **Chemical equilibrium** | How far does the reaction go? What happens when conditions change? | Le Chatelier's principle — the system shifts to counteract the disturbance |
-| **Industrial applications** | How are the principles applied in production? | The Haber process (450°C, 200 atm, Fe) and the Contact process (450°C, 2 atm, V₂O₅) demonstrate the engineering wisdom of balancing rate–yield–cost |
+| **Industrial applications** | How are the principles applied in production? | The Haber process (450°C, 20 000 kPa, Fe) and the Contact process (450°C, 200 kPa, V₂O₅) demonstrate the engineering wisdom of balancing rate–yield–cost |
 | **Redox** | Where do the electrons go? | Oxidation loses electrons, reduction gains electrons; the oxidation number change is the universal criterion |
 
 ---
