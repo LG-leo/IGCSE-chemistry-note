@@ -201,8 +201,8 @@ $$\text{H}_2\text{O}(l) \rightleftharpoons \text{H}^+(aq) + \text{OH}^-(aq)$$
 Water can react directly at electrodes. H⁺ in acidic solution and OH⁻ in alkaline solution can also take part in the electrode reactions.
 
 #### 阴极放电顺序的原理 (The Principle of Cathode Discharge Order)
-在阴极，各种阳离子竞争获得电子。**谁更容易获得电子，谁就先放电**。
-At the cathode, various cations compete to gain electrons. **Whichever can gain electrons more easily discharges first**.
+阴极可能还原金属离子，也可能生成氢气。生成氢气时，酸性溶液通常写 H⁺ 得电子；中性或碱性溶液可写水得电子。
+Reduction at the cathode may deposit a metal or produce hydrogen. In acid, write hydrogen formation as H⁺ gaining electrons. In neutral or alkaline solution, write it as reduction of water.
 定性分析可以从**反应性系列 (Reactivity Series)** 推导：
 A qualitative analysis can be derived from the **Reactivity Series**:
 $$\text{反应性越强的金属，其阳离子越难获得电子}$$
@@ -210,10 +210,10 @@ $$\text{反应性越强的金属，其阳离子越难获得电子}$$
 This is because highly reactive metals (such as K, Na) lose electrons very easily to form cations; the reverse process — the cation regaining electrons — is correspondingly **extremely difficult**.
 **关键结论**：
 **Key conclusions**:
-- 如果电解质中含有 $\text{H}^+$（酸性或水中自电离产生），且金属阳离子在反应性系列中**位于 H 以下**（如 $\text{Cu}^{2+}, \text{Ag}^+$），则金属阳离子优先在阴极放电，析出金属。
-- 如果金属阳离子在反应性系列中**位于 H 及以上**（如 $\text{Na}^+, \text{Ca}^{2+}, \text{K}^+, \text{Mg}^{2+}, \text{Al}^{3+}$），则 $\text{H}^+$ 优先在阴极放电，析出氢气，而金属阳离子**留在溶液中**。
-- If the electrolyte contains $\text{H}^+$ (from acid or water's self-ionisation) and the metal cation lies **below hydrogen** in the reactivity series (e.g. $\text{Cu}^{2+}, \text{Ag}^+$), the metal cation discharges first at the cathode, depositing the metal.
-- If the metal cation lies **at or above hydrogen** (e.g. $\text{Na}^+, \text{Ca}^{2+}, \text{K}^+, \text{Mg}^{2+}, \text{Al}^{3+}$), then $\text{H}^+$ discharges first, producing hydrogen gas, while the metal cation **remains in solution**.
+- 按课程模型，铜、银等比氢不活泼的金属，其离子可在阴极还原并析出金属。
+- 若水溶液中的金属离子对应钠、钾、钙、镁等比氢活泼的金属，阴极通常生成氢气，金属离子仍留在溶液中。
+- In the course model, ions of metals less reactive than hydrogen, such as copper or silver, can be reduced to the metal at the cathode.
+- When the aqueous solution contains ions of a metal more reactive than hydrogen, such as sodium, potassium, calcium or magnesium, hydrogen is typically formed and the metal ions remain in solution.
 
 #### 阳极放电顺序的原理 (The Principle of Anode Discharge Order)
 在阳极，各种阴离子竞争失去电子。**谁更容易失去电子，谁就先放电**。
@@ -276,7 +276,7 @@ This is a typical **competition-free** electrolysis case; the products are compl
 **Ions present**:
 - From NaCl: $\text{Na}^+$, $\text{Cl}^-$
 - From water: $\text{H}^+$, $\text{OH}^-$
-**阴极竞争**：$\text{Na}^+$ vs $\text{H}^+$
+**阴极候选反应**：钠离子析出金属，或水还原生成氢气。
 **Cathode competition**: $\text{Na}^+$ vs $\text{H}^+$
 根据反应性系列，$\text{Na}$ 远在 $\text{H}$ 之上，所以阴极还原水并生成氢气。
 According to the reactivity series, Na is far above H, so water is reduced to hydrogen at the cathode.
@@ -401,6 +401,13 @@ The anode mass **decreases** (copper gradually dissolves into the solution).
 When an active metal (such as Cu) is used as the anode, the metal's own tendency to lose electrons is **far greater** than that of the anions to discharge. Therefore, the anode metal **actively dissolves** into the solution, supplying ions.
 **Important conclusion**: with active electrodes, the **metal electrode itself is consumed** at the anode, while the concentration of metal ions in solution **stays approximately constant in this model** (the $\text{Cu}^{2+}$ dissolving from the anode exactly replenishes the $\text{Cu}^{2+}$ deposited at the cathode). This is the principle behind copper plating with a soluble copper anode.
 **重要结论**：当使用活性电极时，阳极的**金属电极本身被消耗**，而溶液中的金属离子浓度在这一铜电极模型中**近似保持不变**（因为从阳极溶解的 $\text{Cu}^{2+}$ 刚好补充了在阴极析出的 $\text{Cu}^{2+}$）。这是可溶铜阳极用于镀铜的依据。
+
+**自测｜只更换一个电极（Supplement）。** 电解 CuSO₄ 水溶液。第一组使用石墨阳极和铜阴极；第二组把阳极换成铜，其余相同。指出两组阴极的共同现象，预测阳极和溶液各有什么差异，并为两种阳极各写一个半方程。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>两组阴极都会沉积铜，质量增加。由于阴极本身是铜，可通过比较实验前后的质量确认。第一组石墨阳极产生氧气，半方程为 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻。Cu²⁺ 减少，溶液蓝色变浅。第二组铜阳极质量减少，半方程为 Cu(s) → Cu²⁺(aq) + 2e⁻。理想情况下，阳极补充的 Cu²⁺ 抵消阴极消耗的 Cu²⁺，溶液蓝色基本不变。</p>
+</details>
 
 ### 4.1.8 电镀（Electroplating）的完整理论
 
@@ -666,6 +673,13 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 - 氧气在水中的溶解度略高于氢气，导致收集到的 $\text{O}_2$ 体积比理论值略小
 - 阳极可能产生少量 $\text{CO}_2$（若使用碳电极，碳可被 $\text{O}_2$ 氧化）
 - 若换成 NaCl 溶液，惰性阳极的产物取决于浓度。按课程模型，浓溶液的阳极产物是 Cl₂，稀溶液的是 O₂
+
+**自测｜观察、鉴别和误差各回答什么？** 电解稀硫酸时，分别在阴极和阳极收集到 23.6 cm³、11.0 cm³ 的无色气体。写出鉴别两种气体的现象。计算实测体积比，并给出实测比值可能偏离 2:1 的一个原因。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>阴极气体遇点燃的木条有爆鸣声，是氢气。阳极气体使带火星的木条复燃，是氧气。实测 H₂:O₂ ≈ 2.15:1。若氧气溶解造成的相对损失大于氢气，实测比值就会偏大。</p>
+</details>
 
 ### C. 电解熔融 $\text{PbBr}_2$ 实验（演示实验）
 

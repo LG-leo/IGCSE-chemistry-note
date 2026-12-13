@@ -214,6 +214,19 @@ Record time in seconds, temperature in °C and the observed state in separate co
 - "Why does the temperature stay constant while the acid melts?" — *Energy is used to overcome the forces between the particles and change the state, not to increase their average kinetic energy.*
 - "How do you know that melting is complete?" — *The temperature starts to rise again, because the energy supplied now increases the kinetic energy of the particles.*
 
+**Try it｜Identify a plateau from cooling data**
+
+| Time / s | 0 | 30 | 60 | 90 | 120 | 150 | 180 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Temperature / °C | 76 | 72 | 69 | 69 | 69 | 66 | 63 |
+
+In this simulated data set the sample starts fully liquid and ends fully solid. Estimate its freezing temperature, identify the two states on the plateau and explain how the sample can still transfer energy to its surroundings on the plateau.
+
+<details class="note">
+<summary>Answer</summary>
+<p>About 69 °C. The readings from 60 to 120 s form the plateau, where solid and liquid coexist. As the particles change arrangement during freezing, the sample transfers energy to the surroundings. The temperature and average particle kinetic energy stay approximately constant. Measurements are 30 s apart, so the transition can start or finish between readings.</p>
+</details>
+
 ## 1.4 Deep Principles of Gas Volume, Temperature, and Pressure
 
 ### 1.4.1 Microscopic Mechanism
@@ -225,6 +238,13 @@ Keep the amount of gas fixed in all three comparisons. Gas pressure comes from p
 | External pressure (movable piston) | Raise the temperature | Faster particles initially raise the internal pressure above the external pressure. The piston moves out and the gas expands until the pressures balance. |
 | Temperature | Increase the external pressure | The gas is compressed. Average kinetic energy stays the same. More frequent collisions with the walls in a smaller space raise internal pressure until it matches the new external pressure. |
 | Volume (rigid container) | Raise the temperature | Faster particles collide with the walls more often and typically transfer more momentum on each collision. Pressure rises. |
+
+**Try it｜Heat the same gas under two sets of conditions.** Sample A is sealed in a rigid container. Sample B is sealed behind a movable piston under constant external pressure. Both start at the same temperature and are heated. Predict the final changes in volume and pressure.
+
+<details class="note">
+<summary>Answer</summary>
+<p>The volume of A is fixed. Faster particles strike the walls more often and transfer more momentum per collision, so pressure rises. For B, the heated gas pushes the piston out. Its volume increases and its final pressure matches the constant external pressure again.</p>
+</details>
 
 ## 1.5 Deep Principles of Diffusion
 
@@ -334,7 +354,7 @@ This is the physiological mechanism by which **sweat evaporation lowers body tem
 7. Why does the NH₃/HCl ring form nearer the HCl end? — *NH₃ (Mᵣ = 17) is lighter than HCl (Mᵣ = 36.5), so it travels further and the reaction zone is closer to the heavier gas.*
 
 **Common confusions**
-- Evaporation happens at the surface at any temperature; boiling happens throughout the liquid at its boiling point.
+- Evaporation can occur at the surface whenever a liquid is present; boiling happens throughout the liquid at its boiling point.
 - The white ring is made of solid NH₄Cl particles, not water vapour.
 
 **One-page summary**: solid = close, ordered, vibrate; liquid = close, slide, fixed volume; gas = far apart, random, fills the container; melting and boiling = constant temperature, energy overcomes the forces; diffusion = the lighter gas travels faster and the white ring forms nearer the heavier gas.

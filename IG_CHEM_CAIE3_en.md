@@ -146,8 +146,8 @@ The profound significance of the ionic equation is that it reveals the **chemica
 **Split and check.** Write soluble strong electrolytes as ions. Retain the formulae of precipitates, gases, water and weak electrolytes. Cancel equal quantities of unchanged spectator ions, then check the atom counts and total charge.
 
 **Two worked procedures**
-- *Precipitation* — $\text{AgNO}_3(aq) + \text{NaCl}(aq) \rightarrow \text{AgCl}(s) + \text{NaNO}_3(aq)$. Split the soluble salts into ions: $\text{Ag}^+(aq) + \text{NO}_3^-(aq) + \text{Na}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s) + \text{Na}^+(aq) + \text{NO}_3^-(aq)$. $\text{Na}^+$ and $\text{NO}_3^-(aq)$ appear unchanged on both sides (spectator ions), so cancel them: $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$.
-- *Metal + acid* — $\text{Mg}(s) + 2\text{HCl}(aq) \rightarrow \text{MgCl}_2(aq) + \text{H}_2(g)$ becomes $\text{Mg}(s) + 2\text{H}^+(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{H}_2(g)$; $\text{Cl}^-$ is the spectator ion and the metal is written as the atom, not as an ion.
+- *Precipitation.* AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq). The complete ionic equation is Ag⁺(aq) + NO₃⁻(aq) + Na⁺(aq) + Cl⁻(aq) → AgCl(s) + Na⁺(aq) + NO₃⁻(aq). Cancel the unchanged Na⁺ and NO₃⁻ to give Ag⁺(aq) + Cl⁻(aq) → AgCl(s). The net charge is zero on each side.
+- *Metal + acid.* Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). The complete ionic equation is Mg(s) + 2H⁺(aq) + 2Cl⁻(aq) → Mg²⁺(aq) + 2Cl⁻(aq) + H₂(g). Cancel 2Cl⁻(aq) on each side to give Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g). Each side has one Mg, two H and a net charge of +2.
 
 For neutralisation by hydroxide ions, the net ionic equation is:
 
@@ -408,6 +408,13 @@ $n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$ (2 s.f.)
 
 **Check the excess.** The 3.0 mol H₂ in the preceding example consumes 1.0 mol N₂, leaving 1.0 mol N₂. When starting data are masses or solution concentrations and volumes, convert them to moles before dividing by the coefficients.
 
+**Try it｜Use mass, concentration and gas volume in one problem (Supplement).** React 2.40 g Mg with 50.0 cm³ of 2.00 mol/dm³ HCl. Use Mg + 2HCl → MgCl₂ + H₂. Find the limiting reactant, the volume of hydrogen at r.t.p. and the mass of magnesium remaining. Use Aᵣ(Mg) = 24.
+
+<details class="note">
+<summary>Answer</summary>
+<p>The initial amounts are 2.40 ÷ 24 = 0.100 mol Mg and 2.00 × 0.0500 = 0.100 mol HCl. Divide by their coefficients to get 0.100 mol and 0.0500 mol, so HCl is limiting. This consumes 0.0500 mol Mg and forms 0.0500 mol H₂. The gas volume is 0.0500 × 24 = 1.20 dm³. The mass of Mg remaining is (0.100 − 0.0500) × 24 = 1.20 g.</p>
+</details>
+
 ### 3.3.8 Titration Calculations
 
 **Use the raw readings.** Subtract the initial burette reading from the final reading to obtain each titre. If the rough titre is 20.60 cm³ and later titres are 20.10, 20.00 and 20.45 cm³, the two closest titres give a mean of 20.05 cm³. See Topic 7 for the experimental method. The indicator marks the observed end-point. With a suitable indicator this is close to the equivalence point.
@@ -561,6 +568,13 @@ A reaction can have a high yield but produce a product of low purity (if signifi
 **Example**: A 5.0 g sample contains 4.6 g of the pure substance. Find the percentage purity.
 $\text{Percentage purity} = \dfrac{4.6\text{ g}}{5.0\text{ g}} \times 100\%$
 $\text{Percentage purity} = 92\%$ (2 s.f.)
+
+**Try it｜What does an apparent yield above 100% mean?** The theoretical yield is 4.00 g. Before drying, the crystals weigh 4.32 g. Is 108% a valid yield of the target product? Explain.
+
+<details class="note">
+<summary>Answer</summary>
+<p>The 4.32 g may include retained water or mother liquor, so it is not the mass of the target product alone. Dry the crystals under conditions suitable for the product and reweigh them. If the mass still exceeds the theoretical value, check product purity, the measurements and the calculation of theoretical yield.</p>
+</details>
 
 ### 3.3.13 The Unified Framework of Stoichiometry
 

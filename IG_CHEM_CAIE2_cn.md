@@ -100,6 +100,13 @@ For example, $^{12}_{6}\text{C}$ indicates:
 - Mass number = $12$
 - Number of neutrons = $12 - 6 = 6$
 
+**自测｜符号中的数字分别在数什么？** 对比中性的 ³⁵Cl 原子与 ³⁷Cl⁻。两者的质子数、中子数、电子数各是多少？³⁷Cl⁻ 中的氯原子属于氯的哪一种同位素？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>两者各有 17 个质子。³⁵Cl 有 18 个中子和 17 个电子，³⁷Cl⁻ 有 20 个中子和 18 个电子。³⁷Cl⁻ 对应氯-37；离子电荷只改变电子数。</p>
+</details>
+
 ### 2.2.5 电子壳层模型 (The Electron Shell Model)
 电子在原子核外按**能级**分层排布，这些能级称为**电子壳层（Electron Shells）**。壳层从内到外编号为 1, 2, 3...
 Electrons are arranged around the nucleus in **energy levels**, called **electron shells**. Shells are numbered from the inside outward as 1, 2, 3...
@@ -575,6 +582,13 @@ When an external force is applied to a metal, the **layers of positive ions can 
 **(4) Melting and Boiling Points**
 熔化需要能量破坏金属离子与电子海之间的吸引力，因此**熔沸点随金属键强弱差别很大**：汞在室温下是液体，钠的熔点为 98 ℃，铜则为 1085 ℃——金属没有统一的“高熔点”。
 Melting requires energy to overcome the attraction between the metal ions and the electron sea, so melting points **vary widely** with the strength of the metallic bond: mercury is liquid at room temperature, sodium melts at 98 °C, but copper melts at 1085 °C. There is no single "high" value for metals.
+
+**自测｜用实验结果推断结构（Supplement）。** A 和 B 都是熔点较高的固体。A 固态不导电，熔融后导电。B 固态就能导电，且质软、容易沿层面滑动。在离子化合物、金刚石、石墨、金属四个选项中，为 A 和 B 选最符合的结构，再写出各自导电时的载流粒子。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>A 最符合离子化合物。熔融后载流粒子是可移动的离子。B 最符合石墨。层间作用力较弱使各层容易滑动，层内离域电子可传递电荷。单凭高熔点或固态能导电，证据都不足以认定结构。</p>
+</details>
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 

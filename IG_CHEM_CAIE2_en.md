@@ -94,6 +94,13 @@ For example, $^{12}_{6}\text{C}$ indicates:
 - Mass number = $12$
 - Number of neutrons = $12 - 6 = 6$
 
+**Try it｜What does each number count?** Compare a neutral ³⁵Cl atom with a ³⁷Cl⁻ ion. How many protons, neutrons and electrons does each contain? Which isotope of chlorine does the ion correspond to?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Each has 17 protons. Neutral ³⁵Cl has 18 neutrons and 17 electrons. ³⁷Cl⁻ has 20 neutrons and 18 electrons. The ion corresponds to chlorine-37; the charge affects only the electron count.</p>
+</details>
+
 ### 2.2.5 The Electron Shell Model
 
 Electrons are arranged around the nucleus in **energy levels**, called **electron shells**. Shells are numbered from the inside outward as 1, 2, 3...
@@ -509,6 +516,13 @@ When an external force is applied to a metal, the **layers of positive ions can 
 **(4) Melting and Boiling Points**
 
 Melting requires energy to overcome the attraction between the metal ions and the electron sea, so melting points **vary widely** with the strength of the metallic bond: mercury is liquid at room temperature, sodium melts at 98 °C, but copper melts at 1085 °C. There is no single "high" value for metals.
+
+**Try it｜Infer structure from evidence (Supplement).** Solids A and B both have high melting points. A is an electrical insulator as a solid and conducts when molten. B conducts as a solid and is soft, with layers that slide past one another easily. Choose the best match for each from an ionic compound, diamond, graphite and a metal. Name the charge carriers when each substance conducts.
+
+<details class="note">
+<summary>Answer</summary>
+<p>A is most consistent with an ionic compound. Mobile ions carry charge in the melt. B is most consistent with graphite. Weak attractions between layers let them slide, and delocalised electrons carry charge within the layers. A high melting point or solid-state conductivity on its own would be insufficient to identify the structure.</p>
+</details>
 
 ## Paper 2 / Paper 4 Question Types
 

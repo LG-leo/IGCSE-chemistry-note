@@ -159,8 +159,8 @@ For reactions occurring in aqueous solution, soluble ionic compounds are dissoci
 **拆分与核对。** 把可溶的强电解质写为离子，保留沉淀、气体、水及弱电解质的化学式。只约去两边状态和数量相同的旁观离子。最后核对每种元素的原子数和总电荷。
 
 **两个示范流程**
-- *沉淀型*——$\text{AgNO}_3(aq) + \text{NaCl}(aq) \rightarrow \text{AgCl}(s) + \text{NaNO}_3(aq)$。把可溶盐拆成离子：$\text{Ag}^+(aq) + \text{NO}_3^-(aq) + \text{Na}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s) + \text{Na}^+(aq) + \text{NO}_3^-(aq)$。$\text{Na}^+$、$\text{NO}_3^-(aq)$ 两边未变（旁观离子），消去后得 $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$。
-- *金属 + 酸*——$\text{Mg}(s) + 2\text{HCl}(aq) \rightarrow \text{MgCl}_2(aq) + \text{H}_2(g)$ 写成 $\text{Mg}(s) + 2\text{H}^+(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{H}_2(g)$；$\text{Cl}^-$ 是旁观离子，金属以原子形式书写。
+- *沉淀型*：AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)。完整离子式为 Ag⁺(aq) + NO₃⁻(aq) + Na⁺(aq) + Cl⁻(aq) → AgCl(s) + Na⁺(aq) + NO₃⁻(aq)。约去两侧相同的 Na⁺ 和 NO₃⁻，得 Ag⁺(aq) + Cl⁻(aq) → AgCl(s)。转化前后净电荷均为 0。
+- *金属 + 酸*：Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)。完整离子式为 Mg(s) + 2H⁺(aq) + 2Cl⁻(aq) → Mg²⁺(aq) + 2Cl⁻(aq) + H₂(g)。两侧各消去 2Cl⁻(aq)，得 Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g)。最后核对两边各含 1 个 Mg 和 2 个 H，净电荷均为 +2。
 
 当氢离子与氢氧根离子直接发生中和时，净离子方程式为 $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$。
 The profound significance of the ionic equation is that it reveals the **chemical essence** of the reaction — regardless of the specific form of the reactants, as long as the participating ions are the same, the ionic equation is identical. For neutralisation by hydroxide ions, the net ionic equation is:
@@ -422,6 +422,13 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 
 **检查剩余量。** 上例 3.0 mol H₂ 消耗 1.0 mol N₂，因此还剩 1.0 mol N₂。若题目给的是质量或溶液的浓度和体积，先分别换成 mol，再除系数。
 
+**自测｜同一题用到质量、浓度和气体体积（Supplement）。** 2.40 g Mg 与 50.0 cm³、2.00 mol/dm³ 的 HCl 溶液反应。沿用 Mg + 2HCl → MgCl₂ + H₂。求限量试剂、在 r.t.p. 生成的 H₂ 体积和剩余 Mg 的质量。取 Aᵣ(Mg) = 24。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>起始 Mg 为 2.40 ÷ 24 = 0.100 mol，HCl 为 2.00 × 0.0500 = 0.100 mol。按系数分别除以 1、2，得到 0.100 mol 与 0.0500 mol，故 HCl 是限量试剂。消耗 Mg 和生成 H₂ 各为 0.0500 mol。气体体积为 0.0500 × 24 = 1.20 dm³。剩余 Mg 为 (0.100 − 0.0500) × 24 = 1.20 g。</p>
+</details>
+
 ### 3.3.8 滴定计算 (Titration Calculations)
 
 **使用原始读数。** 滴定管末读数减初读数得到每次滴定体积。若粗滴定为 20.60 cm³，之后测得 20.10、20.00、20.45 cm³，选择最相符的 20.10 与 20.00，平均值为 20.05 cm³。实验操作见 Topic 7 §7.4。指示剂变色是观测终点，选择合适的指示剂可以使终点接近化学计量等量点。
@@ -586,6 +593,13 @@ A reaction can have a high yield but produce a product of low purity (if signifi
 **例题 Example**：5.0 g 样品中含纯物质 4.6 g，求百分比纯度。
 $\text{百分比纯度} = \dfrac{4.6\text{ g}}{5.0\text{ g}} \times 100\%$
 $\text{百分比纯度} = 92\%$（2 位有效数字）
+
+**自测｜百分比超过 100% 怎么解释？** 某实验的理论产量为 4.00 g，称得尚未干燥的晶体为 4.32 g。能否据此报告真实产率为 108%？为什么？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>4.32 g 包含可能残留的水或母液，不能作为目标产物本身的质量。可用适合该产物的条件将晶体干燥，再重新称量。若仍超出理论值，还应检查产物纯度、称量和理论产量计算。</p>
+</details>
 
 ### 3.3.13 化学计量学的统一框架 (The Unified Framework of Stoichiometry)
 将所有概念整合起来，化学计量学的核心逻辑可概括为**一条主线和三个维度**：

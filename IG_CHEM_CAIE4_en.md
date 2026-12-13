@@ -205,7 +205,7 @@ Water can react directly at electrodes. H⁺ in acidic solution and OH⁻ in alk
 
 #### The Principle of Cathode Discharge Order
 
-At the cathode, various cations compete to gain electrons. **Whichever can gain electrons more easily discharges first**.
+Reduction at the cathode may deposit a metal or produce hydrogen. In acid, write hydrogen formation as H⁺ gaining electrons. In neutral or alkaline solution, write it as reduction of water.
 
 A qualitative analysis can be derived from the **Reactivity Series**:
 
@@ -217,8 +217,8 @@ This is because highly reactive metals (such as K, Na) lose electrons very easil
 
 **Key conclusions**:
 
-- If the electrolyte contains $\text{H}^+$ (from acid or water's self-ionisation) and the metal cation lies **below hydrogen** in the reactivity series (e.g. $\text{Cu}^{2+}, \text{Ag}^+$), the metal cation discharges first at the cathode, depositing the metal.
-- If the metal cation lies **at or above hydrogen** (e.g. $\text{Na}^+, \text{Ca}^{2+}, \text{K}^+, \text{Mg}^{2+}, \text{Al}^{3+}$), then $\text{H}^+$ discharges first, producing hydrogen gas, while the metal cation **remains in solution**.
+- In the course model, ions of metals less reactive than hydrogen, such as copper or silver, can be reduced to the metal at the cathode.
+- When the aqueous solution contains ions of a metal more reactive than hydrogen, such as sodium, potassium, calcium or magnesium, hydrogen is typically formed and the metal ions remain in solution.
 
 #### The Principle of Anode Discharge Order
 
@@ -286,7 +286,7 @@ This is a typical **competition-free** electrolysis case; the products are compl
 - From NaCl: $\text{Na}^+$, $\text{Cl}^-$
 - From water: $\text{H}^+$, $\text{OH}^-$
 
-**Cathode competition**: $\text{Na}^+$ vs $\text{H}^+$
+**Cathode candidates**: deposition of sodium metal or reduction of water to form hydrogen.
 
 According to the reactivity series, Na is far above H, so water is reduced to hydrogen at the cathode.
 
@@ -418,6 +418,13 @@ The anode mass **decreases** (copper gradually dissolves into the solution).
 When an active metal (such as Cu) is used as the anode, the metal's own tendency to lose electrons is **far greater** than that of the anions to discharge. Therefore, the anode metal **actively dissolves** into the solution, supplying ions.
 
 **Important conclusion**: with active electrodes, the **metal electrode itself is consumed** at the anode, while the concentration of metal ions in solution **stays approximately constant in this model** (the $\text{Cu}^{2+}$ dissolving from the anode exactly replenishes the $\text{Cu}^{2+}$ deposited at the cathode). This is the principle behind copper plating with a soluble copper anode.
+
+**Try it｜Change just one electrode (Supplement).** Aqueous CuSO₄ is electrolysed with a graphite anode and a copper cathode. In a second run, only the anode is replaced with copper. State what is common to the cathodes, predict what differs at the anode and in the solution, and give the two anode half-equations.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Copper deposits on both cathodes and their mass increases. As the cathodes are already copper, weighing them before and after can help confirm deposition. In the first run, oxygen forms at the graphite anode: 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻. The solution becomes paler as Cu²⁺ is removed. In the second run, the copper anode loses mass: Cu(s) → Cu²⁺(aq) + 2e⁻. In the ideal case, copper ions formed at the anode replace those used at the cathode, so the blue colour stays approximately constant.</p>
+</details>
 
 ---
 
@@ -670,6 +677,13 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 - Oxygen is slightly more soluble in water than hydrogen, so the collected $\text{O}_2$ volume is slightly below the theoretical value
 - The anode may produce a little $\text{CO}_2$ (if carbon electrodes are used, carbon can be oxidised by $\text{O}_2$)
 - If $\text{NaCl}$ is used instead of $\text{H}_2\text{SO}_4$ to enhance conductivity, the anode produces $\text{Cl}_2$ rather than $\text{O}_2$, provided enough NaCl is added to make the chloride concentration high
+
+**Try it｜Separate observation, identification and error.** The electrolysis of dilute sulfuric acid yields 23.6 cm³ of colourless gas at the cathode and 11.0 cm³ at the anode. Give the observations in the gas tests. Calculate the measured volume ratio and suggest why it might differ from 2:1.
+
+<details class="note">
+<summary>Answer</summary>
+<p>The cathode gas gives a squeaky pop with a lighted splint: it is hydrogen. The anode gas relights a glowing splint: it is oxygen. The measured H₂:O₂ ratio is about 2.15:1. If a greater fraction of oxygen than hydrogen dissolves in the liquid, the measured ratio is higher than 2:1.</p>
+</details>
 
 ### C. Electrolysis of Molten Lead(II) Bromide (Demonstration)
 
