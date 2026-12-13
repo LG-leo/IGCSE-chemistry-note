@@ -18,16 +18,16 @@ A chemical formula describes the composition of a substance. It carries the foll
 化学式存在两个核心层级：**分子式 (Molecular Formula)** 和 **实验式 (Empirical Formula)**。
 Chemical formulae exist at two core levels: the **Molecular Formula** and the **Empirical Formula**.
 
-**必须掌握的化学式**：
-双原子元素：$\text{H}_2$、$\text{O}_2$、$\text{N}_2$，以及全部卤素单质 $\text{F}_2$、$\text{Cl}_2$、$\text{Br}_2$、$\text{I}_2$。
-Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$.
+**本章常用化学式举例**：
+双原子元素：$\text{H}_2$、$\text{O}_2$、$\text{N}_2$，以及常见卤素单质 $\text{F}_2$、$\text{Cl}_2$、$\text{Br}_2$、$\text{I}_2$。
+Diatomic elements include H₂, O₂, N₂, F₂, Cl₂, Br₂ and I₂.
 
 | 物质 Substance | 化学式 Formula |
 |---|---|
 | 水 water | $\text{H}_2\text{O}$ |
 | 二氧化碳 carbon dioxide | $\text{CO}_2$ |
 | 甲烷 methane | $\text{CH}_4$ |
-| 乙醇 ethanol | $\text{C}_2\text{H}_5\text{OH}$ |
+| 乙醇 ethanol | C₂H₆O（缩写结构式 C₂H₅OH） |
 | 氨 ammonia | $\text{NH}_3$ |
 | 盐酸 hydrochloric acid | $\text{HCl}$ |
 | 硫酸 sulfuric acid | $\text{H}_2\text{SO}_4$ |
@@ -98,13 +98,16 @@ where $n$ is a positive integer ($n = 1, 2, 3, \dots$), known as the **multiplic
 **The empirical formula has a broader scope of application than the molecular formula**: Even for substances that do not exist as discrete molecules — such as ionic compounds ($\text{NaCl}$, $\text{MgO}$), metallic crystals, or giant covalent structures — we can still use the empirical formula to describe the simplest ratio of atoms or ions.
 
 ### 3.1.4 离子化合物化学式的推导：电荷守恒原理 (Deriving Formulae for Ionic Compounds: The Principle of Charge Neutrality)
+
+**读图练习。** 一个水分子图画出 H–O–H，读为 H₂O。一个代表性离子晶格模型中有 4 个 Mg²⁺ 和 4 个 O²⁻，数比约为 1:1，故写 MgO。写 Al₂(SO₄)₃ 时括号外的 3 作用于整个 SO₄。
+
 离子化合物的化学式不是通过"分子"的概念推导的，而是基于一个更基本的物理原则：**电中性原则**。
 The chemical formula of an ionic compound is not derived through the concept of "molecules" but is based on a more fundamental physical principle: **electrical neutrality**.
 一个稳定的离子化合物必须是**整体电中性的**，即：
 A stable ionic compound must be **overall electrically neutral**, meaning:
-$$\sum (\text{正电荷} \times \text{正离子数}) = \sum (\text{负电荷} \times \text{负离子数})$$
-用数学语言表达：若阳离子电荷为 $+a$，阴离子电荷为 $-b$，则化合物的化学式为 $\text{M}_b\text{X}_a$，使得：
-Expressed mathematically: if the cation has a charge of $+a$ and the anion has a charge of $-b$, then the compound's formula is $\text{M}_b\text{X}_a$, such that:
+$$\sum_i q_i N_i = 0$$
+用数学语言表达：若阳离子电荷为 $+a$，阴离子电荷为 $-b$，可先写出未约简的配比 $\text{M}_b\text{X}_a$，使得：
+Expressed mathematically: if the cation has a charge of $+a$ and the anion has a charge of $-b$, then the initial subscript ratio gives $\text{M}_b\text{X}_a$, such that:
 $$a \times (\text{阳离子数}) = b \times (\text{阴离子数})$$
 **交叉法（Criss-cross Method）的本质**：将离子电荷的绝对值交叉作为下标，约至最简，即得化学式。
 **The essence of the criss-cross method**: Take the absolute values of the ion charges and swap them as subscripts, then simplify to the smallest whole-number ratio.
@@ -114,6 +117,9 @@ $$a \times (\text{阳离子数}) = b \times (\text{阴离子数})$$
 化学式：$\text{Al}_2(\text{SO}_4)_3$
 
 ### 3.1.5 化学方程式的信息层次 (The Information Hierarchy of Chemical Equations)
+
+**从文字方程式到配平。** 镁 + 氧气 → 氧化镁。先写 Mg(s) + O₂(g) → MgO(s)。右边的 MgO 前加 2 使氧原子数相同，再在左边 Mg 前加 2。最终 2Mg(s) + O₂(g) → 2MgO(s)，两边各有两个 Mg 和两个 O 原子。每次调整改前面的系数，化学式的下标保留原值。液态或熔融物用 (l)，溶于水的物质用 (aq)。例如 HCl(g) 是氯化氢气体，HCl(aq) 是盐酸。
+
 化学方程式是化学反应的**符号化语言**，它在不同层次上传递信息：
 A chemical equation is a **symbolic language** for representing chemical reactions, conveying information at progressively deeper levels:
 **第一层 — 文字方程式 (Word Equation)**：
@@ -150,12 +156,14 @@ State symbols provide **phase information** about the reaction, which is essenti
 For reactions occurring in aqueous solution, soluble ionic compounds are dissociated into their constituent ions, and **spectator ions** (ions that do not participate in the reaction) are cancelled out. Only the ions that actually participate in the chemical change are shown.
 离子方程式的核心意义在于：它揭示了反应的**化学本质**——无论反应物的具体形式是什么，只要参与反应的离子相同，其离子方程式就相同。
 
+**拆分与核对。** 把可溶的强电解质写为离子，保留沉淀、气体、水及弱电解质的化学式。只约去两边状态和数量相同的旁观离子。最后核对每种元素的原子数和总电荷。
+
 **两个示范流程**
-- *沉淀型*——$\text{AgNO}_3(aq) + \text{NaCl}(aq) \rightarrow \text{AgCl}(s) + \text{NaNO}_3(aq)$。把可溶盐拆成离子：$\text{Ag}^+ + \text{NO}_3^- + \text{Na}^+ + \text{Cl}^- \rightarrow \text{AgCl}(s) + \text{Na}^+ + \text{NO}_3^-$。$\text{Na}^+$、$\text{NO}_3^-$ 两边未变（旁观离子），消去后得 $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$。
+- *沉淀型*——$\text{AgNO}_3(aq) + \text{NaCl}(aq) \rightarrow \text{AgCl}(s) + \text{NaNO}_3(aq)$。把可溶盐拆成离子：$\text{Ag}^+(aq) + \text{NO}_3^-(aq) + \text{Na}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s) + \text{Na}^+(aq) + \text{NO}_3^-(aq)$。$\text{Na}^+$、$\text{NO}_3^-(aq)$ 两边未变（旁观离子），消去后得 $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$。
 - *金属 + 酸*——$\text{Mg}(s) + 2\text{HCl}(aq) \rightarrow \text{MgCl}_2(aq) + \text{H}_2(g)$ 写成 $\text{Mg}(s) + 2\text{H}^+(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{H}_2(g)$；$\text{Cl}^-$ 是旁观离子，金属以原子形式书写。
 
-这正是中和反应本质为 $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$ 的原因。
-The profound significance of the ionic equation is that it reveals the **chemical essence** of the reaction — regardless of the specific form of the reactants, as long as the participating ions are the same, the ionic equation is identical. This is why the essence of all neutralisation reactions is:
+当氢离子与氢氧根离子直接发生中和时，净离子方程式为 $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$。
+The profound significance of the ionic equation is that it reveals the **chemical essence** of the reaction — regardless of the specific form of the reactants, as long as the participating ions are the same, the ionic equation is identical. For neutralisation by hydroxide ions, the net ionic equation is:
 
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
@@ -188,8 +196,8 @@ It is precisely this dual meaning that makes the chemical equation the **indispe
 ### 3.2.1 为什么需要"相对质量"？ (Why Do We Need "Relative Mass"?)
 原子是极其微小的粒子，其绝对质量太小，直接用于日常化学计算极为不便。因此，化学家选择了一个**参照标准**，建立了一个**相对标度**。
 Atoms are extraordinarily tiny particles, and their absolute masses are far too small to be used conveniently in chemical calculations. Chemists therefore chose a **reference standard** and built up a **relative scale**.
-这个做法与"用 '光年' 而非 '米' 测量星际距离"或"用 '克' 而非 '千克' 测量珠宝质量的本质相同——选择适合该尺度的单位。
-This approach is fundamentally no different from using "light-years" rather than "metres" to measure interstellar distances, or using "grams" rather than "kilograms" to measure the mass of jewellery — it is about choosing a unit appropriate to the scale being measured.
+
+
 
 ### 3.2.2 相对原子质量 (Relative Atomic Mass, $A_r$) (Relative Atomic Mass ($A_r$))
 **定义**：
@@ -209,12 +217,15 @@ Or converted to percentage form:
 $$A_r = \frac{\sum_{i} (m_i \times \text{abundance}_i\%)}{100}$$
 其中 $m_i$ 是第 $i$ 种同位素的质量数（或精确质量），$\text{abundance}_i$ 是其丰度。
 where $m_i$ is the mass number (or precise mass) of the $i$-th isotope, and $\text{abundance}_i$ is its abundance.
-**（3）$A_r$ 是无量纲量**：因为它是两个质量的比值，单位"约去"了。但数值上，$A_r$ 恰好等于"1 mol 该元素原子的质量（以克为单位）"——这一巧合是摩尔概念的基石。
-**(3) $A_r$ is Dimensionless**: Because it is a ratio of two masses, the units "cancel out." However, **numerically**, the $A_r$ value is exactly equal to "the mass (in grams) of 1 mole of atoms of that element" — this coincidence is the cornerstone of the mole concept.
+**（3）$A_r$ 是无量纲量**：因为它是两个质量的比值，单位"约去"了。但在本课程的精度下，$A_r$ 的数值等于"1 mol 该元素原子的质量（以克为单位）"。
+**(3) $A_r$ is Dimensionless**: Because it is a ratio of two masses, the units "cancel out." However, **numerically**, the $A_r$ value is equal at this precision to "the mass (in grams) of 1 mole of atoms of that element" — this coincidence is the cornerstone of the mole concept.
 **（4）$A_r$ 与质量数的关系**：对于某一种特定的同位素，其质量数（质子数+中子数）近似等于该同位素的相对原子质量（取整）。但元素的 $A_r$ 由于包含了各种同位素的加权平均，通常不是整数。
 **(4) $A_r$ vs. Mass Number**: For a specific isotope, the mass number (sum of protons and neutrons) approximately equals the relative atomic mass of that isotope (when rounded). However, the $A_r$ of an element is usually not an integer because it takes the weighted average of all isotopes.
 
 ### 3.2.3 相对分子质量 (Relative Molecular Mass, $M_r$) (Relative Molecular Mass ($M_r$))
+
+例如 Cl 原子的 Aᵣ 为 35.5，Cl₂ 的 Mᵣ 为 71，NaCl 的相对式量为 58.5。它们都是无单位的比值。NaCl 的摩尔质量为 58.5 g/mol。
+
 **定义**：
 **Definition**:
 $$M_r \text{ of a molecule} = \sum A_r \text{(of all atoms in the molecule)}$$
@@ -244,6 +255,8 @@ $m(\text{O}_2) = 4.0\text{ g} \times 8 = 32\text{ g}$；生成 $\text{H}_2\text{
 
 ## 3.3 The Mole and the Avogadro Constant — 摩尔与阿伏伽德罗常数
 
+**考纲 3.3**　Core 要求识别浓度单位 g/dm³ 与 mol/dm³。其余摩尔换算和化学计量计算属于 Supplement。
+
 ### 3.3.1 摩尔概念的必要性：从微观到宏观的桥梁 (Why the Mole is Necessary: Bridging the Microscopic and Macroscopic Worlds)
 化学反应的粒子在微观层面发生，但实验操作在宏观层面进行。我们需要一个**换算因子**来连接这两个世界。
 Chemical reactions occur at the microscopic level, but experimental operations are performed at the macroscopic level. We need a **conversion factor** to connect these two worlds.
@@ -259,13 +272,16 @@ The **mole** is the **crucial connecting point** that resolves this contradictio
 ### 3.3.2 摩尔的定义 (Definition of the Mole)
 **摩尔 (mole, mol)** 是物质的量 (amount of substance) 的 SI 基本单位。
 The **mole (mol)** is the SI base unit for the amount of substance.
-**定义**：1 摩尔任何物质含有恰好 $6.02 \times 10^{23}$ 个基本实体（原子、分子、离子、电子、或其他指定粒子）。这个数字称为 **阿伏伽德罗常数 (Avogadro Constant, $L$ 或 $N_A$)**。
-**Definition**: One mole of any substance contains exactly $6.02 \times 10^{23}$ elementary entities (atoms, molecules, ions, electrons, or other specified particles). This number is called the **Avogadro Constant ($L$ or $N_A$)**.
+**定义**：1 摩尔任何物质含有约 $6.02 \times 10^{23}$ 个基本实体（原子、分子、离子、电子、或其他指定粒子）。这个数字称为 **阿伏伽德罗常数 (Avogadro Constant, $L$ 或 $N_A$)**。
+**Definition**: One mole of any substance contains approximately $6.02 \times 10^{23}$ elementary entities (atoms, molecules, ions, electrons, or other specified particles). This number is called the **Avogadro Constant ($L$ or $N_A$)**.
 $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
 **这一数值的意义**：因为 1 mol 永远含有 $6.02 \times 10^{23}$ 个粒子，所以 1 mol 某元素原子的质量（以克为单位）在数值上等于该元素的 $A_r$——这正是 $n = m / M$ 可以直接使用的原因。
 **Significance of the value**: because 1 mol always contains $6.02 \times 10^{23}$ particles, the mass of 1 mol of atoms of an element, in grams, is numerically equal to its $A_r$ — which is why $n = m / M$ can be used directly.
 
 ### 3.3.3 核心关系：摩尔—质量—粒子数的三角关系 (The Core Relationship: The Triangle of Moles, Mass, and Number of Particles)
+
+**先指定所数的粒子。** 1.00 mol NaCl 含约 6.02 × 10²³ 个化学式单位；相应有 6.02 × 10²³ 个 Na⁺ 和同样多的 Cl⁻。若给出 3.01 × 10²³ 个化学式单位，则 n = 0.500 mol，质量约为 29.3 g。
+
 三个变量之间的基本关系构成化学计算的核心支柱：
 The fundamental relationship between three variables forms the central pillar of all stoichiometric calculations:
 $$n = \frac{m}{M}$$
@@ -301,8 +317,8 @@ $M = m / n = 20\text{ g} \div 0.25\text{ mol} = 80\text{ g mol}^{-1}$（2 位有
 ### 3.3.4 摩尔气体体积 (Molar Gas Volume)
 气体体积与物质的量之间的换算比固体和液体更为简洁，因为**在相同温度和压强下，等量的任何气体占据相同的体积**。
 Converting between gas volume and amount of substance is simpler than for solids and liquids because **under the same temperature and pressure, equal amounts of any gas occupy the same volume**.
-**核心原理**：在**室温常压 (r.t.p.: room temperature and pressure)**——取约 20 °C、1 atm——条件下，1 mol 任何气体所占体积为 $24 \text{ dm}^3$。
-**Core Principle**: At **room temperature and pressure (r.t.p.)** — taken as about 20 °C and 1 atm — 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
+**核心原理**：在**室温常压 (r.t.p.: room temperature and pressure)**条件下，1 mol 任何气体所占体积为 $24 \text{ dm}^3$。
+**Core Principle**: At **room temperature and pressure (r.t.p.)** 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 
 **例题 Example**：求 r.t.p. 下 0.25 mol $\text{CO}_2$ 所占的体积。
@@ -310,6 +326,9 @@ $V = n \times 24\text{ dm}^3\text{mol}^{-1} = 0.25\text{ mol} \times 24\text{ dm
 $V = 6.0\text{ dm}^3$（2 位有效数字）
 
 ### 3.3.5 溶液浓度：两种表达方式及其换算 (Concentration of Solutions: Two Expressions and Their Conversion)
+
+**反向换算。** 120 cm³ 气体在 r.t.p. 时占 0.120 dm³，对应 0.00500 mol。若一份 0.200 mol/dm³ 的溶液含 0.0100 mol 溶质，则 V = n/c = 0.0500 dm³ = 50.0 cm³。
+
 浓度描述的是**一定体积溶液中所含溶质的量**（不是“一定量溶剂中的含量”），常用两种表达方式：
 Concentration describes **how much solute is dissolved in a given volume of solution** (not in a given amount of solvent). Two expressions are used:
 **（1）质量浓度 (Concentration in g/dm³)**
@@ -320,17 +339,17 @@ Unit: $\text{g/dm}^3$
 **（2）物质的量浓度 (Concentration in mol/dm³)**
 **(2) Molar Concentration (mol/dm³)**
 $$c = \frac{n_{\text{solute (mol)}}}{V_{\text{solution (dm}^3\text{)}}}$$
-单位：$\text{mol/dm}^3$（也称 Molarity，简写为 M）
-Unit: $\text{mol/dm}^3$ (also called Molarity, abbreviated as M)
+单位：$\text{mol/dm}^3$
+Unit: $\text{mol/dm}^3$
 **（3）两种浓度的换算**
 **(3) Conversion Between the Two**
 两种浓度通过**摩尔质量**连接：
 The two expressions are linked through **molar mass**:
-$$c \, (\text{g/dm}^3) = c \, (\text{mol/dm}^3) \times M \, (\text{g/mol})$$
+$$c_{\mathrm{mass}} \, (\text{g/dm}^3) = c \, (\text{mol/dm}^3) \times M \, (\text{g/mol})$$
 **关于 dm³ 和 cm³ 的深层理解**：
 **On dm³ and cm³**:
-$1 \text{ dm}^3 = 1 \text{ L}$（升）。在许多情境下你会看到 $\text{mol/L}$ 或 $\text{M}$，它们在数值上等同于 $\text{mol/dm}^3$。
-$1 \text{ dm}^3 = 1 \text{ L}$ (litre). In many contexts, you will see $\text{mol/L}$ or $\text{M}$ — these are numerically identical to $\text{mol/dm}^3$.
+$1 \text{ dm}^3 = 1 \text{ L}$（升）。在许多情境下你会看到 $\text{mol/L}$ ，它们在数值上等同于 $\text{mol/dm}^3$。
+$1 \text{ dm}^3 = 1 \text{ L}$ (litre). In many contexts, you will see $\text{mol/L}$ — these are numerically identical to $\text{mol/dm}^3$.
 当体积以 $\text{cm}^3$ 给出时，必须注意：
 When volume is given in $\text{cm}^3$, you must be careful:
 $$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
@@ -353,8 +372,8 @@ $$a\text{A} + b\text{B} \rightarrow c\text{C} + d\text{D}$$
 系数比：
 The coefficient ratio gives:
 $$\frac{n_A}{a} = \frac{n_B}{b} = \frac{n_C}{c} = \frac{n_D}{d}$$
-这是所有化学定量计算的**最底层逻辑**。
-This is the **most fundamental logic** underlying all quantitative chemical calculations.
+式中的 n_A、n_B 是实际消耗的物质的量，n_C、n_D 是实际生成的物质的量。判断限量试剂时，另用各反应物的起始量除以系数。
+Here n_A and n_B are the amounts consumed, and n_C and n_D are the amounts formed. To identify a limiting reactant, divide each starting amount by its coefficient and compare those values.
 推导流程：
 1. 写出并配平化学方程式
 2. 确定已知物质的物质的量 $n_{\text{known}}$
@@ -369,7 +388,7 @@ This is the **most fundamental logic** underlying all quantitative chemical calc
 **General pathway from mass to mass**:
 $$\text{mass of A} \xrightarrow{\div M_A} n_A \xrightarrow{\times \frac{\text{coefficient of B}}{\text{coefficient of A}}} n_B \xrightarrow{\times M_B} \text{mass of B}$$
 
-**例题 Example**：$\text{Mg} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$。求 2.4 g Mg 生成的 $\text{MgCl}_2$ 质量。
+**例题 Example**：$\text{Mg} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$。足量 HCl 与 2.4 g Mg 完全反应，求生成的 $\text{MgCl}_2$ 质量。
 $n(\text{Mg}) = 2.4 \div 24 = 0.10\text{ mol}$；系数比 $1 : 1$，故 $n(\text{MgCl}_2) = 0.10\text{ mol}$。
 $M(\text{MgCl}_2) = 24 + 2(35.5) = 95\text{ g/mol}$，故 $m = 0.10 \times 95 = 9.5\text{ g}$（2 位有效数字）。
 
@@ -401,15 +420,27 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 - If $\frac{n_A}{a} > \frac{n_B}{b}$, then B is the limiting reactant
 - If $\frac{n_A}{a} = \frac{n_B}{b}$, the reactants are in exact stoichiometric proportion (neither is in excess)
 
+**检查剩余量。** 上例 3.0 mol H₂ 消耗 1.0 mol N₂，因此还剩 1.0 mol N₂。若题目给的是质量或溶液的浓度和体积，先分别换成 mol，再除系数。
+
 ### 3.3.8 滴定计算 (Titration Calculations)
+
+**使用原始读数。** 滴定管末读数减初读数得到每次滴定体积。若粗滴定为 20.60 cm³，之后测得 20.10、20.00、20.45 cm³，选择最相符的 20.10 与 20.00，平均值为 20.05 cm³。实验操作见 Topic 7 §7.4。指示剂变色是观测终点，选择合适的指示剂可以使终点接近化学计量等量点。
+
+| 读数 / cm³ | 粗滴定 | 第一次 | 第二次 | 第三次 |
+|---|---:|---:|---:|---:|
+| 初读数 | 0.20 | 0.30 | 0.10 | 0.20 |
+| 末读数 | 20.80 | 20.40 | 20.10 | 20.65 |
+| 滴定体积 | 20.60 | 20.10 | 20.00 | 20.45 |
+
+
 滴定是一种精密的定量分析技术，通过测量一种已知浓度溶液与另一种未知浓度溶液完全反应所需的体积，从而确定未知浓度。
 Titration is a precise quantitative analytical technique that determines the unknown concentration of a solution by measuring the volume of a solution of known concentration required to react completely with it.
-**基本原理**：在终点 (end-point) 处，酸与碱已按方程式所示物质的量之比完全反应；指示剂的选择就是要使这一时刻与颜色变化同时发生。
-**Basic Principle**: at the end-point the acid and the base have reacted completely in the mole ratio shown by the equation; the indicator is chosen so that this point coincides with the colour change.
+**基本原理**：在等量点，反应物的物质的量符合配平方程式的系数比。合适的指示剂在接近等量点时变色。
+**Basic Principle**: at the equivalence point the added amount matches the stoichiometric ratio in the balanced equation. An appropriate indicator changes colour near this point.
 对于反应：$a\text{A} + b\text{B} \rightarrow \text{products}$
 For the reaction: $a\text{A} + b\text{B} \rightarrow \text{products}$
-在滴定终点处，两种反应物的物质的量满足**化学计量关系**：
-At the end-point, the amounts of the two reactants satisfy the **stoichiometric relationship**:
+在化学计量等量点，两种反应物的物质的量满足**化学计量关系**：
+At the equivalence point, the amounts of the two reactants satisfy the **stoichiometric relationship**:
 $$\frac{n_A}{a} = \frac{n_B}{b}$$
 代入 $n = cV$：
 Substituting $n = cV$:
@@ -434,11 +465,16 @@ Titration applies stoichiometry with great precision to **solution-phase reactio
 **When using titration data, all volumes must be converted to dm³**:
 $$n = c \times V_{(\text{dm}^3)} = c \times \frac{V_{(\text{cm}^3)}}{1000}$$
 
-**例题 Example**：25.0 cm³ 0.100 mol/dm³ $\text{H}_2\text{SO}_4$ 与 20.0 cm³ $\text{NaOH}$ 溶液恰好中和，求 $c(\text{NaOH})$。
-$\dfrac{c_A V_A}{a} = \dfrac{c_B V_B}{b}$，取 $a = 1$、$b = 2$：$\dfrac{0.100 \times 25.0}{1} = \dfrac{c_B \times 20.0}{2}$。
-$2.50 = 10.0\,c_B$，故 $c(\text{NaOH}) = 0.250\text{ mol/dm}^3$（3 位有效数字）。
+**例题。** 25.0 cm³ 的 0.100 mol/dm³ H₂SO₄ 恰好与 20.0 cm³ NaOH 溶液反应。
+1. 配平：H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l)。
+2. 酸的物质的量为 0.100 × 0.0250 = 0.00250 mol。
+3. 系数比为 1:2，因此消耗 NaOH 0.00500 mol。
+4. NaOH 的浓度为 0.00500 ÷ 0.0200 = 0.250 mol/dm³。
 
 ### 3.3.9 实验式与分子式的推导原理 (Deriving Empirical and Molecular Formulae)
+
+质量百分数可按 100 g 样品换成克数。若求得原子数比 1:1.5，两项同乘 2 得 2:3。分子式倍数只有在与正整数的差可由数据精度解释时才取整。
+
 **实验式推导的逻辑链条**：
 **The Logical Chain for Deriving an Empirical Formula**:
 给定化合物中各种元素的质量或百分比 → 计算各元素的物质的量 → 找出最简单的整数比。
@@ -457,8 +493,8 @@ $$\text{Ratio} = \frac{n_A}{\min(n_A, n_B)} : \frac{n_B}{\min(n_A, n_B)}$$
 Empirical formula + relative molecular mass → molecular formula
 $$n = \frac{M_r(\text{molecular formula})}{M_r(\text{empirical formula})}$$
 $$\text{Molecular Formula} = (\text{Empirical Formula})_n$$
-其中 $n$ 必须为正整数（必要时四舍五入到最接近的整数）。
-where $n$ must be a positive integer (rounded to the nearest integer if necessary).
+其中 $n$ 必须为正整数。
+where $n$ must be a positive integer.
 
 **例题 Example**：某化合物质量组成为 C 40.0%、H 6.7%、O 53.3%，$M_r = 180$，求分子式。
 C $40.0/12 = 3.33$、H $6.7/1 = 6.7$、O $53.3/16 = 3.33$ → 比 $1 : 2 : 1$ → 实验式 $\text{CH}_2\text{O}$（$M_r = 30$）。
@@ -492,6 +528,8 @@ $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}}
 $\text{百分比产率} = \dfrac{8.0\text{ g}}{9.5\text{ g}} \times 100\%$
 $\text{百分比产率} = 84\%$（2 位有效数字）
 
+**接上理论产量。** 前面 2.4 g Mg 与足量 HCl 的例题得到理论产量 9.5 g MgCl₂。如实际取得 8.0 g 同一产物，产率为 8.0 ÷ 9.5 × 100% ≈ 84%。
+
 ### 3.3.11 百分比质量组成 (Percentage Composition by Mass)
 **定义**：化合物中某一元素的质量占化合物总质量的百分比。
 **Definition**: The percentage contribution of a particular element to the total mass of a compound.
@@ -504,11 +542,11 @@ $$\% \text{ of element X} = \frac{\text{total } A_r \text{ of X in the formula}}
 百分比质量组成反映了**元素在化合物中的"质量权重"**。它回答的问题是：在 100 g 该化合物中，某元素贡献了多少克？
 Percentage composition by mass reflects the **mass-weighting of each element within a compound**. It answers the question: "In 100 g of this compound, how many grams are contributed by element X?"
 这个信息对于：
-- 确认化合物的身份（不同化合物的元素质量组成不同）
+- 确认化合物的身份（可约束候选结构；不同化合物可能有相同组成）
 - 计算化肥中的有效营养元素含量
 - 评估矿石中金属的含量
 This information is practically significant for:
-- Confirming the identity of a compound (different compounds have different percentage compositions)
+- Confirming the identity of a compound (compounds with the same empirical formula share the same composition)
 - Calculating the effective nutrient content in fertilisers
 - Assessing the metal content in ores
 都具有重要实际意义。
@@ -520,6 +558,9 @@ $\%\text{H} = \dfrac{2 \times 1}{18} \times 100\% = 11.1\%$；$\%\text{O} = \dfr
 验算：$11.1\% + 88.9\% = 100.0\%$（3 位有效数字）
 
 ### 3.3.12 百分比纯度 (Percentage Purity)
+
+**联用例题。** 5.0 g 石灰石样品与足量酸反应，若只有其中的 CaCO₃ 产生 CO₂，且在 r.t.p. 收集 0.960 dm³ CO₂，则 n(CO₂) = 0.0400 mol，按 1:1 得 CaCO₃ 质量 4.00 g，样品纯度为 80%。同一产物的百分比产率以理论产量为分母，元素的质量百分比以化合物质量为分母。
+
 **定义**：样品中目标纯物质的含量。
 **Definition**: The proportion of the target pure substance within a given sample.
 $$\text{Percentage Purity} = \frac{\text{mass of pure substance in sample}}{\text{total mass of sample}} \times 100\%$$
@@ -559,33 +600,15 @@ Integrating all the concepts together, the core logic of stoichiometry can be su
 1. **Mass dimension**: $n = m/M$
 2. **Gas volume dimension**: $V = n \times 24 \text{ dm}^3\text{mol}^{-1}$ (at r.t.p.)
 3. **Solution concentration dimension**: $n = c \times V$
-**核心换算关系图**：
-**Core Conversion Relationship Diagram**:
+| 已知量 | 换算成物质的量 n | 从 n 换回去 |
+|---|---|---|
+| 质量 m | n = m ÷ M | m = n × M |
+| 粒子数 N | n = N ÷ Nₐ | N = n × Nₐ |
+| r.t.p. 气体体积 V（dm³） | n = V ÷ 24 | V = n × 24 |
+| 溶液 c 与 V | n = c × V | c = n ÷ V，或 V = n ÷ c |
 
-```text
-                    ┌───→ 质量 (g) ←───┐
-                    │                   │
-                    │  (×M)       (÷M)  │
-                    │                   │
-    粒子数 ──→ 物质的量 (mol) ──→ 气体体积 (dm³)
-    (÷N_A)   │   (×N_A)              (×24)
-              │                        ↑
-              │                        │
-              └───→ 溶液体积×浓度 ────┘
-                          (c×V)
-```
-```text
-                    ┌───→ Mass (g) ←───┐
-                    │                   │
-                    │  (×M)       (÷M)  │
-                    │                   │
-    Particles ──→ Amount (mol) ──→ Gas Volume (dm³)
-    (÷N_A)    │   (×N_A)              (×24)
-               │                        ↑
-               │                        │
-               └───→ Volume × Conc. ────┘
-                           (c×V)
-```
+同一物质内用上表换算。由一种物质求另一种时，在两个 n 之间用配平方程式的系数比。
+
 **这个框架告诉我们的最重要道理是**：所有定量化学问题最终都归结为——**通过化学方程式找到各物质的物质的量关系**，然后将其转换为我们需要的具体物理量（质量、体积、浓度、粒子数等）。
 **The Most Important Lesson This Framework Teaches Us**: every quantitative chemistry problem ultimately reduces to this — **find the mole ratio between substances via the balanced chemical equation, then convert to the required physical quantity (mass, volume, concentration, number of particles, etc.)**.
 
@@ -618,6 +641,9 @@ The essence of stoichiometry is not memorising formulas; it is understanding tha
 
 ### A. 实验式的测定——氧化镁的合成
 
+每次称量应保持坩埚盖的使用一致。
+
+
 **实验目的**：通过镁在空气中燃烧前后质量变化，测定氧化镁的实验式，理解质量守恒定律的应用。
 
 **反应**：$2\text{Mg}(s) + \text{O}_2(g) \rightarrow 2\text{MgO}(s)$
@@ -632,8 +658,8 @@ The essence of stoichiometry is not memorising formulas; it is understanding tha
 | 2 | 将长约 10 cm 的镁条卷成螺旋状放入坩埚中，称量总质量 $m_2$ | $m_{\text{Mg}} = m_2 - m_1$ |
 | 3 | 将坩埚放在泥三角上，用本生灯强火加热 | 镁燃烧发出**耀眼白光** |
 | 4 | 用坩埚钳夹住坩埚盖，稍盖住坩埚口（留缝进空气） | 防止氧化镁粉末逸出 |
-| 5 | 镁完全燃烧后（不再发光），继续加热 2 分钟 | 确保反应完全 |
-| 6 | 冷却至室温后称量总质量 $m_3$ | $m_{\text{MgO}} = m_3 - m_1$ |
+| 5 | 镁完全燃烧后（不再发光），冷却、称量，再加热并重复至恒重 | 以最终稳定读数为准 |
+| 6 | 记录冷却后的最终恒重为 $m_3$ | $m_{\text{MgO}} = m_3 - m_1$ |
 
 **数据记录与计算示例**：
 
@@ -657,12 +683,12 @@ $$\text{实验式} = \text{MgO}$$
 
 | 误差来源 | 影响 | 改进方法 |
 |---------|------|---------|
-| 镁条表面的氧化膜未打磨 | $m_{\text{Mg}}$ 偏大（测量了 $\text{MgO}$ 而非 $\text{Mg}$） | 用砂纸打磨镁条至光亮 |
+| 镁条表面的氧化膜未打磨 | $m_{\text{Mg}}$ 偏大（已存在的氧化膜被计入初始质量，后续增重偏小） | 用砂纸打磨镁条至光亮 |
 | 部分氧化镁白烟逸散 | $m_{\text{MgO}}$ 偏小 | 适时盖上坩埚盖但留缝 |
 | 镁与空气中的 $\text{N}_2$ 反应生成 $\text{Mg}_3\text{N}_2$ | 氧的质量偏小，Mg:O 比偏高 | 在氧气流中燃烧可避免 |
 | 反应不完全 | 镁未完全氧化 | 冷却后再加热至恒重（多次加热称量）|
 
-### B. 无水硫酸铜中结晶水含量的测定
+### B. 水合硫酸铜中结晶水含量的测定
 
 **实验目的**：通过加热前后质量变化，计算 $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ 中的 $x$ 值。
 
@@ -676,7 +702,7 @@ $$\text{实验式} = \text{MgO}$$
 3. 用小火缓慢加热（蓝色晶体 → 白色粉末），注意防止溅出
 4. 完全变白后放入干燥器中冷却至室温（防止无水 $\text{CuSO}_4$ 吸收空气中的水分）
 5. 称量总质量 $m_3$
-6. 反复加热、冷却、称量，直到连续两次读数在天平精度范围内相同。
+6. 反复加热、冷却、称量，直到连续两次读数在天平精度范围内相同。以最后一次恒重作为 m₃。
 
 **练习**　某水合盐加热时仅失去结晶水。得到 0.005 mol 无水盐，失水 0.63 g。水的物质的量为 0.63 ÷ 18 = 0.035 mol，水与盐的物质的量之比为 7:1，因此每个化学式单位含 7 个水分子。
 
@@ -693,6 +719,6 @@ $$\text{实验式} = \text{MgO}$$
 
 ### C. 关于电解水的说明
 
-Topic 4 的电解水实验可用于**定性**说明水中含氢和氧（气体体积比 2 : 1），但**不**用作水中氧含量的定量测定。
+Topic 4 的电解水实验可用气体检验确认生成氢和氧。在同温同压下，理想气体体积比 2:1 等于物质的量比，再结合两种气体的摩尔质量可得元素质量比 1:8。实测时分别讨论气样检验、体积测量及误差。
 
 ---

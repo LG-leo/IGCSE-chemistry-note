@@ -23,9 +23,12 @@ The **properties of a compound are completely different from those of its consti
 - Sodium (Na) is a reactive metal that reacts violently with water; chlorine (Cl₂) is a yellow-green toxic gas
 - But the compound they form — **sodium chloride (NaCl)** — ordinary table salt — has properties completely different from those of either sodium or chlorine
 
-The fundamental reason for this phenomenon is that **the formation of chemical bonds completely alters the electronic configuration of the atoms**, and chemical properties are precisely determined by electronic configuration.
+The compound has different particles and bonding. Sodium chloride contains Na⁺ and Cl⁻ ions arranged in a lattice.
 
 ### 2.1.3 The Distinctive Nature of Mixtures
+
+Particle examples: O–O  O–O represents an elemental substance, O–C–O  O–C–O represents a compound and O–O  O–C–O represents a mixture.
+
 
 A **mixture** is a substance in which two or more substances are **physically mixed** together, with each component **retaining its original chemical properties**, and the **proportions are variable**.
 
@@ -36,7 +39,7 @@ A **mixture** is a substance in which two or more substances are **physically mi
 | Component ratio | **Fixed** | Variable |
 | Properties of components | Completely changed | Remain unchanged |
 | Separation method | Requires **chemical methods** (breaking chemical bonds) | Can use **physical methods** (exploiting differences in physical properties) |
-| Energy change | Accompanied by energy change during formation (exothermic or endothermic) | No significant energy change during mixing |
+
 
 **Core principle of separating mixtures**: Exploiting the differences in **physical properties** between components — such as boiling point (distillation), solubility (crystallization), particle size (filtration), and migration rate in different media (chromatography).
 
@@ -46,7 +49,7 @@ A **mixture** is a substance in which two or more substances are **physically mi
 
 ### 2.2.1 The Inner World of the Atom
 
-An atom is the smallest particle that retains the chemical properties of an element. Its structure can be likened to a **miniature solar system** — but the physical mechanism is entirely different.
+An atom has a central nucleus surrounded by electrons in shells. The shell diagram shows energy levels.
 
 The **nucleus** contains two types of particle (protons and neutrons); the electrons occupy the shells outside it. Their relative charges and relative masses are:
 
@@ -80,6 +83,9 @@ $$N = A - Z$$
 
 ### 2.2.4 Nuclide Notation
 
+**Read the notation.** Lower left Z counts protons, upper left A minus Z counts neutrons, and a neutral atom has Z electrons. For ³⁵Cl⁻, Z is 17, so there are 17 protons, 18 neutrons and 18 electrons.
+
+
 $$^{A}_{Z}\text{X}$$
 
 For example, $^{12}_{6}\text{C}$ indicates:
@@ -94,15 +100,18 @@ Electrons are arranged around the nucleus in **energy levels**, called **electro
 
 **How electrons fill the shells**:
 
-**1. The Aufbau Principle**: Electrons preferentially fill the lowest energy shells, starting from the innermost layer and moving outward.
+**1. Count the electrons.** A neutral atom has Z electrons. Use the shell model for atomic numbers 1–20.
 
-**2. Shell capacities**: the shells hold up to $2, 8, 8, 18$ electrons — e.g. chlorine ($Z = 17$) is $2,8,7$.
+**2. Shell populations for this course**. For neutral atoms with atomic numbers 1–20, the first two shells fill to 2 and 8. K and Ca start filling the fourth shell when the third contains 8 electrons.
 
 **Concrete configurations**: K ($Z = 19$) is $2,8,8,1$, Ca ($Z = 20$) is $2,8,8,2$, Al ($Z = 13$) is $2,8,3$.
 
 **IGCSE-range electron configuration**: up to $Z = 20$ only the first four shells are used, so the configurations are $2,8,1$ (Na) … $2,8,8,1$ (K) and $2,8,8,2$ (Ca). Never write K as $2,8,8$ — the 19th electron opens a fourth shell.
 
 ### 2.2.6 The Deep Connection Between Electron Configuration and the Periodic Table
+
+**Atom-to-ion practice.** K (2,8,8,1) → K⁺ (2,8,8), Ca (2,8,8,2) → Ca²⁺ (2,8,8), Cl (2,8,7) → Cl⁻ (2,8,8). Use the neutral atom when deducing period and group.
+
 
 The exquisite structure of the Periodic Table directly stems from the **rules of electron shell filling**:
 
@@ -177,7 +186,7 @@ Because of their **mass difference**, isotopes differ in physical properties tha
 
 ### 2.3.5 Calculation of Relative Atomic Mass
 
-In nature, most elements exist as **mixtures** of multiple isotopes. Therefore, the relative atomic mass of an element is not a whole number, but rather a **weighted average** of its isotopes.
+The relative atomic mass of an element is the weighted average of the relative masses of its isotopes. The weights are their abundances in the sample.
 
 The calculation involves the concept of a **weighted average**:
 
@@ -189,7 +198,7 @@ $$A_r = \frac{m_1 \times a_1 + m_2 \times a_2 + m_3 \times a_3 + \cdots}{a_1 + a
 
 where $m_i$ is the mass number (or precise atomic mass) of the isotope, and $a_i$ is the abundance of that isotope (as a percentage or fraction).
 
-**An intuitive understanding of weighted averages**: Imagine a class where some students weigh 12 kg, some weigh 13 kg, and some weigh 14 kg. If 98.9% of the students weigh 12 kg and only 1.1% weigh 13 kg, the "average weight" will be very close to 12 kg, not the simple average of the three numbers. The situation with isotopes is exactly the same.
+Abundance is the proportion of atoms in the sample that belong to one isotope. For example, 75% means that about 75 of every 100 atoms belong to that isotope.
 
 This also explains why the relative atomic mass of chlorine is $35.5$ — natural chlorine consists of about 75% $^{35}\text{Cl}$ and about 25% $^{37}\text{Cl}$.
 
@@ -204,7 +213,7 @@ Isotopes have a wide range of practical applications:
 
 1. **Radioactive isotopes as tracers**: Small amounts of radioactive isotopes (e.g. iodine-131, phosphorus-32) can be incorporated into compounds; their radiation is detected to trace the movement of substances in the body (medical diagnosis, e.g. thyroid scans) or in agriculture (tracking fertiliser uptake).
 2. **Radiotherapy**: Radioactive isotopes such as cobalt-60 emit radiation that can kill cancer cells, used in cancer treatment.
-3. **Carbon-14 dating**: After an organism dies, the carbon-14 in its body decays at a fixed rate; measuring the remaining proportion of carbon-14 allows the age of fossils or artefacts to be estimated.
+3. **Carbon-14 dating**: After an organism dies, the carbon-14 in its body decays with a fixed half-life; measuring the remaining proportion of carbon-14 allows the age of fossils or artefacts to be estimated.
 4. **Industrial thickness gauging**: Radiation from a radioactive source is absorbed as it passes through material; measuring the transmitted intensity monitors the thickness of metal sheets, paper, etc.
 
 > **Scope note**: these uses are background only. Topic 2.3 of the 2026–2028 syllabus examines only the definition and notation of isotopes, why isotopes of an element have the same chemical properties, and the calculation of $A_r$ from isotopic abundances — the uses above are **not** a syllabus learning outcome.
@@ -228,6 +237,16 @@ Na⁺ and Cl⁻ have full outer shells. This pattern has exceptions, including F
 An **ionic bond** is the **strong electrostatic attraction** between oppositely charged ions — the cations and the anions.
 
 ### 2.4.3 Electron Transfer and the Octet Rule
+
+**NaCl dot-and-cross diagram.** Crosses mark electrons originally on sodium and dots mark electrons originally on chlorine. The new outer shell of Na⁺ has eight crosses. Cl⁻ has seven dots and one transferred cross. MgO can be shown in the same way, with charges of magnitude two.
+
+~~~text
+[   ××   ]⁺    [   ••   ]⁻       [   ××   ]²⁺   [   ••   ]²⁻
+[ ××Na×× ]     [ ••Cl•× ]        [ ××Mg×× ]     [ ••O ×× ]
+[   ××   ]     [   ••   ]        [   ××   ]     [   ••   ]
+          NaCl                              MgO
+~~~
+
 
 Using the formation of $\text{NaCl}$ as an example:
 
@@ -256,6 +275,16 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 
 ### 2.4.4 The Giant Ionic Lattice Structure
 
+Each + or − below represents an ion. Solid ions vibrate about fixed positions. In a melt or solution the ions are mobile.
+
+~~~text
+solid             molten          aqueous
++ - + -           +   -           +       -
+- + - +             -  +              -
++ - + -           -    +           +      +   -
+~~~
+
+
 Ionic compounds do not exist as **individual ion pairs**; instead, they form a **giant three-dimensional lattice (Giant Ionic Lattice)**.
 
 **Key features of the lattice**:
@@ -264,7 +293,7 @@ Ionic compounds do not exist as **individual ion pairs**; instead, they form a *
 - The entire crystal is a gigantic **three-dimensional network** connected by ionic bonds
 - There is no concept of a "single molecule": the lattice is one continuous arrangement of alternating positive and negative ions
 
-This arrangement **maximizes electrostatic forces in all directions**, achieving the most stable, lowest-energy state.
+The lattice arrangement is stable because the overall electrostatic interaction lowers the energy.
 
 ### 2.4.5 Physicochemical Explanation of Ionic Compound Properties
 
@@ -309,9 +338,43 @@ In H₂ each atom shares one electron with the other. The shared pair fills the 
 
 ### 2.5.3 Key Principles of Dot-and-Cross Diagrams for Covalent Molecules
 
+These dot-and-cross diagrams use a linear layout. Square brackets enclose the shared pair or pairs between two atoms. Round brackets enclose lone pairs belonging to the adjacent atom. The symbols •, × and ○ mark electron origins. Atoms of the same element on opposite sides of a bond can also use different symbols. Count all valence electrons first, then check two electrons around each H and eight around the other atoms in these examples.
+
+~~~text
+Core
+H₂     H[•×]H
+Cl₂    (•• •• ••)Cl[•×]Cl(×× ×× ××)
+H₂O    H[×•]O(•• ••)[•×]H
+CH₄            H
+              [×•]
+        H[×•] C [•×]H
+              [•×]
+               H
+NH₃    H[×•] N(••) [•×]H
+              [•×]
+               H
+HCl    H[×•]Cl(•• •• ••)
+
+Supplement
+CH₃OH          H
+              [×•]
+        H[×•] C [•○]O(○○ ○○)[○×]H
+              [•×]
+               H
+C₂H₄           H          H
+              [○•]      [○×]
+               C [•× •×] C
+              [•○]      [×○]
+               H          H
+O₂     (•• ••)O[•× •×]O(×× ××)
+CO₂    (×× ××)O[×• ×•]C[•○ •○]O(○○ ○○)
+N₂      (••)N[•× •× •×]N(××)
+~~~
+
+
 When drawing dot-and-cross diagrams for covalent molecules, the following core principles must be understood:
 
-1. **Each atom contributes a number of electrons** equal to its number of outer-shell electrons
+1. Draw all outer-shell electrons. Some form shared pairs and others form lone pairs.
 2. **A shared pair consists of one electron from each atom** (in a normal covalent bond)
 3. The total number of electrons around each atom (including shared ones) must achieve a noble gas configuration
 4. Electrons not involved in covalent bonds exist as **lone pairs**
@@ -328,13 +391,16 @@ When drawing dot-and-cross diagrams for covalent molecules, the following core p
 
 ### 2.5.4 The Nature of Intermolecular Forces
 
+For example, when water boils, the spacing between H₂O molecules increases and each molecule retains its O–H bonds.
+
+
 Simple molecular compounds have **low melting and boiling points**. The fundamental reason lies not within the molecules (covalent bonds are strong) but in the **weak forces between molecules**.
 
 All that must be overcome on melting or boiling is the **weak intermolecular forces** between the molecules (*specific types of intermolecular forces are **not** required*).
 
 **Key insight**: When melting or boiling a simple molecular compound, one must break **intermolecular forces**, not the covalent bonds within the molecules. Intermolecular forces are far weaker than covalent bonds, hence the low melting and boiling points.
 
-**Regarding electrical conductivity**: Simple molecular compounds do not conduct electricity because the electrons within the molecule are **localized in covalent bonds**; there are no freely moving charged particles.
+**Electrical conductivity.** Simple molecular substances generally conduct poorly because they lack mobile charged particles. A substance that forms ions in water can conduct in aqueous solution.
 
 ---
 
@@ -349,7 +415,7 @@ All that must be overcome on melting or boiling is the **weak intermolecular for
 
 **Explanation of properties**:
 - **Extremely hard**: This is the hardest natural substance. The reason is that the entire crystal is a **gigantic covalent network**; to break it, one must simultaneously break a **vast number of covalent bonds**.
-- **High melting point** (approximately 3550°C): For the same reason as above — melting requires providing enough energy to break the enormous number of covalent bonds
+- **High melting point**: For the same reason as above — melting requires providing enough energy to break the enormous number of covalent bonds
 - **Non-conductive**: All outer-shell electrons are **localized in covalent bonds**; there are no freely moving electrons
 
 **Connection between use and structure**:
@@ -370,13 +436,30 @@ All that must be overcome on melting or boiling is the **weak intermolecular for
 
 **Connection between use and structure**:
 - Lubricant: exploiting the ease of interlayer sliding
-- Electrodes: exploiting its **electrical conductivity** and **chemical stability** (does not react with the electrolyte)
+- Electrodes: exploiting its **electrical conductivity** and **chemical stability** (treated as inert under the stated conditions)
+
+The sketches show the four neighbours of one carbon atom in diamond, and a six-membered ring and neighbouring layer in graphite.
+
+~~~text
+Diamond                          Graphite
+    C                              C---C    upper layer
+    |                             /     \
+C---C---C                        C       C
+    :                             \     /
+    C                              C---C
+                                 . . . . .  weak attraction
+                                  C---C     next layer
+~~~
+The dotted bond marks a neighbour behind the plane of the sketch. Each carbon shown in the graphite ring also bonds to a third carbon in its layer.
 
 ### 2.6.3 The Contrast Between Diamond and Graphite — A Revelation
 
 Diamond and graphite are both composed of **pure carbon**, yet their properties are vastly different. This contrast profoundly illustrates a core principle of chemistry: **structure determines properties**. The same atoms, simply arranged differently, can produce substances with radically different properties. This is the concept of **allotropes**.
 
 ### 2.6.4 Silicon(IV) Oxide ($\text{SiO}_2$)
+
+**Read SiO₂ from the network.** Each Si has four O neighbours and each O is shared by two Si atoms. Each Si therefore accounts for 4 ÷ 2 = 2 oxygen atoms. Strong covalent bonds throughout the network explain the high melting point. The absence of mobile charged particles explains its poor electrical conductivity.
+
 
 **Structural features**:
 - Each silicon atom is covalently bonded to 4 oxygen atoms
@@ -408,9 +491,12 @@ $$\text{Metallic Bond} = \text{Electrostatic Attraction between positive metal i
 
 ### 2.7.2 Structural Explanation of Metallic Properties
 
+**Malleability** is the ability to be hammered into sheets. **Ductility** is the ability to be drawn into wire. In both cases, mobile delocalised electrons maintain attraction as layers of ions shift.
+
+
 **(1) Excellent Electrical Conductivity**
 
-The microscopic mechanism of electrical conduction: when an electric field is applied, **delocalized electrons** can move **directionally** along the field, generating an electric current. This conduction mechanism differs from that of ionic compounds (which rely on ion movement); electrons move far faster than ions, making metals **excellent conductors**.
+In an electric field, delocalised electrons drift and carry charge. Their drift is opposite to the electric field direction.
 
 **(2) Excellent Thermal Conductivity**
 
@@ -461,7 +547,7 @@ Topic 2 establishes a complete framework for understanding the material world fr
 | **2.6** | Why are the two faces of carbon so different? | Same atoms, different arrangements → diamond (3D network) vs graphite (layered + delocalized electrons) |
 | **2.7** | What makes metals unique? | Positive ions + delocalized electron sea → combination of electrical/thermal conductivity and malleability |
 
-**The central concept running through the entire topic**: The formation of chemical bonds originates from atoms' pursuit of **stable electron configurations**, and different types of bonding (ionic, covalent, metallic) give rise to the macroscopic properties of different substances. Understanding the **causal relationship between microscopic structure and macroscopic properties** is the key to mastering chemical thinking.
+**The central concept running through the entire topic**: Different arrangements and bonding give substances different properties. Full outer shells help predict many of the simple structures in this chapter. Understanding the **causal relationship between microscopic structure and macroscopic properties** is the key to mastering chemical thinking.
 
 ---
 ---

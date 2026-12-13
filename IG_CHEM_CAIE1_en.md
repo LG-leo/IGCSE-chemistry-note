@@ -26,7 +26,7 @@ This note fully covers all 12 topics of the Cambridge IGCSE Chemistry 0620 sylla
 
 ---
 
-> **How to use this note**: written in a "no examples, principles-first, deep-level" style, this note focuses on the **essential meaning, logical derivation, scope of application, and internal connections** of each concept. It is recommended to study section by section against the syllabus, first grasping the framework of each chapter, then going deeper into the microscopic principles.
+> **How to use this note**: written with a focus on principles and worked examples, this note focuses on the **essential meaning, logical derivation, scope of application, and internal connections** of each concept. It is recommended to study section by section against the syllabus, first grasping the framework of each chapter, then going deeper into the microscopic principles.
 
 ---
 
@@ -36,11 +36,27 @@ This note fully covers all 12 topics of the Cambridge IGCSE Chemistry 0620 sylla
 
 ## 1.1 Defining Differences of the Three States
 
+**Start with the particle model.** A particle can be an atom, a molecule or an ion. To identify a state, compare particle spacing, arrangement and motion. During a change of state, the substance is still made of the same particles.
+
+~~~text
+       solid            liquid             gas
+    +---------+      +---------+      +---------+
+    |         |      |         |      | o     o |
+    | o o o   |      | o  o    |      |    o    |
+    | o o o   |      |  o o o  |      | o       |
+    | o o o   |      | o o  o  |      |    o  o |
+    |         |      |   o  o  |      |  o o  o |
+    +---------+      +---------+      +---------+
+~~~
+
+Each box shows nine particles. Solid particles vibrate about fixed positions, liquid particles move past one another, and gas particles move in different directions and change direction on collision.
+
+
 The reason matter manifests in three distinct macroscopic forms—solid, liquid, and gas—lies in three fundamental characteristics of **microscopic particles**: **separation**, **arrangement**, and **mode of motion**. These three are not independent but are tightly interwoven and mutually causal.
 
 ### 1.1.1 Solid
 
-In a solid, the **attractive forces** between particles (atoms, molecules, or ions) far outweigh their **thermal kinetic energy**, so the particles are firmly "bound" near fixed equilibrium positions, capable only of minor **vibration**.
+In a solid, attractions hold particles near fixed positions, where the particles vibrate.
 
 **Structural characteristics**:
 - **Particle separation**: Extremely small; particles are nearly in contact, with equilibrium distances roughly equal to the sum of their particle radii (ionic, metallic or molecular, as appropriate).
@@ -55,23 +71,23 @@ In a solid, the **attractive forces** between particles (atoms, molecules, or io
 
 ### 1.1.2 Liquid
 
-When a solid is heated above its melting point, the thermal kinetic energy of particles increases enough to overcome some attractive forces, but not yet enough to break free from all constraints.
+Once enough of the solid has melted, the particles in its liquid portion remain close together but can move past one another.
 
 **Structural characteristics**:
-- **Particle separation**: Slightly larger than in solids, but still within the effective range of interparticle attractive forces.
+- **Particle separation**: The particles remain close together.
 - **Arrangement**: **Short-range order but long-range disorder**. Within an extremely small local region (a few particle diameters), particles retain some degree of regular arrangement; but at the macroscopic scale, there is no periodic structure. This state is described as "short-range order, long-range disorder."
 - **Mode of motion**: Particles can **slide, roll, and migrate** (translation), but their range of movement is constrained by surrounding particles. Collisions between particles are frequent, and the mean free path is very short.
 
 **Macroscopic manifestations**:
 - **No fixed shape, but fixed volume**: Particles can slide relative to one another, so liquids can **flow** and **adapt to container shape**, but particles will not escape the container (except through evaporation).
-- **Nearly incompressible**: Although particle separation is slightly larger than in solids, the space for compression is still extremely small.
+- **Nearly incompressible**: The particles are close together, leaving very little space for compression.
 
 ### 1.1.3 Gas
 
-When a liquid is heated above its boiling point, the thermal kinetic energy of particles surpasses all interparticle attractive forces, and particles become completely free.
+Gas particles are much farther apart than in a liquid. In the simple gas model, attractions between them have little effect on their motion.
 
 **Structural characteristics**:
-- **Particle separation**: Far larger than the particles' own dimensions. At room temperature and pressure, the average distance between gas particles is about 10 times their diameter.
+- **Particle separation**: The particles are much farther apart than in liquids or solids.
 - **Arrangement**: **Completely disordered**—particles are randomly distributed anywhere in space, with no ordered structure whatsoever.
 - **Mode of motion**: Particles undergo **high-speed linear motion** (translational motion), continuously undergoing **elastic collisions** with other particles and container walls. At any instant a small fraction of the particles move far faster than the average.
 
@@ -85,24 +101,12 @@ When a liquid is heated above its boiling point, the thermal kinetic energy of p
 
 ## 1.2 Interconversion Between the Three States: An Energy Perspective
 
-The essence of state changes is the transformation between **thermal energy** and **particle internal energy**.
-
-At the same temperature, particles of any substance have the same average kinetic energy, regardless of state.
-
 ### 1.2.1 Energy Distribution During State Changes
 
-**Melting process (solid → liquid)**:
-When a solid is heated, the input thermal energy simultaneously increases both particle kinetic energy (temperature rises) and potential energy (particle separation increases). However, at the **melting point**, continued heat input **no longer raises the temperature**—all thermal energy is used to **increase particle separation** (overcoming interparticle attractive forces), i.e., **increasing potential energy**. This is the fundamental reason for the **plateau** observed on heating curves.
-
-**Boiling process (liquid → gas)**:
-Similarly, at the boiling point, all input heat is used to completely separate liquid particles into the gaseous state, **dramatically increasing potential energy**, while kinetic energy remains constant (temperature unchanged).
-
-**Reverse processes (condensation, freezing)**:
-When a gas condenses or a liquid freezes, particles **release potential energy** (particle separation decreases, attractive forces do work), and the released energy dissipates as **thermal energy** to the surroundings. During this process, particle kinetic energy remains constant (temperature unchanged) until all particles have completed the state change.
-
-This is easier to understand if we view the phase change as an **energy ledger**. During heating, energy is either stored as **kinetic energy** (raising temperature) or as **potential energy** (changing particle separation and overcoming attractive forces). In the plateau regions of a heating curve, heat input is still being absorbed, but it is used to raise potential energy rather than temperature.
-
-This is also the meaning of **latent heat**. In a phase change, the heat supplied does not change temperature; instead, it is hidden in the substance as internal energy that changes the state. That is why the temperature stays constant during melting or boiling even though heat is still being supplied.
+- **Heating within one state** increases average particle kinetic energy and raises the temperature.
+- **Melting (solid to liquid) and boiling (liquid to gas)** absorb energy. For a pure substance at constant pressure, the temperature stays constant while the two phases coexist. In the particle model the energy supplied overcomes attractions, changing particle arrangement or separation while average kinetic energy stays constant.
+- **Condensation (gas to liquid) and freezing (liquid to solid)** transfer energy to the surroundings at the corresponding plateau until the change of state is complete.
+- **The particles keep their identity.** Water still consists of H₂O molecules when ice melts. Molten sodium chloride still contains Na⁺ and Cl⁻ ions. See Topic 2 for the attractions in different structures.
 
 ### 1.2.2 Evaporation vs. Boiling — Two Fundamentally Different Processes
 
@@ -111,13 +115,13 @@ These two concepts are often confused, but they have essential differences:
 **Boiling**:
 - Occurs **simultaneously throughout the entire liquid**
 - Occurs only at a **specific temperature (boiling point)**
-- Requires continuous heat supply from an external source
+- Continued boiling requires energy to vaporise the liquid
 - Bubbles form **inside the liquid** and rise to the surface
 - Boiling point is affected by **external pressure**
 
 **Evaporation**:
 - Occurs **only at the liquid surface**
-- Can occur **at any temperature** (as long as temperature > 0 K)
+- Can occur **at any temperature** (provided the substance is liquid)
 - Does not require an external heat source—utilizes the particles' own kinetic energy
 - Is a **cooling process**: the particles with the highest kinetic energy (fastest-moving particles) are most likely to escape from the surface into the gas phase. The departure of these high-energy particles removes high kinetic energy, **lowering the average kinetic energy of the remaining liquid**, thus decreasing its temperature. This is why blowing on sweat makes you feel cool, and why wiping skin with alcohol produces a cooling sensation.
 - At any temperature, a small fraction of the particles have far more kinetic energy than the average, and those are the ones that can escape from the surface.
@@ -131,6 +135,22 @@ The strength of the forces between molecules also matters. Water molecules attra
 
 ## 1.3 Deep Interpretation of Heating and Cooling Curves
 
+**Syllabus 1.1.5 (Supplement).** Explain changes of state using the particle model and interpret heating and cooling curves.
+
+~~~text
+T                               T
+|                     / gas     | gas \
+|         B _________/          |      \_________ B
+|          / liquid             |                 \ liquid
+| M ______/                     |                  \______ M
+|  / solid                      |                          \ solid
++--------------------> t        +---------------------------> t
+          heating                           cooling
+~~~
+
+M is the melting/freezing temperature and B is the boiling/condensation temperature. Two states coexist on each plateau. In a graph that starts with a cooling liquid and ends with a cooling solid, the single plateau shows freezing. These are schematic curves for a pure substance at fixed pressure. Slopes and plateau durations on a time axis also depend on sample mass and the rate of energy transfer.
+
+
 ### 1.3.1 Heating Curve
 
 A heating curve is a graph of **temperature vs. time (or heat input)**, completely describing the transformation from solid to gas.
@@ -139,44 +159,43 @@ A heating curve is a graph of **temperature vs. time (or heat input)**, complete
 
 **Stage 1: Solid heating**
 - Input heat increases particle **kinetic energy** (vibration intensifies)
-- Temperature rises **linearly**
-- Slope is determined by the substance's **specific heat capacity**
+- Temperature rises
 
 **Stage 2: Solid → Liquid transition (melting)**
 - Temperature **remains constant** (plateau)
-- All input heat is used to **destroy the lattice structure**, increasing particle **potential energy**
-- Plateau length is determined by the **latent heat of fusion**
+- The energy supplied overcomes attractions so the particles can rearrange
 
 **Stage 3: Liquid heating**
 - Input heat again increases particle **kinetic energy**
-- Temperature rises **linearly**
-- Slope is determined by **liquid specific heat capacity** (typically different from solid)
+- Temperature rises
 
 **Stage 4: Liquid → Gas transition (boiling)**
 - Temperature **remains constant** (second plateau)
-- All input heat is used to overcome interparticle attractive forces, increasing particle **potential energy**
-- Plateau length is determined by the **enthalpy of vaporization**, typically much longer than the melting plateau
+- The energy supplied overcomes attractions so particles can separate into the gas
 
 **Stage 5: Gas heating**
 - Input heat increases gas particle **kinetic energy** (translational, rotational kinetic energy)
-- Temperature rises **linearly**
+- Temperature rises
 
 **Reading the curve**: the temperature of the first plateau is the **melting point**, and the temperature of the second plateau is the **boiling point**.
 
 ### 1.3.2 Cooling Curve
 
-A cooling curve is the **mirror image** of the heating curve, but not completely symmetrical:
+A cooling curve follows the phase changes in reverse order. The shape of each cooling segment depends on the rate of heat loss.
 
 **Five stages**:
-1. **Gas cooling**: Thermal energy dissipates, particle kinetic energy decreases, temperature drops linearly
+1. **Gas cooling**: Thermal energy dissipates, particle kinetic energy decreases, temperature falls
 2. **Gas → Liquid transition (condensation)**: Temperature constant (plateau), particles **release potential energy** (particles draw together, attractive forces do work), released energy dissipates as heat
-3. **Liquid cooling**: Temperature drops linearly
+3. **Liquid cooling**: Temperature falls
 4. **Liquid → Solid transition (freezing)**: Temperature constant (plateau), particles arrange into a crystal lattice, releasing potential energy
-5. **Solid cooling**: Temperature drops linearly
+5. **Solid cooling**: Temperature falls
 
 **Reading the curve** (cooling): the first plateau is the **condensation point** and the second is the **freezing point**; these are the same temperatures as the boiling point and the melting point.
 
 ### 1.3.3 Measuring a Heating and Cooling Curve — Stearic Acid
+
+Record time in seconds, temperature in °C and the observed state in separate columns. This experiment shows the solid–liquid transition. Supercooling, thermal lag or sample composition can make the measured plateau differ from the ideal curve.
+
 
 **Aim**: record the temperature of stearic acid as it is heated and then cooled, and locate the melting and freezing plateaus on the curve.
 
@@ -187,7 +206,7 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 2. Lift the tube out of the water and let it cool in air — never plunge it into cold water, because uneven contraction can crack the tube.
 3. Keep recording every 30 s until the acid has solidified.
 
-**Reading the curve**: the flat section on heating gives the melting point; the flat section on cooling gives the freezing point, and the two are the same temperature. The plateaus exist because the energy gained or lost changes the arrangement of the particles, not their average kinetic energy.
+**Reading the curve**: the flat section on heating gives the melting point; the flat section on cooling gives the freezing point, and both estimate the same equilibrium temperature for a pure sample at the same pressure. The plateaus exist because the energy gained or lost changes the arrangement of the particles, not their average kinetic energy.
 
 **Practice.** Fluorine melts at −220°C and boils at −188°C. At −200°C it is liquid because −220°C < −200°C < −188°C.
 
@@ -199,34 +218,35 @@ A cooling curve is the **mirror image** of the heating curve, but not completely
 
 ### 1.4.1 Microscopic Mechanism
 
-According to **kinetic particle theory**, the macroscopic properties of gases are determined by the statistical behavior of their microscopic particle motion.
+Keep the amount of gas fixed in all three comparisons. Gas pressure comes from particle collisions with the container walls.
 
-**Effect of temperature on volume**:
-- Temperature increases → particles' **average kinetic energy** increases
-- Particle velocity increases → **collision force** with container walls strengthens, **collision frequency** also increases
-- If pressure is held constant (e.g., a freely moving piston), the more forceful collisions raise the pressure above the external value, so the volume expands until the pressure matches it again
-- If volume is fixed (rigid container), pressure increases
-
-**Effect of pressure on volume**:
-- External pressure increases → particles need to generate the same collision force within a smaller space to balance external pressure
-- Volume is forced to decrease → particle separation decreases → number density (particles per unit volume) increases
-- If temperature is constant, average particle kinetic energy remains unchanged, but collision frequency increases due to higher number density, thus balancing external pressure
+| Fixed condition | Change | Particle explanation and result |
+|---|---|---|
+| External pressure (movable piston) | Raise the temperature | Faster particles initially raise the internal pressure above the external pressure. The piston moves out and the gas expands until the pressures balance. |
+| Temperature | Increase the external pressure | The gas is compressed. Average kinetic energy stays the same. More frequent collisions with the walls in a smaller space raise internal pressure until it matches the new external pressure. |
+| Volume (rigid container) | Raise the temperature | Faster particles collide with the walls more often and typically transfer more momentum on each collision. Pressure rises. |
 
 ## 1.5 Deep Principles of Diffusion
 
 ### 1.5.1 The Nature of Diffusion
 
+Imagine eight particles in the left half of a box and two in the right half. Particles cross the midpoint in both directions, with more crossings from left to right at first. Once concentration is uniform, random motion continues and the net transfer is zero.
+
+
 Diffusion is the spontaneous migration of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable.
 
 ### 1.5.2 Effect of Molecular Mass on Diffusion Rate (Qualitative)
 
-At the same temperature, all gases have the same average kinetic energy, so the gas with the smaller $M_r$ moves at a higher average speed and therefore diffuses faster.
+Relative molecular mass Mᵣ is the sum of the relative atomic masses in a molecule (see Topic 3 §3.2). Compare gases at the same temperature under otherwise similar conditions.
+
+
+At the same temperature, gas particles have the same average translational kinetic energy, so the gas with the smaller $M_r$ moves at a higher average speed and therefore diffuses faster.
 
 In the classic diffusion experiment with two reacting gases, the position of the visible reaction zone depends on which gas travels faster. For example, if NH$_3$ and HCl diffuse toward each other from opposite ends, the white smoke of NH$_4$Cl forms closer to the HCl side because NH$_3$ is lighter and travels faster:
 
 $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 
-In exam questions that ask “which gas reaches the reaction zone first?” or “where does the white smoke appear?”, the answer is: the lighter gas travels faster, and the white smoke appears closer to the heavier gas side.
+In exam questions that ask “which gas travels farther in the same time?” or “where does the white smoke appear?”, the answer is: the lighter gas travels faster, and the white smoke appears closer to the heavier gas side.
 
 ### 1.5.3 Other Factors Affecting Diffusion Rate
 
@@ -234,7 +254,7 @@ In exam questions that ask “which gas reaches the reaction zone first?” or �
 
 **Optional background** — **Medium density**: In a denser medium, the mean free path of particles decreases, collisions become more frequent, and diffusion slows down.
 
-**Concentration gradient**: A larger concentration difference provides a stronger driving force for diffusion, resulting in a faster diffusion rate.
+**Concentration gradient**: A greater change in concentration per unit distance gives a larger net transfer in the same medium, resulting in a faster diffusion rate.
 
 ---
 
@@ -243,25 +263,25 @@ In exam questions that ask “which gas reaches the reaction zone first?” or �
 Kinetic Particle Theory is a microscopic model built on the following five basic assumptions:
 
 1. **Matter is composed of a large number of tiny particles**: These particles can be atoms, molecules, or ions, depending on the type of substance
-2. **Particles are in continuous random motion**: Forms of motion include vibration, rotation, and translation
+2. **Particles are always moving**: solid particles vibrate about fixed positions. Particles in liquids and gases can move from place to place.
 3. **Attractive forces exist between particles**: These forces decrease as the distance between particles increases, dominating at short range
-4. **Temperature is proportional to the average kinetic energy of particles**: The higher the temperature, the more vigorous the particle motion
+4. **Average kinetic energy increases with temperature**: in the particle model, heating within one state makes particle motion more vigorous.
 5. **Gaps exist between particles**: The differences in interparticle distances across states are enormous
 
 ## 1.7 Comparison of Particle Behavior in Each State
 
 | Feature | Solid | Liquid | Gas |
 |---------|-------|--------|-----|
-| Particle separation | Very short (~particle diameter) | Slightly longer than in a solid | Very long (~10× diameter) |
+| Particle separation | Close together | Close together | Far apart |
 | Particle arrangement | Ordered lattice | Short-range order | Completely disordered |
 | Particle motion | Vibration only | Vibration + sliding + slow migration | High-speed linear motion |
-| Attractive force strength | Strongest | Moderate | Negligible |
+| Role of attractions | Hold particles near fixed positions | Keep particles close while they move past one another | Small effect in the simple gas model |
 
 ## 1.8 Application of the Theory—Explaining Macroscopic Phenomena
 
 ### Why do solids have fixed shapes?
 
-The attractive forces between solid particles are strongest, firmly fixing particles at lattice points. To change the shape of a solid, sufficient force must be applied to break the lattice structure, allowing particles to slide to new positions.
+Attractions hold particles near fixed positions, so the solid maintains a fixed shape.
 
 ### Why can liquids flow?
 
@@ -269,7 +289,7 @@ The kinetic energy of liquid particles is sufficient to partially overcome attra
 
 ### Why do gases fill containers?
 
-The kinetic energy of gas particles far exceeds interparticle attractive forces, allowing particles to move freely to any corner of the container. The **continuous collisions** of particles against the container walls produce **gas pressure**.
+Gas particles move freely through the available space. Their continuous collisions with the container walls produce gas pressure.
 
 ---
 
@@ -279,7 +299,7 @@ At the liquid surface, some particles with higher energy (their kinetic energy f
 
 Evaporation rate is affected by the following factors:
 
-**Temperature**: Higher temperature → more particles have energy exceeding the escape threshold → evaporation rate increases exponentially
+**Temperature**: At higher temperatures, more surface particles can escape, so evaporation is faster when other conditions are the same.
 
 **Surface area**: Larger surface area → more particles are at surface positions → evaporation rate increases
 
@@ -289,7 +309,7 @@ Evaporation rate is affected by the following factors:
 
 ## 1.10 Evaporative Cooling Effect
 
-Evaporation is an **endothermic process**; particles transitioning from liquid to gas must absorb energy equal to the **latent heat of vaporization**. This energy comes from the liquid itself and the surrounding environment, thus the liquid temperature drops.
+Evaporation is an **endothermic process**; particles transitioning from liquid to gas must absorb energy equal to the **latent heat of vaporization**. This energy comes from the liquid itself and the surrounding environment, so the liquid can cool if its surroundings do not supply energy fast enough.
 
 This is the physiological mechanism by which **sweat evaporation lowers body temperature**: the human body secretes sweat through sweat glands; as sweat evaporates, it absorbs a large amount of heat from the skin, thereby removing excess thermal energy and maintaining a constant body temperature.
 
@@ -302,14 +322,14 @@ This is the physiological mechanism by which **sweat evaporation lowers body tem
 - Liquid: particles close but able to slide past one another — fixed volume, no fixed shape.
 - Gas: particles far apart and moving randomly — fills any container.
 
-**The one sentence that matters**: during a change of state the energy supplied is used to overcome the forces between the particles, which is why the temperature stays constant during melting or boiling.
+**The one sentence that matters**: while a pure substance melts or boils at constant pressure, the energy supplied is used to overcome the forces between the particles, which is why the temperature stays constant during melting or boiling.
 
 **Templates**
 1. Why is the temperature constant during melting? — *Energy is used to overcome the forces between the particles and increase their potential energy, not their average kinetic energy, so the temperature does not change.*
-2. Why do melting and boiling absorb energy? — *The particles have to be pulled apart against the attractive forces between them.*
+2. Why do melting and boiling absorb energy? — *Energy is transferred to overcome attractions and allow the particles to rearrange or separate.*
 3. Why can a liquid flow? — *Its particles have enough energy to slide past one another, but the forces still hold them together, so the volume stays fixed.*
 4. Why can a gas be compressed? — *There is a lot of empty space between the gas particles.*
-5. Why does gas pressure rise when temperature rises? — *The particles move faster, so they hit the container walls more often and more forcefully.*
+5. Why does gas pressure rise when temperature rises at fixed volume? — *The particles move faster, so they hit the container walls more often and more forcefully.*
 6. Why does a lighter gas diffuse faster? — *At the same temperature all gases have the same average kinetic energy, so the molecules with the smaller Mᵣ move faster.*
 7. Why does the NH₃/HCl ring form nearer the HCl end? — *NH₃ (Mᵣ = 17) is lighter than HCl (Mᵣ = 36.5), so it travels further and the reaction zone is closer to the heavier gas.*
 

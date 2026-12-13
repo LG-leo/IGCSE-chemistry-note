@@ -50,7 +50,7 @@
 | Element, compound or mixture? | Describe the differences between elements, compounds and mixtures |
 | Relative charge/mass of proton, neutron, electron | State relative charges and masses; define proton number and nucleon number |
 | Protons, neutrons, electrons from notation (atoms and ions) | Complete a particle table for atoms and ions |
-| Electronic configuration (elements 1-20); group/period from it | Give electronic configuration; link outer electrons to group and shells to period |
+| Electronic configuration (atoms and common ions of elements 1–20); group/period from it | Give electronic configuration; link outer electrons to group and shells to period |
 | Spot the isotopes | Define isotopes |
 | | Explain why isotopes have the same chemical properties (same electronic configuration) |
 | | Calculate Ar from isotope abundances |
@@ -88,7 +88,7 @@
 | Limiting reactant | Limiting reactant |
 | % yield | % yield, % purity, % composition by mass |
 | | Titration calculation |
-| | Water of crystallisation (grey area: only the definition is listed) |
+| | Use experimental data to calculate a hydrate ratio (applies stoichiometry in 3.3.7 and water of crystallisation in 7.3.5) |
 
 ## T6 Electrochemistry (syllabus 4)
 

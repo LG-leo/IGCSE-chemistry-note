@@ -18,7 +18,7 @@ This definition embodies three key elements:
 2. **Presence of an ionic compound** — providing freely moving charged particles
 3. **Occurrence of decomposition** — chemical bonds are broken, substances undergo fundamental transformation
 
-#### The Fundamental Difference Between Electrolysis and Non-Spontaneous Chemical Reactions
+#### How an External Power Supply Drives Electrolysis
 
 For a non-spontaneous electrochemical reaction, this means that without external energy input the reaction **will not occur**. Electrolysis works precisely by injecting **electrical energy** to overcome this thermodynamic barrier, forcing the reaction to proceed in the "unnatural" direction.
 
@@ -53,7 +53,7 @@ Electrodes are **conductors** immersed in the electrolyte, typically made of **g
 
 **(c) Electrolyte**
 
-The electrolyte is an **ionic compound** in a molten or aqueous state, providing the **ionic flow** that conducts charge inside the electrolytic cell.
+The electrolyte is the molten or aqueous substance that conducts through mobile ions and undergoes electrolysis. In dilute sulfuric acid the acid supplies mobile ions and water participates in the electrode reactions.
 
 The core function of the electrolyte:
 
@@ -70,13 +70,24 @@ Differences between molten state and aqueous state electrolytes:
 
 ### 4.1.2 The Complete Path of Charge Transfer During Electrolysis
 
-This is the **core mechanism** for understanding electrolysis. The charge transfer in electrolysis is a **closed, complete circuit** composed of three sequential stages:
+This is the **core mechanism** for understanding electrolysis. The charge transfer in electrolysis is a **closed, complete circuit** with three processes operating at the same time:
 
 #### Stage One: Electron Flow in the External Circuit (Metal Conductor)
 
-$$\text{Anode} \xrightarrow{\text{electrons flow through external circuit}} \text{Cathode}$$
+~~~text
+                          DC source
+                       (+)         (−)
+                        ^           |
+                     e− |        e− v
+                      anode       cathode
+                        |           |
+                  +-----|-----------|-----+
+                  | anions <--   --> cations
+                  |       electrolyte    |
+                  +-----------------------+
+~~~
 
-Electrons flow from the anode to the cathode through the metal wires (note: conventional current direction is opposite — from cathode to anode). The direction of electron flow is determined by the power supply — the power supply "pumps" electrons toward the cathode and "extracts" them from the anode.
+Electrons move along one wire from the anode to the positive supply terminal. Along the other wire, electrons move from the negative supply terminal to the cathode. Mobile ions transfer charge inside the electrolyte.
 
 #### Stage Two: Electron Gain and Loss at the Electrode Interfaces (Oxidation and Reduction)
 
@@ -84,17 +95,17 @@ This is where the **chemical changes** of electrolysis actually occur.
 
 **At the Anode — Oxidation Reaction**:
 
-At the anode surface, anions (negative ions) **release** electrons to the anode. The process of losing electrons is **Oxidation**.
+Oxidation takes place at the anode. An electrolyte species or the anode material itself, such as copper in aqueous copper(II) sulfate, can lose electrons.
 
-$$\text{Anion} \rightarrow \text{Neutral atom/molecule} + ne^-$$
+For example, at an inert anode: 2Cl⁻ → Cl₂ + 2e⁻.
 
-The released electrons flow through the external circuit toward the cathode.
+The released electrons move along the wire to the positive supply terminal.
 
 **At the Cathode — Reduction Reaction**:
 
-At the cathode surface, cations (positive ions) **gain** electrons from the cathode. The process of gaining electrons is **Reduction**.
+Reduction takes place at the cathode. A cation or water can gain electrons.
 
-$$\text{Cation} + ne^- \rightarrow \text{Neutral atom/molecule}$$
+For example, at a cathode: Cu²⁺ + 2e⁻ → Cu.
 
 #### Stage Three: Ion Migration Within the Electrolyte
 
@@ -107,11 +118,14 @@ This ion migration forms the **ionic current** inside the electrolyte, completin
 
 #### Unified Description of the Complete Loop
 
-$$\boxed{\text{Anions release }e^-\text{ at the Anode} \rightarrow \text{electrons travel through the external circuit} \rightarrow \text{cations gain }e^-\text{ at the Cathode} \rightarrow \text{ions migrate in the electrolyte} \rightarrow \text{circuit closed}}$$
+Charge transfer in the wires, at the electrodes and in the electrolyte occurs simultaneously.
 
 ---
 
-### 4.1.3 Universal Laws of Product Formation at Anode and Cathode
+### 4.1.3 Product Rules and Their Conditions
+
+Identify the electrolyte as a melt or aqueous solution, then check the electrode material. The rules here start with inert electrodes. With a copper anode in aqueous copper(II) sulfate, consider oxidation of copper itself (see 4.1.7).
+
 
 #### Cathode Product Rules
 
@@ -129,7 +143,7 @@ Oxidation occurs at the anode. Which anions lose electrons depends on their **te
 
 **General rule**:
 
-$$\text{At the anode} \begin{cases} \text{Non-metal anion} - ne^- \rightarrow \text{non-metal element} \\ \text{or} \\ 4\text{OH}^- - 4e^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 \end{cases}$$
+An example at an inert anode is 2Br⁻ → Br₂ + 2e⁻. In some aqueous electrolytes, oxygen forms at the anode.
 
 That is: at the anode, either a **non-metal element** (such as a halogen) is evolved or **oxygen gas** is evolved.
 
@@ -141,17 +155,20 @@ That is: at the anode, either a **non-metal element** (such as a halogen) is evo
 
 When an ionic compound exists in the molten state, the electrolyte contains **only one type of cation and one type of anion** — there are no competing ions. Therefore, product prediction is **most straightforward**:
 
-For a binary compound $\text{MX}$:
+For example, predict the products of molten magnesium chloride with inert electrodes:
 
-$$\text{Cathode reduction: } \text{M}^{n+} + ne^- \rightarrow \text{M}$$
+$$\text{Cathode reduction: } \text{Mg}^{2+}(l) + 2e^- \rightarrow \text{Mg}$$
 
-$$\text{Anode oxidation: } \text{X}^{m-} \rightarrow \text{X} + me^-$$
+$$\text{Anode oxidation: } 2\text{Cl}^{-}(l) \rightarrow \text{Cl}_2(g) + 2e^-$$
 
 #### Deep Principles of Molten Electrolysis
 
 In the molten state, the ionic compound's crystal lattice has been broken down, the electrostatic attraction between ions has been overcome by thermal energy, and the ions can **move freely**, so they can carry charge through the melt once a voltage is applied.
 
 #### The Nature of Electrode Reactions — Ionic Half-Equations
+
+**Writing order.** Write the actual reactant and product, balance atoms, then add electrons to balance charge. Make Br₂ from 2Br⁻ and place 2e⁻ on the right to give net charge −2 on both sides. To make Pb from Pb²⁺, put 2e⁻ on the left so both sides have net charge zero.
+
 
 Reactions occurring at each electrode can be represented by **ionic half-equations**. These equations must satisfy:
 
@@ -163,11 +180,11 @@ Reactions occurring at each electrode can be represented by **ionic half-equatio
 
 Cathode (reduction half-equation):
 
-$$\text{Ox} + ne^- \rightleftharpoons \text{Red}$$
+$$\text{Ox} + ne^- \rightarrow \text{Red}$$
 
 Anode (oxidation half-equation):
 
-$$\text{Red} \rightleftharpoons \text{Ox} + ne^-$$
+$$\text{Red} \rightarrow \text{Ox} + ne^-$$
 
 Here, Ox represents the oxidised form and Red represents the reduced form.
 
@@ -175,13 +192,16 @@ Here, Ox represents the oxidised form and Red represents the reduced form.
 
 ### 4.1.5 Aqueous Electrolysis — Deep Principles of Competitive Reactions
 
+**Prediction sequence.** Identify melt or solution, check electrode materials, list candidate reactions for each electrode, then consider concentration and metal reactivity relative to hydrogen. See Topic 9 for the reactivity series.
+
+
 #### Why is Aqueous Electrolysis More Complex?
 
 When an ionic compound dissolves in water, besides the cations and anions provided by the compound itself, the electrolyte also contains **ions from water**:
 
 $$\text{H}_2\text{O}(l) \rightleftharpoons \text{H}^+(aq) + \text{OH}^-(aq)$$
 
-This means that in any aqueous solution, trace amounts of $\text{H}^+$ and $\text{OH}^-$ ions are always present, and they can **compete** with the electrolyte's ions for reactions at the electrodes.
+Water can react directly at electrodes. H⁺ in acidic solution and OH⁻ in alkaline solution can also take part in the electrode reactions.
 
 #### The Principle of Cathode Discharge Order
 
@@ -193,9 +213,7 @@ $$\text{The more reactive the metal, the harder it is for its cation to gain ele
 
 This is because highly reactive metals (such as K, Na) lose electrons very easily to form cations; the reverse process — the cation regaining electrons — is correspondingly **extremely difficult**.
 
-Therefore, the discharge order at the cathode is:
 
-$$\boxed{\text{Ag}^+ > \text{Cu}^{2+} > \text{H}^+ > \text{Fe}^{2+} > \text{Zn}^{2+} > \text{Mg}^{2+} > \text{Na}^+ > \text{K}^+}$$
 
 **Key conclusions**:
 
@@ -218,6 +236,9 @@ $$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
 - Oxyanions ($\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ etc.) are very difficult to discharge, so $\text{OH}^-$ discharges first, producing oxygen gas.
 
 #### The Concentration Effect — A Subtle but Important Correction
+
+**Apply the rule to another salt.** In concentrated aqueous KBr with inert electrodes, the cathode gives H₂ because potassium is more reactive than hydrogen. The high bromide concentration favours Br₂ at the anode in the course model. Compare with concentrated and dilute NaCl: the cathode gives H₂ in both cases, while the anode gives chlorine and oxygen respectively.
+
 
 **For the discharge of halide ions, concentration is a key variable**.
 
@@ -267,25 +288,25 @@ This is a typical **competition-free** electrolysis case; the products are compl
 
 **Cathode competition**: $\text{Na}^+$ vs $\text{H}^+$
 
-According to the reactivity series, Na is far above H, so $\text{Na}^+$ is extremely difficult to reduce, and $\text{H}^+$ discharges first.
+According to the reactivity series, Na is far above H, so water is reduced to hydrogen at the cathode.
 
 **Actual cathode reaction**:
 
-$$2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
+$$2\text{H}_2\text{O}(l) + 2e^- \rightarrow \text{H}_2(g) + 2\text{OH}^-(aq)$$
 
 **Observation**: colourless, odourless bubbles (hydrogen) at the cathode.
 
 **Anode competition**: $\text{Cl}^-$ vs $\text{OH}^-$
 
-In concentrated solution, the $\text{Cl}^-$ concentration is far higher than that of $\text{OH}^-$ (water's self-ionisation gives only about $10^{-7}$ mol/dm³ of $\text{OH}^-$), so $\text{Cl}^-$ discharges first.
+In the course model for concentrated brine with inert electrodes, chloride is oxidised at the anode.
 
 **Actual anode reaction**:
 
 $$2\text{Cl}^-(aq) \rightarrow \text{Cl}_2(g) + 2e^-$$
 
-**Observation**: yellow-green, pungent bubbles (chlorine) at the anode.
+**Observation**: yellow-green gas (chlorine) at the anode.
 
-**Remaining solution**: $\text{Na}^+$ and $\text{OH}^-$ stay in solution, forming **sodium hydroxide (NaOH)**.
+**Remaining solution**: Water reduction produces OH⁻ at the cathode, and Na⁺ remains in solution. In a cell with the anode and cathode products separated, sodium hydroxide solution can be collected. Add the half-equations and cancel the electrons to obtain the overall equation.
 
 **Overall equation**:
 
@@ -303,11 +324,13 @@ $$2\text{NaCl}(aq) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} \t
 
 $$2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
 
-**Anode reaction**: $\text{SO}_4^{2-}$ is an oxyanion, extremely stable, and does not discharge. Therefore $\text{OH}^-$ discharges first:
+**Anode reaction**: Water is oxidised to oxygen and H⁺. This form is convenient for adding the half-equations in acidic solution.
 
-$$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
+$$2\text{H}_2\text{O}(l) \rightarrow \text{O}_2(g) + 4\text{H}^+(aq) + 4e^-$$
 
 **Observation**: hydrogen bubbles at the cathode, oxygen bubbles at the anode. The gas volume ratio is $2:1$ ($\text{H}_2:\text{O}_2$), consistent with the composition of water.
+
+Double the cathode equation and add it to the anode equation. The 4e⁻ and 4H⁺ cancel. At the same temperature and pressure the gas volume ratio equals the coefficient ratio.
 
 **Overall equation**:
 
@@ -335,13 +358,15 @@ $$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
 
 **Anode competition**: $\text{SO}_4^{2-}$ vs $\text{OH}^-$
 
-$\text{SO}_4^{2-}$ is an oxyanion, extremely stable; $\text{OH}^-$ discharges first.
+Sulfate is a spectator ion in these conditions. Water is oxidised at the inert anode.
 
 **Actual anode reaction**:
 
-$$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
+$$2\text{H}_2\text{O}(l) \rightarrow \text{O}_2(g) + 4\text{H}^+(aq) + 4e^-$$
 
 **Observation**: colourless bubbles (oxygen) at the anode.
+
+Double the cathode equation and add the anode equation to cancel 4e⁻. The anode produces H⁺, which explains the increase in acidity.
 
 **Overall equation**:
 
@@ -353,11 +378,19 @@ Note: $\text{H}_2\text{SO}_4$ gradually forms in the solution, so the solution b
 
 ### 4.1.7 The Core Difference Between Active and Inert Electrodes
 
+| Aqueous CuSO₄ | Cathode | Anode | Solution |
+|---|---|---|---|
+| Graphite electrodes | Red-brown copper deposits and mass increases | Bubbles of oxygen | Blue colour fades |
+| Copper electrodes | Copper deposits and mass increases | Copper dissolves and mass decreases | Blue colour remains approximately constant in the ideal case |
+
+With copper electrodes, 2 mol of electrons transferred corresponds to 1 mol of copper dissolving at the anode and 1 mol depositing at the cathode.
+
+
 #### Inert Electrodes
 
 Inert electrodes **do not participate in chemical reactions**; they only provide a surface for electron exchange. Typical materials:
 
-- **Graphite / carbon**: layered structure, conducts electricity, chemically inert, inexpensive
+- **Graphite / carbon**: layered structure, conducts electricity, commonly treated as inert in the course examples
 - **Platinum**: noble metal, extremely stable, reusable, but expensive
 
 With inert electrodes, the anode product comes from the **electrolyte's anions** or **water's $\text{OH}^-$**.
@@ -384,7 +417,7 @@ The anode mass **decreases** (copper gradually dissolves into the solution).
 
 When an active metal (such as Cu) is used as the anode, the metal's own tendency to lose electrons is **far greater** than that of the anions to discharge. Therefore, the anode metal **actively dissolves** into the solution, supplying ions.
 
-**Important conclusion**: with active electrodes, the **metal electrode itself is consumed** at the anode, while the concentration of metal ions in solution **stays constant** (the $\text{Cu}^{2+}$ dissolving from the anode exactly replenishes the $\text{Cu}^{2+}$ deposited at the cathode). This phenomenon is called the **electrode dissolution–deposition equilibrium**, and it is the basis of electroplating.
+**Important conclusion**: with active electrodes, the **metal electrode itself is consumed** at the anode, while the concentration of metal ions in solution **stays approximately constant in this model** (the $\text{Cu}^{2+}$ dissolving from the anode exactly replenishes the $\text{Cu}^{2+}$ deposited at the cathode). This is the principle behind copper plating with a soluble copper anode.
 
 ---
 
@@ -401,12 +434,15 @@ When an active metal (such as Cu) is used as the anode, the metal's own tendency
 
 #### The Construction of an Electroplating Cell
 
+**Copper-plating example.** Connect the steel object to the negative terminal and a copper strip to the positive terminal. Use an electrolyte containing Cu²⁺, such as aqueous copper(II) sulfate. The table describes the course model with a soluble metal anode.
+
+
 An electroplating cell is a **special electrolytic cell** whose design exploits the principle of active electrodes:
 
 | Component | Material | Role |
 |------|------|------|
 | Cathode | **The object to be plated** (e.g. iron spoon, steel article) | The coating metal deposits on its surface |
-| Anode | **The coating metal** (pure metal, e.g. Ag, Cr, Ni) | Continuously dissolves, replenishing the metal ions in solution |
+| Anode | **The coating metal** (pure metal, e.g. Cu or Ag) | Continuously dissolves, replenishing the metal ions in solution |
 | Electrolyte | **A soluble salt solution of the coating metal** | Supplies the cations of the coating metal |
 
 #### The Microscopic Process of Electroplating
@@ -439,6 +475,9 @@ The reactions at each electrode of an electrolytic cell correspond precisely to 
 
 #### Conjugate Redox Pairs
 
+**Optional background.** See Topic 6 for oxidation numbers. When Cu²⁺ gains electrons to form Cu, its oxidation number falls from +2 to 0.
+
+
 Each half-reaction involves a **conjugate redox pair**:
 
 $$\text{Ox} + ne^- \rightleftharpoons \text{Red}$$
@@ -457,6 +496,17 @@ $$\text{--- Redox pair: Cl}_2 \text{ (oxidised form)}, \text{Cl}^- \text{ (reduc
 
 ### 4.2.1 The Overall Reaction of a Hydrogen–Oxygen Fuel Cell
 
+A hydrogen–oxygen fuel cell uses hydrogen and oxygen to generate electricity. Water is the only chemical product. Its overall reaction is the reverse of water electrolysis.
+
+~~~text
+             e− ----------[ load ]---------->
+        (−) anode                       cathode (+)
+    H2 ----> |    ion-conducting medium     | <---- O2
+             |                               | ----> H2O
+~~~
+The figure shows a proton-exchange membrane fuel cell. Oxidation occurs at the anode and reduction at the cathode. These names apply to electrolytic cells too.
+
+
 The **overall reaction** of a hydrogen-oxygen fuel cell is remarkably simple — it is essentially the **reverse of the electrolysis of water**, carried out in a controlled manner:
 
 $$\boxed{2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)}$$
@@ -472,20 +522,18 @@ But behind this seemingly simple overall reaction, inside the fuel cell it is se
 **Gasoline/Petrol Engine**:
 
 Gasoline engines operate on a **heat engine** cycle, so a large part of the fuel's energy is lost as waste heat:
-Typical petrol engine efficiency is about 20-30%.
 
 **Fuel Cell**:
 
 Fuel cells convert chemical energy directly into electrical energy, **bypassing the intermediate thermal energy step**, so they waste far less energy as heat.
 
-Actual fuel cell efficiency is about 40-60% (depending on operating conditions), roughly **twice that of a petrol engine**.
 
 #### Environmental Impact Comparison
 
 | Aspect | Petrol Engine | Hydrogen-Oxygen Fuel Cell |
 |--------|---------------|---------------------------|
 | **Direct products** | $\text{CO}_2, \text{H}_2\text{O}, \text{NO}_x, \text{CO}$, unburned hydrocarbons | **$\text{H}_2\text{O}$ only** |
-| **Greenhouse gases** | Large amounts of $\text{CO}_2$ emitted | **Zero emissions** (at point of use) |
+| **Greenhouse gases** | Large amounts of $\text{CO}_2$ emitted | No direct CO₂ emissions at point of use |
 | **Air pollutants** | $\text{NO}_x$ (photochemical smog), $\text{CO}$ (toxic), particulates | **Zero** |
 | **Acid rain contribution** | $\text{NO}_x$ and $\text{SO}_2$ (if sulfur-containing fuel) | **Zero** |
 
@@ -496,11 +544,11 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 1. **Difficulty in hydrogen storage and transport**
 
     Hydrogen has low density at r.t.p. (2 ÷ 24 ≈ 0.083 g dm⁻³). Storage options include
-    - **High-pressure compression** (700 bar or higher)
+    - **High-pressure compression**
     - **Cryogenic liquefaction** (-253°C)
     - **Metal hydride storage**
     
-    All these methods increase the weight, volume, and cost of the system.
+    Storage imposes design and cost trade-offs, including added mass or energy use.
 
 2. **Energy cost of hydrogen production**
 
@@ -508,7 +556,7 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 
     $$\text{CH}_4 + \text{H}_2\text{O} \rightarrow \text{CO} + 3\text{H}_2$$
 
-    This process itself consumes fossil fuels and produces $\text{CO}_2$. Truly "green" hydrogen requires **water electrolysis**, but electrolysis requires electrical energy — if that energy comes from fossil fuels, the overall carbon emissions are not reduced.
+    Steam reforming uses fossil fuel. Subsequent water-gas shift converts CO and steam into more hydrogen and $\text{CO}_2$. Truly "green" hydrogen requires **water electrolysis**, but electrolysis requires electrical energy — life-cycle emissions depend in part on how that electricity is generated.
 
 3. **Catalyst cost**
 
@@ -516,7 +564,8 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 
 4. **Lack of infrastructure**
 
-    The construction cost of hydrogen refuelling stations is far higher than that of charging stations or petrol stations.
+    The availability of hydrogen refuelling stations affects where the vehicles can be used.
+
 
 **Disadvantages of Petrol Engines**: Non-renewable, pollutant emissions, low efficiency, depletion of fossil fuels.
 
@@ -532,7 +581,7 @@ Actual fuel cell efficiency is about 40-60% (depending on operating conditions),
 | **Reaction spontaneity** | Non-spontaneous | Spontaneous |
 | **Electrode polarities** | Anode (+), Cathode (-) | Anode (-), Cathode (+) |
 | **Anode reaction** | Oxidation, e.g. Cu → Cu²⁺ + 2e⁻ at a copper anode in CuSO₄(aq) | Oxidation of fuel |
-| **Cathode reaction** | Reduction (cation discharge) | Reduction (oxygen reduction) |
+| **Cathode reaction** | Reduction of a cation or water | Reduction (oxygen reduction) |
 | **External power source** | Required | Not required (it is itself a power source) |
 
 ### 4.2.4 Core Summary of Electrolysis and Electrochemistry
@@ -547,7 +596,7 @@ $$\boxed{\text{Electrochemistry Core} \rightarrow \text{Electron transfer betwee
 2. **Three stages of charge transfer**: Electron flow in the external circuit → Electron gain and loss at electrode interfaces → Ion migration within the electrolyte
 3. **Determinants of discharge order**: Reactivity Series, ion concentration
 4. **The role of electrode materials**: Inert electrodes only provide the interface; active electrodes participate in reactions (anode dissolution)
-5. **Fuel cells**: The inverse of electrolysis — chemical energy is directly converted to electrical energy, with water as the only product
+5. **Fuel cells**: The overall reaction reverses water electrolysis. chemical energy is directly converted to electrical energy, with water as the only product
 
 #### Unified Framework of Energy Conversion in Electrochemistry
 
@@ -559,7 +608,7 @@ $$
 \end{aligned}
 $$
 
-These three types of electrochemical devices form a complete electrochemical system. They share the same fundamental physicochemical principles — **electron transfer at the solid-liquid interface** — differing only in their direction of application and form of energy conversion.
+These three types of electrochemical devices form a complete electrochemical system. They share the same fundamental physicochemical principles — **electron transfer at an electrode interface** — differing only in their direction of application and form of energy conversion.
 
 ## Paper 2 / Paper 4 Question Types
 
@@ -592,9 +641,9 @@ These three types of electrochemical devices form a complete electrochemical sys
 
 | Step | Operation | Observation | Principle |
 |------|------|------|------|
-| 1 | Insert the two graphite electrodes into the $\text{CuSO}_4$ solution and switch on the DC supply (about 6 V) | A **red solid** gradually appears on the cathode; **bubbles** appear at the anode | $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}(s)$ (cathode reduction); $4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + 4e^-$ (anode oxidation) |
+| 1 | Insert the two graphite electrodes into the $\text{CuSO}_4$ solution and switch on the DC supply (about 6 V), collecting a sample of the anode gas during electrolysis | A **red solid** gradually appears on the cathode; **bubbles** appear at the anode | $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}(s)$ (cathode reduction); $4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + 4e^-$ (anode oxidation) |
 | 2 | After electrolysing for a while, switch off and remove the cathode | The cathode is coated with a **purple-red layer of copper** | The deposition of copper proves $\text{Cu}^{2+}$ is reduced at the cathode |
-| 3 | Hold a **glowing splint** just above the anode | The splint **relights** | Confirms that the gas produced at the anode is oxygen |
+| 3 | Test a collected sample of the anode gas with a **glowing splint** | The splint **relights** | Confirms that the gas produced at the anode is oxygen |
 | 4 | Observe the colour of the solution | The blue colour **fades gradually** | $\text{Cu}^{2+}$ concentration falls as it is deposited |
 
 ### B. Electrolysis of Water (Dilute Sulfuric Acid)
@@ -606,7 +655,7 @@ These three types of electrochemical devices form a complete electrochemical sys
 **Key steps**:
 1. Add a little dilute $\text{H}_2\text{SO}_4$ (or $\text{NaOH}$) to the water — pure water conducts almost no electricity; the electrolyte enhances conductivity
 2. Switch on the DC supply (about 6–12 V) and observe bubbling at both electrodes
-3. Cathode (negative): about **twice** the volume of bubbles as the anode — the gas is $\text{H}_2$
+3. Cathode (negative): about **twice** the collected gas volume as at the anode, when compared at the same temperature and pressure — the gas is $\text{H}_2$
 4. Anode (positive): about half the volume of the cathode — the gas is $\text{O}_2$
 
 **Gas tests**:
@@ -623,6 +672,9 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 - If $\text{NaCl}$ is used instead of $\text{H}_2\text{SO}_4$ to enhance conductivity, the anode produces $\text{Cl}_2$ rather than $\text{O}_2$, provided enough NaCl is added to make the chloride concentration high
 
 ### C. Electrolysis of Molten Lead(II) Bromide (Demonstration)
+
+**Teacher demonstration and observation only.** The demonstration involves lead compounds, hot molten material and toxic bromine vapour. It requires a suitably equipped and ventilated school laboratory and appropriate chemical handling.
+
 
 **Aim**: demonstrate the electrolysis of a molten ionic compound and verify that ions can move freely and conduct electricity in the molten state.
 

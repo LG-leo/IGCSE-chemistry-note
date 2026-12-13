@@ -15,15 +15,15 @@ A chemical formula describes the composition of a substance. It carries the foll
 
 Chemical formulae exist at two core levels: the **Molecular Formula** and the **Empirical Formula**.
 
-**Formulae you must know**:
-Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and all the halogens — $\text{F}_2$, $\text{Cl}_2$, $\text{Br}_2$, $\text{I}_2$.
+**Common formulae used in this chapter**:
+Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens — $\text{F}_2$, $\text{Cl}_2$, $\text{Br}_2$, $\text{I}_2$.
 
 | Substance | Formula |
 |---|---|
 | water | $\text{H}_2\text{O}$ |
 | carbon dioxide | $\text{CO}_2$ |
 | methane | $\text{CH}_4$ |
-| ethanol | $\text{C}_2\text{H}_5\text{OH}$ |
+| ethanol | C₂H₆O (condensed structural formula C₂H₅OH) |
 | ammonia | $\text{NH}_3$ |
 | hydrochloric acid | $\text{HCl}$ |
 | sulfuric acid | $\text{H}_2\text{SO}_4$ |
@@ -90,13 +90,16 @@ where $n$ is a positive integer ($n = 1, 2, 3, \dots$), known as the **multiplic
 
 ### 3.1.4 Deriving Formulae for Ionic Compounds: The Principle of Charge Neutrality
 
+**Diagram practice.** H–O–H shows an individual water molecule, H₂O. A representative ionic lattice model with four Mg²⁺ ions and four O²⁻ ions gives a reduced ratio of 1:1 and the formula MgO. In Al₂(SO₄)₃ the subscript 3 applies to the whole sulfate group.
+
+
 The chemical formula of an ionic compound is not derived through the concept of "molecules" but is based on a more fundamental physical principle: **electrical neutrality**.
 
 A stable ionic compound must be **overall electrically neutral**, meaning:
 
-$$\sum (\text{positive charge} \times \text{number of cations}) = \sum (\text{negative charge} \times \text{number of anions})$$
+$$\sum_i q_i N_i = 0$$
 
-Expressed mathematically: if the cation has a charge of $+a$ and the anion has a charge of $-b$, then the compound's formula is $\text{M}_b\text{X}_a$, such that:
+Expressed mathematically: if the cation has a charge of $+a$ and the anion has a charge of $-b$, then the initial subscript ratio gives $\text{M}_b\text{X}_a$, such that:
 
 $$a \times (\text{number of cations}) = b \times (\text{number of anions})$$
 
@@ -107,6 +110,9 @@ Cross the absolute charges 3 and 2 as subscripts → 2 $\text{Al}^{3+}$ with 3 $
 Formula: $\text{Al}_2(\text{SO}_4)_3$.
 
 ### 3.1.5 The Information Hierarchy of Chemical Equations
+
+**From words to a balanced equation.** Magnesium + oxygen → magnesium oxide. Write Mg(s) + O₂(g) → MgO(s). Put 2 before MgO to balance oxygen, then put 2 before Mg to balance magnesium. The result is 2Mg(s) + O₂(g) → 2MgO(s), with two Mg and two O atoms on each side. Change the coefficients and keep the subscripts fixed. Use (l) for a liquid or melt and (aq) for a substance dissolved in water. HCl(g) is hydrogen chloride gas and HCl(aq) is hydrochloric acid.
+
 
 A chemical equation is a **symbolic language** for representing chemical reactions, conveying information at progressively deeper levels:
 
@@ -137,11 +143,13 @@ For reactions occurring in aqueous solution, soluble ionic compounds are dissoci
 
 The profound significance of the ionic equation is that it reveals the **chemical essence** of the reaction — regardless of the specific form of the reactants, as long as the participating ions are the same, the ionic equation is identical.
 
+**Split and check.** Write soluble strong electrolytes as ions. Retain the formulae of precipitates, gases, water and weak electrolytes. Cancel equal quantities of unchanged spectator ions, then check the atom counts and total charge.
+
 **Two worked procedures**
-- *Precipitation* — $\text{AgNO}_3(aq) + \text{NaCl}(aq) \rightarrow \text{AgCl}(s) + \text{NaNO}_3(aq)$. Split the soluble salts into ions: $\text{Ag}^+ + \text{NO}_3^- + \text{Na}^+ + \text{Cl}^- \rightarrow \text{AgCl}(s) + \text{Na}^+ + \text{NO}_3^-$. $\text{Na}^+$ and $\text{NO}_3^-$ appear unchanged on both sides (spectator ions), so cancel them: $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$.
+- *Precipitation* — $\text{AgNO}_3(aq) + \text{NaCl}(aq) \rightarrow \text{AgCl}(s) + \text{NaNO}_3(aq)$. Split the soluble salts into ions: $\text{Ag}^+(aq) + \text{NO}_3^-(aq) + \text{Na}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s) + \text{Na}^+(aq) + \text{NO}_3^-(aq)$. $\text{Na}^+$ and $\text{NO}_3^-(aq)$ appear unchanged on both sides (spectator ions), so cancel them: $\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$.
 - *Metal + acid* — $\text{Mg}(s) + 2\text{HCl}(aq) \rightarrow \text{MgCl}_2(aq) + \text{H}_2(g)$ becomes $\text{Mg}(s) + 2\text{H}^+(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{H}_2(g)$; $\text{Cl}^-$ is the spectator ion and the metal is written as the atom, not as an ion.
 
-This is why the essence of all neutralisation reactions is:
+For neutralisation by hydroxide ions, the net ionic equation is:
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 
@@ -170,7 +178,7 @@ It is precisely this dual meaning that makes the chemical equation the **indispe
 
 Atoms are extraordinarily tiny particles, and their absolute masses are far too small to be used conveniently in chemical calculations. Chemists therefore chose a **reference standard** and built up a **relative scale**.
 
-This approach is fundamentally no different from using "light-years" rather than "metres" to measure interstellar distances, or using "grams" rather than "kilograms" to measure the mass of jewellery — it is about choosing a unit appropriate to the scale being measured.
+
 
 ### 3.2.2 Relative Atomic Mass ($A_r$)
 
@@ -194,11 +202,14 @@ $$A_r = \frac{\sum_{i} (m_i \times \text{abundance}_i\%)}{100}$$
 
 where $m_i$ is the mass number (or precise mass) of the $i$-th isotope, and $\text{abundance}_i$ is its abundance.
 
-**(3) $A_r$ is Dimensionless**: Because it is a ratio of two masses, the units "cancel out." However, **numerically**, the $A_r$ value is exactly equal to "the mass (in grams) of 1 mole of atoms of that element" — this coincidence is the cornerstone of the mole concept.
+**(3) $A_r$ is Dimensionless**: Because it is a ratio of two masses, the units "cancel out." However, **numerically**, the $A_r$ value is equal at this precision to "the mass (in grams) of 1 mole of atoms of that element" — this coincidence is the cornerstone of the mole concept.
 
 **(4) $A_r$ vs. Mass Number**: For a specific isotope, the mass number (sum of protons and neutrons) approximately equals the relative atomic mass of that isotope (when rounded). However, the $A_r$ of an element is usually not an integer because it takes the weighted average of all isotopes.
 
 ### 3.2.3 Relative Molecular Mass ($M_r$)
+
+For example, Aᵣ(Cl) = 35.5, Mᵣ(Cl₂) = 71 and the relative formula mass of NaCl is 58.5. These are unitless ratios. The molar mass of NaCl is 58.5 g/mol.
+
 
 **Definition**:
 
@@ -231,6 +242,8 @@ $m(\text{O}_2) = 4.0\text{ g} \times 8 = 32\text{ g}$; mass of $\text{H}_2\text{
 
 ## 3.3 The Mole and the Avogadro Constant
 
+**Syllabus 3.3.** Core candidates need to recognise g/dm³ and mol/dm³ as concentration units. The mole and stoichiometric calculations are Supplement content.
+
 ### 3.3.1 Why the Mole is Necessary: Bridging the Microscopic and Macroscopic Worlds
 
 Chemical reactions occur at the microscopic level, but experimental operations are performed at the macroscopic level. We need a **conversion factor** to connect these two worlds.
@@ -245,13 +258,16 @@ The **mole** is the **crucial connecting point** that resolves this contradictio
 
 The **mole (mol)** is the SI base unit for the amount of substance.
 
-**Definition**: One mole of any substance contains exactly $6.02 \times 10^{23}$ elementary entities (atoms, molecules, ions, electrons, or other specified particles). This number is called the **Avogadro Constant ($L$ or $N_A$)**.
+**Definition**: One mole of any substance contains approximately $6.02 \times 10^{23}$ elementary entities (atoms, molecules, ions, electrons, or other specified particles). This number is called the **Avogadro Constant ($L$ or $N_A$)**.
 
 $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
 
 **Significance of the value**: because 1 mol always contains $6.02 \times 10^{23}$ particles, the mass of 1 mol of atoms of an element, in grams, is numerically equal to its $A_r$ — which is why $n = m / M$ can be used directly.
 
 ### 3.3.3 The Core Relationship: The Triangle of Moles, Mass, and Number of Particles
+
+**Specify what you count.** 1.00 mol NaCl contains about 6.02 × 10²³ formula units and corresponds to 6.02 × 10²³ Na⁺ ions and the same number of Cl⁻ ions. Conversely, 3.01 × 10²³ formula units is 0.500 mol, with a mass of about 29.3 g.
+
 
 The fundamental relationship between three variables forms the central pillar of all stoichiometric calculations:
 
@@ -289,7 +305,7 @@ This chain enables **bidirectional conversion between macroscopic quantities (ma
 
 Converting between gas volume and amount of substance is simpler than for solids and liquids because **under the same temperature and pressure, equal amounts of any gas occupy the same volume**.
 
-**Core Principle**: At **room temperature and pressure (r.t.p.)** — taken as about 20 °C and 1 atm — 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
+**Core Principle**: At **room temperature and pressure (r.t.p.)** 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
 
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 
@@ -298,6 +314,9 @@ $V = n \times 24\text{ dm}^3\text{mol}^{-1} = 0.25\text{ mol} \times 24\text{ dm
 $V = 6.0\text{ dm}^3$ (2 s.f.)
 
 ### 3.3.5 Concentration of Solutions: Two Expressions and Their Conversion
+
+**Reverse conversions.** At r.t.p., 120 cm³ of gas is 0.120 dm³ and corresponds to 0.00500 mol. A 0.200 mol/dm³ solution containing 0.0100 mol solute has volume V = n/c = 0.0500 dm³ = 50.0 cm³.
+
 
 Concentration describes **how much solute is dissolved in a given volume of solution** (not in a given amount of solvent). Two expressions are used:
 
@@ -311,17 +330,17 @@ Unit: $\text{g/dm}^3$
 
 $$c = \frac{n_{\text{solute (mol)}}}{V_{\text{solution (dm}^3\text{)}}}$$
 
-Unit: $\text{mol/dm}^3$ (also called Molarity, abbreviated as M)
+Unit: $\text{mol/dm}^3$
 
 **(3) Conversion Between the Two**
 
 The two expressions are linked through **molar mass**:
 
-$$c \, (\text{g/dm}^3) = c \, (\text{mol/dm}^3) \times M \, (\text{g/mol})$$
+$$c_{\mathrm{mass}} \, (\text{g/dm}^3) = c \, (\text{mol/dm}^3) \times M \, (\text{g/mol})$$
 
 **On dm³ and cm³**:
 
-$1 \text{ dm}^3 = 1 \text{ L}$ (litre). In many contexts, you will see $\text{mol/L}$ or $\text{M}$ — these are numerically identical to $\text{mol/dm}^3$.
+$1 \text{ dm}^3 = 1 \text{ L}$ (litre). In many contexts, you will see $\text{mol/L}$ — these are numerically identical to $\text{mol/dm}^3$.
 
 When volume is given in $\text{cm}^3$, you must be careful:
 
@@ -349,7 +368,7 @@ The coefficient ratio gives:
 
 $$\frac{n_A}{a} = \frac{n_B}{b} = \frac{n_C}{c} = \frac{n_D}{d}$$
 
-This is the **most fundamental logic** underlying all quantitative chemical calculations.
+Here n_A and n_B are the amounts consumed, and n_C and n_D are the amounts formed. To identify a limiting reactant, divide each starting amount by its coefficient and compare those values.
 
 **The general workflow**:
 1. Write and balance the chemical equation
@@ -361,7 +380,7 @@ This is the **most fundamental logic** underlying all quantitative chemical calc
 
 $$\text{mass of A} \xrightarrow{\div M_A} n_A \xrightarrow{\times \frac{\text{coefficient of B}}{\text{coefficient of A}}} n_B \xrightarrow{\times M_B} \text{mass of B}$$
 
-**Example**: $\text{Mg} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$. Find the mass of $\text{MgCl}_2$ formed from 2.4 g of Mg.
+**Example**: $\text{Mg} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$. Find the mass of $\text{MgCl}_2$ formed when 2.4 g of Mg reacts completely with excess HCl.
 $n(\text{Mg}) = 2.4 \div 24 = 0.10\text{ mol}$; coefficient ratio $1 : 1$, so $n(\text{MgCl}_2) = 0.10\text{ mol}$.
 $M(\text{MgCl}_2) = 24 + 2(35.5) = 95\text{ g/mol}$, so $m = 0.10 \times 95 = 9.5\text{ g}$ (2 s.f.).
 
@@ -387,15 +406,27 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 $\dfrac{n(\text{N}_2)}{1} = 2.0$ and $\dfrac{n(\text{H}_2)}{3} = 1.0$ → the smaller ratio is $\text{H}_2$, so $\text{H}_2$ is limiting.
 $n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$ (2 s.f.)
 
+**Check the excess.** The 3.0 mol H₂ in the preceding example consumes 1.0 mol N₂, leaving 1.0 mol N₂. When starting data are masses or solution concentrations and volumes, convert them to moles before dividing by the coefficients.
+
 ### 3.3.8 Titration Calculations
+
+**Use the raw readings.** Subtract the initial burette reading from the final reading to obtain each titre. If the rough titre is 20.60 cm³ and later titres are 20.10, 20.00 and 20.45 cm³, the two closest titres give a mean of 20.05 cm³. See Topic 7 for the experimental method. The indicator marks the observed end-point. With a suitable indicator this is close to the equivalence point.
+
+| Reading / cm³ | Rough | Run 1 | Run 2 | Run 3 |
+|---|---:|---:|---:|---:|
+| Initial | 0.20 | 0.30 | 0.10 | 0.20 |
+| Final | 20.80 | 20.40 | 20.10 | 20.65 |
+| Titre | 20.60 | 20.10 | 20.00 | 20.45 |
+
+
 
 Titration is a precise quantitative analytical technique that determines the unknown concentration of a solution by measuring the volume of a solution of known concentration required to react completely with it.
 
-**Basic Principle**: at the end-point the acid and the base have reacted completely in the mole ratio shown by the equation; the indicator is chosen so that this point coincides with the colour change.
+**Basic Principle**: at the equivalence point the added amount matches the stoichiometric ratio in the balanced equation. An appropriate indicator changes colour near this point.
 
 For the reaction: $a\text{A} + b\text{B} \rightarrow \text{products}$
 
-At the end-point, the amounts of the two reactants satisfy the **stoichiometric relationship**:
+At the equivalence point, the amounts of the two reactants satisfy the **stoichiometric relationship**:
 
 $$\frac{n_A}{a} = \frac{n_B}{b}$$
 
@@ -418,11 +449,16 @@ Titration applies stoichiometry with great precision to **solution-phase reactio
 
 $$n = c \times V_{(\text{dm}^3)} = c \times \frac{V_{(\text{cm}^3)}}{1000}$$
 
-**Example**: 25.0 cm³ of 0.100 mol/dm³ $\text{H}_2\text{SO}_4$ is neutralised by 20.0 cm³ of $\text{NaOH}$ solution. Find $c(\text{NaOH})$.
-$\dfrac{c_A V_A}{a} = \dfrac{c_B V_B}{b}$ with $a = 1$ and $b = 2$: $\dfrac{0.100 \times 25.0}{1} = \dfrac{c_B \times 20.0}{2}$.
-$2.50 = 10.0\,c_B$, so $c(\text{NaOH}) = 0.250\text{ mol/dm}^3$ (3 s.f.).
+**Example.** 25.0 cm³ of 0.100 mol/dm³ H₂SO₄ is neutralised by 20.0 cm³ of NaOH solution.
+1. Balance: H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l).
+2. The amount of acid is 0.100 × 0.0250 = 0.00250 mol.
+3. The ratio is 1:2, so 0.00500 mol NaOH reacts.
+4. The NaOH concentration is 0.00500 ÷ 0.0200 = 0.250 mol/dm³.
 
 ### 3.3.9 Deriving Empirical and Molecular Formulae
+
+Treat mass percentages as gram amounts in a 100 g sample. If the atom ratio is 1:1.5, multiply both entries by 2 to get 2:3. Round the molecular-formula multiplier only if the difference from an integer is consistent with the precision of the data.
+
 
 **The Logical Chain for Deriving an Empirical Formula**:
 
@@ -444,7 +480,7 @@ $$n = \frac{M_r(\text{molecular formula})}{M_r(\text{empirical formula})}$$
 
 $$\text{Molecular Formula} = (\text{Empirical Formula})_n$$
 
-where $n$ must be a positive integer (rounded to the nearest integer if necessary).
+where $n$ must be a positive integer.
 
 **Example**: A compound contains 40.0% C, 6.7% H and 53.3% O by mass; its $M_r = 180$. Find its molecular formula.
 C $40.0/12 = 3.33$, H $6.7/1 = 6.7$, O $53.3/16 = 3.33$ → ratio $1 : 2 : 1$ → empirical formula $\text{CH}_2\text{O}$ ($M_r = 30$).
@@ -474,6 +510,8 @@ $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}}
 $\text{Percentage yield} = \dfrac{8.0\text{ g}}{9.5\text{ g}} \times 100\%$
 $\text{Percentage yield} = 84\%$ (2 s.f.)
 
+**Connect to the theoretical yield.** The preceding example with 2.4 g Mg and excess HCl gives a theoretical yield of 9.5 g MgCl₂. If 8.0 g of the same product is obtained, the percentage yield is 8.0 ÷ 9.5 × 100% ≈ 84%.
+
 ### 3.3.11 Percentage Composition by Mass
 
 **Definition**: The percentage contribution of a particular element to the total mass of a compound.
@@ -489,7 +527,7 @@ $$\% \text{ of element X} = \frac{\text{total } A_r \text{ of X in the formula}}
 Percentage composition by mass reflects the **mass-weighting of each element within a compound**. It answers the question: "In 100 g of this compound, how many grams are contributed by element X?"
 
 This information is practically significant for:
-- Confirming the identity of a compound (different compounds have different percentage compositions)
+- Confirming the identity of a compound (compounds with the same empirical formula share the same composition)
 - Calculating the effective nutrient content in fertilisers
 - Assessing the metal content in ores
 
@@ -500,6 +538,9 @@ $\%\text{H} = \dfrac{2 \times 1}{18} \times 100\% = 11.1\%$;  $ \%\text{O} = \df
 Check: $11.1\% + 88.9\% = 100.0\%$ (3 s.f.)
 
 ### 3.3.12 Percentage Purity
+
+**Combined example.** A 5.0 g limestone sample reacts with excess acid. If only CaCO₃ produces CO₂ and 0.960 dm³ CO₂ is collected at r.t.p., n(CO₂) = 0.0400 mol. The 1:1 ratio gives 4.00 g CaCO₃ and a sample purity of 80%. Percentage yield uses the theoretical amount of the same product as its denominator, while elemental mass percentage uses the mass of the compound.
+
 
 **Definition**: The proportion of the target pure substance within a given sample.
 
@@ -532,20 +573,14 @@ Integrating all the concepts together, the core logic of stoichiometry can be su
 2. **Gas volume dimension**: $V = n \times 24 \text{ dm}^3\text{mol}^{-1}$ (at r.t.p.)
 3. **Solution concentration dimension**: $n = c \times V$
 
-**Core Conversion Relationship Diagram**:
+| Given quantity | To amount n | From amount n |
+|---|---|---|
+| Mass m | n = m ÷ M | m = n × M |
+| Particle count N | n = N ÷ Nₐ | N = n × Nₐ |
+| Gas volume V at r.t.p. (dm³) | n = V ÷ 24 | V = n × 24 |
+| Solution c and V | n = c × V | c = n ÷ V, or V = n ÷ c |
 
-```
-                    ┌───→ Mass (g) ←───┐
-                    │                   │
-                    │  (×M)       (÷M)  │
-                    │                   │
-    Particles ──→ Amount (mol) ──→ Gas Volume (dm³)
-    (÷N_A)    │   (×N_A)              (×24)
-               │                        ↑
-               │                        │
-               └───→ Volume × Conc. ────┘
-                           (c×V)
-```
+Use the table to convert quantities for one substance. To move from the amount of one substance to that of another, use the coefficient ratio in the balanced equation.
 
 **The Most Important Lesson This Framework Teaches Us**:
 
@@ -585,6 +620,9 @@ The essence of stoichiometry is not memorising formulas; it is understanding tha
 
 ### A. Determining the Empirical Formula — Synthesis of Magnesium Oxide
 
+Include the lid consistently in the mass measurements.
+
+
 **Aim**: determine the empirical formula of magnesium oxide from the mass change before and after burning magnesium in air, and understand the application of the law of conservation of mass.
 
 **Reaction**: $2\text{Mg}(s) + \text{O}_2(g) \rightarrow 2\text{MgO}(s)$
@@ -599,8 +637,8 @@ The essence of stoichiometry is not memorising formulas; it is understanding tha
 | 2 | Coil a ~10 cm strip of magnesium ribbon into a spiral, place in the crucible, weigh total $m_2$ | $m_{\text{Mg}} = m_2 - m_1$ |
 | 3 | Place the crucible on the pipeclay triangle and heat strongly with the Bunsen burner | Magnesium burns with a **blinding white light** |
 | 4 | Hold the crucible lid with tongs and half-cover the mouth (leaving a gap for air) | Prevents magnesium oxide powder from escaping |
-| 5 | After the magnesium has fully burnt (no more glow), continue heating for 2 minutes | Ensures complete reaction |
-| 6 | Cool to room temperature and weigh total $m_3$ | $m_{\text{MgO}} = m_3 - m_1$ |
+| 5 | After the magnesium has fully burnt (no more glow), cool, weigh, reheat and repeat to constant mass | Use the final stable reading |
+| 6 | Record the final stable mass after cooling to room temperature as $m_3$ | $m_{\text{MgO}} = m_3 - m_1$ |
 
 **Sample data and calculation**:
 
@@ -627,7 +665,7 @@ $$\text{Empirical formula} = \text{MgO}$$
 
 | Source of error | Effect | Improvement |
 |---------|------|---------|
-| Oxide layer on the magnesium not removed | $m_{\text{Mg}}$ too large (measuring MgO rather than Mg) | Rub the ribbon with sandpaper until shiny |
+| Oxide layer on the magnesium not removed | $m_{\text{Mg}}$ too large (oxide already present contributes to the starting mass, so the measured gain is too small) | Rub the ribbon with sandpaper until shiny |
 | Some magnesium oxide smoke escapes | $m_{\text{MgO}}$ too small | Cover the crucible in good time but leave a gap |
 | Magnesium reacts with $\text{N}_2$ in air to form $\text{Mg}_3\text{N}_2$ | Mass of oxygen too small, Mg:O ratio too high | Burning in a stream of oxygen avoids this |
 | Incomplete reaction | Magnesium not fully oxidised | Cool, reheat, and reweigh to constant mass (multiple cycles) |
@@ -646,7 +684,7 @@ $$\text{Empirical formula} = \text{MgO}$$
 3. Heat gently with a small flame (blue crystals → white powder), guarding against splashing
 4. Once completely white, cool in a desiccator to room temperature (prevents anhydrous $\text{CuSO}_4$ absorbing moisture from the air)
 5. Weigh total $m_3$
-6. Heat, cool and reweigh until successive masses agree to the precision of the balance.
+6. Heat, cool and reweigh until successive masses agree to the precision of the balance. Use the final constant mass for m₃.
 
 **Practice.** A hydrate loses only water. For 0.005 mol of anhydrous salt, 0.63 g of water was lost. Water lost = 0.63 ÷ 18 = 0.035 mol. The ratio of water to salt is 0.035 ÷ 0.005 = 7, so x = 7 in salt·xH₂O.
 
@@ -663,6 +701,6 @@ $$\text{Empirical formula} = \text{MgO}$$
 
 ### C. Note on the Electrolysis of Water
 
-The electrolysis of water (Topic 4) can be used to show **qualitatively** that water contains hydrogen and oxygen — the gas volume ratio is 2 : 1 — but it is **not** used as a quantitative determination of the oxygen content of water.
+Gas tests identify hydrogen and oxygen during water electrolysis (Topic 4). At equal temperature and pressure, the ideal 2:1 gas volume ratio gives the mole ratio. Combining it with the molar masses gives a hydrogen-to-oxygen mass ratio of 1:8. Distinguish identifying each gas from measuring an accurate gas volume ratio.
 
 ---

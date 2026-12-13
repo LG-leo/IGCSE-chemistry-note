@@ -19,15 +19,15 @@ The essential differences between solids, liquids, and gases stem from variation
 State changes fundamentally involve the conversion between **thermal energy** and **particle kinetic/potential energy**:
 
 - **Melting** and **Boiling**: Solid → Liquid, Liquid → Gas. Energy must be absorbed to overcome **inter-particle attractive forces**.
-- **Condensing** and **Freezing**: Gas → Liquid, Liquid → Solid. Thermal energy is released, particle kinetic energy decreases, and attractive forces pull particles closer together.
+- **Condensing** and **Freezing**: Gas → Liquid, Liquid → Solid. At a plateau, a pure substance at constant pressure releases energy while its temperature and average particle kinetic energy stay constant.
 
 **Key interpretation of heating/cooling curves**: The plateau (constant temperature) corresponds to a state change. During this phase, all heat energy is used to change **potential energy** between particles, not **kinetic energy**.
 
 ## 1.3 Relationship Between Gas Volume, Temperature, and Pressure
 
-According to **Kinetic Particle Theory**, when temperature increases, the average kinetic energy of particles increases, leading to more frequent and forceful collisions with container walls. If volume is fixed, pressure increases; if pressure is fixed (e.g., free expansion), volume increases.
+According to **Kinetic Particle Theory**, when temperature increases, the average kinetic energy of particles increases, leading to more frequent and forceful collisions with container walls. If volume is fixed, pressure increases; if external pressure is fixed (e.g. a movable piston), volume increases.
 
-The fundamental relationship (basis of the ideal gas law):
+**Optional background.** The ideal gas law and the formula for mean translational kinetic energy below extend the qualitative model.
 
 $$PV = nRT$$
 
@@ -48,19 +48,15 @@ Where $k$ is the Boltzmann constant and $\bar{E}_k$ is the average kinetic energ
 
 Diffusion is the spontaneous movement of particles from a region of high concentration to a region of low concentration, driven by a **concentration gradient**.
 
-**Graham's Law of Diffusion** — The rate of diffusion is inversely proportional to the square root of the **relative molecular mass**:
-
-$$\text{Rate of diffusion} \propto \sqrt{\frac{1}{M_r}}$$
-
-That is:
-
-$$\frac{\text{Rate}_1}{\text{Rate}_2} = \sqrt{\frac{M_{r2}}{M_{r1}}}$$
-
-This principle arises because, at the same temperature, lighter molecules have higher average speeds.
+At the same temperature and under comparable conditions, lighter gas particles move faster on average and generally diffuse faster.
 
 ---
 
 # II. Atoms, Elements and Compounds
+
+An element contains atoms of one proton number. A compound contains different elements chemically combined in fixed proportions. A mixture contains physically mixed substances in variable proportions.
+
+See Topic 2 §2.4–2.7 for bonding and structure. Ionic lattices have alternating positive and negative ions. Mobile ions carry charge in molten or aqueous ionic compounds. Simple molecular substances melt or boil when weak forces between molecules are overcome. Giant covalent structures have extended networks of strong bonds. Graphite conducts through delocalised electrons within its layers. In metals, delocalised electrons transfer charge and maintain attraction as the layers move. Worked dot-and-cross diagrams are in Topic 2 §2.4–2.5.
 
 ## 2.1 Atomic Structure
 
@@ -131,7 +127,7 @@ $$M_r = \sum A_r(\text{each atom in the molecule})$$
 
 ## 3.2 The Mole and Avogadro Constant
 
-The **mole (mol)** is the SI unit for amount of substance. Definition: 1 mol of any substance contains exactly $6.02 \times 10^{23}$ elementary entities (atoms, ions, molecules, etc.). This number is the **Avogadro Constant ($L$ or $N_A$)**.
+The **mole (mol)** is the SI unit for amount of substance. Definition: 1 mol of any substance contains approximately $6.02 \times 10^{23}$ elementary entities (atoms, ions, molecules, etc.). This number is the **Avogadro Constant ($L$ or $N_A$)**.
 
 $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
 
@@ -150,7 +146,7 @@ $$N = n \times N_A$$
 
 ## 3.3 Molar Gas Volume
 
-At **room temperature and pressure (r.t.p.)** (25°C, 101 kPa / 1 atm), 1 mol of any gas occupies a volume of $24 \text{ dm}^3$.
+At **room temperature and pressure (r.t.p.)**, 1 mol of any gas occupies a volume of $24 \text{ dm}^3$.
 
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 
@@ -223,20 +219,20 @@ Key terminology:
 - **Electrolyte**: The molten or aqueous substance that conducts electricity and undergoes electrolysis
 
 **Charge transfer pathway**:
-1. External circuit: electrons flow from anode to cathode
+1. External circuit: electrons flow from the anode to the positive supply terminal and from the negative supply terminal to the cathode
 2. Inside the electrolyte: cations ($+$) move toward the cathode, anions ($-$) move toward the anode
 
 ## 4.2 Predicting Products
 
 **Molten binary compounds**:
-- At the cathode: Metal cations gain electrons → metal (or hydrogen)
+- At the cathode: Metal cations gain electrons → metal
 - At the anode: Non-metal anions lose electrons → non-metal
 
 **Half-equations (Ionic half-reactions)**:
 
 Cathode (reduction): $$\text{M}^{n+} + n e^- \rightarrow \text{M}$$
 
-Anode (oxidation): $$\text{X}^{m-} \rightarrow \text{X} + m e^-$$
+Anode (oxidation): $$2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$$
 
 ## 4.3 Electroplating
 
@@ -252,6 +248,8 @@ A hydrogen-oxygen fuel cell converts chemical energy directly into **electrical 
 
 $$\text{Overall reaction:} \quad 2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$$
 
+**Optional background.** The following half-equations describe an acidic proton-exchange membrane fuel cell.
+
 **Anode reaction (oxidation)**:
 
 $$2\text{H}_2 \rightarrow 4\text{H}^+ + 4e^-$$
@@ -260,7 +258,7 @@ $$2\text{H}_2 \rightarrow 4\text{H}^+ + 4e^-$$
 
 $$\text{O}_2 + 4\text{H}^+ + 4e^- \rightarrow 2\text{H}_2\text{O}$$
 
-Compared to gasoline/petrol engines, fuel cells offer advantages: **zero pollutant emissions**, higher efficiency; disadvantages: **hydrogen storage and transport are difficult**, higher cost.
+Compared to gasoline/petrol engines, fuel cells offer advantages: water as the only chemical product at point of use, higher efficiency; disadvantages: **hydrogen storage and transport are difficult**, higher cost.
 
 ---
 
