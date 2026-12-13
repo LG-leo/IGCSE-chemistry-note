@@ -30,7 +30,7 @@ hide:
 
     ---
 
-    电子在原子核外按能级分层排布，这些能级称为电子壳层（Electron Shells）。壳层从内到外编号为 1, 2, 3...
+    粒子图的例子：O–O O–O 只含一种元素；O–C–O O–C–O 是同一种化合物的分子；O–O O–C–O 同时出现则是混合物。
 
     [中文笔记](cn/topic2.md){ .md-button } · [English](en/topic2.md)
 
@@ -141,7 +141,7 @@ hide:
 
     ---
 
-    The reason matter manifests in three distinct macroscopic forms—solid, liquid, and gas—lies in three fundamental characteristics of microscopic…
+    ~~~text solid liquid gas +---------+ +---------+ +---------+
 
     [English notes](en/topic1.md){ .md-button } · [中文](cn/topic1.md)
 
