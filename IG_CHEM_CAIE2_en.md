@@ -94,11 +94,11 @@ For example, $^{12}_{6}\text{C}$ indicates:
 - Mass number = $12$
 - Number of neutrons = $12 - 6 = 6$
 
-**Try it｜What does each number count?** Compare a neutral ³⁵Cl atom with a ³⁷Cl⁻ ion. How many protons, neutrons and electrons does each contain? Which isotope of chlorine does the ion correspond to?
+**Core check.** Compare a neutral ³⁵Cl atom with a ³⁷Cl⁻ ion. How many protons, neutrons and electrons does each contain?
 
 <details class="note">
 <summary>Answer</summary>
-<p>Each has 17 protons. Neutral ³⁵Cl has 18 neutrons and 17 electrons. ³⁷Cl⁻ has 20 neutrons and 18 electrons. The ion corresponds to chlorine-37; the charge affects only the electron count.</p>
+<p>Each has 17 protons. Neutral ³⁵Cl has 18 neutrons and 17 electrons. ³⁷Cl⁻ has 20 neutrons and 18 electrons. The charge affects only the electron count.</p>
 </details>
 
 ### 2.2.5 The Electron Shell Model
@@ -114,6 +114,13 @@ Electrons are arranged around the nucleus in **energy levels**, called **electro
 **Concrete configurations**: K ($Z = 19$) is $2,8,8,1$, Ca ($Z = 20$) is $2,8,8,2$, Al ($Z = 13$) is $2,8,3$.
 
 **IGCSE-range electron configuration**: up to $Z = 20$ only the first four shells are used, so the configurations are $2,8,1$ (Na) … $2,8,8,1$ (K) and $2,8,8,2$ (Ca). Never write K as $2,8,8$ — the 19th electron opens a fourth shell.
+
+**Core check.** Sulfur has proton number 16. Find the number and shell arrangement of the electrons in S and S²⁻, then identify the group and period of sulfur.
+
+<details class="note">
+<summary>Answer</summary>
+<p>S has 16 electrons, arranged 2,8,6. S²⁻ has 18, arranged 2,8,8. The neutral atom has six outer electrons and three occupied shells, so sulfur is in Group VI and Period 3.</p>
+</details>
 
 ### 2.2.6 The Deep Connection Between Electron Configuration and the Periodic Table
 
@@ -214,6 +221,13 @@ $A_r = \dfrac{35 \times 75 + 37 \times 25}{100} = \dfrac{2625 + 925}{100}$
 $A_r = 35.5$
 $A_r$ has no unit; 35.5 is given to 3 s.f.
 
+**Supplement check.** In a sample of magnesium, isotopes with relative masses 24, 25 and 26 have abundances of 79%, 10% and 11%. Calculate Aᵣ to one decimal place.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Aᵣ = (24 × 79 + 25 × 10 + 26 × 11) ÷ 100 = 24.32, giving 24.3 to one decimal place, with no unit. It is close to 24 because the lightest isotope is most abundant.</p>
+</details>
+
 ### 2.3.6 Simple Uses of Isotopes
 
 Isotopes have a wide range of practical applications:
@@ -280,6 +294,20 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 [   ××   ]     [   ••   ]    [   ••   ]
 ~~~
 
+**Dot-and-cross check.** Core: draw the ions in LiF from scratch, including brackets and charges. Supplement: complete the diagram for MgF₂. The inner electrons are shown below each symbol inside the brackets. Add the outer electrons around each symbol and the charges outside the brackets. Use dots for electrons originally on F and crosses for those originally on Mg.
+
+~~~text
+    [        ]...       [        ]...       [        ]...
+    [   F    ]          [   Mg   ]          [   F    ]
+    [  (••)  ]          [  (××)  ]          [  (••)  ]
+    [        ]          [        ]          [        ]
+~~~
+
+<details class="note">
+<summary>Answer</summary>
+<p>Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transferred cross. In MgF₂, the new outer shell of Mg²⁺ has eight crosses and each F⁻ has seven dots and one cross. Show one ion with charge 2+ and two with charge 1−.</p>
+</details>
+
 ### 2.4.4 The Giant Ionic Lattice Structure
 
 Each + or − below represents an ion. Solid ions vibrate about fixed positions. In a melt or solution the ions are mobile.
@@ -294,7 +322,7 @@ solid             molten          aqueous
 
 Ionic compounds do not exist as **individual ion pairs**; instead, they form a **giant three-dimensional lattice (Giant Ionic Lattice)**.
 
-**Key features of the lattice**:
+**Key features of a sodium chloride lattice**:
 
 - **Cations and anions alternate in their arrangement**, with each cation surrounded by anions and vice versa
 - The entire crystal is a gigantic **three-dimensional network** connected by ionic bonds
@@ -334,50 +362,9 @@ In H₂ each atom shares one electron with the other. The shared pair fills the 
 **Single Bond**: one shared pair of electrons, represented by a single line:
 - $\text{H} - \text{H}$, $\text{Cl} - \text{Cl}$
 
-**Double Bond**: two shared pairs of electrons:
-- $\text{O} = \text{O}$ (oxygen)
-- $\text{O} = \text{C} = \text{O}$ (carbon dioxide)
-
-**Triple Bond**: three shared pairs of electrons:
-- $\text{N} \equiv \text{N}$ (nitrogen)
-
-**Molecules required by the syllabus** — Core: $\text{H}_2$, $\text{Cl}_2$, $\text{H}_2\text{O}$ (2 O–H bonds), $\text{CH}_4$ (4 C–H), $\text{NH}_3$ (3 N–H), $\text{HCl}$ (1 H–Cl); Supplement: $\text{CH}_3\text{OH}$, $\text{C}_2\text{H}_4$ (C=C), $\text{O}_2$ (O=O), $\text{CO}_2$ (O=C=O), $\text{N}_2$ (N≡N).
-
 ### 2.5.3 Key Principles of Dot-and-Cross Diagrams for Covalent Molecules
 
 These dot-and-cross diagrams use a linear layout. Square brackets enclose the shared pair or pairs between two atoms. Round brackets enclose lone pairs belonging to the adjacent atom. The symbols •, × and ○ mark electron origins. Atoms of the same element on opposite sides of a bond can also use different symbols. Count all valence electrons first, then check two electrons around each H and eight around the other atoms in these examples.
-
-~~~text
-Core
-H₂     H[•×]H
-Cl₂    (•• •• ••)Cl[•×]Cl(×× ×× ××)
-H₂O    H[×•]O(•• ••)[•×]H
-CH₄            H
-              [×•]
-        H[×•] C [•×]H
-              [•×]
-               H
-NH₃    H[×•] N(••) [•×]H
-              [•×]
-               H
-HCl    H[×•]Cl(•• •• ••)
-
-Supplement
-CH₃OH          H
-              [×•]
-        H[×•] C [•○]O(○○ ○○)[○×]H
-              [•×]
-               H
-C₂H₄           H          H
-              [○•]      [○×]
-               C [•× •×] C
-              [•○]      [×○]
-               H          H
-O₂     (•• ••)O[•× •×]O(×× ××)
-CO₂    (×× ××)O[×• ×•]C[•○ •○]O(○○ ○○)
-N₂      (••)N[•× •× •×]N(××)
-~~~
-
 
 When drawing dot-and-cross diagrams for covalent molecules, the following core principles must be understood:
 
@@ -394,7 +381,51 @@ When drawing dot-and-cross diagrams for covalent molecules, the following core p
 **Worked pattern 2 — CH₄**: C ($2,4$) needs 4 more electrons and each of the 4 H atoms needs 1, so there are **4 single bonds** and **no lone pairs** on carbon.
 
 - Arrange the four H atoms around C; each bond is one cross (from H) + one dot (from C).
-- C ends with 8 outer electrons, each H with 2. The same logic gives **N≡N** (3 shared pairs, 1 lone pair per N) and **O=C=O** (2 double bonds, 2 lone pairs per O).
+- C ends with 8 outer electrons, each H with 2.
+
+**Core check, outer electrons only.** Nitrogen has five outer electrons. Draw NH₃, including all shared and lone pairs. Apply the same method to NF₃, where each F atom has seven outer electrons.
+
+<details class="note">
+<summary>Answer</summary>
+<p>In both diagrams, draw three shared pairs, each containing one electron from N and one from its neighbour. Nitrogen retains one lone pair. H has no lone pairs. Each F in NF₃ retains three lone pairs.</p>
+</details>
+
+After the check, compare these six Core diagrams.
+
+~~~text
+Core
+H₂     H[•×]H
+Cl₂    (•• •• ••)Cl[•×]Cl(×× ×× ××)
+H₂O    H[×•]O(•• ••)[•×]H
+CH₄            H
+              [×•]
+        H[×•] C [•×]H
+              [•×]
+               H
+NH₃    H[×•] N(••) [•×]H
+              [•×]
+               H
+HCl    H[×•]Cl(•• •• ••)
+~~~
+
+**Supplement.** A double bond has two shared pairs, as in O₂, and a triple bond has three, as in N₂. Draw O₂ and count the lone pairs on each oxygen before checking CO₂ and C₂H₄. The backbone of CH₃OH is H₃C–O–H.
+
+~~~text
+Supplement
+CH₃OH          H
+              [×•]
+        H[×•] C [•○]O(○○ ○○)[○×]H
+              [•×]
+               H
+C₂H₄           H          H
+              [○•]      [○×]
+               C [•× •×] C
+              [•○]      [×○]
+               H          H
+O₂     (•• ••)O[•× •×]O(×× ××)
+CO₂    (×× ××)O[×• ×•]C[•○ •○]O(○○ ○○)
+N₂      (••)N[•× •× •×]N(××)
+~~~
 
 ### 2.5.4 The Nature of Intermolecular Forces
 
@@ -482,7 +513,30 @@ This is why $\text{SiO}_2$ (the main component of quartz and sand) is used in th
 
 ---
 
+**Supplement check.** Letters A–I mark unlabelled sites in a fragment of the SiO₂ network. Lines at the edge continue into the rest of the network. Use the bonds at each site to identify Si and O. Why can't the formula be obtained by counting atoms in this fragment?
+
+~~~text
+        |
+     -- A --
+        |
+        B
+        |
+        C -- D -- E --
+       / \       / \
+      F   G
+      |   |
+   -- H   I --
+     / \ / \
+~~~
+
+<details class="note">
+<summary>Answer</summary>
+<p>A, C, E, H and I are Si, each with four bonds. B, D, F and G are O, each with two. In the whole network each Si has four O neighbours and each O is shared between two Si atoms, giving Si:O = 1:2. The crop omits atoms beyond the edges.</p>
+</details>
+
 ## 2.7 Metallic Bonding
+
+**Syllabus level.** This section is Supplement.
 
 ### 2.7.1 The Model of Metallic Bonding — The "Sea of Electrons"
 
@@ -495,6 +549,18 @@ $$\text{Metallic Bond} = \text{Electrostatic Attraction between positive metal i
 - These ions are arranged in a regular **lattice structure**
 - The lost electrons no longer belong to any specific atom; they are **delocalized**, moving freely throughout the metal lattice, forming a "sea of electrons"
 - The **electrostatic attraction between the positive ions and the electron sea** constitutes the metallic bond
+
+**Structure, attractions and conduction**
+
+| Substance | Particles linked by strong bonding | Mobile charge carriers |
+|---|---|---|
+| NaCl | Na⁺ and Cl⁻ ions linked by electrostatic attraction | Ions when molten or aqueous |
+| Br₂ | Two Br atoms covalently bonded within each molecule | No mobile charged particles in the pure substance |
+| Diamond or SiO₂ | Atoms covalently bonded in a network | No mobile charged particles |
+| Graphite | C atoms covalently bonded within each layer | Delocalised electrons within the layers |
+| Mg | Electrostatic attraction between positive ions and delocalised electrons | Delocalised electrons |
+
+When Br₂ boils, the weak attractions **between Br₂ molecules** are overcome.
 
 ### 2.7.2 Structural Explanation of Metallic Properties
 

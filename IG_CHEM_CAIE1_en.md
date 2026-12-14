@@ -44,7 +44,7 @@ This note fully covers all 12 topics of the Cambridge IGCSE Chemistry 0620 sylla
     |         |      |         |      | o     o |
     | o o o   |      | o  o    |      |    o    |
     | o o o   |      |  o o o  |      | o       |
-    | o o o   |      | o o  o  |      |    o  o |
+    | o o o   |      | o    o  |      |    o  o |
     |         |      |   o  o  |      |  o o  o |
     +---------+      +---------+      +---------+
 ~~~
@@ -99,7 +99,16 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 
 ---
 
+**Core check.** Compare a solid and a liquid in terms of particle separation, arrangement and motion. Name the change when ice turns to liquid water and the change when salt forms an aqueous solution.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Particles are close together in both. In a typical solid they are regularly arranged and vibrate about fixed positions. In a liquid they are less regularly arranged and can move past one another. Ice melts. Salt dissolves.</p>
+</details>
+
 ## 1.2 Interconversion Between the Three States: An Energy Perspective
+
+**Core.** Solid → liquid is melting, liquid → solid is freezing, liquid → gas can occur by evaporation or boiling, and gas → liquid is condensation. A solid forming an aqueous solution is dissolving.
 
 ### 1.2.1 Energy Distribution During State Changes
 
@@ -110,28 +119,12 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 
 ### 1.2.2 Evaporation vs. Boiling — Two Fundamentally Different Processes
 
-These two concepts are often confused, but they have essential differences:
+| Feature | Evaporation | Boiling |
+|---|---|---|
+| Where it happens | At the liquid surface | Bubbles form within the liquid |
+| Temperature | Can occur across the liquid temperature range | At the boiling point for the given pressure |
 
-**Boiling**:
-- Occurs **simultaneously throughout the entire liquid**
-- Occurs only at a **specific temperature (boiling point)**
-- Continued boiling requires energy to vaporise the liquid
-- Bubbles form **inside the liquid** and rise to the surface
-- Boiling point is affected by **external pressure**
-
-**Evaporation**:
-- Occurs **only at the liquid surface**
-- Can occur **at any temperature** (provided the substance is liquid)
-- Does not require an external heat source—utilizes the particles' own kinetic energy
-- Is a **cooling process**: the particles with the highest kinetic energy (fastest-moving particles) are most likely to escape from the surface into the gas phase. The departure of these high-energy particles removes high kinetic energy, **lowering the average kinetic energy of the remaining liquid**, thus decreasing its temperature. This is why blowing on sweat makes you feel cool, and why wiping skin with alcohol produces a cooling sensation.
-- At any temperature, a small fraction of the particles have far more kinetic energy than the average, and those are the ones that can escape from the surface.
-- Evaporation rate is affected by temperature, surface area, air flow, and humidity.
-
-This is why dry, windy conditions enhance evaporative cooling. Dry air carries away vapor molecules and keeps the concentration near the liquid surface low, so more fast-moving molecules can escape. In contrast, humid air already contains many vapor molecules, increasing the chance that escaping molecules will recondense and reducing net evaporation.
-
-The strength of the forces between molecules also matters. Water molecules attract each other much more strongly than ethanol molecules, so water evaporates more slowly than ethanol. Ethanol molecules have weaker attractions and a higher vapor pressure at room temperature, so they evaporate faster and produce a stronger cooling effect on the skin.
-
----
+See §§1.9–1.10 for the particle explanation and the effects of humidity and air flow.
 
 ## 1.3 Deep Interpretation of Heating and Cooling Curves
 
@@ -177,7 +170,7 @@ A heating curve is a graph of **temperature vs. time (or heat input)**, complete
 - Input heat increases gas particle **kinetic energy** (translational, rotational kinetic energy)
 - Temperature rises
 
-**Reading the curve**: the temperature of the first plateau is the **melting point**, and the temperature of the second plateau is the **boiling point**.
+**Reading the curve**: when the graph runs from solid to gas, the temperature of the first plateau is the **melting point**, and the temperature of the second plateau is the **boiling point**.
 
 ### 1.3.2 Cooling Curve
 
@@ -190,7 +183,16 @@ A cooling curve follows the phase changes in reverse order. The shape of each co
 4. **Liquid → Solid transition (freezing)**: Temperature constant (plateau), particles arrange into a crystal lattice, releasing potential energy
 5. **Solid cooling**: Temperature falls
 
-**Reading the curve** (cooling): the first plateau is the **condensation point** and the second is the **freezing point**; these are the same temperatures as the boiling point and the melting point.
+**Reading the curve** (cooling): when the graph runs from gas to solid, the first plateau is the **condensation point** and the second is the **freezing point**; these are the same temperatures as the boiling point and the melting point.
+
+**Supplement check.** A pure liquid at constant pressure is heated until it has boiled and the gas has warmed further. It then cools until it is completely solid. Name the three plateaus in order and explain why the first two are at the same temperature.
+
+![The line rises through a plateau then falls through two plateaus. The first two plateaus are at the same height](assets/images/topic1-heating-cooling.png)
+
+<details class="note">
+<summary>Answer</summary>
+<p>Boiling, condensation, freezing. For the same pure substance at constant pressure, boiling and condensation take place at the same temperature. Energy enters during boiling and leaves during condensation and freezing.</p>
+</details>
 
 ### 1.3.3 Measuring a Heating and Cooling Curve — Stearic Acid
 
@@ -210,7 +212,9 @@ Record time in seconds, temperature in °C and the observed state in separate co
 
 **Practice.** Fluorine melts at −220°C and boils at −188°C. At −200°C it is liquid because −220°C < −200°C < −188°C.
 
-**Two standard answers**:
+**Link the two plateaus.** During melting the sample takes in energy as attractions are overcome. During freezing the sample transfers energy to the surroundings as particles rearrange. For a pure substance at constant pressure the temperature and average kinetic energy stay constant on either plateau.
+
+**Two checks**:
 - "Why does the temperature stay constant while the acid melts?" — *Energy is used to overcome the forces between the particles and change the state, not to increase their average kinetic energy.*
 - "How do you know that melting is complete?" — *The temperature starts to rise again, because the energy supplied now increases the kinetic energy of the particles.*
 
@@ -229,6 +233,8 @@ In this simulated data set the sample starts fully liquid and ends fully solid. 
 
 ## 1.4 Deep Principles of Gas Volume, Temperature, and Pressure
 
+**Core trend.** For a fixed amount of gas, heating at constant pressure increases its volume. Increasing pressure at constant temperature reduces its volume.
+
 ### 1.4.1 Microscopic Mechanism
 
 Keep the amount of gas fixed in all three comparisons. Gas pressure comes from particle collisions with the container walls.
@@ -246,6 +252,13 @@ Keep the amount of gas fixed in all three comparisons. Gas pressure comes from p
 <p>The volume of A is fixed. Faster particles strike the walls more often and transfer more momentum per collision, so pressure rises. For B, the heated gas pushes the piston out. Its volume increases and its final pressure matches the constant external pressure again.</p>
 </details>
 
+**Supplement check.** Lower the pressure outside a movable piston and keep the gas at constant temperature. After it settles, what happens to volume, average particle speed and the frequency of collisions with the walls? Which collisions cause pressure on the container?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Volume increases, average particle speed stays the same, and wall collisions become less frequent. Collisions with the container walls exert gas pressure.</p>
+</details>
+
 ## 1.5 Deep Principles of Diffusion
 
 ### 1.5.1 The Nature of Diffusion
@@ -253,7 +266,7 @@ Keep the amount of gas fixed in all three comparisons. Gas pressure comes from p
 Imagine eight particles in the left half of a box and two in the right half. Particles cross the midpoint in both directions, with more crossings from left to right at first. Once concentration is uniform, random motion continues and the net transfer is zero.
 
 
-Diffusion is the spontaneous migration of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable.
+Diffusion is the net movement of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable.
 
 ### 1.5.2 Effect of Molecular Mass on Diffusion Rate (Qualitative)
 
@@ -267,6 +280,13 @@ In the classic diffusion experiment with two reacting gases, the position of the
 $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 
 In exam questions that ask “which gas travels farther in the same time?” or “where does the white smoke appear?”, the answer is: the lighter gas travels faster, and the white smoke appears closer to the heavier gas side.
+
+**Check diffusion.** Once a gas is evenly distributed, do particles still cross the middle of the box? In identical apparatus at the same temperature, which gas, Mᵣ 28 or 44, would normally produce the same signal at a detector sooner?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Particles continue to move randomly in both directions, with zero net movement on average. Under comparable conditions the gas with Mᵣ 28 diffuses faster.</p>
+</details>
 
 ### 1.5.3 Other Factors Affecting Diffusion Rate
 
@@ -315,25 +335,13 @@ Gas particles move freely through the available space. Their continuous collisio
 
 ## 1.9 Microscopic Mechanism of Evaporation
 
-At the liquid surface, some particles with higher energy (their kinetic energy far exceeding the average) can overcome the attractive forces from internal liquid particles and escape from the surface into the gas phase. The departure of these particles removes some energy, causing the **average kinetic energy of the remaining liquid** to decrease, thus lowering its temperature.
+Particles with higher kinetic energy at the surface are more likely to overcome attractions and enter the gas phase. If energy from the surroundings does not replace the energy lost quickly enough, the remaining liquid cools.
 
-Evaporation rate is affected by the following factors:
-
-**Temperature**: At higher temperatures, more surface particles can escape, so evaporation is faster when other conditions are the same.
-
-**Surface area**: Larger surface area → more particles are at surface positions → evaporation rate increases
-
-**Air flow**: Air currents carry away water vapor molecules near the surface → reducing water vapor concentration near the surface → reducing recondensation rate → net evaporation rate increases
-
-**Humidity/Concentration**: Higher air humidity → higher water vapor concentration near the surface → higher recondensation rate → net evaporation rate decreases
+With other conditions fixed, a higher temperature or larger exposed surface increases net evaporation. Moving air carries vapour away from the surface so fewer particles return. For water at the same temperature, higher humidity increases the return of water molecules and reduces net evaporation.
 
 ## 1.10 Evaporative Cooling Effect
 
-Evaporation is an **endothermic process**; particles transitioning from liquid to gas must absorb energy equal to the **latent heat of vaporization**. This energy comes from the liquid itself and the surrounding environment, so the liquid can cool if its surroundings do not supply energy fast enough.
-
-This is the physiological mechanism by which **sweat evaporation lowers body temperature**: the human body secretes sweat through sweat glands; as sweat evaporates, it absorbs a large amount of heat from the skin, thereby removing excess thermal energy and maintaining a constant body temperature.
-
----
+Evaporating sweat takes in energy from the skin. At the same air temperature and wind speed, drier air allows more net evaporation and makes this cooling more effective.
 
 ## 1.11 Answer Templates and Common Confusions (States of Matter and Diffusion)
 
@@ -350,14 +358,14 @@ This is the physiological mechanism by which **sweat evaporation lowers body tem
 3. Why can a liquid flow? — *Its particles have enough energy to slide past one another, but the forces still hold them together, so the volume stays fixed.*
 4. Why can a gas be compressed? — *There is a lot of empty space between the gas particles.*
 5. Why does gas pressure rise when temperature rises at fixed volume? — *The particles move faster, so they hit the container walls more often and more forcefully.*
-6. Why does a lighter gas diffuse faster? — *At the same temperature all gases have the same average kinetic energy, so the molecules with the smaller Mᵣ move faster.*
+6. Why does a lighter gas diffuse faster? — *At the same temperature gas particles have the same average translational kinetic energy, so the molecules with the smaller Mᵣ move faster.*
 7. Why does the NH₃/HCl ring form nearer the HCl end? — *NH₃ (Mᵣ = 17) is lighter than HCl (Mᵣ = 36.5), so it travels further and the reaction zone is closer to the heavier gas.*
 
 **Common confusions**
 - Evaporation can occur at the surface whenever a liquid is present; boiling happens throughout the liquid at its boiling point.
 - The white ring is made of solid NH₄Cl particles, not water vapour.
 
-**One-page summary**: solid = close, ordered, vibrate; liquid = close, slide, fixed volume; gas = far apart, random, fills the container; melting and boiling = constant temperature, energy overcomes the forces; diffusion = the lighter gas travels faster and the white ring forms nearer the heavier gas.
+**One-page summary**: solid = close, ordered, vibrate; liquid = close, slide, fixed volume; gas = far apart, random, fills the container; a pure substance at constant pressure melts and boils at constant temperature while supplied energy overcomes attractions. Compare gas diffusion at the same temperature and under otherwise similar conditions.
 
 ## Paper 2 / Paper 4 Question Types
 

@@ -99,7 +99,19 @@ where $n$ is a positive integer ($n = 1, 2, 3, \dots$), known as the **multiplic
 
 ### 3.1.4 离子化合物化学式的推导：电荷守恒原理 (Deriving Formulae for Ionic Compounds: The Principle of Charge Neutrality)
 
-**读图练习。** 一个水分子图画出 H–O–H，读为 H₂O。一个代表性离子晶格模型中有 4 个 Mg²⁺ 和 4 个 O²⁻，数比约为 1:1，故写 MgO。写 Al₂(SO₄)₃ 时括号外的 3 作用于整个 SO₄。
+**由图写式。** H–O–H 含两个 H 和一个 O，因此分子式为 H₂O。离子晶格图则要将离子数化为最简整数比。下图只表示一个晶格片段。
+
+~~~text
+F⁻    Ca²⁺    F⁻       F⁻    Ca²⁺    F⁻
+F⁻    Ca²⁺    F⁻       F⁻    Ca²⁺    F⁻
+~~~
+
+**读图自测。** 分别数出 Ca²⁺ 和 F⁻，写出最简式并检验电中性。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>4 个 Ca²⁺、8 个 F⁻，最简比为 1:2，因此写 CaF₂。每个式单位的净电荷为 (+2) + 2(−1) = 0。对 Mg²⁺ 和 O²⁻ 用同样的检查可得 MgO，比例为 1:1。括号外的下标作用于整个基团，例如 Al₂(SO₄)₃ 的 3 作用于整个 SO₄。</p>
+</details>
 
 离子化合物的化学式不是通过"分子"的概念推导的，而是基于一个更基本的物理原则：**电中性原则**。
 The chemical formula of an ionic compound is not derived through the concept of "molecules" but is based on a more fundamental physical principle: **electrical neutrality**.
@@ -180,6 +192,13 @@ $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 **例题 Example**：加热固体碳酸钙，生成固体氧化钙和二氧化碳气体。写出带状态符号的方程式。
 化学式：$\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$（两边已配平：Ca 1、C 1、O 3）。
 $\text{CaCO}_3(s) \rightarrow \text{CaO}(s) + \text{CO}_2(g)$
+
+**Core 自测。** 氢气在氧气中燃烧生成液态水。写配平后的方程式及状态符号，并指出方程式右侧有多少个氢原子。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>2H₂(g) + O₂(g) → 2H₂O(l)。右侧的系数 2 乘以下标 2，共有 4 个氢原子。</p>
+</details>
 
 ### 3.1.6 化学方程式中系数的含义 (The Dual Meaning of Coefficients in Chemical Equations)
 化学方程式中的系数具有**双重含义**：
@@ -314,6 +333,13 @@ $n = m / M = 8.0\text{ g} \div 40\text{ g mol}^{-1} = 0.20\text{ mol}$（2 位�
 **例题 Example (b)**：某化合物 0.25 mol 的质量为 20 g，求其摩尔质量。
 $M = m / n = 20\text{ g} \div 0.25\text{ mol} = 80\text{ g mol}^{-1}$（2 位有效数字）
 
+**Supplement 自测。** 0.250 mol MgCl₂ 含多少个化学式单位和多少个 Cl⁻？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>化学式单位约 1.51 × 10²³ 个。每式单位对应两个 Cl⁻，因此有约 3.01 × 10²³ 个 Cl⁻。最后一步再舍入。</p>
+</details>
+
 ### 3.3.4 摩尔气体体积 (Molar Gas Volume)
 气体体积与物质的量之间的换算比固体和液体更为简洁，因为**在相同温度和压强下，等量的任何气体占据相同的体积**。
 Converting between gas volume and amount of substance is simpler than for solids and liquids because **under the same temperature and pressure, equal amounts of any gas occupy the same volume**.
@@ -325,9 +351,9 @@ $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 $V = n \times 24\text{ dm}^3\text{mol}^{-1} = 0.25\text{ mol} \times 24\text{ dm}^3\text{mol}^{-1}$
 $V = 6.0\text{ dm}^3$（2 位有效数字）
 
-### 3.3.5 溶液浓度：两种表达方式及其换算 (Concentration of Solutions: Two Expressions and Their Conversion)
+**由体积反求 mol。** r.t.p. 下，120 cm³ 气体为 0.120 dm³，物质的量为 0.120 ÷ 24 = 0.00500 mol。
 
-**反向换算。** 120 cm³ 气体在 r.t.p. 时占 0.120 dm³，对应 0.00500 mol。若一份 0.200 mol/dm³ 的溶液含 0.0100 mol 溶质，则 V = n/c = 0.0500 dm³ = 50.0 cm³。
+### 3.3.5 溶液浓度：两种表达方式及其换算 (Concentration of Solutions: Two Expressions and Their Conversion)
 
 浓度描述的是**一定体积溶液中所含溶质的量**（不是“一定量溶剂中的含量”），常用两种表达方式：
 Concentration describes **how much solute is dissolved in a given volume of solution** (not in a given amount of solvent). Two expressions are used:
@@ -361,7 +387,9 @@ $$1 \text{ dm} = 10 \text{ cm} \quad \Rightarrow \quad 1 \text{ dm}^3 = 10^3 \te
 
 **例题 Example**：4.0 g $\text{NaOH}$ 配成 250 cm³ 溶液，求以 g/dm³ 和 mol/dm³ 表示的浓度。
 $V = 250\text{ cm}^3 = 0.250\text{ dm}^3$；$n = 4.0 \div 40 = 0.10\text{ mol}$。
-$c = 4.0\text{ g} \div 0.250\text{ dm}^3 = 16\text{ g/dm}^3$；$c = 0.10\text{ mol} \div 0.250\text{ dm}^3 = 0.40\text{ mol/dm}^3$（2 位有效数字）
+$c_{\mathrm{mass}} = 4.0\text{ g} \div 0.250\text{ dm}^3 = 16\text{ g/dm}^3$；$c = 0.10\text{ mol} \div 0.250\text{ dm}^3 = 0.40\text{ mol/dm}^3$（2 位有效数字）
+
+**由浓度反求体积。** 浓度为 0.200 mol/dm³ 的溶液若含 0.0100 mol 溶质，体积为 0.0100 ÷ 0.200 = 0.0500 dm³，即 50.0 cm³。
 
 ### 3.3.6 反应物之间的化学计量关系 (Stoichiometric Relationships Between Reactants)
 化学方程式中的系数给出了各物质之间的**物质的量之比 (mole ratio)**。
@@ -431,7 +459,9 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 
 ### 3.3.8 滴定计算 (Titration Calculations)
 
-**使用原始读数。** 滴定管末读数减初读数得到每次滴定体积。若粗滴定为 20.60 cm³，之后测得 20.10、20.00、20.45 cm³，选择最相符的 20.10 与 20.00，平均值为 20.05 cm³。实验操作见 Topic 7 §7.4。指示剂变色是观测终点，选择合适的指示剂可以使终点接近化学计量等量点。
+**Supplement｜由滴定数据求浓度或体积。** 每次滴定的体积等于滴定管末读数减初读数。合适的指示剂在接近化学计量等量点时变色。移液管量取的固定体积和由滴定管求出的平均体积对应不同溶液。
+
+**示例｜由原始读数求浓度。** 用移液管取 20.00 cm³ 未知浓度的 NaOH 溶液放入锥形瓶，滴定管装 0.1000 mol/dm³ 的 H₂SO₄。题设规定相差不超过 0.10 cm³ 的正式滴定值可取平均。
 
 | 读数 / cm³ | 粗滴定 | 第一次 | 第二次 | 第三次 |
 |---|---:|---:|---:|---:|
@@ -439,44 +469,21 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 | 末读数 | 20.80 | 20.40 | 20.10 | 20.65 |
 | 滴定体积 | 20.60 | 20.10 | 20.00 | 20.45 |
 
+1. 第一次的滴定体积为 20.40 − 0.30 = 20.10 cm³。排除粗滴定及不相符的 20.45 cm³，取 20.10 和 20.00 的平均值 20.05 cm³。
+2. 配平反应：H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l)。
+3. 用平均滴定体积算酸的物质的量：0.1000 × 0.02005 = 0.002005 mol。
+4. 系数比为 1:2，消耗 NaOH 0.004010 mol。除以锥形瓶中 NaOH 溶液的体积 0.02000 dm³，得到 **0.2005 mol/dm³**。
 
-滴定是一种精密的定量分析技术，通过测量一种已知浓度溶液与另一种未知浓度溶液完全反应所需的体积，从而确定未知浓度。
-Titration is a precise quantitative analytical technique that determines the unknown concentration of a solution by measuring the volume of a solution of known concentration required to react completely with it.
-**基本原理**：在等量点，反应物的物质的量符合配平方程式的系数比。合适的指示剂在接近等量点时变色。
-**Basic Principle**: at the equivalence point the added amount matches the stoichiometric ratio in the balanced equation. An appropriate indicator changes colour near this point.
-对于反应：$a\text{A} + b\text{B} \rightarrow \text{products}$
-For the reaction: $a\text{A} + b\text{B} \rightarrow \text{products}$
-在化学计量等量点，两种反应物的物质的量满足**化学计量关系**：
-At the equivalence point, the amounts of the two reactants satisfy the **stoichiometric relationship**:
-$$\frac{n_A}{a} = \frac{n_B}{b}$$
-代入 $n = cV$：
-Substituting $n = cV$:
-$$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
-其中：
-- $c_A$、$c_B$ 分别为反应物 A 和 B 的浓度 (mol/dm³)
-- $V_A$、$V_B$ 分别为反应物 A 和 B 的体积 (dm³)
-- $a$、$b$ 为化学方程式中 A 和 B 的系数
-where:
-- $c_A$, $c_B$ are the concentrations of reactants A and B (in mol/dm³)
-- $V_A$, $V_B$ are the volumes of reactants A and B (in dm³)
-- $a$, $b$ are the coefficients of A and B in the balanced equation
-**这一定量关系的深层意义**：
-**The Deeper Significance of This Quantitative Relationship**:
-滴定将化学计量学精确地应用于**溶液反应**。其精密性来源于：
-1. 指示剂的灵敏性（在接近终点时发生明显颜色变化）
-2. 反应物浓度已知所带来的确定性
-Titration applies stoichiometry with great precision to **solution-phase reactions**. Its accuracy stems from:
-1. The sensitivity of indicators (which undergo a sharp colour change near the end-point)
-2. The certainty provided by having a known concentration for one solution
-**使用滴定数据进行计算时，体积单位必须统一为 dm³**：
-**When using titration data, all volumes must be converted to dm³**:
-$$n = c \times V_{(\text{dm}^3)} = c \times \frac{V_{(\text{cm}^3)}}{1000}$$
+对配平方程式 aA + bB → 产物，等量点满足 $n_A/a=n_B/b$。代入 $n=cV$ 可得 $c_A V_A/a=c_B V_B/b$。用 mol/dm³ 计算物质的量或浓度时，体积用 dm³。
 
-**例题。** 25.0 cm³ 的 0.100 mol/dm³ H₂SO₄ 恰好与 20.0 cm³ NaOH 溶液反应。
-1. 配平：H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l)。
-2. 酸的物质的量为 0.100 × 0.0250 = 0.00250 mol。
-3. 系数比为 1:2，因此消耗 NaOH 0.00500 mol。
-4. NaOH 的浓度为 0.00500 ÷ 0.0200 = 0.250 mol/dm³。
+**变式｜反求体积。** 25.0 cm³ 的 0.160 mol/dm³ NaOH 要用多少 cm³ 的 0.0800 mol/dm³ H₂SO₄ 恰好中和？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>NaOH 为 0.160 × 0.0250 = 0.00400 mol。酸需 0.00200 mol。体积 0.00200 ÷ 0.0800 = 0.0250 dm³ = 25.0 cm³。</p>
+</details>
+
+实验操作与制盐应用见 Topic 7 §7.4。
 
 ### 3.3.9 实验式与分子式的推导原理 (Deriving Empirical and Molecular Formulae)
 
@@ -510,6 +517,13 @@ $n = 180 / 30 = 6$，故分子式为 $\text{C}_6\text{H}_{12}\text{O}_6$。
 **Further Philosophical Reflection on the Empirical Formula**:
 实验式揭示的是化合物的**最基本组成比例特征**。两种不同的物质可能具有相同的实验式（如 $\text{C}_2\text{H}_2$ 和 $\text{C}_6\text{H}_6$ 的实验式均为 $\text{CH}$），实验式无法提供分子大小的信息。但实验式的优势在于它不需要知道分子量——可以通过纯化学分析手段（如燃烧分析）直接获得。
 The empirical formula reveals the **most fundamental compositional ratio** of a compound. Two different substances can share the same empirical formula (e.g., $\text{C}_2\text{H}_2$ and $\text{C}_6\text{H}_6$ both have the empirical formula $\text{CH}$). The empirical formula cannot provide information about the size of the molecule. However, its advantage is that it can be obtained **without knowing the molecular mass** — it can be determined purely through chemical analysis (such as combustion analysis).
+
+**自测｜比值含小数。** 一个样品含 2.40 g C 和 0.50 g H。求实验式。如果化合物的 Mᵣ = 58，求它的分子式。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>C 与 H 的物质的量分别为 0.200 mol 和 0.50 mol，最简整数比为 2:5，实验式 C₂H₅。其式量为 29，乘数为 58 ÷ 29 = 2，故分子式为 C₄H₁₀。</p>
+</details>
 
 ### 3.3.10 百分比产率 (Percentage Yield) 的原理 (The Principle of Percentage Yield)
 化学反应的实际操作中，产物往往达不到**理论最大值**。原因包括：
@@ -553,7 +567,7 @@ Percentage composition by mass reflects the **mass-weighting of each element wit
 - 计算化肥中的有效营养元素含量
 - 评估矿石中金属的含量
 This information is practically significant for:
-- Confirming the identity of a compound (compounds with the same empirical formula share the same composition)
+- Checking whether a sample is consistent with a proposed formula (compounds with the same empirical formula share the same composition)
 - Calculating the effective nutrient content in fertilisers
 - Assessing the metal content in ores
 都具有重要实际意义。
@@ -576,17 +590,17 @@ $$\text{Percentage Purity} = \frac{\text{mass of pure substance in sample}}{\tex
 
 | 概念 | 关心的问题 | 比较对象 |
 |------|-----------|---------|
-| 百分比产率 | 反应进行得有多完全？ | 实际产量 vs 理论产量 |
+| 百分比产率 | 获得了理论产量的百分之多少？ | 实际产量 vs 理论产量 |
 | 百分比纯度 | 样品有多干净？ | 纯物质质量 vs 样品总质量 |
 
 | Concept | Question It Addresses | What Is Compared |
 |---------|----------------------|------------------|
-| Percentage Yield | How completely did the reaction proceed? | Actual yield vs. theoretical yield |
+| Percentage Yield | How much of the theoretical product was obtained? | Actual yield vs. theoretical yield |
 | Percentage Purity | How clean is the sample? | Mass of pure substance vs. total sample mass |
-- **产率**衡量的是**化学反应过程的效率**
+- **产率**反映形成并成功收集了多少产物
 - **纯度**衡量的是**产物的纯净程度**
-- **Yield** measures the **efficiency of the chemical reaction process**
-- **Purity** measures the **cleanliness of the product obtained**
+- **Yield** reflects how much product was formed and recovered
+- **Purity** measures how much of the sample is the target substance
 一个反应可以有很高的产率但产物纯度很低（生成了大量副产物），也可以有很低的产率但分离出的纯品纯度很高。
 A reaction can have a high yield but produce a product of low purity (if significant side reactions occurred), or a low yield but produce a highly purified product (if rigorous separation was performed).
 
@@ -602,18 +616,7 @@ $\text{百分比纯度} = 92\%$（2 位有效数字）
 </details>
 
 ### 3.3.13 化学计量学的统一框架 (The Unified Framework of Stoichiometry)
-将所有概念整合起来，化学计量学的核心逻辑可概括为**一条主线和三个维度**：
-Integrating all the concepts together, the core logic of stoichiometry can be summarised as **one central thread and three dimensions**:
-**一条主线**：以**物质的量 (mol)** 为枢纽，连接一切量化参数。
-**One Central Thread**: The **amount of substance (mol)** serves as the hub connecting all quantitative parameters.
-**三个维度**：
-1. **质量维度**：$n = m/M$
-2. **气体体积维度**：$V = n \times 24 \text{ dm}^3\text{mol}^{-1}$（r.t.p.）
-3. **溶液浓度维度**：$n = c \times V$
-**Three Dimensions**:
-1. **Mass dimension**: $n = m/M$
-2. **Gas volume dimension**: $V = n \times 24 \text{ dm}^3\text{mol}^{-1}$ (at r.t.p.)
-3. **Solution concentration dimension**: $n = c \times V$
+
 | 已知量 | 换算成物质的量 n | 从 n 换回去 |
 |---|---|---|
 | 质量 m | n = m ÷ M | m = n × M |
@@ -621,13 +624,7 @@ Integrating all the concepts together, the core logic of stoichiometry can be su
 | r.t.p. 气体体积 V（dm³） | n = V ÷ 24 | V = n × 24 |
 | 溶液 c 与 V | n = c × V | c = n ÷ V，或 V = n ÷ c |
 
-同一物质内用上表换算。由一种物质求另一种时，在两个 n 之间用配平方程式的系数比。
-
-**这个框架告诉我们的最重要道理是**：所有定量化学问题最终都归结为——**通过化学方程式找到各物质的物质的量关系**，然后将其转换为我们需要的具体物理量（质量、体积、浓度、粒子数等）。
-**The Most Important Lesson This Framework Teaches Us**: every quantitative chemistry problem ultimately reduces to this — **find the mole ratio between substances via the balanced chemical equation, then convert to the required physical quantity (mass, volume, concentration, number of particles, etc.)**.
-
-化学计量学的精髓不在于记住公式，而在于理解：**化学方程式中的系数比是连接所有物质的定量桥梁**。掌握了这个核心思想，任何复杂的定量问题都可以分解为若干个简单的转换步骤。
-The essence of stoichiometry is not memorising formulas; it is understanding that **the coefficient ratios in a chemical equation are the quantitative bridge connecting all substances**. Once this core idea is grasped, any complex quantitative problem can be broken down into a series of straightforward conversion steps.
+同一物质内用上表换算。由一种物质求另一种物质的量时，先分别辨认已知量与所求量，再在两个 n 之间用配平方程式的系数比。
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 
@@ -668,8 +665,8 @@ The essence of stoichiometry is not memorising formulas; it is understanding tha
 
 | 步序 | 操作 | 记录/现象 |
 |------|------|---------|
-| 1 | 用干净的坩埚钳夹取空坩埚，称量质量 $m_1$ | 例如 20.00 g |
-| 2 | 将长约 10 cm 的镁条卷成螺旋状放入坩埚中，称量总质量 $m_2$ | $m_{\text{Mg}} = m_2 - m_1$ |
+| 1 | 用干净的坩埚钳夹取空坩埚并连盖一起称量质量 $m_1$ | 例如 20.00 g |
+| 2 | 将长约 10 cm 的镁条卷成螺旋状放入坩埚中，连同坩埚盖称量总质量 $m_2$ | $m_{\text{Mg}} = m_2 - m_1$ |
 | 3 | 将坩埚放在泥三角上，用本生灯强火加热 | 镁燃烧发出**耀眼白光** |
 | 4 | 用坩埚钳夹住坩埚盖，稍盖住坩埚口（留缝进空气） | 防止氧化镁粉末逸出 |
 | 5 | 镁完全燃烧后（不再发光），冷却、称量，再加热并重复至恒重 | 以最终稳定读数为准 |
@@ -679,10 +676,10 @@ The essence of stoichiometry is not memorising formulas; it is understanding tha
 
 | 测量值 | 数据 |
 |--------|------|
-| 空坩埚质量 $m_1$ | 20.00 g |
-| 坩埚 + 镁条质量 $m_2$ | 20.36 g |
+| 空坩埚及盖质量 $m_1$ | 20.00 g |
+| 坩埚 + 盖 + 镁条质量 $m_2$ | 20.36 g |
 | 镁的质量 $m_{\text{Mg}} = m_2 - m_1$ | 0.36 g |
-| 坩埚 + 氧化镁质量 $m_3$ | 20.60 g |
+| 坩埚 + 盖 + 氧化镁质量 $m_3$ | 20.60 g |
 | 氧化镁质量 $m_{\text{MgO}} = m_3 - m_1$ | 0.60 g |
 | 氧的质量 $m_{\text{O}} = m_{\text{MgO}} - m_{\text{Mg}}$ | 0.24 g |
 
@@ -699,7 +696,7 @@ $$\text{实验式} = \text{MgO}$$
 |---------|------|---------|
 | 镁条表面的氧化膜未打磨 | $m_{\text{Mg}}$ 偏大（已存在的氧化膜被计入初始质量，后续增重偏小） | 用砂纸打磨镁条至光亮 |
 | 部分氧化镁白烟逸散 | $m_{\text{MgO}}$ 偏小 | 适时盖上坩埚盖但留缝 |
-| 镁与空气中的 $\text{N}_2$ 反应生成 $\text{Mg}_3\text{N}_2$ | 氧的质量偏小，Mg:O 比偏高 | 在氧气流中燃烧可避免 |
+| 镁与空气中的 $\text{N}_2$ 反应生成 $\text{Mg}_3\text{N}_2$ | 氧的质量偏小，Mg:O 比偏高 | 说明氮化物造成的偏差 |
 | 反应不完全 | 镁未完全氧化 | 冷却后再加热至恒重（多次加热称量）|
 
 ### B. 水合硫酸铜中结晶水含量的测定
@@ -712,13 +709,23 @@ $$\text{实验式} = \text{MgO}$$
 
 **步骤**：
 1. 称量空坩埚质量 $m_1$
-2. 加入约 3-5 g 蓝色 $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ 晶体，称量总质量 $m_2$
+2. 加入约 3-5 g 蓝色 $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ 晶体，称量总质量 $m_2$
 3. 用小火缓慢加热（蓝色晶体 → 白色粉末），注意防止溅出
 4. 完全变白后放入干燥器中冷却至室温（防止无水 $\text{CuSO}_4$ 吸收空气中的水分）
 5. 称量总质量 $m_3$
 6. 反复加热、冷却、称量，直到连续两次读数在天平精度范围内相同。以最后一次恒重作为 m₃。
 
-**练习**　某水合盐加热时仅失去结晶水。得到 0.005 mol 无水盐，失水 0.63 g。水的物质的量为 0.63 ÷ 18 = 0.035 mol，水与盐的物质的量之比为 7:1，因此每个化学式单位含 7 个水分子。
+**示例｜从原始称量求 x。**
+
+| 称量 | 质量 / g |
+|---|---:|
+| 空坩埚 | 18.540 |
+| 坩埚及水合盐 | 23.530 |
+| 第一次加热、冷却后 | 21.780 |
+| 第二次加热、冷却后 | 21.730 |
+| 第三次加热、冷却后 | 21.730 |
+
+取最后的恒重 21.730 g。无水 CuSO₄ 为 21.730 − 18.540 = 3.190 g，水为 23.530 − 21.730 = 1.800 g。n(CuSO₄) = 3.190 ÷ 159.5 = 0.0200 mol，n(H₂O) = 1.800 ÷ 18.0 = 0.100 mol，所以 x = 5。
 
 **计算**：
 - $m_{\text{晶体}} = m_2 - m_1$
@@ -730,6 +737,13 @@ $$\text{实验式} = \text{MgO}$$
 - 加热不充分，结晶水未完全失去 → $m_{\text{无水}}$ 偏大 → $x$ 偏小
 - 冷却时未放入干燥器，无水 $\text{CuSO}_4$ 吸收空气中的水分 → $m_{\text{无水}}$ 偏大 → $x$ 偏小
 - 加热过猛导致 $\text{CuSO}_4$ 分解（生成 $\text{CuO}$ 和 $\text{SO}_3$）→ $m_{\text{无水}}$ 偏小 → $x$ 偏大
+
+**变式。** 某水合盐加热后只失水。冷却称量得无水盐 0.805 g，质量比初始水合盐少 0.630 g。无水盐 Mᵣ = 161。如何确认恒重，x 为多少？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>再加热、冷却、称量，直到连续读数一致。盐为 0.805 ÷ 161 = 0.00500 mol，水为 0.630 ÷ 18.0 = 0.0350 mol，x = 7。</p>
+</details>
 
 ### C. 关于电解水的说明
 

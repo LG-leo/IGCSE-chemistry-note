@@ -45,7 +45,7 @@
     |         |      |         |      | o     o |
     | o o o   |      | o  o    |      |    o    |
     | o o o   |      |  o o o  |      | o       |
-    | o o o   |      | o o  o  |      |    o  o |
+    | o o o   |      | o    o  |      |    o  o |
     |         |      |   o  o  |      |  o o  o |
     +---------+      +---------+      +---------+
 ~~~
@@ -113,7 +113,16 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 - **可膨胀性**：若移除约束，气体将自发扩散到更大的空间。
 - **低密度**：单位体积内的粒子数远少于固体和液体。
 
+**Core 自测。** 在不看正文的情况下，用粒子间距、排列和运动三项比较固体与液体。冰熔化和食盐溶于水分别叫什么？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>固体与液体的粒子都靠得很近。典型固体粒子排列规则，在固定位置附近振动；液体粒子的排列较不规则，可以彼此移动。冰由固态变成液态，发生熔化。食盐进入水中形成水溶液，发生溶解。</p>
+</details>
+
 ## 1.2 三态之间的相互转化：能量视角 (Interconversion Between the Three States: An Energy Perspective)
+
+**Core｜先认方向。** 固→液是熔化，液→固是凝固，液→气可通过蒸发或沸腾发生，气→液是冷凝。固体进入水中形成水溶液称为溶解。
 
 ### 1.2.1 状态变化中的能量分配 (Energy Distribution During State Changes)
 
@@ -125,44 +134,13 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 **At constant pressure, a pure substance can absorb energy while melting or boiling at a constant temperature.** The energy changes particle arrangement or separation by overcoming attractions. During freezing or condensation, energy is transferred to the surroundings while the two phases coexist.
 
 ### 1.2.2 蒸发（Evaporation）vs 沸腾（Boiling）——两个截然不同的过程 (Evaporation vs. Boiling — Two Fundamentally Different Processes)
-这两个概念经常被混淆，但它们有本质区别：
-These two concepts are often confused, but they have essential differences:
-**沸腾**：
-- 在**整个液体内部**同时发生
-- 仅在**特定温度（沸点）** 发生
-- 持续沸腾需要为汽化提供能量
-- 气泡在液体内部形成并上升到表面
-- 沸点受**外界压强**影响
-**Boiling**:
-- Occurs **simultaneously throughout the entire liquid**
-- Occurs only at a **specific temperature (boiling point)**
-- Continued boiling requires energy to vaporise the liquid
-- Bubbles form **inside the liquid** and rise to the surface
-- Boiling point is affected by **external pressure**
-**蒸发**：
-- 仅在**液体表面**发生
-- 在**任何温度**下均可发生（前提是该物质仍有液态部分）
-- 不需要外部热源——利用液体自身的粒子动能
-- 是**冷却过程**：动能最高的粒子（速度最快的粒子）最容易从表面逃逸进入气相，这些粒子的离开带走了高动能，使**剩余液体的平均动能降低**，因此温度下降。
-- 这不是“液体失去水分而冷”，而是“液体失去的是最高能粒子”，余下粒子的平均能量下降。
-- 任意温度下，液体粒子的能量并不均一：只有少数粒子的动能远高于平均值，才有足够能量逃离液面。
-- 这就是为什么出汗后吹风会感到凉爽，为什么酒精擦拭皮肤会有清凉感。
-- **考法**：问“为什么抹了酒精的手感觉凉？”标准答：*Evaporation of alcohol removes the fastest particles, lowering the average kinetic energy (temperature) of the remaining liquid.*
-- 蒸发速率受温度、表面积、空气流动和湿度影响；同温下，湿度越高，空气中水蒸气浓度越大，返回液体的再凝结机会增多，净蒸发速率减小。
-**Evaporation**:
-- Occurs **only at the liquid surface**
-- Can occur **at any temperature** (provided the substance is liquid)
-- Does not require an external heat source—utilizes the particles' own kinetic energy
-- Is a **cooling process**: the particles with the highest kinetic energy (fastest-moving particles) are most likely to escape from the surface into the gas phase. The departure of these high-energy particles removes high kinetic energy, **lowering the average kinetic energy of the remaining liquid**, thus decreasing its temperature. This is why blowing on sweat makes you feel cool, and why wiping skin with alcohol produces a cooling sensation.
-- At any temperature, a small fraction of the particles have far more kinetic energy than the average, and those are the ones that can escape from the surface.
-- Evaporation rate is affected by temperature, surface area, air flow, and humidity.
-更进一步，液体的蒸发能力与其分子间作用力强弱有关。水分子之间的作用力较强，蒸发较慢；酒精分子之间的作用力相对较弱，表面蒸气压更高，因此酒精在相同温度下更容易蒸发，带走更多热能。
-This is why dry, windy conditions enhance evaporative cooling. Dry air carries away vapor molecules and keeps the concentration near the liquid surface low, so more fast-moving molecules can escape. In contrast, humid air already contains many vapor molecules, increasing the chance that escaping molecules will recondense and reducing net evaporation.
-这个过程还与液体的蒸气压有关：在相同温度下，蒸气压高的液体分子更容易成汽，蒸发更快。乙醇的蒸气压高于水，所以它在皮肤上挥发得更快，感觉更凉。
-The strength of the forces between molecules also matters. Water molecules attract each other much more strongly than ethanol molecules, so water evaporates more slowly than ethanol. Ethanol molecules have weaker attractions and a higher vapor pressure at room temperature, so they evaporate faster and produce a stronger cooling effect on the skin.
-若题目问“为什么酒精比水挥发得快？”标准答法是：*Because alcohol molecules have weaker intermolecular forces and therefore a higher vapor pressure at room temperature, so the fastest particles escape more easily.*
-从热力学角度看，蒸发过程需要吸收液体的汽化焓，这部分能量来自液体和周围环境。液体表面高速粒子汽化时，热量从液体体系中被带走，使剩余液体温度下降。对于人体汗液或酒精来说，这正是蒸发冷却的来源。
-在温度和风速相同的情况下，干燥空气有利于汗液净蒸发，皮肤更容易通过蒸发散热。
+
+| 比较 | 蒸发 | 沸腾 |
+|---|---|---|
+| 发生位置 | 液体表面 | 液体内部形成气泡 |
+| 温度 | 物质处于液态时即可发生 | 达到该压强下的沸点 |
+
+蒸发的粒子解释和湿度、风速的影响见 §1.9–1.10。
 
 ## 1.3 加热与冷却曲线的深度解读 (Deep Interpretation of Heating and Cooling Curves)
 
@@ -187,8 +165,8 @@ M 为熔点／凝固点，B 为沸点／冷凝点。平台上两相共存。例�
 A heating curve is a graph of **temperature vs. time (or heat input)**, completely describing the transformation from solid to gas.
 这张曲线也可以看成一个“能量账本”：
 - 斜线上升阶段：热能输入主要转化为**粒子动能**，温度计读数上升。
-- 平台期阶段：热能输入主要转化为**粒子势能**，用于拉开粒子间距/破坏作用力，温度计读数保持不变。
-- 考法：如果问“为什么加热但温度不变？”标准答：*Energy is used to overcome intermolecular forces, not to increase kinetic energy.*
+- 平台期阶段：热能输入主要转化为**粒子势能**，用于克服粒子间吸引、改变排列或间距，温度计读数保持不变。
+- 考法：如果问“为什么加热但温度不变？”标准答：*Energy is used to overcome attractions between particles while their average kinetic energy stays constant.*
 **Five-stage analysis**:
 **五阶段分析**：
 **Stage 1: Solid heating**
@@ -222,7 +200,7 @@ A heating curve is a graph of **temperature vs. time (or heat input)**, complete
 - 输入的热量增加气体粒子的**动能**（平动动能、转动动能）
 - 温度上升
 
-**读图要点**：第一个平台对应的温度是**熔点**，第二个平台对应的温度是**沸点**。
+**读图要点**：若从固态升温直到全为气态，第一个平台对应的温度是**熔点**，第二个平台对应的温度是**沸点**。
 
 ### 1.3.2 冷却曲线 (Cooling Curve)
 冷却时，各物态变化的次序与加热时相反。各降温段的形状取决于散热速率。
@@ -240,9 +218,18 @@ A cooling curve follows the phase changes in reverse order. The shape of each co
 4. **Liquid → Solid transition (freezing)**: Temperature constant (plateau), particles arrange into a crystal lattice, releasing potential energy
 5. **Solid cooling**: Temperature falls
 
-**读图要点**（冷却）：第一个平台对应的温度是**冷凝点**，第二个平台对应的温度是**凝固点**，分别等于沸点与熔点。
+**读图要点**（冷却）：若从气态冷却直到全为固态，第一个平台对应的温度是**冷凝点**，第二个平台对应的温度是**凝固点**，分别等于沸点与熔点。
 
 **练习**　氟的熔点为 −220°C，沸点为 −188°C。由于 −220°C < −200°C < −188°C，氟在 −200°C 时呈液态。
+
+**Supplement 自测｜先加热，再冷却。** 固定压强下，把某纯液体加热到全为气态后继续升温，再冷却至全为固态。指出图上三个平台依次发生什么变化，并解释为何前两个平台等高。
+
+![先上升并经过一个平台，再下降并经过两个平台。前两个平台等高](assets/images/topic1-heating-cooling.png)
+
+<details class="note">
+<summary>参考答案</summary>
+<p>依次为沸腾、冷凝、凝固。固定压强下，同一纯物质的沸点和冷凝点相同。沸腾时吸收能量，冷凝和凝固时向环境传递能量。</p>
+</details>
 
 ### 1.3.3 加热/冷却曲线的实验测定——以硬脂酸为例
 
@@ -293,8 +280,11 @@ A cooling curve follows the phase changes in reverse order. The shape of each co
 | 读数间隔过长 | 错过平台期的准确温度 | 在接近熔点时每 15 秒读数一次 |
 | 温度计接触试管壁 | 读数偏近水浴温度 | 确保温度计悬在硬脂酸中央 |
 
-问：为什么加热/冷却曲线上会出现温度不变的水平段？
-答：*Energy is being used to overcome intermolecular forces / change the state, not to increase the kinetic energy of particles.*
+问：熔化和凝固的平台上，能量各往哪里传递？
+
+- 熔化时样品吸收能量，克服粒子间吸引，粒子可以重新排列。
+- 凝固时粒子重新排列，样品向环境传递能量。
+- 纯物质在固定压强下，两种平台的温度和粒子平均动能均保持不变。
 
 问：硬脂酸熔化时温度不变，如何判断熔化完成？
 答：*When all solid has melted, the temperature starts to rise again because the energy supplied now increases kinetic energy.*
@@ -316,6 +306,8 @@ A cooling curve follows the phase changes in reverse order. The shape of each co
 
 ## 1.4 气体体积与温度、压强的深度原理 (Deep Principles of Gas Volume, Temperature, and Pressure)
 
+**Core｜先判断趋势。** 气体量一定时，恒压加热使体积增大，恒温加压使体积缩小。
+
 ### 1.4.1 微观机制 (Microscopic Mechanism)
 
 以下三种情况都固定气体的粒子总数。气体压强来自粒子对容器壁的碰撞。
@@ -333,14 +325,21 @@ A cooling curve follows the phase changes in reverse order. The shape of each co
 <p>A 的体积固定，粒子更频繁、也更有力地撞壁，压强增大。B 的气体升温后推动活塞，体积增大，最终内压重新与恒定外压平衡。</p>
 </details>
 
+**Supplement 自测｜恒温降压。** 降低活塞外侧的压强且保持温度不变。平衡后，气体的体积、粒子平均速率和撞壁频率怎样变化？哪种碰撞直接对容器壁产生压强？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>体积增大，平均速率不变，撞壁频率降低。对容器壁产生压强的是粒子与容器壁的碰撞。</p>
+</details>
+
 ## 1.5 扩散（Diffusion）的深度原理 (Deep Principles of Diffusion)
 
 ### 1.5.1 扩散的本质 (The Nature of Diffusion)
 
 想象等大的相邻区域中，左侧有 8 个粒子，右侧有 2 个。粒子都可越过分界线，起初左向右的总数通常更多。浓度均匀后，粒子仍向两边运动，两方向的净交换为零。
 
-扩散是粒子因**热运动**而从高浓度区域向低浓度区域的自发迁移过程。这不是因为粒子"知道"哪里浓度低，而是因为热运动的随机性使粒子从高密度区域向低密度区域的净迁移在统计上更可能发生。
-Diffusion is the spontaneous migration of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable.
+扩散是粒子因**热运动**而从高浓度区域向低浓度区域的净迁移。这不是因为粒子"知道"哪里浓度低，而是因为热运动的随机性使粒子从高密度区域向低密度区域的净迁移在统计上更可能发生。
+Diffusion is the net movement of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable.
 
 ### 1.5.2 分子质量对扩散速率的影响（定性）(Effect of Molecular Mass on Diffusion Rate)
 
@@ -361,6 +360,13 @@ HCl end | ---> white ring <------------------ | NH3 end
 $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 
 白环是 NH₄Cl 固体微粒。即使另一种气体扩散较快，只要它不和 HCl 形成固体产物，就不会出现这种白环。
+
+**自测｜扩散。** 一种气体均匀充满盒子后，粒子是否还跨过盒子中央？同温、相同装置中，Mᵣ 为 28 和 44 的两种气体哪一种通常更快在远端检测器上产生相同的信号？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>粒子仍随机运动并向两边跨过中央，平均净迁移为零。其他条件相同，Mᵣ 为 28 的气体扩散较快。</p>
+</details>
 
 ### 1.5.3 扩散速率的其他影响因素 (Other Factors Affecting Diffusion Rate)
 **温度**：温度升高 → 粒子平均动能增大 → 粒子运动速度增大 → 扩散速率加快。
@@ -411,24 +417,14 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 气体粒子在可到达的空间中随机运动。粒子不断碰撞容器壁，产生气体压强。
 
 ## 1.9 蒸发的微观机制 (Microscopic Mechanism of Evaporation)
-在液体表面，一些能量较高的粒子（其动能远高于平均动能）可以克服液体内部粒子的吸引力，从表面逸出进入气相。这些粒子的离开带走了一部分能量，导致剩余液体的**平均动能降低**，因此温度下降。
-At the liquid surface, some particles with higher energy (their kinetic energy far exceeding the average) can overcome the attractive forces from internal liquid particles and escape from the surface into the gas phase. The departure of these particles removes some energy, causing the **average kinetic energy of the remaining liquid** to decrease, thus lowering its temperature.
-蒸发速率受以下因素影响：
-Evaporation rate is affected by the following factors:
-**温度**：其他条件相同时，升温会让更多表面粒子有足够能量逸出，蒸发加快。
-**Temperature**: At higher temperatures, more surface particles can escape, so evaporation is faster when other conditions are the same.
-**表面面积**：表面积增大 → 更多粒子处于表面位置 → 蒸发速率增大
-**Surface area**: Larger surface area → more particles are at surface positions → evaporation rate increases
-**空气流动**：气流将表面的水蒸气分子带走 → 降低表面附近的水蒸气浓度 → 减少再凝结速率 → 净蒸发速率增大
-**Air flow**: Air currents carry away water vapor molecules near the surface → reducing water vapor concentration near the surface → reducing recondensation rate → net evaporation rate increases
-**湿度/浓度**：空气湿度越大 → 表面附近的水蒸气浓度越高 → 再凝结速率增大 → 净蒸发速率减小
-**Humidity/Concentration**: Higher air humidity → higher water vapor concentration near the surface → higher recondensation rate → net evaporation rate decreases
+
+液面上动能较高的粒子较容易克服吸引进入气相。若周围供热来不及补回失去的能量，剩余液体的平均动能减小，液体便会降温。
+
+其他条件相同时，升温或增大液面面积可加快净蒸发。气流带走液面附近的蒸气，减少粒子返回液面的机会。对于水，同温下空气越潮湿，返回液面的水分子通常越多，净蒸发越慢。
 
 ## 1.10 蒸发冷却效应 (Evaporative Cooling Effect)
-蒸发是一个**吸热过程**，粒子从液态变为气态需要吸收**汽化焓**。这股能量来自液体本身和周围环境，若周围供热不足，液体可以降温。
-Evaporation is an **endothermic process**; particles transitioning from liquid to gas must absorb the **enthalpy of vaporization**. This energy comes from the liquid itself and the surrounding environment, so the liquid can cool if its surroundings do not supply energy fast enough.
-这就是**汗液蒸发降低体温**的生理机制：人体通过汗腺分泌汗液，汗液蒸发时从皮肤吸收大量热量，从而带走多余的热能，维持体温恒定。
-This is the physiological mechanism by which **sweat evaporation lowers body temperature**: the human body secretes sweat through sweat glands; as sweat evaporates, it absorbs a large amount of heat from the skin, thereby removing excess thermal energy and maintaining a constant body temperature.
+
+汗液蒸发需要能量，可以从皮肤吸收能量。同温同风速下，较干燥的空气有利于汗液净蒸发，皮肤更容易散热。
 
 ## 1.11 高频答题模板（状态变化与扩散）
 **三个“状态核心结论”**
@@ -453,7 +449,7 @@ This is the physiological mechanism by which **sweat evaporation lowers body tem
 - **白烟不是水蒸气**：白烟是反应生成的 NH₄Cl 固体微粒。
 
 **一页背诵版**
-固体近、有序、振动；液体近、滑动、体积固定；气体远、无序、充满容器；熔化与沸腾温度不变、热量用于克服作用力；扩散轻气快，白烟靠近较重一端。
+固体近、有序、振动；液体近、滑动、体积固定；气体远、无序、充满容器；纯物质在固定压强下熔化、沸腾时，温度不变，吸收的能量用于克服粒子间吸引。比较两种气体的扩散速率时，保持温度和其他实验条件相近。
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 

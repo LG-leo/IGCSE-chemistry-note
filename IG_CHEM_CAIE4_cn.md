@@ -20,7 +20,21 @@ This definition embodies three key elements:
 2. **Presence of an ionic compound** — providing freely moving charged particles
 3. **Occurrence of decomposition** — chemical bonds are broken, substances undergo fundamental transformation
 
+~~~text
+                 DC supply
+                 (+)   (−)
+                  |     |
+                anode  cathode
+             +----|-----|----+
+             |  electrolyte |
+             +--------------+
+~~~
+
+**Core｜先认装置和两极。** 直流电源正端接阳极，负端接阴极。两极浸在电解质中。熔融盐和盐的水溶液都可由可移动的离子导电。
+
 #### 外加电源如何驱动电解 (How an External Power Supply Drives Electrolysis)
+
+外电源提供电能，维持两极间的电势差，使电极上的化学反应持续进行。
 
 For a non-spontaneous electrochemical reaction, this means that without external energy input the reaction **will not occur**. Electrolysis works precisely by injecting **electrical energy** to overcome this thermodynamic barrier, forcing the reaction to proceed in the "unnatural" direction.
 
@@ -58,27 +72,35 @@ Electrodes are **conductors** immersed in the electrolyte, typically made of **g
 **(c) 电解质（Electrolyte）**
 电解质是能够传导离子电流并发生电解的熔体或溶液。例如稀硫酸提供可移动离子，水也参与电极反应。
 The electrolyte is the molten or aqueous substance that conducts through mobile ions and undergoes electrolysis. In dilute sulfuric acid the acid supplies mobile ions and water participates in the electrode reactions.
-电解质的核心功能：
-The core function of the electrolyte:
-$$\text{Electrolyte (molten or aqueous)} \xrightarrow{\text{dissociates into}} \text{Cations (positive ions)} + \text{Anions (negative ions)}$$
+
 熔融态 vs 水溶液态的电解质区别：
 Differences between molten state and aqueous state electrolytes:
 
 | 状态 | 离子来源 | 特点 |
 |------|---------|------|
 | **熔融态 (Molten)** | 纯离子化合物受热熔化 | 仅有该化合物的离子存在，无 $\text{H}^+$ 和 $\text{OH}^-$ |
-| **水溶液态 (Aqueous)** | 离子化合物溶解于水 | 水的自电离也会产生少量 $\text{H}^+$ 和 $\text{OH}^-$，形成竞争 |
+| **水溶液态 (Aqueous)** | 离子化合物溶解于水 | 水或溶液中的 H⁺、OH⁻ 也可能参与电极反应 |
 
 | State | Source of Ions | Characteristics |
 |-------|---------------|-----------------|
 | **Molten** | Pure ionic compound heated until melted | Only the ions of that compound are present; no $\text{H}^+$ and $\text{OH}^-$ |
-| **Aqueous** | Ionic compound dissolved in water | Water's self-ionisation also produces trace amounts of $\text{H}^+$ and $\text{OH}^-$, creating competition |
+| **Aqueous** | Ionic compound dissolved in water | Water or the H⁺ or OH⁻ in solution may also participate at the electrodes |
+
+**Core｜认产物，再描述现象。** 从熔融 PbBr₂ 开始。Pb²⁺ 向阴极移动，形成铅。Br⁻ 向阳极移动，形成 Br₂。下表三组均使用惰性电极（石墨或铂）。
+
+| 电解质 | 阴极产物与可见现象 | 阳极产物与可见现象 |
+|---|---|---|
+| 熔融 PbBr₂ | 铅，银灰色液滴 | 溴，红棕色蒸气 |
+| 浓 NaCl 水溶液 | 氢气，无色气泡 | 氯气，黄绿色气体 |
+| 稀 H₂SO₄ | 氢气，无色气泡 | 氧气，无色气泡 |
+
+**Core｜电镀。** 待镀物件作阴极，电解液提供镀层金属的阳离子。采用可溶阳极时，阳极是镀层金属。电镀可改善外观或增强耐腐蚀性，具体接线见 §4.1.8。
 
 ### 4.1.2 电解过程中电荷传递的完整路径
 
 这是理解电解的**核心机制**。电解的电荷传递是一个**闭合的完整回路**，可观察到三种同时进行的电荷转移方式：
 
-#### 环节一：外电路中的电子流动（金属导体）
+#### 外电路中的电子流动（金属导体）
 
 ~~~text
                           DC source
@@ -95,7 +117,7 @@ Differences between molten state and aqueous state electrolytes:
 
 阳极的电子沿导线流向电源正端，电源负端经另一根导线把电子送入阴极。电解质内部由可移动的离子传递电荷。
 
-#### 环节二：电极界面的电子得失（氧化与还原）
+#### 电极界面的电子得失（氧化与还原）
 
 这是电解中**化学变化**实际发生的地方。
 
@@ -113,9 +135,9 @@ Differences between molten state and aqueous state electrolytes:
 
 例如阴极上的铜离子：Cu²⁺ + 2e⁻ → Cu。
 
-#### 环节三：电解质内部的离子迁移
+#### 电解质内部的离子迁移
 
-在电解质溶液中，离子进行**定向移动**：
+在熔融或水溶液电解质中，离子进行**定向移动**：
 
 - **阳离子 (Cations, +)**：向**阴极**移动（因为阴极带负电，异性相吸）
 - **阴离子 (Anions, -)**：向**阳极**移动（因为阳极带正电）
@@ -127,6 +149,23 @@ Differences between molten state and aqueous state electrolytes:
 导线中电子流动、电极处电子得失和电解质中离子迁移同时发生。
 
 ---
+
+**Supplement 自测｜换一侧接线。** 确认 X、Y 各是哪一极，然后标出两段导线里的电子及熔体中的 Na⁺、Cl⁻ 各自的方向。
+
+~~~text
+                 DC supply
+                 (−)   (+)
+                  |     |
+                  X     Y
+             +----|-----|----+
+             |  molten NaCl |
+             +--------------+
+~~~
+
+<details class="note">
+<summary>参考答案</summary>
+<p>X 接负端，是阴极；Y 接正端，是阳极。电子沿一段导线从电源负端到 X，沿另一段从 Y 到电源正端。Na⁺ 向 X，Cl⁻ 向 Y。这三处的电荷传递同时发生。</p>
+</details>
 
 ### 4.1.3 阳极与阴极反应的产物规律与适用条件
 
@@ -188,6 +227,13 @@ $$\text{Red} \rightarrow \text{Ox} + ne^-$$
 这里 Ox 代表氧化态（Oxidised form），Red 代表还原态（Reduced form）。
 Here, Ox represents the oxidised form and Red represents the reduced form.
 
+**Core 自测｜换成氧化物。** 用惰性电极电解熔融 ZnO。分别写两极产物。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>阴极得到锌，阳极得到氧气。可先找出 Zn²⁺ 和 O²⁻。写半方程时，从 Zn 和 O₂ 出发，按原子数和净电荷配平。</p>
+</details>
+
 ### 4.1.5 水溶液态电解——竞争反应的深层原理
 
 **作题流程。** 判断熔融或水溶液 → 看电极材料 → 分别列两极可反应的物种 → 按浓度和金属相对氢的活泼性判断 → 检查方程式和现象。金属反应性序列见 Topic 9 §9.4。
@@ -218,31 +264,38 @@ This is because highly reactive metals (such as K, Na) lose electrons very easil
 #### 阳极放电顺序的原理 (The Principle of Anode Discharge Order)
 在阳极，各种阴离子竞争失去电子。**谁更容易失去电子，谁就先放电**。
 At the anode, various anions compete to lose electrons. **Whichever can lose electrons more easily discharges first**.
-对于含氧阴离子的情况（如 $\text{SO}_4^{2-}, \text{NO}_3^-$），这些离子的结构非常**稳定**，极难被氧化。因此，在水溶液中，$\text{OH}^-$ 离子会比它们先被氧化：
-For oxyanions (such as $\text{SO}_4^{2-}, \text{NO}_3^-$), their structures are very **stable** and extremely difficult to oxidise. Therefore, in aqueous solution, $\text{OH}^-$ ions are oxidised before them:
+对于含氧阴离子的情况（如 $\text{SO}_4^{2-}, \text{NO}_3^-$），这些离子的结构非常**稳定**，极难被氧化。因此，在本课程涉及的惰性电极条件下，阳极通常由水或 $\text{OH}^-$ 的氧化生成氧气：
+For oxyanions (such as $\text{SO}_4^{2-}, \text{NO}_3^-$), their structures are very **stable** and extremely difficult to oxidise. In the course examples with inert electrodes, oxygen forms through the oxidation of water or $\text{OH}^-$:
 $$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
 **惰性阳极的产物 (Anode products with inert electrodes)**
 **关键结论**：
 **Key conclusions**:
 - 惰性阳极电解浓 NaCl 溶液得到氯气，按大纲模型电解稀 NaCl 溶液得到氧气。
-- 含氧阴离子（$\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ 等）很难放电，因此 $\text{OH}^-$ 优先放电，析出氧气。
+- 含氧阴离子（$\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ 等）很难放电，在这些惰性阳极的例子中生成氧气。
 - Concentrated aqueous NaCl gives chlorine at an inert anode. Dilute aqueous NaCl gives oxygen in the syllabus model.
-- Oxyanions ($\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ etc.) are very difficult to discharge, so $\text{OH}^-$ discharges first, producing oxygen gas.
+- Oxyanions ($\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ etc.) are very difficult to discharge, and oxygen forms at the inert anode in these examples.
 
-#### 浓度效应——一个微妙但重要的修正 (The Concentration Effect — A Subtle but Important Correction)
 
-**迁移练习。** 用惰性电极电解浓 KBr 水溶液。K 比氢活泼，阴极生成 H₂；阳极有高浓度 Br⁻，按课程模型生成 Br₂。用相同电极比较浓、稀 NaCl 时，阴极均为氢气，阳极分别为氯气和氧气。
+#### 同一种盐的三种条件
 
-**对于卤素离子的放电，浓度是一个关键变量**。
-**For the discharge of halide ions, concentration is a key variable**.
-在**高浓度（浓溶液）** 的氯化物中，$\text{Cl}^-$ 的浓度很高，足以使其优先于 $\text{OH}^-$ 放电。
-In a **high-concentration (concentrated)** chloride solution, the $\text{Cl}^-$ concentration is high enough to allow it to discharge before $\text{OH}^-$.
-稀 NaCl 溶液在惰性阳极上发生水的氧化，产生氧气。
-In dilute sodium chloride solution, oxidation of water produces oxygen at the inert anode.
-这背后的原理是浓度对放电倾向的影响：浓度可以影响哪种电极反应占主导。放电顺序由反应性序列和离子浓度**共同决定**。
-The principle behind this is the effect of concentration on discharge tendency: the higher the ion concentration, the more readily that ion participates in discharge. The discharge order is jointly determined by the reactivity series and the ion concentrations in solution.
-> **考点提示**：这正是"电解**浓** NaCl 溶液阳极得 $\text{Cl}_2$，而电解**稀** NaCl 溶液阳极可能得 $\text{O}_2$"的原因——P1/P2 经典陷阱。
-> **Exam note**: This is why the electrolysis of **concentrated** NaCl solution gives $\text{Cl}_2$ at the anode, while the electrolysis of **dilute** NaCl solution can give $\text{O}_2$ instead — a classic Paper 1/2 trap.
+三组均用惰性电极。先判断形态，再判断两极产物。
+
+| NaCl 的形态 | 阴极 | 阳极 |
+|---|---|---|
+| 熔融 | Na | Cl₂ |
+| 稀水溶液 | H₂ | O₂ |
+| 浓水溶液 | H₂ | Cl₂ |
+
+常用课程例中，Na、K、Mg 比氢活泼，Cu、Ag 比氢不活泼。NaCl 从熔融变成水溶液后，水可以在阴极还原，产物变为 H₂。对比稀、浓 NaCl 水溶液，阴极产物相同，阳极产物随浓度改变。
+
+**半方程与溶液条件。** 阴极生成氢气时，酸性体系可写 2H⁺ + 2e⁻ → H₂。若要表示中性或碱性溶液中水被还原，并说明 OH⁻ 怎样产生，写 2H₂O + 2e⁻ → H₂ + 2OH⁻。阳极生成氧气常写 4OH⁻ → 2H₂O + O₂ + 4e⁻，酸性条件下也可用 2H₂O → O₂ + 4H⁺ + 4e⁻ 表示，便于与酸性阴极式相加。两种阳极写法可通过两侧同加 H⁺，用 H⁺ + OH⁻ → H₂O 并约去水互相转换。作答时使用题设给定的物种和条件。
+
+**Supplement 自测。** 按课程模型，用石墨电极电解稀 KCl 水溶液和浓 KBr 水溶液。分别预测两极产物，并为稀 KCl 的阳极写出以 OH⁻ 表示的半方程。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>稀 KCl：阴极 H₂，阳极 O₂；4OH⁻ → 2H₂O + O₂ + 4e⁻。浓 KBr：阴极 H₂，阳极 Br₂。两种溶液中 K⁺ 均留在溶液中。</p>
+</details>
 
 ### 4.1.6 典型电解体系的理论深度解析
 
@@ -277,14 +330,14 @@ This is a typical **competition-free** electrolysis case; the products are compl
 - From NaCl: $\text{Na}^+$, $\text{Cl}^-$
 - From water: $\text{H}^+$, $\text{OH}^-$
 **阴极候选反应**：钠离子析出金属，或水还原生成氢气。
-**Cathode competition**: $\text{Na}^+$ vs $\text{H}^+$
+**Cathode candidates**: reduction of Na⁺ or reduction of water
 根据反应性系列，$\text{Na}$ 远在 $\text{H}$ 之上，所以阴极还原水并生成氢气。
 According to the reactivity series, Na is far above H, so water is reduced to hydrogen at the cathode.
 **阴极实际反应**：
 **Actual cathode reaction**:
 $$2\text{H}_2\text{O}(l) + 2e^- \rightarrow \text{H}_2(g) + 2\text{OH}^-(aq)$$
-**观察现象**：阴极产生**无色、无味的气泡**（氢气）。
-**Observation**: colourless, odourless bubbles (hydrogen) at the cathode.
+**观察现象**：阴极产生**无色气泡**（氢气）。
+**Observation**: colourless bubbles (hydrogen) at the cathode.
 **阳极竞争**：$\text{Cl}^-$ vs $\text{OH}^-$
 **Anode competition**: $\text{Cl}^-$ vs $\text{OH}^-$
 在题设的浓盐水和惰性电极条件下，氯离子在阳极氧化。
@@ -454,6 +507,13 @@ $$\text{M}^{n+}(aq) + ne^- \rightarrow \text{M}(s)$$
 溶液中的 $\text{M}^{n+}$ 在待镀物体表面获得电子，还原为金属原子，均匀沉积形成镀层。
 The $\text{M}^{n+}$ ions in solution gain electrons on the surface of the object being plated, being reduced to metal atoms that deposit uniformly as the coating.
 
+**Core 自测｜换镀层。** 给铜匙镀银。在使用可溶阳极的装置中，选出阳极材料、阴极物件和一种合适的电解液。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>银片接电源正端作阳极，铜匙接负端作阴极，电解液提供 Ag⁺，例如硝酸银水溶液。</p>
+</details>
+
 ### 4.1.9 电极反应与氧化还原的深度联系
 
 #### 电解中的氧化与还原 (Oxidation and Reduction in Electrolysis)
@@ -507,7 +567,7 @@ $$\text{--- 氧化还原对: Cl}_2 \text{ (氧化态 Oxidised form)}, \text{Cl}^
 电解池和燃料电池在能量转化方向上互为**逆过程**：
 $$\text{电解池: } \text{Electrical Energy} \rightarrow \text{Chemical Energy}$$
 $$\text{燃料电池: } \text{Chemical Energy} \rightarrow \text{Electrical Energy}$$
-$$\text{H}_2\text{O}(l) \xrightarrow[\text{Fuel Cell}]{\text{Electrolysis}} \text{H}_2(g) + \frac{1}{2}\text{O}_2(g)$$
+$$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \text{O}_2(g)$$
 
 #### 氢氧燃料电池的总体反应 (The Overall Reaction of a Hydrogen-Oxygen Fuel Cell)
 氢氧燃料电池的**总反应**极其简洁——本质上就是**电解水的逆过程**，只是以受控的方式进行：
@@ -517,6 +577,13 @@ $$\boxed{2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)}$$
 But behind this seemingly simple overall reaction, inside the fuel cell it is separated into two spatially distinct half-reactions, forcing electrons to travel through the external circuit, thereby **generating a usable electric current**.
 
 ### 4.2.2 燃料电池 vs 汽油发动机——多维度深度比较
+
+**Supplement 自测。** 对比氢氧燃料电池和汽油发动机，各给一项燃料电池的优势和劣势。若氢由化石燃料制得，哪条结论仍然成立？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>燃料电池使用端的化学产物只有水，无直接 CO₂ 排放。氢气难储运，或加氢站覆盖较少。化石燃料制氢可能排放 CO₂，但电池使用端仍只产生水。</p>
+</details>
 
 #### 能量效率比较 (Energy Efficiency Comparison)
 **汽油发动机**：
@@ -534,15 +601,15 @@ Fuel cells convert chemical energy directly into electrical energy, **bypassing 
 |------|-----------|-------------|
 | **直接产物** | $\text{CO}_2, \text{H}_2\text{O}, \text{NO}_x, \text{CO}$, 未燃烃类 | **仅有 $\text{H}_2\text{O}$** |
 | **温室气体** | 大量 $\text{CO}_2$ 排放 | 使用端无直接 CO₂ 排放 |
-| **空气污染物** | $\text{NO}_x$、$\text{CO}$（有毒）、微粒 | **零** |
-| **酸雨贡献** | $\text{NO}_x$ 和 $\text{SO}_2$（若含硫燃料） | **零** |
+| **使用端空气污染物** | $\text{NO}_x$、$\text{CO}$（有毒）、微粒 | **零** |
+| **使用端酸雨相关排放** | $\text{NO}_x$ 和 $\text{SO}_2$（若含硫燃料） | **零** |
 
 | Aspect | Petrol Engine | Hydrogen-Oxygen Fuel Cell |
 |--------|---------------|---------------------------|
 | **Direct products** | $\text{CO}_2, \text{H}_2\text{O}, \text{NO}_x, \text{CO}$, unburned hydrocarbons | **$\text{H}_2\text{O}$ only** |
 | **Greenhouse gases** | Large amounts of $\text{CO}_2$ emitted | No direct CO₂ emissions at point of use |
-| **Air pollutants** | $\text{NO}_x$ (photochemical smog), $\text{CO}$ (toxic), particulates | **Zero** |
-| **Acid rain contribution** | $\text{NO}_x$ and $\text{SO}_2$ (if sulfur-containing fuel) | **Zero** |
+| **Air pollutants at point of use** | $\text{NO}_x$ (photochemical smog), $\text{CO}$ (toxic), particulates | **Zero** |
+| **Acid-rain emissions at point of use** | $\text{NO}_x$ and $\text{SO}_2$ (if sulfur-containing fuel) | **Zero** |
 
 #### 实际应用中的挑战 (Practical Application Challenges)
 **燃料电池的劣势**：
@@ -563,8 +630,8 @@ Fuel cells convert chemical energy directly into electrical energy, **bypassing 
    目前大部分工业氢气来自**天然气重整**（steam methane reforming）：
     Currently, most industrial hydrogen comes from **steam methane reforming** (natural gas reforming):
    $$\text{CH}_4 + \text{H}_2\text{O} \rightarrow \text{CO} + 3\text{H}_2$$
-   蒸汽重整消耗化石燃料，后续水煤气变换使 CO 与水蒸气生成更多氢气和 $\text{CO}_2$。真正"绿色"的氢气需通过**电解水**生产，但电解水需要电能——全流程排放取决于电力来源等因素。
-    Steam reforming uses fossil fuel. Subsequent water-gas shift converts CO and steam into more hydrogen and $\text{CO}_2$. Truly "green" hydrogen requires **water electrolysis**, but electrolysis requires electrical energy — life-cycle emissions depend in part on how that electricity is generated.
+   蒸汽重整消耗化石燃料，后续水煤气变换使 CO 与水蒸气生成更多氢气和 $\text{CO}_2$。使用低排放电力电解水可以生产低排放氢气，但电解水需要电能——全流程排放取决于电力来源等因素。
+    Steam reforming uses fossil fuel. Subsequent water-gas shift converts CO and steam into more hydrogen and $\text{CO}_2$. Electrolysis powered by low-carbon electricity can produce low-emissions hydrogen — life-cycle emissions depend in part on how that electricity is generated.
 3. **催化剂成本**
 3. **Catalyst cost**
    铂 (Pt) 催化剂极其昂贵，且易被 $\text{CO}$ 中毒（如果氢气中含有 $\text{CO}$ 杂质）。
@@ -596,8 +663,8 @@ $$\boxed{\text{电化学核心} \rightarrow \text{电子在电极与离子之间
 #### 五大核心概念清单
 
 1. **电解的本质**：电能驱动非自发化学反应，实现物质分解
-2. **电荷传递三环节**：外电路电子流动 → 电极界面得失电子 → 电解质内部离子迁移
-3. **放电顺序的决定因素**：反应性系列、离子浓度
+2. **电荷同时在三处传递**：导线中电子移动，电极界面得失电子，电解质内离子迁移
+3. **预测产物**：先看电解质形态和电极材料，再按两极分别考虑金属反应性及卤化物浓度
 4. **电极材料的角色**：惰性电极仅提供界面，活性电极参与反应（阳极溶解）
 5. **燃料电池**：总反应与电解水相反，化学能直接转化为电能，产物只有水
 

@@ -65,7 +65,7 @@ For example, if a molecule has the molecular formula $\text{C}_2\text{H}_6\text{
 - The molecule is composed of three elements: C, H, and O
 - One molecule contains 2 carbon atoms, 6 hydrogen atoms, and 1 oxygen atom
 
-The molecular formula **presupposes that the substance exists as discrete molecules**. For covalently bonded substances that exist as molecules (such as water $\text{H}_2\text{O}$, methane $\text{CH}_4$, ethanol $\text{C}_2\text{H}_5\text{OH}$), the molecular formula precisely describes the atomic composition of each molecule.
+The molecular formula **presupposes that the substance exists as discrete molecules**. For covalently bonded substances that exist as molecules (such as water $\text{H}_2\text{O}$, methane $\text{CH}_4$, ethanol $\text{C}_2\text{H}_6\text{O}$), the molecular formula precisely describes the atomic composition of each molecule.
 
 ### 3.1.3 Empirical Formula
 
@@ -90,7 +90,19 @@ where $n$ is a positive integer ($n = 1, 2, 3, \dots$), known as the **multiplic
 
 ### 3.1.4 Deriving Formulae for Ionic Compounds: The Principle of Charge Neutrality
 
-**Diagram practice.** H–O–H shows an individual water molecule, H₂O. A representative ionic lattice model with four Mg²⁺ ions and four O²⁻ ions gives a reduced ratio of 1:1 and the formula MgO. In Al₂(SO₄)₃ the subscript 3 applies to the whole sulfate group.
+**From diagram to formula.** H–O–H shows two H atoms and one O atom, giving H₂O. For an ionic lattice, reduce the ion counts to the simplest whole-number ratio. The arrangement below is a schematic sample of ions from a lattice.
+
+~~~text
+F⁻    Ca²⁺    F⁻       F⁻    Ca²⁺    F⁻
+F⁻    Ca²⁺    F⁻       F⁻    Ca²⁺    F⁻
+~~~
+
+**Check.** Count Ca²⁺ and F⁻, deduce the formula and verify charge neutrality.
+
+<details class="note">
+<summary>Answer</summary>
+<p>There are four Ca²⁺ ions and eight F⁻ ions, a 1:2 ratio, giving CaF₂. The net charge per formula unit is (+2) + 2(−1) = 0. The same check gives MgO from Mg²⁺ and O²⁻ in a 1:1 ratio. A subscript outside parentheses applies to the whole group, as in Al₂(SO₄)₃.</p>
+</details>
 
 
 The chemical formula of an ionic compound is not derived through the concept of "molecules" but is based on a more fundamental physical principle: **electrical neutrality**.
@@ -161,6 +173,13 @@ $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 **Example**: Solid calcium carbonate is heated and forms solid calcium oxide and carbon dioxide gas. Write the equation with state symbols.
 Formulae: $\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$ (already balanced: Ca 1, C 1, O 3 on each side).
 $\text{CaCO}_3(s) \rightarrow \text{CaO}(s) + \text{CO}_2(g)$
+
+**Core check.** Hydrogen burns in oxygen to give liquid water. Write the balanced equation with state symbols and count the hydrogen atoms on the right.
+
+<details class="note">
+<summary>Answer</summary>
+<p>2H₂(g) + O₂(g) → 2H₂O(l). The coefficient 2 multiplies the subscript 2, giving four hydrogen atoms on the right.</p>
+</details>
 
 ### 3.1.6 The Dual Meaning of Coefficients in Chemical Equations
 
@@ -301,6 +320,13 @@ $$N \xrightarrow{\div N_A} n \xrightarrow{\times M} m$$
 
 This chain enables **bidirectional conversion between macroscopic quantities (mass) and microscopic quantities (number of particles)** — this is the very heart of stoichiometry.
 
+**Supplement check.** How many formula units and chloride ions are present in 0.250 mol of MgCl₂?
+
+<details class="note">
+<summary>Answer</summary>
+<p>There are about 1.51 × 10²³ formula units. Each corresponds to two chloride ions, so there are about 3.01 × 10²³ chloride ions. Round at the end.</p>
+</details>
+
 ### 3.3.4 Molar Gas Volume
 
 Converting between gas volume and amount of substance is simpler than for solids and liquids because **under the same temperature and pressure, equal amounts of any gas occupy the same volume**.
@@ -313,9 +339,9 @@ $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 $V = n \times 24\text{ dm}^3\text{mol}^{-1} = 0.25\text{ mol} \times 24\text{ dm}^3\text{mol}^{-1}$
 $V = 6.0\text{ dm}^3$ (2 s.f.)
 
-### 3.3.5 Concentration of Solutions: Two Expressions and Their Conversion
+**From gas volume to amount.** At r.t.p., 120 cm³ is 0.120 dm³, so the amount is 0.120 ÷ 24 = 0.00500 mol.
 
-**Reverse conversions.** At r.t.p., 120 cm³ of gas is 0.120 dm³ and corresponds to 0.00500 mol. A 0.200 mol/dm³ solution containing 0.0100 mol solute has volume V = n/c = 0.0500 dm³ = 50.0 cm³.
+### 3.3.5 Concentration of Solutions: Two Expressions and Their Conversion
 
 
 Concentration describes **how much solute is dissolved in a given volume of solution** (not in a given amount of solvent). Two expressions are used:
@@ -354,7 +380,9 @@ $$1 \text{ dm} = 10 \text{ cm} \quad \Rightarrow \quad 1 \text{ dm}^3 = 10^3 \te
 
 **Example**: 4.0 g of $\text{NaOH}$ is dissolved to make 250 cm³ of solution. Find the concentration in g/dm³ and in mol/dm³.
 $V = 250\text{ cm}^3 = 0.250\text{ dm}^3$;  $n = 4.0 \div 40 = 0.10\text{ mol}$
-$c = 4.0\text{ g} \div 0.250\text{ dm}^3 = 16\text{ g/dm}^3$;  $c = 0.10\text{ mol} \div 0.250\text{ dm}^3 = 0.40\text{ mol/dm}^3$ (2 s.f.)
+$c_{\mathrm{mass}} = 4.0\text{ g} \div 0.250\text{ dm}^3 = 16\text{ g/dm}^3$;  $c = 0.10\text{ mol} \div 0.250\text{ dm}^3 = 0.40\text{ mol/dm}^3$ (2 s.f.)
+
+**From concentration to volume.** At 0.200 mol/dm³, a solution containing 0.0100 mol has volume 0.0100 ÷ 0.200 = 0.0500 dm³, or 50.0 cm³.
 
 ### 3.3.6 Stoichiometric Relationships Between Reactants
 
@@ -417,7 +445,9 @@ $n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$ (2 s.f.)
 
 ### 3.3.8 Titration Calculations
 
-**Use the raw readings.** Subtract the initial burette reading from the final reading to obtain each titre. If the rough titre is 20.60 cm³ and later titres are 20.10, 20.00 and 20.45 cm³, the two closest titres give a mean of 20.05 cm³. See Topic 7 for the experimental method. The indicator marks the observed end-point. With a suitable indicator this is close to the equivalence point.
+**Supplement.** The titre is the final burette reading minus the initial reading. A suitable indicator changes colour close to the equivalence point. The fixed volume measured with a pipette and the mean titre refer to different solutions.
+
+**Worked example.** A conical flask contains 20.00 cm³ of NaOH solution of unknown concentration, measured with a pipette. The burette contains 0.1000 mol/dm³ H₂SO₄. In this example, accurate titres within 0.10 cm³ of each other can be averaged.
 
 | Reading / cm³ | Rough | Run 1 | Run 2 | Run 3 |
 |---|---:|---:|---:|---:|
@@ -425,42 +455,21 @@ $n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$ (2 s.f.)
 | Final | 20.80 | 20.40 | 20.10 | 20.65 |
 | Titre | 20.60 | 20.10 | 20.00 | 20.45 |
 
+1. Run 1 gives 20.40 − 0.30 = 20.10 cm³. Exclude the rough titre and 20.45 cm³. Average 20.10 and 20.00 to get 20.05 cm³.
+2. Balance the equation: H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l).
+3. Use the mean titre to calculate the amount of acid: 0.1000 × 0.02005 = 0.002005 mol.
+4. The 1:2 coefficient ratio gives 0.004010 mol NaOH. Divide by the 0.02000 dm³ of solution in the flask to obtain **0.2005 mol/dm³**.
 
+For the balanced equation aA + bB → products, at equivalence $n_A/a=n_B/b$. Substituting $n=cV$ gives $c_A V_A/a=c_B V_B/b$. Use dm³ for the volume when calculating an amount or a concentration in mol/dm³.
 
-Titration is a precise quantitative analytical technique that determines the unknown concentration of a solution by measuring the volume of a solution of known concentration required to react completely with it.
+**Check the reverse calculation.** What volume in cm³ of 0.0800 mol/dm³ H₂SO₄ is required to neutralise 25.0 cm³ of 0.160 mol/dm³ NaOH?
 
-**Basic Principle**: at the equivalence point the added amount matches the stoichiometric ratio in the balanced equation. An appropriate indicator changes colour near this point.
+<details class="note">
+<summary>Answer</summary>
+<p>The NaOH amount is 0.160 × 0.0250 = 0.00400 mol, so 0.00200 mol of acid is needed. Its volume is 0.00200 ÷ 0.0800 = 0.0250 dm³ = 25.0 cm³.</p>
+</details>
 
-For the reaction: $a\text{A} + b\text{B} \rightarrow \text{products}$
-
-At the equivalence point, the amounts of the two reactants satisfy the **stoichiometric relationship**:
-
-$$\frac{n_A}{a} = \frac{n_B}{b}$$
-
-Substituting $n = cV$:
-
-$$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
-
-where:
-- $c_A$, $c_B$ are the concentrations of reactants A and B (in mol/dm³)
-- $V_A$, $V_B$ are the volumes of reactants A and B (in dm³)
-- $a$, $b$ are the coefficients of A and B in the balanced equation
-
-**The Deeper Significance of This Quantitative Relationship**:
-
-Titration applies stoichiometry with great precision to **solution-phase reactions**. Its accuracy stems from:
-1. The sensitivity of indicators (which undergo a sharp colour change near the end-point)
-2. The certainty provided by having a known concentration for one solution
-
-**When using titration data, all volumes must be converted to dm³**:
-
-$$n = c \times V_{(\text{dm}^3)} = c \times \frac{V_{(\text{cm}^3)}}{1000}$$
-
-**Example.** 25.0 cm³ of 0.100 mol/dm³ H₂SO₄ is neutralised by 20.0 cm³ of NaOH solution.
-1. Balance: H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l).
-2. The amount of acid is 0.100 × 0.0250 = 0.00250 mol.
-3. The ratio is 1:2, so 0.00500 mol NaOH reacts.
-4. The NaOH concentration is 0.00500 ÷ 0.0200 = 0.250 mol/dm³.
+See Topic 7 §7.4 for the practical method and preparation of a salt.
 
 ### 3.3.9 Deriving Empirical and Molecular Formulae
 
@@ -496,6 +505,13 @@ $n = 180 / 30 = 6$, so the molecular formula is $\text{C}_6\text{H}_{12}\text{O}
 **Further Philosophical Reflection on the Empirical Formula**:
 
 The empirical formula reveals the **most fundamental compositional ratio** of a compound. Two different substances can share the same empirical formula (e.g., $\text{C}_2\text{H}_2$ and $\text{C}_6\text{H}_6$ both have the empirical formula $\text{CH}$). The empirical formula cannot provide information about the size of the molecule. However, its advantage is that it can be obtained **without knowing the molecular mass** — it can be determined purely through chemical analysis (such as combustion analysis).
+
+**Check a non-integer ratio.** A sample contains 2.40 g of carbon and 0.50 g of hydrogen. Find the empirical formula, then find the molecular formula if Mᵣ is 58.
+
+<details class="note">
+<summary>Answer</summary>
+<p>There are 0.200 mol C and 0.50 mol H, giving 1:2.5 or 2:5. The empirical formula is C₂H₅ and its formula mass is 29. The multiplier is 58 ÷ 29 = 2, giving C₄H₁₀.</p>
+</details>
 
 ### 3.3.10 The Principle of Percentage Yield
 
@@ -534,7 +550,7 @@ $$\% \text{ of element X} = \frac{\text{total } A_r \text{ of X in the formula}}
 Percentage composition by mass reflects the **mass-weighting of each element within a compound**. It answers the question: "In 100 g of this compound, how many grams are contributed by element X?"
 
 This information is practically significant for:
-- Confirming the identity of a compound (compounds with the same empirical formula share the same composition)
+- Checking whether a sample is consistent with a proposed formula (compounds with the same empirical formula share the same composition)
 - Calculating the effective nutrient content in fertilisers
 - Assessing the metal content in ores
 
@@ -557,11 +573,11 @@ $$\text{Percentage Purity} = \frac{\text{mass of pure substance in sample}}{\tex
 
 | Concept | Question It Addresses | What Is Compared |
 |---------|----------------------|------------------|
-| Percentage Yield | How completely did the reaction proceed? | Actual yield vs. theoretical yield |
+| Percentage Yield | How much of the theoretical product was obtained? | Actual yield vs. theoretical yield |
 | Percentage Purity | How clean is the sample? | Mass of pure substance vs. total sample mass |
 
-- **Yield** measures the **efficiency of the chemical reaction process**
-- **Purity** measures the **cleanliness of the product obtained**
+- **Yield** reflects how much product was formed and recovered
+- **Purity** measures how much of the sample is the target substance
 
 A reaction can have a high yield but produce a product of low purity (if significant side reactions occurred), or a low yield but produce a highly purified product (if rigorous separation was performed).
 
@@ -578,15 +594,6 @@ $\text{Percentage purity} = 92\%$ (2 s.f.)
 
 ### 3.3.13 The Unified Framework of Stoichiometry
 
-Integrating all the concepts together, the core logic of stoichiometry can be summarised as **one central thread and three dimensions**:
-
-**One Central Thread**: The **amount of substance (mol)** serves as the hub connecting all quantitative parameters.
-
-**Three Dimensions**:
-1. **Mass dimension**: $n = m/M$
-2. **Gas volume dimension**: $V = n \times 24 \text{ dm}^3\text{mol}^{-1}$ (at r.t.p.)
-3. **Solution concentration dimension**: $n = c \times V$
-
 | Given quantity | To amount n | From amount n |
 |---|---|---|
 | Mass m | n = m ÷ M | m = n × M |
@@ -594,17 +601,7 @@ Integrating all the concepts together, the core logic of stoichiometry can be su
 | Gas volume V at r.t.p. (dm³) | n = V ÷ 24 | V = n × 24 |
 | Solution c and V | n = c × V | c = n ÷ V, or V = n ÷ c |
 
-Use the table to convert quantities for one substance. To move from the amount of one substance to that of another, use the coefficient ratio in the balanced equation.
-
-**The Most Important Lesson This Framework Teaches Us**:
-
-Every quantitative chemistry problem ultimately reduces to this: **find the mole ratio between substances via the balanced chemical equation, then convert to the required physical quantity (mass, volume, concentration, number of particles, etc.).**
-
-The essence of stoichiometry is not memorising formulas; it is understanding that: **the coefficient ratios in a chemical equation are the quantitative bridge connecting all substances**. Once this core idea is grasped, any complex quantitative problem can be broken down into a series of straightforward conversion steps.
-
----
-
-**The above is a comprehensive, in-depth treatment of all content in Topic 3 (Stoichiometry), from chemical formulae to the mole concept, from gas volumes to solution concentrations, from empirical formulae to yield and purity — covering every core concept in both the Core and Supplement syllabuses.**
+Use the table for conversions within one substance. To calculate an amount for a different substance, identify the known and required quantities first, then use the coefficient ratio in the balanced equation between the two amounts.
 
 ## Paper 2 / Paper 4 Question Types
 
@@ -647,8 +644,8 @@ Include the lid consistently in the mass measurements.
 
 | Step | Operation | Record/observation |
 |------|------|---------|
-| 1 | Weigh the empty crucible with clean tongs: mass $m_1$ | e.g. 20.00 g |
-| 2 | Coil a ~10 cm strip of magnesium ribbon into a spiral, place in the crucible, weigh total $m_2$ | $m_{\text{Mg}} = m_2 - m_1$ |
+| 1 | Use clean tongs and weigh the empty crucible together with its lid: mass $m_1$ | e.g. 20.00 g |
+| 2 | Coil a ~10 cm strip of magnesium ribbon into a spiral, place in the crucible, weigh total $m_2$ including the lid | $m_{\text{Mg}} = m_2 - m_1$ |
 | 3 | Place the crucible on the pipeclay triangle and heat strongly with the Bunsen burner | Magnesium burns with a **blinding white light** |
 | 4 | Hold the crucible lid with tongs and half-cover the mouth (leaving a gap for air) | Prevents magnesium oxide powder from escaping |
 | 5 | After the magnesium has fully burnt (no more glow), cool, weigh, reheat and repeat to constant mass | Use the final stable reading |
@@ -658,10 +655,10 @@ Include the lid consistently in the mass measurements.
 
 | Measurement | Data |
 |--------|------|
-| Mass of empty crucible $m_1$ | 20.00 g |
-| Mass of crucible + magnesium $m_2$ | 20.36 g |
+| Mass of empty crucible and lid $m_1$ | 20.00 g |
+| Mass of crucible + lid + magnesium $m_2$ | 20.36 g |
 | Mass of magnesium $m_{\text{Mg}} = m_2 - m_1$ | 0.36 g |
-| Mass of crucible + magnesium oxide $m_3$ | 20.60 g |
+| Mass of crucible + lid + magnesium oxide $m_3$ | 20.60 g |
 | Mass of magnesium oxide $m_{\text{MgO}} = m_3 - m_1$ | 0.60 g |
 | Mass of oxygen $m_{\text{O}} = m_{\text{MgO}} - m_{\text{Mg}}$ | 0.24 g |
 
@@ -681,7 +678,7 @@ $$\text{Empirical formula} = \text{MgO}$$
 |---------|------|---------|
 | Oxide layer on the magnesium not removed | $m_{\text{Mg}}$ too large (oxide already present contributes to the starting mass, so the measured gain is too small) | Rub the ribbon with sandpaper until shiny |
 | Some magnesium oxide smoke escapes | $m_{\text{MgO}}$ too small | Cover the crucible in good time but leave a gap |
-| Magnesium reacts with $\text{N}_2$ in air to form $\text{Mg}_3\text{N}_2$ | Mass of oxygen too small, Mg:O ratio too high | Burning in a stream of oxygen avoids this |
+| Magnesium reacts with $\text{N}_2$ in air to form $\text{Mg}_3\text{N}_2$ | Mass of oxygen too small, Mg:O ratio too high | Account for possible nitride formation when interpreting the result |
 | Incomplete reaction | Magnesium not fully oxidised | Cool, reheat, and reweigh to constant mass (multiple cycles) |
 
 ### B. Determining the Water of Crystallisation in Hydrated Copper(II) Sulfate
@@ -694,13 +691,23 @@ $$\text{Empirical formula} = \text{MgO}$$
 
 **Procedure**:
 1. Weigh the empty crucible: $m_1$
-2. Add about 3–5 g of blue $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$ crystals and weigh total $m_2$
+2. Add about 3–5 g of blue $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ crystals and weigh total $m_2$
 3. Heat gently with a small flame (blue crystals → white powder), guarding against splashing
 4. Once completely white, cool in a desiccator to room temperature (prevents anhydrous $\text{CuSO}_4$ absorbing moisture from the air)
 5. Weigh total $m_3$
 6. Heat, cool and reweigh until successive masses agree to the precision of the balance. Use the final constant mass for m₃.
 
-**Practice.** A hydrate loses only water. For 0.005 mol of anhydrous salt, 0.63 g of water was lost. Water lost = 0.63 ÷ 18 = 0.035 mol. The ratio of water to salt is 0.035 ÷ 0.005 = 7, so x = 7 in salt·xH₂O.
+**Worked example, from raw masses to x.**
+
+| Reading | Mass / g |
+|---|---:|
+| Empty crucible | 18.540 |
+| Crucible with hydrated salt | 23.530 |
+| After first heating and cooling | 21.780 |
+| After second heating and cooling | 21.730 |
+| After third heating and cooling | 21.730 |
+
+Use the final constant mass, 21.730 g. The anhydrous CuSO₄ has mass 21.730 − 18.540 = 3.190 g. The water lost is 23.530 − 21.730 = 1.800 g. Hence n(CuSO₄) = 3.190 ÷ 159.5 = 0.0200 mol and n(H₂O) = 1.800 ÷ 18.0 = 0.100 mol, so x = 5.
 
 **Calculation**:
 - $m_{\text{crystals}} = m_2 - m_1$
@@ -712,6 +719,13 @@ $$\text{Empirical formula} = \text{MgO}$$
 - Insufficient heating — water of crystallisation not fully driven off → $m_{\text{anhydrous}}$ too large → $x$ too small
 - Not cooled in a desiccator — anhydrous $\text{CuSO}_4$ absorbs moisture from the air → $m_{\text{anhydrous}}$ too large → $x$ too small
 - Heating too strongly causes $\text{CuSO}_4$ to decompose (forming CuO and $\text{SO}_3$) → $m_{\text{anhydrous}}$ too small → $x$ too large
+
+**Check.** A hydrated salt loses only water on heating. After cooling, 0.805 g of anhydrous salt remains, 0.630 g less than the original hydrated salt. The anhydrous salt has Mᵣ = 161. How do you check for constant mass, and what is x?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Heat, cool and reweigh until successive readings agree. There is 0.805 ÷ 161 = 0.00500 mol of salt and 0.630 ÷ 18.0 = 0.0350 mol of water, so x = 7.</p>
+</details>
 
 ### C. Note on the Electrolysis of Water
 

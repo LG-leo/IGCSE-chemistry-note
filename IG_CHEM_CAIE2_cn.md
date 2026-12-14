@@ -100,11 +100,11 @@ For example, $^{12}_{6}\text{C}$ indicates:
 - Mass number = $12$
 - Number of neutrons = $12 - 6 = 6$
 
-**自测｜符号中的数字分别在数什么？** 对比中性的 ³⁵Cl 原子与 ³⁷Cl⁻。两者的质子数、中子数、电子数各是多少？³⁷Cl⁻ 中的氯原子属于氯的哪一种同位素？
+**Core 自测｜读原子与离子符号。** 对比中性的 ³⁵Cl 原子与 ³⁷Cl⁻。两者的质子数、中子数、电子数各是多少？
 
 <details class="note">
 <summary>参考答案</summary>
-<p>两者各有 17 个质子。³⁵Cl 有 18 个中子和 17 个电子，³⁷Cl⁻ 有 20 个中子和 18 个电子。³⁷Cl⁻ 对应氯-37；离子电荷只改变电子数。</p>
+<p>两者各有 17 个质子。³⁵Cl 有 18 个中子和 17 个电子，³⁷Cl⁻ 有 20 个中子和 18 个电子。离子电荷只影响电子数。</p>
 </details>
 
 ### 2.2.5 电子壳层模型 (The Electron Shell Model)
@@ -121,6 +121,13 @@ Electrons are arranged around the nucleus in **energy levels**, called **electro
 
 **IGCSE 范围的电子排布**：$Z \le 20$ 只用到前四个壳层，故排布为 $2,8,1$（Na）……$2,8,8,1$（K）、$2,8,8,2$（Ca）。**K 不能写成 $2,8,8$**——第 19 个电子开启了第四壳层。
 **IGCSE-range electron configuration**: up to $Z = 20$ only the first four shells are used: $2,8,1$ (Na) … $2,8,8,1$ (K), $2,8,8,2$ (Ca). Never write K as $2,8,8$ — the 19th electron opens a fourth shell.
+
+**Core 自测。** 硫的质子数为 16。分别写 S 和 S²⁻ 的电子总数与壳层排布，再判断硫的族和周期。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>S 有 16 个电子，排布为 2,8,6。S²⁻ 有 18 个电子，排布为 2,8,8。中性 S 原子有 6 个外层电子和 3 个占用的壳层，故在第 VI 族、第 3 周期。</p>
+</details>
 
 ### 2.2.6 电子排布与周期表的深层关联 (The Deep Connection Between Electron Configuration and the Periodic Table)
 
@@ -243,6 +250,13 @@ $A_r = \dfrac{35 \times 75 + 37 \times 25}{100} = \dfrac{2625 + 925}{100}$
 $A_r = 35.5$
 $A_r$ 无单位；35.5 保留 3 位有效数字。
 
+**Supplement 自测。** 某样品中镁的三种同位素的相对质量分别为 24、25、26，丰度分别为 79%、10%、11%。求 Aᵣ，保留一位小数。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>Aᵣ = (24 × 79 + 25 × 10 + 26 × 11) ÷ 100 = 24.32，保留一位小数为 24.3，无单位。结果接近 24，因为相对质量为 24 的同位素最丰富。</p>
+</details>
+
 ### 2.3.6 同位素的应用（Simple Uses of Isotopes）
 同位素在生活与科技中有广泛的实际应用：
 Isotopes have a wide range of practical applications:
@@ -312,6 +326,20 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 [   ××   ]     [   ••   ]    [   ••   ]
 ~~~
 
+**点叉图自测。** Core：从空白画出 LiF 中的离子，同时显示带电粒子的括号和电荷。Supplement：为 MgF₂ 补图。括号内下方已标出各离子的内层电子，围绕离子符号补外层，在方括号外添电荷。F 原子原有的外层电子用点，Mg 原有的电子用叉。
+
+~~~text
+    [        ]...       [        ]...       [        ]...
+    [   F    ]          [   Mg   ]          [   F    ]
+    [  (••)  ]          [  (××)  ]          [  (••)  ]
+    [        ]          [        ]          [        ]
+~~~
+
+<details class="note">
+<summary>参考答案</summary>
+<p>Li⁺ 外层有 2 个电子，F⁻ 外层有七个点和一个转入的叉。Mg²⁺ 的新外层有八个叉，两个 F⁻ 各有七点一叉。标 [Mg]²⁺ 和两个 [F]⁻，按要求画出外层。</p>
+</details>
+
 ### 2.4.4 离子化合物的巨晶格结构 (The Giant Ionic Lattice Structure)
 
 下图中的每个 + 或 − 代表一个离子。固态中离子在原位附近振动；熔融后和溶于水后均可移动。
@@ -329,7 +357,7 @@ Ionic compounds do not exist as **individual ion pairs**; instead, they form a *
 - **阳离子和阴离子交替排列**，每个阳离子被阴离子包围，反之亦然
 - 整个晶体是一个巨大的、由离子键连接的**三维网络**
 - 没有"单个分子"的概念：整个晶格就是正负离子交替排列的连续结构
-**Key features of the lattice**:
+**Key features of a sodium chloride lattice**:
 - **Cations and anions alternate in their arrangement**, with each cation surrounded by anions and vice versa
 - The entire crystal is a gigantic **three-dimensional network** connected by ionic bonds
 - There is no concept of a "single molecule": the lattice is one continuous arrangement of alternating positive and negative ions
@@ -372,53 +400,10 @@ In H₂ each atom shares one electron with the other. The shared pair fills the 
 - $\text{H} - \text{H}$，$\text{Cl} - \text{Cl}$
 **Single Bond**: one shared pair of electrons, represented by a single line:
 - $\text{H} - \text{H}$, $\text{Cl} - \text{Cl}$
-**双键（Double Bond）**：两对共用电子：
-- $\text{O} = \text{O}$（氧气）
-- $\text{O} = \text{C} = \text{O}$（二氧化碳）
-**Double Bond**: two shared pairs of electrons:
-- $\text{O} = \text{O}$ (oxygen)
-- $\text{O} = \text{C} = \text{O}$ (carbon dioxide)
-**三键（Triple Bond）**：三对共用电子：
-- $\text{N} \equiv \text{N}$（氮气）
-**Triple Bond**: three shared pairs of electrons:
-- $\text{N} \equiv \text{N}$ (nitrogen)
-**考纲要求的分子**——Core：$\text{H}_2$、$\text{Cl}_2$、$\text{H}_2\text{O}$（2 个 O–H 键）、$\text{CH}_4$（4 个 C–H）、$\text{NH}_3$（3 个 N–H）、$\text{HCl}$（1 个 H–Cl 键）；Supplement：$\text{CH}_3\text{OH}$、$\text{C}_2\text{H}_4$（C=C）、$\text{O}_2$（O=O）、$\text{CO}_2$（O=C=O）、$\text{N}_2$（N≡N）。
-**Molecules required by the syllabus** — Core: $\text{H}_2$, $\text{Cl}_2$, $\text{H}_2\text{O}$ (2 O–H bonds), $\text{CH}_4$ (4 C–H), $\text{NH}_3$ (3 N–H), $\text{HCl}$ (1 H–Cl); Supplement: $\text{CH}_3\text{OH}$, $\text{C}_2\text{H}_4$ (C=C), $\text{O}_2$ (O=O), $\text{CO}_2$ (O=C=O), $\text{N}_2$ (N≡N).
 
 ### 2.5.3 点叉图的关键原理 (Key Principles of Dot-and-Cross Diagrams for Covalent Molecules)
 
 以下点叉图用线性形式显示。方括号内是两原子间每对共用电子。圆括号内是紧贴该原子的孤对。•、× 和 ○ 用来区分电子来自哪一类原子；相同元素在键的两侧也可用不同符号。先数总价电子，再逐原子检查 H 周围两个电子、其余这些例子中八个。
-
-~~~text
-Core
-H₂     H[•×]H
-Cl₂    (•• •• ••)Cl[•×]Cl(×× ×× ××)
-H₂O    H[×•]O(•• ••)[•×]H
-CH₄            H
-              [×•]
-        H[×•] C [•×]H
-              [•×]
-               H
-NH₃    H[×•] N(••) [•×]H
-              [•×]
-               H
-HCl    H[×•]Cl(•• •• ••)
-
-Supplement
-CH₃OH          H
-              [×•]
-        H[×•] C [•○]O(○○ ○○)[○×]H
-              [•×]
-               H
-C₂H₄           H          H
-              [○•]      [○×]
-               C [•× •×] C
-              [•○]      [×○]
-               H          H
-O₂     (•• ••)O[•× •×]O(×× ××)
-CO₂    (×× ××)O[×• ×•]C[•○ •○]O(○○ ○○)
-N₂      (••)N[•× •× •×]N(××)
-~~~
 
 绘制共价分子的点叉图时，需要理解的核心原则：
 When drawing dot-and-cross diagrams for covalent molecules, the following core principles must be understood:
@@ -439,7 +424,51 @@ When drawing dot-and-cross diagrams for covalent molecules, the following core p
 **示范 2 —— CH₄**：C（$2,4$）还需 4 个电子，4 个 H 各需 1 个，故有 **4 个单键**、碳上**无孤对**。
 
 - 4 个 H 围绕 C 排布；每根键由一个叉（来自 H）+ 一个点（来自 C）组成。
-- C 最终 8 个外层电子，每个 H 有 2 个。同一逻辑可写 **N≡N**（3 对共用、每个 N 1 对孤对）与 **O=C=O**（2 个双键、每个 O 2 对孤对）。
+- C 最终 8 个外层电子，每个 H 有 2 个。
+
+**Core 自测｜只画外层。** 氮原子有五个外层电子。完成 NH₃ 的点叉图，标出三对共用电子和 N 的孤对。再用相同方法画 NF₃，其中每个 F 原子有七个外层电子。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>两图的 N 都画三对共用电子及一对孤对，每个共用电子对各含一个来自 N 的电子。NH₃ 中 H 无孤对。NF₃ 中每个 F 有三对孤对。</p>
+</details>
+
+先完成上面的自测，再核对六个 Core 分子的成图。
+
+~~~text
+Core
+H₂     H[•×]H
+Cl₂    (•• •• ••)Cl[•×]Cl(×× ×× ××)
+H₂O    H[×•]O(•• ••)[•×]H
+CH₄            H
+              [×•]
+        H[×•] C [•×]H
+              [•×]
+               H
+NH₃    H[×•] N(••) [•×]H
+              [•×]
+               H
+HCl    H[×•]Cl(•• •• ••)
+~~~
+
+**Supplement｜增加共用电子对。** 双键有两对共用电子，例如 O₂ 的 O=O。三键有三对，例如 N₂ 的 N≡N。先画 O₂，检查每个 O 还有多少孤对，再看 CO₂ 和 C₂H₄。CH₃OH 的骨架是 H₃C–O–H。
+
+~~~text
+Supplement
+CH₃OH          H
+              [×•]
+        H[×•] C [•○]O(○○ ○○)[○×]H
+              [•×]
+               H
+C₂H₄           H          H
+              [○•]      [○×]
+               C [•× •×] C
+              [•○]      [×○]
+               H          H
+O₂     (•• ••)O[•× •×]O(×× ××)
+CO₂    (×× ××)O[×• ×•]C[•○ •○]O(○○ ○○)
+N₂      (••)N[•× •× •×]N(××)
+~~~
 
 ### 2.5.4 分子间作用力的本质 (The Nature of Intermolecular Forces)
 
@@ -545,7 +574,30 @@ Diamond and graphite are both composed of **pure carbon**, yet their properties 
 这就是为什么 $\text{SiO}_2$（石英、沙子的主要成分）被用于制造**耐火材料**和玻璃。
 This is why $\text{SiO}_2$ (the main component of quartz and sand) is used in the manufacture of **refractory materials** and glass.
 
+**Supplement 自测｜读 SiO₂ 局部网络。** A–I 是待填位置，画面边缘的线继续连向图外。根据每个位置连接几条键，填入 Si 或 O。为什么不能用这一截的粒子数写化学式？
+
+~~~text
+        |
+     -- A --
+        |
+        B
+        |
+        C -- D -- E --
+       / \       / \
+      F   G
+      |   |
+   -- H   I --
+     / \ / \
+~~~
+
+<details class="note">
+<summary>参考答案</summary>
+<p>A、C、E、H、I 是 Si，各连四条键。B、D、F、G 是 O，各连两条键。各个 Si 的四个 O 邻居在整个网络中都由两个 Si 共享，因此 Si:O = 1:2。局部截取的边缘漏画了部分邻居。</p>
+</details>
+
 ## 2.7 金属键（Metallic Bonding）
+
+**考纲层级。** 本节为 Supplement。
 
 ### 2.7.1 金属键的模型——"电子海" (The Model of Metallic Bonding — The "Sea of Electrons")
 金属键的理论模型被称为**电子海模型（Sea of Electrons Model）**：
@@ -561,6 +613,18 @@ $$\text{Metallic Bond} = \text{Electrostatic Attraction between positive metal i
 - These ions are arranged in a regular **lattice structure**
 - The lost electrons no longer belong to any specific atom; they are **delocalized**, moving freely throughout the metal lattice, forming a "sea of electrons"
 - The **electrostatic attraction between the positive ions and the electron sea** constitutes the metallic bond
+
+**结构、作用与导电**
+
+| 物质 | 强的作用连接哪些粒子 | 导电时谁移动 |
+|---|---|---|
+| NaCl | Na⁺ 和 Cl⁻ 之间的静电吸引 | 熔融或溶于水时，离子可移动 |
+| Br₂ | 每个分子内，两个 Br 原子之间的共价键 | 纯物质中没有可移动的带电粒子 |
+| 金刚石或 SiO₂ | 网络中原子之间的共价键 | 没有可移动的带电粒子 |
+| 石墨 | 同一层内 C 原子之间的共价键 | 层内离域电子 |
+| Mg | 正离子和离域电子之间的静电吸引 | 离域电子 |
+
+把 Br₂ 的沸腾解释与表中第一栏对照。沸腾时克服的是 **Br₂ 分子之间**的弱作用。
 
 ### 2.7.2 金属性质的结构解释 (Structural Explanation of Metallic Properties)
 

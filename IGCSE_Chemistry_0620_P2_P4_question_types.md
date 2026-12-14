@@ -87,15 +87,17 @@
 | Concentration g/dm³ and mol/dm³; cm³ ↔ dm³ | Concentration and solution-volume calculation |
 | Limiting reactant | Limiting reactant |
 | % yield | % yield, % purity, % composition by mass |
-| | Titration calculation |
-| | Use experimental data to calculate a hydrate ratio (applies stoichiometry in 3.3.7 and water of crystallisation in 7.3.5) |
+| | Titration: obtain a titre from readings, apply the coefficient ratio, then find concentration or volume |
+| | Explain how to reach constant mass, then use the mass of water lost and of anhydrous salt to find the hydrate ratio (3.3.7 and 7.3.5) |
+
+Cambridge lists the water-of-crystallisation definition in 7.3.5. Applying the mole-ratio calculation to hydrate data is tested in structured questions, including June 2024 Paper 41 Q5(d) and November 2025 Paper 41 Q2(e).
 
 ## T6 Electrochemistry (syllabus 4)
 
 | Paper 2 | Paper 4 |
 | -- | -- |
 | Define electrolysis; anode/cathode; electrolyte | Describe transfer of charge (electrons in the wire, gain/loss at electrodes, ion movement) |
-| Predict products from a molten binary compound | Electrolysis of molten PbBr₂: products and observations |
+| Predict products from a molten binary compound, or identify ion and electron directions in a cell diagram | Electrolysis of molten PbBr₂: products and observations |
 | Predict products from aqueous solutions (dilute/concentrated halides) | Brine (conc. NaCl) and dilute H₂SO₄ with inert electrodes: products and observations |
 | Metal/H₂ at cathode, non-metal at anode | Electrolysis of CuSO₄ with carbon and with copper electrodes |
 | Electroplating: why and what | Describe how to electroplate an object |
@@ -159,7 +161,7 @@
 | Solubility rules | Describe preparing an insoluble salt by precipitation; write the ionic equation |
 | Hydrated vs anhydrous | Define water of crystallisation (CuSO₄·5H₂O, CoCl₂·6H₂O) |
 | Titration step/apparatus; end-point | Describe a titration (burette, pipette, indicator, end-point) |
-| | Titration calculation |
+| | Titration: obtain a titre from readings, apply the coefficient ratio, then find concentration or volume |
 | Solute, solvent, solution, saturated, residue, filtrate | Define these terms |
 
 ## T13 The Periodic Table (syllabus 8)
@@ -289,7 +291,6 @@
 ## Grey area (low priority)
 
 - Isotopes have different *physical* properties: the syllabus only states the same *chemical* properties
-- Water of crystallisation calculations: only the definition is listed
 - Explaining Group I/VII trends in terms of atomic structure: the syllabus says "describe" and "predict"
 
 ## Command words (Paper 4)

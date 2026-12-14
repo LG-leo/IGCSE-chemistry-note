@@ -11,7 +11,7 @@
 The essential differences between solids, liquids, and gases stem from variations in **inter-particle distance, arrangement, and freedom of motion**.
 
 - **Solid**: Particles are closely packed in a regular lattice structure, only vibrating in fixed positions.
-- **Liquid**: Particles are slightly further apart, able to move and slide past each other, but still held by relatively strong attractive forces.
+- **Liquid**: Particles remain close together and are able to move and slide past each other, but still held by relatively strong attractive forces.
 - **Gas**: Particles are far apart relative to their own size, moving freely and rapidly, colliding with container walls to produce **pressure**.
 
 ## 1.2 Energy Nature of State Changes
@@ -26,6 +26,8 @@ State changes fundamentally involve the conversion between **thermal energy** an
 ## 1.3 Relationship Between Gas Volume, Temperature, and Pressure
 
 According to **Kinetic Particle Theory**, when temperature increases, the average kinetic energy of particles increases, leading to more frequent and forceful collisions with container walls. If volume is fixed, pressure increases; if external pressure is fixed (e.g. a movable piston), volume increases.
+
+**Core.** For a fixed amount of gas, heating at constant pressure expands it. Increasing pressure at constant temperature reduces its volume. On isothermal expansion the average particle speed stays the same.
 
 **Optional background.** The ideal gas law and the formula for mean translational kinetic energy below extend the qualitative model.
 
@@ -46,7 +48,7 @@ Where $k$ is the Boltzmann constant and $\bar{E}_k$ is the average kinetic energ
 
 ## 1.4 Diffusion
 
-Diffusion is the spontaneous movement of particles from a region of high concentration to a region of low concentration, driven by a **concentration gradient**.
+Diffusion is the net movement of particles from higher to lower concentration due to their random motion. Random motion continues after the concentration becomes uniform.
 
 At the same temperature and under comparable conditions, lighter gas particles move faster on average and generally diffuse faster.
 
@@ -57,6 +59,8 @@ At the same temperature and under comparable conditions, lighter gas particles m
 An element contains atoms of one proton number. A compound contains different elements chemically combined in fixed proportions. A mixture contains physically mixed substances in variable proportions.
 
 See Topic 2 §2.4–2.7 for bonding and structure. Ionic lattices have alternating positive and negative ions. Mobile ions carry charge in molten or aqueous ionic compounds. Simple molecular substances melt or boil when weak forces between molecules are overcome. Giant covalent structures have extended networks of strong bonds. Graphite conducts through delocalised electrons within its layers. In metals, delocalised electrons transfer charge and maintain attraction as the layers move. Worked dot-and-cross diagrams are in Topic 2 §2.4–2.5.
+
+**Core dot-and-cross diagrams** start with Group I and VII ions and the molecules H₂, Cl₂, H₂O, CH₄, NH₃ and HCl. **Supplement** adds further metal and non-metal combinations, the named extended covalent examples and metallic bonding. Check whether inner shells are provided or only outer electrons are requested.
 
 ## 2.1 Atomic Structure
 
@@ -114,6 +118,8 @@ Where $m_i$ is the isotopic mass and $a_i$ is the percentage abundance.
 ---
 
 # III. Stoichiometry
+
+**Core route.** Count the atoms shown in a molecule. Balance a symbol equation by adjusting coefficients, then add (s), (l), (g) and (aq). In simple reacting-mass questions, multiply the equation coefficients by the relative masses to obtain the mass ratio. **Supplement.** Use the simplest ion ratio for ionic formulae and check net charge in an ionic equation.
 
 ## 3.1 Relative Atomic Mass and Relative Molecular Mass
 
@@ -181,7 +187,7 @@ $$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
 
 ## 3.6 Empirical Formula and Molecular Formula
 
-**Empirical Formula**: The simplest whole-number ratio of atoms of each element in a compound.
+**Empirical Formula**: The simplest whole-number ratio of the different atoms or ions in a compound.
 
 **Molecular Formula**: The actual number of atoms of each element in one molecule of the compound.
 
@@ -221,12 +227,23 @@ Key terminology:
 **Charge transfer pathway**:
 1. External circuit: electrons flow from the anode to the positive supply terminal and from the negative supply terminal to the cathode
 2. Inside the electrolyte: cations ($+$) move toward the cathode, anions ($-$) move toward the anode
+3. At the electrodes: oxidation loses electrons at the anode, and reduction gains electrons at the cathode. All three parts transfer charge at the same time.
 
 ## 4.2 Predicting Products
 
 **Molten binary compounds**:
 - At the cathode: Metal cations gain electrons → metal
 - At the anode: Non-metal anions lose electrons → non-metal
+
+**Core examples with inert electrodes**
+
+| Electrolyte | Cathode product | Anode product |
+|---|---|---|
+| Molten PbBr₂ | Lead | Bromine |
+| Concentrated aqueous NaCl | Hydrogen | Chlorine |
+| Dilute H₂SO₄ | Hydrogen | Oxygen |
+
+**Supplement.** With inert electrodes dilute aqueous NaCl still gives H₂ at the cathode and, in the syllabus model, O₂ at the anode. In aqueous CuSO₄ a copper anode dissolves, while copper is still deposited at the cathode.
 
 **Half-equations (Ionic half-reactions)**:
 
