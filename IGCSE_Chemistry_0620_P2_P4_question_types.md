@@ -192,7 +192,7 @@ Cambridge lists the water-of-crystallisation definition in 7.3.5. Applying the m
 | Paper 2 | Paper 4 |
 | -- | -- |
 | Match extraction method to reactivity | Describe ease of extraction related to position in the series |
-| Blast furnace: stages | Blast furnace: describe each stage; symbol equations (C + O₂, C + CO₂, Fe₂O₃ + CO, CaCO₃, CaO + SiO₂) |
+| Blast furnace: stages | Blast furnace: describe what each stage does (Core), then write symbol equations (Supplement) (C + O₂, C + CO₂, Fe₂O₃ + CO, CaCO₃, CaO + SiO₂) |
 | Aluminium: bauxite, electrolysis | Aluminium extraction: role of cryolite, why carbon anodes are replaced, half-equations |
 | Identify an alloy from a diagram | Define an alloy; brass, stainless steel and their uses |
 | Link alloy properties to use | Explain why alloys are harder (different-sized atoms; layers can't slide) |
@@ -253,7 +253,7 @@ Cambridge lists the water-of-crystallisation definition in 7.3.5. Applying the m
 | Define polymer/monomer; poly(ethene) | Describe addition polymerisation of ethene |
 | Addition vs condensation | Describe the differences between addition and condensation polymerisation |
 | Identify monomer/repeat unit | Deduce polymer repeat unit from monomer(s) and vice versa; draw a connected section with the stated number of units |
-| Nylon vs polyester | Draw polyamide (diacid + diamine) and polyester (diacid + diol); structures of nylon and PET |
+| Nylon vs polyester | Draw polyamide (diacid + diamine) and polyester (diacid + diol); show each linkage and continuation bond in a connected segment |
 | Plastics and disposal | Landfill, ocean accumulation, toxic gases on burning; PET can be recycled to monomers |
 | Proteins | Natural polyamides from amino acids; count distinct side chains and peptide links |
 
@@ -262,8 +262,8 @@ Cambridge lists the water-of-crystallisation definition in 7.3.5. Applying the m
 | Paper 2 | Paper 4 |
 | -- | -- |
 | Name apparatus (stop-watch, thermometer, balance, burette, pipette, cylinder, gas syringe) | Name apparatus; suggest advantages/disadvantages of methods |
-| Choose a separation method | Describe/explain solvent, filtration, crystallisation, simple and fractional distillation; calculate mass remaining dissolved and mass crystallised from given solubility |
-| Interpret a chromatogram | Chromatography of coloured and colourless substances (locating agent); calculate Rf |
+| Choose a separation method | Choose a solvent and separation sequence to recover each target. Identify what is in the residue, filtrate or distillate after each step |
+| Interpret a chromatogram | Compare spots on the same run; use a locating agent for colourless compounds and calculate Rf from the baseline (Supplement) |
 | Purity | Assess purity using m.p./b.p. |
 | Gas tests | NH₃, CO₂, Cl₂, H₂, O₂, SO₂ |
 | Anion tests | Carbonate, Cl⁻/Br⁻/I⁻, nitrate (Al foil + NaOH), sulfate, sulfite |

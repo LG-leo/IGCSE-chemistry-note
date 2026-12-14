@@ -2,6 +2,12 @@
 
 ---
 
+## Study sequence
+
+1. **Core · Choose the apparatus or technique from the task.** Identify the quantity to measure, the intended product, and the property that makes separation possible. After filtering, name which material is in the residue and which is in the filtrate.
+2. **Core · Record what was actually observed.** In qualitative analysis, use a fresh portion for each test. Record precipitate colour when adding reagent dropwise and what happens in excess as separate observations. For chromatography start with the baseline and compare spots on the same run.
+3. **Supplement and practical application · Use data to justify conclusions.** Calculate $R_f$ from the baseline, apply Topic 3 stoichiometry to titration data, and practise planning routes that recover every requested substance. In Paper 6 use the supplied qualitative notes to check the reagent and the expected observation.
+
 ## 12.1 Experimental Design
 
 ### 12.1.1 Fundamental Concepts of Experimental Measurements
@@ -237,6 +243,8 @@ Where $c$ is concentration (mol/dm³) and $V$ is volume (dm³). This relationshi
 
 ## 12.3 Chromatography
 
+**Interpret first, then calculate.** Compare spot positions measured above the pencil baseline on the same chromatogram. An unknown with spots at two heights contains at least two separated components. At Supplement, a spot centred 2.4 cm above the baseline with the solvent front 6.0 cm above it gives $R_f=2.4/6.0=0.40$, with no units. A locating agent reveals otherwise invisible spots. On a diagram without a scale, a spot above the midpoint between the baseline and the solvent front has $R_f>0.50$. See 0620/21 May–June 2026 Q40.
+
 ### 12.3.1 Physicochemical Principles of Chromatographic Separation (optional background)
 
 Chromatography is a class of separation techniques based on **differences in the distribution of components between a stationary phase and a mobile phase**. At the IGCSE level, the focus is on **paper chromatography**, whose core principles involve several layers:
@@ -309,7 +317,7 @@ The unknown matches A and B under these conditions and contains at least two com
 
 ### 12.3.5 Principles for Detecting Colourless Substances
 
-When the substance to be separated is itself colourless, a **locating agent** must be used to make the spots visible. The principle of a locating agent is typically based on **chemical reaction colour development** — by spraying or dipping, the locating agent reacts with the substance to produce a coloured compound, so that the spots become visible (the identity of the agent used is not required). A key characteristic of locating agents is **non-selectivity** — they should react with all members of the same series, not just with individual substances.
+For colourless substances, apply a suitable locating agent after the chromatogram has developed to make the spots visible. The syllabus leaves the choice of agent open.
 
 ### 12.3.6 Broader Principles of Chromatography (optional background)
 
@@ -324,6 +332,8 @@ Paper chromatography is merely an introductory form of chromatography. The broad
 ---
 
 ## 12.4 Separation and Purification
+
+**Account for each desired product.** If ethanol contains solid NaCl and ZnCO₃, both insoluble in ethanol, filter first and keep the ethanol filtrate. Add water to the residue to dissolve NaCl, then filter again. Wash and dry the second residue to obtain ZnCO₃. Evaporate the water from the second filtrate to recover solid NaCl. Name the fraction you keep each time. See 0620/61 May–June 2024 Q4.
 
 ### 12.4.1 Physicochemical Basis of Separation Methods
 
@@ -394,6 +404,8 @@ At standard atmospheric pressure, pure water boils at $100^\circ\text{C}$. If th
 
 ## 12.5 Identification of Ions and Gases
 
+**Record two stages separately.** For a solution known to contain Cr³⁺ and Br⁻, add aqueous NaOH dropwise to the first portion and record a green precipitate. On adding excess, it dissolves to give a green solution. Acidify another portion with dilute nitric acid and add aqueous silver nitrate to get a cream precipitate. Give the colour and physical change when asked for observations, and name the ion when asked for the inference. See 0620/61 May–June 2024 Q3(a–b).
+
 ### 12.5.1 The Chemical Logic of Qualitative Analysis
 
 The purpose of qualitative analysis is to determine **which** ions or molecules are present in a sample, not their quantities. Its methodological foundation is **characteristic chemical reactions** — each ion (or gas), when reacted with a specific reagent, produces a product with **unique observable features**. These features can be: **the colour of a precipitate**, **the release of a gas**, **a colour change**, or **a flame colour**.
@@ -401,8 +413,8 @@ The purpose of qualitative analysis is to determine **which** ions or molecules 
 A well-designed qualitative analysis scheme typically employs **logical elimination** — first using group reagents to classify ions into broad categories, then within each category using specific reagents to confirm each ion individually. This systematic analytical strategy follows the classical qualitative analysis scheme.
 
 **Exam technique: the qualitative analysis notes table**:
-Paper 6 (Alternative to Practical) **provides a complete qualitative analysis notes table** with the paper, listing the tests, reagents, and expected observations for all cations, anions, and gases. This means:
-- The **procedures for ion/gas tests do not need to be memorised** — you can consult the table during the exam
+Paper 6 (Alternative to Practical) **provides qualitative analysis notes** with the paper, listing the tests, reagents, and expected observations for all cations, anions, and gases. This means:
+- Use the supplied table for the tests listed there in Paper 6. Learn the Core tests for Papers 2 and 4, and practise applying the table to observations in Paper 6
 - But you must be able to **read and apply the table**: questions give "reagent + observation" and ask you to deduce the ion, or give "unknown + observation" and ask you to design the next test
 - The answer format is a fixed three-step structure: **add reagent → observation → conclusion**. Observations must be specific (colour, gas evolved, solubility of precipitate) — never write just "a reaction occurred"
 
@@ -505,7 +517,7 @@ Reacts with $\text{OH}^-$ to form a **grey-green** $\text{Cr(OH)}_3$ precipitate
 
 $$\text{Cr(OH)}_3(s) + \text{OH}^-(aq) \rightarrow [\text{Cr(OH)}_4]^-(aq)$$
 
-In excess ammonia, $\text{Cr(OH)}_3$ does **not** dissolve; the reliable distinction from $\text{Al}^{3+}$ and $\text{Zn}^{2+}$ is made on the behaviour in excess $\text{NaOH}$, in which $\text{Cr(OH)}_3$ gives a dark green solution.
+In excess ammonia, $\text{Cr(OH)}_3$ does **not** dissolve; the reliable distinction from $\text{Al}^{3+}$ and $\text{Zn}^{2+}$ is made on the behaviour in excess $\text{NaOH}$, in which $\text{Cr(OH)}_3$ gives a green solution.
 
 **$\text{Cu}^{2+}$ (Copper(II) ions)** :
 Reacts with $\text{OH}^-$ to form a **blue** $\text{Cu(OH)}_2$ precipitate:
@@ -628,7 +640,7 @@ $\text{MnO}_4^-$ (purple) is reduced by $\text{SO}_2$ to nearly colourless $\tex
 
 Qualitative analysis is not a collection of isolated tests, but an entire system of **logical judgement**. When designing an identification scheme, the following principles must be followed:
 
-**The Principle of Interference Elimination**: A single reagent may react with multiple ions to produce similar phenomena. Therefore, the range of possibilities must be gradually narrowed through **sequential elimination**. For example, in anion identification, first test for $\text{CO}_3^{2-}$ with dilute acid (produces gas), then test for $\text{SO}_4^{2-}$ with $\text{Ba}^{2+}$ under acidic conditions (produces acid-insoluble precipitate), and finally test for halide ions with $\text{Ag}^+$.
+**Use fresh portions.** Previous reagents can introduce ions or change the sample. Split it before testing for carbonate, sulfate and halides. Use dilute nitric acid before adding aqueous barium nitrate for sulfate or aqueous silver nitrate for halides.
 
 **The Principle of Control Experiments**: Any observed phenomenon should be verified through **blank controls** and **known reference standards** to eliminate the possibility of false positives or false negatives caused by reagent contamination or operational errors.
 

@@ -2,6 +2,12 @@
 
 ---
 
+## 学习顺序
+
+1. **Core · 从任务倒推仪器和方法。** 先认清要测的量、要回收的物质及能用来分离的性质。过滤后分别指出滤渣和滤液里有什么。
+2. **Core · 把现象和结论分开。** 定性分析每项检验另取一份。分别记录逐滴加入时的沉淀颜色，以及试剂过量后发生的变化。色谱先认起点线，再比较同一张图上的斑点。
+3. **Supplement 与实验应用 · 用数据支持结论。** 从起点线量距离计算 $R_f$，用 Topic 3 的计量方法处理滴定数据，练习设计能回收题目所列全部物质的路线。Paper 6 用附表核对试剂和预期现象。
+
 ## 12.1 Experimental Design — 实验设计
 
 ### 12.1.1 实验测量的基础概念 (Fundamental Concepts of Experimental Measurements)
@@ -283,6 +289,8 @@ Where $c$ is concentration (mol/dm³) and $V$ is volume (dm³). This relationshi
 
 ## 12.3 Chromatography — 色谱法
 
+**先判读，再计算。** 同一张色谱图上，从铅笔起点线向上比较斑点的位置；未知样品若在两个不同高度各有一个斑点，说明至少有两种已分开的成分。Supplement：斑点中心离起点线 2.4 cm，溶剂前沿离同一起点线 6.0 cm，则 $R_f=2.4/6.0=0.40$，无单位。显色剂用于显示原本看不见的斑点。如果题目只给图，可用起点线到溶剂前沿的中点判断 $R_f$ 是否大于 0.50。参照 0620/21 May–June 2026 Q40。
+
 ### 12.3.1 色谱分离的物理化学原理 (Physicochemical Principles of Chromatographic Separation)（选读）
 色谱法是一类基于**组分在固定相与流动相之间分配差异**的分离技术。在 IGCSE 层面聚焦于**纸色谱 (paper chromatography)**，其核心原理涉及以下几个层面：
 Chromatography is a class of separation techniques based on **differences in the distribution of components between a stationary phase and a mobile phase**. At the IGCSE level, the focus is on **paper chromatography**, whose core principles involve several layers:
@@ -364,8 +372,8 @@ On a chromatogram:
 未知样品与 A、B 在同一条件下对齐，说明含有至少两种组分；Rf 分别为 0.40 和 0.70。
 
 ### 12.3.5 无色物质的检测原理 (Principles for Detecting Colourless Substances)
-当待分离物质本身为无色时，必须使用**定位剂 (locating agent)** 使斑点显现。定位剂的作用原理通常是**化学反应显色**——通过喷雾或浸渍使定位剂与物质反应生成有颜色的产物。（具体使用何种显色剂不作要求。）定位剂的另一个关键特性是**非选择性**——它应当能与同系列中所有成员反应，而不是只与个别物质反应。
-When the substance to be separated is itself colourless, a **locating agent** must be used to make the spots visible. The principle of a locating agent is typically based on **chemical reaction colour development** — by spraying or dipping, the locating agent reacts with the substance to produce a coloured compound. For example, amino acids can be detected by spraying with ninhydrin and heating; the principle is that ninhydrin reacts with the amino group ($-\text{NH}_2$) of the amino acid to produce a purple compound. Another key characteristic of locating agents is **non-selectivity** — they should react with all members of the same series, not just with individual substances.
+无色物质完成纸色谱分离后，用合适的定位剂让斑点显现。考纲不要求记住具体试剂。
+For colourless substances, apply a suitable locating agent after the chromatogram has developed to make the spots visible. The syllabus leaves the choice of agent open.
 
 ### 12.3.6 色谱法的更广泛原理 (Broader Principles of Chromatography)（选读）
 纸色谱只是色谱法的一个入门形式。更广义的色谱原理可以推广到：
@@ -378,6 +386,8 @@ Paper chromatography is merely an introductory form of chromatography. The broad
 **Thin Layer Chromatography (TLC)** : The adsorbent is coated onto a glass or aluminium plate instead of filter paper. It offers advantages of faster separation, higher resolution, and easier visualisation, with the $R_f$ value defined identically to paper chromatography.
 
 ## 12.4 Separation and Purification — 分离与纯化
+
+**给每个目标安排一个出口。** 若乙醇中混有不溶于乙醇的 NaCl 和 ZnCO₃，先过滤并保留乙醇滤液。向滤渣加水溶解 NaCl，再过滤。第二次的滤渣是 ZnCO₃，洗涤后干燥。第二次的滤液含 NaCl，蒸去水得到固体。每次过滤都写清保留哪一部分。参照 0620/61 May–June 2024 Q4。
 
 ### 12.4.1 分离方法的物理化学基础 (Physicochemical Basis of Separation Methods)
 混合物分离的终极目标是将目标组分从其他物质中**纯化**出来。所有分离方法的本质都是利用混合物中各组分**物理性质**的差异，通过施加某种驱动力来实现空间上的分离。这些物理性质包括：**溶解度**、**沸点**、**粒径**、**密度**、**极性**、**挥发性**、**磁性** 和 **带电性** 等。
@@ -458,19 +468,21 @@ At standard atmospheric pressure, pure water boils at $100^\circ\text{C}$. If th
 
 ## 12.5 Identification of Ions and Gases — 离子与气体的鉴定
 
+**把两个阶段的现象分开记录。** 对已知含 Cr³⁺ 和 Br⁻ 的溶液，第一份逐滴加 NaOH 溶液，观察绿色沉淀；加至过量，沉淀溶解得到绿色溶液。另一份先加稀硝酸，再加硝酸银溶液，观察乳黄色沉淀。若题目问现象，写颜色、沉淀和变化；若问离子，再写推断。参照 0620/61 May–June 2024 Q3(a–b)。
+
 ### 12.5.1 定性分析的化学逻辑 (The Chemical Logic of Qualitative Analysis)
 定性分析的目的是确定样品中**存在哪些**离子或分子，而非它们的含量。其方法学基础是**特征化学反应**——每种离子（或气体）与特定试剂反应时会生成具有**唯一可观测特征**的产物。这些特征可以是：**沉淀的颜色**、**气体的释放**、**颜色的变化**或**火焰的颜色**。
 The purpose of qualitative analysis is to determine **which** ions or molecules are present in a sample, not their quantities. Its methodological foundation is **characteristic chemical reactions** — each ion (or gas), when reacted with a specific reagent, produces a product with **unique observable features**. These features can be: **the colour of a precipitate**, **the release of a gas**, **a colour change**, or **a flame colour**.
 一个精密的定性分析方案通常采用**排除法逻辑**——先用分组试剂将离子分成几个大类，再在每一类中用特异性试剂逐一确认。这种系统分析策略沿用经典定性分析方案的做法。
 A well-designed qualitative analysis scheme typically employs **logical elimination** — first using group reagents to classify ions into broad categories, then within each category using specific reagents to confirm each ion individually. This systematic analytical strategy originates from the classical qualitative analysis scheme developed by Fresenius.
 **考试实战：定性分析表（Notes for use in qualitative analysis）**：
-Paper 6（Alternative to Practical）**随卷提供**一张完整的定性分析表，列出所有阳离子、阴离子和气体的检验方法、试剂与预期现象。这意味着：
-- 离子/气体检验的**操作步骤无需死记**——考试时可以查表
+Paper 6（Alternative to Practical）**随卷提供**定性分析附表，列出指定的离子与气体检验、试剂和预期现象。这意味着：
+- Paper 6 可查附表所列检验。Paper 2 和 Paper 4 仍要掌握考纲列出的 Core 检验
 - 但你必须**会读表、会套用**：题目会给出"试剂 + 现象"反推离子，或给出"未知物 + 现象"要求设计下一步检验
 - 作答格式固定为三步：**加试剂（add reagent）→ 观察现象（observation）→ 下结论（conclusion）**，现象必须写具体（颜色、气体、沉淀的溶解性），不可只写"有反应"
 **Exam technique: the qualitative analysis notes table**:
-Paper 6 (Alternative to Practical) **provides a complete qualitative analysis notes table** with the paper, listing the tests, reagents, and expected observations for all cations, anions, and gases. This means:
-- The **procedures for ion/gas tests do not need to be memorised** — you can consult the table during the exam
+Paper 6 (Alternative to Practical) **provides qualitative analysis notes** with the paper, listing the tests, reagents, and expected observations for all cations, anions, and gases. This means:
+- Use the supplied table for the tests listed there in Paper 6. Learn the Core tests for Papers 2 and 4, and practise applying the table to observations in Paper 6
 - But you must be able to **read and apply the table**: questions give "reagent + observation" and ask you to deduce the ion, or give "unknown + observation" and ask you to design the next test
 - The answer format is a fixed three-step structure: **add reagent → observation → conclusion**. Observations must be specific (colour, gas evolved, solubility of precipitate) — never write just "a reaction occurred"
 
@@ -566,7 +578,7 @@ Reacts with $\text{OH}^-$ to form a white $\text{Ca(OH)}_2$ precipitate. $\text{
 Reacts with $\text{OH}^-$ to form a **grey-green** $\text{Cr(OH)}_3$ precipitate. $\text{Cr(OH)}_3$ is also amphoteric, dissolving in excess $\text{NaOH}$ to form a green solution of $[\text{Cr(OH)}_4]^-$ (or $\text{CrO}_2^-$):
 $$\text{Cr(OH)}_3(s) + \text{OH}^-(aq) \rightarrow [\text{Cr(OH)}_4]^-(aq)$$
 在过量氨水中 $\text{Cr(OH)}_3$ **不溶解**——与 $\text{Al}^{3+}$、$\text{Zn}^{2+}$ 的可靠区分依据是过量 $\text{NaOH}$ 中的行为（$\text{Cr(OH)}_3$ 溶于过量 NaOH 生成深绿色溶液）。
-In excess ammonia, $\text{Cr(OH)}_3$ does **not** dissolve; the reliable distinction from $\text{Al}^{3+}$ and $\text{Zn}^{2+}$ is made on the behaviour in excess $\text{NaOH}$, in which $\text{Cr(OH)}_3$ gives a dark green solution.
+In excess ammonia, $\text{Cr(OH)}_3$ does **not** dissolve; the reliable distinction from $\text{Al}^{3+}$ and $\text{Zn}^{2+}$ is made on the behaviour in excess $\text{NaOH}$, in which $\text{Cr(OH)}_3$ gives a green solution.
 **$\text{Cu}^{2+}$（铜(II)离子）**：
 与 $\text{OH}^-$ 反应生成**蓝色** $\text{Cu(OH)}_2$ 沉淀：
 **$\text{Cu}^{2+}$ (Copper(II) ions)** :
@@ -682,8 +694,8 @@ $\text{MnO}_4^-$ (purple) is reduced by $\text{SO}_2$ to nearly colourless $\tex
 ### 12.5.6 定性分析的系统逻辑 (The Systematic Logic of Qualitative Analysis)
 定性分析并非孤立的单个测试，而是一整套**逻辑判断体系**。在设计鉴定方案时，需要遵循以下原则：
 Qualitative analysis is not a collection of isolated tests, but an entire system of **logical judgement**. When designing an identification scheme, the following principles must be followed:
-**干扰排除原则**：一种试剂可能与多种离子反应产生相似的现象，因此必须通过**序列排除**的方式逐步缩小可能范围。例如，在阴离子鉴定中，先用稀酸测试 $\text{CO}_3^{2-}$（产生气体），再用 $\text{Ba}^{2+}$ 在酸性条件下测试 $\text{SO}_4^{2-}$（产生不溶于酸的沉淀），最后用 $\text{Ag}^+$ 测试卤素离子。
-**The Principle of Interference Elimination**: A single reagent may react with multiple ions to produce similar phenomena. Therefore, the range of possibilities must be gradually narrowed through **sequential elimination**. For example, in anion identification, first test for $\text{CO}_3^{2-}$ with dilute acid (produces gas), then test for $\text{SO}_4^{2-}$ with $\text{Ba}^{2+}$ under acidic conditions (produces acid-insoluble precipitate), and finally test for halide ions with $\text{Ag}^+$.
+**分样排除干扰。** 碳酸根、硫酸根和卤离子各取一份。硫酸根用稀硝酸酸化后加硝酸钡溶液，卤离子用稀硝酸酸化后加硝酸银溶液。
+**Use fresh portions.** Previous reagents can introduce ions or change the sample. Split it before testing for carbonate, sulfate and halides. Use dilute nitric acid before adding aqueous barium nitrate for sulfate or aqueous silver nitrate for halides.
 **对照实验原则**：任何观察到的现象都应通过**空白对照**和**已知标准对照**来验证，以排除试剂污染或操作失误导致的假阳性或假阴性。
 **The Principle of Control Experiments**: Any observed phenomenon should be verified through **blank controls** and **known reference standards** to eliminate the possibility of false positives or false negatives caused by reagent contamination or operational errors.
 **浓度敏感性原则**：某些反应需要足够高的离子浓度才能产生明显现象。例如，$\text{Ca}^{2+}$ 与 $\text{OH}^-$ 的沉淀因 $\text{Ca(OH)}_2$ 微溶，在稀溶液中可能不产生沉淀，此时应通过**浓缩**样品来确认。

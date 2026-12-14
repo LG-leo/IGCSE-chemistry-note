@@ -2,9 +2,15 @@
 
 ---
 
+## Study sequence
+
+1. **Core · Know what each piece of evidence shows.** Use colour changes to detect water and melting or boiling points to assess purity. Match each water-treatment step to what it removes.
+2. **Core · Link source, effect and response.** Name the pollutant, state its source and one relevant effect, then explain how the chosen strategy reduces that emission or effect. Learn the word equation for photosynthesis here.
+3. **Supplement · Explain the process and write the equation.** Trace the thermal energy absorbed and re-emitted by greenhouse gases, explain how NO forms in engines and is removed, and balance the symbol equation for photosynthesis.
+
 ## 10.1 Water
 
-### 10.1.1 The Chemical Nature and Molecular Structure of Water
+### 10.1.1 Optional background · The Chemical Nature and Molecular Structure of Water
 
 Water is the most common substance on Earth, and a water molecule consists of two hydrogen atoms and one oxygen atom forming a **V-shaped (bent)** molecule. The uneven sharing of electrons in the O—H bonds makes water a **polar** molecule, which is why it dissolves so many ionic substances.
 
@@ -34,13 +40,7 @@ Thus, both substances serve as indicators for water and can also be used to dete
 
 ### 10.1.3 Testing the Purity of Water
 
-**Melting point and boiling point** are physical criteria for judging the purity of a substance. A pure substance has a **definite and sharp** melting point and boiling point. For pure water:
-- **Melting Point**: $0^\circ\text{C}$ (the temperature of an ice-water mixture stays constant at 0°C until all ice has melted)
-- **Boiling Point**: $100^\circ\text{C}$ (at standard atmospheric pressure)
-
-Water containing dissolved impurities does **not** melt or boil sharply: such water melts below 0°C and boils above 100°C, whereas a pure sample melts at exactly 0°C and boils at exactly 100°C at standard atmospheric pressure.
-
-Therefore, by measuring the melting point and boiling point of water — if the melting point is below 0°C or the boiling point is above 100°C — the water can be judged to contain impurities and is not pure.
+**Core · Choose evidence for purity.** A sample can turn anhydrous cobalt(II) chloride from blue to pink and anhydrous copper(II) sulfate from white to blue. Both changes show that water is present. To assess purity, compare the measured melting or boiling point with 0 °C or 100 °C at standard atmospheric pressure. If a sample boils at 103 °C at that pressure, the boiling-point result gives evidence of impurity even if copper(II) sulfate turns blue. See 0620/21 May–June 2026 Q28.
 
 ### 10.1.4 Distilled Water vs Tap Water
 
@@ -164,6 +164,8 @@ Among these, oxygen ($\text{O}_2$) is the most crucial reactive component, suppo
 
 ### 10.3.2 Air Pollutants — Sources and Chemical Mechanisms
 
+**Read whether the question asks for a source or an effect.** If acid rain is already given as an effect of nitrogen oxides, photochemical smog and respiratory problems are two other effects. For the removal step, link carbon monoxide from incomplete combustion with NO in the converter, forming carbon dioxide and nitrogen. See 0620/42 Oct–Nov 2025 Q1(d–e).
+
 The syllabus requires knowledge of six major air pollutants. The **formation mechanisms** and **environmental effects** of each are described in detail below:
 
 ---
@@ -255,7 +257,7 @@ Nitric acid falls with rain as a component of **acid rain**. Acid rain can have 
 
 ---
 
-### 10.3.3 Detailed Mechanism of the Greenhouse Effect
+### 10.3.3 Supplement · Detailed Mechanism of the Greenhouse Effect
 
 The Supplement section of the syllabus requires understanding the **specific mechanism** by which greenhouse gases cause global warming:
 
@@ -353,6 +355,8 @@ In this reaction:
 
 ### 10.3.6 Photosynthesis — The Key Link in the Carbon Cycle
 
+**Core uses the word equation. Supplement adds the balanced symbol equation.** Chlorophyll and light energy belong with the reaction conditions. Start balancing with the six carbon atoms in glucose, then check hydrogen and oxygen. See Core 0620/31 May–June 2024 Q4(c).
+
 Photosynthesis is one of the most important chemical reactions on Earth. It converts **inorganic carbon** ($\text{CO}_2$) into **organic carbon** (glucose) while releasing oxygen. This process forms the core of the **Carbon Cycle**.
 
 Word equation: carbon dioxide + water → glucose + oxygen.
@@ -395,7 +399,7 @@ The core of environmental chemistry is applying chemical principles to understan
 | Dimension | Core question | Core answer |
 |------|---------|---------|
 | **Chemistry of water** | Why is a water molecule polar? | V-shaped molecule + a large electronegativity difference between O and H → polar O—H bonds → a polar molecule that dissolves many ionic substances |
-| **Purity of water** | How to detect and ensure water quality? | Chemical tests ($\text{CuSO}_4$/$\text{CoCl}_2$ colour changes) + physical tests (melting/boiling points) + multi-step treatment processes |
+| **Water** | Is water present? Is the sample pure? | Use anhydrous salts for presence and use melting or boiling point for purity |
 | **Composition of air** | What is clean air? | $\text{N}_2$ 78% + $\text{O}_2$ 21% + Ar 0.9% + $\text{CO}_2$ 0.04% |
 | **Sources of pollutants** | Where does each pollutant come from? | Complete combustion → $\text{CO}_2$; incomplete combustion → CO + particulates; hot engines → $\text{NO}_x$; sulfur-containing fuels → $\text{SO}_2$; biological decomposition → $\text{CH}_4$ |
 | **Greenhouse effect** | How do greenhouse gases warm the planet? | Short-wave radiation penetrates → surface absorbs → re-emits long-wave infrared → greenhouse gases absorb and re-radiate some back to the surface |

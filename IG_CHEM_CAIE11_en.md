@@ -2,6 +2,12 @@
 
 ---
 
+## Study sequence
+
+1. **Core · Read and draw one molecule at a time.** Count the carbon atoms, locate the functional group, and draw every atom and bond when asked for a displayed formula. Learn to recognise the four named families before assigning positions.
+2. **Core · Predict the simplest outcomes.** Use the bromine-water observation, name the products of ethanoic acid reactions, recall the two routes to ethanol, and show how ethene forms poly(ethene).
+3. **Supplement · Transfer the rules to unfamiliar structures.** Number carbon chains, check candidate isomers by formula and connectivity, name esters from their two reactants, and trace a polymer through each linkage and across the boundary between units.
+
 ## 11.1 Formulae, Functional Groups and Terminology
 
 Organic chemistry is the study of **carbon compounds**. Carbon's uniqueness lies in its **bonding capacity**: the carbon atom has four electrons in its outermost shell and can form **4 covalent bonds** to achieve a stable octet configuration. Carbon atoms can also link to one another with **stable C—C single bonds and C=C double bonds**, forming **straight chains and branched chains**. This **catenation** ability is the fundamental reason for the vast diversity of organic compounds.
@@ -147,7 +153,9 @@ H-C-C-C-C-O-H              H-C-C-C-C-H
 
 **Esters**: the alkyl group from the alcohol comes first, then the acid part ending in -oate — ethanol + ethanoic acid → **ethyl ethanoate** ($\text{CH}_3\text{COOC}_2\text{H}_5$).
 
-Naming is required for **unbranched** compounds only, with up to four carbon atoms per molecule.
+For Supplement naming, the unbranched alkane, alkene, alcohol or carboxylic acid can have up to four carbon atoms. For an unbranched ester, the four-carbon limit applies to each starting alcohol and carboxylic acid.
+
+**Check each naming clue (Supplement).** In butan-2-ol, but- gives four carbons, -ol gives an –OH group, and 2 locates it on carbon 2. CH₃CH₂CH(OH)CH₃ fits when numbered from the right. See 0620/22 May–June 2025 Q32. For an ester, locate –C(=O)–O– first. In propyl butanoate, the three-carbon part from propanol is attached to the single-bonded oxygen. The four-carbon acid part includes the carbonyl carbon. The ester has seven carbons.
 
 ## 11.3 Fuels
 
@@ -602,6 +610,8 @@ This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found i
 ~~~
 
 R and S are the carbon skeletons of the given diol and dicarboxylic acid. Each ester link shows the carbonyl C, double-bonded O and single-bonded O.
+
+**Check a two-unit answer.** Let A be the diol residue and B the dicarboxylic acid residue. Lay out A–B–A–B, then check the C=O and C–O bonds at each of the three joins. Draw a continuation bond at each outer end of the whole chain. See 0620/41 Oct–Nov 2025 Q5(e)(i).
 
 ---
 

@@ -1,5 +1,11 @@
 # TOPIC 9: Metals — 金属（深度扩展）
 
+## 学习顺序
+
+1. **Core · 从性质和现象入手。** 每项用途对应一个具体性质。记反应性顺序时把碳和氢当作参照，比较实验时先确认条件可比。
+2. **Core · 说明材料怎么得到、怎么保护。** 用文字说清高炉各步的作用，区分铁生锈所需的氧气和水与阻隔法所排除的条件。
+3. **Supplement · 用粒子或电子解释。** 用原子大小解释合金硬度，用失电子解释金属置换和牺牲保护，用离子半方程说明铝的电解提取。
+
 ## 9.1 金属与非金属的性质 (Properties of Metals and Non-Metals)
 
 ### 9.1.1 金属键理论的深度解析 (In-Depth Analysis of Metallic Bonding Theory)
@@ -236,7 +242,9 @@ This oxide layer gives aluminum excellent **practical corrosion resistance**, de
 
 ## 9.5 金属的腐蚀与防护 (Corrosion of Metals and Its Prevention)
 
-### 9.5.1 铁生锈的电化学机理 (The Electrochemical Mechanism of Rusting)
+**Core。** 铁和钢生锈需要氧气和水，生成水合氧化铁(III)。油漆、油脂和塑料膜通过隔绝氧气或水防锈。
+
+### 9.5.1 选读 · 铁生锈的电化学机理 (The Electrochemical Mechanism of Rusting)
 **生锈 (Rusting)** 特指铁和钢的腐蚀过程，与其他金属（如铜生绿锈、铝生氧化膜）的腐蚀有本质区别。铁锈的结构松散、多孔、吸水，因此**不能保护内部金属**，反而会持续吸收水分和氧气，使腐蚀不断向内部扩展。
 **Rusting** specifically refers to the corrosion of iron and steel, which is fundamentally different from corrosion of other metals (such as copper turning green or aluminum forming an oxide layer). Rust has a loose, porous, water-absorbing structure that **cannot protect the underlying metal**; instead, it continuously absorbs moisture and oxygen, allowing corrosion to spread progressively inward.
 生锈是一个**电化学过程**：当铁表面同时存在氧气和水时，铁在阳极区失去电子（$\text{Fe} \rightarrow \text{Fe}^{2+} + 2e^-$），氧气和水在阴极区获得电子（$\text{O}_2 + 2\text{H}_2\text{O} + 4e^- \rightarrow 4\text{OH}^-$）。生成的 $\text{Fe}^{2+}$ 再与 $\text{OH}^-$ 结合为 $\text{Fe}(\text{OH})_2$，并进一步被氧化：
@@ -273,6 +281,8 @@ Common barrier coatings:
 The fundamental limitation of barrier methods: **Once the barrier layer is damaged, protection is immediately lost, and the damaged area may experience accelerated corrosion due to electrochemical effects.**
 
 ### 9.5.3 镀锌与牺牲保护的电化学原理 (The Electrochemical Principle of Galvanizing and Sacrificial Protection)
+
+**Supplement · 先看涂层是否完整。** 完整锌层能隔绝氧气和水。锌层划伤后，只要剩余的锌与铁仍接触，锌比铁活泼而优先失电子，铁得到牺牲保护。题目给的是接在船体上的镁块，写镁比铁活泼、镁优先失电子即可，镁块无需覆盖船体。参照 0620/43 May–June 2024 Q6(c)。
 **镀锌 (Galvanising)** 是在铁表面镀上一层锌的防锈方法，它结合了**屏障法**和**电化学保护**两种机制，是目前最有效的防锈方法之一。
 **Galvanizing** is a method of coating iron with a layer of zinc. It combines **barrier protection** and **electrochemical protection**—making it one of the most effective rust-prevention methods available.
 **屏障作用**：锌层本身隔绝了氧气和水。
@@ -331,6 +341,8 @@ The essence of this correspondence is **energy**. The more reactive a metal, the
 
 ### 9.6.2 高炉炼铁——Syllabus 要求的五个过程 (Blast Furnace Iron Extraction — The Five Required Processes)
 
+**Core · 先按作用读图。** 焦炭燃烧供热并生成 CO₂，焦炭再与 CO₂ 反应生成 CO。CO 还原赤铁矿中的氧化铁(III)。除杂是另一条路线，石灰石受热先分解成氧化钙和二氧化碳，氧化钙再与二氧化硅生成炉渣。Supplement 把这五步各写成配平的符号方程式。答“为什么加石灰石”时，从生成氧化钙写到除去二氧化硅。参照 0620/43 May–June 2024 Q6(a)(iv)。
+
 **练习**　举出两种从高炉顶部排出的气体。氮气来自鼓入的热空气，二氧化碳可由一氧化碳还原氧化铁产生。
 
 1. **焦炭（碳）燃烧** —— 焦炭在鼓入的热空气中燃烧，**提供热量**并生成二氧化碳：
@@ -388,6 +400,8 @@ Uses of slag: although it is a "waste product" of ironmaking, slag can be used i
 赤铁矿是矿石，氧化铁(III)是其中被还原的化合物，一氧化碳是气态还原剂。用两条式子解释石灰石除杂时，先写 CaCO₃ → CaO + CO₂，再写 CaO + SiO₂ → CaSiO₃。
 
 ### 9.6.3 铝的电解提取——能量与材料的挑战 (Electrolytic Extraction of Aluminum — Energy and Material Challenges)
+
+**Core → Supplement。** 先答“铝土矿是矿石，铝用电解提取”。再区分冰晶石和碳阳极的作用：冰晶石使混合物可在更低温度下电解；氧化物离子在阳极失电子形成氧，氧与碳反应消耗阳极。若要求半方程，先写离子和产物，再用电子配电荷。参照 0620/22 Oct–Nov 2024 Q26。
 铝是地壳中含量最丰富的金属元素（约 8% 的土壤），但直到 1886 年 Hall-Héroult 法发明之前，铝一直比黄金还贵。核心难点在于：**铝的反应性极强，无法用碳还原其氧化物**。
 Aluminum is the most abundant metallic element in the Earth's crust (about 8% of soil), yet before the Hall-Héroult process was developed in 1886, aluminum was more expensive than gold. The core difficulty is: **aluminum is too reactive to be reduced from its oxide by carbon.**
 **矿石**：铝的主要矿石是**铝土矿 (Bauxite)**，主要成分为 $\text{Al}_2\text{O}_3 \cdot x\text{H}_2\text{O}$（水合氧化铝）。铝土矿通常混有 $\text{Fe}_2\text{O}_3$ 和 $\text{SiO}_2$ 等杂质。

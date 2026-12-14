@@ -560,13 +560,15 @@ $$\text{Rust} = \text{hydrated iron(III) oxide} \quad \text{Fe}_2\text{O}_3 \cdo
 ## 9.5 Extraction of Metals
 
 The extraction method depends on the metal's position in the reactivity series:
-- Low reactivity metals (e.g., $\text{Cu, Ag, Au}$): can be obtained directly from their ores
+- Less reactive metals are generally easier to obtain. Gold, for example, can occur naturally as the free element.
 - Medium reactivity metals (e.g., $\text{Zn, Fe}$): **reduction with carbon** (e.g., blast furnace for iron)
 - High reactivity metals (e.g., $\text{Al}$): **electrolysis**
 
 ### Blast Furnace (Extraction of Iron)
 
-Core reduction reaction:
+**Core.** Burning coke provides heat and makes carbon dioxide. Coke reacts with carbon dioxide to form carbon monoxide, which reduces iron(III) oxide. Limestone decomposes to calcium oxide, which reacts with silicon dioxide to form slag.
+
+**Supplement.** Write balanced equations for all five stages. The reduction step is:
 
 $$\text{Fe}_2\text{O}_3 + 3\text{CO} \rightarrow 2\text{Fe} + 3\text{CO}_2$$
 
@@ -598,7 +600,7 @@ The carbon anodes react with the oxygen produced, forming $\text{CO}_2$, so they
 - Anhydrous copper(II) sulfate (white) turns blue with water: $\text{CuSO}_4 + 5\text{H}_2\text{O} \rightarrow \text{CuSO}_4 \cdot 5\text{H}_2\text{O}$
 - Anhydrous cobalt(II) chloride (blue) turns pink with water: $\text{CoCl}_2 + 6\text{H}_2\text{O} \rightarrow \text{CoCl}_2 \cdot 6\text{H}_2\text{O}$
 
-**Purity test**: Pure water melts at 0°C and boils at 100°C. Impurities alter these physical constants.
+**Purity test.** Compare the melting or boiling point with 0 °C or 100 °C at standard atmospheric pressure. The colour changes of the anhydrous salts show water is present.
 
 Sedimentation and filtration remove suspended solids, carbon removes tastes and odours, and chlorination kills microbes. Distilled water contains fewer chemical impurities. Ammonium salts and nitrates are fertilisers. NPK fertilisers supply nitrogen, phosphorus and potassium.
 
@@ -618,11 +620,15 @@ Sedimentation and filtration remove suspended solids, carbon removes tastes and 
 - $\text{NO}_x$: Car engines (high temperature) → **acid rain, photochemical smog and respiratory problems**
 - $\text{SO}_2$: Combustion of fossil fuels containing sulfur compounds → **acid rain**
 
+**Connect the pollutant to the treatment.** At Supplement use $2\text{CO}+2\text{NO}\rightarrow2\text{CO}_2+\text{N}_2$ for the catalytic converter. Low-sulfur fuels and flue-gas treatment with CaO address sulfur dioxide emissions.
+
 ## 10.3 The Greenhouse Effect
 
 CO₂ and CH₄ absorb infrared radiation emitted by the Earth and re-emit it in all directions. Some returns towards the surface, reducing energy loss to space.
 
 ## 10.4 Photosynthesis
+
+**Core word equation.** Carbon dioxide + water → glucose + oxygen, using light energy in the presence of chlorophyll. Supplement adds the symbol equation.
 
 $$\text{6CO}_2 + 6\text{H}_2\text{O} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2 \quad (\text{chlorophyll, light energy})$$
 
@@ -646,6 +652,8 @@ A homologous series is a family of compounds with the **same functional group** 
 **Saturated vs Unsaturated**:
 - Saturated: All C-C bonds are **single bonds**
 - Unsaturated: Contains one or more C-C **double bonds** (or triple bonds)
+
+**Choose the requested formula.** A displayed formula shows every atom and bond. A structural formula specifies how the atoms are connected, for example CH₃CH(OH)CH₂CH₃ for butan-2-ol.
 
 ## 11.2 Structural Isomers
 
@@ -709,6 +717,8 @@ $$\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \xrightarrow{\text{H}^+
 
 This is an **esterification reaction**, which is a type of **condensation reaction**.
 
+**Ester naming (Supplement).** The four-carbon limit applies to each unbranched starting alcohol and acid. The alcohol gives the alkyl name. The acid gives the part ending in -oate and includes the carbonyl carbon.
+
 ## 11.8 Polymers
 
 ### Addition Polymerisation
@@ -748,9 +758,13 @@ Where R represents different types of side chains.
 | Simple distillation | Solvent from a solution | Boiling point difference |
 | Fractional distillation | Miscible liquids with close boiling points | Repeated condensation–evaporation |
 
-**Purity**: a pure substance melts and boils over a **narrow** range; impurities lower the melting point and raise the boiling point, and **broaden** the range.
+**Purity.** Compare melting or boiling point under the same pressure. Impurities often lower and broaden the melting range. The effect on boiling point depends on the impurity.
+
+**Follow the target.** After each filtration, state whether it is in the filtrate or residue. If a suitable solvent dissolves only one of two solids, filter, wash and dry the residue, then recover the soluble solid from the filtrate.
 
 ## 12.2 Chromatography
+
+**Core.** Draw a pencil baseline above the solvent level and compare spot positions and counts on the same chromatogram. At Supplement, measure both distances from the baseline, using the centre of the spot and the solvent front.
 
 **$R_f$ value (Retention Factor)**:
 
@@ -767,7 +781,10 @@ The $R_f$ value is characteristic of a substance under specific conditions and i
 | $\text{CO}_3^{2-}$ | Dilute acid | Produces $\text{CO}_2$ (turns limewater milky) |
 | $\text{Cl}^-, \text{Br}^-, \text{I}^-$ | Dilute $\text{HNO}_3$ + $\text{AgNO}_3$ | Precipitate forms (white/cream/yellow) |
 | $\text{SO}_4^{2-}$ | Dilute $\text{HNO}_3$ + $\text{Ba}(\text{NO}_3)_2$ | White $\text{BaSO}_4$ precipitate |
-| $\text{NO}_3^-$ | Al foil + $\text{NaOH}$ | Produces $\text{NH}_3$ |
+| $\text{NO}_3^-$ | Aluminium foil and aqueous NaOH, then warm | Ammonia turns damp red litmus paper blue |
+| $\text{SO}_3^{2-}$ | Acidified aqueous potassium manganate(VII) | Purple to colourless |
+
+**Use a fresh portion for each test.** When a reagent is added dropwise and then in excess, record the initial precipitate and whether it dissolves separately. For ammonium, warm with aqueous NaOH and test the gas with damp red litmus paper.
 
 ### Cation Tests
 
@@ -778,7 +795,7 @@ Using $\text{NaOH}$ or $\text{NH}_3$ solution produces characteristic coloured h
 Different metal ions produce characteristic flame colours:
 - $\text{Li}^+$: Crimson red
 - $\text{Na}^+$: Yellow/orange
-- $\text{K}^+$: Lilac (viewed through a cobalt glass)
+- $\text{K}^+$: Lilac
 - $\text{Ca}^{2+}$: Brick red
 - $\text{Ba}^{2+}$: Apple green
 - $\text{Cu}^{2+}$: Blue-green

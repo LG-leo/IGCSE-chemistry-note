@@ -2,6 +2,12 @@
 
 ---
 
+## Study sequence
+
+1. **Core · Start with properties and observations.** Link each use to the relevant property. Learn the reactivity series with carbon and hydrogen as reference points. Compare reactions only under comparable conditions.
+2. **Core · Explain where materials come from and how they are protected.** Describe what each blast furnace stage does, and distinguish the oxygen-and-water conditions for rusting from barrier methods.
+3. **Supplement · Explain with particles or electrons.** Use different-sized atoms for alloys, electron loss for displacement and sacrificial protection, and ionic half-equations for aluminium extraction.
+
 ## 9.1 Properties of Metals and Non-Metals
 
 ### 9.1.1 In-Depth Analysis of Metallic Bonding Theory
@@ -224,7 +230,9 @@ This oxide layer gives aluminum excellent **practical corrosion resistance**, de
 
 ## 9.5 Corrosion of Metals and Its Prevention
 
-### 9.5.1 The Electrochemical Mechanism of Rusting
+**Core.** Iron and steel need both oxygen and water to rust, forming hydrated iron(III) oxide. Paint, grease and plastic coatings act as barriers to oxygen or water.
+
+### 9.5.1 Optional background · The Electrochemical Mechanism of Rusting
 
 **Rusting** specifically refers to the corrosion of iron and steel, which is fundamentally different from corrosion of other metals (such as copper turning green or aluminum forming an oxide layer). Rust has a loose, porous, water-absorbing structure that **cannot protect the underlying metal**; instead, it continuously absorbs moisture and oxygen, allowing corrosion to spread progressively inward.
 
@@ -256,6 +264,8 @@ Common barrier coatings:
 The fundamental limitation of barrier methods: **Once the barrier layer is damaged, protection is immediately lost, and the damaged area may experience accelerated corrosion due to electrochemical effects.**
 
 ### 9.5.3 The Electrochemical Principle of Galvanizing and Sacrificial Protection
+
+**Supplement · Check whether the coating is intact.** An intact zinc coating acts as a barrier to oxygen and water. After a scratch, zinc still in contact with the iron is more reactive and loses electrons preferentially, providing sacrificial protection. For magnesium blocks attached to a steel boat, explain that magnesium is more reactive than iron and loses electrons preferentially. The blocks can protect exposed steel. See 0620/43 May–June 2024 Q6(c).
 
 **Galvanizing** is a method of coating iron with a layer of zinc. It combines **barrier protection** and **electrochemical protection**—making it one of the most effective rust-prevention methods available.
 
@@ -303,6 +313,8 @@ The essence of this correspondence is **energy**. The more reactive a metal, the
 
 ### 9.6.2 Blast Furnace Iron Extraction — The Five Required Processes
 
+**Core · Read the furnace by function.** Coke burns to supply heat and makes CO₂. Coke then reacts with CO₂ to make CO, which reduces iron(III) oxide in hematite. In a separate sequence, limestone decomposes to calcium oxide and carbon dioxide. Calcium oxide reacts with silicon dioxide to form slag. At Supplement, write one balanced symbol equation for each stage. For a question about adding limestone, explain both how calcium oxide is formed and how it removes the impurity. See 0620/43 May–June 2024 Q6(a)(iv).
+
 **Practice.** Name two gases leaving the top of a blast furnace. Nitrogen enters with the hot air. Carbon dioxide forms when carbon monoxide reduces iron(III) oxide.
 
 1. **Burning of carbon (coke)** — the coke burns in the hot air blast, **providing heat** and producing carbon dioxide:
@@ -341,6 +353,8 @@ Uses of slag: although it is a "waste product" of ironmaking, slag can be used i
 Hematite is the ore, iron(III) oxide is the compound reduced, and carbon monoxide is the gaseous reducing agent. For the two equations showing how limestone removes silica, start with CaCO₃ → CaO + CO₂ and then write CaO + SiO₂ → CaSiO₃.
 
 ### 9.6.3 Electrolytic Extraction of Aluminum — Energy and Material Challenges
+
+**Core to Supplement.** Start with bauxite as the ore and electrolysis as the extraction method. Cryolite lets the mixture be electrolysed at a lower temperature. At the anode, oxide ions lose electrons to form oxygen, which reacts with carbon and consumes the anode. For a half-equation, write the ion and product first, then balance the charge with electrons. See 0620/22 Oct–Nov 2024 Q26.
 
 Aluminum is the most abundant metallic element in the Earth's crust (about 8% of soil), yet before the Hall-Héroult process was developed in 1886, aluminum was more expensive than gold. The core difficulty is: **aluminum is too reactive to be reduced from its oxide by carbon.**
 

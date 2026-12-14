@@ -2,6 +2,12 @@
 
 ---
 
+## 学习顺序
+
+1. **Core · 先把一个分子读准、画全。** 数碳原子，找官能团。题目要全结构式（displayed formula）时，画出每一个原子和每一条键。先识别四个同系列，再练位置编号。
+2. **Core · 预测基本反应结果。** 用溴水现象区分烃，写出乙酸反应的产物，掌握乙醇的两种制法，并用乙烯画出聚乙烯。
+3. **Supplement · 把规则用到陌生结构。** 给碳链编号，用分子式和连接方式核查异构体，从两种原料命名酯，再沿聚合物骨架检查连接键和重复单元之间的接合处。
+
 ## 11.1 化学式、官能团与术语 (Formulae, Functional Groups and Terminology)
 有机化学是研究**碳化合物**的化学。碳的特殊性在于其**成键能力**：碳原子的最外层有 4 个电子，可通过形成**4 个共价键**达到稳定的八电子构型。碳原子之间还可以形成**稳定的 C—C 单键和 C=C 双键**，并能连接成**直链和支链**。这种**自连 (Catenation)** 能力是有机物种类浩瀚如海的根本原因。
 Organic chemistry is the study of **carbon compounds**. Carbon's uniqueness lies in its **bonding capacity**: the carbon atom has four electrons in its outermost shell and can form **4 covalent bonds** to achieve a stable octet configuration. Carbon atoms can also link to one another with **stable C—C single bonds and C=C double bonds**, forming **straight chains and branched chains**. This **catenation** ability is the fundamental reason for the vast diversity of organic compounds.
@@ -152,7 +158,9 @@ H-C-C-C-C-O-H              H-C-C-C-C-H
 
 **酯**：先写来自醇的烷基，再写以 -oate 结尾的酸部分——乙醇 + 乙酸 → **ethyl ethanoate**（乙酸乙酯，$\text{CH}_3\text{COOC}_2\text{H}_5$）。
 
-命名只涉及**无支链**化合物，每个分子不超过四个碳原子。
+Supplement 要求命名无支链、每个分子最多四个碳的烷烃、烯烃、醇和羧酸。酯的范围按两种原料分别计算，无支链醇和无支链羧酸各可含最多四个碳。
+
+**把命名线索逐项核对（Supplement）。** butan-2-ol 的 but- 要求四个碳，-ol 表示有 –OH，2 表示 –OH 连在第二个碳上。CH₃CH₂CH(OH)CH₃ 从右往左数符合这三个条件。若题目把左右方向颠倒，按靠近 –OH 的一端编号。参照 0620/22 May–June 2025 Q32。给酯命名时，先找 –C(=O)–O–。例如丙醇的三碳部分接在单键氧上，丁酸的四碳部分包含羰基碳，因此生成的 propyl butanoate 有七个碳。
 
 ## 11.3 燃料 (Fuels)
 
@@ -668,6 +676,8 @@ $$[-\text{CH}(\text{CH}_3)-\text{CH}_2-]_n$$
 ~~~
 
 R 和 S 代表题目给出的二醇及二羧酸的碳链；每处酯键的 C、双键 O 和单键 O 均画出。
+
+**按评分点检查两单元。** 把二醇残基记作 A、二羧酸残基记作 B，先排 A–B–A–B。四块之间有三个接合处，逐个检查是否写出了酯键中的 C=O 和 C–O，再在整条链两端画延续键。参照 0620/41 Oct–Nov 2025 Q5(e)(i)。
 
 ---
 

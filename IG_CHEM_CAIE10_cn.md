@@ -2,9 +2,15 @@
 
 ---
 
+## 学习顺序
+
+1. **Core · 判断每条证据能说明什么。** 用颜色变化检验是否含水，用熔点或沸点判断纯度。每种净水步骤对应它要处理的对象。
+2. **Core · 串起来源、影响和措施。** 写出污染物、来源及相关影响，再说明措施如何减少该污染物或其影响。这个阶段掌握光合作用的文字方程式。
+3. **Supplement · 解释过程并写方程式。** 追踪温室气体吸收和重新发射的热能，说明发动机中 NO 的形成和去除，并配平光合作用的符号方程式。
+
 ## 10.1 水（Water）
 
-### 10.1.1 水的化学本质与分子结构 (The Chemical Nature and Molecular Structure of Water)
+### 10.1.1 选读 · 水的化学本质与分子结构 (The Chemical Nature and Molecular Structure of Water)
 水是地球上最普通的物质，水分子由两个氢原子和一个氧原子构成，呈**V 形（弯曲形）**。O—H 键中电子共享不均匀，使水分子成为**极性分子**，这正是水能溶解许多离子化合物的原因。
 Water is the most common substance on Earth, and a water molecule consists of two hydrogen atoms and one oxygen atom forming a **V-shaped (bent)** molecule. The uneven sharing of electrons in the O—H bonds makes water a **polar** molecule, which is why it dissolves so many ionic substances.
 
@@ -30,17 +36,9 @@ $$\text{CoCl}_2 \cdot 6\text{H}_2\text{O}(s) \xrightarrow{\Delta} \text{CoCl}_2(
 因此这两种物质既是水的指示剂，也可用于检测水合/无水状态。
 Thus, both substances serve as indicators for water and can also be used to detect hydrated/anhydrous states.
 
-### 10.1.3 水的纯度检测 (Testing the Purity of Water)
-**熔点和沸点**是判断物质纯度的物理依据。纯物质具有**确定且尖锐**的熔点和沸点。对于纯水而言：
-- **熔点 (Melting Point)**：$0^\circ\text{C}$（冰水混合物温度恒定在 0°C 直至全部熔化）
-- **沸点 (Boiling Point)**：$100^\circ\text{C}$（在标准大气压下）
-**Melting point and boiling point** are physical criteria for judging the purity of a substance. A pure substance has a **definite and sharp** melting point and boiling point. For pure water:
-- **Melting Point**: $0^\circ\text{C}$ (the temperature of an ice-water mixture stays constant at 0°C until all ice has melted)
-- **Boiling Point**: $100^\circ\text{C}$ (at standard atmospheric pressure)
-含有溶解杂质的水**不再具有确定的熔点与沸点**：这种水在 0°C 以下熔化、在 100°C 以上沸腾；而纯水在标准大气压下恰好在 0°C 熔化、在 100°C 沸腾。
-Water containing dissolved impurities does **not** melt or boil sharply: such water melts below 0°C and boils above 100°C, whereas a pure sample melts at exactly 0°C and boils at exactly 100°C at standard atmospheric pressure.
-因此，通过测量水的熔点和沸点，如果发现熔点低于 0°C 或沸点高于 100°C，即可判断水含有杂质，不纯。
-Therefore, by measuring the melting point and boiling point of water — if the melting point is below 0°C or the boiling point is above 100°C — the water can be judged to contain impurities and is not pure.
+### 10.1.3 检验水的纯度 (Testing the Purity of Water)
+
+**Core · 先区分含水与纯水。** 一份样品使无水氯化钴由蓝变粉红，也能使无水硫酸铜由白变蓝。这两条证据都说明样品含水。要判断纯度，在标准大气压下测熔点或沸点，与纯水的 0 °C 和 100 °C 对照。若同样气压下样品在 103 °C 沸腾，即使无水硫酸铜变蓝，也有证据表明它并非纯水。参照 0620/21 May–June 2026 Q28。
 
 ### 10.1.4 蒸馏水 vs 自来水 (Distilled Water vs Tap Water)
 蒸馏水是通过**蒸馏 (Distillation)** 过程纯化的水。蒸馏的原理是利用沸点差异：水受热变成水蒸气（蒸发），水蒸气遇冷重新凝结为液态水。在这个过程中，水中的非挥发性杂质（如溶解的矿物质、金属离子、微生物等）被留在蒸馏烧瓶中，而纯净的水蒸气被冷凝收集。因此蒸馏水中**几乎不含任何溶解的化学杂质**。
@@ -176,6 +174,8 @@ The atmosphere is a mixture of many gases. The composition of **clean, dry air**
 Among these, oxygen ($\text{O}_2$) is the most crucial reactive component, supporting combustion and aerobic respiration.
 
 ### 10.3.2 空气污染物——来源与化学机制 (Air Pollutants — Sources and Chemical Mechanisms)
+
+**先写清题目问的是来源还是影响。** 如果题目已给“氮氧化物导致酸雨”，另两项影响可写光化学烟雾和呼吸系统问题。遇到尾气净化题，再找反应物和生成物：不完全燃烧产生的一氧化碳与 NO 反应，生成二氧化碳和氮气。参照 0620/42 Oct–Nov 2025 Q1(d–e)。
 教学大纲要求掌握六种主要空气污染物。每种污染物的**形成机制**和**环境效应**分述如下：
 The syllabus requires knowledge of six major air pollutants. The **formation mechanisms** and **environmental effects** of each are described in detail below:
 #### （一）二氧化碳 ($\text{CO}_2$) 
@@ -252,7 +252,7 @@ Nitric acid falls with rain as a component of **acid rain**. Acid rain can have 
 **治理**：使用低硫燃料，以及用氧化钙进行烟气脱硫（见 10.3.4）。
 **Strategies**: using low-sulfur fuels and flue gas desulfurisation with calcium oxide (see 10.3.4).
 
-### 10.3.3 温室效应的详细机制 (Detailed Mechanism of the Greenhouse Effect)
+### 10.3.3 Supplement · 温室效应的详细机制 (Detailed Mechanism of the Greenhouse Effect)
 教学大纲的 Supplement 部分要求理解温室气体导致全球变暖的**具体机制**：
 The Supplement section of the syllabus requires understanding the **specific mechanism** by which greenhouse gases cause global warming:
 温室效应并非近期才出现——实际上，地球的大气层一直存在温室效应，它使地球表面远比没有大气层时温暖，为生命提供了适宜的环境。问题是**人类活动大大增强了这一效应**。
@@ -349,6 +349,8 @@ In this reaction:
 **由来源写到产物。** 烃燃料不完全燃烧产生有毒的 CO；发动机内高温使空气中的 N₂ 和 O₂ 反应生成 NO。催化转化器中 CO 与 NO 反应生成 CO₂ 和 N₂。若题目已经给了酸雨，NOₓ 的另外两个影响是光化学烟雾和呼吸系统问题。
 
 ### 10.3.6 光合作用——碳循环的关键环节 (Photosynthesis — The Key Link in the Carbon Cycle)
+
+**Core 先会写文字方程式，Supplement 再配平符号方程式。** 叶绿素和光能写在反应条件中。配平时，从 6 个 CO₂ 提供葡萄糖的 6 个碳原子开始，再核对氢和氧。参照 Core 0620/31 May–June 2024 Q4(c)。
 光合作用是地球上最重要的化学反应之一，它将**无机碳**（$\text{CO}_2$）转化为**有机碳**（葡萄糖），同时释放氧气。这一过程构成了**碳循环 (Carbon Cycle)** 的核心环节。
 Photosynthesis is one of the most important chemical reactions on Earth. It converts **inorganic carbon** ($\text{CO}_2$) into **organic carbon** (glucose) while releasing oxygen. This process forms the core of the **Carbon Cycle**.
 文字方程式：二氧化碳 + 水 → 葡萄糖 + 氧气。
@@ -391,7 +393,7 @@ This is a **highly endothermic** reaction, with energy supplied by sunlight.
 | 维度 | 核心问题 | 核心答案 |
 |------|---------|---------|
 | **水的化学** | 水分子为什么是极性的？ | V 形分子 + O、H 电负性差异大 → 极性 O—H 键 → 极性分子，能溶解许多离子化合物 |
-| **水的纯度** | 如何检测和保证水质？ | 化学检测（$\text{CuSO}_4$/$\text{CoCl}_2$ 颜色变化）+ 物理检测（熔沸点）+ 多步处理工艺 |
+| **水的检验** | 样品含水吗？是纯水吗？ | 无水盐的变色用于检验含水，熔点或沸点用于判断纯度 |
 | **空气组成** | 清洁空气是什么？ | $\text{N}_2$ 78% + $\text{O}_2$ 21% + Ar 0.9% + $\text{CO}_2$ 0.04% |
 | **污染物来源** | 每种污染物从何而来？ | 完全燃烧→$\text{CO}_2$；不完全燃烧→$\text{CO}$+颗粒物；高温引擎→$\text{NO}_x$；含硫燃料→$\text{SO}_2$；生物分解→$\text{CH}_4$ |
 | **温室效应** | 温室气体如何增温？ | 短波辐射穿透→地表吸收→释放长波红外→温室气体吸收并部分重新辐射回地表 |
