@@ -1,6 +1,8 @@
 # IGCSE Chemistry 0620 (2026–2028) — Notes / 化学笔记
 
-🌐 **在线阅读 / Read online**：<https://lg-leo.github.io/IGCSE-chemistry-note/> — 带章节导航、中英切换与全文搜索的网页版 / browsable web edition with sidebar navigation, a CN-EN switch and full-text search.
+### 🌐 **在线阅读 / Read online**：<https://lg-leo.github.io/IGCSE-chemistry-note/> — 带章节导航、中英切换与全文搜索的网页版 / browsable web edition with sidebar navigation, a CN-EN switch and full-text search.
+
+### [制作所有IG/AP类REPO流程文档](https://github.com/LG-leo/LG-leo/blob/main/self-study.md)
 
 <!-- 许可证信息卡片 - 适用于 README.md -->
 <div style="border:1px solid #ddd; padding:16px; border-radius:8px; background:#f9f9f9; max-width:500px;">
