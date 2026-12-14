@@ -2,11 +2,19 @@
 
 ---
 
+## 学习顺序
+
+1. **Core · 由温度和途径图判断吸放热（5.1.1–3）。** 周围环境升温表示它得到了热能。放热反应图中，生成物能级低于反应物。
+2. **Supplement · 根据数据画图并标注（5.1.4–6）。** 两支箭头都从反应物能级出发，ΔH 画到生成物能级，正反应活化能画到峰顶。
+3. **Supplement · 数键并计算（5.1.7–8）。** 先配平，再用系数乘每个分子里的键数。断键吸收的能量减成键释放的能量，同一等式也能反求未知键能。
+
 ## 5.1 能量的本质与化学反应中的能量转化 (The Nature of Energy in Chemical Reactions)
 
+**先从温度判断。** 反应杯中的混合液由 21°C 升至 28°C，说明反应向周围传递热能，是放热反应。若由 21°C 降至 16°C，说明反应从周围吸收热能，是吸热反应。作答时写清热能传递方向。
+
 ### 5.1.1 化学能：隐藏于化学键中的势能 (Chemical Energy: Potential Energy Hidden in Chemical Bonds)
-宇宙中一切变化都伴随着**能量的转化**。化学反应中所涉及的能量，主要储存于**化学键（chemical bonds）** 之中，以**化学势能（chemical potential energy）** 的形式存在。
-Every change in the universe involves the **transformation of energy**. The energy involved in chemical reactions is primarily stored within **chemical bonds**, in the form of **chemical potential energy**.
+化学反应中，原子的组合发生变化。可以比较反应物与生成物的能量，并用断键吸能和成键放能来解释差值。
+In a chemical reaction, atoms are rearranged. Compare the energies of the reactants and products, then use the energy absorbed in breaking bonds and the energy released in forming bonds to explain the difference.
 当我们说"化学键储存能量"时，需要建立正确的物理图景：
 To build the correct physical picture, we must understand:
 > **断键需要输入能量**（因为克服了原子间的静电吸引力）；
@@ -104,7 +112,7 @@ Key differences:
 **Activation Energy ($E_a$)** is the **minimum energy barrier** that must be overcome for a chemical reaction to occur. More precisely, it is the **minimum kinetic energy** that reactant molecules must possess for their collisions to result in effective bond rearrangement.
 $$E_a = E_{\text{top of the barrier}} - E_{\text{reactants}}$$
 
-**同一反应路径的逆向计算。** 逆反应从原生成物水平出发，峰顶仍在同一高度。因此 ΔH(逆) = −ΔH(正)，Eₐ(逆) = Eₐ(正) − ΔH(正)。上例的逆反应 ΔH 为 +35 kJ/mol，Eₐ 为 90 − (−35) = +125 kJ/mol。若题目要求带符号，两个值都写出正号。
+**同一反应路径的逆向计算。** 逆反应从原生成物水平出发，峰顶仍在同一高度。因此 ΔH(逆) = −ΔH(正)，Eₐ(逆) = Eₐ(正) − ΔH(正)。上例的逆反应 ΔH 为 +35 kJ/mol，Eₐ 为 90 − (−35) = +125 kJ/mol。若题目要求带符号，两个值都写出正号。真题参照 0620/42 Feb–Mar 2026 Q4。
 
 ### 5.4.2 为什么需要活化能？ (Why is Activation Energy Necessary?)
 这是化学中一个深刻的问题：如果放热反应在能量上是有利的（生成物能量更低），为什么反应不会自动发生？答案在于**动力学障碍（kinetic barrier）**。
@@ -215,6 +223,8 @@ $$\text{Reactants} \xrightarrow{\text{Step 1: 断裂所有键}} \text{Individual
 Adding the two steps gives the same overall change (the route taken does not matter),
 $$\Delta H = \Delta H_1 + \Delta H_2 = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 
+**反求一个键能（Supplement）。** 对 H₂ + Cl₂ → 2HCl，已知断两种反应物中的键共需 678 kJ/mol，反应 ΔH 为 −184 kJ/mol。设 H–Cl 键能为 $x$，则 $-184 = 678 - 2x$，得 $x = 431$ kJ/mol。先求两条键形成时释放的总能量 862 kJ/mol，再除以 2。真题参照 0620/42 Oct–Nov 2023 Q5(c)。
+
 ### 5.5.5 通过具体示例理解公式的物理直觉 (Understanding the Formula Through Physical Intuition)
 **例题**：考虑氢气与氯气反应生成氯化氢：
 **Worked example**: consider the reaction between hydrogen and chlorine to form hydrogen chloride:
@@ -247,7 +257,7 @@ $\Delta H < 0$, so this reaction is **exothermic**.
 
 **反求一种键能。** H₂(g) + Br₂(g) → 2HBr(g)，取 ΔH = −103 kJ/mol、E(H–H) = 436 kJ/mol、E(Br–Br) = 193 kJ/mol。按配平方程，断一份 H–H 和一份 Br–Br，吸收 629 kJ；成键释放量为 629 − (−103) = 732 kJ。生成两份 H–Br 键，因此该键能是 732 ÷ 2 = **366 kJ/mol**。这里的 732 kJ 是按方程所写比例完全反应时的能量释放量。
 
-## 5.6 能量变化的宏观影响与应用 (The Macroscopic Impact and Applications of Energy Change)
+## 5.6 选读 · 能量变化的应用 (The Macroscopic Impact and Applications of Energy Change)
 
 ### 5.6.1 放热反应的实际意义 (Practical Significance of Exothermic Reactions)
 放热反应在工业和生活中有极其广泛的应用：

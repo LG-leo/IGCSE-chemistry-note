@@ -111,14 +111,14 @@ Cambridge lists the water-of-crystallisation definition in 7.3.5. Applying the m
 | Exo/endothermic from temperature change | State exo/endothermic in terms of energy transfer |
 | Read a reaction pathway diagram | Draw and label a pathway diagram (reactants, products, ΔH, Ea) |
 | Sign of ΔH; what Ea is | Define activation energy; state the sign of ΔH |
-| Bond energy calculation | Calculate ΔH from bond energies |
+| Bond energy calculation | Use the balanced equation and bond counts to calculate ΔH or find an unknown bond energy |
 | | Explain ΔH using bond breaking (endothermic) and bond making (exothermic) |
 
 ## T8 Rate of reaction (syllabus 6.2)
 
 | Paper 2 | Paper 4 |
 | -- | -- |
-| Interpret a volume/mass vs time graph | Sketch and interpret rate graphs; calculate rate from gradient/tangent |
+| Interpret a volume/mass vs time graph | Sketch rate graphs, compare initial slope and final amount, and calculate rate from a gradient |
 | Effect of concentration, pressure, surface area, temperature, catalyst | Explain each effect using collision theory (particles per unit volume, collision frequency, kinetic energy, Ea) |
 | Catalyst/enzyme statements | A catalyst lowers Ea; enzymes as catalysts |
 | Choose apparatus (gas syringe, balance) | Describe and evaluate practical methods (mass loss, gas collection); plan an experiment and name variables |
@@ -158,9 +158,9 @@ Cambridge lists the water-of-crystallisation definition in 7.3.5. Applying the m
 | Paper 2 | Paper 4 |
 | -- | -- |
 | Choose a preparation method | Describe preparing a soluble salt (alkali by titration, excess metal, excess base, excess carbonate) |
-| Solubility rules | Describe preparing an insoluble salt by precipitation; write the ionic equation |
+| Solubility rules | Choose two soluble reagents, write the precipitation equation, and explain how to filter, wash and dry the solid |
 | Hydrated vs anhydrous | Define water of crystallisation (CuSO₄·5H₂O, CoCl₂·6H₂O) |
-| Titration step/apparatus; end-point | Describe a titration (burette, pipette, indicator, end-point) |
+| Titration step/apparatus; end-point | Describe a titration and predict the end-point colour change from the starting solution |
 | | Titration: obtain a titre from readings, apply the coefficient ratio, then find concentration or volume |
 | Solute, solvent, solution, saturated, residue, filtrate | Define these terms |
 
@@ -169,12 +169,12 @@ Cambridge lists the water-of-crystallisation definition in 7.3.5. Applying the m
 | Paper 2 | Paper 4 |
 | -- | -- |
 | Periods, groups, metallic → non-metallic across a period | Predict properties from position; link group similarity to outer electrons; group number and ion charge |
-| Group I trends (Li, Na, K) | Describe and predict Group I properties (m.p. down, density up, reactivity up) |
+| Group I trends (Li, Na, K) | Describe and predict Group I properties (m.p. down, density generally up, reactivity up) |
 | Group VII trends; appearance at r.t.p. | Describe halogen trends (density up, reactivity down); Cl₂ pale yellow-green gas, Br₂ red-brown liquid, I₂ grey-black solid; predict |
 | Halogen displacement | Describe and explain displacement; write the equation |
 | Transition element properties | High density and m.p., coloured compounds, catalysts, variable oxidation number (Fe²⁺/Fe³⁺) |
 | Noble gas properties | Unreactive, monatomic; explain using a full outer shell |
-| Trends in a group from data | Predict an unfamiliar element's properties |
+| Trends in a group from data | Predict an unfamiliar element’s properties using the data given |
 
 ## T14 Metals and the reactivity series (syllabus 9.1, 9.2, 9.4)
 

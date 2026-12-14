@@ -2,46 +2,27 @@
 
 ---
 
-## 6.1 物理变化与化学变化的本体论区分 (The Ontological Distinction Between Physical and Chemical Changes)
+## 学习顺序
 
-### 本质差异
+1. **Core · 识别变化、描述数据。** 先判断有无新物质，读速率图的坐标轴，分别比较起始陡峭程度和平台读数。用颜色描述水合物的可逆变化，用氧的得失判断简单的氧化还原。
+2. **Supplement · 用模型解释。** 速率题用碰撞频率和活化能，动态平衡用正逆反应速率相等。分别判断反应速率、平衡位置和最后生成的量。
+3. **Supplement · 迁移到陌生反应。** 每次只分析一个变化，按题意找气体系数、正反应的吸放热方向或氧化数变化作为依据。
 
-**物理变化**改变物质的**形态或状态**，但**不改变分子/原子层面的化学组成**。核心特征：
-- 分子结构保持不变
-- 没有新化学键的形成或断裂
-- 变化通常可逆
-- 质量不变、组成不变、化学性质不变
+## 6.1 物理变化与化学变化 (Physical and Chemical Changes)
 
-**化学变化**产生**全新物质**，核心特征：
-- 旧化学键**断裂**，新化学键**形成**
-- 原子重新组合
-- 伴随能量变化（放热或吸热）
-- 通常不可逆（或需其他条件才可逆）
-- 产生可观察的现象：颜色变化、气体放出、沉淀生成、温度变化、发光等
+**Core · 看有没有生成新物质。** 冰融化时，水由固态变为液态，粒子的排列和运动改变，仍是 H₂O，所以是物理变化。碳酸钙与稀盐酸反应生成二氧化碳等新物质，所以是化学变化。
 
-### 物理变化与化学变化的判断层次
-
-**第一层——分子层面**：物理变化中分子不变（如冰融化为水，$\text{H}_2\text{O}$ 分子始终是 $\text{H}_2\text{O}$）；化学变化中分子改变（如 $\text{H}_2$ 与 $\text{O}_2$ 反应生成 $\text{H}_2\text{O}$ 分子）。
-
-**第二层——键能层面**：物理变化涉及的分子间作用力（范德华力、氢键）远比化学键弱，能量变化小；化学变化涉及共价键/离子键的断裂与形成，能量变化大（通常在几十到几百 kJ/mol 级别）。
-
-**第三层——可逆性层面**：许多物理变化可简单逆转（凝固/熔化、蒸发/冷凝）；化学变化若要逆转需要完全不同的反应条件。
+有气泡或温度变化时，先确认这些现象来自什么过程。沸水产生的气泡是水蒸气，仍是 H₂O。酸与碳酸盐反应放出的气体可用石灰水检验，证明有新物质 CO₂ 生成。有些化学反应也可逆。
 
 ---
 
 ## 6.2 反应速率（Rate of Reaction）
 
+**Core 先练描述。** 在其他条件相同的情况下，提高浓度、压缩反应气体、增大固体表面积、升高温度或加入催化剂都可以加快速率。酶是生物催化剂。催化剂在反应结束时保持不变。先用曲线的陡峭程度或达到相同读数所需的时间比较快慢，下一节再解释原因。
+
 ### 6.2.1 碰撞理论的深度原理 (The Deep Principles of Collision Theory)
-碰撞理论是解释反应速率的**微观动力学基础**，其核心前提：
-Collision theory is the **microscopic kinetic foundation** for explaining reaction rates. Its core premises:
-**前提一：反应发生必须碰撞。** 分子/离子/原子必须在空间中相遇才能发生相互作用。但并非所有碰撞都有效。
-**Premise One: Reactions require collisions.** Molecules/ions/atoms must encounter each other in space to interact. However, not all collisions are effective.
-**前提二：有效碰撞必须具备足够的能量。** 碰撞粒子的总动能必须达到或超过**活化能 $E_a$**，反应物中的化学键才能断裂。
-**Premise Two: Effective collisions must have enough energy.** The total kinetic energy of the colliding particles must be at least the **activation energy, $E_a$**, so that bonds in the reactant particles can break.
-**前提三：活化能 $E_a$。** 活化能是碰撞粒子为发生反应所必须具有的**最小能量**，即使反应物中的化学键断裂所需的能量。
-**Premise Three: Activation energy, $E_a$.** Activation energy is the **minimum energy that colliding particles must have in order to react** — the energy needed to break the bonds in the reactant particles.
-**能量分布：只有能量足够的碰撞才有效。** 同一温度下粒子的动能并不相同（有快有慢）。升温既提高平均动能，更重要的是**大幅提高能量达到 $E_a$ 的粒子所占比例**，因此有效碰撞比例上升。
-**Energy distribution: only fast-enough collisions work.** At a fixed temperature the particles of a system do not all have the same kinetic energy. Raising the temperature raises the average kinetic energy and, much more importantly, sharply increases the **proportion of particles whose energy is at least $E_a$**. This is why temperature has a far bigger effect on reaction rate than concentration does.
+
+**Supplement。** 反应粒子必须碰撞，且碰撞粒子至少要有活化能 $E_a$ 才可能发生反应。解释一种条件的作用时，判断它改变了单位体积粒子数、碰撞频率、粒子动能，还是活化能。速率加快意味着单位时间内有效碰撞次数增加。
 
 ### 6.2.2 各因素影响速率的微观机理深度解析 (In-Depth Mechanistic Analysis of Factors Affecting Rate)
 #### （1）浓度 — 频率维度
@@ -101,57 +82,26 @@ The **chain for every factor**: a change in concentration, pressure or surface a
 | 升温 | 增加 | 增加 |
 | 同温下加入催化剂 | 课程模型中基本不变 | 增加，因为新途径的活化能更低 |
 
-### 6.2.3 反应速率测量方法的深层原理 (Deep Principles of Measuring Reaction Rates)
-速率测量的根本思想是跟踪**某种物质浓度随时间的变化**，核心在于选择可被**实时或间歇**监测的物理量。
-The fundamental idea of rate measurement is to track **the change in concentration of a substance over time**. The key is to select a physical quantity that can be monitored **in real-time or intermittently**.
-**方法一：质量变化法**
-- 原理：若反应有气体产物逸出，体系总质量持续减小
-- 数据形式：质量 $m$ vs 时间 $t$ 曲线
-- 曲线斜率的物理意义：$\frac{dm}{dt} \propto \text{反应速率}$
-- 初始斜率最大（反应物浓度最大），随时间斜率逐渐减小至零（反应结束）
-**Method One: Mass Change Method**
-- Principle: If a gaseous product escapes from the reaction, the total mass of the system continuously decreases
-- Data form: mass $m$ vs. time $t$ curve
-- Physical meaning of the curve's slope: $\frac{dm}{dt} \propto \text{reaction rate}$
-- The initial slope is greatest (highest reactant concentration); the slope gradually decreases to zero as the reaction ends
-**方法二：气体体积法**
-- 原理：用**气体注射器**或**排水集气法**收集产生的气体
-- 数据形式：气体体积 $V$ vs 时间 $t$ 曲线
-- 精确度优于质量法（不受空气浮力干扰）
-**Method Two: Gas Volume Method**
-- Principle: Use a **gas syringe** or **downward displacement of water** to collect the gas produced
-- Data form: gas volume $V$ vs. time $t$ curve
-- More accurate than the mass method (not affected by air buoyancy)
-**方法三：浊度/颜色法**
-- 适用于伴随颜色变化或沉淀生成的反应
-- 利用分光光度计或目测比色
-**Method Three: Turbidity/Color Method**
-- Suitable for reactions accompanied by color changes or precipitate formation
-- Uses a spectrophotometer or visual color comparison
-**速率曲线的解读原则**：
-- **曲线斜率** = 瞬时速率
-- 平均速率 = $\frac{\Delta \text{(concentration)}}{\Delta t}$
-- 曲线趋于**水平**时反应结束
-- 比较不同条件下的曲线：斜率越大 = 速率越快；曲线到达水平的时间越短 = 反应完成越快
-**Principles for Interpreting Rate Curves**:
-- **Curve slope** = instantaneous rate
-- Average rate = $\frac{\Delta \text{(concentration)}}{\Delta t}$
-- Curve becoming **horizontal** indicates the reaction has finished
-- Comparing curves under different conditions: steeper slope = faster rate; shorter time to reach horizontal = faster completion of the reaction
+### 6.2.3 测量速率和读图 (Measuring and Reading Rates)
+
+- **累计气体体积**随时间增加，用气体注射器记录。若用排水法，气体需难溶于水。
+- **剩余质量**随气体逸出而下降，用天平记录。若量的是氢气等质量很小的气体，优先考虑量体积，因为失重可能小到难以可靠测量。
+- 两个时刻的平均速率用该时段内的体积增量或质量损失除以时间。瞬时速率用指定时刻的切线。剩余质量图把切线斜率取相反数，表示正的失重速率。
+- 比较曲线时，起始陡峭程度表示初始速率，平台高度表示最终读数。平台较低的曲线可能更早变平，需另比较起始斜率才能判断哪组起初更快。
 
 #### 6.2.3.1 测速实验方法对照总表（考试高频） (Comparison Table of Rate-Measuring Methods (high-frequency exam content))
 
 | 方法 | 测量量 | 适用反应 | 仪器 | 优点 | 局限 |
 |---|---|---|---|---|---|
 | **质量损失法** | 体系质量减少 | 有气体逸出（Mg+酸、CaCO₃+酸） | 电子天平 + 棉花团 | 简单直观，可连续读数 | 气体逸出快时读数困难；受空气浮力影响 |
-| **气体体积法** | 气体体积增加 | 有气体生成且气体难溶于水（Mg+酸） | 气体注射器 / 排水集气 | 精确度高，可画 V–t 曲线 | 气体须难溶于水 |
+| **气体体积法** | 气体体积增加 | 有气体生成（Mg+酸） | 气体注射器 / 排水集气 | 可量质量很小的气体 | 装置可能漏气。排水法要求气体难溶于水 |
 | **浊度/颜色法** | 沉淀形成或颜色变化 | 硫代硫酸钠+酸（硫沉淀）；碘+淀粉（褪色） | 秒表 + 比色 | 适合沉淀反应 | 终点判断主观 |
 | **消失标记法（十字法）** | 沉淀遮住十字所需时间 | Na₂S₂O₃ + HCl（S 沉淀） | 白纸画十字 + 秒表 | 简单、低成本 | 只能测单次时间点，需多次重复 |
 
 | Method | Quantity measured | Suitable reactions | Apparatus | Advantages | Limitations |
 |---|---|---|---|---|---|
 | **Mass loss method** | Decrease in system mass | Reactions with gas escaping (Mg + acid, CaCO₃ + acid) | Electronic balance + cotton wool | Simple and intuitive; continuous readings | Difficult to read when gas escapes quickly; affected by air buoyancy |
-| **Gas volume method** | Increase in gas volume | Reactions producing gas that is sparingly soluble in water (Mg + acid) | Gas syringe / displacement of water | Highly accurate; V–t curve can be plotted | Gas must be sparingly soluble in water |
+| **Gas volume method** | Increase in gas volume | Gas-producing reactions (Mg + acid) | Gas syringe or collection over water | Sensitive even with light gases | Gas can leak. Collection over water requires low solubility |
 | **Turbidity/colour method** | Precipitate formation or colour change | Sodium thiosulfate + acid (sulfur precipitate); iodine + starch (decolourisation) | Stopwatch + colour comparison | Suitable for precipitation reactions | End-point judged subjectively |
 | **Disappearing cross method** | Time for precipitate to obscure a cross | Na₂S₂O₃ + HCl (S precipitate) | Paper with cross + stopwatch | Simple; low cost | Measures single time points only; needs repeats |
 **选择原则**：测量量必须与该反应中某种反应物/产物浓度的变化**单调相关**且可实时观测；浑浊反应优先用十字法，产气反应优先用注射器法。
@@ -199,6 +149,8 @@ The fundamental idea of rate measurement is to track **the change in concentrati
 
 **以 H₂O₂ 分解为例。** 初始浓度最高，速率最快；随后 H₂O₂ 浓度下降，碰撞变少；若反应完全，速率降到零时 H₂O₂ 已耗尽。用棉塞瓶称量时，O₂ 离开导致质量下降。升温题分别写粒子平均动能增加、碰撞更频繁、达到活化能的碰撞比例变大。
 
+**算一次速率。** 剩余质量在 20 s 内由 52.0 g 降至 51.2 g，平均失重速率是 $(52.0-51.2)/20 = 0.040$ g/s。若 20 s 处切线每 10 s 下降 0.30 g，该时刻的失重速率是 0.030 g/s。考碰撞解释时，可对照 0620/42 Oct–Nov 2024 Q3(e)(iii) 的碰撞频率／能量表。
+
 ---
 
 ## 6.3 可逆反应与化学平衡 (Reversible Reactions and Chemical Equilibrium)
@@ -214,8 +166,8 @@ The symbol $\rightleftharpoons$ represents reversibility, which is fundamentally
 - $\rightleftharpoons$: The reaction proceeds **in both directions**; reactants and products coexist
 从方程识别两类信息：⇌ 表示反应可逆；若给的是正反应 ΔH，正负号分别表示正反应吸热或放热。
 Read reversibility from the ⇌ arrow. Read whether the forward reaction is endothermic or exothermic from the sign of its ΔH.
-**水合 ⇌ 无水（考纲限定：硫酸铜与氯化钴）**：加热蓝色的 $\text{CuSO}_4\cdot5\text{H}_2\text{O}$ 驱走水，留下白色无水 $\text{CuSO}_4$，加水又变回蓝色；加热粉红色的 $\text{CoCl}_2\cdot6\text{H}_2\text{O}$ 得到蓝色无水 $\text{CoCl}_2$，加水又变回粉红色。
-**Hydrated ⇌ anhydrous (limited to copper(II) sulfate and cobalt(II) chloride):** heating blue $\text{CuSO}_4\cdot5\text{H}_2\text{O}$ leaves white anhydrous $\text{CuSO}_4$, and adding water turns it blue again; heating pink $\text{CoCl}_2\cdot6\text{H}_2\text{O}$ gives blue anhydrous $\text{CoCl}_2$, and adding water turns it pink again.
+
+**Core · 先写可逆反应的现象。** 加热蓝色 CuSO₄·5H₂O 得白色 CuSO₄。加水恢复蓝色。加热粉红色 CoCl₂·6H₂O 得蓝色 CoCl₂。加水恢复粉红色。用 ⇌ 表示能沿两个方向进行。
 
 ### 6.3.2 动态平衡的严格定义 (The Rigorous Definition of Dynamic Equilibrium)
 **封闭系统 (Closed System)** 中，物质不能逸出或进入，但能量可交换。

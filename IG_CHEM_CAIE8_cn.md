@@ -1,4 +1,10 @@
 # TOPIC 8: The Periodic Table — 元素周期表（深度扩展）
+## 学习顺序
+
+1. **Core · 先定位元素，再推断性质。** 用质子数、周期和族定位元素。对常见简单离子，先判断失去或得到几个电子，再写电荷。
+2. **Core · 比较各族并预测反应。** 掌握 Cl₂、Br₂、I₂ 在室温常压下的外观及第 I、VII 族的总体趋势。判断置换时，比较加入的卤素与卤离子对应的卤素。掌握过渡元素的特征和稀有气体的满外层。氦的满外层只有 2 个电子。
+3. **Supplement · 读陌生族数据并使用可变氧化数。** 用表中实际呈现的趋势作答。用铁(II)和铁(III)把罗马数字、常见离子和化学式连起来。
+
 ## 8.1 周期表的编排原理 (The Arrangement of Elements — Foundational Principles)
 
 > **元素周期表是按原子序数（质子数）递增排列的元素表格，具有相同电子排布特征的元素被排列在同一列（族）中，同一行（周期）中的元素具有相同数目的电子壳层。**
@@ -59,8 +65,8 @@ When moving downward within the same group, although the number of protons incre
 Consequently:
 - **Metallic elements (e.g., Group I)**: The tendency to lose electrons increases → reactivity increases
 - **Non-metallic elements (e.g., Group VII)**: The tendency to gain electrons decreases → reactivity decreases
-这一原理是整个周期表所有垂直趋势的**统一解释框架**。
-This principle serves as the **unified explanatory framework** for all vertical trends across the periodic table.
+距离和屏蔽可用来解释本节的活泼性趋势。
+Distance and shielding help explain the reactivity trends discussed here.
 
 ### 8.1.4 利用元素位置预测性质 (Using an Element's Position to Predict Its Properties)
 这是周期表作为化学工具的核心功能：**已知一个元素在周期表中的位置（周期号 + 族号），可以精确预测其大量性质**。
@@ -83,6 +89,8 @@ It is a **metal**, so its oxide $\text{XO}$ is **basic**; it reacts with water, 
 **从线索查周期表。** 12 个质子的原子用原子序数 12 查得 Mg。中性原子有 17 个电子也有 17 个质子，查得 Cl。某卤素的双原子分子 Mᵣ 为 160，则每个原子的 Aᵣ 约为 80，查得 Br，分子为 Br₂。题目问元素符号时写 Br。
 
 ## 8.2 第 I 族 — 碱金属 (Alkali Metals) (Group I — The Alkali Metals)
+
+**Core · 用题给数据作答。** Li、Na、K 都是相对较软的金属。下行时熔点下降、活泼性上升，密度总体上升。若表中 Na 为 0.97、K 为 0.86 g/cm³，问这两者谁更密，答 Na。问整族的一般趋势，再写密度总体上升。真题参照 Core 0620/31 May–June 2024 Q2(e–f)。
 
 ### 8.2.1 碱金属的原子结构特征 (Atomic Structure Characteristics of Alkali Metals)
 碱金属（锂 Li、钠 Na、钾 K、铷 Rb、铯 Cs、钫 Fr）的共同结构特征是：**最外层只有 1 个电子**（电子构型为 $ns^1$），位于 s 区。这个单电子离原子核较远，受到的库仑引力相对较弱，因此**极容易失去**。
@@ -238,7 +246,9 @@ where X is more reactive than Y (higher up in the group).
 
 ## 8.4 过渡元素 (Transition Elements)
 
-### 8.4.1 过渡元素的电子构型特征 (Electron Configuration Characteristics of Transition Elements)
+**Core · 先写比较的方向。** 与第 I 族金属相比，过渡金属通常密度更大、熔点更高。过渡元素会形成有色化合物，元素及其化合物都可作催化剂。若题目已经给了熔点，要求另写两个物理性质，按题目指定的比较方向作答。例如问第 I 族的性质，就写第 I 族金属更软、密度较低。Supplement 再用 Fe²⁺ 和 Fe³⁺ 说明可变氧化数。真题参照 0620/43 May–June 2025 Q6(d)。
+
+### 8.4.1 选读 · 过渡元素的电子构型特征 (Electron Configuration Characteristics of Transition Elements)
 过渡元素的定义：**具有部分填充的 d 电子亚层的元素**（或其常见离子具有部分填充的 d 亚层）。
 Definition of transition elements: **Elements that have partially filled d-electron subshells** (or whose common ions have partially filled d subshells).
 在过渡元素中，最外层 s 电子比次外层 d 电子更容易失去，因此过渡金属通常先失去最外层 s 电子形成阳离子。
@@ -268,7 +278,7 @@ Taking iron (Fe) as an example:
 过渡元素及其化合物是优良的催化剂，既可以是元素本身，也可以是化合物——如哈伯法中的铁、氨氧化中的铂、接触法制硫酸中的 $\text{V}_2\text{O}_5$（把 $\text{SO}_2$ 氧化为 $\text{SO}_3$）。
 Transition elements and their compounds are excellent catalysts, both as elements and in compounds — iron in the Haber process, platinum in the oxidation of ammonia, and $\text{V}_2\text{O}_5$ in the Contact process for sulfuric acid (where $\text{SO}_2$ is oxidised to $\text{SO}_3$).
 
-### 8.4.5 高密度和高熔点的本质原因 (The Essential Reasons for High Density and High Melting Points)
+### 8.4.5 选读 · 高密度和高熔点的本质原因 (The Essential Reasons for High Density and High Melting Points)
 过渡元素的高密度源自**紧密堆积的金属晶格**和**较大的原子质量**。它们的原子半径在同一周期中从左到右先减小后略微增大，整体偏小，但原子质量持续增大，导致原子体积小而质量大 → 密度高。
 The high density of transition elements stems from **closely packed metallic crystal lattices** and **large atomic masses**. Their atomic radii in the same period first decrease then slightly increase from left to right, remaining relatively small overall, while atomic mass continues to increase—resulting in small atomic volumes with large masses → high density.
 高熔点的根源在于**金属键强度极大**。过渡金属的金属键不仅涉及 s 电子的离域化，还涉及 d 电子的参与。d 电子可以形成额外的共价性键合成分——**d 轨道重叠**增强了原子间的结合力。因此，破坏过渡金属的金属晶格需要大量热能。钨 (W) 的熔点高达 3422°C，是所有金属中最高的。
@@ -394,7 +404,7 @@ Overall: $$\text{X}_2 + 2\text{Y}^- \rightarrow 2\text{X}^- + \text{Y}_2$$
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
 | 周期与族；同周期由金属性到非金属性 | 由位置预测性质；把同族性质相似与最外层电子、族号与离子电荷对应起来 |
-| 第 I 族（Li、Na、K）的递变 | 描述并预测第 I 族性质（熔沸点下降、密度上升、活泼性上升） |
+| 第 I 族（Li、Na、K）的递变 | 描述并预测第 I 族性质（熔点下降、密度总体上升、活泼性上升） |
 | 第 VII 族的递变；常温常压下的外观 | 描述卤素递变（密度上升、活泼性下降）；Cl₂ 淡黄绿气体、Br₂ 红棕液体、I₂ 灰黑固体 |
 | 卤素置换反应 | 描述并解释置换反应；写出方程式 |
 | 过渡元素的性质 | 密度与熔点较高、化合物有颜色、可作催化剂、可变氧化数（Fe²⁺/Fe³⁺） |

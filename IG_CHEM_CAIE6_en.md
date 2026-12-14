@@ -2,48 +2,27 @@
 
 ---
 
-## 6.1 The Ontological Distinction Between Physical and Chemical Changes
+## Study sequence
 
-### Essential Differences
+1. **Core · Identify the change and describe the data.** Look for a new substance, read the graph axes, and compare initial steepness and final readings separately. Use colour observations for the reversible hydration examples and follow oxygen gain or loss in a simple redox reaction.
+2. **Supplement · Explain with a model.** Use collision frequency and activation energy for rate. Use equal forward and reverse rates for dynamic equilibrium. Keep rate, equilibrium position and the amount finally made distinct.
+3. **Supplement · Apply the model to an unfamiliar system.** Explain one change at a time, using the gas coefficients, the heat of the stated reaction or changes in oxidation number as appropriate.
 
-**Physical changes** alter the **form or state** of a substance but **do not change the chemical composition** at the molecular/atomic level. Core characteristics:
-- Molecular structure remains unchanged
-- No formation or breaking of new chemical bonds
-- Changes are usually reversible
-- Mass, composition, and chemical properties remain unchanged
+## 6.1 Physical and Chemical Changes
 
-**Chemical changes** produce **entirely new substances**. Core characteristics:
-- Old chemical bonds **break** and new chemical bonds **form**
-- Atoms are rearranged
-- Accompanied by energy changes (exothermic or endothermic)
-- Usually irreversible (or require different conditions to reverse)
-- Observable phenomena: color change, gas evolution, precipitate formation, temperature change, light emission, etc.
+**Core · Look for a new substance.** When ice melts, the arrangement and movement of the particles change, and the substance is still H₂O. This is a physical change. When calcium carbonate reacts with dilute hydrochloric acid, carbon dioxide and other new substances form. This is a chemical change.
 
-### Levels of Distinguishing Physical vs Chemical Changes
-
-**Level One — Molecular Level**: In physical changes, molecules remain the same (e.g., ice melting to water — the $\text{H}_2\text{O}$ molecule is always $\text{H}_2\text{O}$); in chemical changes, molecules change (e.g., $\text{H}_2$ reacts with $\text{O}_2$ to form $\text{H}_2\text{O}$ molecules).
-
-**Level Two — Bond Energy Level**: Physical changes involve intermolecular forces (van der Waals forces, hydrogen bonds) that are far weaker than chemical bonds, with small energy changes; chemical changes involve the breaking and forming of covalent/ionic bonds, with large energy changes (typically tens to hundreds of kJ/mol).
-
-**Level Three — Reversibility Level**: Many physical changes can be simply reversed (freezing/melting, evaporation/condensation); chemical changes require entirely different reaction conditions to reverse.
+Use observations to identify what happened. Bubbles in boiling water contain water vapour, still H₂O. In the acid–carbonate reaction, limewater identifies the new substance carbon dioxide. Some chemical reactions are reversible.
 
 ---
 
 ## 6.2 Rate of Reaction
 
+**Core · Describe the effect first.** All else being equal, increasing concentration, compressing reacting gases, increasing the surface area of a solid, raising the temperature or adding a suitable catalyst can increase the rate. Enzymes are biological catalysts. A catalyst is unchanged at the end of the reaction. Compare the steepness of the curves or the time taken to reach the same reading before explaining why.
+
 ### 6.2.1 The Deep Principles of Collision Theory
 
-Collision theory is the **microscopic kinetic foundation** for explaining reaction rates. Its core premises:
-
-**Premise One: Reactions require collisions.** Molecules/ions/atoms must encounter each other in space to interact. However, not all collisions are effective.
-
-**Premise Two: Effective collisions must have enough energy.**
-
-For a collision to be effective, the total kinetic energy of the colliding particles must be at least the **activation energy, $E_a$**, so that bonds in the reactant particles can break.
-
-**Premise Three: Activation energy, $E_a$.** Activation energy is the **minimum energy that colliding particles must have in order to react** — the energy needed to break the bonds in the reactant particles.
-
-**Energy distribution: only fast-enough collisions work.** At a fixed temperature the particles of a system do not all have the same kinetic energy — some move slowly, some move fast. Raising the temperature raises the average kinetic energy and, much more importantly, sharply increases the **proportion of particles whose energy is at least $E_a$**, so the proportion of effective collisions rises. This is why temperature has a far bigger effect on reaction rate than concentration does.
+**Supplement.** Reacting particles must collide and have at least the activation energy $E_a$ for a reaction to occur. To explain the effect of a condition, decide whether it changes the number of particles per unit volume, collision frequency, particle kinetic energy or activation energy. A faster reaction has more successful collisions per unit time.
 
 ### 6.2.2 In-Depth Mechanistic Analysis of Factors Affecting Rate
 
@@ -102,37 +81,19 @@ Regarding **enzymes** as biological catalysts: enzymes exhibit high specificity 
 | Raise the temperature | Increases | Increases |
 | Add a catalyst at constant temperature | Approximately unchanged in the course model | Increases because the alternative pathway has lower activation energy |
 
-### 6.2.3 Deep Principles of Measuring Reaction Rates
+### 6.2.3 Measuring and Reading Rates
 
-The fundamental idea of rate measurement is to track **the change in concentration of a substance over time**. The key is to select a physical quantity that can be monitored **in real-time or intermittently**.
-
-**Method One: Mass Change Method**
-- Principle: If a gaseous product escapes from the reaction, the total mass of the system continuously decreases
-- Data form: mass $m$ vs. time $t$ curve
-- Physical meaning of the curve's slope: $\frac{dm}{dt} \propto \text{reaction rate}$
-- The initial slope is greatest (highest reactant concentration); the slope gradually decreases to zero as the reaction ends
-
-**Method Two: Gas Volume Method**
-- Principle: Use a **gas syringe** or **downward displacement of water** to collect the gas produced
-- Data form: gas volume $V$ vs. time $t$ curve
-- More accurate than the mass method (not affected by air buoyancy)
-
-**Method Three: Turbidity/Color Method**
-- Suitable for reactions accompanied by color changes or precipitate formation
-- Uses a spectrophotometer or visual color comparison
-
-**Principles for Interpreting Rate Curves**:
-- **Curve slope** = instantaneous rate
-- Average rate = $\frac{\Delta \text{(concentration)}}{\Delta t}$
-- Curve becoming **horizontal** indicates the reaction has finished
-- Comparing curves under different conditions: steeper slope = faster rate; shorter time to reach horizontal = faster completion of the reaction
+- **Cumulative gas volume** rises with time. Record it with a gas syringe. Collection over water requires a gas that is sparingly soluble in water.
+- **Mass remaining** falls as gas escapes. Record it with a balance. For a light gas such as hydrogen, volume may be easier to measure reliably because the mass loss can be very small.
+- For an average rate, divide the volume gained or mass lost by the elapsed time. For an instantaneous rate, use the tangent at the specified time. On a mass-remaining graph, take the negative of the gradient to give a positive rate of mass loss.
+- Initial steepness tells you the initial rate. The plateau gives the final reading. A curve with a lower plateau can level off sooner, so compare the initial gradients separately.
 
 #### 6.2.3.1 Comparison Table of Rate-Measuring Methods (high-frequency exam content)
 
 | Method | Quantity measured | Suitable reactions | Apparatus | Advantages | Limitations |
 |---|---|---|---|---|---|
 | **Mass loss method** | Decrease in system mass | Reactions with gas escaping (Mg + acid, CaCO₃ + acid) | Electronic balance + cotton wool | Simple and intuitive; continuous readings | Difficult to read when gas escapes quickly; affected by air buoyancy |
-| **Gas volume method** | Increase in gas volume | Reactions producing gas that is sparingly soluble in water (Mg + acid) | Gas syringe / displacement of water | Highly accurate; V–t curve can be plotted | Gas must be sparingly soluble in water |
+| **Gas volume method** | Increase in gas volume | Gas-producing reactions (Mg + acid) | Gas syringe or collection over water | Sensitive even with light gases | Gas can leak. Collection over water requires low solubility |
 | **Turbidity/colour method** | Precipitate formation or colour change | Sodium thiosulfate + acid (sulfur precipitate); iodine + starch (decolourisation) | Stopwatch + colour comparison | Suitable for precipitation reactions | End-point judged subjectively |
 | **Disappearing cross method** | Time for precipitate to obscure a cross | Na₂S₂O₃ + HCl (S precipitate) | Paper with cross + stopwatch | Simple; low cost | Measures single time points only; needs repeats |
 
@@ -164,6 +125,8 @@ The fundamental idea of rate measurement is to track **the change in concentrati
 
 **Hydrogen peroxide decomposition.** The concentration of H₂O₂ is highest at the start and falls as it reacts, lowering the collision frequency. When decomposition is complete the H₂O₂ has been used up. If a flask with a cotton-wool plug is weighed, its mass decreases as oxygen escapes. For a higher temperature, explain the higher average kinetic energy, higher collision frequency and larger proportion of collisions meeting the activation energy.
 
+**Calculate a rate.** Mass falls from 52.0 g to 51.2 g in 20 s, so the average rate of mass loss is $(52.0-51.2)/20 = 0.040$ g/s. If the tangent at 20 s falls by 0.30 g over 10 s, the rate at that instant is 0.030 g/s. For the distinction between collision frequency and the energy threshold, see the table in 0620/42 Oct–Nov 2024 Q3(e)(iii).
+
 ---
 
 ## 6.3 Reversible Reactions and Chemical Equilibrium
@@ -178,7 +141,7 @@ The symbol $\rightleftharpoons$ represents reversibility, which is fundamentally
 
 Read reversibility from the ⇌ arrow. Read whether the forward reaction is endothermic or exothermic from the sign of its ΔH.
 
-**Hydrated ⇌ anhydrous (limited to copper(II) sulfate and cobalt(II) chloride):** heating blue $\text{CuSO}_4\cdot5\text{H}_2\text{O}$ drives off the water and leaves white anhydrous $\text{CuSO}_4$, and adding water turns it blue again; heating pink $\text{CoCl}_2\cdot6\text{H}_2\text{O}$ gives blue anhydrous $\text{CoCl}_2$, and adding water turns it pink again.
+**Core · Describe the reversible changes.** Heating blue CuSO₄·5H₂O gives white CuSO₄. Adding water restores the blue colour. Heating pink CoCl₂·6H₂O gives blue CoCl₂. Adding water restores the pink colour. Use ⇌ to show reversibility.
 
 ### 6.3.2 The Rigorous Definition of Dynamic Equilibrium
 

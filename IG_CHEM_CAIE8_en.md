@@ -2,6 +2,12 @@
 
 ---
 
+## Study sequence
+
+1. **Core · Locate an element, then deduce a property.** Use proton number, period and group to find the element. For a common simple ion, work out how many electrons are lost or gained before writing its charge.
+2. **Core · Compare groups and predict a reaction.** Recall the appearances of Cl₂, Br₂ and I₂ at r.t.p. and the general trends in Groups I and VII. For displacement, compare the incoming halogen with the halogen in the halide ion. Learn the characteristic properties of transition elements and the full outer shell of noble gases. Helium’s full shell has two electrons.
+3. **Supplement · Read unfamiliar group data and use variable oxidation numbers.** Follow the trend the table actually shows. Use iron(II) and iron(III) to connect Roman numerals, common ions and formulae.
+
 ## 8.1 The Arrangement of Elements — Foundational Principles
 
 > **The Periodic Table is an arrangement of elements in order of increasing atomic number (proton number), with elements sharing similar electron configurations placed in the same column (group), and elements in the same row (period) having the same number of occupied electron shells.**
@@ -49,7 +55,7 @@ Consequently:
 - **Metallic elements (e.g., Group I)**: The tendency to lose electrons increases → reactivity increases
 - **Non-metallic elements (e.g., Group VII)**: The tendency to gain electrons decreases → reactivity decreases
 
-This principle serves as the **unified explanatory framework** for all vertical trends across the periodic table.
+Distance and shielding help explain the reactivity trends discussed here.
 
 ### 8.1.4 Using an Element's Position to Predict Its Properties
 
@@ -69,6 +75,8 @@ It is a **metal**, so its oxide $\text{XO}$ is **basic**; it reacts with water, 
 ---
 
 ## 8.2 Group I — The Alkali Metals
+
+**Core · Use the data in the question.** Li, Na and K are relatively soft metals. Down the group, melting point decreases, reactivity increases and density generally increases. If the table gives 0.97 g/cm³ for Na and 0.86 g/cm³ for K, Na is denser. State the general increase only when asked for the overall trend. See Core 0620/31 May–June 2024 Q2(e–f).
 
 ### 8.2.1 Atomic Structure Characteristics of Alkali Metals
 
@@ -203,7 +211,9 @@ where X is more reactive than Y (higher up in the group).
 
 ## 8.4 Transition Elements
 
-### 8.4.1 Electron Configuration Characteristics of Transition Elements
+**Core · Give the direction of the comparison.** Compared with Group I metals, transition metals generally have higher densities and higher melting points. They form coloured compounds, and both the elements and their compounds can act as catalysts. If melting point is already given and the question asks for two other physical differences, phrase your answer in the direction requested. For Group I metals, write that they are usually softer and less dense. At Supplement, use Fe²⁺ and Fe³⁺ to illustrate variable oxidation numbers. See 0620/43 May–June 2025 Q6(d).
+
+### 8.4.1 Optional background · Electron Configuration Characteristics of Transition Elements
 
 Definition of transition elements: **Elements that have partially filled d-electron subshells** (or whose common ions have partially filled d subshells).
 
@@ -228,7 +238,7 @@ Taking iron (Fe) as an example:
 
 Transition elements and their compounds are excellent catalysts, both as elements and in compounds — iron in the Haber process, platinum in the oxidation of ammonia, and $\text{V}_2\text{O}_5$ in the Contact process for sulfuric acid (where $\text{SO}_2$ is oxidised to $\text{SO}_3$).
 
-### 8.4.5 The Essential Reasons for High Density and High Melting Points
+### 8.4.5 Optional background · The Essential Reasons for High Density and High Melting Points
 
 The high density of transition elements stems from **closely packed metallic crystal lattices** and **large atomic masses**. Their atomic radii in the same period first decrease then slightly increase from left to right, remaining relatively small overall, while atomic mass continues to increase—resulting in small atomic volumes with large masses → high density.
 
@@ -348,7 +358,7 @@ The order is A > C > B, giving chlorine, bromine and iodine. If a question suppl
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
 | Periods and groups; metallic → non-metallic across a period | Predict properties from position; link group similarity to outer electrons and group number to ion charge |
-| Group I trends (Li, Na, K) | Describe and predict Group I properties (m.p. down, density up, reactivity up) |
+| Group I trends (Li, Na, K) | Describe and predict Group I properties (m.p. down, density generally up, reactivity up) |
 | Group VII trends; appearance at r.t.p. | Describe halogen trends (density up, reactivity down); Cl₂ pale yellow-green gas, Br₂ red-brown liquid, I₂ grey-black solid |
 | Halogen displacement | Describe and explain displacement; write the equation |
 | Transition element properties | High density and m.p., coloured compounds, catalysts, variable oxidation number (Fe²⁺/Fe³⁺) |

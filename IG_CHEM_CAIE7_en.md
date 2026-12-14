@@ -2,7 +2,15 @@
 
 ---
 
+## Study sequence
+
+1. **Core · Predict products and observations.** Learn acid + metal, base or carbonate, then use an indicator or gas test to state what you would see. Use pH to compare samples and solubility rules to decide which material to keep.
+2. **Core · Prepare and isolate a soluble salt.** Choose the route from the starting materials. Use titration with an alkali, or a suitable excess solid followed by filtration. Concentrate the salt solution, cool, filter and dry the crystals.
+3. **Supplement · Explain and combine.** Describe proton transfer and acid dissociation, classify amphoteric oxides, and prepare an insoluble salt by precipitation. Apply Topic 3 mole ratios when a titration or hydrate question supplies numerical data.
+
 ## 7.1 Properties of Acids and Bases and Their Theoretical Framework
+
+**Core · Predict products, then state observations.** Magnesium and dilute hydrochloric acid give magnesium chloride and hydrogen, with fizzing. Calcium carbonate and dilute hydrochloric acid give calcium chloride, water and carbon dioxide, also with fizzing. Test hydrogen with a lighted splint for a squeaky pop and carbon dioxide with limewater for a milky appearance.
 
 ### 7.1.1 Characteristic Properties of Acids and Their Molecular-Level Explanation
 
@@ -30,7 +38,9 @@ $$\text{CO}_3^{2-} + 2\text{H}^+ \rightarrow \text{H}_2\text{CO}_3 \rightarrow \
 
 The evolution of bubbles ($\text{CO}_2$) is the characteristic sign of this reaction.
 
-### 7.1.2 The Principle of Indicator Color Change
+**Core · Read the indicator colours first.** Litmus is red in acid and blue in alkali. Methyl orange is red in acid and yellow in alkali. Thymolphthalein is colourless in acid and blue in sufficiently alkaline solution. When titrating an alkaline solution with acid using thymolphthalein, the end-point change is blue to colourless. Check which solution is in the burette. See 0620/43 Oct–Nov 2024 Q4(a).
+
+### 7.1.2 Optional background · The Principle of Indicator Color Change
 
 Acid-base indicators are **weak organic acids or bases** whose **molecular form ($\text{HIn}$)** and **ionic form ($\text{In}^-$)** have different colors.
 
@@ -172,25 +182,17 @@ The coefficient 2 accounts for both nitrate groups in the salt and both hydrogen
 
 ## 7.3 Preparation of Salts — Solubility and Reaction Pathways
 
-### 7.3.1 The Underlying Logic of Solubility Rules
+**Check the target salt's solubility, then decide what to keep.**
 
-Solubility rules derive from the competition between the **lattice energy** of ions and their **hydration energy**.
+| Target and starting materials | Method | What to keep after filtration |
+|---|---|---|
+| Soluble salt from acid and alkali | Find the volumes by titration and mix them again without indicator | Keep the crystals after cooling |
+| Soluble salt from acid and a suitable solid | Add excess metal, insoluble base or insoluble carbonate, then filter | Keep the first filtrate. Concentrate and cool it, then filter again and keep the crystals |
+| Insoluble salt from two soluble reagents (Supplement) | Mix to form a precipitate, then filter | Keep the residue, wash it with distilled water and dry it |
 
-**The thermodynamics behind the rules**:
+For BaSO₄, mix BaCl₂(aq) and Na₂SO₄(aq). BaSO₄ is in the residue and NaCl stays in solution. Washing the residue with distilled water removes soluble salts trapped with the solid. See 0620/43 May–June 2024 Q5(a) and 0620/42 Oct–Nov 2025 Q3(f).
 
-Dissolution process:
-
-$$\text{Ionic solid} \xrightarrow{\text{(1) Lattice energy}} \text{Individual ions} \xrightarrow{\text{(2) Hydration energy}} \text{Hydrated ions in solution}$$
-
-- **Lattice energy**: must be overcome (endothermic)
-- **Hydration energy**: energy is released (exothermic)
-- **Net energy** = Hydration energy - Lattice energy
-
-Whether a salt is soluble or not is decided by the **general solubility rules for salts** (empirical rules summarised from experiment), not by the sign of a single net-energy term — a net-energy argument on its own cannot predict solubility.
-
-**Reasons behind specific rules** (using chlorides as an example):
-- Most chlorides are soluble: $\text{Cl}^-$ has a moderate radius and a relatively large hydration energy
-- $\text{AgCl}$ and $\text{PbCl}_2$ are the recognised **exceptions** to "chlorides are soluble"; they are quoted as facts of the solubility rules, with no polarisation/energy explanation required at this level
+### 7.3.1 Solubility Rules
 
 | Salt | Solubility rule |
 |------|-----------------|
@@ -200,6 +202,8 @@ Whether a salt is soluble or not is decided by the **general solubility rules fo
 | sulfates | soluble, except barium, calcium and lead |
 | carbonates | insoluble, except sodium, potassium and ammonium |
 | hydroxides | insoluble, except sodium, potassium, ammonium and calcium (partially) |
+
+**Optional background · Dissolving ionic solids.** Separating the ions in a lattice requires energy. Hydrating the ions releases energy. Other factors also affect solubility, so use the empirical rules above for course questions.
 
 ### 7.3.2 Principles of Preparing Soluble Salts
 
@@ -301,7 +305,7 @@ A blue anhydrous chloride that turns pink with water points to CoCl₂, so the m
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 
-Every strong acid supplies $\text{H}^+$ and every strong base supplies $\text{OH}^-$; the **spectator ions** take no part. This one equation therefore describes **all** strong acid–strong base neutralisations — the equation itself is discussed again in §7.5.1.
+Use this net ionic equation when H⁺ from the acid and OH⁻ from the alkali combine to form water. Cancel unchanged spectator ions.
 
 **Application dimensions of neutralisation**:
 - Laboratory preparation of salts
@@ -420,7 +424,7 @@ The ammonia produced has a **characteristic pungent smell** and turns **damp red
 
 ## 7.6 The Chemical Principle and Colour-Change Mechanism of Acid-Base Indicators
 
-### 7.6.1 The General Principle of Indicators
+### 7.6.1 Optional background · The General Principle of Indicators
 
 All acid-base indicators are **weak organic acids** (or weak organic bases) whose molecular form ($\text{HIn}$) and ionic form ($\text{In}^-$) have **different colours**. The colour of the indicator depends on the $\text{H}^+$ concentration in the solution:
 

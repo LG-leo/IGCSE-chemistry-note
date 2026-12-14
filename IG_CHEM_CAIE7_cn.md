@@ -2,7 +2,15 @@
 
 ---
 
+## 学习顺序
+
+1. **Core · 预测产物并描述现象。** 先掌握酸与金属、碱及碳酸盐的反应，再用指示剂颜色或气体检验写出可观察的现象。用 pH 比较样品，用溶解性规则判断应保留哪一部分。
+2. **Core · 选择制法并分离可溶盐。** 根据起始物选实验路线。酸与碱溶液用滴定，酸与合适的固体反应时加过量固体再过滤。浓缩盐溶液、冷却、过滤并干燥晶体。
+3. **Supplement · 解释并跨章应用。** 用质子转移和解离程度解释酸碱性质，判断两性氧化物，用沉淀法制不溶盐。滴定或水合物题给出数值时，再用 Topic 3 的摩尔比。
+
 ## 7.1 酸碱的特性与理论体系 (Properties of Acids and Bases and Their Theoretical Framework)
+
+**Core · 先判产物，再写现象。** 镁与稀盐酸生成氯化镁和氢气，可观察到冒泡。碳酸钙与稀盐酸生成氯化钙、水和二氧化碳，也会冒泡。要鉴别气体，氢气用点燃的木条听爆鸣声，二氧化碳用石灰水看是否变浑浊。
 
 ### 7.1.1 酸的特征性质及其分子层面解释 (Characteristic Properties of Acids and Their Molecular-Level Explanation)
 酸之所以表现出化学活性，核心在于它们能提供 **$\text{H}^+$ 离子（质子）**。
@@ -28,7 +36,9 @@ $$\text{CO}_3^{2-} + 2\text{H}^+ \rightarrow \text{H}_2\text{CO}_3 \rightarrow \
 气泡（$\text{CO}_2$）的放出是该反应的显著特征。
 The evolution of bubbles ($\text{CO}_2$) is the characteristic sign of this reaction.
 
-### 7.1.2 指示剂的显色原理 (The Principle of Indicator Color Change)
+**Core · 先会读指示剂颜色。** 石蕊遇酸呈红色、遇碱呈蓝色。甲基橙遇酸呈红色、遇碱呈黄色。百里酚酞（thymolphthalein）遇酸呈无色、在足够强的碱性条件下呈蓝色。若从碱溶液开始加酸，用百里酚酞时终点颜色变化为蓝色 → 无色。作答前先看题目把哪一种溶液装进滴定管。真题参照 0620/43 Oct–Nov 2024 Q4(a)。
+
+### 7.1.2 选读 · 指示剂的显色原理 (The Principle of Indicator Color Change)
 酸碱指示剂是**弱有机酸或弱碱**，其**分子形式（$\text{HIn}$）**与**离子形式（$\text{In}^-$）**具有不同的颜色。
 Acid-base indicators are **weak organic acids or bases** whose **molecular form ($\text{HIn}$)** and **ionic form ($\text{In}^-$)** have different colors.
 在酸性溶液中，$\text{H}^+$ 浓度高，平衡向左移动，以分子形式（$\text{HIn}$）为主，显示颜色 A：
@@ -175,28 +185,17 @@ ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
 
 ## 7.3 盐的制备——溶解性与反应路径 (Preparation of Salts — Solubility and Reaction Pathways)
 
-### 7.3.1 溶解度规则的底层逻辑 (The Underlying Logic of Solubility Rules)
-溶解度规则源于**离子间的晶格能**与**水合能**之间的竞争。
-Solubility rules derive from the competition between the **lattice energy** of ions and their **hydration energy**.
-**规则背后的热力学**：
-**The thermodynamics behind the rules**:
-溶解过程：
-Dissolution process:
-$$\text{Ionic solid} \xrightarrow{\text{(1) Lattice energy}} \text{Individual ions} \xrightarrow{\text{(2) Hydration energy}} \text{Hydrated ions in solution}$$
-- **晶格能**：需要克服（吸热）
-- **水合能**：释放能量（放热）
-- **净能量** = 水合能 - 晶格能
-- **Lattice energy**: must be overcome (endothermic)
-- **Hydration energy**: energy is released (exothermic)
-- **Net energy** = Hydration energy - Lattice energy
-溶解度由**盐的通用溶解度规则**（由实验归纳的经验规则）决定，而不是由某个“净能量”的正负决定——单靠能量判据无法判断是否可溶。
-Whether a salt is soluble or not is decided by the **general solubility rules for salts** (empirical rules summarised from experiment), not by the sign of a single net-energy term — a net-energy argument on its own cannot predict solubility.
-**具体规则的形成原因**（以氯盐为例）：
-- 大多数氯化物可溶：$\text{Cl}^-$ 半径适中，水合能较大
-- $\text{AgCl}$ 与 $\text{PbCl}_2$ 是“氯化物可溶”规则的**公认例外**，按溶解度规则直接记忆即可，本阶段不需要极化/晶格能的解释
-**Reasons behind specific rules** (using chlorides as an example):
-- Most chlorides are soluble: $\text{Cl}^-$ has a moderate radius and a relatively large hydration energy
-- $\text{AgCl}$ and $\text{PbCl}_2$ are the recognised **exceptions** to "chlorides are soluble"; they are quoted as facts of the solubility rules, with no polarisation/energy explanation required at this level
+**先查目标盐溶不溶，再决定过滤保留什么。**
+
+| 目标与起始物 | 方法 | 过滤后保留 |
+|---|---|---|
+| 可溶盐，酸 + 碱溶液 | 滴定确定体积，按同样体积重新混合且不加指示剂 | 冷却结晶后保留晶体 |
+| 可溶盐，酸 + 合适的固体 | 加过量金属、不溶性碱或不溶性碳酸盐，再过滤 | 首次过滤保留滤液。浓缩并冷却结晶后，再过滤保留晶体 |
+| 不溶盐，两种可溶试剂（Supplement） | 混合形成沉淀，再过滤 | 保留滤渣，用蒸馏水洗涤再干燥 |
+
+例如要制备 BaSO₄，可混合 BaCl₂(aq) 和 Na₂SO₄(aq)。生成的 BaSO₄ 在滤渣中，NaCl 留在溶液中。用蒸馏水洗滤渣可除去残留的可溶盐。真题参照 0620/43 May–June 2024 Q5(a) 和 0620/42 Oct–Nov 2025 Q3(f)。
+
+### 7.3.1 溶解性通则 (Solubility Rules)
 
 | 盐类 | 溶解性规律 |
 |------|-----------|
@@ -215,6 +214,8 @@ Whether a salt is soluble or not is decided by the **general solubility rules fo
 | sulfates | soluble, except barium, calcium and lead |
 | carbonates | insoluble, except sodium, potassium and ammonium |
 | hydroxides | insoluble, except sodium, potassium, ammonium and calcium (partially) |
+
+**选读 · 离子固体溶解。** 分开晶格中的离子需要能量，水合时释放能量。溶解性还受到其他因素影响，课程题目使用上表的经验规则。
 
 ### 7.3.2 可溶性盐的制备原理 (Principles of Preparing Soluble Salts)
 **方法一：酸 + 碱（滴定法）**
@@ -357,8 +358,8 @@ The **•** here does not represent a multiplication sign for a chemical bond, b
 
 ### 7.3.5 中和反应的离子方程式 (The Ionic Equation for Neutralisation)
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
-强酸都提供 $\text{H}^+$，强碱都提供 $\text{OH}^-$，**旁观离子**不参与反应；因此这一个方程式可代表所有强酸-强碱中和，详见 §7.5.1。
-Every strong acid supplies $\text{H}^+$ and every strong base supplies $\text{OH}^-$; the **spectator ions** take no part. This one equation therefore describes **all** strong acid–strong base neutralisations — the equation itself is discussed again in §7.5.1.
+当酸提供的 H⁺ 与碱溶液提供的 OH⁻ 直接生成水时，用这条净离子方程式。把未发生变化的旁观离子约去。
+Use this net ionic equation when H⁺ from the acid and OH⁻ from the alkali combine to form water. Cancel unchanged spectator ions.
 **中和反应的应用维度**：
 - 实验室制备盐类
 - 农业中调节土壤 pH（用石灰中和酸性土壤）
@@ -453,7 +454,7 @@ Understanding the **universality** of the following ionic equations is the key t
 
 ### 7.5.1 中和反应（强酸 + 强碱） (Neutralisation (Strong Acid + Strong Base))
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
-这是化学中最简洁、最重要的离子方程式。任何强酸（提供 $\text{H}^+$）和任何强碱（提供 $\text{OH}^-$）混合，净反应都是质子与氢氧根的结合。
+以盐酸和氢氧化钠溶液为例，Na⁺ 和 Cl⁻ 是旁观离子，净反应是 H⁺ 与 OH⁻ 结合。
 This is the simplest and most important ionic equation in chemistry. Mixing any strong acid (providing $\text{H}^+$) with any strong base (providing $\text{OH}^-$), the net reaction is the combination of proton and hydroxide ion.
 
 ### 7.5.2 酸 + 金属氧化物 (Acid + Metal Oxide)
@@ -487,7 +488,7 @@ The ammonia produced has a **characteristic pungent smell** and turns **damp red
 
 ## 7.6 酸碱指示剂的化学原理与变色机制 (The Chemical Principle and Colour-Change Mechanism of Acid-Base Indicators)
 
-### 7.6.1 指示剂的通用原理 (The General Principle of Indicators)
+### 7.6.1 选读 · 指示剂的通用原理 (The General Principle of Indicators)
 所有酸碱指示剂都是**弱有机酸**（或弱有机碱），其分子形式（$\text{HIn}$）与离子形式（$\text{In}^-$）具有**不同的颜色**。指示剂的变色取决于溶液中的 $\text{H}^+$ 浓度：
 All acid-base indicators are **weak organic acids** (or weak organic bases) whose molecular form ($\text{HIn}$) and ionic form ($\text{In}^-$) have **different colours**. The colour of the indicator depends on the $\text{H}^+$ concentration in the solution:
 $$\text{HIn}(aq) \rightleftharpoons \text{H}^+(aq) + \text{In}^-(aq)$$

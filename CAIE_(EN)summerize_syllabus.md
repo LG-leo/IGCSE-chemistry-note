@@ -287,6 +287,8 @@ Compared to gasoline/petrol engines, fuel cells offer advantages: water as the o
 
 **Endothermic Reaction**: **Absorbs** thermal energy from the surroundings, causing a decrease in the temperature of the surroundings. $\Delta H$ is **positive**.
 
+**Core · Read a pathway diagram.** Products below reactants indicate an exothermic reaction. Products above reactants indicate an endothermic reaction. At Supplement, draw ΔH from reactant to product level and Eₐ from reactant level to the peak.
+
 **Enthalpy Change ($\Delta H$)**:
 
 $$\Delta H = H_{\text{products}} - H_{\text{reactants}}$$
@@ -321,10 +323,7 @@ $$\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 
 ### Collision Theory
 
-Three requirements for a reaction to occur:
-1. Particles must **collide**
-2. Collisions must have the **correct orientation**
-3. Colliding particles must have kinetic energy $\geq E_a$
+**Supplement.** Particles must collide and have at least the activation energy $E_a$ to react. Use particles per unit volume, collision frequency, kinetic energy and activation energy to explain changes in rate.
 
 ### Factors Affecting Reaction Rate
 
@@ -332,11 +331,13 @@ Three requirements for a reaction to occur:
 
 **Pressure (gases)**: Higher pressure → smaller gas volume → higher particle density → higher collision frequency → faster rate
 
-**Temperature**: Higher temperature → higher average particle kinetic energy → more particles with energy $\geq E_a$ → higher proportion of effective collisions → much faster rate (approximately doubles every 10°C rise)
+**Temperature**: Higher temperature → higher average particle kinetic energy → more frequent collisions and a larger proportion meeting $E_a$ → more successful collisions per second → faster rate
 
 **Surface Area (solids)**: Larger surface area → more exposed particles → higher collision frequency → faster rate
 
 **Catalyst**: Lowers the **activation energy ($E_a$)** → more particles have energy $\geq E_a$ → faster rate. The catalyst is **unchanged** at the end of the reaction.
+
+**Core · Read a rate graph.** Check the vertical axis. Use the gradient for gas volume and the negative gradient for rate of mass loss on a mass-remaining graph. Read the final amount from the plateau and identify the limiting reactant before comparing plateaus.
 
 ## 6.2 Reversible Reactions and Chemical Equilibrium
 
@@ -433,11 +434,7 @@ $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\tex
 
 ## 7.3 The pH Scale
 
-pH measures the **concentration of hydrogen ions**:
-
-$$\text{pH} = -\log_{10}[\text{H}^+]$$
-
-Where $[\text{H}^+]$ is in mol/dm³.
+Compare universal indicator paper with a colour chart to estimate pH. A lower pH indicates a higher hydrogen-ion concentration.
 
 - pH < 7: Acidic
 - pH = 7: Neutral
@@ -459,6 +456,8 @@ Where $[\text{H}^+]$ is in mol/dm³.
 
 **Insoluble salts** preparation: **Precipitation**
 
+**Isolation.** Keep the filtrate after removing excess solid when preparing a soluble salt. Concentrate it, cool it, then filter and dry the crystals. In precipitation, keep the solid residue, wash it with distilled water and dry it.
+
 ### General Solubility Rules
 
 - Sodium, potassium, and ammonium salts: all soluble
@@ -466,7 +465,7 @@ Where $[\text{H}^+]$ is in mol/dm³.
 - Chlorides: soluble (except $\text{AgCl}, \text{PbCl}_2$)
 - Sulfates: soluble (except $\text{BaSO}_4, \text{CaSO}_4, \text{PbSO}_4$)
 - Carbonates: insoluble (except $\text{Na}_2\text{CO}_3, \text{K}_2\text{CO}_3, (\text{NH}_4)_2\text{CO}_3$)
-- Hydroxides: insoluble (except $\text{NaOH}, \text{KOH}, \text{NH}_4\text{OH}$, and $\text{Ca(OH)}_2$ partially soluble)
+- Hydroxides: insoluble (except sodium, potassium and ammonium hydroxides, and partially soluble calcium hydroxide)
 
 ## 7.6 Water of Crystallisation
 
@@ -486,12 +485,12 @@ Elements are arranged in **periods** and **groups** in order of **increasing ato
 
 **Down a Group**: Elements in the same group have the **same number of outer shell electrons**, therefore **similar chemical properties**.
 
-- Groups I-VII: The group number = number of outer shell electrons = common charge of the ion formed
+- For main-group atoms in Groups I–VII, the group number gives the outer-shell electron count. Work out the charge of a common simple ion from electron loss or gain, as in Mg²⁺ and Cl⁻.
 - The number of occupied electron shells = the period number
 
 ## 8.2 Group I — The Alkali Metals
 
-Trends down the group: **Melting point decreases, density increases, reactivity increases**
+Li, Na and K are relatively soft metals. Down the group, melting point decreases and reactivity increases. Density generally increases, with K less dense than Na.
 
 Why reactivity increases: Atomic radius increases, the outer electron is further from the nucleus and less tightly held, making it easier to lose.
 

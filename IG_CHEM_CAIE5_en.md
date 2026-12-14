@@ -2,11 +2,19 @@
 
 ---
 
+## Study sequence
+
+1. **Core · Read a temperature change and a pathway diagram (5.1.1–3).** A warmer surrounding means heat was transferred to it. In an exothermic profile the products lie below the reactants.
+2. **Supplement · Draw and label the diagram (5.1.4–6).** Use the reactant level as the starting point for both arrows. Measure ΔH to the product level and the forward activation energy to the peak.
+3. **Supplement · Count bonds and calculate (5.1.7–8).** Balance the equation, count each bond type with its coefficient, then subtract the energy released from the energy absorbed. Use the same balance to find an unknown bond energy.
+
 ## 5.1 The Nature of Energy in Chemical Reactions
+
+**Start with the temperature change.** If the mixture in a reaction cup warms from 21°C to 28°C, the reaction transfers thermal energy to its surroundings and is exothermic. A fall from 21°C to 16°C shows that the reaction takes in thermal energy from its surroundings and is endothermic. State the direction of energy transfer in your answer.
 
 ### 5.1.1 Chemical Energy: Potential Energy Hidden in Chemical Bonds
 
-Every change in the universe involves the **transformation of energy**. The energy involved in chemical reactions is primarily stored within **chemical bonds**, in the form of **chemical potential energy**.
+In a chemical reaction, atoms are rearranged. Compare the energies of the reactants and products, then use the energy absorbed in breaking bonds and the energy released in forming bonds to explain the difference.
 
 To build the correct physical picture, we must understand:
 
@@ -101,7 +109,7 @@ Key differences:
 
 $$E_a = E_{\text{top of the barrier}} - E_{\text{reactants}}$$
 
-**Use the same profile in reverse.** The reverse reaction starts at the original product level and climbs to the same peak. Hence ΔH(reverse) = −ΔH(forward) and Eₐ(reverse) = Eₐ(forward) − ΔH(forward). In the diagram exercise above, reverse ΔH is +35 kJ/mol and reverse Eₐ is 90 − (−35) = +125 kJ/mol. Include both plus signs when asked for signed values.
+**Use the same profile in reverse.** The reverse reaction starts at the original product level and climbs to the same peak. Hence ΔH(reverse) = −ΔH(forward) and Eₐ(reverse) = Eₐ(forward) − ΔH(forward). In the diagram exercise above, reverse ΔH is +35 kJ/mol and reverse Eₐ is 90 − (−35) = +125 kJ/mol. Include both plus signs when asked for signed values. See 0620/42 Feb–Mar 2026 Q4.
 
 ### 5.4.2 Why is Activation Energy Necessary?
 
@@ -206,6 +214,8 @@ Adding the two steps gives the same overall change (the route taken does not mat
 
 $$\Delta H = \Delta H_1 + \Delta H_2 = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 
+**Find one unknown bond energy (Supplement).** For H₂ + Cl₂ → 2HCl, the bonds broken require 678 kJ/mol in total and ΔH is −184 kJ/mol. Let the H–Cl bond energy be $x$. Then $-184 = 678 - 2x$, so $x = 431$ kJ/mol. The two bonds release 862 kJ/mol in total, so divide this by two. See 0620/42 Oct–Nov 2023 Q5(c).
+
 ### 5.5.5 Understanding the Formula Through Physical Intuition
 
 **Worked example**: consider the reaction between hydrogen and chlorine to form hydrogen chloride:
@@ -234,7 +244,7 @@ $\Delta H < 0$, so this reaction is **exothermic**.
 
 ---
 
-## 5.6 The Macroscopic Impact and Applications of Energy Change
+## 5.6 Optional background · Applications of Energy Changes
 
 ### 5.6.1 Practical Significance of Exothermic Reactions
 
