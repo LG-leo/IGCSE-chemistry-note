@@ -24,7 +24,7 @@
 
 Cambridge IGCSE Chemistry 0620（2026–2028 考纲）的**深度原理笔记 + 备考专项**，中英两版并行。
 写法偏"为什么"而不是罗列事实：先讲清微观机理和公式是怎么来的，再落到考场上怎么用。
-全文用了近 6 500 处公式（`$…$` 行内、`$$…$$` 独立），网页版由本地托管 MathJax 渲染。
+全文用了 4 800+ 处公式（`$…$` 行内、`$$…$$` 独立；2026-12-15 跑 `build_docs.py --check` 实测：717 个独立块 + 4 107 处行内），网页版由本地托管 MathJax 渲染。
 
 Deep-principles notes plus exam-skill drills for Cambridge IGCSE Chemistry 0620 (2026–2028 syllabus),
 in parallel **Chinese and English** editions: mechanism first, then how it shows up in the exam paper.
@@ -91,7 +91,7 @@ AO2 = *Handling information and problem-solving*。`IG_CHEM_EXAM_AO2_*` 按"桥�
 
 | 用途 | 文件 |
 |---|---|
-| 考点总清单（双语 Key Points checklist，346 行） | `IG_CAIE_CHEMISTRY_KEY_POINT.md` |
+| 考点总清单（双语 Key Points checklist，356 行） | `IG_CAIE_CHEMISTRY_KEY_POINT.md` |
 | 选择题陷阱 50 题（Paper 1/2） | `IG_CAIE_CHEMISTRY_MCQ_TRAPS_cn.md` / `IG_CAIE_CHEMISTRY_MCQ_TRAPS_en.md` |
 | 有机推断专项（未知化合物策略 + 练习） | `IG_CAIE_CHEMISTRY_ORGANIC_DEDUCTION_cn.md` / `IG_CAIE_CHEMISTRY_ORGANIC_DEDUCTION_en.md` |
 | Paper 6 模拟卷（完整试卷 + Mark Scheme） | `IG_CAIE_CHEMISTRY_P6_MOCK_cn.md` / `IG_CAIE_CHEMISTRY_P6_MOCK_en.md` |
