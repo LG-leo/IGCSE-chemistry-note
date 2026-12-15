@@ -81,9 +81,11 @@ Differences between molten state and aqueous state electrolytes:
 
 | Electrolyte | Cathode product and observation | Anode product and observation |
 |---|---|---|
-| Molten PbBr₂ | Lead, silvery-grey droplets | Bromine, red-brown vapour |
+| Molten PbBr₂ | Lead, **shiny grey solid** (MS: `grey solid`) | Bromine, red-brown vapour |
 | Concentrated aqueous NaCl | Hydrogen, colourless bubbles | Chlorine, yellow-green gas |
 | Dilute H₂SO₄ | Hydrogen, colourless bubbles | Oxygen, colourless bubbles |
+
+> Every "observation" cell above must use the scheme's own words: `bubbles` (`0620_s25_ms_42` 3(b)(iii) — that single word carries 1 mark), `(pale) yellow-green` (`0620_m26_ms_42` 3(a)(ii)), `(shiny) grey solid`, `pink solid`. Full table: `IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md` C.11.
 
 **Core electroplating.** The object being plated is the cathode and the electrolyte supplies ions of the coating metal. In a cell with a soluble anode, that anode is made of the coating metal. Electroplating improves appearance or corrosion resistance. See §4.1.8 for a worked setup.
 
@@ -179,7 +181,8 @@ Oxidation occurs at the anode. Which anions lose electrons depends on their **te
 
 **General rule**:
 
-An example at an inert anode is 2Br⁻ → Br₂ + 2e⁻. In some aqueous electrolytes, oxygen forms at the anode.
+$2\text{X}^- \rightarrow \text{X}_2 + 2e^- \quad (\text{X} = \text{Cl, Br, I}) \qquad 4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2(g) + 4e^-$
+An example at an inert anode is 2Br⁻ → Br₂ + 2e⁻. In some aqueous electrolytes, oxygen forms at the anode. **Concentration decides halogen vs oxygen**: concentrated halide solution -> halogen; dilute solution -> water/OH⁻ is oxidised to O₂ (`0620_s26_ms_41` 5(a)(iv) M2 accepts `(the solution is) dilute`).
 
 That is: at the anode, either a **non-metal element** (such as a halogen) is evolved or **oxygen gas** is evolved.
 
@@ -248,7 +251,8 @@ Water can react directly at electrodes. H⁺ in acidic solution and OH⁻ in alk
 
 #### The Principle of Cathode Discharge Order
 
-Reduction at the cathode may deposit a metal or produce hydrogen. In acid, write hydrogen formation as H⁺ gaining electrons. In neutral or alkaline solution, write it as reduction of water.
+Reduction at the cathode may deposit a metal or produce hydrogen. **When hydrogen is formed, write H⁺ gaining electrons by default**: $2\text{H}^+ + 2e^- \rightarrow \text{H}_2$.
+> Mark-scheme wording: `0620_s24_ms_41` 3(c)(ii) M1 is literally `H⁺ + e⁻ on left hand side` (`0620_s25_ms_22` Q11 is also keyed to the H⁺ version). The water version `2H₂O + 2e⁻ → H₂ + 2OH⁻` is only for when the question has already given H₂O/OH⁻ **or** that paper explicitly allows it (`0620_s26_ms_41` 5(a)(iii) accepts it as a `Special case`). Do not treat it as the standard neutral-solution answer.
 
 A qualitative analysis can be derived from the **Reactivity Series**:
 
@@ -312,7 +316,8 @@ In the course examples Na, K and Mg are more reactive than hydrogen, while Cu an
 
 $$\text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l)$$
 
-**Observation**: silvery-grey molten lead appears at the cathode (liquid lead, since the reaction temperature is above lead's melting point).
+**Observation**: a **shiny grey solid** deposits at the cathode (answer `(shiny) grey solid`).
+> `0620_w23_ms_42` 4biv accepts exactly `(shiny) grey AND solid`. Even though the melt is above lead's melting point, do **not** put molten/liquid in the answer line. Writing $\text{Pb}(l)$ in the half-equation is a separate matter — that describes the phase at the electrolysis temperature.
 
 **Anode reaction** — $\text{Br}^-$ loses electrons and is oxidised to bromine molecules:
 
@@ -402,19 +407,26 @@ Cu lies below H in the reactivity series, so $\text{Cu}^{2+}$ gains electrons mo
 
 $$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
 
-**Observation**: red-brown copper metal deposits on the cathode; the blue colour of the solution gradually fades.
+**Observation**: a **pink solid** of copper deposits on the cathode; the blue colour of the solution gradually fades.
+> The scheme wording is **pink** (`0620_w24_ms_41` 3(e)(iv) = `pink AND solid`; the question paper `0620_w24_qp_43` itself writes `pink-brown solid`). Avoid purple-red.
 
 **Anode competition**: $\text{SO}_4^{2-}$ vs $\text{OH}^-$
 
-Sulfate is a spectator ion in these conditions. Water is oxidised at the inert anode.
+Sulfate is a spectator ion in these conditions; **OH⁻ from water is oxidised at the inert anode**.
 
-**Actual anode reaction**:
+**Actual anode reaction (write this one)**:
+
+$$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
+
+> **Mark-scheme wording**: `0620_s25_ms_42` 3(b)(iv) awards its three marks on this equation — M1 = `any negatively charged OH species losing electrons`, or `H₂O + O₂ as only products on RHS`; `0620_w24_ms_43` 2(b)(ii) M1 is `OH⁻ AND e⁻`. With the H⁺ version the OH⁻ condition for M1 is not met. **Default to the OH⁻ form for this system.**
+
+Use the equivalent form below only if the question has already given H⁺ **or** you need an acidic overall equation:
 
 $$2\text{H}_2\text{O}(l) \rightarrow \text{O}_2(g) + 4\text{H}^+(aq) + 4e^-$$
 
-**Observation**: colourless bubbles (oxygen) at the anode.
+**Observation**: colourless bubbles (oxygen) at the anode. Mark point: **bubbles** (`0620_s25_ms_42` 3(b)(iii), 1 mark for that word alone).
 
-Double the cathode equation and add the anode equation to cancel 4e⁻. The anode produces H⁺, which explains the increase in acidity.
+Double the cathode equation and add the anode equation to cancel 4e⁻. The anode consumes OH⁻ (equivalent to producing H⁺), which explains the increase in acidity.
 
 **Overall equation**:
 
@@ -428,7 +440,7 @@ Note: $\text{H}_2\text{SO}_4$ gradually forms in the solution, so the solution b
 
 | Aqueous CuSO₄ | Cathode | Anode | Solution |
 |---|---|---|---|
-| Graphite electrodes | Red-brown copper deposits and mass increases | Bubbles of oxygen | Blue colour fades |
+| Graphite electrodes | **Pink copper** deposits (MS: `pink AND solid`), mass increases | Bubbles of oxygen | Blue colour fades |
 | Copper electrodes | Copper deposits and mass increases | Copper dissolves and mass decreases | Blue colour remains approximately constant in the ideal case |
 
 With copper electrodes, 2 mol of electrons transferred corresponds to 1 mol of copper dissolving at the anode and 1 mol depositing at the cathode.
@@ -631,9 +643,7 @@ Fuel cells convert chemical energy directly into electrical energy, **bypassing 
 
     Platinum (Pt) catalysts are extremely expensive and are easily poisoned by $\text{CO}$ (if the hydrogen contains $\text{CO}$ impurities).
 
-4. **Lack of infrastructure**
-
-    The availability of hydrogen refuelling stations affects where the vehicles can be used.
+4. **Lack of infrastructure** — few hydrogen refuelling stations; the availability of stations affects where the vehicles can be used (MS wording: `fewer (hydrogen) filling stations`, `0620_w24_ms_41` 5(a)(ii)). The same scheme also accepts `hydrogen needs to be stored at high pressure`, `hydrogen hard to store`, `heavy tanks needed to store hydrogen` and `less efficient`.
 
 
 **Disadvantages of Petrol Engines**: Non-renewable, pollutant emissions, low efficiency, depletion of fossil fuels.
@@ -710,8 +720,8 @@ These three types of electrochemical devices form a complete electrochemical sys
 
 | Step | Operation | Observation | Principle |
 |------|------|------|------|
-| 1 | Insert the two graphite electrodes into the $\text{CuSO}_4$ solution and switch on the DC supply (about 6 V), collecting a sample of the anode gas during electrolysis | A **red solid** gradually appears on the cathode; **bubbles** appear at the anode | $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}(s)$ (cathode reduction); $4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + 4e^-$ (anode oxidation) |
-| 2 | After electrolysing for a while, switch off and remove the cathode | The cathode is coated with a **purple-red layer of copper** | The deposition of copper proves $\text{Cu}^{2+}$ is reduced at the cathode |
+| 1 | Insert the two graphite electrodes into the $\text{CuSO}_4$ solution and switch on the DC supply (about 6 V), collecting a sample of the anode gas during electrolysis | A **pink solid** gradually appears on the cathode; **bubbles** appear at the anode (mark point is often just `bubbles`) | $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}(s)$ (cathode reduction); $4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + 4e^-$ (anode oxidation) |
+| 2 | After electrolysing for a while, switch off and remove the cathode | The cathode is coated with a **pink layer of copper** (MS: pink) | The deposition of copper proves $\text{Cu}^{2+}$ is reduced at the cathode |
 | 3 | Test a collected sample of the anode gas with a **glowing splint** | The splint **relights** | Confirms that the gas produced at the anode is oxygen |
 | 4 | Observe the colour of the solution | The blue colour **fades gradually** | $\text{Cu}^{2+}$ concentration falls as it is deposited |
 
@@ -759,7 +769,7 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 **Key points**:
 1. Heat solid $\text{PbBr}_2$ in a crucible until it melts (melting point about 373°C)
 2. Insert the graphite electrodes into the molten $\text{PbBr}_2$ and switch on the DC supply
-3. Cathode (negative): **silvery-grey droplets** appear (lead is dense and sinks to the bottom)
+3. Cathode (negative): a **shiny grey solid** appears (lead is dense and sinks to the bottom; answer `grey solid`, see `0620_w23_ms_42` 4biv)
 4. Anode (positive): a **red-brown gas** is produced (bromine vapour, toxic! — must be done in a fume cupboard)
 
 **Safety note**: this experiment involves toxic bromine vapour and high temperatures and is usually a teacher demonstration. Bromine is strongly pungent and corrosive — a fume cupboard is essential.

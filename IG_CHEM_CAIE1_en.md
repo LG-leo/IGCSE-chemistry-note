@@ -59,7 +59,7 @@ The reason matter manifests in three distinct macroscopic forms—solid, liquid,
 In a solid, attractions hold particles near fixed positions, where the particles vibrate.
 
 **Structural characteristics**:
-- **Particle separation**: Extremely small; particles are nearly in contact, with equilibrium distances roughly equal to the sum of their particle radii (ionic, metallic or molecular, as appropriate).
+- **Particle separation**: Extremely small; particles are nearly in contact (MS word: **touching**). The equilibrium distance is set by the balance of attraction and repulsion, not by a geometric sum of "radii".
 - **Arrangement**: Typically forms an **ordered crystalline lattice**—particles are periodically arranged in three-dimensional space according to regular patterns.
 - **Mode of motion**: Particles only **vibrate** around fixed positions. Vibration amplitude increases with temperature.
 
@@ -75,8 +75,8 @@ Once enough of the solid has melted, the particles in its liquid portion remain 
 
 **Structural characteristics**:
 - **Particle separation**: The particles remain close together.
-- **Arrangement**: **Short-range order but long-range disorder**. Within an extremely small local region (a few particle diameters), particles retain some degree of regular arrangement; but at the macroscopic scale, there is no periodic structure. This state is described as "short-range order, long-range disorder."
-- **Mode of motion**: Particles can **slide, roll, and migrate** (translation), but their range of movement is constrained by surrounding particles. Collisions between particles are frequent, and the mean free path is very short.
+- **Arrangement**: **Short-range order but long-range disorder**. Within an extremely small local region (a few particle diameters), particles retain some degree of regular arrangement; but at the macroscopic scale, there is no periodic structure. This state is described as "short-range order, long-range disorder" (**explanation only — write the scheme word `random` in an answer**).
+- **Mode of motion**: Particles can **slide, roll, and migrate** (translation), but their range of movement is constrained by surrounding particles. Collisions between particles are frequent, and the mean free path is very short (an **extension** term, not required by the syllabus).
 
 **Macroscopic manifestations**:
 - **No fixed shape, but fixed volume**: Particles can slide relative to one another, so liquids can **flow** and **adapt to container shape**, but particles will not escape the container (except through evaporation).
@@ -89,7 +89,7 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 **Structural characteristics**:
 - **Particle separation**: The particles are much farther apart than in liquids or solids.
 - **Arrangement**: **Completely disordered**—particles are randomly distributed anywhere in space, with no ordered structure whatsoever.
-- **Mode of motion**: Particles undergo **high-speed linear motion** (translational motion), continuously undergoing **elastic collisions** with other particles and container walls. At any instant a small fraction of the particles move far faster than the average.
+- **Mode of motion**: Particles undergo **high-speed linear motion** (translational motion), colliding continuously with other particles and the container walls (treated as **elastic collisions** — an extension). At any instant a small fraction of the particles move far faster than the average.
 
 **Macroscopic manifestations**:
 - **No fixed shape, no fixed volume**: Gases will **fill any container**, regardless of its shape or volume.
@@ -167,7 +167,7 @@ A heating curve is a graph of **temperature vs. time (or heat input)**, complete
 - The energy supplied overcomes attractions so particles can separate into the gas
 
 **Stage 5: Gas heating**
-- Input heat increases gas particle **kinetic energy** (translational, rotational kinetic energy)
+- Input heat increases gas particle **kinetic energy** (mainly translational; "rotational kinetic energy" is an extension and does not apply to monatomic gases such as He, Ne, Ar)
 - Temperature rises
 
 **Reading the curve**: when the graph runs from solid to gas, the temperature of the first plateau is the **melting point**, and the temperature of the second plateau is the **boiling point**.
@@ -201,7 +201,9 @@ Record time in seconds, temperature in °C and the observed state in separate co
 
 **Aim**: record the temperature of stearic acid as it is heated and then cooled, and locate the melting and freezing plateaus on the curve.
 
-**Apparatus and key points**: a test tube of stearic acid standing in a water bath (heated evenly, no local overheating); the thermometer bulb in the **middle** of the acid, not touching the tube wall; read the temperature every 30 s.
+**Apparatus and key points**: a test tube of stearic acid standing in a water bath (heated evenly, no local overheating; heat the bath through a non-asbestos gauze or an electric bath and stir it); the thermometer bulb in the **middle** of the acid, not touching the tube wall; read the temperature every 30 s.
+
+**Calibration**: an uncalibrated thermometer shifts every reading — check it in ice-water (0 °C) and in boiling water at known pressure before use. With 30 s intervals the true start and end of the plateau can fall between two readings.
 
 **Procedure**:
 1. Heat the water bath and record the temperature every 30 s until the acid is completely melted, then for about 2 more minutes.
@@ -304,7 +306,7 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 
 1. **Matter is composed of a large number of tiny particles**: These particles can be atoms, molecules, or ions, depending on the type of substance
 2. **Particles are always moving**: solid particles vibrate about fixed positions. Particles in liquids and gases can move from place to place.
-3. **Attractive forces exist between particles**: These forces decrease as the distance between particles increases, dominating at short range
+3. **Attractive forces exist between particles**: these act only over a very short range and weaken rapidly as particles separate; at very small separations **repulsion** dominates instead, and the balance of the two sets the equilibrium distance
 4. **Average kinetic energy increases with temperature**: in the particle model, heating within one state makes particle motion more vigorous.
 5. **Gaps exist between particles**: The differences in interparticle distances across states are enormous
 
@@ -312,10 +314,12 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 
 | Feature | Solid | Liquid | Gas |
 |---------|-------|--------|-----|
-| Particle separation | Close together | Close together | Far apart |
-| Particle arrangement | Ordered lattice | Short-range order | Completely disordered |
-| Particle motion | Vibration only | Vibration + sliding + slow migration | High-speed linear motion |
+| Particle separation | Close together — MS word **touching** | Close together — MS word **touching** | Far apart — MS word **apart** |
+| Particle arrangement | Ordered lattice — MS word **uniform** | **random** ("short-range order" is explanation only) | **random** |
+| Particle motion | Vibration only — MS word **vibrate** | **random** ("sliding / slow migration" is explanation only) | Fast random motion — MS word **random** |
 | Role of attractions | Hold particles near fixed positions | Keep particles close while they move past one another | Small effect in the simple gas model |
+
+> Rows 2-4 use the **word list from the mark scheme** of `0620_w25_ms_42` 1(a); the phrases in brackets are explanation. In an answer line write `random` / `touching` / `uniform` / `vibrate` / `apart`, not "short-range order".
 
 ## 1.8 Application of the Theory—Explaining Macroscopic Phenomena
 
@@ -346,9 +350,9 @@ Evaporating sweat takes in energy from the skin. At the same air temperature and
 ## 1.11 Answer Templates and Common Confusions (States of Matter and Diffusion)
 
 **Three core statements**
-- Solid: particles close together and regularly arranged, vibrating only — fixed shape and volume.
-- Liquid: particles close but able to slide past one another — fixed volume, no fixed shape.
-- Gas: particles far apart and moving randomly — fills any container.
+- Solid: particles close together and regularly arranged, vibrating only — fixed shape and volume. (MS words: touching / uniform / vibrate)
+- Liquid: particles close but able to slide past one another — fixed volume, no fixed shape. (MS words: touching / **random** / **random**)
+- Gas: particles far apart and moving randomly — fills any container. (MS words: apart / random)
 
 **The one sentence that matters**: while a pure substance melts or boils at constant pressure, the energy supplied is used to overcome the forces between the particles, which is why the temperature stays constant during melting or boiling.
 
@@ -360,6 +364,8 @@ Evaporating sweat takes in energy from the skin. At the same air temperature and
 5. Why does gas pressure rise when temperature rises at fixed volume? — *The particles move faster, so they hit the container walls more often and more forcefully.*
 6. Why does a lighter gas diffuse faster? — *At the same temperature gas particles have the same average translational kinetic energy, so the molecules with the smaller Mᵣ move faster.*
 7. Why does the NH₃/HCl ring form nearer the HCl end? — *NH₃ (Mᵣ = 17) is lighter than HCl (Mᵣ = 36.5), so it travels further and the reaction zone is closer to the heavier gas.*
+8. **Describe, in terms of particles, why gases diffuse. (1 mark)** — *Particles move randomly / in all directions and spread out.* The scheme accepts only `motion / movement of particles`, optionally with `random` / `in every direction` / `spread out` / `from higher to lower concentration`. (`0620_w25_qp_42` 1(c)(i); cf. `0620_s24_ms_31` 6(f))
+9. **Deduce the state of X at T °C, and explain. (2 marks)** — give the state, then the reason **as a comparison**: *T is lower/higher than the melting point (or boiling point).* The two marks are independent, so the reason mark survives a wrong state. (`0620_s26_qp_41` 3(b)(ii))
 
 **Common confusions**
 - Evaporation can occur at the surface whenever a liquid is present; boiling happens throughout the liquid at its boiling point.

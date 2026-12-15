@@ -209,7 +209,10 @@ The fact that isotopes have **identical chemical properties** has a profound phy
 化学反应的实质是**核外电子之间的相互作用**。同位素具有**完全相同**的：
 1. **质子数**（决定了核电荷数）
 2. **电子数**（中性原子时）
-3. **电子排布**（电子壳层结构完全相同）
+3. **电子排布**（电子壳层结构完全相同；**这一条才是给分点**）
+> **给分点只有一个**：`same electronic configuration`。上面三条里只有第 3 条是它的正确表述，前两条（质子数、电子数）只是推导链的中间环节，**不要并列报成三个理由**。
+> 真题干扰项就设在这里：`they have the same number of electrons as protons`、`they have the same number of protons`（`0620_s24_ms_21` Q6 答 C；`0620_w24_ms_22` Q3）。
+> 答题把因果链写成：核电荷相同 → 电子数与**电子排布**相同 → 化学性质相同。
 The essence of a chemical reaction is the **interaction between extranuclear electrons**. Isotopes have **exactly the same**:
 因此，同位素具有**相同的化学性质**——它们具有相同的电子数，因而具有相同的电子排布。
 1. **Number of protons** (which determines the nuclear charge)
@@ -230,8 +233,13 @@ Because of their **mass difference**, isotopes differ in physical properties tha
 - **Rate of diffusion**: lighter isotopes (lower $M_r$) diffuse faster
 
 ### 2.3.5 相对原子质量的计算 (Calculation of Relative Atomic Mass)
-元素的相对原子质量是各同位素相对质量的加权平均值。权重是各同位素在样品中的丰度。
-The relative atomic mass of an element is the weighted average of the relative masses of its isotopes. The weights are their abundances in the sample.
+**计算式**：元素的相对原子质量是各同位素相对质量按丰度的加权平均值（下面这套算法属于考纲 2.3.4）。
+**定义句（考纲 3.2.1 原文口径）**：$A_r$ 是该元素各同位素的**平均质量**与一个 **¹²C 原子质量 1/12** 的比值——**这半句不能省**，省了就与 $M_r$ 的定义（相对原子质量之和）混同。
+
+**The calculation**: the relative atomic mass of an element is the weighted average of the relative masses of its isotopes, weighted by their abundances (syllabus 2.3.4).
+**The definition (syllabus 3.2.1 wording)**: $A_r$ is the **average mass of the isotopes of an element compared to 1/12th of the mass of an atom of ¹²C** — that second half is not optional; drop it and the definition collapses into the definition of $M_r$ (the sum of the relative atomic masses).
+
+> **真题就在这里设干扰项**：`0620_s26_qp_22` Q9 问的是 $M_r$，正确项是 *the sum of the relative atomic masses*，而把 $A_r$ 的完整定义放在了干扰项 D（答案 A）。两条定义必须能分辨。
 计算原理涉及**加权平均**的概念：
 The calculation involves the concept of a **weighted average**:
 $$A_r = \frac{\sum (\text{mass of isotope}_i \times \% \text{ abundance of isotope}_i)}{100}$$
@@ -389,7 +397,7 @@ To melt or boil an ionic compound, one must **overcome a vast number of ionic bo
 ## 2.5 简单分子与共价键（Simple Molecules and Covalent Bonds）
 
 ### 2.5.1 共价键的本质 (The Nature of the Covalent Bond)
-**共价键（Covalent Bond）** 是两个原子之间**共用一对电子**而形成的化学键。与离子键的**电子转移**不同，共价键的核心是**电子共享**。
+**共价键（Covalent Bond）** 是两个原子之间**共用一对电子**、使双方都达到**稀有气体电子构型**而形成的化学键（考纲 2.5.1 的后半句，定义题必须写全）。与离子键的**电子转移**不同，共价键的核心是**电子共享**。
 A **covalent bond** is a chemical bond formed when two atoms **share a pair of electrons**. In contrast to the **electron transfer** of ionic bonding, the core of covalent bonding is **electron sharing**.
 H₂ 中两个氢原子各提供一个电子组成共用电子对，使各自的第一层排满。
 

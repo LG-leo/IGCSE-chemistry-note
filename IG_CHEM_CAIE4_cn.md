@@ -90,9 +90,11 @@ Differences between molten state and aqueous state electrolytes:
 
 | 电解质 | 阴极产物与可见现象 | 阳极产物与可见现象 |
 |---|---|---|
-| 熔融 PbBr₂ | 铅，银灰色液滴 | 溴，红棕色蒸气 |
+| 熔融 PbBr₂ | 铅，有光泽的**灰色固体**（MS: `grey solid`） | 溴，红棕色蒸气 |
 | 浓 NaCl 水溶液 | 氢气，无色气泡 | 氯气，黄绿色气体 |
 | 稀 H₂SO₄ | 氢气，无色气泡 | 氧气，无色气泡 |
+
+> 上表每一格的"现象"都要用给分表的原词：`bubbles`（`0620_s25_ms_42` 3(b)(iii) 这一个词独占 1 分）、`(pale) yellow-green`（`0620_m26_ms_42` 3(a)(ii)）、`(shiny) grey solid`、`pink solid`。完整对照表见 `IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md` C.11。
 
 **Core｜电镀。** 待镀物件作阴极，电解液提供镀层金属的阳离子。采用可溶阳极时，阳极是镀层金属。电镀可改善外观或增强耐腐蚀性，具体接线见 §4.1.8。
 
@@ -186,7 +188,8 @@ That is: at the cathode, either a **metal** is deposited or **hydrogen gas** is 
 Oxidation occurs at the anode. Which anions lose electrons depends on their **tendency to lose electrons**.
 **一般规律**：
 **General rule**:
-例如在惰性阳极，2Br⁻ → Br₂ + 2e⁻。在某些水溶液中阳极生成 O₂。
+$$2\text{X}^- \rightarrow \text{X}_2 + 2e^- \quad (\text{X} = \text{Cl, Br, I}) \qquad 4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2(g) + 4e^-$$
+例如在惰性阳极，2Br⁻ → Br₂ + 2e⁻。在某些水溶液中阳极生成 O₂。**浓度决定卤素还是氧气**：浓卤化物溶液 → 卤素；稀溶液 → 水/OH⁻ 被氧化出 O₂（`0620_s26_ms_41` 5(a)(iv) 的 M2 接受 `(the solution is) dilute`）。
 即：在阳极，要么析出**非金属单质**（如卤素），要么析出**氧气**。
 That is: at the anode, either a **non-metal element** (such as a halogen) is evolved or **oxygen gas** is evolved.
 
@@ -247,8 +250,11 @@ $$\text{H}_2\text{O}(l) \rightleftharpoons \text{H}^+(aq) + \text{OH}^-(aq)$$
 Water can react directly at electrodes. H⁺ in acidic solution and OH⁻ in alkaline solution can also take part in the electrode reactions.
 
 #### 阴极放电顺序的原理 (The Principle of Cathode Discharge Order)
-阴极可能还原金属离子，也可能生成氢气。生成氢气时，酸性溶液通常写 H⁺ 得电子；中性或碱性溶液可写水得电子。
-Reduction at the cathode may deposit a metal or produce hydrogen. In acid, write hydrogen formation as H⁺ gaining electrons. In neutral or alkaline solution, write it as reduction of water.
+阴极可能还原金属离子，也可能生成氢气。**生成氢气时默认写 H⁺ 得电子**：$2\text{H}^+ + 2e^- \rightarrow \text{H}_2$。
+> 给分表口径：`0620_s24_ms_41` 3(c)(ii) 的 M1 就是 `H⁺ + e⁻ on left hand side`（`0620_s25_ms_22` Q11 的答案也是 H⁺ 式）。写水式 `2H₂O + 2e⁻ → H₂ + 2OH⁻` 只在**题面已给 H₂O/OH⁻ 物种**或**该卷明确允许**时用（`0620_s26_ms_41` 5(a)(iii) 是以 `Special case` 字样接受的）。不要把它当成"中性溶液的标准写法"。
+
+Reduction at the cathode may deposit a metal or produce hydrogen. **When hydrogen is formed, write H⁺ gaining electrons by default**: $2\text{H}^+ + 2e^- \rightarrow \text{H}_2$.
+> Mark-scheme wording: `0620_s24_ms_41` 3(c)(ii) M1 is literally `H⁺ + e⁻ on left hand side`. The water version `2H₂O + 2e⁻ → H₂ + 2OH⁻` is used only when the question has already given H₂O/OH⁻ **or** that paper explicitly allows it (`0620_s26_ms_41` 5(a)(iii) accepts it as a `Special case`).
 定性分析可以从**反应性系列 (Reactivity Series)** 推导：
 A qualitative analysis can be derived from the **Reactivity Series**:
 $$\text{反应性越强的金属，其阳离子越难获得电子}$$
@@ -288,7 +294,7 @@ $$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
 
 常用课程例中，Na、K、Mg 比氢活泼，Cu、Ag 比氢不活泼。NaCl 从熔融变成水溶液后，水可以在阴极还原，产物变为 H₂。对比稀、浓 NaCl 水溶液，阴极产物相同，阳极产物随浓度改变。
 
-**半方程与溶液条件。** 阴极生成氢气时，酸性体系可写 2H⁺ + 2e⁻ → H₂。若要表示中性或碱性溶液中水被还原，并说明 OH⁻ 怎样产生，写 2H₂O + 2e⁻ → H₂ + 2OH⁻。阳极生成氧气常写 4OH⁻ → 2H₂O + O₂ + 4e⁻，酸性条件下也可用 2H₂O → O₂ + 4H⁺ + 4e⁻ 表示，便于与酸性阴极式相加。两种阳极写法可通过两侧同加 H⁺，用 H⁺ + OH⁻ → H₂O 并约去水互相转换。作答时使用题设给定的物种和条件。
+**半方程与溶液条件。** 阴极生成氢气时，酸性体系可写 2H⁺ + 2e⁻ → H₂。若要表示中性或碱性溶液中水被还原，并说明 OH⁻ 怎样产生，写 2H₂O + 2e⁻ → H₂ + 2OH⁻。阳极生成氧气常写 4OH⁻ → 2H₂O + O₂ + 4e⁻，酸性条件下也可用 2H₂O → O₂ + 4H⁺ + 4e⁻ 表示，便于与酸性阴极式相加。两种阳极写法可通过两侧同加 H⁺，用 H⁺ + OH⁻ → H₂O 并约去水互相转换。作答时使用题设给定的物种和条件。**默认优先级**：阴极 $2\text{H}^+ + 2e^- \rightarrow \text{H}_2$；阳极 $4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + 4e^-$（见 §4.1.6）。
 
 **Supplement 自测。** 按课程模型，用石墨电极电解稀 KCl 水溶液和浓 KBr 水溶液。分别预测两极产物，并为稀 KCl 的阳极写出以 OH⁻ 表示的半方程。
 
@@ -307,8 +313,11 @@ $$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
 **阴极反应**——$\text{Pb}^{2+}$ 获得电子被还原为铅单质：
 **Cathode reaction** — $\text{Pb}^{2+}$ gains electrons and is reduced to lead metal:
 $$\text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l)$$
-**观察现象**：阴极出现**银灰色熔融铅**（液态铅，因反应温度高于铅的熔点）。
-**Observation**: silvery-grey molten lead appears at the cathode (liquid lead, since the reaction temperature is above lead's melting point).
+**观察现象**：阴极析出**有光泽的灰色固体**（答题写 `(shiny) grey solid`）。
+> `0620_w23_ms_42` 4biv 的给分点就是 `(shiny) grey AND solid`。虽然反应温度高于铅的熔点、电极附近可能见到银灰色液滴，**答题栏不要写 molten / liquid**。半方程里铅写 $\text{Pb}(l)$ 是另一回事（那描述的是电解温度下的相态）。
+
+**Observation**: a **shiny grey solid** deposits at the cathode (answer `(shiny) grey solid`).
+> `0620_w23_ms_42` 4biv accepts exactly `(shiny) grey AND solid`. Even though the melt is above lead's melting point, do **not** write molten/liquid in the answer line.
 **阳极反应**——$\text{Br}^-$ 失去电子被氧化为溴分子：
 **Anode reaction** — $\text{Br}^-$ loses electrons and is oxidised to bromine molecules:
 $$2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^-$$
@@ -394,18 +403,26 @@ Cu lies below H in the reactivity series, so $\text{Cu}^{2+}$ gains electrons mo
 **阴极实际反应**：
 **Actual cathode reaction**:
 $$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
-**观察现象**：阴极表面析出**红棕色铜金属**，溶液蓝色逐渐变浅。
-**Observation**: red-brown copper metal deposits on the cathode; the blue colour of the solution gradually fades.
+**观察现象**：阴极表面析出**粉红色（pink）铜固体**，溶液蓝色逐渐变浅。
+> 给分表用词是 **pink**（`0620_w24_ms_41` 3(e)(iv) = `pink AND solid`；`0620_w24_qp_43` 表 2.1 题面写作 `pink-brown solid`）。不要写 purple-red（本笔记附录旧版就写错）——要写"pink / pink-brown **solid**"。
+
+**Observation**: a **pink solid** of copper deposits on the cathode; the blue colour of the solution gradually fades.
+> The scheme wording is **pink** (`0620_w24_ms_41` 3(e)(iv) = `pink AND solid`; the question paper `0620_w24_qp_43` itself writes `pink-brown solid`). Avoid purple-red.
 **阳极竞争**：$\text{SO}_4^{2-}$ vs $\text{OH}^-$
 **Anode competition**: $\text{SO}_4^{2-}$ vs $\text{OH}^-$
-硫酸根在这些条件下作为旁观离子，水在惰性阳极发生氧化。
-Sulfate is a spectator ion in these conditions. Water is oxidised at the inert anode.
-**阳极实际反应**：
-**Actual anode reaction**:
+硫酸根在这些条件下作为旁观离子，**OH⁻（来自水）在惰性阳极被氧化**。
+Sulfate is a spectator ion in these conditions; **OH⁻ from water is oxidised at the inert anode**.
+**阳极实际反应（考试写这条）**：
+**Actual anode reaction (write this one)**:
+$$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
+> **给分表口径**：`0620_s25_ms_42` 3(b)(iv) 的三分按此式给——M1 = `any negatively charged OH species losing electrons`，或 `H₂O + O₂ as only products on RHS`；`0620_w24_ms_43` 2(b)(ii) 的 M1 也是 `OH⁻ AND e⁻`。写 H⁺ 式时 M1 的 OH⁻ 条件不满足。**本体系默认写 OH⁻ 式。**
+
+仅在**题面已给 H⁺ 物种**、或要把阴阳两极配成酸性总式时，才改用下面这条等价式：
+Only switch to the equivalent form below if the question has already given H⁺ **or** you need an acidic overall equation:
 $$2\text{H}_2\text{O}(l) \rightarrow \text{O}_2(g) + 4\text{H}^+(aq) + 4e^-$$
-**观察现象**：阳极产生**无色气泡**（氧气）。
-**Observation**: colourless bubbles (oxygen) at the anode.
-将阴极式乘 2 后与阳极式相加，约去 4e⁻。阳极生成 H⁺，因此酸性增强。
+**观察现象**：阳极产生**无色气泡**（氧气）。给分措辞：**bubbles**（`0620_s25_ms_42` 3(b)(iii) 这一个词独占 1 分）。
+**Observation**: colourless bubbles (oxygen) at the anode. Mark point: **bubbles**.
+将阴极式乘 2 后与阳极式相加，约去 4e⁻。阳极消耗 OH⁻（相当于生成 H⁺），因此酸性增强。
 
 **总反应**：
 **Overall equation**:
@@ -417,7 +434,7 @@ Note: $\text{H}_2\text{SO}_4$ gradually forms in the solution, so the solution b
 
 | CuSO₄ 水溶液 | 阴极 | 阳极 | 溶液 |
 |---|---|---|---|
-| 两根石墨电极 | 红棕色铜沉积，质量增加 | 氧气气泡 | 蓝色逐渐变浅 |
+| 两根石墨电极 | **粉红色铜**沉积（MS: `pink AND solid`），质量增加 | 氧气气泡 | 蓝色逐渐变浅 |
 | 两根铜电极 | 铜沉积，质量增加 | 铜溶解，质量减少 | 理想情况下蓝色近似不变 |
 
 使用铜电极时，每传递 2 mol 电子，阳极溶出 1 mol 铜，阴极沉积 1 mol 铜。
@@ -636,8 +653,8 @@ Fuel cells convert chemical energy directly into electrical energy, **bypassing 
 3. **Catalyst cost**
    铂 (Pt) 催化剂极其昂贵，且易被 $\text{CO}$ 中毒（如果氢气中含有 $\text{CO}$ 杂质）。
     Platinum (Pt) catalysts are extremely expensive and are easily poisoned by $\text{CO}$ (if the hydrogen contains $\text{CO}$ impurities).
-4. **基础设施缺乏**
-4. **Lack of infrastructure**
+4. **基础设施缺乏**——加氢站稀少，补能与续航受网点限制（MS 用词：`fewer (hydrogen) filling stations`，`0620_w24_ms_41` 5(a)(ii)）。同一份 MS 还接受 `hydrogen needs to be stored at high pressure`、`hydrogen hard to store`、`heavy tanks needed to store hydrogen`、`less efficient`——这几条就是劣势题的现成答案。
+4. **Lack of infrastructure** — few hydrogen refuelling stations, which limits where the vehicles can be used (MS wording: `fewer (hydrogen) filling stations`, `0620_w24_ms_41` 5(a)(ii)). The same scheme also accepts `hydrogen needs to be stored at high pressure`, `hydrogen hard to store`, `heavy tanks needed to store hydrogen` and `less efficient`.
 **汽油发动机的劣势**：不可再生、污染物排放、效率低、化石燃料耗竭。
 **Disadvantages of Petrol Engines**: Non-renewable, pollutant emissions, low efficiency, depletion of fossil fuels.
 
@@ -711,8 +728,8 @@ $$
 
 | 步骤 | 操作 | 现象 | 原理 |
 |------|------|------|------|
-| 1 | 将两石墨电极插入 $\text{CuSO}_4$ 溶液，接通直流电源（约 6V），在通电时收集阳极气体样品 | 阴极表面逐渐出现**红色固体**；阳极表面出现**气泡** | $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}(s)$（阴极还原）；$4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + 4e^-$（阳极氧化）|
-| 2 | 电解一段时间后断开电源，取出阴极观察 | 阴极表面覆盖一层**紫红色铜层** | 铜的析出证明 $\text{Cu}^{2+}$ 在阴极被还原 |
+| 1 | 将两石墨电极插入 $\text{CuSO}_4$ 溶液，接通直流电源（约 6V），在通电时收集阳极气体样品 | 阴极表面逐渐出现**粉红色固体**；阳极表面出现**气泡**（给分词常为 `bubbles`） | $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}(s)$（阴极还原）；$4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + 4e^-$（阳极氧化）|
+| 2 | 电解一段时间后断开电源，取出阴极观察 | 阴极表面覆盖一层**粉红色铜层**（MS: pink） | 铜的析出证明 $\text{Cu}^{2+}$ 在阴极被还原 |
 | 3 | 收集阳极气体样品后，用**带火星的木条**检验 | 木条**复燃** | 确认阳极产生的气体是氧气 |
 | 4 | 观察溶液颜色变化 | 蓝色**逐渐变浅** | $\text{Cu}^{2+}$ 浓度因析出而降低 |
 
@@ -760,7 +777,7 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 **操作要点**：
 1. 将 $\text{PbBr}_2$ 固体放入坩埚中加热至熔化（熔点约 373°C）
 2. 将石墨电极插入熔融 $\text{PbBr}_2$ 中，接通直流电源
-3. 阴极（负极）：出现**银灰色液滴**（铅的密度较大，沉于底部）
+3. 阴极（负极）：出现**有光泽的灰色固体**（铅的密度较大，沉于底部；答题写 `grey solid`，见 `0620_w23_ms_42` 4biv）
 4. 阳极（正极）：产生**红棕色气体**（溴蒸气，有毒！——必须在通风橱中操作）
 
 **注意事项**：此实验涉及有毒的溴蒸气和高温操作，通常为教师演示实验。溴具有强烈刺激性气味和腐蚀性，必须使用通风橱。

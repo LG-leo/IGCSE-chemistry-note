@@ -59,7 +59,7 @@ The reason matter manifests in three distinct macroscopic forms—solid, liquid,
 固体的粒子受周围粒子吸引，在固定位置附近振动。
 In a solid, attractions hold particles near fixed positions, where the particles vibrate.
 **结构特征**：
-- **粒子间距**：极小，粒子间几乎紧密接触，粒子间的平衡距离大致等于它们的粒子半径之和。
+- **粒子间距**：极小，粒子间几乎紧密接触（答题用词：**touching**）。平衡间距由粒子间的吸引与排斥相互平衡决定，不等于几何上的"半径相加"。
 - **排列方式**：通常呈**有序的晶格结构**（crystalline lattice），即粒子在三维空间中按一定规律周期性排列。
 - **运动模式**：粒子仅在固定位置附近做**振动（vibration）**，振动幅度随温度升高而增大。
 **Structural characteristics**:
@@ -81,8 +81,8 @@ In a solid, attractions hold particles near fixed positions, where the particles
 Once enough of the solid has melted, the particles in its liquid portion remain close together but can move past one another.
 **结构特征**：
 - **粒子间距**：粒子仍彼此靠近。
-- **排列方式**：**短程有序但长程无序**。即：在极小的局部范围内（几个粒子直径的距离内），粒子仍保持一定程度的规则排列；但在宏观尺度上看，没有周期性结构。这种状态被称为"近程有序，远程无序"。
-- **运动模式**：粒子可以**滑动、滚动和迁移**（translation），但移动范围受周围粒子的限制。粒子之间的碰撞频繁，平均自由程很小。
+- **排列方式**：**短程有序但长程无序**。即：在极小的局部范围内（几个粒子直径的距离内），粒子仍保持一定程度的规则排列；但在宏观尺度上看，没有周期性结构。这种状态被称为"近程有序，远程无序"（**这只是解释；答题要写 MS 的 `random`**）。
+- **运动模式**：粒子可以**滑动、滚动和迁移**（translation），但移动范围受周围粒子的限制。粒子之间的碰撞频繁，平均自由程很小（**拓展术语**，考纲不要求）。
 **Structural characteristics**:
 - **Particle separation**: The particles remain close together.
 - **Arrangement**: **Short-range order but long-range disorder**. Within an extremely small local region (a few particle diameters), particles retain some degree of regular arrangement; but at the macroscopic scale, there is no periodic structure. This state is described as "short-range order, long-range disorder."
@@ -97,7 +97,7 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 **结构特征**：
 - **粒子间距**：远大于固体或液体中的粒子间距。
 - **排列方式**：**完全无序**——粒子随机分布在空间的任何位置，不存在任何有序结构。
-- **运动模式**：粒子进行**高速直线运动**（平移运动），在运动中不断与其他粒子及容器壁发生**弹性碰撞**。
+- **运动模式**：粒子进行**高速直线运动**（平移运动），在运动中不断与其他粒子及容器壁发生碰撞（模型中按**弹性碰撞**处理，属拓展表述）。任意时刻都有极小一部分粒子的速率远高于平均值。
 **Structural characteristics**:
 - **Particle separation**: The particles are much farther apart than in liquids or solids.
 - **Arrangement**: **Completely disordered**—particles are randomly distributed anywhere in space, with no ordered structure whatsoever.
@@ -197,7 +197,7 @@ A heating curve is a graph of **temperature vs. time (or heat input)**, complete
 - Input heat increases gas particle **kinetic energy** (translational, rotational kinetic energy)
 - Temperature rises
 **阶段五：气态升温**
-- 输入的热量增加气体粒子的**动能**（平动动能、转动动能）
+- 输入的热量增加气体粒子的**动能**（主要是平动动能；"转动动能"属拓展，且单原子气体如 He、Ne、Ar 不涉及）
 - 温度上升
 
 **读图要点**：若从固态升温直到全为气态，第一个平台对应的温度是**熔点**，第二个平台对应的温度是**沸点**。
@@ -381,7 +381,7 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 Kinetic Particle Theory is a microscopic model built on the following five basic assumptions:
 1. **物质由大量微小粒子组成**：这些粒子可以是原子、分子或离子，取决于物质的种类
 2. **粒子始终在运动**：固体粒子在固定位置附近振动，流体粒子能移动。
-3. **粒子之间存在吸引力**：吸引力随粒子间距离增大而减小，在短程内起主导作用
+3. **粒子之间存在吸引力**：吸引力只在很短的距离上起作用，距离稍增即迅速减弱；距离过近时反而是**排斥**占优，二者的平衡给出平衡间距
 4. **升温时平均动能增大**：在动能粒子模型中，粒子的运动变得更剧烈。
 5. **粒子间存在空隙**：不同状态下的粒子间距差异巨大
 1. **Matter is composed of a large number of tiny particles**: These particles can be atoms, molecules, or ions, depending on the type of substance
@@ -394,16 +394,18 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 
 | 特征 | 固态 | 液态 | 气态 |
 |------|------|------|------|
-| 粒子间距 | 彼此靠近 | 彼此靠近 | 相距很远 |
-| 粒子排列 | 有序晶格 | 短程有序 | 完全无序 |
-| 粒子运动 | 仅振动 | 振动+滑动+缓慢迁移 | 高速直线运动 |
+| 粒子间距 separation | 彼此靠近 —— MS 词 **touching** | 彼此靠近 —— MS 词 **touching** | 相距很远 —— MS 词 **apart** |
+| 粒子排列 arrangement | 规则有序晶格 —— MS 词 **uniform** | **random**（"短程有序"只作解释，不作答题用词） | **random** |
+| 粒子运动 motion | 仅振动 —— MS 词 **vibrate** | **random**（"滑动 / 缓慢迁移"只作解释） | 高速随机运动 —— MS 词 **random** |
 | 吸引力的作用 | 粒子在固定位置附近振动 | 粒子靠近且可相互移动 | 简单气体模型中影响很小 |
+
+> 上表第二至第四行的英文用词取自 `0620_w25_ms_42` 1(a) 的**给分表原词**；括号里的中文是解释。答题栏写 `random` / `touching` / `uniform` / `vibrate` / `apart`，不要写"短程有序"。
 
 | Feature | Solid | Liquid | Gas |
 |---------|-------|--------|-----|
-| Particle separation | Close together | Close together | Far apart |
-| Particle arrangement | Ordered lattice | Short-range order | Completely disordered |
-| Particle motion | Vibration only | Vibration + sliding + slow migration | High-speed linear motion |
+| Particle separation | Close together — MS word **touching** | Close together — MS word **touching** | Far apart — MS word **apart** |
+| Particle arrangement | Ordered lattice — MS word **uniform** | **random** ("short-range order" is explanation only) | **random** |
+| Particle motion | Vibration only — MS word **vibrate** | **random** ("sliding / slow migration" is explanation only) | Fast random motion — MS word **random** |
 | Role of attractions | Hold particles near fixed positions | Keep particles close while they move past one another | Small effect in the simple gas model |
 
 
@@ -428,9 +430,9 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 
 ## 1.11 高频答题模板（状态变化与扩散）
 **三个“状态核心结论”**
-- **固态**：粒子很近、排列有序、只能振动，形状和体积都固定。
-- **液态**：粒子较近、能滑动，体积固定、形状可变。
-- **气态**：粒子很远、运动无序，能充满容器，体积和形状都不固定。
+- **固态**：粒子很近、排列有序、只能振动，形状和体积都固定。（答题用词：touching / uniform / vibrate）
+- **液态**：粒子较近、能相互滑过，体积固定、形状可变。（答题用词：touching / **random** / **random**）
+- **气态**：粒子很远、运动无序，能充满容器，体积和形状都不固定。（答题用词：apart / random）
 
 **状态变化最重要的一句话**
 纯物质在固定压强下熔化或沸腾时，吸收的能量用于**克服粒子间作用力**（增加势能），所以在熔化和沸腾时温度保持不变。
@@ -443,6 +445,8 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 5. **为什么固定体积的气体压强随温度升高而增大？**——粒子运动更快，碰撞容器壁更频繁、更猛烈。
 6. **为什么轻气体扩散更快？**——同温下各气体粒子的平均平动动能相同，$M_r$ 越小平均速度越大。
 7. **为什么 NH₃ 与 HCl 的白烟偏向 HCl 一侧？**——NH₃（$M_r=17$）比 HCl（$M_r=36.5$）轻、跑得快，反应区更靠近较重的一侧。
+8. **Describe, in terms of particles, why gases diffuse.（1 分）**——*Particles move randomly / in all directions and spread out.* 给分表只认 `motion / movement of particles`，可配 `random` / `in every direction` / `spread out` / `from higher to lower concentration`。（`0620_w25_qp_42` 1(c)(i)；旁证 `0620_s24_ms_31` 6(f)）
+9. **Deduce the state of X at T °C, and explain.（2 分）**——先给状态，理由**必须写成比较句**：*T is lower/higher than the melting point (or boiling point).* 两分独立，状态写错仍可拿理由分。（`0620_s26_qp_41` 3(b)(ii)）
 
 **最容易混淆的两点**
 - **蒸发 vs 沸腾**：只要存在液态部分，其表面就可能发生蒸发；沸腾在液体内部、只在沸点发生。

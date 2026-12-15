@@ -24,7 +24,7 @@
 
 Cambridge IGCSE Chemistry 0620（2026–2028 考纲）的**深度原理笔记 + 备考专项**，中英两版并行。
 写法偏"为什么"而不是罗列事实：先讲清微观机理和公式是怎么来的，再落到考场上怎么用。
-全文用了 4 800+ 处公式（`$…$` 行内、`$$…$$` 独立；2026-12-15 跑 `build_docs.py --check` 实测：717 个独立块 + 4 107 处行内），网页版由本地托管 MathJax 渲染。
+全文用了 4 800+ 处公式（`$…$` 行内、`$$…$$` 独立；实测以 `python tools/build_docs.py --check` 的输出为准，会随增补变动），网页版由本地托管 MathJax 渲染。
 
 Deep-principles notes plus exam-skill drills for Cambridge IGCSE Chemistry 0620 (2026–2028 syllabus),
 in parallel **Chinese and English** editions: mechanism first, then how it shows up in the exam paper.

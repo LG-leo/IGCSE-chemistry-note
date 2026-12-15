@@ -255,7 +255,7 @@ This proportional relationship originates from **Dalton's Atomic Theory**: chemi
 
 **Example**: For $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$, what mass of $\text{O}_2$ reacts with 4.0 g of $\text{H}_2$?
 Relative masses: $2\text{H}_2 = 4$ and $\text{O}_2 = 32$, so the mass ratio is $1 : 8$.
-$m(\text{O}_2) = 4.0\text{ g} \times 8 = 32\text{ g}$; mass of $\text{H}_2\text{O}$ formed $= 4.0 + 32 = 36\text{ g}$ (all values to 2 s.f.).
+$m(\text{O}_2) = 4.0\text{ g} \times 8 = 32\text{ g}$; mass of $\text{H}_2\text{O}$ formed $= 4.0 + 32 = 36\text{ g}$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values).
 
 ---
 
@@ -285,6 +285,13 @@ $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
 
 ### 3.3.3 The Core Relationship: The Triangle of Moles, Mass, and Number of Particles
 
+> **Significant-figure rules (read this first)**
+> 1. **If the question states the required precision, follow it** (to 1 decimal place / to 3 significant figures).
+> 2. If it does not, credit is awarded when the answer is **rounded by the examiner to the number of significant figures given in the mark scheme** (`0620_s26_ms_41`, calculation specific guidance).
+> 3. **In a multi-step question keep intermediate values to at least 3 s.f.** (`ALLOW ECF ... correct to at least 3 significant figures`, `0620_s26_ms_41` 6(b)(i)) and round only at the end; worked examples here give answers to 2 s.f. only to match the data stated — do not round early in the exam.
+> 4. Published answers are often to **3 s.f.** (`0620_w24_ms_43` 3(a) = `78.8 (%)`), so this note never claims "always 2 s.f.".
+> 5. **Use the value of $N_A$ given in the question**: current papers state `Assume Avogadro's constant = 6 x 10²³` (`0620_s26_qp_21` Q9).
+
 **Specify what you count.** 1.00 mol NaCl contains about 6.02 × 10²³ formula units and corresponds to 6.02 × 10²³ Na⁺ ions and the same number of Cl⁻ ions. Conversely, 3.01 × 10²³ formula units is 0.500 mol, with a mass of about 29.3 g.
 
 
@@ -300,9 +307,9 @@ where:
 Molar mass $M$ is **numerically equal** to the substance's $A_r$ or $M_r$, but carries the unit g/mol.
 
 **Example (a)**: Find the amount of substance in 8.0 g of $\text{NaOH}$ ($M = 40\text{ g/mol}$).
-$n = m / M = 8.0\text{ g} \div 40\text{ g mol}^{-1} = 0.20\text{ mol}$ (2 s.f.)
+$n = m / M = 8.0\text{ g} \div 40\text{ g mol}^{-1} = 0.20\text{ mol}$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values)
 **Example (b)**: 0.25 mol of a compound has a mass of 20 g. Find its molar mass.
-$M = m / n = 20\text{ g} \div 0.25\text{ mol} = 80\text{ g mol}^{-1}$ (2 s.f.)
+$M = m / n = 20\text{ g} \div 0.25\text{ mol} = 80\text{ g mol}^{-1}$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values)
 
 **Number of particles calculation**:
 
@@ -337,7 +344,7 @@ $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 
 **Example**: Find the volume occupied by 0.25 mol of $\text{CO}_2$ at r.t.p.
 $V = n \times 24\text{ dm}^3\text{mol}^{-1} = 0.25\text{ mol} \times 24\text{ dm}^3\text{mol}^{-1}$
-$V = 6.0\text{ dm}^3$ (2 s.f.)
+$V = 6.0\text{ dm}^3$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values)
 
 **From gas volume to amount.** At r.t.p., 120 cm³ is 0.120 dm³, so the amount is 0.120 ÷ 24 = 0.00500 mol.
 
@@ -380,7 +387,7 @@ $$1 \text{ dm} = 10 \text{ cm} \quad \Rightarrow \quad 1 \text{ dm}^3 = 10^3 \te
 
 **Example**: 4.0 g of $\text{NaOH}$ is dissolved to make 250 cm³ of solution. Find the concentration in g/dm³ and in mol/dm³.
 $V = 250\text{ cm}^3 = 0.250\text{ dm}^3$;  $n = 4.0 \div 40 = 0.10\text{ mol}$
-$c_{\mathrm{mass}} = 4.0\text{ g} \div 0.250\text{ dm}^3 = 16\text{ g/dm}^3$;  $c = 0.10\text{ mol} \div 0.250\text{ dm}^3 = 0.40\text{ mol/dm}^3$ (2 s.f.)
+$c_{\mathrm{mass}} = 4.0\text{ g} \div 0.250\text{ dm}^3 = 16\text{ g/dm}^3$;  $c = 0.10\text{ mol} \div 0.250\text{ dm}^3 = 0.40\text{ mol/dm}^3$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values)
 
 **From concentration to volume.** At 0.200 mol/dm³, a solution containing 0.0100 mol has volume 0.0100 ÷ 0.200 = 0.0500 dm³, or 50.0 cm³.
 
@@ -410,7 +417,7 @@ $$\text{mass of A} \xrightarrow{\div M_A} n_A \xrightarrow{\times \frac{\text{co
 
 **Example**: $\text{Mg} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$. Find the mass of $\text{MgCl}_2$ formed when 2.4 g of Mg reacts completely with excess HCl.
 $n(\text{Mg}) = 2.4 \div 24 = 0.10\text{ mol}$; coefficient ratio $1 : 1$, so $n(\text{MgCl}_2) = 0.10\text{ mol}$.
-$M(\text{MgCl}_2) = 24 + 2(35.5) = 95\text{ g/mol}$, so $m = 0.10 \times 95 = 9.5\text{ g}$ (2 s.f.).
+$M(\text{MgCl}_2) = 24 + 2(35.5) = 95\text{ g/mol}$, so $m = 0.10 \times 95 = 9.5\text{ g}$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values).
 
 ### 3.3.7 The Concept of the Limiting Reactant
 
@@ -432,7 +439,7 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 
 **Example**: 2.0 mol $\text{N}_2$ is mixed with 3.0 mol $\text{H}_2$: $\text{N}_2 + 3\text{H}_2 \rightarrow 2\text{NH}_3$. Which reactant is limiting, and how much $\text{NH}_3$ forms?
 $\dfrac{n(\text{N}_2)}{1} = 2.0$ and $\dfrac{n(\text{H}_2)}{3} = 1.0$ → the smaller ratio is $\text{H}_2$, so $\text{H}_2$ is limiting.
-$n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$ (2 s.f.)
+$n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values)
 
 **Check the excess.** The 3.0 mol H₂ in the preceding example consumes 1.0 mol N₂, leaving 1.0 mol N₂. When starting data are masses or solution concentrations and volumes, convert them to moles before dividing by the coefficients.
 
@@ -531,7 +538,7 @@ $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}}
 
 **Example**: The theoretical yield of a reaction is 9.5 g and the actual yield is 8.0 g. Find the percentage yield.
 $\text{Percentage yield} = \dfrac{8.0\text{ g}}{9.5\text{ g}} \times 100\%$
-$\text{Percentage yield} = 84\%$ (2 s.f.)
+$\text{Percentage yield} = 84\%$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values)
 
 **Connect to the theoretical yield.** The preceding example with 2.4 g Mg and excess HCl gives a theoretical yield of 9.5 g MgCl₂. If 8.0 g of the same product is obtained, the percentage yield is 8.0 ÷ 9.5 × 100% ≈ 84%.
 
@@ -583,7 +590,7 @@ A reaction can have a high yield but produce a product of low purity (if signifi
 
 **Example**: A 5.0 g sample contains 4.6 g of the pure substance. Find the percentage purity.
 $\text{Percentage purity} = \dfrac{4.6\text{ g}}{5.0\text{ g}} \times 100\%$
-$\text{Percentage purity} = 92\%$ (2 s.f.)
+$\text{Percentage purity} = 92\%$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values)
 
 **Try it｜What does an apparent yield above 100% mean?** The theoretical yield is 4.00 g. Before drying, the crystals weigh 4.32 g. Is 108% a valid yield of the target product? Explain.
 

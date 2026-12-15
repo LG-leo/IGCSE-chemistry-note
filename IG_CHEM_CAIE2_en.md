@@ -187,7 +187,10 @@ The essence of a chemical reaction is the **interaction between extranuclear ele
 
 1. **Number of protons** (which determines the nuclear charge)
 2. **Number of electrons** (in the case of neutral atoms)
-3. **Electron configuration** (the shell structure is identical)
+3. **Electron configuration** (the shell structure is identical; **this is the mark point**)
+> **There is only one mark point**: `same electronic configuration`. Of the three items above, only item 3 states it; items 1-2 (protons, electrons) are intermediate links, so **do not offer them as three separate reasons**.
+> The distractors are set exactly here: `they have the same number of electrons as protons`, `they have the same number of protons` (`0620_s24_ms_21` Q6 = C; `0620_w24_ms_22` Q3).
+> Write it as a chain: same nuclear charge -> same number of electrons and therefore the **same electronic configuration** -> same chemical properties.
 
 Therefore isotopes of the same element have the **same chemical properties** — they have the **same number of electrons** and therefore the **same electronic configuration**.
 
@@ -200,7 +203,10 @@ Because of their **mass difference**, isotopes differ in physical properties tha
 
 ### 2.3.5 Calculation of Relative Atomic Mass
 
-The relative atomic mass of an element is the weighted average of the relative masses of its isotopes. The weights are their abundances in the sample.
+**The calculation**: the relative atomic mass of an element is the weighted average of the relative masses of its isotopes, weighted by their abundances (syllabus 2.3.4).
+**The definition (syllabus 3.2.1 wording)**: $A_r$ is the **average mass of the isotopes of an element compared to 1/12th of the mass of an atom of ¹²C** — that second half is not optional; drop it and the definition collapses into the definition of $M_r$ (the sum of the relative atomic masses).
+
+> **This is where the exam sets its distractor**: `0620_s26_qp_22` Q9 asks for $M_r$; the keyed answer is *the sum of the relative atomic masses* (A), and the full $A_r$ definition sits in the rejected option D. The two definitions must stay distinguishable.
 
 The calculation involves the concept of a **weighted average**:
 
@@ -353,7 +359,7 @@ To melt or boil an ionic compound, one must **overcome a vast number of ionic bo
 
 ### 2.5.1 The Nature of the Covalent Bond
 
-A **covalent bond** is a chemical bond formed when two atoms **share a pair of electrons**. In contrast to the **electron transfer** of ionic bonding, the core of covalent bonding is **electron sharing**.
+A **covalent bond** is a chemical bond formed when two atoms **share a pair of electrons** so that **both atoms achieve noble gas electronic configurations** (the second half of syllabus 2.5.1 — a definition question needs it). In contrast to the **electron transfer** of ionic bonding, the core of covalent bonding is **electron sharing**.
 
 In H₂ each atom shares one electron with the other. The shared pair fills the first shell of each hydrogen atom.
 

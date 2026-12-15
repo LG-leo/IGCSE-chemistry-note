@@ -71,7 +71,7 @@ The molecular formula answers the fundamental question: "In a single independent
 For example, if a molecule has the molecular formula $\text{C}_2\text{H}_6\text{O}$, it tells you:
 - The molecule is composed of three elements: C, H, and O
 - One molecule contains 2 carbon atoms, 6 hydrogen atoms, and 1 oxygen atom
-分子式的**前提条件是物质以独立分子形式存在**。对于以分子形式存在的共价化合物（如水 $\text{H}_2\text{O}$、甲烷 $\text{CH}_4$、乙醇 $\text{C}_2\text{H}_5\text{OH}$），分子式精确描述了每个分子的原子构成。
+分子式的**前提条件是物质以独立分子形式存在**。对于以分子形式存在的共价化合物（如水 $\text{H}_2\text{O}$、甲烷 $\text{CH}_4$、乙醇 $\text{C}_2\text{H}_6\text{O}$；注意 $\text{C}_2\text{H}_5\text{OH}$ 是缩写结构式，不是分子式），分子式精确描述了每个分子的原子构成。
 The molecular formula **presupposes that the substance exists as discrete molecules**. For covalently bonded substances that exist as molecules (such as water $\text{H}_2\text{O}$, methane $\text{CH}_4$, ethanol $\text{C}_2\text{H}_5\text{OH}$), the molecular formula precisely describes the atomic composition of each molecule.
 
 ### 3.1.3 实验式 (Empirical Formula)
@@ -270,7 +270,7 @@ This proportional relationship originates from **Dalton's Atomic Theory**: chemi
 
 **例题 Example**：对 $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$，4.0 g $\text{H}_2$ 需多少克 $\text{O}_2$？
 相对质量：$2\text{H}_2 = 4$、$\text{O}_2 = 32$，故质量比为 $1 : 8$。
-$m(\text{O}_2) = 4.0\text{ g} \times 8 = 32\text{ g}$；生成 $\text{H}_2\text{O}$ 的质量 $= 4.0 + 32 = 36\text{ g}$（均为 2 位有效数字）。
+$m(\text{O}_2) = 4.0\text{ g} \times 8 = 32\text{ g}$；生成 $\text{H}_2\text{O}$ 的质量 $= 4.0 + 32 = 36\text{ g}$（题目数据 2 位 → 答 2 位；中途值不取整）。
 
 ## 3.3 The Mole and the Avogadro Constant — 摩尔与阿伏伽德罗常数
 
@@ -298,6 +298,13 @@ $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
 **Significance of the value**: because 1 mol always contains $6.02 \times 10^{23}$ particles, the mass of 1 mol of atoms of an element, in grams, is numerically equal to its $A_r$ — which is why $n = m / M$ can be used directly.
 
 ### 3.3.3 核心关系：摩尔—质量—粒子数的三角关系 (The Core Relationship: The Triangle of Moles, Mass, and Number of Particles)
+
+> **有效数字规则（先看这条，再算）**
+> 1. **题目给了位数就照题目**（to 1 decimal place / to 3 significant figures）。
+> 2. 题目没给，答案是考官按 mark scheme 上写的位数取整后判的：`credit should be awarded when rounded by the examiner to the number of significant figures given in the mark scheme`（`0620_s26_ms_41` Calculation specific guidance）。
+> 3. **多步题的中途值一律写到 ≥3 位**（`ALLOW ECF … correct to at least 3 significant figures`，`0620_s26_ms_41` 6(b)(i)），只在最后一步取整；本节例算把答案写成 2 位只是为了对齐题给数据，**考试不要中途就取整**。
+> 4. 已公布的官方答案常见 **3 位**（如 `0620_w24_ms_43` 3(a) = `78.8 (%)`），所以本笔记不写"一律 2 位"。
+> 5. **$N_A$ 以题目给的值为准**：现行卷会直接写 `Assume Avogadro's constant = 6 × 10²³`（`0620_s26_qp_21` Q9），照用题给值。
 
 **先指定所数的粒子。** 1.00 mol NaCl 含约 6.02 × 10²³ 个化学式单位；相应有 6.02 × 10²³ 个 Na⁺ 和同样多的 Cl⁻。若给出 3.01 × 10²³ 个化学式单位，则 n = 0.500 mol，质量约为 29.3 g。
 
@@ -329,9 +336,9 @@ $$N \xrightarrow{\div N_A} n \xrightarrow{\times M} m$$
 This chain enables **bidirectional conversion between macroscopic quantities (mass) and microscopic quantities (number of particles)** — this is the very heart of stoichiometry.
 
 **例题 Example (a)**：求 8.0 g $\text{NaOH}$ 的物质的量（$M = 40\text{ g/mol}$）。
-$n = m / M = 8.0\text{ g} \div 40\text{ g mol}^{-1} = 0.20\text{ mol}$（2 位有效数字）
+$n = m / M = 8.0\text{ g} \div 40\text{ g mol}^{-1} = 0.20\text{ mol}$（题目数据 2 位 → 答 2 位；中途值不取整）
 **例题 Example (b)**：某化合物 0.25 mol 的质量为 20 g，求其摩尔质量。
-$M = m / n = 20\text{ g} \div 0.25\text{ mol} = 80\text{ g mol}^{-1}$（2 位有效数字）
+$M = m / n = 20\text{ g} \div 0.25\text{ mol} = 80\text{ g mol}^{-1}$（题目数据 2 位 → 答 2 位；中途值不取整）
 
 **Supplement 自测。** 0.250 mol MgCl₂ 含多少个化学式单位和多少个 Cl⁻？
 
@@ -349,7 +356,7 @@ $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 
 **例题 Example**：求 r.t.p. 下 0.25 mol $\text{CO}_2$ 所占的体积。
 $V = n \times 24\text{ dm}^3\text{mol}^{-1} = 0.25\text{ mol} \times 24\text{ dm}^3\text{mol}^{-1}$
-$V = 6.0\text{ dm}^3$（2 位有效数字）
+$V = 6.0\text{ dm}^3$（题目数据 2 位 → 答 2 位；中途值不取整）
 
 **由体积反求 mol。** r.t.p. 下，120 cm³ 气体为 0.120 dm³，物质的量为 0.120 ÷ 24 = 0.00500 mol。
 
@@ -387,7 +394,7 @@ $$1 \text{ dm} = 10 \text{ cm} \quad \Rightarrow \quad 1 \text{ dm}^3 = 10^3 \te
 
 **例题 Example**：4.0 g $\text{NaOH}$ 配成 250 cm³ 溶液，求以 g/dm³ 和 mol/dm³ 表示的浓度。
 $V = 250\text{ cm}^3 = 0.250\text{ dm}^3$；$n = 4.0 \div 40 = 0.10\text{ mol}$。
-$c_{\mathrm{mass}} = 4.0\text{ g} \div 0.250\text{ dm}^3 = 16\text{ g/dm}^3$；$c = 0.10\text{ mol} \div 0.250\text{ dm}^3 = 0.40\text{ mol/dm}^3$（2 位有效数字）
+$c_{\mathrm{mass}} = 4.0\text{ g} \div 0.250\text{ dm}^3 = 16\text{ g/dm}^3$；$c = 0.10\text{ mol} \div 0.250\text{ dm}^3 = 0.40\text{ mol/dm}^3$（题目数据 2 位 → 答 2 位；中途值不取整）
 
 **由浓度反求体积。** 浓度为 0.200 mol/dm³ 的溶液若含 0.0100 mol 溶质，体积为 0.0100 ÷ 0.200 = 0.0500 dm³，即 50.0 cm³。
 
@@ -418,7 +425,7 @@ $$\text{mass of A} \xrightarrow{\div M_A} n_A \xrightarrow{\times \frac{\text{co
 
 **例题 Example**：$\text{Mg} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$。足量 HCl 与 2.4 g Mg 完全反应，求生成的 $\text{MgCl}_2$ 质量。
 $n(\text{Mg}) = 2.4 \div 24 = 0.10\text{ mol}$；系数比 $1 : 1$，故 $n(\text{MgCl}_2) = 0.10\text{ mol}$。
-$M(\text{MgCl}_2) = 24 + 2(35.5) = 95\text{ g/mol}$，故 $m = 0.10 \times 95 = 9.5\text{ g}$（2 位有效数字）。
+$M(\text{MgCl}_2) = 24 + 2(35.5) = 95\text{ g/mol}$，故 $m = 0.10 \times 95 = 9.5\text{ g}$（题目数据 2 位 → 答 2 位；中途值不取整）。
 
 ### 3.3.7 限量试剂 (Limiting Reactant) 的概念 (The Concept of the Limiting Reactant)
 当两种或多种反应物的量不是严格按照化学计量比提供时，其中一种反应物将**先于其他反应物耗尽**，从而限制产物生成的总量。
@@ -442,7 +449,7 @@ When two or more reactants are not provided in the exact stoichiometric ratio, o
 
 **例题 Example**：2.0 mol $\text{N}_2$ 与 3.0 mol $\text{H}_2$ 混合：$\text{N}_2 + 3\text{H}_2 \rightarrow 2\text{NH}_3$。判断哪种反应物为限量试剂，并求生成的 $\text{NH}_3$ 物质的量。
 $\dfrac{n(\text{N}_2)}{1} = 2.0$，$\dfrac{n(\text{H}_2)}{3} = 1.0$ → 比值更小的是 $\text{H}_2$，故 $\text{H}_2$ 为限量试剂。
-$n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$（2 位有效数字）
+$n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$（题目数据 2 位 → 答 2 位；中途值不取整）
 The mathematical principle behind this method is: for the reaction $a\text{A} + b\text{B} \rightarrow \text{products}$, compare $\frac{n_A}{a}$ and $\frac{n_B}{b}$:
 - If $\frac{n_A}{a} < \frac{n_B}{b}$, then A is the limiting reactant
 - If $\frac{n_A}{a} > \frac{n_B}{b}$, then B is the limiting reactant
@@ -547,7 +554,7 @@ $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}}
 
 **例题 Example**：某反应理论产量 9.5 g，实际产量 8.0 g，求百分比产率。
 $\text{百分比产率} = \dfrac{8.0\text{ g}}{9.5\text{ g}} \times 100\%$
-$\text{百分比产率} = 84\%$（2 位有效数字）
+$\text{百分比产率} = 84\%$（题目数据 2 位 → 答 2 位；中途值不取整）
 
 **接上理论产量。** 前面 2.4 g Mg 与足量 HCl 的例题得到理论产量 9.5 g MgCl₂。如实际取得 8.0 g 同一产物，产率为 8.0 ÷ 9.5 × 100% ≈ 84%。
 
@@ -606,7 +613,7 @@ A reaction can have a high yield but produce a product of low purity (if signifi
 
 **例题 Example**：5.0 g 样品中含纯物质 4.6 g，求百分比纯度。
 $\text{百分比纯度} = \dfrac{4.6\text{ g}}{5.0\text{ g}} \times 100\%$
-$\text{百分比纯度} = 92\%$（2 位有效数字）
+$\text{百分比纯度} = 92\%$（题目数据 2 位 → 答 2 位；中途值不取整）
 
 **自测｜百分比超过 100% 怎么解释？** 某实验的理论产量为 4.00 g，称得尚未干燥的晶体为 4.32 g。能否据此报告真实产率为 108%？为什么？
 

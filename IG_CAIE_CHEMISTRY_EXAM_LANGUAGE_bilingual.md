@@ -373,7 +373,7 @@ Step 3 说明结果：产率↑/↓、颜色变化、浓度变化
 - **过程分**：公式 1 分 + 代入 1 分 + 答案 1 分；"correct answer without working" 通常拿不满
 - **ecf（error carried forward，错误延续）**：前面算错，后面方法对照样给分——所以**别放弃后续小问**
 - **单位**：答案不带单位扣分；mol/dm³ 写错也扣
-- **有效数字**：通常 2–3 位，与题目一致；"consequential rounding" 可接受
+- **有效数字**：**题目给了位数就照做**（to 1 decimal place / to 3 significant figures / to one decimal place）；题目没给，答案是考官按 mark scheme 里写的位数取整后判的——"For questions in which the number of significant figures required is not stated, credit should be awarded when rounded by the examiner to the number of significant figures given in the mark scheme"（`0620_s26_ms_41` Calculation specific guidance）。**多步题的中途值一律写到 ≥3 位**（"ALLOW ECF … correct to at least 3 significant figures"，`0620_s26_ms_41` 6(b)(i)），只在最后一步取整；中途就取成 2 位会丢分。已公布答案常见 3 位（如 `0620_w24_ms_43` 3(a) = 78.8 %），不要写成"一律 2 位"
 - **mark scheme 用词**：allow（可接受的其他答案）、ignore（忽略，不影响给分）、reject（写这个答案不得分）
 
 ## C.5 实验题固定短语（P6 得分词）
@@ -447,6 +447,68 @@ Step 3 说明结果：产率↑/↓、颜色变化、浓度变化
 - **按分值分配要点**：2 分题写 2 个点，6 分题写 4–6 个点——多写有效点不扣分，少写必扣分
 - **先答熟悉的**：大题内部按小题顺序做，卡住 2 分钟直接跳
 - **复查单位**：最后 2 分钟专查计算题单位和小数点
+
+## C.11 MS 措辞对照（真题给分表实证 · Topic 1–4）
+
+> 下表每行都来自一套已公布 Mark Scheme 的**原始给分表**。凡笔记正文与本表用词冲突，**以本表为准**——因为判卷按这张表给分。
+
+### 11.1 三态粒子模型（w25 42 1(a)，3 分）
+
+| 空 | 给分表接受的原词 |
+|---|---|
+| solid 的 arrangement | `uniform` |
+| solid 的 motion | `vibrate` |
+| liquid 的 separation | `touching` |
+| liquid 的 arrangement | `random` |
+| liquid 的 motion | `random` |
+| gas 的 separation | `apart` |
+| gas 的 arrangement / motion | `random` |
+
+> 「短程有序 / short-range order」「slide past each other」是**解释**，不在这张给分表里；答题栏写 `random`。
+
+### 11.2 扩散（w25 42 1(c)，各 1 分）
+
+| 问 | 给分表原词 |
+|---|---|
+| Describe, in terms of particles, why gases diffuse | `motion / movement of particles`（配 `random / in every direction`、`spread out`、`from higher to lower concentration`，见 s24 31 6(f) 的允许项） |
+| State what determines the relative rate of diffusion at constant temperature | `relative molecular mass` |
+
+### 11.3 由熔沸点定状态（s26 41 3(b)(ii)，2 分）
+
+`M1 solid` + `M2 because −240 °C is lower than the melting point / melting point is above −240 °C`（两分独立：写错状态仍可拿 M2）。
+→ **必须写出"T 与 mp / bp 的比较句"**，只写结论拿不到 M2。
+
+### 11.4 电解半方程（4.1.11）
+
+| 场景 | 给分表原词 | 出处 |
+|---|---|---|
+| 惰性阳极产氧（CuSO₄ 等） | `4OH⁻ → 2H₂O + O₂ + 4e⁻`；M1 = `any negatively charged OH species losing electrons`，或 `H₂O + O₂ as only products on RHS` | s25 42 3(b)(iv) |
+| 阴极产氢 | `2H⁺ + 2e⁻ → H₂`；M1 = `H⁺ + e⁻ on left hand side`，M2 = 整式正确 | s24 41 3(c)(ii) |
+| 状态符号 | `IGNORE state symbols`（题目没写 Include state symbols 时） | s26 41 5(a)(iii) |
+| 熔融卤化物阳极 | `M1 any negative Cl species losing electron(s)`，`M2 correct ionic half equation` | w23 42 4(b)(ii) |
+
+### 11.5 电解现象（4.1.3 / 4.1.9）
+
+| 产物 | 给分表原词 |
+|---|---|
+| Cl₂ | `bubbles`（s25 42 3(b)(iii) 该点独占 1 分）；`(pale) yellow-green`（m26 42 3(a)(ii)） |
+| 阴极析出铅 | `(shiny) grey AND solid`（w23 42 4biv） |
+| 阴极析出铜 | `pink AND solid`（w24 41 3(e)(iv)）；题面给定写法 `pink-brown solid`（w24 43 表 2.1）→ **不要写 red-brown / purple-red** |
+| 阳极产氧 | `bubbles of gas` / `oxygen forms and not chlorine`（s26 41 5(a)(iv)） |
+
+### 11.6 定义题（Aᵣ vs Mᵣ，s26 22 Q9）
+
+- **Mᵣ**（答案 A）：`the sum of the relative atomic masses`
+- **Aᵣ**（同题干扰项 D，定义完整版）：`the average mass of the isotopes of an element compared to 1/12th of the mass of an atom of 12C`
+> Aᵣ 的定义**必须带 ¹²C 那半句**，否则与 Mᵣ 无法区分。
+
+### 11.7 同位素化学性质相同（s24 21 Q6，答 C）
+
+给分点只有一个：`They have the same electronic configuration.`
+干扰项：`the same number of electrons as protons`（同题 D）、`same number of protons`（w24 22 Q3 设项）。
+> 答题写 electronic configuration，别停在"质子数相同 / 电子数相同"。
+
+---
 
 ---
 
