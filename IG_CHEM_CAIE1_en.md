@@ -55,6 +55,7 @@ Each box shows nine particles. Solid particles vibrate about fixed positions, li
 The reason matter manifests in three distinct macroscopic forms—solid, liquid, and gas—lies in three fundamental characteristics of **microscopic particles**: **separation**, **arrangement**, and **mode of motion**. These three are not independent but are tightly interwoven and mutually causal.
 
 ### 1.1.1 Solid
+*Syllabus 1.1.1 / 1.1.2 (Core)*
 
 In a solid, attractions hold particles near fixed positions, where the particles vibrate.
 
@@ -70,6 +71,7 @@ In a solid, attractions hold particles near fixed positions, where the particles
 - **Low diffusivity**: Particles cannot overcome energy barriers for long-range migration.
 
 ### 1.1.2 Liquid
+*Syllabus 1.1.1 / 1.1.2 (Core)*
 
 Once enough of the solid has melted, the particles in its liquid portion remain close together but can move past one another.
 
@@ -83,6 +85,7 @@ Once enough of the solid has melted, the particles in its liquid portion remain 
 - **Nearly incompressible**: The particles are close together, leaving very little space for compression.
 
 ### 1.1.3 Gas
+*Syllabus 1.1.1 / 1.1.2 (Core)*
 
 Gas particles are much farther apart than in a liquid. In the simple gas model, attractions between them have little effect on their motion.
 
@@ -111,6 +114,7 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 **Core.** Solid → liquid is melting, liquid → solid is freezing, liquid → gas can occur by evaporation or boiling, and gas → liquid is condensation. A solid forming an aqueous solution is dissolving.
 
 ### 1.2.1 Energy Distribution During State Changes
+*Syllabus 1.1.3 (Core) + 1.1.5 (Supplement)*
 
 - **Heating within one state** increases average particle kinetic energy and raises the temperature.
 - **Melting (solid to liquid) and boiling (liquid to gas)** absorb energy. For a pure substance at constant pressure, the temperature stays constant while the two phases coexist. In the particle model the energy supplied overcomes attractions, changing particle arrangement or separation while average kinetic energy stays constant.
@@ -118,6 +122,7 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 - **The particles keep their identity.** Water still consists of H₂O molecules when ice melts. Molten sodium chloride still contains Na⁺ and Cl⁻ ions. See Topic 2 for the attractions in different structures.
 
 ### 1.2.2 Evaporation vs. Boiling — Two Fundamentally Different Processes
+*Syllabus 1.1.3 (Core)*
 
 | Feature | Evaporation | Boiling |
 |---|---|---|
@@ -145,6 +150,7 @@ M is the melting/freezing temperature and B is the boiling/condensation temperat
 
 
 ### 1.3.1 Heating Curve
+*Syllabus 1.1.5 (Supplement)*
 
 A heating curve is a graph of **temperature vs. time (or heat input)**, completely describing the transformation from solid to gas.
 
@@ -173,6 +179,7 @@ A heating curve is a graph of **temperature vs. time (or heat input)**, complete
 **Reading the curve**: when the graph runs from solid to gas, the temperature of the first plateau is the **melting point**, and the temperature of the second plateau is the **boiling point**.
 
 ### 1.3.2 Cooling Curve
+*Syllabus 1.1.5 (Supplement)*
 
 A cooling curve follows the phase changes in reverse order. The shape of each cooling segment depends on the rate of heat loss.
 
@@ -195,6 +202,7 @@ A cooling curve follows the phase changes in reverse order. The shape of each co
 </details>
 
 ### 1.3.3 Measuring a Heating and Cooling Curve — Stearic Acid
+*Syllabus 1.1.5 (Supplement); P6 context (syllabus p41, heating and cooling curves)*
 
 Record time in seconds, temperature in °C and the observed state in separate columns. This experiment shows the solid–liquid transition. Supercooling, thermal lag or sample composition can make the measured plateau differ from the ideal curve.
 
@@ -238,6 +246,7 @@ In this simulated data set the sample starts fully liquid and ends fully solid. 
 **Core trend.** For a fixed amount of gas, heating at constant pressure increases its volume. Increasing pressure at constant temperature reduces its volume.
 
 ### 1.4.1 Microscopic Mechanism
+*Syllabus 1.1.4 (Core) + 1.1.6 (Supplement)*
 
 Keep the amount of gas fixed in all three comparisons. Gas pressure comes from particle collisions with the container walls.
 
@@ -264,6 +273,7 @@ Keep the amount of gas fixed in all three comparisons. Gas pressure comes from p
 ## 1.5 Deep Principles of Diffusion
 
 ### 1.5.1 The Nature of Diffusion
+*Syllabus 1.2.1 (Core)*
 
 Imagine eight particles in the left half of a box and two in the right half. Particles cross the midpoint in both directions, with more crossings from left to right at first. Once concentration is uniform, random motion continues and the net transfer is zero.
 
@@ -271,6 +281,7 @@ Imagine eight particles in the left half of a box and two in the right half. Par
 Diffusion is the net movement of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable.
 
 ### 1.5.2 Effect of Molecular Mass on Diffusion Rate (Qualitative)
+*Syllabus 1.2.2 (Supplement)*
 
 Relative molecular mass Mᵣ is the sum of the relative atomic masses in a molecule (see Topic 3 §3.2). Compare gases at the same temperature under otherwise similar conditions.
 
@@ -291,6 +302,7 @@ In exam questions that ask “which gas travels farther in the same time?” or 
 </details>
 
 ### 1.5.3 Other Factors Affecting Diffusion Rate
+*Syllabus No separate clause: expansion of 1.2.1 / 1.2.2*
 
 **Temperature**: Higher temperature → higher average particle kinetic energy → higher particle velocity → faster diffusion rate.
 
@@ -382,6 +394,8 @@ Evaporating sweat takes in energy from the skin. At the same air temperature and
 | Identify the state of a substance from its melting and boiling points | Describe particle separation, arrangement and motion in solids, liquids and gases |
 | Choose the correct particle diagram for a solid, liquid or gas | Explain changes of state in terms of kinetic particle theory, including heating and cooling curves |
 | Read a heating or cooling curve | Interpret and explain a heating or cooling curve |
+
+> **Evidence note (checked against 25 papers and mark schemes, Dec 2026)**: heating/cooling curves appear **once** in that sample (`0620_s25_qp_22` Q2, Paper 2 multiple choice; `0620_s25_ms_22` answer D); **no Paper 4 instance** (`heating curve` / `cooling curve` / `plateau` have zero hits). Syllabus 1.1.5 does require interpreting curves, so learn it — just do not count on a Paper 4 question.
 | Effect of temperature or pressure on the volume of a gas | Explain gas-volume changes using particle theory |
 | Which gas diffuses faster (e.g. NH₃ / HCl) | Explain diffusion and the effect of $M_r$ on its rate |
 

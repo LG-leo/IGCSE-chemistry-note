@@ -7,6 +7,7 @@
 ## 2.1 Elements, Compounds and Mixtures
 
 ### 2.1.1 The Essence of an Element
+*Syllabus 2.1.1 (Core)*
 
 An **element** is a pure substance composed of **only one type of atom**, which cannot be broken down into simpler substances by chemical methods. The core of this concept lies in the fact that **the identity of an element is uniquely determined by the number of protons in the nucleus** — this is the "ID number" in the chemical world.
 
@@ -15,6 +16,7 @@ Each element is represented by a unique **element symbol** (e.g., H, O, Fe), wit
 **A key deeper understanding**: The "non-decomposability" of elements is **chemical in nature**. Elements can be transformed into other elements through **nuclear reactions** (e.g., nuclear fission, nuclear fusion), but this falls within the **realm of physics**. Chemical reactions only involve the **rearrangement of extranuclear electrons**; the nuclear structure remains intact throughout a chemical reaction.
 
 ### 2.1.2 The Nature of Compound Formation
+*Syllabus 2.1.1 (Core)*
 
 A **compound** is a pure substance formed by two or more elements **chemically bonded together**, with a **fixed composition ratio**. This "fixed ratio" originates from the **integer-ratio nature of electron sharing or transfer** that constitutes chemical bonds.
 
@@ -26,6 +28,7 @@ The **properties of a compound are completely different from those of its consti
 The compound has different particles and bonding. Sodium chloride contains Na⁺ and Cl⁻ ions arranged in a lattice.
 
 ### 2.1.3 The Distinctive Nature of Mixtures
+*Syllabus 2.1.1 (Core)*
 
 Particle examples: O–O  O–O represents an elemental substance, O–C–O  O–C–O represents a compound and O–O  O–C–O represents a mixture.
 
@@ -37,7 +40,7 @@ A **mixture** is a substance in which two or more substances are **physically mi
 | Dimension of Comparison | Compound | Mixture |
 |------------------------|----------|---------|
 | Component ratio | **Fixed** | Variable |
-| Properties of components | Completely changed | Remain unchanged |
+| **Chemical** properties of components | Differ from those of the elements | Remain unchanged |
 | Separation method | Requires **chemical methods** (breaking chemical bonds) | Can use **physical methods** (exploiting differences in physical properties) |
 
 
@@ -48,6 +51,7 @@ A **mixture** is a substance in which two or more substances are **physically mi
 ## 2.2 Atomic Structure and the Periodic Table
 
 ### 2.2.1 The Inner World of the Atom
+*Syllabus 2.2.1 (Core)*
 
 An atom has a central nucleus surrounded by electrons in shells. The shell diagram shows energy levels.
 
@@ -64,10 +68,12 @@ The **nucleus** contains two types of particle (protons and neutrons); the elect
 The electrical neutrality of an atom requires: **number of protons = number of electrons**.
 
 ### 2.2.2 The Electrostatic Attraction That Holds the Atom Together
+*Syllabus 2.2.1 / 2.2.2 (Core)*
 
 The stability of the atom rests on the **electrostatic attraction** between the positively charged nucleus and the negatively charged electrons: this attraction keeps the electrons in their shells around the nucleus.
 
 ### 2.2.3 The Proton Number Determines Everything
+*Syllabus 2.2.3 / 2.2.4 (Core)*
 
 The **atomic number / proton number ($Z$)** is the most fundamental identity marker of an element:
 
@@ -82,6 +88,7 @@ Therefore, the number of neutrons can be derived as:
 $$N = A - Z$$
 
 ### 2.2.4 Nuclide Notation
+*Syllabus 2.3.2 (Core)*
 
 **Read the notation.** Lower left Z counts protons, upper left A minus Z counts neutrons, and a neutral atom has Z electrons. For ³⁵Cl⁻, Z is 17, so there are 17 protons, 18 neutrons and 18 electrons.
 
@@ -102,6 +109,7 @@ For example, $^{12}_{6}\text{C}$ indicates:
 </details>
 
 ### 2.2.5 The Electron Shell Model
+*Syllabus 2.2.5 (Core)*
 
 Electrons are arranged around the nucleus in **energy levels**, called **electron shells**. Shells are numbered from the inside outward as 1, 2, 3...
 
@@ -123,6 +131,7 @@ Electrons are arranged around the nucleus in **energy levels**, called **electro
 </details>
 
 ### 2.2.6 The Deep Connection Between Electron Configuration and the Periodic Table
+*Syllabus 2.2.6 (Core); the metallic-character trend belongs to 8.1.2*
 
 **Atom-to-ion practice.** K (2,8,8,1) → K⁺ (2,8,8), Ca (2,8,8,2) → Ca²⁺ (2,8,8), Cl (2,8,7) → Cl⁻ (2,8,8). Use the neutral atom when deducing period and group.
 
@@ -133,7 +142,7 @@ The exquisite structure of the Periodic Table directly stems from the **rules of
 
 - **The period number** = the **number of electron shells occupied** in that element's atoms
 - For example, Na ($2,8,1$) is in Period 3 because it has 3 occupied shells
-- Moving from left to right within a period, the **number of outer-shell electrons gradually increases**, causing a decrease in metallic character and an increase in non-metallic character
+- Moving from left to right within a period, the **number of outer-shell electrons gradually increases**, causing a decrease in metallic character and an increase in non-metallic character (this trend belongs to **8.1.2**, not 2.2.6)
 
 **The Essence of a Group**:
 
@@ -155,12 +164,14 @@ $$ \text{The Octet Rule: Atoms tend to gain, lose, or share electrons to achieve
 ## 2.3 Isotopes
 
 ### 2.3.1 The Definition and Discovery of Isotopes
+*Syllabus 2.3.1 (Core)*
 
 **Isotopes** are different atoms of the **same element** that have the **same number of protons but different numbers of neutrons**. The word "isotope" comes from the Greek for "same place" — referring to the fact that they occupy **the same position** in the Periodic Table.
 
 This concept reveals a profound fact about atomic structure: **the chemical identity of an element is determined solely by the proton number, not by the mass**. Atoms of the same element can have different masses, yet behave almost identically in chemical reactions.
 
 ### 2.3.2 Notation for Isotopes
+*Syllabus 2.3.2 (Core)*
 
 $$^{12}_{6}\text{C}$$
 
@@ -180,6 +191,7 @@ $$^{35}_{17}\text{Cl}^{-}$$
 The negative sign in the upper right indicates that this chlorine atom has **gained one electron**, giving it a total charge of $-1$.
 
 ### 2.3.3 Why Chemical Properties Are Identical — A Deeper Explanation
+*Syllabus 2.3.3 (Supplement)*
 
 The fact that isotopes have **identical chemical properties** has a profound physical reason:
 
@@ -195,13 +207,15 @@ The essence of a chemical reaction is the **interaction between extranuclear ele
 Therefore isotopes of the same element have the **same chemical properties** — they have the **same number of electrons** and therefore the **same electronic configuration**.
 
 ### 2.3.4 Why Physical Properties Differ
+*Syllabus No separate clause (2.3 has only four items); extension*
 
 Because of their **mass difference**, isotopes differ in physical properties that involve mass:
 
 - **Density**: substances formed from heavier isotopes have slightly higher densities
-- **Rate of diffusion**: lighter isotopes (lower $M_r$) diffuse faster
+- **Rate of diffusion**: lighter isotopes (**lower relative atomic mass**) diffuse faster (use $A_r$ for a single atom; $M_r$ is for molecules, see 1.2.2)
 
 ### 2.3.5 Calculation of Relative Atomic Mass
+*Syllabus 2.3.4 (Supplement)*
 
 **The calculation**: the relative atomic mass of an element is the weighted average of the relative masses of its isotopes, weighted by their abundances (syllabus 2.3.4).
 **The definition (syllabus 3.2.1 wording)**: $A_r$ is the **average mass of the isotopes of an element compared to 1/12th of the mass of an atom of ¹²C** — that second half is not optional; drop it and the definition collapses into the definition of $M_r$ (the sum of the relative atomic masses).
@@ -235,6 +249,7 @@ $A_r$ has no unit; 35.5 is given to 3 s.f.
 </details>
 
 ### 2.3.6 Simple Uses of Isotopes
+*Syllabus No separate clause; marked in the text as not required*
 
 Isotopes have a wide range of practical applications:
 
@@ -250,20 +265,23 @@ Isotopes have a wide range of practical applications:
 ## 2.4 Ions and Ionic Bonds
 
 ### 2.4.1 Formation of ions
+*Syllabus 2.4.1 (Core)*
 
 An **ion** is a charged particle formed when an atom (or group of atoms) **loses or gains electrons**.
 
-Na⁺ and Cl⁻ have full outer shells. This pattern has exceptions, including Fe²⁺ and Fe³⁺.
+Na⁺ and Cl⁻ have full outer shells. This pattern has exceptions, including Fe²⁺ and Fe³⁺ (**this chapter covers only Z ≤ 20, as required by syllabus 2.2.5; variable valency of transition metals is not required here, so you do not need configurations beyond calcium**).
 
 **Cations** form when atoms lose electrons, e.g. Na → Na⁺ + e⁻.
 
 **Anions** form when atoms gain electrons, e.g. Cl + e⁻ → Cl⁻.
 
 ### 2.4.2 The Physical Nature of the Ionic Bond
+*Syllabus 2.4.2 (Core)*
 
 An **ionic bond** is the **strong electrostatic attraction** between oppositely charged ions — the cations and the anions.
 
 ### 2.4.3 Electron Transfer and the Octet Rule
+*Syllabus 2.4.3 (Core) + 2.4.6 (Supplement)*
 
 **NaCl dot-and-cross diagram.** Crosses mark electrons originally on sodium and dots mark electrons originally on chlorine. The new outer shell of Na⁺ has eight crosses. Cl⁻ has seven dots and one transferred cross. MgO can be shown in the same way, with charges of magnitude two.
 
@@ -315,6 +333,7 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 </details>
 
 ### 2.4.4 The Giant Ionic Lattice Structure
+*Syllabus 2.4.5 (Supplement)*
 
 Each + or − below represents an ion. Solid ions vibrate about fixed positions. In a melt or solution the ions are mobile.
 
@@ -337,6 +356,7 @@ Ionic compounds do not exist as **individual ion pairs**; instead, they form a *
 The lattice arrangement is stable because the overall electrostatic interaction lowers the energy.
 
 ### 2.4.5 Physicochemical Explanation of Ionic Compound Properties
+*Syllabus 2.4.4 (Core) + 2.4.7 (Supplement); "hard and brittle" is an extension*
 
 **(1) High Melting and Boiling Points**
 
@@ -348,7 +368,9 @@ To melt or boil an ionic compound, one must **overcome a vast number of ionic bo
 - **Molten state**: Thermal energy is sufficient to break down the lattice structure; ions gain **freedom of movement** and can migrate directionally in an electric field, forming a current
 - **Aqueous solution**: Water molecules (polar molecules) interact with the ions, **dissociating** them from the lattice and enabling free movement
 
-**(3) Hard but Brittle**
+**(3) Hard but Brittle (extension)**
+
+> The property lists in 2.4.4 / 2.4.7 contain only **melting/boiling points** and **electrical conductivity**; "hard and brittle" is not in any learning outcome (`brittle` has zero hits in the 25 papers and mark schemes). Read it as an explanation, do not memorise it.
 
 - The lattice structure makes ionic compounds relatively **hard**
 - However, when an external force is applied, the layers of ions shift, causing **ions of the same charge to become aligned** → generating strong repulsive forces → the crystal **cleaves along planes of weakness**
@@ -358,19 +380,22 @@ To melt or boil an ionic compound, one must **overcome a vast number of ionic bo
 ## 2.5 Simple Molecules and Covalent Bonds
 
 ### 2.5.1 The Nature of the Covalent Bond
+*Syllabus 2.5.1 (Core)*
 
 A **covalent bond** is a chemical bond formed when two atoms **share a pair of electrons** so that **both atoms achieve noble gas electronic configurations** (the second half of syllabus 2.5.1 — a definition question needs it). In contrast to the **electron transfer** of ionic bonding, the core of covalent bonding is **electron sharing**.
 
 In H₂ each atom shares one electron with the other. The shared pair fills the first shell of each hydrogen atom.
 
 ### 2.5.2 Types of Covalent Bonds
+*Syllabus 2.5.2 (Core) + 2.5.4 (Supplement)*
 
 **Single Bond**: one shared pair of electrons, represented by a single line:
 - $\text{H} - \text{H}$, $\text{Cl} - \text{Cl}$
 
 ### 2.5.3 Key Principles of Dot-and-Cross Diagrams for Covalent Molecules
+*Syllabus 2.5.2 (Core) + 2.5.4 (Supplement)*
 
-These dot-and-cross diagrams use a linear layout. Square brackets enclose the shared pair or pairs between two atoms. Round brackets enclose lone pairs belonging to the adjacent atom. The symbols •, × and ○ mark electron origins. Atoms of the same element on opposite sides of a bond can also use different symbols. Count all valence electrons first, then check two electrons around each H and eight around the other atoms in these examples.
+These dot-and-cross diagrams use a linear layout. **The square brackets here mark the shared electron pairs only — they are not the "ion in brackets with a charge" of §2.4.3; covalent molecules carry no brackets and no ionic charge.** Round brackets enclose lone pairs belonging to the adjacent atom. The symbols •, × and ○ mark electron origins. Atoms of the same element on opposite sides of a bond can also use different symbols. Count all valence electrons first, then check two electrons around each H and eight around the other atoms in these examples.
 
 When drawing dot-and-cross diagrams for covalent molecules, the following core principles must be understood:
 
@@ -434,11 +459,12 @@ N₂      (••)N[•× •× •×]N(××)
 ~~~
 
 ### 2.5.4 The Nature of Intermolecular Forces
+*Syllabus 2.5.3 (Core) + 2.5.5 (Supplement)*
 
 For example, when water boils, the spacing between H₂O molecules increases and each molecule retains its O–H bonds.
 
 
-Simple molecular compounds have **low melting and boiling points**. The fundamental reason lies not within the molecules (covalent bonds are strong) but in the **weak forces between molecules**.
+Simple molecular compounds have **low melting and boiling points** ("low" is **relative to ionic compounds and giant covalent structures**, not an absolute test). The fundamental reason lies not within the molecules (covalent bonds are strong) but in the **weak forces between molecules**.
 
 All that must be overcome on melting or boiling is the **weak intermolecular forces** between the molecules (*specific types of intermolecular forces are **not** required*).
 
@@ -451,6 +477,7 @@ All that must be overcome on melting or boiling is the **weak intermolecular for
 ## 2.6 Giant Covalent Structures
 
 ### 2.6.1 Diamond
+*Syllabus 2.6.1 (Core)*
 
 **Structural features**:
 - Each carbon atom is covalently bonded to 4 neighboring carbon atoms
@@ -466,10 +493,11 @@ All that must be overcome on melting or boiling is the **weak intermolecular for
 - Cutting tools: exploiting its extreme **hardness**; diamond-edged tools can cut through almost any substance
 
 ### 2.6.2 Graphite
+*Syllabus 2.6.1 / 2.6.2 (Core)*
 
 **Structural features**:
 - Each carbon atom is covalently bonded to 3 neighboring carbon atoms, forming **hexagonal planar layers**
-- Each carbon atom has 1 **delocalized electron** ($\pi$ electron) that can move freely within the layer
+- Each carbon atom has 1 **delocalized electron** that can move freely within the layer (the mark point is only `delocalised` / `mobile electrons`, see `0620_s24_ms_43` 3(a)(i))
 - Layers are held together by **weak forces between the layers**, which are far weaker than the covalent bonds within the layers
 - The interlayer distance is relatively large (approximately 0.335 nm)
 
@@ -497,10 +525,12 @@ C---C---C                        C       C
 The dotted bond marks a neighbour behind the plane of the sketch. Each carbon shown in the graphite ring also bonds to a third carbon in its layer.
 
 ### 2.6.3 The Contrast Between Diamond and Graphite — A Revelation
+*Syllabus 2.6.2 (Core); "allotrope" is not a syllabus term*
 
-Diamond and graphite are both composed of **pure carbon**, yet their properties are vastly different. This contrast profoundly illustrates a core principle of chemistry: **structure determines properties**. The same atoms, simply arranged differently, can produce substances with radically different properties. This is the concept of **allotropes**.
+Diamond and graphite are both composed of **pure carbon**, yet their properties are vastly different. This contrast profoundly illustrates a core principle of chemistry: **structure determines properties**. The same atoms, simply arranged differently, can produce substances with radically different properties. This is the concept of **allotropes** (**not a syllabus term**: 2.6 speaks only of the giant covalent structures of graphite and diamond, and no paper or mark scheme in the archive uses the word allotrope).
 
 ### 2.6.4 Silicon(IV) Oxide ($\text{SiO}_2$)
+*Syllabus 2.6.3 / 2.6.4 (Supplement)*
 
 **Read SiO₂ from the network.** Each Si has four O neighbours and each O is shared by two Si atoms. Each Si therefore accounts for 4 ÷ 2 = 2 oxygen atoms. Strong covalent bonds throughout the network explain the high melting point. The absence of mobile charged particles explains its poor electrical conductivity.
 
@@ -545,6 +575,7 @@ This is why $\text{SiO}_2$ (the main component of quartz and sand) is used in th
 **Syllabus level.** This section is Supplement.
 
 ### 2.7.1 The Model of Metallic Bonding — The "Sea of Electrons"
+*Syllabus 2.7.1 (Supplement; this section has no Core)*
 
 The theoretical model for metallic bonding is called the **Sea of Electrons Model**:
 
@@ -569,6 +600,7 @@ $$\text{Metallic Bond} = \text{Electrostatic Attraction between positive metal i
 When Br₂ boils, the weak attractions **between Br₂ molecules** are overcome.
 
 ### 2.7.2 Structural Explanation of Metallic Properties
+*Syllabus 2.7.2 (Supplement); items (2) and (4) belong to 9.1.1 (Core)*
 
 **Malleability** is the ability to be hammered into sheets. **Ductility** is the ability to be drawn into wire. In both cases, mobile delocalised electrons maintain attraction as layers of ions shift.
 

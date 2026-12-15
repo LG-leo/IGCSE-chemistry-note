@@ -5,6 +5,7 @@
 ## 3.1 Formulae
 
 ### 3.1.1 What a Chemical Formula Tells You
+*Syllabus 3.1.1 / 3.1.3 (Core)*
 
 A chemical formula describes the composition of a substance. It carries the following information:
 
@@ -53,9 +54,34 @@ Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens
 | carbonate | $\text{CO}_3^{2-}$ |
 | hydroxide | $\text{OH}^-$ |
 
+**Substances named elsewhere in the syllabus, with their formulae** (3.1.1 requires the formulae of every substance named in the subject content; only names that actually appear in the syllabus are listed — do not invent others):
+
+| Name (syllabus wording) | Formula | Topic |
+|---|---|---|
+| aluminium oxide | $\text{Al}_2\text{O}_3$ | 7.2 |
+| calcium oxide | $\text{CaO}$ | 10.3 |
+| calcium carbonate | $\text{CaCO}_3$ | 7.2 / 10.3 |
+| carbon dioxide | $\text{CO}_2$ | 1.1 / 10.3 |
+| carbon monoxide | $\text{CO}$ | 10.3 |
+| sulfur dioxide | $\text{SO}_2$ | 10.3 |
+| sulfur trioxide | $\text{SO}_3$ | 10.3 |
+| sodium chloride (incl. "concentrated aqueous sodium chloride") | $\text{NaCl}$ | 4.1 |
+| sodium hydroxide | $\text{NaOH}$ | 12.5 / 10.1 |
+| barium nitrate | $\text{Ba(NO}_3)_2$ | 12.5 |
+| silver nitrate | $\text{AgNO}_3$ | 12.5 |
+| potassium iodide | $\text{KI}$ | 12.5 |
+| iron(III) oxide (incl. hydrated iron(III) oxide) | $\text{Fe}_2\text{O}_3$; hydrated about $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$ | 9.5 |
+| lead(II) bromide | $\text{PbBr}_2$ | 4.1 |
+| silicon(IV) oxide | $\text{SiO}_2$ | 2.6 |
+| copper(II) sulfate | $\text{CuSO}_4$ | 4.1 |
+| ethanoic acid | $\text{CH}_3\text{COOH}$ | 7.1 / 11.7 |
+
+**Three steps from name to formula**: (1) pick out the cation and anion from the ion table above; (2) cross the charges to reach electrical neutrality (Na⁺ + CO₃²⁻ -> Na₂CO₃); (3) an ionic formula must be reduced to the simplest whole-number ratio, a molecular formula must not be reduced (P₄O₁₀ is a molecular formula). Names ending in -ide usually contain two elements, -ate contains oxygen (naming table: `IG_CHEM_EXAM_HANDBOOK_cn.md`).
+
 **From a model or a diagram**: count the number of atoms of each element present in one unit of the model and write those numbers as the subscripts of the formula.
 
 ### 3.1.2 Molecular Formula
+*Syllabus 3.1.2 (Core)*
 
 **Definition**: A molecular formula indicates the **actual types and exact numbers of different atoms** in one molecule of a substance.
 
@@ -68,6 +94,7 @@ For example, if a molecule has the molecular formula $\text{C}_2\text{H}_6\text{
 The molecular formula **presupposes that the substance exists as discrete molecules**. For covalently bonded substances that exist as molecules (such as water $\text{H}_2\text{O}$, methane $\text{CH}_4$, ethanol $\text{C}_2\text{H}_6\text{O}$), the molecular formula precisely describes the atomic composition of each molecule.
 
 ### 3.1.3 Empirical Formula
+*Syllabus 3.1.5 (Supplement)*
 
 **Definition**: The empirical formula represents the **simplest whole-number ratio** of the different atoms **or ions** in a compound.
 
@@ -89,6 +116,7 @@ where $n$ is a positive integer ($n = 1, 2, 3, \dots$), known as the **multiplic
 **The empirical formula has a broader scope of application than the molecular formula**: Even for substances that do not exist as discrete molecules — such as ionic compounds ($\text{NaCl}$, $\text{MgO}$), metallic crystals, or giant covalent structures — we can still use the empirical formula to describe the simplest ratio of atoms or ions.
 
 ### 3.1.4 Deriving Formulae for Ionic Compounds: The Principle of Charge Neutrality
+*Syllabus 3.1.6 (Supplement)*
 
 **From diagram to formula.** H–O–H shows two H atoms and one O atom, giving H₂O. For an ionic lattice, reduce the ion counts to the simplest whole-number ratio. The arrangement below is a schematic sample of ions from a lattice.
 
@@ -122,6 +150,7 @@ Cross the absolute charges 3 and 2 as subscripts → 2 $\text{Al}^{3+}$ with 3 $
 Formula: $\text{Al}_2(\text{SO}_4)_3$.
 
 ### 3.1.5 The Information Hierarchy of Chemical Equations
+*Syllabus 3.1.4 (Core) + 3.1.7 / 3.1.8 (Supplement)*
 
 **From words to a balanced equation.** Magnesium + oxygen → magnesium oxide. Write Mg(s) + O₂(g) → MgO(s). Put 2 before MgO to balance oxygen, then put 2 before Mg to balance magnesium. The result is 2Mg(s) + O₂(g) → 2MgO(s), with two Mg and two O atoms on each side. Change the coefficients and keep the subscripts fixed. Use (l) for a liquid or melt and (aq) for a substance dissolved in water. HCl(g) is hydrogen chloride gas and HCl(aq) is hydrochloric acid.
 
@@ -148,7 +177,7 @@ $$\sum (\text{atoms of each element in reactants}) = \sum (\text{atoms of each e
 - $(g)$ — gas
 - $(aq)$ — aqueous solution
 
-State symbols provide **phase information** about the reaction, which is essential for understanding the actual conditions under which the reaction occurs.
+State symbols provide **phase information** about the reaction, which is useful for understanding the conditions. **The marking convention is the opposite**: `State symbols given in an equation should be ignored unless asked for in the question or stated otherwise in the mark scheme` (`0620_s26_ms_42`, guidance for chemical equations). They score only when the question says Include state symbols (e.g. `0620_s26_ms_42` 3(e)(iv) M2 = state symbols).
 
 **Level 5 — Ionic Equation**:
 For reactions occurring in aqueous solution, soluble ionic compounds are dissociated into their constituent ions, and **spectator ions** (ions that do not participate in the reaction) are cancelled out. Only the ions that actually participate in the chemical change are shown.
@@ -182,10 +211,11 @@ $\text{CaCO}_3(s) \rightarrow \text{CaO}(s) + \text{CO}_2(g)$
 </details>
 
 ### 3.1.6 The Dual Meaning of Coefficients in Chemical Equations
+*Syllabus 3.1.4 (Core); the "mole ratio" view belongs to 3.3.5 (Supplement)*
 
 Coefficients in a chemical equation carry **two levels of meaning**:
 1. **Microscopic meaning**: The ratio of the number of atoms/molecules/ions involved in the reaction
-2. **Macroscopic meaning**: The **mole ratio** of the amounts of each substance in the reaction
+2. **Macroscopic meaning**: The **mole ratio** of the amounts of each substance in the reaction — **this is a Supplement 3.3.5 tool, not a 3.1.4 (Core) requirement**; Core only needs the simple proportions of 3.2.3, where "calculations will not involve the mole concept"
 
 It is precisely this dual meaning that makes the chemical equation the **indispensable bridge** for all quantitative chemical calculations. The coefficients directly give the mole ratio, which in turn can be converted into masses, volumes, or concentrations using the appropriate conversion factors.
 
@@ -194,12 +224,14 @@ It is precisely this dual meaning that makes the chemical equation the **indispe
 ## 3.2 Relative Masses of Atoms and Molecules
 
 ### 3.2.1 Why Do We Need "Relative Mass"?
+*Syllabus 3.2.1 (Core)*
 
 Atoms are extraordinarily tiny particles, and their absolute masses are far too small to be used conveniently in chemical calculations. Chemists therefore chose a **reference standard** and built up a **relative scale**.
 
 
 
 ### 3.2.2 Relative Atomic Mass ($A_r$)
+*Syllabus 3.2.1 (Core)*
 
 **Definition**:
 
@@ -207,7 +239,7 @@ $$A_r \text{ of an element} = \frac{\text{the average mass of one atom of the el
 
 **Four critical aspects of this definition**:
 
-**(1) Choice of Reference Standard**: The $^{12}\text{C}$ isotope (carbon-12) is chosen as the benchmark, with its mass defined as exactly 12 atomic mass units. Therefore, $\frac{1}{12}$ of the mass of one $^{12}\text{C}$ atom equals **1 atomic mass unit (amu)**.
+**(1) Choice of Reference Standard**: The $^{12}\text{C}$ isotope (carbon-12) is chosen as the benchmark, with its mass defined as exactly 12 atomic mass units. Therefore, $\frac{1}{12}$ of the mass of one $^{12}\text{C}$ atom equals **1 atomic mass unit (amu)** (**not a syllabus term**: 3.2.1 says only "compared to 1/12th of the mass of an atom of ¹²C" and never uses amu; write the definition instead).
 
 **(2) The Meaning of "Average"**: In nature, the vast majority of elements exist as **mixtures of isotopes**. $A_r$ is not the atomic mass of any single isotope but rather the **weighted average atomic mass** calculated according to the natural abundances of all isotopes.
 
@@ -226,6 +258,7 @@ where $m_i$ is the mass number (or precise mass) of the $i$-th isotope, and $\te
 **(4) $A_r$ vs. Mass Number**: For a specific isotope, the mass number (sum of protons and neutrons) approximately equals the relative atomic mass of that isotope (when rounded). However, the $A_r$ of an element is usually not an integer because it takes the weighted average of all isotopes.
 
 ### 3.2.3 Relative Molecular Mass ($M_r$)
+*Syllabus 3.2.2 (Core)*
 
 For example, Aᵣ(Cl) = 35.5, Mᵣ(Cl₂) = 71 and the relative formula mass of NaCl is 58.5. These are unitless ratios. The molar mass of NaCl is 58.5 g/mol.
 
@@ -242,6 +275,7 @@ This is a direct application of the **Additivity Principle**: the total relative
 - **Relative Formula Mass (also denoted $M_r$)**: Used for substances that **do not exist as discrete molecules**, such as ionic compounds ($\text{NaCl}$, $\text{MgO}$), metals, and giant covalent structures ($\text{SiO}_2$). The calculation method is identical (summing the $A_r$ of all constituent atoms), but the term "molecular" is avoided because no discrete molecular entities exist in the substance.
 
 ### 3.2.4 Simple Proportional Calculations of Reacting Masses (Core Level)
+*Syllabus 3.2.3 (Core, no mole concept)*
 
 Without introducing the mole concept, simple proportional calculations can be performed using the **Law of Conservation of Mass** and **relative masses**.
 
@@ -264,6 +298,7 @@ $m(\text{O}_2) = 4.0\text{ g} \times 8 = 32\text{ g}$; mass of $\text{H}_2\text{
 **Syllabus 3.3.** Core candidates need to recognise g/dm³ and mol/dm³ as concentration units. The mole and stoichiometric calculations are Supplement content.
 
 ### 3.3.1 Why the Mole is Necessary: Bridging the Microscopic and Macroscopic Worlds
+*Syllabus 3.3.2 (Supplement)*
 
 Chemical reactions occur at the microscopic level, but experimental operations are performed at the macroscopic level. We need a **conversion factor** to connect these two worlds.
 
@@ -274,8 +309,9 @@ The fundamental contradiction we face is:
 The **mole** is the **crucial connecting point** that resolves this contradiction, establishing a precise correspondence between the number of microscopic particles and macroscopic mass.
 
 ### 3.3.2 Definition of the Mole
+*Syllabus 3.3.2 (Supplement)*
 
-The **mole (mol)** is the SI base unit for the amount of substance.
+The **mole (mol)** is the unit of amount of substance (background: since 2019 the mole is one of the seven SI base units; syllabus 3.3.2 says only "the unit of amount of substance").
 
 **Definition**: One mole of any substance contains approximately $6.02 \times 10^{23}$ elementary entities (atoms, molecules, ions, electrons, or other specified particles). This number is called the **Avogadro Constant ($L$ or $N_A$)**.
 
@@ -284,6 +320,7 @@ $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
 **Significance of the value**: because 1 mol always contains $6.02 \times 10^{23}$ particles, the mass of 1 mol of atoms of an element, in grams, is numerically equal to its $A_r$ — which is why $n = m / M$ can be used directly.
 
 ### 3.3.3 The Core Relationship: The Triangle of Moles, Mass, and Number of Particles
+*Syllabus 3.3.3 (Supplement)*
 
 > **Significant-figure rules (read this first)**
 > 1. **If the question states the required precision, follow it** (to 1 decimal place / to 3 significant figures).
@@ -335,10 +372,13 @@ This chain enables **bidirectional conversion between macroscopic quantities (ma
 </details>
 
 ### 3.3.4 Molar Gas Volume
+*Syllabus 3.3.4 (Supplement)*
 
 Converting between gas volume and amount of substance is simpler than for solids and liquids because **under the same temperature and pressure, equal amounts of any gas occupy the same volume**.
 
 **Core Principle**: At **room temperature and pressure (r.t.p.)** 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
+
+> In this course r.t.p. means **20 °C and 1 atm (101 kPa)**; syllabus 3.3.4 itself gives the 24 dm³ but not the numbers. **Whenever a question says at r.t.p., use 24 dm³/mol**; if it switches to another temperature/pressure (25 °C, or s.t.p.), 24 no longer applies.
 
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 
@@ -349,6 +389,7 @@ $V = 6.0\text{ dm}^3$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate v
 **From gas volume to amount.** At r.t.p., 120 cm³ is 0.120 dm³, so the amount is 0.120 ÷ 24 = 0.00500 mol.
 
 ### 3.3.5 Concentration of Solutions: Two Expressions and Their Conversion
+*Syllabus 3.3.1 (Core, units of concentration) + 3.3.5 (Supplement)*
 
 
 Concentration describes **how much solute is dissolved in a given volume of solution** (not in a given amount of solvent). Two expressions are used:
@@ -392,6 +433,7 @@ $c_{\mathrm{mass}} = 4.0\text{ g} \div 0.250\text{ dm}^3 = 16\text{ g/dm}^3$;  $
 **From concentration to volume.** At 0.200 mol/dm³, a solution containing 0.0100 mol has volume 0.0100 ÷ 0.200 = 0.0500 dm³, or 50.0 cm³.
 
 ### 3.3.6 Stoichiometric Relationships Between Reactants
+*Syllabus 3.3.5 (Supplement)*
 
 The coefficients in a chemical equation give the **mole ratio** between the substances involved.
 
@@ -420,10 +462,11 @@ $n(\text{Mg}) = 2.4 \div 24 = 0.10\text{ mol}$; coefficient ratio $1 : 1$, so $n
 $M(\text{MgCl}_2) = 24 + 2(35.5) = 95\text{ g/mol}$, so $m = 0.10 \times 95 = 9.5\text{ g}$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values).
 
 ### 3.3.7 The Concept of the Limiting Reactant
+*Syllabus 3.3.5 (Supplement)*
 
 When two or more reactants are not provided in the exact stoichiometric ratio, one reactant will **run out before the others**, thus limiting the total amount of product that can be formed.
 
-**Limiting Reactant (Limiting Reagent)**: The reactant that is **consumed completely first** in a chemical reaction. It determines the **theoretical maximum** amount of product that can be formed.
+**Limiting Reactant (Limiting Reagent)**: the reactant that is **completely used up with none left over** at the stated amounts; it determines the **theoretical maximum** amount of product. The test is only "divide each amount by its coefficient and compare" — do not read "first" as a time order. If both are in exactly the stoichiometric ratio they are used up together, and then no limiting reactant should be named.
 
 **Excess Reactant**: The reactant(s) that remain(s) after the reaction has finished.
 
@@ -451,6 +494,7 @@ $n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$ (data 2 s.f. -> answ
 </details>
 
 ### 3.3.8 Titration Calculations
+*Syllabus 3.3.6 (Supplement)*
 
 **Supplement.** The titre is the final burette reading minus the initial reading. A suitable indicator changes colour close to the equivalence point. The fixed volume measured with a pipette and the mean titre refer to different solutions.
 
@@ -479,6 +523,7 @@ For the balanced equation aA + bB → products, at equivalence $n_A/a=n_B/b$. Su
 See Topic 7 §7.4 for the practical method and preparation of a salt.
 
 ### 3.3.9 Deriving Empirical and Molecular Formulae
+*Syllabus 3.3.7 (Supplement)*
 
 Treat mass percentages as gram amounts in a 100 g sample. If the atom ratio is 1:1.5, multiply both entries by 2 to get 2:3. Round the molecular-formula multiplier only if the difference from an integer is consistent with the precision of the data.
 
@@ -521,6 +566,7 @@ The empirical formula reveals the **most fundamental compositional ratio** of a 
 </details>
 
 ### 3.3.10 The Principle of Percentage Yield
+*Syllabus 3.3.8 (Supplement)*
 
 In practical chemical operations, the actual amount of product obtained is often less than the **theoretical maximum**. Reasons include:
 - Side reactions occurring
@@ -543,6 +589,7 @@ $\text{Percentage yield} = 84\%$ (data 2 s.f. -> answer 2 s.f.; do not round int
 **Connect to the theoretical yield.** The preceding example with 2.4 g Mg and excess HCl gives a theoretical yield of 9.5 g MgCl₂. If 8.0 g of the same product is obtained, the percentage yield is 8.0 ÷ 9.5 × 100% ≈ 84%.
 
 ### 3.3.11 Percentage Composition by Mass
+*Syllabus 3.3.8 (Supplement)*
 
 **Definition**: The percentage contribution of a particular element to the total mass of a compound.
 
@@ -561,13 +608,14 @@ This information is practically significant for:
 - Calculating the effective nutrient content in fertilisers
 - Assessing the metal content in ores
 
-**Verification principle**: The sum of the percentage compositions of all elements in a compound must equal 100%.
+**Verification principle**: The sum of the percentage compositions of all elements in a compound **should come to about 100%** (after each is rounded to the same number of significant figures, 99.9%–100.1% is normal — CuSO₄ to 3 s.f. gives 39.8 + 20.1 + 40.2 = 100.1). It is a **self-check only**, not a basis for calculation.
 
 **Example**: Find the percentage by mass of each element in water, $\text{H}_2\text{O}$ ($M_r = 2(1) + 16 = 18$).
 $\%\text{H} = \dfrac{2 \times 1}{18} \times 100\% = 11.1\%$;  $ \%\text{O} = \dfrac{16}{18} \times 100\% = 88.9\%$
 Check: $11.1\% + 88.9\% = 100.0\%$ (3 s.f.)
 
 ### 3.3.12 Percentage Purity
+*Syllabus 3.3.8 (Supplement)*
 
 **Combined example.** A 5.0 g limestone sample reacts with excess acid. If only CaCO₃ produces CO₂ and 0.960 dm³ CO₂ is collected at r.t.p., n(CO₂) = 0.0400 mol. The 1:1 ratio gives 4.00 g CaCO₃ and a sample purity of 80%. Percentage yield uses the theoretical amount of the same product as its denominator, while elemental mass percentage uses the mass of the compound.
 
@@ -600,6 +648,7 @@ $\text{Percentage purity} = 92\%$ (data 2 s.f. -> answer 2 s.f.; do not round in
 </details>
 
 ### 3.3.13 The Unified Framework of Stoichiometry
+*Syllabus 3.3.5 / 3.3.8 (Supplement)*
 
 | Given quantity | To amount n | From amount n |
 |---|---|---|
@@ -628,6 +677,8 @@ Use the table for conversions within one substance. To calculate an amount for a
 | Limiting reactant | Identify the limiting reactant and calculate the amount of product |
 | Percentage yield | % yield, % purity and % composition by mass |
 | — | Titration calculation from titre volumes and concentrations |
+
+> **Evidence note (checked against 25 papers and mark schemes, Dec 2026)**: two cells have **no instance** in that sample — "Formula from a model or diagram" (required by 3.1.3 / 3.1.6, but no such item is text-readable in the 25 papers) and "Titration calculation from titre volumes and concentrations" (required by 3.3.6; titrations only appear in the Paper 6 practical `0620_s24_qp_61`). Every other row is backed by a real question (limiting reactant <- `0620_w24_qp_43` 4(f)(i); number of particles <- same paper 4(f)(ii); gas volume <- `0620_m26_qp_22` Q9).
 
 ---
 
@@ -683,7 +734,7 @@ $$\text{Empirical formula} = \text{MgO}$$
 
 | Source of error | Effect | Improvement |
 |---------|------|---------|
-| Oxide layer on the magnesium not removed | $m_{\text{Mg}}$ too large (oxide already present contributes to the starting mass, so the measured gain is too small) | Rub the ribbon with sandpaper until shiny |
+| Oxide layer on the magnesium not removed | $m_{\text{Mg}}$ too large (oxide already present contributes to the starting mass, so the measured gain is too small) -> $n(\text{O})$ comes out too small -> **Mg : O ratio too high, the formula looks Mg-rich** | Rub the ribbon with sandpaper until shiny |
 | Some magnesium oxide smoke escapes | $m_{\text{MgO}}$ too small | Cover the crucible in good time but leave a gap |
 | Magnesium reacts with $\text{N}_2$ in air to form $\text{Mg}_3\text{N}_2$ | Mass of oxygen too small, Mg:O ratio too high | Account for possible nitride formation when interpreting the result |
 | Incomplete reaction | Magnesium not fully oxidised | Cool, reheat, and reweigh to constant mass (multiple cycles) |

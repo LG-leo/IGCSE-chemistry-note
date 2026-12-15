@@ -56,6 +56,7 @@
 The reason matter manifests in three distinct macroscopic forms—solid, liquid, and gas—lies in three fundamental characteristics of **microscopic particles**: **separation**, **arrangement**, and **mode of motion**. These three are not independent but are tightly interwoven and mutually causal.
 
 ### 1.1.1 固态（Solid）
+*考纲 1.1.1 / 1.1.2（Core）*
 固体的粒子受周围粒子吸引，在固定位置附近振动。
 In a solid, attractions hold particles near fixed positions, where the particles vibrate.
 **结构特征**：
@@ -77,6 +78,7 @@ In a solid, attractions hold particles near fixed positions, where the particles
 - **Low diffusivity**: Particles cannot overcome energy barriers for long-range migration.
 
 ### 1.1.2 液态（Liquid）
+*考纲 1.1.1 / 1.1.2（Core）*
 熔化后，液体部分的粒子仍彼此靠近，并能相互滑动。
 Once enough of the solid has melted, the particles in its liquid portion remain close together but can move past one another.
 **结构特征**：
@@ -92,6 +94,7 @@ Once enough of the solid has melted, the particles in its liquid portion remain 
 - **几乎不可压缩**：粒子彼此靠近，压缩空间很小。
 
 ### 1.1.3 气态（Gas）
+*考纲 1.1.1 / 1.1.2（Core）*
 气体粒子相距很远。在简单气体模型中，粒子间吸引对运动的影响很小。
 Gas particles are much farther apart than in a liquid. In the simple gas model, attractions between them have little effect on their motion.
 **结构特征**：
@@ -125,6 +128,7 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 **Core｜先认方向。** 固→液是熔化，液→固是凝固，液→气可通过蒸发或沸腾发生，气→液是冷凝。固体进入水中形成水溶液称为溶解。
 
 ### 1.2.1 状态变化中的能量分配 (Energy Distribution During State Changes)
+*考纲 1.1.3（Core）+ 1.1.5（Supplement）*
 
 - **一个物态内升温**。粒子平均动能增加，温度上升。
 - **熔化（固→液）和沸腾（液→气）**。纯物质在固定压强下出现两相共存时，仍在吸收能量。能量用来克服粒子间的吸引，使排列或间距改变，粒子平均动能在课程模型中保持不变。
@@ -134,6 +138,7 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 **At constant pressure, a pure substance can absorb energy while melting or boiling at a constant temperature.** The energy changes particle arrangement or separation by overcoming attractions. During freezing or condensation, energy is transferred to the surroundings while the two phases coexist.
 
 ### 1.2.2 蒸发（Evaporation）vs 沸腾（Boiling）——两个截然不同的过程 (Evaporation vs. Boiling — Two Fundamentally Different Processes)
+*考纲 1.1.3（Core）*
 
 | 比较 | 蒸发 | 沸腾 |
 |---|---|---|
@@ -161,6 +166,7 @@ M 为熔点／凝固点，B 为沸点／冷凝点。平台上两相共存。例�
 
 
 ### 1.3.1 加热曲线 (Heating Curve)
+*考纲 1.1.5（Supplement）*
 加热曲线是**温度 vs 时间（或输入热量）** 的关系图，完整描述从固态到气态的转变过程。
 A heating curve is a graph of **temperature vs. time (or heat input)**, completely describing the transformation from solid to gas.
 这张曲线也可以看成一个“能量账本”：
@@ -203,6 +209,7 @@ A heating curve is a graph of **temperature vs. time (or heat input)**, complete
 **读图要点**：若从固态升温直到全为气态，第一个平台对应的温度是**熔点**，第二个平台对应的温度是**沸点**。
 
 ### 1.3.2 冷却曲线 (Cooling Curve)
+*考纲 1.1.5（Supplement）*
 冷却时，各物态变化的次序与加热时相反。各降温段的形状取决于散热速率。
 A cooling curve follows the phase changes in reverse order. The shape of each cooling segment depends on the rate of heat loss.
 **五阶段**：
@@ -232,6 +239,7 @@ A cooling curve follows the phase changes in reverse order. The shape of each co
 </details>
 
 ### 1.3.3 加热/冷却曲线的实验测定——以硬脂酸为例
+*考纲 1.1.5（Supplement）；P6 实验背景（大纲 p41 heating and cooling curves）*
 
 实测记录用“时间 / s｜温度 / °C｜观察到的状态”三列。此实验观测固液转变；过冷、传热滞后或样品成分可能使实测平台与理想图不同。
 
@@ -309,6 +317,7 @@ A cooling curve follows the phase changes in reverse order. The shape of each co
 **Core｜先判断趋势。** 气体量一定时，恒压加热使体积增大，恒温加压使体积缩小。
 
 ### 1.4.1 微观机制 (Microscopic Mechanism)
+*考纲 1.1.4（Core）+ 1.1.6（Supplement）*
 
 以下三种情况都固定气体的粒子总数。气体压强来自粒子对容器壁的碰撞。
 
@@ -335,6 +344,7 @@ A cooling curve follows the phase changes in reverse order. The shape of each co
 ## 1.5 扩散（Diffusion）的深度原理 (Deep Principles of Diffusion)
 
 ### 1.5.1 扩散的本质 (The Nature of Diffusion)
+*考纲 1.2.1（Core）*
 
 想象等大的相邻区域中，左侧有 8 个粒子，右侧有 2 个。粒子都可越过分界线，起初左向右的总数通常更多。浓度均匀后，粒子仍向两边运动，两方向的净交换为零。
 
@@ -342,6 +352,7 @@ A cooling curve follows the phase changes in reverse order. The shape of each co
 Diffusion is the net movement of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable.
 
 ### 1.5.2 分子质量对扩散速率的影响（定性）(Effect of Molecular Mass on Diffusion Rate)
+*考纲 1.2.2（Supplement）*
 
 相对分子质量 Mᵣ 是分子中各原子的相对原子质量之和（详见 Topic 3 §3.2）。在同温、相近实验条件下用它比较气体扩散。
 
@@ -369,6 +380,7 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 </details>
 
 ### 1.5.3 扩散速率的其他影响因素 (Other Factors Affecting Diffusion Rate)
+*考纲 无独立条款：1.2.1 / 1.2.2 的展开*
 **温度**：温度升高 → 粒子平均动能增大 → 粒子运动速度增大 → 扩散速率加快。
 **Temperature**: Higher temperature → higher average particle kinetic energy → higher particle velocity → faster diffusion rate.
 **拓展**　**介质密度**：在密度更大的介质中，粒子的平均自由程减小，碰撞更频繁，扩散速率减慢。
@@ -464,6 +476,8 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 | 由熔沸点判断物质处于哪一态 | 描述固、液、气三态中粒子的间隔、排列与运动 |
 | 选出固/液/气的正确粒子示意图 | 用动能粒子理论解释状态变化，含加热与冷却曲线 |
 | 读加热曲线或冷却曲线 | 解释并说明加热/冷却曲线的形状与平台 |
+
+> **证据标注（2026-12 用 25 套真题/MS 核过）**：加热/冷却曲线在这 25 套里只出现 **1 次**（`0620_s25_qp_22` Q2，Paper 2 选择题，`0620_s25_ms_22` 答 D）；**Paper 4 零实例**（`heating curve` / `cooling curve` / `plateau` 全库 0 命中）。考纲 1.1.5 确实要求判读曲线，内容要学，但别指望 P4 一定有这道题。
 | 温度或压强对气体体积的影响 | 用粒子理论解释气体体积的变化 |
 | 哪种气体扩散得更快（如 NH₃ / HCl） | 解释扩散，以及 $M_r$ 对扩散速率的影响 |
 

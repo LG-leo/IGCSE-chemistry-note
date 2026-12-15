@@ -7,6 +7,7 @@
 ---
 
 ### 4.1.1 电解的本质定义与底层原理
+*考纲 4.1.1 / 4.1.2（Core）*
 
 #### 什么是电解？ (What is Electrolysis?)
 **电解 (Electrolysis)** 的定义为：通过**电流**的作用，迫使 ionic compound（离子化合物）在其熔融状态或水溶液中发生**化学分解**的过程。
@@ -48,12 +49,12 @@ This is why electrolysis is a process that **converts electrical energy into che
 一个完整的电解池由以下**三个必不可少的组成部分**构成：
 A complete electrolytic cell consists of the following **three indispensable components**:
 **(a) 电源（Power Supply / DC Source）**
-电源提供**直流电 (Direct Current, DC)**。这是至关重要的——交流电会使电极极性周期性反转，无法实现稳定的电解。
+电源提供**直流电 (Direct Current, DC)**（**拓展**：考纲 4.1.1 只说 "by the passage of an electric current"）。交流电会使两极极性周期反转、产物在两极交替产生，所以实验室与工业电解都用直流电。
 The power supply provides **Direct Current (DC)**. This is critically important — alternating current (AC) would reverse the polarity of the electrodes periodically, making stable electrolysis impossible.
 电源的作用是在两个电极之间建立**电势差 (Potential Difference)**，单位为伏特 (V)。这个电势差必须**足够大以驱动**电解反应，否则电解无法进行。
 The power supply establishes a **potential difference** between the two electrodes, measured in volts (V). This potential difference must be **large enough to drive** the electrolysis reaction; otherwise, electrolysis cannot proceed.
 **(b) 电极（Electrodes）**
-电极是浸入电解质中的**导体**，通常为**石墨（碳）**或**铂**——两者均为**惰性电极（Inert Electrodes）**，即它们本身不参与化学反应，仅提供电子转移的界面。
+电极是浸入电解质中的**导体**，通常为**石墨（碳）**或**铂**——两者均为**惰性电极（Inert Electrodes）**——在本课程条件下它们不提供离子（区别于 Cu 阳极），只提供电子转移的界面；**但并不绝对不反应**：石墨阳极产氧时会被氧化出少量 CO₂（见本章附录）。
 Electrodes are **conductors** immersed in the electrolyte, typically made of **graphite (carbon)** or **platinum** — both are **inert electrodes**, meaning they themselves do not participate in the chemical reaction, but merely provide the interface for electron transfer.
 **两极的定义与命名**：
 **Definitions and polarities of the two electrodes**:
@@ -99,6 +100,7 @@ Differences between molten state and aqueous state electrolytes:
 **Core｜电镀。** 待镀物件作阴极，电解液提供镀层金属的阳离子。采用可溶阳极时，阳极是镀层金属。电镀可改善外观或增强耐腐蚀性，具体接线见 §4.1.8。
 
 ### 4.1.2 电解过程中电荷传递的完整路径
+*考纲 4.1.8（Supplement）*
 
 这是理解电解的**核心机制**。电解的电荷传递是一个**闭合的完整回路**，可观察到三种同时进行的电荷转移方式：
 
@@ -170,6 +172,7 @@ Differences between molten state and aqueous state electrolytes:
 </details>
 
 ### 4.1.3 阳极与阴极反应的产物规律与适用条件
+*考纲 4.1.3 / 4.1.4（Core）*
 
 先查看电解质是熔融物还是水溶液，再确认电极材料。以下规则先按惰性电极讨论。若给铜阳极和 CuSO₄ 水溶液，先考虑铜阳极自身的氧化，见 4.1.7。
 
@@ -179,7 +182,10 @@ Differences between molten state and aqueous state electrolytes:
 Which ions gain electrons depends on their **position in the Reactivity Series** (less reactive metal cations gain electrons more easily),
 **一般规律**：
 **General rule**:
-$$\text{在阴极} \begin{cases} \text{金属阳离子 (M}^{n+}\text{)} + ne^- \rightarrow \text{M (metal)} \\ \text{或} \\ 2\text{H}^+ + 2e^- \rightarrow \text{H}_2 \end{cases}$$
+水溶液阴极：$$\text{M}^{n+}(aq) + ne^- \rightarrow \text{M}(s) \qquad \text{或} \qquad 2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
+熔融态阴极**只有**前一条：$$\text{M}^{n+}(l) + ne^- \rightarrow \text{M}(l)$$
+
+> 第二式**仅限水溶液**：熔融 NaCl 的阴极产物是 Na，不是 H₂（`0620_m26_ms_42` 3(d)(ii) M1 = sodium）。
 即：在阴极，要么析出**金属**，要么析出**氢气**。
 That is: at the cathode, either a **metal** is deposited or **hydrogen gas** is evolved.
 
@@ -194,6 +200,7 @@ $$2\text{X}^- \rightarrow \text{X}_2 + 2e^- \quad (\text{X} = \text{Cl, Br, I}) 
 That is: at the anode, either a **non-metal element** (such as a halogen) is evolved or **oxygen gas** is evolved.
 
 ### 4.1.4 熔融态电解——最简情况的理论分析
+*考纲 4.1.3(a) / 4.1.5（Core）+ 4.1.11（Supplement）*
 
 #### 为什么熔融态最简单？ (Why is the Molten State the Simplest?)
 当离子化合物以熔融态存在时，电解质中**只有一种阳离子和一种阴离子**，不存在竞争性离子。因此产物预测是**最直接的**：
@@ -210,6 +217,8 @@ In the molten state, the ionic compound's crystal lattice has been broken down, 
 #### 电极反应的本质——半方程（Ionic Half-Equations） (The Nature of Electrode Reactions — Ionic Half-Equations)
 
 **写式顺序。** 先写反应物和真实产物，再配平原子，最后加电子配平净电荷。以 Br₂ 为例，左边要有 2Br⁻，总电荷为 −2，右边写 Br₂ + 2e⁻。Pb²⁺ 变为 Pb 时左边加 2e⁻，两边电荷均为零。
+
+> **给分结构（2–3 分怎么来的）**：M1 = 题面给的物种 + 电子写在正确一侧（`0620_w23_ms_42` 4(b)(ii)：`M1 any negative Cl species losing electron(s)`；`0620_s24_ms_41` 3(c)(ii)：`M1 H⁺ + e⁻ on left hand side`）；M2 = 整式配平正确；M3 = 电荷/原子都对。**状态符号不写不扣分**：`IGNORE state symbols`（`0620_s26_ms_41` 5(a)(iii)），除非题目明写 Include state symbols。另外该份 MS 还写了 `ALLOW multiples`（系数可同倍放大）与 `SALVAGE MARK ALLOW 1 mark for 2H⁺ → H₂ − 2e⁻`（写反了仍可救 1 分）。
 
 每个电极上发生的反应可以用**离子半方程**表示。这类方程必须满足：
 Reactions occurring at each electrode can be represented by **ionic half-equations**. These equations must satisfy:
@@ -238,6 +247,7 @@ Here, Ox represents the oxidised form and Red represents the reduced form.
 </details>
 
 ### 4.1.5 水溶液态电解——竞争反应的深层原理
+*考纲 4.1.3(b)(c)（Core）+ 4.1.10（Supplement）*
 
 **作题流程。** 判断熔融或水溶液 → 看电极材料 → 分别列两极可反应的物种 → 按浓度和金属相对氢的活泼性判断 → 检查方程式和现象。金属反应性序列见 Topic 9 §9.4。
 
@@ -304,6 +314,7 @@ $$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
 </details>
 
 ### 4.1.6 典型电解体系的理论深度解析
+*考纲 4.1.3（Core）+ 4.1.9（Supplement）*
 
 #### 熔融 PbBr₂ 电解的理论分析 (Molten PbBr₂ Electrolysis)
 **电解质**：纯熔融 $\text{PbBr}_2$
@@ -431,6 +442,7 @@ $$2\text{CuSO}_4(aq) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 
 Note: $\text{H}_2\text{SO}_4$ gradually forms in the solution, so the solution becomes more acidic.
 
 ### 4.1.7 活性电极与惰性电极的核心区别
+*考纲 4.1.9（Supplement）*
 
 | CuSO₄ 水溶液 | 阴极 | 阳极 | 溶液 |
 |---|---|---|---|
@@ -480,6 +492,7 @@ When an active metal (such as Cu) is used as the anode, the metal's own tendency
 </details>
 
 ### 4.1.8 电镀（Electroplating）的完整理论
+*考纲 4.1.6 / 4.1.7（Core）*
 
 #### 电镀的目的与原理 (The Purpose and Principle of Electroplating)
 **电镀 (Electroplating)** 是利用电解在一种金属物体表面镀上一层**另一种金属薄层**的工艺。
@@ -487,7 +500,7 @@ When an active metal (such as Cu) is used as the anode, the metal's own tendency
 **目的**：
 1. **改善外观**（如镀金、镀银，使其更美观）
 2. **提高抗腐蚀性**（如镀铬、镀锌，保护基底金属不被氧化）
-3. **增强耐磨性**（如镀铬，增加表面硬度）
+3. **增强耐磨性**（如镀铬，增加表面硬度）——**拓展**：考纲 4.1.6 只列"改善外观 + 耐腐蚀"两条，答题以那两条为主
 **Purposes**:
 1. **Improve appearance** (e.g. gold- or silver-plating for decoration)
 2. **Improve corrosion resistance** (e.g. chromium- or zinc-plating to protect the base metal from oxidation)
@@ -532,6 +545,7 @@ The $\text{M}^{n+}$ ions in solution gain electrons on the surface of the object
 </details>
 
 ### 4.1.9 电极反应与氧化还原的深度联系
+*考纲 4.1.11（Supplement）；「共轭氧化还原对」属拓展*
 
 #### 电解中的氧化与还原 (Oxidation and Reduction in Electrolysis)
 电解的每个电极上发生的反应与氧化还原概念精细对应：
@@ -553,7 +567,7 @@ The reactions at each electrode of an electrolytic cell correspond precisely to 
 
 **选读。** 氧化数的完整方法见 Topic 6 §6.4。例如 Cu²⁺ 得电子变为 Cu，氧化数由 +2 降至 0。
 
-每个半反应都涉及一个**共轭氧化还原对 (Conjugate Redox Pair)**：
+**（拓展，A-level 内容，0620 不作要求）** 每个半反应都涉及一个**共轭氧化还原对 (Conjugate Redox Pair)**：
 Each half-reaction involves a **conjugate redox pair**:
 $$\text{Ox} + ne^- \rightleftharpoons \text{Red}$$
 例如：
@@ -568,6 +582,7 @@ $$\text{--- 氧化还原对: Cl}_2 \text{ (氧化态 Oxidised form)}, \text{Cl}^
 ---
 
 ### 4.2.1 燃料电池的根本原理——从化学能到电能的直接转化
+*考纲 4.2.1（Core）*
 
 氢氧燃料电池使用氢气和氧气发电，水是唯一的化学产物。电解水的逆反应关系指两个装置的总反应。
 
@@ -594,6 +609,7 @@ $$\boxed{2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)}$$
 But behind this seemingly simple overall reaction, inside the fuel cell it is separated into two spatially distinct half-reactions, forcing electrons to travel through the external circuit, thereby **generating a usable electric current**.
 
 ### 4.2.2 燃料电池 vs 汽油发动机——多维度深度比较
+*考纲 4.2.2（Supplement）*
 
 **Supplement 自测。** 对比氢氧燃料电池和汽油发动机，各给一项燃料电池的优势和劣势。若氢由化石燃料制得，哪条结论仍然成立？
 
@@ -646,7 +662,7 @@ Fuel cells convert chemical energy directly into electrical energy, **bypassing 
 2. **Energy cost of hydrogen production**
    目前大部分工业氢气来自**天然气重整**（steam methane reforming）：
     Currently, most industrial hydrogen comes from **steam methane reforming** (natural gas reforming):
-   $$\text{CH}_4 + \text{H}_2\text{O} \rightarrow \text{CO} + 3\text{H}_2$$
+   $$\text{CH}_4 + \text{H}_2\text{O} \rightarrow \text{CO} + 3\text{H}_2$$（**背景知识，非考纲要求**：25 套卷从未要求书写重整方程；劣势题的可得分点是下面的储氢与加氢站那几条）
    蒸汽重整消耗化石燃料，后续水煤气变换使 CO 与水蒸气生成更多氢气和 $\text{CO}_2$。使用低排放电力电解水可以生产低排放氢气，但电解水需要电能——全流程排放取决于电力来源等因素。
     Steam reforming uses fossil fuel. Subsequent water-gas shift converts CO and steam into more hydrogen and $\text{CO}_2$. Electrolysis powered by low-carbon electricity can produce low-emissions hydrogen — life-cycle emissions depend in part on how that electricity is generated.
 3. **催化剂成本**
@@ -659,6 +675,7 @@ Fuel cells convert chemical energy directly into electrical energy, **bypassing 
 **Disadvantages of Petrol Engines**: Non-renewable, pollutant emissions, low efficiency, depletion of fossil fuels.
 
 ### 4.2.3 电解与燃料电池的深层统一视角
+*考纲 无独立条款：理解性内容*
 
 #### 电解池与燃料电池的对称性 (The Symmetry Between Electrolytic Cells and Fuel Cells)
 
@@ -672,6 +689,7 @@ Fuel cells convert chemical energy directly into electrical energy, **bypassing 
 | **外加电源** | 需要 | 不需要（本身就是电源） |
 
 ### 4.2.4 电解与电化学的核心总结
+*考纲 章末总结，无条款*
 
 电解和燃料电池是电化学的一体两面，统一于**电子在电极界面转移**这一根本过程：
 

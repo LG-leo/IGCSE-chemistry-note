@@ -7,6 +7,7 @@
 ---
 
 ### 4.1.1 The Essential Definition and Underlying Principles of Electrolysis
+*Syllabus 4.1.1 / 4.1.2 (Core)*
 
 #### What is Electrolysis?
 
@@ -46,13 +47,13 @@ A complete electrolytic cell consists of the following **three indispensable com
 
 **(a) Power Supply (DC Source)**
 
-The power supply provides **Direct Current (DC)**. This is critically important — alternating current (AC) would reverse the polarity of the electrodes periodically, making stable electrolysis impossible.
+The power supply provides **Direct Current (DC)** (**extension**: 4.1.1 says only "by the passage of an electric current"). Alternating current would reverse the polarity periodically so products would alternate between the electrodes, which is why laboratory and industrial electrolysis use DC.
 
 The power supply establishes a **potential difference** between the two electrodes, measured in volts (V). This potential difference must be **large enough to drive** the electrolysis reaction; otherwise, electrolysis cannot proceed.
 
 **(b) Electrodes**
 
-Electrodes are **conductors** immersed in the electrolyte, typically made of **graphite (carbon)** or **platinum** — both are **inert electrodes**, meaning they themselves do not participate in the chemical reaction, but merely provide the interface for electron transfer.
+Electrodes are **conductors** immersed in the electrolyte, typically made of **graphite (carbon)** or **platinum** — both are **inert electrodes** — in this course they supply no ions of their own (unlike a Cu anode) and merely provide the interface for electron transfer; they are **not absolutely unreactive**, since a graphite anode is slowly oxidised to some CO₂ when oxygen is produced (see the appendix).
 
 **Definitions and polarities of the two electrodes**:
 
@@ -90,6 +91,7 @@ Differences between molten state and aqueous state electrolytes:
 **Core electroplating.** The object being plated is the cathode and the electrolyte supplies ions of the coating metal. In a cell with a soluble anode, that anode is made of the coating metal. Electroplating improves appearance or corrosion resistance. See §4.1.8 for a worked setup.
 
 ### 4.1.2 The Complete Path of Charge Transfer During Electrolysis
+*Syllabus 4.1.8 (Supplement)*
 
 This is the **core mechanism** for understanding electrolysis. The charge transfer in electrolysis is a **closed, complete circuit** with three processes operating at the same time:
 
@@ -161,6 +163,7 @@ Charge transfer in the wires, at the electrodes and in the electrolyte occurs si
 </details>
 
 ### 4.1.3 Product Rules and Their Conditions
+*Syllabus 4.1.3 / 4.1.4 (Core)*
 
 Identify the electrolyte as a melt or aqueous solution, then check the electrode material. The rules here start with inert electrodes. With a copper anode in aqueous copper(II) sulfate, consider oxidation of copper itself (see 4.1.7).
 
@@ -171,7 +174,10 @@ Which ions gain electrons depends on their **position in the Reactivity Series**
 
 **General rule**:
 
-$$\text{At the cathode} \begin{cases} \text{Metal cation (M}^{n+}\text{)} + ne^- \rightarrow \text{M (metal)} \\ \text{or} \\ 2\text{H}^+ + 2e^- \rightarrow \text{H}_2 \end{cases}$$
+Aqueous cathode: $$\text{M}^{n+}(aq) + ne^- \rightarrow \text{M}(s) \qquad \text{or} \qquad 2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
+Molten cathode (**only** the first line): $$\text{M}^{n+}(l) + ne^- \rightarrow \text{M}(l)$$
+
+> The second equation applies to **aqueous solutions only**: molten NaCl gives sodium at the cathode, not hydrogen (`0620_m26_ms_42` 3(d)(ii) M1 = sodium).
 
 That is: at the cathode, either a **metal** is deposited or **hydrogen gas** is evolved.
 
@@ -189,6 +195,7 @@ That is: at the anode, either a **non-metal element** (such as a halogen) is evo
 ---
 
 ### 4.1.4 Molten State Electrolysis — Analysis of the Simplest Case
+*Syllabus 4.1.3(a) / 4.1.5 (Core) + 4.1.11 (Supplement)*
 
 #### Why is the Molten State the Simplest?
 
@@ -206,14 +213,16 @@ In the molten state, the ionic compound's crystal lattice has been broken down, 
 
 #### The Nature of Electrode Reactions — Ionic Half-Equations
 
-**Writing order.** Write the actual reactant and product, balance atoms, then add electrons to balance charge. Make Br₂ from 2Br⁻ and place 2e⁻ on the right to give net charge −2 on both sides. To make Pb from Pb²⁺, put 2e⁻ on the left so both sides have net charge zero.
+**Writing order.** Write the actual reactant and product, balance atoms, then add electrons to balance charge.
+
+> **Where the 2–3 marks come from**: M1 = the species given in the question plus the electron on the correct side (`0620_w23_ms_42` 4(b)(ii): `M1 any negative Cl species losing electron(s)`; `0620_s24_ms_41` 3(c)(ii): `M1 H⁺ + e⁻ on left hand side`); M2 = the whole equation correct; M3 = charge and atoms balanced. **State symbols cost nothing if omitted**: `IGNORE state symbols` (`0620_s26_ms_41` 5(a)(iii)) unless the question says Include state symbols. That scheme also allows `ALLOW multiples` and `SALVAGE MARK ALLOW 1 mark for 2H⁺ → H₂ − 2e⁻`. Make Br₂ from 2Br⁻ and place 2e⁻ on the right to give net charge −2 on both sides. To make Pb from Pb²⁺, put 2e⁻ on the left so both sides have net charge zero.
 
 
 Reactions occurring at each electrode can be represented by **ionic half-equations**. These equations must satisfy:
 
 1. **Conservation of mass**: equal numbers and types of atoms on both sides
 2. **Conservation of charge**: equal total charge on both sides
-3. **Explicit expression of electron count**
+3. **Electrons written explicitly on the correct side**, matching the charge balance
 
 **General forms of half-equations**:
 
@@ -237,6 +246,7 @@ Here, Ox represents the oxidised form and Red represents the reduced form.
 </details>
 
 ### 4.1.5 Aqueous Electrolysis — Deep Principles of Competitive Reactions
+*Syllabus 4.1.3(b)(c) (Core) + 4.1.10 (Supplement)*
 
 **Prediction sequence.** Identify melt or solution, check electrode materials, list candidate reactions for each electrode, then consider concentration and metal reactivity relative to hydrogen. See Topic 9 for the reactivity series.
 
@@ -305,6 +315,7 @@ In the course examples Na, K and Mg are more reactive than hydrogen, while Cu an
 </details>
 
 ### 4.1.6 In-Depth Theoretical Analysis of Typical Electrolysis Systems
+*Syllabus 4.1.3 (Core) + 4.1.9 (Supplement)*
 
 #### Molten PbBr₂ Electrolysis
 
@@ -437,6 +448,7 @@ Note: $\text{H}_2\text{SO}_4$ gradually forms in the solution, so the solution b
 ---
 
 ### 4.1.7 The Core Difference Between Active and Inert Electrodes
+*Syllabus 4.1.9 (Supplement)*
 
 | Aqueous CuSO₄ | Cathode | Anode | Solution |
 |---|---|---|---|
@@ -489,6 +501,7 @@ When an active metal (such as Cu) is used as the anode, the metal's own tendency
 ---
 
 ### 4.1.8 The Complete Theory of Electroplating
+*Syllabus 4.1.6 / 4.1.7 (Core)*
 
 #### The Purpose and Principle of Electroplating
 
@@ -497,7 +510,7 @@ When an active metal (such as Cu) is used as the anode, the metal's own tendency
 **Purposes**:
 1. **Improve appearance** (e.g. gold- or silver-plating for decoration)
 2. **Improve corrosion resistance** (e.g. chromium- or zinc-plating to protect the base metal from oxidation)
-3. **Increase wear resistance** (e.g. chromium-plating for a harder surface)
+3. **Increase wear resistance** (e.g. chromium-plating for a harder surface) — **extension**: 4.1.6 lists only "improve appearance + resistance to corrosion"; answer with those two
 
 #### The Construction of an Electroplating Cell
 
@@ -536,6 +549,7 @@ The $\text{M}^{n+}$ ions in solution gain electrons on the surface of the object
 </details>
 
 ### 4.1.9 The Deep Connection Between Electrode Reactions and Redox
+*Syllabus 4.1.11 (Supplement); "conjugate redox pairs" is an extension*
 
 #### Oxidation and Reduction in Electrolysis
 
@@ -548,6 +562,8 @@ The reactions at each electrode of an electrolytic cell correspond precisely to 
 | **Oxidation number change** | Oxidation number **increases** | Oxidation number **decreases** |
 
 #### Conjugate Redox Pairs
+
+> **Extension (A-level content, not required by 0620).**
 
 **Optional background.** See Topic 6 for oxidation numbers. When Cu²⁺ gains electrons to form Cu, its oxidation number falls from +2 to 0.
 
@@ -568,7 +584,8 @@ $$\text{--- Redox pair: Cl}_2 \text{ (oxidised form)}, \text{Cl}^- \text{ (reduc
 
 ## 4.2 Hydrogen–Oxygen Fuel Cells
 
-### 4.2.1 The Overall Reaction of a Hydrogen–Oxygen Fuel Cell
+### 4.2.1 The Fundamental Principle of a Fuel Cell — Direct Conversion of Chemical Energy into Electrical Energy
+*Syllabus 4.2.1 (Core)*
 
 A hydrogen–oxygen fuel cell uses hydrogen and oxygen to generate electricity. Water is the only chemical product. Its overall reaction is the reverse of water electrolysis.
 
@@ -581,15 +598,28 @@ A hydrogen–oxygen fuel cell uses hydrogen and oxygen to generate electricity. 
 The figure shows a proton-exchange membrane fuel cell. Oxidation occurs at the anode and reduction at the cathode. These names apply to electrolytic cells too.
 
 
+#### The Overall Reaction of a Hydrogen-Oxygen Fuel Cell
+
 The **overall reaction** of a hydrogen-oxygen fuel cell is remarkably simple — it is essentially the **reverse of the electrolysis of water**, carried out in a controlled manner:
 
 $$\boxed{2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)}$$
 
 But behind this seemingly simple overall reaction, inside the fuel cell it is separated into two spatially distinct half-reactions, forcing electrons to travel through the external circuit, thereby **generating a usable electric current**.
 
+#### Fuel Cells vs. Electrolytic Cells: A Reversible Relationship
+
+An electrolytic cell and a fuel cell are **reverse processes** of each other in the direction of energy conversion:
+
+$$\text{Electrolytic cell: } \text{Electrical Energy} \rightarrow \text{Chemical Energy}$$
+
+$$\text{Fuel cell: } \text{Chemical Energy} \rightarrow \text{Electrical Energy}$$
+
+$$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \text{O}_2(g)$$
+
 ---
 
 ### 4.2.2 Fuel Cells vs. Gasoline/Petrol Engines — A Multi-Dimensional Deep Comparison
+*Syllabus 4.2.2 (Supplement)*
 
 **Supplement check.** Give one advantage and one drawback of a hydrogen–oxygen fuel cell compared with a petrol engine. Which claim still holds if the hydrogen is made from fossil fuel?
 
@@ -635,7 +665,7 @@ Fuel cells convert chemical energy directly into electrical energy, **bypassing 
 
     Currently, most industrial hydrogen comes from **steam methane reforming** (natural gas reforming):
 
-    $$\text{CH}_4 + \text{H}_2\text{O} \rightarrow \text{CO} + 3\text{H}_2$$
+    $$\text{CH}_4 + \text{H}_2\text{O} \rightarrow \text{CO} + 3\text{H}_2$$ (**background, not required**: no paper in the archive asks you to write a reforming equation; the mark points for the disadvantage question are the storage and refuelling-station items below)
 
     Steam reforming uses fossil fuel. Subsequent water-gas shift converts CO and steam into more hydrogen and $\text{CO}_2$. Electrolysis powered by low-carbon electricity can produce low-emissions hydrogen — life-cycle emissions depend in part on how that electricity is generated.
 
@@ -651,6 +681,7 @@ Fuel cells convert chemical energy directly into electrical energy, **bypassing 
 ---
 
 ### 4.2.3 A Deep Unified Perspective on Electrolysis and Fuel Cells
+*Syllabus No separate clause: background understanding*
 
 #### Symmetry Between Electrolytic Cells and Fuel Cells
 
@@ -664,6 +695,7 @@ Fuel cells convert chemical energy directly into electrical energy, **bypassing 
 | **External power source** | Required | Not required (it is itself a power source) |
 
 ### 4.2.4 Core Summary of Electrolysis and Electrochemistry
+*Syllabus Chapter summary, no clause*
 
 Electrolysis and fuel cells are two sides of the same coin in electrochemistry, unified by the fundamental process of **electron transfer at the electrode interface**:
 
