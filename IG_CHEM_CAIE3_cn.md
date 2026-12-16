@@ -98,7 +98,7 @@ For example, if a molecule has the molecular formula $\text{C}_2\text{H}_6\text{
 - The molecule is composed of three elements: C, H, and O
 - One molecule contains 2 carbon atoms, 6 hydrogen atoms, and 1 oxygen atom
 分子式的**前提条件是物质以独立分子形式存在**。对于以分子形式存在的共价化合物（如水 $\text{H}_2\text{O}$、甲烷 $\text{CH}_4$、乙醇 $\text{C}_2\text{H}_6\text{O}$；注意 $\text{C}_2\text{H}_5\text{OH}$ 是缩写结构式，不是分子式），分子式精确描述了每个分子的原子构成。
-The molecular formula **presupposes that the substance exists as discrete molecules**. For covalently bonded substances that exist as molecules (such as water $\text{H}_2\text{O}$, methane $\text{CH}_4$, ethanol $\text{C}_2\text{H}_5\text{OH}$), the molecular formula precisely describes the atomic composition of each molecule.
+For a substance made of discrete molecules, the molecular formula gives the number of atoms of each element in one molecule. Ethanol has molecular formula $\text{C}_2\text{H}_6\text{O}$ and condensed structural formula $\text{C}_2\text{H}_5\text{OH}$.
 
 ### 3.1.3 实验式 (Empirical Formula)
 *考纲 3.1.5（Supplement）*
@@ -266,8 +266,8 @@ $$A_r = \frac{\sum_{i} (m_i \times \text{abundance}_i)}{\sum_{i} \text{abundance
 或转换为百分比形式：
 Or converted to percentage form:
 $$A_r = \frac{\sum_{i} (m_i \times \text{abundance}_i\%)}{100}$$
-其中 $m_i$ 是第 $i$ 种同位素的质量数（或精确质量），$\text{abundance}_i$ 是其丰度。
-where $m_i$ is the mass number (or precise mass) of the $i$-th isotope, and $\text{abundance}_i$ is its abundance.
+其中 $m_i$ 是第 $i$ 种同位素的相对质量，$\text{abundance}_i$ 是其丰度。题目以质量数近似相对同位素质量时，用所给质量数。
+Here $m_i$ is the relative mass of isotope $i$ and $\text{abundance}_i$ is its abundance. Use the mass number when the question gives it as an approximation for the relative isotopic mass.
 **（3）$A_r$ 是无量纲量**：因为它是两个质量的比值，单位"约去"了。但在本课程的精度下，$A_r$ 的数值等于"1 mol 该元素原子的质量（以克为单位）"。
 **(3) $A_r$ is Dimensionless**: Because it is a ratio of two masses, the units "cancel out." However, **numerically**, the $A_r$ value is equal at this precision to "the mass (in grams) of 1 mole of atoms of that element" — this coincidence is the cornerstone of the mole concept.
 **（4）$A_r$ 与质量数的关系**：对于某一种特定的同位素，其质量数（质子数+中子数）近似等于该同位素的相对原子质量（取整）。但元素的 $A_r$ 由于包含了各种同位素的加权平均，通常不是整数。
@@ -628,7 +628,7 @@ $\text{百分比产率} = 84\%$（题目数据 2 位 → 答 2 位；中途值�
 *考纲 3.3.8（Supplement）*
 **定义**：化合物中某一元素的质量占化合物总质量的百分比。
 **Definition**: The percentage contribution of a particular element to the total mass of a compound.
-$$\% \text{ of element X} = \frac{\text{1 mol 该化合物中 X 的质量}}{\text{该化合物的摩尔质量}} \times 100\%$$
+$$\% \text{ of element X} = \frac{\text{样品中 X 的质量（g）}}{\text{同一样品的总质量（g）}} \times 100\%$$
 用相对质量表示为：
 Expressed using relative masses:
 $$\% \text{ of element X} = \frac{\text{total } A_r \text{ of X in the formula}}{M_r \text{ of the compound}} \times 100\%$$
@@ -645,8 +645,8 @@ This information is practically significant for:
 - Calculating the effective nutrient content in fertilisers
 - Assessing the metal content in ores
 都具有重要实际意义。
-**Verification principle**: The sum of the percentage compositions of all elements in a compound must equal 100%.
-**验证原理**：化合物中所有元素的百分比之和**应约为 100%**（各项按同一有效数字位数取整后落在 99.9%–100.1% 内即为正常，如 CuSO₄ 取 3 位会得 39.8 + 20.1 + 40.2 = 100.1）。这只是**自检手段**，不是计算依据。
+**验算。** 各元素未舍入的质量百分比之和为 100%。各项独立舍入后，合计可能略有偏差。例如 NaNO₃ 中 Na、N、O 的质量百分比取三位有效数字分别为 27.1%、16.5%、56.5%，合计 100.1%。
+**Check.** The unrounded mass percentages add to 100%. After rounding each separately, the total may differ slightly. For example, the Na, N and O mass percentages in NaNO₃ are 27.1%, 16.5% and 56.5% to 3 significant figures, which total 100.1%.
 
 **例题 Example**：求水 $\text{H}_2\text{O}$（$M_r = 2(1) + 16 = 18$）中各元素的质量百分比。
 $\%\text{H} = \dfrac{2 \times 1}{18} \times 100\% = 11.1\%$；$\%\text{O} = \dfrac{16}{18} \times 100\% = 88.9\%$
@@ -704,24 +704,24 @@ $\text{百分比纯度} = 92\%$（题目数据 2 位 → 答 2 位；中途值�
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 
-> 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。
+> Paper 2 和 Paper 4 均为 Extended。Core 和 Supplement 标记对应 0620（2026–2028）考纲内容。
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
-| 配平方程式 | 由文字方程式写出带状态符号的化学方程式 |
-| 选择正确的状态符号或离子方程式 | 写出带状态符号的离子方程式 |
-| 计算 $M_r$ | 定义 $A_r$ 与 $M_r$；计算相对分子质量/式量 |
-| 求实验式 | 由质量或百分含量求实验式与分子式 |
-| 由模型或图示确定化学式 | 由已知信息推出化学方程式 |
-| 物质的量与质量互算 | 多步反应质量计算 |
+| 选出配平的方程式或正确的状态符号（Core 3.1.4） | 根据文字方程式或已知信息写出方程式，补全缺失产物，然后核对各元素原子数和题目所需状态符号（Core 3.1.4、Supplement 3.1.8） |
+| 选择正确的净离子方程式（Supplement 3.1.7） | 写沉淀反应的净离子方程式，约去旁观离子，核对总电荷并按要求标状态符号（Supplement 3.1.7） |
+| 辨别 $M_r$ 的定义与 $A_r$、分子式及实验式的定义，或计算 $M_r$（Core 3.1.2、3.2.1–2，Supplement 3.1.5） | 定义 $A_r$ 与 $M_r$，计算相对分子质量或相对式量（Core 3.2.1–2） |
+| 求实验式（Supplement 3.3.7） | 由质量或质量百分比求各元素的物质的量，化成最简整数比得实验式。用分子 $M_r$ 除以实验式的相对式量求倍数，再乘各下标得分子式（Supplement 3.3.7） |
+| 由模型或图示中原子的数目推出化学式（Core 3.1.3），或用离子个数比或电荷推出离子化合物的化学式（Supplement 3.1.6） | 从模型读出原子个数并写化学式（Core 3.1.3），或从晶格图里的离子最简整数比写化学式（Supplement 3.1.6） |
+| 物质的量与质量互算（Supplement 3.3.3） | 按配平方程式的系数比做多步反应质量计算（Supplement 3.3.5） |
 | 粒子数（阿伏加德罗常数） | 用阿伏加德罗常数求粒子数 |
-| 气体体积（r.t.p. 下 24 dm³） | 气体体积计算 |
-| 浓度 g/dm³ 与 mol/dm³；cm³ ↔ dm³ | 浓度与溶液体积计算 |
-| 限量试剂 | 判断限量试剂并计算产物量 |
-| 产率 | 产率、纯度与质量分数 |
-| — | 由滴定体积与浓度做滴定计算 |
+| 用 r.t.p. 下的摩尔气体体积换算物质的量与体积（Supplement 3.3.4） | 由质量求物质的量，按系数比求气体物质的量，再用 24 dm³/mol 或 24 000 cm³/mol 算体积（Supplement 3.3.4–5） |
+| 识别浓度单位 g/dm³ 与 mol/dm³（Core 3.3.1），换算 cm³ 与 dm³（Supplement 3.3.5） | 计算浓度与溶液体积，按单位要求换算（Supplement 3.3.5） |
+| 根据物质的量和方程式系数判断限量试剂（Supplement 3.3.5） | 算出各反应物的物质的量并按系数比较，证明谁先耗尽。题目要求时再求产物量（Supplement 3.3.5） |
+| 先算理论产量，再用实际产量除以理论产量求百分比产率（Supplement 3.3.8） | 计算百分比产率、纯度与元素的质量百分比（Supplement 3.3.8） |
+| 从给定的滴定体积和浓度选择正确的计算结果（Supplement 3.3.6） | 从题给数据确定滴定体积，先求已知溶液中溶质的物质的量，再用系数比求待测浓度。若问 g/dm³，把求出的 mol/dm³ 乘以摩尔质量（Supplement 3.3.6）。 |
 
-> **证据标注（2026-12 用 25 套真题/MS 核过）**：本表有两格在样本里**零实例**——「由模型或图示确定化学式」（考纲 3.1.3 / 3.1.6 有要求，但 25 套里没有文本可判定的这类题干）与「由滴定体积与浓度做滴定计算」（考纲 3.3.6 有要求；滴定只出现在 `0620_s24_qp_61` 的 Paper 6 操作题）。其余各行都有真题支撑（如限量试剂 ← `0620_w24_qp_43` 4(f)(i)；粒子数 ← 同卷 4(f)(ii)；气体体积 ← `0620_m26_qp_22` Q9）。
+Paper 4 的滴定计算实例见 May/Jun 2023 0620/42 Q4(g)。
 
 ---
 

@@ -60,7 +60,7 @@ The reason matter manifests in three distinct macroscopic forms—solid, liquid,
 In a solid, attractions hold particles near fixed positions, where the particles vibrate.
 
 **Structural characteristics**:
-- **Particle separation**: Extremely small; particles are nearly in contact (MS word: **touching**). The equilibrium distance is set by the balance of attraction and repulsion, not by a geometric sum of "radii".
+- **Particle separation** is very small. The particles are closely packed and nearly touching in the model.
 - **Arrangement**: Typically forms an **ordered crystalline lattice**—particles are periodically arranged in three-dimensional space according to regular patterns.
 - **Mode of motion**: Particles only **vibrate** around fixed positions. Vibration amplitude increases with temperature.
 
@@ -152,7 +152,7 @@ M is the melting/freezing temperature and B is the boiling/condensation temperat
 ### 1.3.1 Heating Curve
 *Syllabus 1.1.5 (Supplement)*
 
-A heating curve is a graph of **temperature vs. time (or heat input)**, completely describing the transformation from solid to gas.
+A heating curve shows how **temperature changes with time or energy supplied during heating**. The temperature range shown may include one or more changes of state.
 
 **Five-stage analysis**:
 
@@ -278,7 +278,7 @@ Keep the amount of gas fixed in all three comparisons. Gas pressure comes from p
 Imagine eight particles in the left half of a box and two in the right half. Particles cross the midpoint in both directions, with more crossings from left to right at first. Once concentration is uniform, random motion continues and the net transfer is zero.
 
 
-Diffusion is the net movement of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable.
+Diffusion is the net movement of particles from higher to lower concentration due to their **random motion**. Here, concentration means the number of particles of the substance being considered per unit volume.
 
 ### 1.5.2 Effect of Molecular Mass on Diffusion Rate (Qualitative)
 *Syllabus 1.2.2 (Supplement)*
@@ -387,17 +387,15 @@ Evaporating sweat takes in energy from the skin. At the same air temperature and
 
 ## Paper 2 / Paper 4 Question Types
 
-> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+> Papers 2 and 4 are both Extended. Core and Supplement labels refer to content in the 0620 (2026–2028) syllabus. Use the table to practise recognising what a question asks and structuring your answer.
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Identify the state of a substance from its melting and boiling points | Describe particle separation, arrangement and motion in solids, liquids and gases |
-| Choose the correct particle diagram for a solid, liquid or gas | Explain changes of state in terms of kinetic particle theory, including heating and cooling curves |
-| Read a heating or cooling curve | Interpret and explain a heating or cooling curve |
-
-> **Evidence note (checked against 25 papers and mark schemes, Dec 2026)**: heating/cooling curves appear **once** in that sample (`0620_s25_qp_22` Q2, Paper 2 multiple choice; `0620_s25_ms_22` answer D); **no Paper 4 instance** (`heating curve` / `cooling curve` / `plateau` have zero hits). Syllabus 1.1.5 does require interpreting curves, so learn it — just do not count on a Paper 4 question.
-| Effect of temperature or pressure on the volume of a gas | Explain gas-volume changes using particle theory |
-| Which gas diffuses faster (e.g. NH₃ / HCl) | Explain diffusion and the effect of $M_r$ on its rate |
+| Compare the given temperature with melting and boiling points to identify the state, or use the state to infer a possible melting or boiling point (Core 1.1.1–3) | Describe particle separation, arrangement and motion in all three states. For example, solid particles vibrate about fixed positions (Core 1.1.2) |
+| Infer the state or change of state from the arrangement, motion or change in particle count in equal volumes (Core 1.1.2–3) | Explain changes of state using particle attractions, separation and energy. As a pure substance boils at constant pressure, it absorbs energy while mean kinetic energy stays constant (Supplement 1.1.5) |
+| Check whether temperature rises or falls, then identify changes of state in the order of the plateaux (Supplement 1.1.5) | Explain the slopes and plateaux of heating or cooling curves in terms of state and energy (Supplement 1.1.5) |
+| Identify which variable is held constant, then predict how changing temperature or pressure affects gas volume (Core 1.1.4) | Explain volume changes using particle motion and separation. For example, when a gas is heated at constant pressure, it expands and the average particle separation increases (Supplement 1.1.6) |
+| Identify the direction of net diffusion (Core 1.2.1) and compare gas diffusion rates using $M_r$ under the same conditions (Supplement 1.2.2) | Use random motion to explain net diffusion from higher to lower concentration (Core 1.2.1) and explain how $M_r$ affects the diffusion rate of a gas (Supplement 1.2.2) |
 
 ---
 

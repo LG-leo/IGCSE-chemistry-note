@@ -60,11 +60,12 @@ The reason matter manifests in three distinct macroscopic forms—solid, liquid,
 固体的粒子受周围粒子吸引，在固定位置附近振动。
 In a solid, attractions hold particles near fixed positions, where the particles vibrate.
 **结构特征**：
-- **粒子间距**：极小，粒子间几乎紧密接触（答题用词：**touching**）。平衡间距由粒子间的吸引与排斥相互平衡决定，不等于几何上的"半径相加"。
+- **粒子间距**很小，粒子在模型中紧密排列，几乎接触。
 - **排列方式**：通常呈**有序的晶格结构**（crystalline lattice），即粒子在三维空间中按一定规律周期性排列。
 - **运动模式**：粒子仅在固定位置附近做**振动（vibration）**，振动幅度随温度升高而增大。
 **Structural characteristics**:
-- **Particle separation**: Extremely small; particles are nearly in contact, with equilibrium distances roughly equal to the sum of their particle radii.
+- **Particle separation** is very small. The particles are closely packed and nearly touching in the model.
+- **Arrangement** is often regular, as in a crystalline lattice.
 - **Mode of motion**: Particles only **vibrate** around fixed positions. Vibration amplitude increases with temperature.
 **宏观表现**：
 - **固定形状**：因为粒子不能自由移动，固体可以抵抗剪切应力，保持自身的几何形状。
@@ -167,8 +168,8 @@ M 为熔点／凝固点，B 为沸点／冷凝点。平台上两相共存。例�
 
 ### 1.3.1 加热曲线 (Heating Curve)
 *考纲 1.1.5（Supplement）*
-加热曲线是**温度 vs 时间（或输入热量）** 的关系图，完整描述从固态到气态的转变过程。
-A heating curve is a graph of **temperature vs. time (or heat input)**, completely describing the transformation from solid to gas.
+加热曲线记录**加热时温度随时间或输入能量的变化**，所示温度范围可包含一次或多次相变。
+A heating curve shows how **temperature changes with time or energy supplied during heating**. The temperature range shown may include one or more changes of state.
 这张曲线也可以看成一个“能量账本”：
 - 斜线上升阶段：热能输入主要转化为**粒子动能**，温度计读数上升。
 - 平台期阶段：热能输入主要转化为**粒子势能**，用于克服粒子间吸引、改变排列或间距，温度计读数保持不变。
@@ -348,8 +349,8 @@ A cooling curve follows the phase changes in reverse order. The shape of each co
 
 想象等大的相邻区域中，左侧有 8 个粒子，右侧有 2 个。粒子都可越过分界线，起初左向右的总数通常更多。浓度均匀后，粒子仍向两边运动，两方向的净交换为零。
 
-扩散是粒子因**热运动**而从高浓度区域向低浓度区域的净迁移。这不是因为粒子"知道"哪里浓度低，而是因为热运动的随机性使粒子从高密度区域向低密度区域的净迁移在统计上更可能发生。
-Diffusion is the net movement of particles from regions of high concentration to regions of low concentration due to **thermal motion**. This is not because particles "know" where concentration is lower, but rather because the randomness of thermal motion makes the net migration from high-density to low-density regions statistically more probable.
+扩散是粒子因**随机运动**而从较高浓度处向较低浓度处的净移动。这里的浓度指单位体积内所讨论物质的粒子数。
+Diffusion is the net movement of particles from higher to lower concentration due to their **random motion**. Here, concentration means the number of particles of the substance being considered per unit volume.
 
 ### 1.5.2 分子质量对扩散速率的影响（定性）(Effect of Molecular Mass on Diffusion Rate)
 *考纲 1.2.2（Supplement）*
@@ -469,17 +470,15 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 
-> 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。
+> Paper 2 和 Paper 4 均为 Extended。Core 和 Supplement 标记对应 0620（2026–2028）考纲内容。用下表练习识别题目要求及组织答案。
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
-| 由熔沸点判断物质处于哪一态 | 描述固、液、气三态中粒子的间隔、排列与运动 |
-| 选出固/液/气的正确粒子示意图 | 用动能粒子理论解释状态变化，含加热与冷却曲线 |
-| 读加热曲线或冷却曲线 | 解释并说明加热/冷却曲线的形状与平台 |
-
-> **证据标注（2026-12 用 25 套真题/MS 核过）**：加热/冷却曲线在这 25 套里只出现 **1 次**（`0620_s25_qp_22` Q2，Paper 2 选择题，`0620_s25_ms_22` 答 D）；**Paper 4 零实例**（`heating curve` / `cooling curve` / `plateau` 全库 0 命中）。考纲 1.1.5 确实要求判读曲线，内容要学，但别指望 P4 一定有这道题。
-| 温度或压强对气体体积的影响 | 用粒子理论解释气体体积的变化 |
-| 哪种气体扩散得更快（如 NH₃ / HCl） | 解释扩散，以及 $M_r$ 对扩散速率的影响 |
+| 比较给定温度与熔点、沸点来判断物态，或由已知物态反推熔点或沸点范围（Core 1.1.1–3） | 描述三态中粒子的间隔、排列与运动，例如固体粒子在固定位置附近振动（Core 1.1.2） |
+| 从粒子排列、运动或等体积内的粒子数变化判断物态或相变（Core 1.1.2–3） | 用粒子间的吸引、间隔和能量变化解释相变。纯物质在定压沸腾的平台上吸收能量，平均动能保持不变（Supplement 1.1.5） |
+| 先看曲线升降方向，再按平台出现的先后判断相变（Supplement 1.1.5） | 解释加热或冷却曲线的斜段与平台，分别说明物态和能量变化（Supplement 1.1.5） |
+| 先找题设中的恒定条件，再判断温度或压强改变时气体体积如何变化（Core 1.1.4） | 用粒子运动和间隔解释体积变化。例如定压升温时，气体膨胀，粒子平均间隔增大（Supplement 1.1.6） |
+| 判定净扩散方向（Core 1.2.1），按相同条件下的 $M_r$ 比较气体扩散速率（Supplement 1.2.2） | 用随机运动解释粒子为何从较高浓度向较低浓度净扩散（Core 1.2.1），解释气体的 $M_r$ 对扩散速率的影响（Supplement 1.2.2） |
 
 ---
 

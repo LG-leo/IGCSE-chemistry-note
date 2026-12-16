@@ -32,6 +32,7 @@ The compound has different particles and bonding. Sodium chloride contains Na⁺
 
 Particle examples: O–O  O–O represents an elemental substance, O–C–O  O–C–O represents a compound and O–O  O–C–O represents a mixture.
 
+To identify a mixture, check whether the diagram contains more than one substance. A sample containing O₂ and O₃ is a mixture of oxygen gas and ozone. Both consist of the same element, oxygen.
 
 A **mixture** is a substance in which two or more substances are **physically mixed** together, with each component **retaining its original chemical properties**, and the **proportions are variable**.
 
@@ -218,7 +219,7 @@ Because of their **mass difference**, isotopes differ in physical properties tha
 *Syllabus 2.3.4 (Supplement)*
 
 **The calculation**: the relative atomic mass of an element is the weighted average of the relative masses of its isotopes, weighted by their abundances (syllabus 2.3.4).
-**The definition (syllabus 3.2.1 wording)**: $A_r$ is the **average mass of the isotopes of an element compared to 1/12th of the mass of an atom of ¹²C** — that second half is not optional; drop it and the definition collapses into the definition of $M_r$ (the sum of the relative atomic masses).
+**Definition (syllabus 3.2.1).** $A_r$ is the **average mass of the isotopes of an element compared to 1/12 of the mass of one ¹²C atom**. Include the carbon-12 reference in your answer.
 
 > **This is where the exam sets its distractor**: `0620_s26_qp_22` Q9 asks for $M_r$; the keyed answer is *the sum of the relative atomic masses* (A), and the full $A_r$ definition sits in the rejected option D. The two definitions must stay distinguishable.
 
@@ -230,7 +231,7 @@ Expressed more mathematically:
 
 $$A_r = \frac{m_1 \times a_1 + m_2 \times a_2 + m_3 \times a_3 + \cdots}{a_1 + a_2 + a_3 + \cdots}$$
 
-where $m_i$ is the mass number (or precise atomic mass) of the isotope, and $a_i$ is the abundance of that isotope (as a percentage or fraction).
+Here $m_i$ is the dimensionless relative isotopic mass and $a_i$ is its abundance. Express all abundances consistently as percentages or as fractions. Use the mass number when the question gives it as an approximation for the relative isotopic mass.
 
 Abundance is the proportion of atoms in the sample that belong to one isotope. For example, 75% means that about 75 of every 100 atoms belong to that isotope.
 
@@ -630,21 +631,21 @@ Melting requires energy to overcome the attraction between the metal ions and th
 
 ## Paper 2 / Paper 4 Question Types
 
-> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+> Papers 2 and 4 are both Extended. Core and Supplement labels refer to content in the 0620 (2026–2028) syllabus.
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Element, compound or mixture? | Describe the differences between elements, compounds and mixtures |
+| Distinguish an element, a compound and a mixture from particle diagrams. Identify the different kinds of particles, then inspect their composition (Core 2.1.1) | Describe the differences between elements, compounds and mixtures (Core 2.1.1) |
 | Relative charge and mass of proton, neutron, electron | State relative charges and masses; define proton number and nucleon number; complete a particle table |
-| Protons, neutrons, electrons from the notation (atoms and ions) | Deduce the numbers of each particle from the notation, for atoms and ions |
+| Deduce proton, neutron and electron counts from nuclide notation and charge (Core 2.2.3–4, 2.3.2) | Complete a particle table for atoms and ions. Subtract proton number from mass number for neutrons and adjust the electron count for the charge (Core 2.2.3–4, 2.3.2) |
 | Electronic configuration ($Z$ = 1–20); group and period from it | Give the electronic configuration; link outer electrons to group and shells to period |
-| Spot the isotope | Define isotopes; explain why they have the same chemical properties; calculate $A_r$ from abundances |
-| Identify the structure type from its properties | Explain m.p./b.p. and conductivity of ionic, simple molecular, giant covalent and metallic substances |
+| Identify isotopes (Core 2.3.1–2) and select the electronic explanation for their identical chemical properties (Supplement 2.3.3) | Define isotopes (Core 2.3.1). Explain their identical chemical properties using their identical electronic configurations and calculate $A_r$ from relative isotopic masses and abundances (Supplement 2.3.3–4) |
+| Identify the structure type from properties and select the forces overcome during melting (Supplement 2.4.7, 2.5.5) | Explain melting-point differences using strong electrostatic attractions between ions and weak intermolecular forces between simple molecules (Supplement 2.4.7, 2.5.5) |
 | Which substance conducts (solid / molten / aqueous) | Explain why ionic compounds conduct when molten or aqueous but not when solid |
-| Pick the correct dot-and-cross diagram | Draw dot-and-cross diagrams: ionic compounds; H₂, Cl₂, H₂O, CH₄, NH₃, HCl, CH₃OH, C₂H₄, O₂, CO₂, N₂ |
+| Select a dot-and-cross diagram by checking shared pairs and lone pairs. For example, each C=O double bond in CO₂ has two shared pairs (Supplement 2.5.4) | Draw dot-and-cross diagrams for ions formed from Groups I and VII and for H₂, Cl₂, H₂O, CH₄, NH₃ and HCl (Core 2.4.3, 2.5.2). Practise other metal and non-metal ions and CH₃OH, C₂H₄, O₂, CO₂ and N₂ for Supplement (2.4.6, 2.5.4). Label the charges on ions. |
 | Write the formula of an ionic compound | Deduce the formula from ion charges or from a diagram; describe the formation of ions and ionic bonds |
-| Properties and uses of diamond, graphite and SiO₂ | Compare diamond, graphite and SiO₂; link structure to uses (lubricant, electrode, cutting tools) |
-| Properties of metals | Describe metallic bonding; explain conductivity, malleability and ductility |
+| Match diamond and graphite structures to properties and uses (Core 2.6.1–2), or compare diamond and SiO₂ (Supplement 2.6.3–4) | Explain graphite conductivity using mobile delocalised electrons and link structure to the specified uses as lubricants, electrodes or cutting tools (Core 2.6.1–2). Use giant covalent structure to explain properties that SiO₂ and diamond share (Supplement 2.6.3–4). |
+| Use the metallic bonding model to assess statements about conductivity, malleability or ductility (Supplement 2.7.1–2) | Describe the electrostatic attraction between positive ions in a giant metallic lattice and delocalised electrons. Explain why the attraction persists as the layers of ions slide (Supplement 2.7.1–2) |
 
 ---
 

@@ -55,7 +55,7 @@ The power supply provides **Direct Current (DC)**. This is critically important 
 The power supply establishes a **potential difference** between the two electrodes, measured in volts (V). This potential difference must be **large enough to drive** the electrolysis reaction; otherwise, electrolysis cannot proceed.
 **(b) 电极（Electrodes）**
 电极是浸入电解质中的**导体**，通常为**石墨（碳）**或**铂**——两者均为**惰性电极（Inert Electrodes）**——在本课程条件下它们不提供离子（区别于 Cu 阳极），只提供电子转移的界面；**但并不绝对不反应**：石墨阳极产氧时会被氧化出少量 CO₂（见本章附录）。
-Electrodes are **conductors** immersed in the electrolyte, typically made of **graphite (carbon)** or **platinum** — both are **inert electrodes**, meaning they themselves do not participate in the chemical reaction, but merely provide the interface for electron transfer.
+Electrodes are **conductors** immersed in the electrolyte. In the syllabus model, **graphite (carbon)** and **platinum** provide a surface for electron transfer and supply no ions of their own. A graphite anode can produce a little carbon dioxide when oxygen forms, as described in the appendix.
 **两极的定义与命名**：
 **Definitions and polarities of the two electrodes**:
 
@@ -91,11 +91,11 @@ Differences between molten state and aqueous state electrolytes:
 
 | 电解质 | 阴极产物与可见现象 | 阳极产物与可见现象 |
 |---|---|---|
-| 熔融 PbBr₂ | 铅，有光泽的**灰色固体**（MS: `grey solid`） | 溴，红棕色蒸气 |
+| 熔融 PbBr₂ | 铅，冷却后可见**灰色固体** | 溴，红棕色蒸气 |
 | 浓 NaCl 水溶液 | 氢气，无色气泡 | 氯气，黄绿色气体 |
 | 稀 H₂SO₄ | 氢气，无色气泡 | 氧气，无色气泡 |
 
-> 上表每一格的"现象"都要用给分表的原词：`bubbles`（`0620_s25_ms_42` 3(b)(iii) 这一个词独占 1 分）、`(pale) yellow-green`（`0620_m26_ms_42` 3(a)(ii)）、`(shiny) grey solid`、`pink solid`。完整对照表见 `IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md` C.11。
+> 描述现象时写可见变化，例如气泡、颜色或固体沉积，并按题设条件和对应评分表核对。
 
 **Core｜电镀。** 待镀物件作阴极，电解液提供镀层金属的阳离子。采用可溶阳极时，阳极是镀层金属。电镀可改善外观或增强耐腐蚀性，具体接线见 §4.1.8。
 
@@ -172,32 +172,15 @@ Differences between molten state and aqueous state electrolytes:
 </details>
 
 ### 4.1.3 阳极与阴极反应的产物规律与适用条件
-*考纲 4.1.3 / 4.1.4（Core）*
+*考纲 4.1.3–5（Core）*
 
-先查看电解质是熔融物还是水溶液，再确认电极材料。以下规则先按惰性电极讨论。若给铜阳极和 CuSO₄ 水溶液，先考虑铜阳极自身的氧化，见 4.1.7。
+先判断电解质是熔融物还是水溶液，再确认电极材料。使用惰性电极时，阴极生成金属或氢气，阳极生成氢以外的非金属。对熔融的二元离子化合物，根据阳离子和阴离子分别预测两极产物。
 
+First identify whether the electrolyte is molten or aqueous, then check the electrode material. With inert electrodes, the cathode produces a metal or hydrogen and the anode produces a non-metal other than hydrogen. For a molten binary ionic compound, use the cation and anion to predict the two products.
 
-#### 阴极产物规律 (Cathode Product Rules)
-在阴极发生还原反应。哪些离子能获得电子取决于**获得电子的难易程度**，即**该离子在反应性序列中的位置（越不活泼的金属阳离子越易得电子）**。
-Which ions gain electrons depends on their **position in the Reactivity Series** (less reactive metal cations gain electrons more easily),
-**一般规律**：
-**General rule**:
-水溶液阴极：$$\text{M}^{n+}(aq) + ne^- \rightarrow \text{M}(s) \qquad \text{或} \qquad 2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
-熔融态阴极**只有**前一条：$$\text{M}^{n+}(l) + ne^- \rightarrow \text{M}(l)$$
+比较水溶液时，保持惰性电极条件相同。浓 NaCl 溶液的阴极和阳极分别产 H₂ 和 Cl₂，稀 H₂SO₄ 溶液分别产 H₂ 和 O₂。更换溶液时，按新条件重新判断两极。水溶卤化物的产物预测和半方程见 §4.1.5（Supplement 4.1.10–11）。铜电极与 CuSO₄ 溶液的组合见 §4.1.7（Supplement 4.1.9）。
 
-> 第二式**仅限水溶液**：熔融 NaCl 的阴极产物是 Na，不是 H₂（`0620_m26_ms_42` 3(d)(ii) M1 = sodium）。
-即：在阴极，要么析出**金属**，要么析出**氢气**。
-That is: at the cathode, either a **metal** is deposited or **hydrogen gas** is evolved.
-
-#### 阳极产物规律 (Anode Product Rules)
-在阳极发生氧化反应。哪些阴离子能失去电子同样取决于其**失去电子的难易程度**。
-Oxidation occurs at the anode. Which anions lose electrons depends on their **tendency to lose electrons**.
-**一般规律**：
-**General rule**:
-$$2\text{X}^- \rightarrow \text{X}_2 + 2e^- \quad (\text{X} = \text{Cl, Br, I}) \qquad 4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2(g) + 4e^-$$
-例如在惰性阳极，2Br⁻ → Br₂ + 2e⁻。在某些水溶液中阳极生成 O₂。**浓度决定卤素还是氧气**：浓卤化物溶液 → 卤素；稀溶液 → 水/OH⁻ 被氧化出 O₂（`0620_s26_ms_41` 5(a)(iv) 的 M2 接受 `(the solution is) dilute`）。
-即：在阳极，要么析出**非金属单质**（如卤素），要么析出**氧气**。
-That is: at the anode, either a **non-metal element** (such as a halogen) is evolved or **oxygen gas** is evolved.
+Compare the solutions with inert electrodes in both cases. Concentrated aqueous NaCl gives H₂ at the cathode and Cl₂ at the anode, while dilute H₂SO₄ gives H₂ at the cathode and O₂ at the anode. Predict both products again when the electrolyte changes. See §4.1.5 for aqueous halides and half-equations (Supplement 4.1.10–11) and §4.1.7 for copper electrodes in aqueous CuSO₄ (Supplement 4.1.9).
 
 ### 4.1.4 熔融态电解——最简情况的理论分析
 *考纲 4.1.3(a) / 4.1.5（Core）+ 4.1.11（Supplement）*
@@ -218,7 +201,7 @@ In the molten state, the ionic compound's crystal lattice has been broken down, 
 
 **写式顺序。** 先写反应物和真实产物，再配平原子，最后加电子配平净电荷。以 Br₂ 为例，左边要有 2Br⁻，总电荷为 −2，右边写 Br₂ + 2e⁻。Pb²⁺ 变为 Pb 时左边加 2e⁻，两边电荷均为零。
 
-> **给分结构（2–3 分怎么来的）**：M1 = 题面给的物种 + 电子写在正确一侧（`0620_w23_ms_42` 4(b)(ii)：`M1 any negative Cl species losing electron(s)`；`0620_s24_ms_41` 3(c)(ii)：`M1 H⁺ + e⁻ on left hand side`）；M2 = 整式配平正确；M3 = 电荷/原子都对。**状态符号不写不扣分**：`IGNORE state symbols`（`0620_s26_ms_41` 5(a)(iii)），除非题目明写 Include state symbols。另外该份 MS 还写了 `ALLOW multiples`（系数可同倍放大）与 `SALVAGE MARK ALLOW 1 mark for 2H⁺ → H₂ − 2e⁻`（写反了仍可救 1 分）。
+> 核对两边的原子数和总电荷。阳极氧化失电子，电子写在右侧。阴极还原得电子，电子写在左侧。状态符号按题目要求写，部分分按该小题的评分表核对。
 
 每个电极上发生的反应可以用**离子半方程**表示。这类方程必须满足：
 Reactions occurring at each electrode can be represented by **ionic half-equations**. These equations must satisfy:
@@ -247,7 +230,7 @@ Here, Ox represents the oxidised form and Red represents the reduced form.
 </details>
 
 ### 4.1.5 水溶液态电解——竞争反应的深层原理
-*考纲 4.1.3(b)(c)（Core）+ 4.1.10（Supplement）*
+*考纲 4.1.3(b)(c)（Core）+ 4.1.10–11（Supplement）*
 
 **作题流程。** 判断熔融或水溶液 → 看电极材料 → 分别列两极可反应的物种 → 按浓度和金属相对氢的活泼性判断 → 检查方程式和现象。金属反应性序列见 Topic 9 §9.4。
 
@@ -260,6 +243,10 @@ $$\text{H}_2\text{O}(l) \rightleftharpoons \text{H}^+(aq) + \text{OH}^-(aq)$$
 Water can react directly at electrodes. H⁺ in acidic solution and OH⁻ in alkaline solution can also take part in the electrode reactions.
 
 #### 阴极放电顺序的原理 (The Principle of Cathode Discharge Order)
+离子在电极上**得到或失去电子**时发生放电。迁移是离子在电解质中的移动。
+
+An ion is discharged when it **gains or loses electrons at an electrode**. Migration is the movement of ions through the electrolyte.
+
 阴极可能还原金属离子，也可能生成氢气。**生成氢气时默认写 H⁺ 得电子**：$2\text{H}^+ + 2e^- \rightarrow \text{H}_2$。
 > 给分表口径：`0620_s24_ms_41` 3(c)(ii) 的 M1 就是 `H⁺ + e⁻ on left hand side`（`0620_s25_ms_22` Q11 的答案也是 H⁺ 式）。写水式 `2H₂O + 2e⁻ → H₂ + 2OH⁻` 只在**题面已给 H₂O/OH⁻ 物种**或**该卷明确允许**时用（`0620_s26_ms_41` 5(a)(iii) 是以 `Special case` 字样接受的）。不要把它当成"中性溶液的标准写法"。
 
@@ -324,11 +311,11 @@ $$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
 **阴极反应**——$\text{Pb}^{2+}$ 获得电子被还原为铅单质：
 **Cathode reaction** — $\text{Pb}^{2+}$ gains electrons and is reduced to lead metal:
 $$\text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l)$$
-**观察现象**：阴极析出**有光泽的灰色固体**（答题写 `(shiny) grey solid`）。
-> `0620_w23_ms_42` 4biv 的给分点就是 `(shiny) grey AND solid`。虽然反应温度高于铅的熔点、电极附近可能见到银灰色液滴，**答题栏不要写 molten / liquid**。半方程里铅写 $\text{Pb}(l)$ 是另一回事（那描述的是电解温度下的相态）。
+**观察。** 电解温度高于铅的熔点时，阴极生成液态铅，冷却后可见灰色固体。根据题目所指的温度或观察时点描述物态。
+> Oct/Nov 2023 0620/42 Q4(b)(iv) 问的是熔融氯化铅电解时阴极的观察，评分表接受 `grey solid`。
 
-**Observation**: a **shiny grey solid** deposits at the cathode (answer `(shiny) grey solid`).
-> `0620_w23_ms_42` 4biv accepts exactly `(shiny) grey AND solid`. Even though the melt is above lead's melting point, do **not** write molten/liquid in the answer line.
+**Observation.** Above lead's melting point, liquid lead forms at the cathode. After cooling, it can be seen as a grey solid. Use the temperature or observation point given in the question to describe its state.
+> Oct/Nov 2023 0620/42 Q4(b)(iv) asked for a cathode observation in molten lead(II) chloride electrolysis. The mark scheme accepted `grey solid`.
 **阳极反应**——$\text{Br}^-$ 失去电子被氧化为溴分子：
 **Anode reaction** — $\text{Br}^-$ loses electrons and is oxidised to bromine molecules:
 $$2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^-$$
@@ -426,7 +413,7 @@ Sulfate is a spectator ion in these conditions; **OH⁻ from water is oxidised a
 **阳极实际反应（考试写这条）**：
 **Actual anode reaction (write this one)**:
 $$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
-> **给分表口径**：`0620_s25_ms_42` 3(b)(iv) 的三分按此式给——M1 = `any negatively charged OH species losing electrons`，或 `H₂O + O₂ as only products on RHS`；`0620_w24_ms_43` 2(b)(ii) 的 M1 也是 `OH⁻ AND e⁻`。写 H⁺ 式时 M1 的 OH⁻ 条件不满足。**本体系默认写 OH⁻ 式。**
+> 此类题若按 OH⁻ 失电子给分，用 OH⁻ 式作答。May/Jun 2024 0620/43 Q3(c)(ii) 分别考查含氧负离子失电子和整式正确，各 1 分。
 
 仅在**题面已给 H⁺ 物种**、或要把阴阳两极配成酸性总式时，才改用下面这条等价式：
 Only switch to the equivalent form below if the question has already given H⁺ **or** you need an acidic overall equation:
@@ -488,7 +475,7 @@ When an active metal (such as Cu) is used as the anode, the metal's own tendency
 
 <details class="note">
 <summary>参考答案</summary>
-<p>两组阴极都会沉积铜，质量增加。由于阴极本身是铜，可通过比较实验前后的质量确认。第一组石墨阳极产生氧气，半方程为 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻。Cu²⁺ 减少，溶液蓝色变浅。第二组铜阳极质量减少，半方程为 Cu(s) → Cu²⁺(aq) + 2e⁻。理想情况下，阳极补充的 Cu²⁺ 抵消阴极消耗的 Cu²⁺，溶液蓝色基本不变。</p>
+<p>两组阴极都会沉积铜，质量增加。由于阴极本身是铜，可通过比较实验前后的质量确认。第一组石墨阳极产生氧气，半方程为 4OH⁻(aq) → 2H₂O(l) + O₂(g) + 4e⁻。Cu²⁺ 减少，溶液蓝色变浅。第二组铜阳极质量减少，半方程为 Cu(s) → Cu²⁺(aq) + 2e⁻。理想情况下，阳极补充的 Cu²⁺ 抵消阴极消耗的 Cu²⁺，溶液蓝色基本不变。</p>
 </details>
 
 ### 4.1.8 电镀（Electroplating）的完整理论
@@ -717,17 +704,19 @@ $$
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 
-> 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。
+> Paper 2 和 Paper 4 均为 Extended。Core 和 Supplement 标记对应 0620（2026–2028）考纲内容。
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
-| 定义电解；阳极、阴极、电解质 | 描述电荷转移：导线中的电子、电极上的得失、电解质中的离子迁移 |
-| 预测熔融二元化合物的产物 | 熔融 PbBr₂ 的电解：产物与现象 |
-| 预测水溶液的产物（稀与浓的卤化物） | 浓 NaCl（卤水）与稀 H₂SO₄ 用惰性电极：产物与现象 |
-| 阴极得金属或氢气，阳极得非金属 | CuSO₄ 溶液用碳电极与用铜电极的电解 |
-| 电镀：为什么要电镀 | 描述如何给金属物件电镀，以及电镀的目的 |
-| 氢氧燃料电池：唯一产物是水 | 氢氧燃料电池与汽油发动机相比的优缺点 |
-| — | 写出阳极与阴极的离子半反应式 |
+| 识别电解定义和电解池各部分（Core 4.1.1–2），从图中分别追踪外电路电子和电解质中的离子（Supplement 4.1.8） | 补全电解定义，写明离子化合物、熔融或水溶液、通电分解（Core 4.1.1）。描述导线中电子的运动、电极上的电子得失和电解质中的离子迁移（Supplement 4.1.8）。 |
+| 预测熔融二元化合物的产物（Core 4.1.5），判断两种离子的移动方向和电子得失（Supplement 4.1.8） | 写出熔融 PbBr₂ 电解的两极产物和可见现象，按题设温度或观察时点描述铅的物态（Core 4.1.3） |
+| 比较惰性电极下浓 NaCl 和稀 H₂SO₄ 的两极产物（Core 4.1.3）。预测给定稀或浓的卤化物水溶液的产物（Supplement 4.1.10）。 | 逐极写出浓 NaCl 和稀 H₂SO₄ 溶液用惰性电极电解时的产物及现象（Core 4.1.3） |
+| 给定电极材料后，判断 CuSO₄ 溶液体系的两极产物（Supplement 4.1.9） | 比较惰性电极和铜电极电解 CuSO₄ 溶液时的现象，说明溶液蓝色是否变浅及阳极是否补充 Cu²⁺（Supplement 4.1.9） |
+| 选出电镀目的、镀层金属和待镀物的电极位置（Core 4.1.6–7） | 指定镀层金属作阳极、待镀物作阴极，以及含镀层金属离子的电解液（Core 4.1.7） |
+| 识别氢氧燃料电池的反应物、产物和能量输出（Core 4.2.1） | 写氢气和氧气生成水的总反应（Core 4.2.1、3.1.4），比较燃料电池与汽油机的使用端排放及储存、供给等条件（Supplement 4.2.2） |
+| 选出原子数和总电荷守恒、电子位置正确的半方程（Supplement 4.1.11） | 根据题给物种写出并配平半方程，阳极失电子，阴极得电子（Supplement 4.1.11） |
+
+半方程练习可对照 May/Jun 2025 0620/22 Q11（选择）和 May/Jun 2024 0620/43 Q3(c)(ii)（书写）。
 
 ---
 
@@ -795,7 +784,7 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 **操作要点**：
 1. 将 $\text{PbBr}_2$ 固体放入坩埚中加热至熔化（熔点约 373°C）
 2. 将石墨电极插入熔融 $\text{PbBr}_2$ 中，接通直流电源
-3. 阴极（负极）：出现**有光泽的灰色固体**（铅的密度较大，沉于底部；答题写 `grey solid`，见 `0620_w23_ms_42` 4biv）
+3. 阴极（负极）：生成铅。电解温度高于铅的熔点时可见液态铅，冷却后可见灰色固体。
 4. 阳极（正极）：产生**红棕色气体**（溴蒸气，有毒！——必须在通风橱中操作）
 
 **注意事项**：此实验涉及有毒的溴蒸气和高温操作，通常为教师演示实验。溴具有强烈刺激性气味和腐蚀性，必须使用通风橱。

@@ -35,6 +35,10 @@ The compound has different particles and bonding. Sodium chloride contains Na⁺
 
 粒子图的例子：O–O  O–O 只含一种元素；O–C–O  O–C–O 是同一种化合物的分子；O–O  O–C–O 同时出现则是混合物。
 
+判断混合物时看图中是否有多种物质。O₂ 和 O₃ 同时出现时，元素只有氧，物质有氧气和臭氧两种，因此是混合物。
+
+To identify a mixture, check whether the diagram contains more than one substance. A sample containing O₂ and O₃ is a mixture of oxygen gas and ozone. Both consist of the same element, oxygen.
+
 **混合物**是两种或以上物质**物理混合**而成，各成分**保持各自原有的化学性质**，且**比例可变**。
 A **mixture** is a substance in which two or more substances are **physically mixed** together, with each component **retaining its original chemical properties**, and the **proportions are variable**.
 混合物与化合物的**本质区别**：
@@ -249,10 +253,10 @@ Because of their **mass difference**, isotopes differ in physical properties tha
 ### 2.3.5 相对原子质量的计算 (Calculation of Relative Atomic Mass)
 *考纲 2.3.4（Supplement）*
 **计算式**：元素的相对原子质量是各同位素相对质量按丰度的加权平均值（下面这套算法属于考纲 2.3.4）。
-**定义句（考纲 3.2.1 原文口径）**：$A_r$ 是该元素各同位素的**平均质量**与一个 **¹²C 原子质量 1/12** 的比值——**这半句不能省**，省了就与 $M_r$ 的定义（相对原子质量之和）混同。
+**定义（考纲 3.2.1）**。$A_r$ 是该元素各同位素的**平均质量**与一个 **¹²C 原子质量的 1/12** 的比值。作答时写出比较基准。
 
 **The calculation**: the relative atomic mass of an element is the weighted average of the relative masses of its isotopes, weighted by their abundances (syllabus 2.3.4).
-**The definition (syllabus 3.2.1 wording)**: $A_r$ is the **average mass of the isotopes of an element compared to 1/12th of the mass of an atom of ¹²C** — that second half is not optional; drop it and the definition collapses into the definition of $M_r$ (the sum of the relative atomic masses).
+**Definition (syllabus 3.2.1).** $A_r$ is the **average mass of the isotopes of an element compared to 1/12 of the mass of one ¹²C atom**. Include the carbon-12 reference in your answer.
 
 > **真题就在这里设干扰项**：`0620_s26_qp_22` Q9 问的是 $M_r$，正确项是 *the sum of the relative atomic masses*，而把 $A_r$ 的完整定义放在了干扰项 D（答案 A）。两条定义必须能分辨。
 计算原理涉及**加权平均**的概念：
@@ -261,8 +265,8 @@ $$A_r = \frac{\sum (\text{mass of isotope}_i \times \% \text{ abundance of isoto
 用更数学化的方式表达：
 Expressed more mathematically:
 $$A_r = \frac{m_1 \times a_1 + m_2 \times a_2 + m_3 \times a_3 + \cdots}{a_1 + a_2 + a_3 + \cdots}$$
-其中 $m_i$ 是该同位素的质量数（或精确质量），$a_i$ 是该同位素的丰度（百分比或分数形式）。
-where $m_i$ is the mass number (or precise atomic mass) of the isotope, and $a_i$ is the abundance of that isotope (as a percentage or fraction).
+其中 $m_i$ 是题给的无单位相对同位素质量，$a_i$ 是该同位素的丰度（各项统一用百分比或分数）。题目以质量数近似相对同位素质量时，用所给质量数。
+Here $m_i$ is the dimensionless relative isotopic mass and $a_i$ is its abundance. Express all abundances consistently as percentages or as fractions. Use the mass number when the question gives it as an approximation for the relative isotopic mass.
 **丰度**是某种同位素的原子数占样品中该元素全部原子数的比例。例如丰度 75% 表示每 100 个该元素原子中约有 75 个属于这个同位素。
 Abundance is the proportion of atoms in the sample that belong to one isotope. For example, 75% means that about 75 of every 100 atoms belong to that isotope.
 这也解释了为什么氯的相对原子质量为 $35.5$——天然氯由约 75% 的 $^{35}\text{Cl}$ 和约 25% 的 $^{37}\text{Cl}$ 组成。
@@ -435,7 +439,7 @@ To melt or boil an ionic compound, one must **overcome a vast number of ionic bo
 ### 2.5.1 共价键的本质 (The Nature of the Covalent Bond)
 *考纲 2.5.1（Core）*
 **共价键（Covalent Bond）** 是两个原子之间**共用一对电子**、使双方都达到**稀有气体电子构型**而形成的化学键（考纲 2.5.1 的后半句，定义题必须写全）。与离子键的**电子转移**不同，共价键的核心是**电子共享**。
-A **covalent bond** is a chemical bond formed when two atoms **share a pair of electrons**. In contrast to the **electron transfer** of ionic bonding, the core of covalent bonding is **electron sharing**.
+A **covalent bond** forms when two atoms **share a pair of electrons**, leading to **noble gas electronic configurations**.
 H₂ 中两个氢原子各提供一个电子组成共用电子对，使各自的第一层排满。
 
 In H₂ each atom shares one electron with the other. The shared pair fills the first shell of each hydrogen atom.
@@ -751,21 +755,21 @@ Melting requires energy to overcome the attraction between the metal ions and th
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 
-> 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。
+> Paper 2 和 Paper 4 均为 Extended。Core 和 Supplement 标记对应 0620（2026–2028）考纲内容。
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
-| 判断单质、化合物还是混合物 | 描述单质、化合物与混合物的区别 |
+| 从粒子图判断单质、化合物或混合物，先数不同种粒子，再看每种粒子的组成（Core 2.1.1） | 描述单质、化合物与混合物的区别（Core 2.1.1） |
 | 质子、中子、电子的相对电荷与相对质量 | 说出相对电荷与相对质量；定义质子数与核子数；填写粒子表 |
-| 由符号表示（原子与离子）推出质子/中子/电子数 | 由符号表示推出各粒子数，覆盖原子与离子 |
+| 由核素符号和电荷推出质子、中子、电子数（Core 2.2.3–4、2.3.2） | 填写原子和离子的粒子数表。用质量数减质子数求中子数，按电荷调整电子数（Core 2.2.3–4、2.3.2） |
 | 电子排布（$Z$ = 1–20）；由此判断族与周期 | 写出电子排布；把最外层电子与族、电子层与周期对应起来 |
-| 识别同位素 | 定义同位素；解释化学性质相同的原因；由丰度计算 $A_r$ |
-| 由性质判断结构类型 | 解释离子、简单分子、巨型共价与金属物质的熔沸点与导电性 |
+| 识别同位素（Core 2.3.1–2），选择能用电子排布解释同位素化学性质相同的陈述（Supplement 2.3.3） | 定义同位素（Core 2.3.1），用相同的电子排布解释化学性质相同，并用相对同位素质量和丰度计算 $A_r$（Supplement 2.3.3–4） |
+| 由性质判断结构类型，识别熔化时须克服的作用力（Supplement 2.4.7、2.5.5） | 解释离子晶体与简单分子的熔点差异，分别写出强离子间静电吸引和弱分子间作用力（Supplement 2.4.7、2.5.5） |
 | 哪种物质能导电（固态/熔融/水溶液） | 解释离子化合物熔融或溶于水时导电、固态时不导电 |
-| 选出正确的点叉图 | 画点叉图：离子化合物；H₂、Cl₂、H₂O、CH₄、NH₃、HCl、CH₃OH、C₂H₄、O₂、CO₂、N₂ |
+| 选出正确的点叉图，检查共用电子对和孤对电子。例如 CO₂ 的每个 C=O 双键有两对共用电子（Supplement 2.5.4） | 画点叉图。第 I、VII 族形成的离子和 H₂、Cl₂、H₂O、CH₄、NH₃、HCl 属 Core（2.4.3、2.5.2）。其他金属与非金属形成的离子以及 CH₃OH、C₂H₄、O₂、CO₂、N₂ 属 Supplement（2.4.6、2.5.4）。离子图要标电荷。 |
 | 写出离子化合物的化学式 | 由离子电荷或图示推出化学式；描述离子与离子键的形成 |
-| 金刚石、石墨、SiO₂ 的性质与用途 | 比较金刚石、石墨与 SiO₂，并把结构与用途（润滑剂、电极、切割工具）联系起来 |
-| 金属的性质 | 描述金属键；解释导电性、延展性与可塑性 |
+| 由结构判断金刚石和石墨的性质与用途（Core 2.6.1–2），或比较金刚石与 SiO₂（Supplement 2.6.3–4） | 用可移动的离域电子解释石墨导电，并把结构与润滑剂、电极、切割工具等指定用途联系起来（Core 2.6.1–2）。用巨型共价结构解释 SiO₂ 与金刚石的相似性质（Supplement 2.6.3–4）。 |
+| 用金属键模型判断导电性、可锻性或延展性的说法（Supplement 2.7.1–2） | 描述巨型金属晶格中的正离子与离域电子间的静电吸引，解释金属离子层滑动时吸引如何维持（Supplement 2.7.1–2） |
 
 ---
 

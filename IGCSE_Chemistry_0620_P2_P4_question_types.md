@@ -36,46 +36,45 @@
 
 | Paper 2 | Paper 4 |
 | -- | -- |
-| Identify the state from m.p./b.p. data | Explain changes of state using kinetic particle theory and energy |
-| Pick the correct particle diagram | Describe particle separation, arrangement and motion in solids, liquids, gases |
-| Read a heating/cooling curve | Interpret and explain a heating/cooling curve |
-| Effect of temperature or pressure on gas volume | Explain gas volume changes using particle theory |
-| Which gas diffuses faster | Explain diffusion and the effect of Mr on its rate (e.g. NH₃/HCl) |
+| Compare the given temperature with the melting and boiling points, or infer a possible melting or boiling point from the state (Core 1.1.1–3) | Explain changes of state using particle attractions, separation and energy (Supplement 1.1.5) |
+| Infer a state or change of state from particle motion, arrangement or particle counts in equal volumes (Core 1.1.2–3) | Describe particle separation, arrangement and motion in solids, liquids and gases (Core 1.1.2) |
+| Identify the sequence of changes of state from the direction of temperature change and the plateaux (Supplement 1.1.5) | Explain the slopes and plateaux of a heating or cooling curve using particle motion and energy (Supplement 1.1.5) |
+| Identify the constant variable and predict how changing temperature or pressure affects gas volume (Core 1.1.4) | Explain changes in gas volume using particle motion and separation (Supplement 1.1.6) |
+| Identify the direction of net diffusion (Core 1.2.1) and compare gases using relative molecular mass (Supplement 1.2.2) | Explain net diffusion using random motion (Core 1.2.1), and explain the effect of relative molecular mass on gas diffusion rate (Supplement 1.2.2) |
 | Physical or chemical change? | Describe the differences between physical and chemical changes |
 
 ## T2 Atomic structure (syllabus 2.1-2.3)
 
 | Paper 2 | Paper 4 |
 | -- | -- |
-| Element, compound or mixture? | Describe the differences between elements, compounds and mixtures |
+| Identify an element, compound or mixture from the kinds of particles shown in a diagram (Core 2.1.1) | Describe the differences between elements, compounds and mixtures (Core 2.1.1) |
 | Relative charge/mass of proton, neutron, electron | State relative charges and masses; define proton number and nucleon number |
 | Protons, neutrons, electrons from notation (atoms and ions) | Complete a particle table for atoms and ions |
 | Electronic configuration (atoms and common ions of elements 1–20); group/period from it | Give electronic configuration; link outer electrons to group and shells to period |
-| Spot the isotopes | Define isotopes |
-| | Explain why isotopes have the same chemical properties (same electronic configuration) |
-| | Calculate Ar from isotope abundances |
+| Identify isotopes from the numbers of protons and neutrons (Core 2.3.1–2) | Define isotopes (Core 2.3.1) |
+| Choose the electronic explanation for the same chemical properties (Supplement 2.3.3) | Explain why isotopes have the same chemical properties using their identical electronic configurations (Supplement 2.3.3) |
+| Select a weighted average consistent with the relative isotopic masses and abundances (Supplement 2.3.4) | Calculate relative atomic mass from the given relative isotopic masses and abundances (Supplement 2.3.4) |
 
 ## T3 Bonding and structure (syllabus 2.4-2.7)
 
 | Paper 2 | Paper 4 |
 | -- | -- |
-| Identify the structure type from properties | Explain m.p./b.p. and conductivity of ionic, simple molecular, giant covalent and metallic substances |
+| Identify the structure type from properties, or identify the forces overcome during melting | Use strong attractions between ions and weak intermolecular forces to explain differences in melting points (Supplement 2.4.7, 2.5.5) |
 | Which substance conducts (solid/molten/aqueous) | Explain why ionic compounds conduct when molten/aqueous but not when solid |
-| Pick the correct dot-and-cross diagram | Draw dot-and-cross diagrams: ionic compounds; H₂, Cl₂, H₂O, CH₄, NH₃, HCl, CH₃OH, C₂H₄, O₂, CO₂, N₂ |
+| Select a dot-and-cross diagram by checking shared pairs and lone pairs. CO₂ has two shared pairs in each C=O double bond (Supplement 2.5.4). | Draw dot-and-cross diagrams for ions formed from Groups I and VII and for H₂, Cl₂, H₂O, CH₄, NH₃ and HCl (Core 2.4.3, 2.5.2). Draw other metal and non-metal ions and CH₃OH, C₂H₄, O₂, CO₂ and N₂ for Supplement (2.4.6, 2.5.4). Label ion charges. |
 | Write an ionic formula | Deduce the formula of an ionic compound from ion charges or a diagram |
 | Formation of cations and anions | Describe formation of ions and ionic bonds (Group I + VII; metal + non-metal) |
-| Properties/uses of diamond, graphite, SiO₂ | Compare diamond, graphite and SiO₂; link to uses (lubricant, electrode, cutting tools) |
-| Properties of metals | Describe metallic bonding; explain conductivity, malleability, ductility |
+| Match graphite and diamond structures to properties and uses (Core 2.6.1–2), or compare diamond and SiO₂ (Supplement 2.6.3–4) | Explain graphite conductivity using mobile delocalised electrons and link diamond and graphite to the specified uses. Explain the similar properties of diamond and SiO₂ using giant covalent structure (Supplement 2.6.3–4). |
+| Use metallic bonding to assess claims about conductivity, malleability and ductility (Supplement 2.7.1–2) | Explain how delocalised electrons carry charge and maintain attraction when layers of positive ions slide (Supplement 2.7.1–2) |
 
 ## T4 Formulae and equations (syllabus 3.1-3.2)
 
 | Paper 2 | Paper 4 |
 | -- | -- |
-| Balance the equation | Write a symbol equation (with state symbols) from a word equation |
-| Choose the correct state symbols or ionic equation | Write an ionic equation with state symbols |
-| Calculate Mr | Define Ar and Mr; calculate Mr/formula mass |
-| Work out the empirical formula | Empirical and molecular formula from masses or percentages |
-| Formula from a model or diagram | Deduce the symbol equation from given information |
+| Balance a symbol equation or select the correct state symbols (Core 3.1.4) | Write a symbol equation from a word equation (Core 3.1.4) or supply a missing product and balance the equation using the given information (Supplement 3.1.8) |
+| Choose the correct net ionic equation (Supplement 3.1.7) | Cancel spectator ions in a precipitation reaction, check atom counts and total charge, and add required state symbols (Supplement 3.1.7) |
+| Distinguish relative molecular mass from relative atomic mass, molecular formula and empirical formula | Define relative atomic and molecular mass, and calculate relative molecular or formula mass (Core 3.2.1–2) |
+| Use the relative numbers of atoms in a model or diagram to find a formula (Core 3.1.3) | Deduce an ionic formula from ion charges or the ratio of ions in a diagram (Supplement 3.1.6) |
 
 ## T5 Mole calculations (syllabus 3.3)
 
@@ -83,11 +82,12 @@
 | -- | -- |
 | Mole ↔ mass | Multi-step reacting-mass calculation |
 | Number of particles (Avogadro constant) | Use the Avogadro constant |
-| Gas volume (24 dm³ at r.t.p.) | Gas volume calculation |
+| Convert between moles and gas volume at r.t.p. (Supplement 3.3.4) | Convert mass to moles, apply the ratio of coefficients and calculate gas volume using 24 dm³/mol or 24 000 cm³/mol at r.t.p. (Supplement 3.3.4–5) |
 | Concentration g/dm³ and mol/dm³; cm³ ↔ dm³ | Concentration and solution-volume calculation |
-| Limiting reactant | Limiting reactant |
-| % yield | % yield, % purity, % composition by mass |
-| | Titration: obtain a titre from readings, apply the coefficient ratio, then find concentration or volume |
+| Identify the limiting reactant using moles and equation coefficients (Supplement 3.3.5) | Show which reactant runs out first by comparing the moles available with the ratio in the balanced equation (Supplement 3.3.5) |
+| Use actual and theoretical yield to find percentage yield (Supplement 3.3.8) | Calculate percentage yield, percentage purity or percentage composition by mass (Supplement 3.3.8) |
+| Calculate an empirical or molecular formula (Supplement 3.3.7) | Convert masses or mass percentages to moles, then find the simplest whole-number ratio. Use the given relative molecular mass to find the molecular formula (Supplement 3.3.7). |
+| Select a calculation result from titration volumes and concentrations (Supplement 3.3.6) | Calculate moles from the given titre and concentration, use the ratio of coefficients and find the unknown volume or concentration (Supplement 3.3.6). Convert mol/dm³ to g/dm³ if required. |
 | | Explain how to reach constant mass, then use the mass of water lost and of anhydrous salt to find the hydrate ratio (3.3.7 and 7.3.5) |
 
 Cambridge lists the water-of-crystallisation definition in 7.3.5. Applying the mole-ratio calculation to hydrate data is tested in structured questions, including June 2024 Paper 41 Q5(d) and November 2025 Paper 41 Q2(e).
@@ -96,13 +96,13 @@ Cambridge lists the water-of-crystallisation definition in 7.3.5. Applying the m
 
 | Paper 2 | Paper 4 |
 | -- | -- |
-| Define electrolysis; anode/cathode; electrolyte | Describe transfer of charge (electrons in the wire, gain/loss at electrodes, ion movement) |
-| Predict products from a molten binary compound, or identify ion and electron directions in a cell diagram | Electrolysis of molten PbBr₂: products and observations |
-| Predict products from aqueous solutions (dilute/concentrated halides) | Brine (conc. NaCl) and dilute H₂SO₄ with inert electrodes: products and observations |
-| Metal/H₂ at cathode, non-metal at anode | Electrolysis of CuSO₄ with carbon and with copper electrodes |
-| Electroplating: why and what | Describe how to electroplate an object |
-| | Write half-equations for anode and cathode |
-| H₂-O₂ fuel cell: only product is water | Advantages/disadvantages of H₂-O₂ fuel cells vs petrol engines |
+| Identify the definition of electrolysis and the parts of an electrolytic cell (Core 4.1.1–2) | Complete the definition of electrolysis (Core 4.1.1). Describe electron movement in the wires, electron gain and loss at the electrodes and ion movement in the electrolyte (Supplement 4.1.8). |
+| Predict products from a molten binary compound (Core 4.1.5) or identify ion and electron directions in a diagram (Supplement 4.1.8) | Give the products and visible observations for molten PbBr₂ (Core 4.1.3) |
+| Compare concentrated aqueous NaCl and dilute H₂SO₄ with inert electrodes (Core 4.1.3). Predict products from a given dilute or concentrated aqueous halide (Supplement 4.1.10). | Give the products and observations for concentrated aqueous NaCl and dilute H₂SO₄ using inert electrodes (Core 4.1.3) |
+| Predict the electrode products for aqueous CuSO₄ with the stated electrode materials (Supplement 4.1.9) | Compare inert and copper electrodes in aqueous CuSO₄, including changes in blue colour and the source or removal of Cu²⁺ (Supplement 4.1.9) |
+| Select a purpose or setup for electroplating (Core 4.1.6–7) | Choose the anode, cathode and electrolyte for electroplating an object (Core 4.1.7) |
+| Select a balanced half-equation with electrons on the correct side (Supplement 4.1.11) | Write half-equations showing oxidation at the anode and reduction at the cathode (Supplement 4.1.11) |
+| Identify the reactants, product and energy output of a hydrogen–oxygen fuel cell (Core 4.2.1) | Write the overall reaction that forms water (Core 4.2.1, 3.1.4). Compare the fuel cell with a petrol engine, including direct vehicle emissions and fuel storage and supply (Supplement 4.2.2). |
 
 ## T7 Chemical energetics (syllabus 5)
 

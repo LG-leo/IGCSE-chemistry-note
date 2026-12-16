@@ -251,7 +251,7 @@ Or converted to percentage form:
 
 $$A_r = \frac{\sum_{i} (m_i \times \text{abundance}_i\%)}{100}$$
 
-where $m_i$ is the mass number (or precise mass) of the $i$-th isotope, and $\text{abundance}_i$ is its abundance.
+Here $m_i$ is the relative mass of isotope $i$ and $\text{abundance}_i$ is its abundance. Use the mass number when the question gives it as an approximation for the relative isotopic mass.
 
 **(3) $A_r$ is Dimensionless**: Because it is a ratio of two masses, the units "cancel out." However, **numerically**, the $A_r$ value is equal at this precision to "the mass (in grams) of 1 mole of atoms of that element" — this coincidence is the cornerstone of the mole concept.
 
@@ -593,7 +593,7 @@ $\text{Percentage yield} = 84\%$ (data 2 s.f. -> answer 2 s.f.; do not round int
 
 **Definition**: The percentage contribution of a particular element to the total mass of a compound.
 
-$$\% \text{ of element X} = \frac{\text{mass of X in 1 mol of the compound}}{\text{molar mass of the compound}} \times 100\%$$
+$$\% \text{ of element X} = \frac{\text{mass of X in the sample (g)}}{\text{total mass of the same sample (g)}} \times 100\%$$
 
 Expressed using relative masses:
 
@@ -608,7 +608,7 @@ This information is practically significant for:
 - Calculating the effective nutrient content in fertilisers
 - Assessing the metal content in ores
 
-**Verification principle**: The sum of the percentage compositions of all elements in a compound **should come to about 100%** (after each is rounded to the same number of significant figures, 99.9%–100.1% is normal — CuSO₄ to 3 s.f. gives 39.8 + 20.1 + 40.2 = 100.1). It is a **self-check only**, not a basis for calculation.
+**Check.** The unrounded mass percentages add to 100%. After rounding each separately, the total may differ slightly. For example, the Na, N and O mass percentages in NaNO₃ are 27.1%, 16.5% and 56.5% to 3 significant figures, which total 100.1%.
 
 **Example**: Find the percentage by mass of each element in water, $\text{H}_2\text{O}$ ($M_r = 2(1) + 16 = 18$).
 $\%\text{H} = \dfrac{2 \times 1}{18} \times 100\% = 11.1\%$;  $ \%\text{O} = \dfrac{16}{18} \times 100\% = 88.9\%$
@@ -661,24 +661,24 @@ Use the table for conversions within one substance. To calculate an amount for a
 
 ## Paper 2 / Paper 4 Question Types
 
-> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+> Papers 2 and 4 are both Extended. Core and Supplement labels refer to content in the 0620 (2026–2028) syllabus.
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Balance the equation | Write a symbol equation with state symbols from a word equation |
-| Choose the correct state symbols or ionic equation | Write an ionic equation with state symbols |
-| Calculate $M_r$ | Define $A_r$ and $M_r$; calculate $M_r$ / formula mass |
-| Work out the empirical formula | Empirical and molecular formula from masses or percentages |
-| Formula from a model or diagram | Deduce the symbol equation from information given |
-| Mole ↔ mass | Multi-step reacting-mass calculation |
+| Select a balanced equation or the correct state symbols (Core 3.1.4) | Use a word equation or the information given to write a symbol equation, supply any missing product, then check atom counts and required state symbols (Core 3.1.4, Supplement 3.1.8) |
+| Select the correct net ionic equation (Supplement 3.1.7) | Write a net ionic equation for precipitation. Cancel spectator ions, check the total charge and add state symbols as required (Supplement 3.1.7) |
+| Distinguish the definition of $M_r$ from those of $A_r$, molecular formula and empirical formula, or calculate $M_r$ (Core 3.1.2, 3.2.1–2, Supplement 3.1.5) | Define $A_r$ and $M_r$, and calculate relative molecular or formula mass (Core 3.2.1–2) |
+| Work out the empirical formula (Supplement 3.3.7) | Convert masses or mass percentages to moles and find the simplest whole-number ratio for the empirical formula. Divide molecular $M_r$ by the relative mass of the empirical formula and multiply each subscript by that factor to find the molecular formula (Supplement 3.3.7). |
+| Use the relative numbers of atoms in a model or diagram to find a formula (Core 3.1.3), or deduce an ionic formula from the ratio of ions or their charges (Supplement 3.1.6) | Read atom counts from a model and write the formula (Core 3.1.3), or write the formula from the simplest whole-number ion ratio in a lattice diagram (Supplement 3.1.6) |
+| Convert between amount of substance and mass (Supplement 3.3.3) | Calculate reacting masses in multiple steps using the ratio of coefficients in the balanced equation (Supplement 3.3.5) |
 | Number of particles (Avogadro constant) | Use the Avogadro constant to find the number of particles |
-| Gas volume (24 dm³ at r.t.p.) | Gas-volume calculation |
-| Concentration in g/dm³ and mol/dm³; cm³ ↔ dm³ | Concentration and solution-volume calculation |
-| Limiting reactant | Identify the limiting reactant and calculate the amount of product |
-| Percentage yield | % yield, % purity and % composition by mass |
-| — | Titration calculation from titre volumes and concentrations |
+| Convert between moles and gas volume using molar gas volume at r.t.p. (Supplement 3.3.4) | Convert mass to moles, find moles of gas from the ratio of coefficients and calculate the volume at r.t.p. using 24 dm³/mol or 24 000 cm³/mol (Supplement 3.3.4–5) |
+| Recognise g/dm³ and mol/dm³ as concentration units (Core 3.3.1) and convert between cm³ and dm³ (Supplement 3.3.5) | Calculate concentration or solution volume and convert units as required (Supplement 3.3.5) |
+| Identify the limiting reactant using amounts in moles and equation coefficients (Supplement 3.3.5) | Calculate the amount of each reactant and compare using the equation coefficients to show which runs out first. Calculate the amount of product if asked (Supplement 3.3.5). |
+| Calculate the theoretical yield and divide the actual yield by it to find the percentage yield (Supplement 3.3.8) | Calculate percentage yield, percentage purity and percentage composition by mass (Supplement 3.3.8) |
+| Select a calculation result from titration volumes and concentrations (Supplement 3.3.6) | Determine the titre from the data, calculate moles of the known solute and use the ratio of coefficients to find the unknown concentration. For g/dm³, multiply the concentration in mol/dm³ by the molar mass (Supplement 3.3.6). |
 
-> **Evidence note (checked against 25 papers and mark schemes, Dec 2026)**: two cells have **no instance** in that sample — "Formula from a model or diagram" (required by 3.1.3 / 3.1.6, but no such item is text-readable in the 25 papers) and "Titration calculation from titre volumes and concentrations" (required by 3.3.6; titrations only appear in the Paper 6 practical `0620_s24_qp_61`). Every other row is backed by a real question (limiting reactant <- `0620_w24_qp_43` 4(f)(i); number of particles <- same paper 4(f)(ii); gas volume <- `0620_m26_qp_22` Q9).
+For a Paper 4 titration calculation, see May/June 2023 0620/42 Q4(g).
 
 ---
 
