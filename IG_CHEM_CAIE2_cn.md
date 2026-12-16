@@ -8,53 +8,51 @@
 
 ### 2.1.1 元素（Element）的本质 (The Essence of an Element)
 *考纲 2.1.1（Core）*
-**元素**是由**同一类原子**构成的纯物质，无法通过化学方法分解为更简单的物质。这一概念的核心在于：**元素的身份由原子核中的质子数唯一决定**——这是化学世界的"身份证号"。
-An **element** is a pure substance composed of **only one type of atom**, which cannot be broken down into simpler substances by chemical methods. The core of this concept lies in the fact that **the identity of an element is uniquely determined by the number of protons in the nucleus** — this is the "ID number" in the chemical world.
+**元素**是质子数相同的一类原子；**单质**是只由一种元素组成的纯物质，不能用化学方法分解成更简单的物质。例如 O₂ 和 O₃ 是由同一种元素组成的两种单质；混在一起不是同一种纯物质。
+
+An **element** identifies atoms with the same proton number. An **elemental substance** is a pure substance made of only one element and cannot be broken down into simpler substances by chemical methods. O₂ and O₃ are different elemental substances of oxygen; together they form a mixture.
 每种元素用唯一的**元素符号**表示（如 H、O、Fe），符号首字母大写，若有第二个字母则小写。
 Each element is represented by a unique **element symbol** (e.g., H, O, Fe), with the first letter capitalised and the second letter (if any) in lowercase.
-**关键的深层理解**：元素的"不可分解性"是**化学意义上的**。元素可以通过核反应转化为其他元素，但这属于**物理学范畴**，化学反应的本质仅涉及**核外电子的重新排布**，核结构在化学反应中保持完整。
-**A key deeper understanding**: The "non-decomposability" of elements is **chemical in nature**. Elements can be transformed into other elements through **nuclear reactions** (e.g., nuclear fission, nuclear fusion), but this falls within the **realm of physics**. Chemical reactions only involve the **rearrangement of extranuclear electrons**; the nuclear structure remains intact throughout a chemical reaction.
+
+**课堂边界／Scope.** 本节只讨论化学变化，化学反应不会改变原子的质子数。This section concerns chemical changes, which do not change an atom's proton number.
 
 ### 2.1.2 化合物（Compound）的形成本质 (The Nature of Compound Formation)
 *考纲 2.1.1（Core）*
 **化合物**是两种或以上元素通过**化学键结合**形成的纯物质，其组成有**固定比例**。这一"固定比例"源于化学键的**电子共享或转移的整数比本质**。
 A **compound** is a pure substance formed by two or more elements **chemically bonded together**, with a **fixed composition ratio**. This "fixed ratio" originates from the **integer-ratio nature of electron sharing or transfer** that constitutes chemical bonds.
-化合物的**性质与其组成元素截然不同**，这是一个极其重要的原则。例如：
-- 钠（Na）是遇水剧烈反应的活泼金属，氯（Cl₂）是黄绿色有毒气体
-- 但二者结合而成的**氯化钠（NaCl）**——我们日常食用的食盐——性质与钠和氯完全不同
-The **properties of a compound are completely different from those of its constituent elements** — this is an extremely important principle. For example:
-化合物的粒子和键合方式会影响其性质。例如氯化钠由排列成晶格的 Na⁺ 与 Cl⁻ 组成。
-- Sodium (Na) is a reactive metal that reacts violently with water; chlorine (Cl₂) is a yellow-green toxic gas
-- But the compound they form — **sodium chloride (NaCl)** — ordinary table salt — has properties completely different from those of either sodium or chlorine
 
+化合物的许多性质可以与组成它的单质显著不同。例如钠是活泼金属，氯是黄绿色气体；氯化钠是由 Na⁺ 和 Cl⁻ 组成的离子晶体，不保留金属钠的活泼性或氯气的颜色。这不是说它们的每项性质都必须不同。
 
-The compound has different particles and bonding. Sodium chloride contains Na⁺ and Cl⁻ ions arranged in a lattice.
+Many properties of a compound can differ markedly from those of its constituent elements. For example, sodium chloride consists of Na⁺ and Cl⁻ in an ionic lattice; it does not retain the reactivity of sodium metal or the colour of chlorine gas. Individual properties need not always differ.
 
 ### 2.1.3 混合物（Mixture）的独特性 (The Distinctive Nature of Mixtures)
 *考纲 2.1.1（Core）*
 
-粒子图的例子：O–O  O–O 只含一种元素；O–C–O  O–C–O 是同一种化合物的分子；O–O  O–C–O 同时出现则是混合物。
+粒子图的例子：O–O  O–O 表示同一种单质；O–C–O  O–C–O 表示同一种化合物；O–O 和 O–C–O 同时出现表示混合物。
+
+Particle diagrams: O–O  O–O represents one elemental substance; O–C–O  O–C–O represents one compound. O–O together with O–C–O represents a mixture.
 
 判断混合物时看图中是否有多种物质。O₂ 和 O₃ 同时出现时，元素只有氧，物质有氧气和臭氧两种，因此是混合物。
 
 To identify a mixture, check whether the diagram contains more than one substance. A sample containing O₂ and O₃ is a mixture of oxygen gas and ozone. Both consist of the same element, oxygen.
 
-**混合物**是两种或以上物质**物理混合**而成，各成分**保持各自原有的化学性质**，且**比例可变**。
-A **mixture** is a substance in which two or more substances are **physically mixed** together, with each component **retaining its original chemical properties**, and the **proportions are variable**.
+**混合物**由两种或以上物质组成，成分之间没有因混合而形成新化合物，比例可变。成分保留其化学身份；混合物整体的物理性质仍可改变。
+
+A **mixture** contains two or more substances that are not chemically combined with one another. The proportions can vary; the components retain their chemical identities, but the mixture can have different physical properties from its components.
 混合物与化合物的**本质区别**：
 **Essential differences between mixtures and compounds**:
 
 | 对比维度 | 化合物 | 混合物 |
 |---------|--------|--------|
 | 成分比例 | **固定** | 可变 |
-| 成分的**化学**性质 | 与原元素的化学性质不同 | 保持不变 |
+| 成分的化学身份 | 成键形成具有自身性质的化合物 | 在物理混合中保持不变 |
 | 分离方法 | 需要**化学方法**（破坏化学键） | 可用**物理方法**（利用物理性质差异） |
 
 
 | Dimension of Comparison | Compound | Mixture |
 |------------------------|----------|---------|
 | Component ratio | **Fixed** | Variable |
-| Properties of components | Completely changed | Remain unchanged |
+| Chemical identity of components | Chemically combined to form a compound with its own properties | Remains unchanged by physical mixing |
 | Separation method | Requires **chemical methods** (breaking chemical bonds) | Can use **physical methods** (exploiting differences in physical properties) |
 
 **分离混合物的核心原理**：利用各成分在**物理性质**上的差异——如沸点（蒸馏）、溶解度（结晶）、颗粒大小（过滤）、在不同介质中的迁移速率（色谱法）等。
@@ -66,8 +64,9 @@ A **mixture** is a substance in which two or more substances are **physically mi
 *考纲 2.2.1（Core）*
 用同心圆可表示围绕原子核的各电子壳层。圆圈表示电子所在的能级。
 An atom has a central nucleus surrounded by electrons in shells. The shell diagram shows energy levels.
-**原子核**内含两种粒子，电子在核外运动。三者的相对电荷与相对质量如下表：
-The **nucleus** contains two types of particles; the electrons occupy the shells outside it. Their relative charges and relative masses are:
+**原子核**含质子，通常也含中子；例如 ¹H 的核只有一个质子。电子占据核外壳层。下表的相对质量用近似值：
+
+The **nucleus** contains protons and usually contains neutrons; ¹H has just one proton in its nucleus. Electrons occupy shells outside it. The relative masses below are approximate.
 
 | 粒子 Particle | 相对电荷 Relative charge | 相对质量 Relative mass |
 |---|---|---|
@@ -97,7 +96,9 @@ $$N = A - Z$$
 ### 2.2.4 核素表示法 (Nuclide Notation)
 *考纲 2.3.2（Core）*
 
-**读符号**。左下角 Z 给出质子数，左上角 A 减 Z 给出中子数。右上角无电荷时电子数等于 Z。³⁵Cl⁻ 的 Z 为 17，故有 17 个质子、18 个中子、18 个电子。
+**读符号。** 左下角 Z 给出质子数，左上角 A 减 Z 给出中子数。右上角无电荷时电子数等于 Z。³⁵Cl⁻ 有 17 个质子、18 个中子、18 个电子。
+
+**Read the notation.** Lower left Z gives protons and upper left A minus Z gives neutrons. A neutral atom has Z electrons. ³⁵Cl⁻ has 17 protons, 18 neutrons and 18 electrons.
 
 $$^{A}_{Z}\text{X}$$
 例如 $^{12}_{6}\text{C}$ 表示：
@@ -124,10 +125,9 @@ For example, $^{12}_{6}\text{C}$ indicates:
 Electrons are arranged around the nucleus in **energy levels**, called **electron shells**. Shells are numbered from the inside outward as 1, 2, 3...
 **电子如何填充壳层**：
 **How electrons fill the shells**:
-**1. 先数电子。** 中性原子有 Z 个电子。本节用壳层模型处理原子序数 1–20 的原子及其常见离子。
-**1. Count the electrons.** A neutral atom has Z electrons. Use the shell model for atomic numbers 1–20.
-**2. 本课程的壳层排布**。原子序数 1–20 的中性原子先填入内两层（2、8）。钾和钙在第三层有 8 个电子时开始占用第四层。
-**2. Shell populations for this course**. For neutral atoms with atomic numbers 1–20, the first two shells fill to 2 and 8. K and Ca start filling the fourth shell when the third contains 8 electrons.
+**1. 先数电子／Count electrons.** 中性原子有 Z 个电子；阳离子从 Z 减去正电荷数；阴离子给 Z 加上负电荷的绝对值。A neutral atom has Z electrons; subtract the charge number for a cation, or add its magnitude for an anion.
+
+**2. 再排壳层／Fill shells.** 从最内层开始，前两层在本模型中最多放 2、8 个电子。本章 1–20 号原子及常见离子中，第三层放到 8 个后，钾和钙的中性原子再填第四层。这不是通用的第三层容量规则。Use 2 and 8 as the limits of the first two shells. In this course model K and Ca atoms start the fourth shell with eight electrons in the third; do not extend this pattern to transition elements.
 **具体实例**：钾（$Z = 19$）为 $2,8,8,1$，钙（$Z = 20$）为 $2,8,8,2$，铝（$Z = 13$）为 $2,8,3$。
 **Concrete configurations**: K ($Z = 19$) is $2,8,8,1$, Ca ($Z = 20$) is $2,8,8,2$, Al ($Z = 13$) is $2,8,3$.
 
@@ -136,26 +136,31 @@ Electrons are arranged around the nucleus in **energy levels**, called **electro
 
 **Core 自测。** 硫的质子数为 16。分别写 S 和 S²⁻ 的电子总数与壳层排布，再判断硫的族和周期。
 
+**Core check.** Sulfur has proton number 16. Find the electron counts and arrangements of S and S²⁻, and give sulfur's group and period.
+
 <details class="note">
 <summary>参考答案</summary>
 <p>S 有 16 个电子，排布为 2,8,6。S²⁻ 有 18 个电子，排布为 2,8,8。中性 S 原子有 6 个外层电子和 3 个占用的壳层，故在第 VI 族、第 3 周期。</p>
+<p>S: 16, arranged 2,8,6. S²⁻: 18, arranged 2,8,8. The neutral atom places sulfur in Group VI and Period 3.</p>
 </details>
 
 ### 2.2.6 电子排布与周期表的深层关联 (The Deep Connection Between Electron Configuration and the Periodic Table)
 *考纲 2.2.6（Core）；其中「金属性减弱」属 8.1.2*
 
-**原子 → 离子练习**。K（2,8,8,1）→ K⁺（2,8,8），Ca（2,8,8,2）→ Ca²⁺（2,8,8），Cl（2,8,7）→ Cl⁻（2,8,8）。用中性原子的排布判断族和周期。
+**原子 → 离子练习。** K（2,8,8,1）→ K⁺（2,8,8），Ca（2,8,8,2）→ Ca²⁺（2,8,8），Cl（2,8,7）→ Cl⁻（2,8,8）。用**中性原子**的排布判断族和周期。
+
+**Atom-to-ion practice.** Use the configurations above to see which electrons are lost or gained. Use the **neutral atom** to deduce group and period.
 
 元素周期表的精妙结构直接源于**电子壳层的排布规律**：
 The exquisite structure of the Periodic Table directly stems from the **rules of electron shell filling**:
 **周期（Period）的本质**：
 - **周期数** = 该元素原子中**占据的电子壳层数**
 - 如 Na（$2,8,1$）在第三周期，因为有 3 个壳层被占据
-- 在同一周期内从左到右，**最外层电子数逐渐增加**，导致金属性减弱、非金属性增强（此趋势属考纲 **8.1.2**，不属 2.2.6）
+- **考纲内跨章（8.1.2）**：从同一周期左侧到右侧，元素的性质一般从金属性过渡到非金属性；这是描述趋势，不用单靠外层电子数解释整个周期表。
 **The Essence of a Period**:
 - **The period number** = the **number of electron shells occupied** in that element's atoms
 - For example, Na ($2,8,1$) is in Period 3 because it has 3 occupied shells
-- Moving from left to right within a period, the **number of outer-shell electrons gradually increases**, causing a decrease in metallic character and an increase in non-metallic character
+- **Cross-topic Core (8.1.2):** Across a period, properties generally change from metallic to non-metallic. This describes the trend; outer-shell electron count alone is not a general explanation for every element.
 
 **族（Group）的本质**：
 - **主族数（I-VII）** = **最外层电子数**
@@ -177,9 +182,9 @@ The exquisite structure of the Periodic Table directly stems from the **rules of
 - Therefore, noble gases are **highly unreactive**, forming almost no chemical bonds
 - Other elements achieve a similar noble gas configuration by **losing, gaining, or sharing electrons** — this is the essence of the **Octet Rule**
 
-$$ \text{八隅体规则：原子倾向于获得、失去或共享电子，使最外层达到 8 个电子（或 2 个电子，如 H, He）} $$
+**模型提醒。** 八隅体可帮助判断本章许多主族粒子的排布。H 在本章共价分子中把第一层填到 2，He 本来已满壳；不要把规则推广到所有物种。
 
-$$ \text{The Octet Rule: Atoms tend to gain, lose, or share electrons to achieve 8 outer-shell electrons (or 2, for H and He)} $$
+**Model limit.** The octet rule helps predict many main-group examples in this chapter. H has two electrons around it in the covalent examples here; He already has a full first shell. This is not a universal rule for every species.
 
 ## 2.3 同位素（Isotopes）
 
@@ -241,14 +246,9 @@ Therefore isotopes of the same element have the **same chemical properties** —
 
 ### 2.3.4 物理性质不同的原因 (Why Physical Properties Differ)
 *考纲 无独立条款（2.3 只有 4 条）；属拓展*
-由于**质量的不同**，同位素在涉及质量的物理性质上存在差异：
-- **密度**：较重同位素形成的物质密度略大
-- **扩散速率**：较轻同位素（**相对原子质量**更小）的扩散速率更快（单原子用 $A_r$；比较气体分子时才用 $M_r$，见 1.2.2）
-Because of their **mass difference**, isotopes differ in physical properties that involve mass:
+**选读。** 比较指定的同位素原子，用它们各自的**相对同位素质量**，不用该元素按丰度平均的 Aᵣ。比较含不同同位素的分子时，则比较两种分子的质量。在相同温压及可比条件下，较轻的气态粒子一般扩散较快；仅当单位体积粒子数相当时，每粒子的质量较大才直接对应较大的质量密度。
 
-
-- **Density**: substances formed from heavier isotopes have slightly higher densities
-- **Rate of diffusion**: lighter isotopes (lower $M_r$) diffuse faster
+**Optional.** For specified isotope atoms compare their **relative isotopic masses**, not the abundance-weighted Aᵣ of the element. For molecules containing different isotopes compare the molecular masses. Lighter gas particles generally diffuse faster under comparable conditions; a larger mass per particle implies a higher mass density only when comparing similar particle number densities.
 
 ### 2.3.5 相对原子质量的计算 (Calculation of Relative Atomic Mass)
 *考纲 2.3.4（Supplement）*
@@ -259,14 +259,11 @@ Because of their **mass difference**, isotopes differ in physical properties tha
 **Definition (syllabus 3.2.1).** $A_r$ is the **average mass of the isotopes of an element compared to 1/12 of the mass of one ¹²C atom**. Include the carbon-12 reference in your answer.
 
 > **真题就在这里设干扰项**：`0620_s26_qp_22` Q9 问的是 $M_r$，正确项是 *the sum of the relative atomic masses*，而把 $A_r$ 的完整定义放在了干扰项 D（答案 A）。两条定义必须能分辨。
-计算原理涉及**加权平均**的概念：
-The calculation involves the concept of a **weighted average**:
-$$A_r = \frac{\sum (\text{mass of isotope}_i \times \% \text{ abundance of isotope}_i)}{100}$$
-用更数学化的方式表达：
-Expressed more mathematically:
-$$A_r = \frac{m_1 \times a_1 + m_2 \times a_2 + m_3 \times a_3 + \cdots}{a_1 + a_2 + a_3 + \cdots}$$
-其中 $m_i$ 是题给的无单位相对同位素质量，$a_i$ 是该同位素的丰度（各项统一用百分比或分数）。题目以质量数近似相对同位素质量时，用所给质量数。
-Here $m_i$ is the dimensionless relative isotopic mass and $a_i$ is its abundance. Express all abundances consistently as percentages or as fractions. Use the mass number when the question gives it as an approximation for the relative isotopic mass.
+**加权平均／Weighted average.** $m_i$ 是第 $i$ 种同位素的无单位相对质量。用百分数的数值 $p_i$ 时，75% 代 75；用小数丰度 $f_i$ 时，75% 代 0.75。除以 100 只出现在百分数数值版本。质量数只按题设作为近似值。
+
+$m_i$ is the dimensionless relative isotopic mass. Enter a percentage as the number $p_i$ (75 for 75%) or a fraction as $f_i$ (0.75 for 75%), not both. Use mass numbers only when the question takes them as approximations.
+
+$$A_r = \frac{\sum_i m_i p_i}{100} = \sum_i m_i f_i$$
 **丰度**是某种同位素的原子数占样品中该元素全部原子数的比例。例如丰度 75% 表示每 100 个该元素原子中约有 75 个属于这个同位素。
 Abundance is the proportion of atoms in the sample that belong to one isotope. For example, 75% means that about 75 of every 100 atoms belong to that isotope.
 这也解释了为什么氯的相对原子质量为 $35.5$——天然氯由约 75% 的 $^{35}\text{Cl}$ 和约 25% 的 $^{37}\text{Cl}$ 组成。
@@ -290,11 +287,11 @@ $A_r$ 无单位；35.5 保留 3 位有效数字。
 Isotopes have a wide range of practical applications:
 1. **放射性同位素作示踪剂（tracers）**：少量放射性同位素（如碘-131、磷-32）可掺入化合物中，通过探测其辐射追踪物质在体内的迁移路径，用于医学诊断（如甲状腺扫描）和农业研究（追踪肥料吸收）。
 2. **放射性治疗**：钴-60 等放射性同位素释放的射线可杀死癌细胞，用于癌症放射治疗。
-3. **碳-14 测年（carbon dating）**：生物体死亡后体内的碳-14 按固定半衰期衰变，通过测量剩余碳-14 的比例可估算化石或文物的年代。
+3. **碳-14 测年（carbon dating）**：可用保留原始有机碳的适当样品估算年代，但有可测年代范围，不适用于所有化石、岩石或文物。
 4. **工业厚度检测**：放射性源发射的射线穿过材料时被吸收，通过检测透过射线的强度可监测金属板、纸张等的厚度。
 1. **Radioactive isotopes as tracers**: Small amounts of radioactive isotopes (e.g. iodine-131, phosphorus-32) can be incorporated into compounds; their radiation is detected to trace the movement of substances in the body (medical diagnosis, e.g. thyroid scans) or in agriculture (tracking fertiliser uptake).
 2. **Radiotherapy**: Radioactive isotopes such as cobalt-60 emit radiation that can kill cancer cells, used in cancer treatment.
-3. **Carbon-14 dating**: After an organism dies, the carbon-14 in its body decays with a fixed half-life; measuring the remaining proportion of carbon-14 allows the age of fossils or artefacts to be estimated.
+3. **Carbon-14 dating**: Measuring remaining carbon-14 can date suitable samples that retain original organic carbon, within the useful age range of the method. It does not date every fossil, rock or artefact.
 4. **Industrial thickness gauging**: Radiation from a radioactive source is absorbed as it passes through material; measuring the transmitted intensity monitors the thickness of metal sheets, paper, etc.
 > **范围说明**：以上用途仅为背景知识。2026–2028 考纲 2.3 只考同位素的定义与符号、同位素化学性质相同的原因、以及由丰度计算 $A_r$——**同位素的用途不是考纲要求**。
 > **Scope note**: these uses are background only. Topic 2.3 of the 2026–2028 syllabus examines only the definition and notation of isotopes, why isotopes of an element have the same chemical properties, and the calculation of $A_r$ from isotopic abundances — the uses above are **not** a syllabus learning outcome.
@@ -307,7 +304,7 @@ Isotopes have a wide range of practical applications:
 An **ion** is a charged particle formed when an atom (or group of atoms) **loses or gains electrons**.
 Na⁺ 和 Cl⁻ 的最外层已排满。此规律有例外，例如 Fe²⁺ 和 Fe³⁺（**本章按考纲 2.2.5 只处理 Z ≤ 20 的原子与离子；过渡金属的变价不属本章要求，不用记 26 号元素的排布**）。
 
-Na⁺ and Cl⁻ have full outer shells. This pattern has exceptions, including Fe²⁺ and Fe³⁺.
+Na⁺ and Cl⁻ have full outer shells. Fe²⁺ and Fe³⁺ illustrate that the pattern is not universal; their configurations are outside the Z = 1–20 requirement of 2.2.5. Variable oxidation states belong to Topic 8.4.
 **阳离子**由原子失去电子形成，例如 Na → Na⁺ + e⁻。
 
 **Cations** form when atoms lose electrons, e.g. Na → Na⁺ + e⁻.
@@ -348,15 +345,13 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 - Draw **only the outer shell** of each atom or ion
 - Put each ion in **square brackets** with its charge written outside, e.g. $[\text{Na}]^+$ and $[\text{Cl}]^-$
 
-**金属 + 非金属配对的示范（MgO）**：Mg（$2,8,2$）失去**两个**电子，O（$2,6$）得到**两个**电子，电子数不再一对一匹配。
-**Worked pattern for a metal + non-metal pair (MgO)**: Mg ($2,8,2$) loses **two** electrons and O ($2,6$) gains **two**, so no sharing and no criss-cross is needed — the *numbers* of electrons no longer match atom-for-atom.
+**Supplement 2.4.6｜MgO 示例。** 并非每个原子只转移一个电子。Mg（$2,8,2$）失去两个电子，O（$2,6$）得到两个电子，离子数仍为 1:1。
 
-1. 画 Mg 圆（外层 2 个叉）与 O 圆（外层 6 个点）。
-2. 将两个叉移给 O。Mg²⁺ 和 O²⁻ 的排布均为 2,8。Mg²⁺ 的新最外层画八个叉，O²⁻ 的最外层画六个点和两个叉。
-3. 给每个离子加方括号并标电荷。MgO 中离子比为 1:1。MgCl₂ 中两个氯原子各得一个电子，画出三个离子及其最外层电子。
-1. Draw Mg as a circle with 2 outer crosses and O as a circle with 6 outer dots.
-2. Transfer both crosses to O. Draw eight crosses in the new outer shell of Mg²⁺ (2,8) and six dots plus two crosses in the outer shell of O²⁻ (2,8).
-3. Enclose each ion in brackets and show its charge. MgO has a 1:1 ratio. In MgCl₂ each chlorine atom gains one electron. Show all three ions and their outer electrons.
+**Supplement 2.4.6 — MgO.** Transfer need not be one electron per atom. Mg ($2,8,2$) loses two and O ($2,6$) gains two, giving a 1:1 ion ratio.
+
+1. **转移前／Before transfer：** Mg 有两个外层叉，O 有六个外层点。Draw two outer crosses for Mg and six outer dots for O.
+2. **转移后／After transfer：** Mg²⁺ 的新外层有八个叉，O²⁻ 有六点两叉。The new outer shell of Mg²⁺ has eight crosses; O²⁻ has six dots and two crosses.
+3. **核对／Check：** 给离子加方括号和电荷。MgCl₂ 与 MgO 不同，要画出一个 Mg²⁺、两个 Cl⁻。Add brackets and charges. For MgCl₂ show one Mg²⁺ and two Cl⁻ ions, not a 1:1 ratio.
 
 ~~~text
 [   ××   ]²⁺   [   ••   ]⁻   [   ••   ]⁻
@@ -384,10 +379,22 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 <p>Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transferred cross. In MgF₂, the new outer shell of Mg²⁺ has eight crosses and each F⁻ has seven dots and one cross. Show one ion with charge 2+ and two with charge 1−.</p>
 </details>
 
+**成图／Completed answers（只显示各离子的最外层；若题已画内层，保留题图）。**
+
+~~~text
+LiF  [ × Li × ]⁺   [    ••    ]⁻
+                   [ •• F •×  ]
+                   [    ••    ]
+
+MgF₂ [    ••    ]⁻ [    ××    ]²⁺ [    ••    ]⁻
+     [ •• F •×  ]  [ ×× Mg ×× ]   [ •• F •×  ]
+     [    ••    ]  [    ××    ]   [    ••    ]
+~~~
+
 ### 2.4.4 离子化合物的巨晶格结构 (The Giant Ionic Lattice Structure)
 *考纲 2.4.5（Supplement）*
 
-下图中的每个 + 或 − 代表一个离子。固态中离子在原位附近振动；熔融后和溶于水后均可移动。
+下图中的每个 + 或 − 代表一个离子。固态中离子在原位附近振动；熔融后和溶于水后均可移动。Each + or − represents an ion. Solid ions vibrate about fixed positions; in a melt or solution the ions can move.
 
 ~~~text
 solid             molten          aqueous
@@ -413,6 +420,10 @@ The lattice arrangement is stable because the overall electrostatic interaction 
 
 ### 2.4.5 离子化合物性质的物理化学解释 (Physicochemical Explanation of Ionic Compound Properties)
 *考纲 2.4.4（Core）+ 2.4.7（Supplement）；「硬而脆」属拓展*
+**Core 2.4.4｜先记性质。** 离子化合物通常有较高熔沸点；固态导电性差，熔融或溶于水时能导电。**Core properties:** high melting and boiling points; poor conductivity as a solid, but conductivity when molten or in aqueous solution.
+
+**Supplement 2.4.7｜再解释这些性质。**
+
 **（1）高熔点和沸点**
 **(1) High Melting and Boiling Points**
 要熔化或煮沸离子化合物，需要**克服整个晶格中大量的离子键**。由于离子键是**强静电作用**，需要大量能量才能破坏。这解释了离子化合物的高熔沸点。
@@ -421,14 +432,14 @@ To melt or boil an ionic compound, one must **overcome a vast number of ionic bo
 **(2) Non-Conductive in Solid State; Conductive When Molten or in Aqueous Solution**
 - **固态**：离子被束缚在晶格中的固定位置，**无法自由移动**，因此不能导电
 - **熔融态**：热能足以破坏晶格结构，离子获得**移动自由**，在电场中定向移动形成电流
-- **水溶液**：水分子（极性分子）与离子相互作用，将离子从晶格中**解离**出来，使离子自由移动
+- **水溶液**：如果化合物溶于水，原有离子从晶格分开并可移动，这是这里的「解离」。不表示所有离子化合物都能溶于水。
 - **Solid state**: Ions are fixed in lattice positions and **cannot move freely**, so they cannot conduct electricity
 - **Molten state**: Thermal energy is sufficient to break down the lattice structure; ions gain **freedom of movement** and can migrate directionally in an electric field, forming a current
-- **Aqueous solution**: Water molecules (polar molecules) interact with the ions, **dissociating** them from the lattice and enabling free movement
+- **Aqueous solution**: If the compound dissolves, its original ions separate from the lattice and can move. This is dissociation here; not all ionic compounds dissolve in water.
 **（3）硬而脆（拓展）**
 **(3) Hard but Brittle (extension)**
 
-> 考纲 2.4.4 / 2.4.7 的性质清单只有**熔沸点**与**导电性**两项；「硬而脆」不在任何一条学习目标里（25 套真题/MS 中 `brittle` 零命中）。当解释看即可，不用背。
+> **选读／Optional.** 2.4.4 和 2.4.7 要求熔沸点和导电性。「硬而脆」用于理解晶格，不是这些条款的背诵项。This example illustrates lattice behaviour; it is not a property to memorise for 2.4.4 or 2.4.7.
 - 晶格结构使离子化合物较**硬**
 - 但施加外力时，离子层发生位移，使**同种电荷的离子彼此对齐** → 产生强大的斥力 → 晶体**沿解理面裂开**
 - The lattice structure makes ionic compounds relatively **hard**
@@ -454,19 +465,22 @@ In H₂ each atom shares one electron with the other. The shared pair fills the 
 ### 2.5.3 点叉图的关键原理 (Key Principles of Dot-and-Cross Diagrams for Covalent Molecules)
 *考纲 2.5.2（Core）+ 2.5.4（Supplement）*
 
-以下点叉图用线性形式显示。**这里的方括号只表示两原子间的共用电子对，与 §2.4.3「离子用方括号标电荷」不是同一含义；作答时共价分子不加括号、不标电荷。**圆括号内是紧贴该原子的孤对。•、× 和 ○ 用来区分电子来自哪一类原子；相同元素在键的两侧也可用不同符号。先数总价电子，再逐原子检查 H 周围两个电子、其余这些例子中八个。
-These dot-and-cross diagrams use a linear layout. Square brackets enclose the shared pair or pairs between two atoms. Round brackets enclose lone pairs belonging to the adjacent atom. The symbols •, × and ○ mark electron origins. Atoms of the same element on opposite sides of a bond can also use different symbols. Count all valence electrons first, then check two electrons around each H and eight around the other atoms in these examples.
+**正式图／Standard diagram.** 中性分子画重叠的外层，各共用电子对放在重叠区，孤对放在所属原子的一侧。不用离子的整体方括号和电荷。下方 ASCII 速查里的方括号只是在文本中标记共用电子，不照抄到正式图。•、×、○ 区分来源；同元素位于键两侧也可用不同符号。
+
+For a neutral molecule, draw overlapping outer shells and put each shared pair in the overlap; keep lone pairs on the relevant atom. Do not add ion brackets or charges. Square brackets in the later ASCII keys are text dividers, not part of the drawing. Use different marks for the electron origins.
+
+![H₂ 点叉图：重叠的外层内各有一个点与叉 / H₂ dot-and-cross diagram showing one shared pair in the overlap](assets/images/topic2-dot-cross-h2.svg)
 
 绘制共价分子的点叉图时，需要理解的核心原则：
 When drawing dot-and-cross diagrams for covalent molecules, the following core principles must be understood:
 1. 画出各原子的所有最外层电子，分别放入共用电子对和孤对电子。
 2. **共用电子对由双方各贡献一个电子**（正常共价键）
-3. 每个原子周围的电子总数（包括共用部分）应达到稀有气体构型
-4. 未形成共价键的电子以**孤对电子（Lone Pairs）** 的形式存在
+3. 在本节列举的简单中性分子中，按 H 周围 2 个、其他所示原子周围 8 个电子验算，共用电子在两边都计入。
+4. 这些分子中，未参与成键且成对的外层电子叫**孤对电子**。
 1. Draw all outer-shell electrons. Some form shared pairs and others form lone pairs.
 2. **A shared pair consists of one electron from each atom** (in a normal covalent bond)
-3. The total number of electrons around each atom (including shared ones) must achieve a noble gas configuration
-4. Electrons not involved in covalent bonds exist as **lone pairs**
+3. In the simple neutral examples shown, count two electrons around H and eight around the other atoms, counting a shared electron for both neighbours.
+4. A **lone pair** is a pair of outer electrons not used in a bond.
 
 **示范 1 —— H₂O**：O（$2,6$）还需 2 个电子，每个 H（$1$）还需 1 个。O 画在中间、外层 6 个点，两侧各放一个 H（提供 1 个叉），**一个点 + 一个叉**构成一对共用电子对。
 **Worked pattern 1 — H₂O**: O ($2,6$) needs 2 more electrons, each H ($1$) needs 1. Draw O in the centre with 6 outer dots, place one H on each side contributing one cross, and let **one dot + one cross** form each shared pair.
@@ -498,7 +512,7 @@ When drawing dot-and-cross diagrams for covalent molecules, the following core p
 </details>
 
 先完成上面的自测，再核对六个 Core 分子的成图。
-After the check, compare these six Core diagrams.
+After the check, compare these six Core diagrams. NF₃ is transfer practice with information supplied; its completed text key is given below (each F retains three lone pairs).
 
 ~~~text
 Core
@@ -514,6 +528,11 @@ NH₃    H[×•] N(••) [•×]H
               [•×]
                H
 HCl    H[×•]Cl(•• •• ••)
+
+NF₃ transfer check / 迁移练习（• from N, × from F）
+                    F(×× ×× ××)
+                        [×•]
+   (×× ×× ××)F[×•] N(••) [•×]F(×× ×× ××)
 ~~~
 
 **Supplement｜增加共用电子对。** 双键有两对共用电子，例如 O₂ 的 O=O。三键有三对，例如 N₂ 的 N≡N。先画 O₂，检查每个 O 还有多少孤对，再看 CO₂ 和 C₂H₄。CH₃OH 的骨架是 H₃C–O–H。
@@ -539,10 +558,10 @@ N₂      (••)N[•× •× •×]N(××)
 ### 2.5.4 分子间作用力的本质 (The Nature of Intermolecular Forces)
 *考纲 2.5.3（Core）+ 2.5.5（Supplement）*
 
-例如水沸腾时，H₂O 分子之间的距离增大，每个分子的 O–H 键仍保留。
+例如水沸腾时，H₂O 分子之间的距离增大，每个分子的 O–H 键仍保留。When water boils, H₂O molecules separate; their O–H bonds remain intact.
 
 简单分子化合物具有**低熔点和沸点**（"低"是**相对离子化合物与巨型共价结构**而言，不是绝对判据），其根本原因不在于分子内（共价键很强），而在于**分子之间**的作用力较弱。
-Simple molecular compounds have **low melting and boiling points**. The fundamental reason lies not within the molecules (covalent bonds are strong) but in the **weak forces between molecules**.
+Simple molecular compounds generally have **low melting and boiling points compared with giant covalent and ionic structures**. This is a trend, not a test by itself. The weak attractions **between molecules**, not the covalent bonds within them, are overcome.
 分子间作用力就是分子之间**微弱的作用力**（考纲不要求具体的分子间作用力类型）。
 The intermolecular forces are simply the **weak forces between molecules** (*specific types of intermolecular forces are **not** required*).
 **关键理解**：熔化或沸腾简单分子化合物时，需要**打破分子间作用力**，而非分子内的共价键。分子间作用力远弱于共价键，因此熔沸点低。
@@ -556,37 +575,37 @@ The intermolecular forces are simply the **weak forces between molecules** (*spe
 *考纲 2.6.1（Core）*
 **结构特征**：
 - 每个碳原子通过**共价键**与 4 个相邻碳原子相连
-- 形成**正四面体**三维网络
+- 形成三维网络：中心 C 的四个邻碳指向四面体的四个顶点。
 - 所有 C-C 键均为单键，键长一致
 **Structural features**:
 - Each carbon atom is covalently bonded to 4 neighboring carbon atoms
-- Forms a **tetrahedral** three-dimensional network
+- The four neighbours of each central C lie towards the corners of a tetrahedron, giving a three-dimensional network.
 - All C-C bonds are single bonds with equal bond lengths
 **性质原理**：
-- **极硬**：这是自然界最坚硬的物质。原因在于整个晶体是一个**巨大的共价网络**，要破坏它必须同时打断**大量共价键**。
+- **硬、难以划伤**：碳原子受遍布三维结构的强共价键约束，使金刚石适合切割。硬度和是否容易断裂是不同的性质。
 - **高熔点**：同上理由，熔化需要提供足够的能量破坏海量的共价键
 - **不导电**：所有外层电子都**定域在共价键中**，没有自由移动的电子
 **Explanation of properties**:
-- **Extremely hard**: This is the hardest natural substance. The reason is that the entire crystal is a **gigantic covalent network**; to break it, one must simultaneously break a **vast number of covalent bonds**.
+- **Hard and difficult to scratch**: Strong covalent bonds constrain atoms throughout the three-dimensional network, so diamond suits cutting tools. Hardness is distinct from resistance to fracture.
 - **High melting point**: For the same reason as above — melting requires providing enough energy to break the enormous number of covalent bonds
 - **Non-conductive**: All outer-shell electrons are **localized in covalent bonds**; there are no freely moving electrons
 **用途与结构的关联**：
-- 切割工具：利用其极端的**硬度**，金刚石刀刃可以切开几乎任何物质
+- 切割工具：利用金刚石的高硬度。
 **Connection between use and structure**:
-- Cutting tools: exploiting its extreme **hardness**; diamond-edged tools can cut through almost any substance
+- Cutting tools use diamond's high hardness.
 
 ### 2.6.2 石墨（Graphite）
 *考纲 2.6.1 / 2.6.2（Core）*
 **结构特征**：
 - 每个碳原子与 3 个相邻碳原子以共价键连接，形成**六元环平面层**
-- 每层内碳原子还有 1 个**离域电子**，可在层内自由移动（给分词只写 `delocalised` / `mobile electrons`，见 `0620_s24_ms_43` 3(a)(i)）
+- 每个 C 向层内贡献一个**离域电子**。它不固定在单个原子或一条键上，可沿层移动并载电。
 - 层与层之间为**微弱的层间作用力**，远弱于层内共价键
-- 层间距较大（约 0.335 nm）
+- 导电解释针对沿层移动的电子，不表示各方向导电能力相同。
 **Structural features**:
 - Each carbon atom is covalently bonded to 3 neighboring carbon atoms, forming **hexagonal planar layers**
-- Each carbon atom has 1 **delocalized electron** ($\pi$ electron) that can move freely within the layer
+- Each C contributes one **delocalised electron**. It is not fixed to one atom or bond and can move along the layer to carry charge.
 - Layers are held together by **weak forces between the layers**, which are far weaker than the covalent bonds within the layers
-- The interlayer distance is relatively large (approximately 0.335 nm)
+- Conduction along the layers need not be the same as across the layers.
 **性质原理**：
 - **可作润滑剂**：层间作用力弱，各层**轻易滑动**
 - **导电性良好**：离域电子可在层内自由移动，沿平面方向导电
@@ -602,7 +621,7 @@ The intermolecular forces are simply the **weak forces between molecules** (*spe
 - Lubricant: exploiting the ease of interlayer sliding
 - Electrodes: exploiting its **electrical conductivity** and **chemical stability** (treated as inert under the stated conditions)
 
-两幅示意分别显示金刚石中一个碳的四个近邻，以及石墨中层内的六元环和相邻层。
+两幅示意分别显示金刚石中一个碳的四个近邻，以及石墨中层内的六元环和相邻层。The sketches show four neighbours of one C in diamond, a ring within a graphite layer and part of the next layer.
 
 ~~~text
 Diamond                          Graphite
@@ -614,12 +633,13 @@ C---C---C                        C       C
                                  . . . . .  weak attraction
                                   C---C     next layer
 ~~~
-虚线指向投影后方的近邻，表示三维结构；在石墨中，图中六元环边缘的每个 C 还连接同层的第三个邻近 C。
+虚线指向投影后方的近邻；在石墨中，每个环边缘的 C 还连接同层的第三个邻近 C。The dotted bond points behind the plane. Each graphite-ring atom also bonds to a third C in its layer.
 
 ### 2.6.3 金刚石与石墨的对比启示 (The Contrast Between Diamond and Graphite — A Revelation)
 *考纲 2.6.2（Core）；「同素异形体」非考纲术语*
-金刚石和石墨都由**纯碳**组成，但性质天差地别。这一对比深刻说明了化学中的一个核心原理：**结构决定性质（Structure Determines Properties）**。同样的原子，仅仅因为排列方式不同，就能产生性质迥异的物质。这就是**同素异形体（Allotropes）** 的概念（**非考纲术语**：考纲 2.6 只写 giant covalent structures of graphite and diamond，25 套卷与 MS 均不用 allotrope 一词）。
-Diamond and graphite are both composed of **pure carbon**, yet their properties are vastly different. This contrast profoundly illustrates a core principle of chemistry: **structure determines properties**. The same atoms, simply arranged differently, can produce substances with radically different properties. This is the concept of **allotropes**.
+金刚石和石墨都是碳的单质。不同的三维网络、层状结构和电子可移动性，可以使两者的性质不同。Diamond and graphite are both elemental carbon; their different structures and mobile-electron arrangements give them different properties.
+
+**术语选读／Optional term.** 同一元素的不同单质形式称同素异形体（allotropes）。2.6 要会比较结构与用途，不要求背这个术语。The term is optional; the structure–use comparison is not.
 
 ### 2.6.4 二氧化硅（Silicon(IV) Oxide, $\text{SiO}_2$） (Silicon(IV) Oxide ($\text{SiO}_2$))
 *考纲 2.6.3 / 2.6.4（Supplement）*
@@ -637,14 +657,14 @@ Diamond and graphite are both composed of **pure carbon**, yet their properties 
 - Forms a three-dimensional covalent network
 **与金刚石的相似性**：
 - 均为**巨型共价结构**
-- 均为**极硬、高熔点**
+- 均较硬、熔点高；两者的硬度或熔点不必相等
 - 均为**不导电**
 **Similarities to diamond**:
 - Both are **giant covalent structures**
-- Both are **extremely hard with high melting points**
+- Both are hard and have high melting points, not necessarily equal in value
 - Both are **non-conductive**
-这就是为什么 $\text{SiO}_2$（石英、沙子的主要成分）被用于制造**耐火材料**和玻璃。
-This is why $\text{SiO}_2$ (the main component of quartz and sand) is used in the manufacture of **refractory materials** and glass.
+
+**选读／Optional industry example.** SiO₂ 可用于玻璃和耐火材料；不是 2.6.3–4 要记的用途。Silicon(IV) oxide is used in glass and refractory materials; these uses are not required here.
 
 ---
 
@@ -683,7 +703,9 @@ This is why $\text{SiO}_2$ (the main component of quartz and sand) is used in th
 *考纲 2.7.1（Supplement，本节无 Core）*
 金属键的理论模型被称为**电子海模型（Sea of Electrons Model）**：
 The theoretical model for metallic bonding is called the **Sea of Electrons Model**:
-$$\text{Metallic Bond} = \text{Electrostatic Attraction between positive metal ions and delocalised electrons}$$
+**金属键**是巨型金属晶格中的正离子与离域电子海之间的静电吸引。
+
+**Metallic bonding** is the electrostatic attraction between the positive ions in a giant metallic lattice and a sea of delocalised electrons.
 **模型的图像**：
 - 金属原子失去最外层电子，形成**正金属离子（Positive Metal Ions）**
 - 这些离子排列成规则的**晶格结构**
@@ -718,7 +740,7 @@ $$\text{Metallic Bond} = \text{Electrostatic Attraction between positive metal i
 When Br₂ boils, the weak attractions **between Br₂ molecules** are overcome.
 
 ### 2.7.2 金属性质的结构解释 (Structural Explanation of Metallic Properties)
-*考纲 2.7.2（Supplement）；(2)(4) 属 9.1.1（Core）*
+*考纲 2.7.2（Supplement）；9.1.1 的性质比较见本节独立跨章卡。*
 
 **可锻性**指能压打成片，**延展性**指能拉成丝。两者都可用正离子层移动时，离域电子仍可维持静电吸引来解释。
 **Malleability** is the ability to be hammered into sheets. **Ductility** is the ability to be drawn into wire. In both cases, mobile delocalised electrons maintain attraction as layers of ions shift.
@@ -727,18 +749,14 @@ When Br₂ boils, the weak attractions **between Br₂ molecules** are overcome.
 **(1) Excellent Electrical Conductivity**
 施加电场时，离域电子定向移动并传递电荷。电子带负电，其漂移方向与电场方向相反。
 In an electric field, delocalised electrons drift and carry charge. Their drift is opposite to the electric field direction.
-**（2）优良的导热性**
-**(2) Excellent Thermal Conductivity**
-导热机制：离域电子在晶格中快速运动，与离子碰撞时将**动能从一个区域传递到另一个区域**。电子可以携带大量热能并快速传播。
-The mechanism of thermal conduction: delocalized electrons move rapidly through the lattice, transferring **kinetic energy** from one region to another as they collide with the ions. Electrons can carry a large amount of thermal energy and propagate it quickly.
-**（3）延展性（Ductility）和可锻性（Malleability）**
-**(3) Ductility and Malleability**
+
+**（2）延展性与可锻性／Ductility and malleability**
 当外力施加于金属时，**正离子层可以相对滑动**，但金属键不会被破坏。原因在于**电子海是流动的**——即使离子位置改变，离域电子依然能够围绕离子重新分布，保持静电吸引力不变。这与离子化合物的脆性形成鲜明对比。
 When an external force is applied to a metal, the **layers of positive ions can slide relative to one another**, but the metallic bond is not broken. The reason is that the **electron sea is fluid** — even when the ions change positions, the delocalized electrons can still redistribute themselves around the ions, maintaining the electrostatic attraction. This contrasts sharply with the brittleness of ionic compounds.
-**（4）熔点和沸点**
-**(4) Melting and Boiling Points**
-熔化需要能量破坏金属离子与电子海之间的吸引力，因此**熔沸点随金属键强弱差别很大**：汞在室温下是液体，钠的熔点为 98 ℃，铜则为 1085 ℃——金属没有统一的“高熔点”。
-Melting requires energy to overcome the attraction between the metal ions and the electron sea, so melting points **vary widely** with the strength of the metallic bond: mercury is liquid at room temperature, sodium melts at 98 °C, but copper melts at 1085 °C. There is no single "high" value for metals.
+
+**考纲内跨章（9.1.1 Core）／Cross-topic Core.** 比较金属与非金属时，看导热、导电、可锻／延展、熔点和沸点的一般差异，不用说所有金属熔点都高。Compare typical properties of metals and non-metals; do not assume every metal has a high melting point.
+
+**选读机制／Optional mechanism.** 离域电子可传递热能；熔化也需使晶格失去原有的排列。这些机制不是 9.1.1 的性质描述要求。Delocalised electrons can transfer thermal energy, and melting disrupts the ordered lattice. These mechanisms are not a requirement of the Core comparison.
 
 **自测｜用实验结果推断结构（Supplement）。** A 和 B 都是熔点较高的固体。A 固态不导电，熔融后导电。B 固态就能导电，且质软、容易沿层面滑动。在离子化合物、金刚石、石墨、金属四个选项中，为 A 和 B 选最符合的结构，再写出各自导电时的载流粒子。
 **Try it｜Infer structure from evidence (Supplement).** Solids A and B both have high melting points. A is an electrical insulator as a solid and conducts when molten. B conducts as a solid and is soft, with layers that slide past one another easily. Choose the best match for each from an ionic compound, diamond, graphite and a metal. Name the charge carriers when each substance conducts.

@@ -54,31 +54,51 @@ Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens
 | carbonate | $\text{CO}_3^{2-}$ |
 | hydroxide | $\text{OH}^-$ |
 
-**Substances named elsewhere in the syllabus, with their formulae** (3.1.1 requires the formulae of every substance named in the subject content; only names that actually appear in the syllabus are listed — do not invent others):
+**Syllabus formula index (Core 3.1.1, selected entries).** Learn the formulae of the elements and compounds named in the official subject content, pp. 12–39, not only this table. Check named examples under each topic. Distinguish an element symbol from the formula of its elemental substance.
 
 | Name (syllabus wording) | Formula | Topic |
 |---|---|---|
-| aluminium oxide | $\text{Al}_2\text{O}_3$ | 7.2 |
-| calcium oxide | $\text{CaO}$ | 10.3 |
-| calcium carbonate | $\text{CaCO}_3$ | 7.2 / 10.3 |
-| carbon dioxide | $\text{CO}_2$ | 1.1 / 10.3 |
+| aluminium oxide | $\text{Al}_2\text{O}_3$ | 7.2 / 9.6 |
+| calcium oxide | $\text{CaO}$ | 7.2 / 9.6 / 10.3 |
+| calcium carbonate | $\text{CaCO}_3$ | 9.6 |
+| carbon dioxide | $\text{CO}_2$ | 7.2 / 10.3 |
 | carbon monoxide | $\text{CO}$ | 10.3 |
 | sulfur dioxide | $\text{SO}_2$ | 10.3 |
-| sulfur trioxide | $\text{SO}_3$ | 10.3 |
+| sulfur trioxide | $\text{SO}_3$ | 6.3.8–10 (Contact process) |
+| vanadium(V) oxide | V₂O₅ | 6.3.10 |
+| potassium manganate(VII) | KMnO₄ | 6.4 / 12.5 |
 | sodium chloride (incl. "concentrated aqueous sodium chloride") | $\text{NaCl}$ | 4.1 |
-| sodium hydroxide | $\text{NaOH}$ | 12.5 / 10.1 |
+| sodium hydroxide | $\text{NaOH}$ | 12.5 |
 | barium nitrate | $\text{Ba(NO}_3)_2$ | 12.5 |
 | silver nitrate | $\text{AgNO}_3$ | 12.5 |
-| potassium iodide | $\text{KI}$ | 12.5 |
-| iron(III) oxide (incl. hydrated iron(III) oxide) | $\text{Fe}_2\text{O}_3$; hydrated about $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$ | 9.5 |
+| potassium iodide | $\text{KI}$ | 6.4.10 |
+| iron(III) oxide; hydrated iron(III) oxide | Fe₂O₃; simplified rust formula Fe₂O₃·xH₂O (variable x) | 9.5 / 9.6 |
+| cryolite | Na₃AlF₆ | 9.6 |
 | lead(II) bromide | $\text{PbBr}_2$ | 4.1 |
 | silicon(IV) oxide | $\text{SiO}_2$ | 2.6 |
-| copper(II) sulfate | $\text{CuSO}_4$ | 4.1 |
-| ethanoic acid | $\text{CH}_3\text{COOH}$ | 7.1 / 11.7 |
+| copper(II) sulfate | CuSO₄; pentahydrate CuSO₄·5H₂O | 4.1 / 6.3 / 10.1 |
+| cobalt(II) chloride | CoCl₂; hexahydrate CoCl₂·6H₂O | 6.3 / 10.1 |
+| ethane; ethene; but-1-ene | C₂H₆; C₂H₄; C₄H₈ | 11.2 / 11.4–5 |
+| ethanoic acid | C₂H₄O₂ (molecular); CH₃COOH (condensed structural) | 7.1 / 11.2 / 11.7 |
 
-**Three steps from name to formula**: (1) pick out the cation and anion from the ion table above; (2) cross the charges to reach electrical neutrality (Na⁺ + CO₃²⁻ -> Na₂CO₃); (3) an ionic formula must be reduced to the simplest whole-number ratio, a molecular formula must not be reduced (P₄O₁₀ is a molecular formula). Names ending in -ide usually contain two elements, -ate contains oxygen (naming table: `IG_CHEM_EXAM_HANDBOOK_cn.md`).
+**Where to continue.** Check Topic 2 §§2.5–2.6 (specified molecules and structures), 4 §4.1 (electrolytes), 5 §5.1 (energy examples), 6 §§6.3–6.4 (industry and redox), 7 §§7.1–7.3 (acid, base, salt and oxide examples), 8 §§8.2–8.5 (group examples), 9 §§9.4–9.6 (reactions, corrosion and ores), 10 §§10.1–10.3 (water, fertilisers, air), 11 §§11.1–11.8 (named organic compounds and their formula types), and 12 §12.5 (tests and gases). Use the official clause for scope and the question for unfamiliar species.
 
-**From a model or a diagram**: count the number of atoms of each element present in one unit of the model and write those numbers as the subscripts of the formula.
+**From a model or diagram.** Identify one molecule before counting. H–O–H has two H atoms and one O atom, giving H₂O. Omit a subscript of 1 and do not reduce a molecular formula.
+
+**Core check.** Count each kind of atom in the diagram and write the molecular formula.
+
+~~~text
+  H   H
+  |   |
+H–C–C–H
+  |   |
+  H   H
+~~~
+
+<details class="note">
+<summary>Answer</summary>
+<p>C₂H₆. Keep the actual number of atoms; do not reduce to CH₃.</p>
+</details>
 
 ### 3.1.2 Molecular Formula
 *Syllabus 3.1.2 (Core)*
@@ -118,7 +138,7 @@ where $n$ is a positive integer ($n = 1, 2, 3, \dots$), known as the **multiplic
 ### 3.1.4 Deriving Formulae for Ionic Compounds: The Principle of Charge Neutrality
 *Syllabus 3.1.6 (Supplement)*
 
-**From diagram to formula.** H–O–H shows two H atoms and one O atom, giving H₂O. For an ionic lattice, reduce the ion counts to the simplest whole-number ratio. The arrangement below is a schematic sample of ions from a lattice.
+**Supplement — Read a lattice diagram.** Reduce the ion counts to the simplest whole-number ratio. A **formula unit** describes this ratio in the lattice; it is not a discrete molecule. The drawing below is a representative portion of the lattice.
 
 ~~~text
 F⁻    Ca²⁺    F⁻       F⁻    Ca²⁺    F⁻
@@ -139,11 +159,13 @@ A stable ionic compound must be **overall electrically neutral**, meaning:
 
 $$\sum_i q_i N_i = 0$$
 
+$q_i$ is the signed charge on one ion of type $i$, and $N_i$ is the number of these ions. Their charge contributions add to zero.
+
 Expressed mathematically: if the cation has a charge of $+a$ and the anion has a charge of $-b$, then the initial subscript ratio gives $\text{M}_b\text{X}_a$, such that:
 
 $$a \times (\text{number of cations}) = b \times (\text{number of anions})$$
 
-**The essence of the criss-cross method**: Take the absolute values of the ion charges and swap them as subscripts, then simplify to the smallest whole-number ratio.
+**Supplement 3.1.6 — From known ion charges.** Cross the charge magnitudes, simplify the ratio and check that the total charge is zero. Keep a polyatomic ion together. Do not use `-ide` or `-ate` to guess the entire formula.
 
 **Example**: Write the formula of the compound formed from $\text{Al}^{3+}$ and $\text{SO}_4^{2-}$.
 Cross the absolute charges 3 and 2 as subscripts → 2 $\text{Al}^{3+}$ with 3 $\text{SO}_4^{2-}$: $(+3)\times 2 + (-2)\times 3 = 0$.
@@ -177,18 +199,21 @@ $$\sum (\text{atoms of each element in reactants}) = \sum (\text{atoms of each e
 - $(g)$ — gas
 - $(aq)$ — aqueous solution
 
-State symbols provide **phase information** about the reaction, which is useful for understanding the conditions. **The marking convention is the opposite**: `State symbols given in an equation should be ignored unless asked for in the question or stated otherwise in the mark scheme` (`0620_s26_ms_42`, guidance for chemical equations). They score only when the question says Include state symbols (e.g. `0620_s26_ms_42` 3(e)(iv) M2 = state symbols).
+State symbols are a syllabus skill. Include the correct symbols when the question or its mark scheme requires them; do not assume they are always a separately awarded mark. Follow the guidance for the particular item.
 
 **Level 5 — Ionic Equation**:
 For reactions occurring in aqueous solution, soluble ionic compounds are dissociated into their constituent ions, and **spectator ions** (ions that do not participate in the reaction) are cancelled out. Only the ions that actually participate in the chemical change are shown.
 
+**Supplement 3.1.8 — Deduce a missing product.** Heating solid magnesium carbonate leaves magnesium oxide. The gas turns limewater milky, so it is CO₂. The equation is MgCO₃(s) → MgO(s) + CO₂(g). Check one Mg, one C and three O on each side; the equation is already balanced.
+
 The profound significance of the ionic equation is that it reveals the **chemical essence** of the reaction — regardless of the specific form of the reactants, as long as the participating ions are the same, the ionic equation is identical.
 
-**Split and check.** Write soluble strong electrolytes as ions. Retain the formulae of precipitates, gases, water and weak electrolytes. Cancel equal quantities of unchanged spectator ions, then check the atom counts and total charge.
+**Supplement — Split and check.** A strong electrolyte forms ions almost completely in water; a weak electrolyte forms them only partly. This is not the same as concentrated or dilute. Write soluble strong electrolytes as ions. Keep precipitates, gases, water and weak electrolytes in formula form. Cancel equal quantities of unchanged spectator ions, then check atoms and charge.
 
 **Two worked procedures**
 - *Precipitation.* AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq). The complete ionic equation is Ag⁺(aq) + NO₃⁻(aq) + Na⁺(aq) + Cl⁻(aq) → AgCl(s) + Na⁺(aq) + NO₃⁻(aq). Cancel the unchanged Na⁺ and NO₃⁻ to give Ag⁺(aq) + Cl⁻(aq) → AgCl(s). The net charge is zero on each side.
-- *Metal + acid.* Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). The complete ionic equation is Mg(s) + 2H⁺(aq) + 2Cl⁻(aq) → Mg²⁺(aq) + 2Cl⁻(aq) + H₂(g). Cancel 2Cl⁻(aq) on each side to give Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g). Each side has one Mg, two H and a net charge of +2.
+- *Metal + strong acid.* Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). The complete ionic equation is Mg(s) + 2H⁺(aq) + 2Cl⁻(aq) → Mg²⁺(aq) + 2Cl⁻(aq) + H₂(g). Cancel 2Cl⁻(aq) on each side to give Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g). Each side has one Mg, two H and a net charge of +2.
+- *Weak acid example.* CH₃COOH(aq) + OH⁻(aq) → CH₃COO⁻(aq) + H₂O(l). Keep the formula of ethanoic acid rather than substituting H⁺ and ethanoate on the left. See Topic 7 §7.1 for strong and weak acids.
 
 For neutralisation by hydroxide ions, the net ionic equation is:
 
@@ -239,28 +264,20 @@ $$A_r \text{ of an element} = \frac{\text{the average mass of one atom of the el
 
 **Four critical aspects of this definition**:
 
-**(1) Choice of Reference Standard**: The $^{12}\text{C}$ isotope (carbon-12) is chosen as the benchmark, with its mass defined as exactly 12 atomic mass units. Therefore, $\frac{1}{12}$ of the mass of one $^{12}\text{C}$ atom equals **1 atomic mass unit (amu)** (**not a syllabus term**: 3.2.1 says only "compared to 1/12th of the mass of an atom of ¹²C" and never uses amu; write the definition instead).
+**(1) Reference.** Use one twelfth of the mass of one carbon-12 atom. **Optional:** the reference mass is one unified atomic mass unit (u); the syllabus definition does not require that name.
 
-**(2) The Meaning of "Average"**: In nature, the vast majority of elements exist as **mixtures of isotopes**. $A_r$ is not the atomic mass of any single isotope but rather the **weighted average atomic mass** calculated according to the natural abundances of all isotopes.
+**(2) Weighted average (calculation: Supplement 2.3.4).** Aᵣ is a weighted average of dimensionless relative isotopic masses $m_i$, not an average with a mass unit. For an abundance of 75% set the percentage number $p_i$ to 75 or the fraction $f_i$ to 0.75. Use mass numbers only as stated approximations.
 
-Mathematically expressed as:
-
-$$A_r = \frac{\sum_{i} (m_i \times \text{abundance}_i)}{\sum_{i} \text{abundance}_i}$$
-
-Or converted to percentage form:
-
-$$A_r = \frac{\sum_{i} (m_i \times \text{abundance}_i\%)}{100}$$
-
-Here $m_i$ is the relative mass of isotope $i$ and $\text{abundance}_i$ is its abundance. Use the mass number when the question gives it as an approximation for the relative isotopic mass.
+$$A_r = \frac{\sum_i m_i p_i}{100} = \sum_i m_i f_i$$
 
 **(3) $A_r$ is Dimensionless**: Because it is a ratio of two masses, the units "cancel out." However, **numerically**, the $A_r$ value is equal at this precision to "the mass (in grams) of 1 mole of atoms of that element" — this coincidence is the cornerstone of the mole concept.
 
-**(4) $A_r$ vs. Mass Number**: For a specific isotope, the mass number (sum of protons and neutrons) approximately equals the relative atomic mass of that isotope (when rounded). However, the $A_r$ of an element is usually not an integer because it takes the weighted average of all isotopes.
+**(4) Mass number.** The sum of protons and neutrons may approximate the relative mass of a specified isotope, not the element's weighted Aᵣ.
 
 ### 3.2.3 Relative Molecular Mass ($M_r$)
 *Syllabus 3.2.2 (Core)*
 
-For example, Aᵣ(Cl) = 35.5, Mᵣ(Cl₂) = 71 and the relative formula mass of NaCl is 58.5. These are unitless ratios. The molar mass of NaCl is 58.5 g/mol.
+For example, Aᵣ(Cl) = 35.5, Mᵣ(Cl₂) = 71 and the relative formula mass of NaCl is 58.5. These numbers are unitless. **Supplement link:** the molar mass of NaCl is 58.5 g/mol.
 
 
 **Definition**:
@@ -311,13 +328,13 @@ The **mole** is the **crucial connecting point** that resolves this contradictio
 ### 3.3.2 Definition of the Mole
 *Syllabus 3.3.2 (Supplement)*
 
-The **mole (mol)** is the unit of amount of substance (background: since 2019 the mole is one of the seven SI base units; syllabus 3.3.2 says only "the unit of amount of substance").
+The **mole (mol)** is the unit of amount of substance. **Optional:** it is an SI base unit; this classification is not needed for syllabus 3.3.2.
 
 **Definition**: One mole of any substance contains approximately $6.02 \times 10^{23}$ elementary entities (atoms, molecules, ions, electrons, or other specified particles). This number is called the **Avogadro Constant ($L$ or $N_A$)**.
 
 $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
 
-**Significance of the value**: because 1 mol always contains $6.02 \times 10^{23}$ particles, the mass of 1 mol of atoms of an element, in grams, is numerically equal to its $A_r$ — which is why $n = m / M$ can be used directly.
+**Course approximation.** One mole contains about $6.02 \times 10^{23}$ specified entities. Use the Nₐ stated in the question. At course precision, the molar mass in g/mol for atoms of an element has the same numerical value as Aᵣ.
 
 ### 3.3.3 The Core Relationship: The Triangle of Moles, Mass, and Number of Particles
 *Syllabus 3.3.3 (Supplement)*
@@ -325,7 +342,7 @@ $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
 > **Significant-figure rules (read this first)**
 > 1. **If the question states the required precision, follow it** (to 1 decimal place / to 3 significant figures).
 > 2. If it does not, credit is awarded when the answer is **rounded by the examiner to the number of significant figures given in the mark scheme** (`0620_s26_ms_41`, calculation specific guidance).
-> 3. **In a multi-step question keep intermediate values to at least 3 s.f.** (`ALLOW ECF ... correct to at least 3 significant figures`, `0620_s26_ms_41` 6(b)(i)) and round only at the end; worked examples here give answers to 2 s.f. only to match the data stated — do not round early in the exam.
+> 3. Keep calculator precision for intermediate values and round at the end. Follow any specific working or accuracy guidance for the question. `ALLOW ECF ... correct to at least 3 significant figures` in `0620_s26_ms_41` 6(b)(i) is a condition for that item, not a universal rule about intermediate answers.
 > 4. Published answers are often to **3 s.f.** (`0620_w24_ms_43` 3(a) = `78.8 (%)`), so this note never claims "always 2 s.f.".
 > 5. **Use the value of $N_A$ given in the question**: current papers state `Assume Avogadro's constant = 6 x 10²³` (`0620_s26_qp_21` Q9).
 
@@ -345,8 +362,9 @@ Molar mass $M$ is **numerically equal** to the substance's $A_r$ or $M_r$, but c
 
 **Example (a)**: Find the amount of substance in 8.0 g of $\text{NaOH}$ ($M = 40\text{ g/mol}$).
 $n = m / M = 8.0\text{ g} \div 40\text{ g mol}^{-1} = 0.20\text{ mol}$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values)
-**Example (b)**: 0.25 mol of a compound has a mass of 20 g. Find its molar mass.
-$M = m / n = 20\text{ g} \div 0.25\text{ mol} = 80\text{ g mol}^{-1}$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values)
+**Example (b).** A 0.25 mol sample of a compound has a mass of 2.0 × 10¹ g. Find its molar mass and Mᵣ: $M = m/n = 8.0 \times 10^1\ \text{g mol}^{-1}$, so $M_r = 8.0 \times 10^1$ without a unit.
+
+**Reverse for Aᵣ.** For 0.250 mol of atoms with mass 6.00 g, the molar mass is 24.0 g/mol; the relative atomic mass is 24.0 without a unit.
 
 **Number of particles calculation**:
 
@@ -374,11 +392,7 @@ This chain enables **bidirectional conversion between macroscopic quantities (ma
 ### 3.3.4 Molar Gas Volume
 *Syllabus 3.3.4 (Supplement)*
 
-Converting between gas volume and amount of substance is simpler than for solids and liquids because **under the same temperature and pressure, equal amounts of any gas occupy the same volume**.
-
-**Core Principle**: At **room temperature and pressure (r.t.p.)** 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
-
-> In this course r.t.p. means **20 °C and 1 atm (101 kPa)**; syllabus 3.3.4 itself gives the 24 dm³ but not the numbers. **Whenever a question says at r.t.p., use 24 dm³/mol**; if it switches to another temperature/pressure (25 °C, or s.t.p.), 24 no longer applies.
+In the approximate gas model, equal amounts of gas occupy equal volumes at the same temperature and pressure. For 0620 use **24 dm³/mol** at r.t.p. (room temperature and pressure) unless the question supplies another value. Do not apply it automatically at different conditions.
 
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 
@@ -464,11 +478,7 @@ $M(\text{MgCl}_2) = 24 + 2(35.5) = 95\text{ g/mol}$, so $m = 0.10 \times 95 = 9.
 ### 3.3.7 The Concept of the Limiting Reactant
 *Syllabus 3.3.5 (Supplement)*
 
-When two or more reactants are not provided in the exact stoichiometric ratio, one reactant will **run out before the others**, thus limiting the total amount of product that can be formed.
-
-**Limiting Reactant (Limiting Reagent)**: the reactant that is **completely used up with none left over** at the stated amounts; it determines the **theoretical maximum** amount of product. The test is only "divide each amount by its coefficient and compare" — do not read "first" as a time order. If both are in exactly the stoichiometric ratio they are used up together, and then no limiting reactant should be named.
-
-**Excess Reactant**: The reactant(s) that remain(s) after the reaction has finished.
+In the complete-reaction model for the stated balanced equation, the **limiting reactant** is the one with the smallest initial n divided by coefficient. It limits the **theoretical maximum** yield. A tie for the minimum gives no unique limiting reactant. A reactant with a larger ratio is in **excess** in this model. This describes how much can react, not the reaction speed or time order.
 
 **The Core Method for Identification**:
 1. Calculate the amount (in mol) of each reactant
@@ -480,11 +490,11 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 - If $\frac{n_A}{a} > \frac{n_B}{b}$, then B is the limiting reactant
 - If $\frac{n_A}{a} = \frac{n_B}{b}$, the reactants are in exact stoichiometric proportion (neither is in excess)
 
-**Example**: 2.0 mol $\text{N}_2$ is mixed with 3.0 mol $\text{H}_2$: $\text{N}_2 + 3\text{H}_2 \rightarrow 2\text{NH}_3$. Which reactant is limiting, and how much $\text{NH}_3$ forms?
+**Example — Theoretical, not actual, yield.** 2.0 mol N₂ and 3.0 mol H₂ are mixed. Use the forward stoichiometry of N₂ + 3H₂ ⇌ 2NH₃ and assume complete conversion for the calculation. Which reactant limits the maximum and what is the theoretical NH₃ amount?
 $\dfrac{n(\text{N}_2)}{1} = 2.0$ and $\dfrac{n(\text{H}_2)}{3} = 1.0$ → the smaller ratio is $\text{H}_2$, so $\text{H}_2$ is limiting.
-$n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$ (data 2 s.f. -> answer 2 s.f.; do not round intermediate values)
+$n_{\text{theoretical}}(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$.
 
-**Check the excess.** The 3.0 mol H₂ in the preceding example consumes 1.0 mol N₂, leaving 1.0 mol N₂. When starting data are masses or solution concentrations and volumes, convert them to moles before dividing by the coefficients.
+**Theoretical excess.** At full conversion of H₂ the model leaves 1.0 mol N₂. Ammonia formation is reversible; initial amounts alone do not give the actual yield or amount left over. Convert masses or solution data into starting moles before comparing the normalised amounts.
 
 **Try it｜Use mass, concentration and gas volume in one problem (Supplement).** React 2.40 g Mg with 50.0 cm³ of 2.00 mol/dm³ HCl. Use Mg + 2HCl → MgCl₂ + H₂. Find the limiting reactant, the volume of hydrogen at r.t.p. and the mass of magnesium remaining. Use Aᵣ(Mg) = 24.
 
@@ -496,9 +506,9 @@ $n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$ (data 2 s.f. -> answ
 ### 3.3.8 Titration Calculations
 *Syllabus 3.3.6 (Supplement)*
 
-**Supplement.** The titre is the final burette reading minus the initial reading. A suitable indicator changes colour close to the equivalence point. The fixed volume measured with a pipette and the mean titre refer to different solutions.
+**Terms (Core experimental context 12.2; Supplement calculations 3.3.6).** The titre is the final minus the initial burette reading. At the **equivalence point** the amounts have been combined in the balanced-equation ratio. The **end-point** is the observed colour change; a suitable indicator changes close to equivalence. The pipetted volume and mean titre refer to different solutions.
 
-**Worked example.** A conical flask contains 20.00 cm³ of NaOH solution of unknown concentration, measured with a pipette. The burette contains 0.1000 mol/dm³ H₂SO₄. In this example, accurate titres within 0.10 cm³ of each other can be averaged.
+**Worked example.** The flask contains 20.00 cm³ of the unknown NaOH and the burette contains 0.1000 mol/dm³ H₂SO₄. Average the **concordant** non-rough titres, within 0.10 cm³ of each other in this example. Agreement does not prove accuracy; use the criterion stated in each question.
 
 | Reading / cm³ | Rough | Run 1 | Run 2 | Run 3 |
 |---|---:|---:|---:|---:|
@@ -617,7 +627,7 @@ Check: $11.1\% + 88.9\% = 100.0\%$ (3 s.f.)
 ### 3.3.12 Percentage Purity
 *Syllabus 3.3.8 (Supplement)*
 
-**Combined example.** A 5.0 g limestone sample reacts with excess acid. If only CaCO₃ produces CO₂ and 0.960 dm³ CO₂ is collected at r.t.p., n(CO₂) = 0.0400 mol. The 1:1 ratio gives 4.00 g CaCO₃ and a sample purity of 80%. Percentage yield uses the theoretical amount of the same product as its denominator, while elemental mass percentage uses the mass of the compound.
+**Combined example.** If only CaCO₃ in a 5.0 g limestone sample reacts with excess acid to produce CO₂ and all 0.960 dm³ of it is collected at r.t.p., the 1:1 ratio gives 0.0400 mol or 4.00 g CaCO₃. Purity is 80%; this is distinct from percentage yield, which compares the actual and theoretical amounts of the same product.
 
 
 **Definition**: The proportion of the target pure substance within a given sample.
@@ -674,8 +684,8 @@ Use the table for conversions within one substance. To calculate an amount for a
 | Number of particles (Avogadro constant) | Use the Avogadro constant to find the number of particles |
 | Convert between moles and gas volume using molar gas volume at r.t.p. (Supplement 3.3.4) | Convert mass to moles, find moles of gas from the ratio of coefficients and calculate the volume at r.t.p. using 24 dm³/mol or 24 000 cm³/mol (Supplement 3.3.4–5) |
 | Recognise g/dm³ and mol/dm³ as concentration units (Core 3.3.1) and convert between cm³ and dm³ (Supplement 3.3.5) | Calculate concentration or solution volume and convert units as required (Supplement 3.3.5) |
-| Identify the limiting reactant using amounts in moles and equation coefficients (Supplement 3.3.5) | Calculate the amount of each reactant and compare using the equation coefficients to show which runs out first. Calculate the amount of product if asked (Supplement 3.3.5). |
-| Calculate the theoretical yield and divide the actual yield by it to find the percentage yield (Supplement 3.3.8) | Calculate percentage yield, percentage purity and percentage composition by mass (Supplement 3.3.8) |
+| Compare initial n divided by coefficient to identify what limits the theoretical yield (Supplement 3.3.5) | Use the normalised initial amounts to find a theoretical yield. A tie for the minimum gives no unique limiting reactant; an actual amount needs more information (Supplement 3.3.5). |
+| Percentage yield = actual yield ÷ theoretical yield × 100% (same product and units; Supplement 3.3.8) | Calculate percentage yield, percentage purity and percentage composition by mass (Supplement 3.3.8) |
 | Select a calculation result from titration volumes and concentrations (Supplement 3.3.6) | Determine the titre from the data, calculate moles of the known solute and use the ratio of coefficients to find the unknown concentration. For g/dm³, multiply the concentration in mol/dm³ by the molar mass (Supplement 3.3.6). |
 
 For a Paper 4 titration calculation, see May/June 2023 0620/42 Q4(g).
@@ -687,16 +697,18 @@ For a Paper 4 titration calculation, see May/June 2023 0620/42 Q4(g).
 ---
 ## Appendix: Key Experimental Procedures for Stoichiometry
 
+**AO3.** The Chinese edition follows the same A–C order: magnesium oxide, water of crystallisation, and the link to electrolysis of water. Practical work follows school laboratory instructions.
+
 ### A. Determining the Empirical Formula — Synthesis of Magnesium Oxide
 
 Include the lid consistently in the mass measurements.
 
 
-**Aim**: determine the empirical formula of magnesium oxide from the mass change before and after burning magnesium in air, and understand the application of the law of conservation of mass.
+**Aim.** Estimate oxygen taken up from air by mass change and determine the empirical formula of MgO. The sample gains mass because oxygen enters it. Conservation of mass applies when you include the reacting gas as well as the contents of the crucible.
 
 **Reaction**: $2\text{Mg}(s) + \text{O}_2(g) \rightarrow 2\text{MgO}(s)$
 
-**Apparatus**: crucible (or evaporating dish), pipeclay triangle, tripod, Bunsen burner, balance, crucible tongs
+**Apparatus:** crucible with lid, pipeclay triangle, tripod, Bunsen burner, balance and tongs. Use the same crucible and lid for each mass and follow the teacher's hot-apparatus instructions.
 
 **Detailed procedure**:
 
@@ -735,13 +747,13 @@ $$\text{Empirical formula} = \text{MgO}$$
 | Source of error | Effect | Improvement |
 |---------|------|---------|
 | Oxide layer on the magnesium not removed | $m_{\text{Mg}}$ too large (oxide already present contributes to the starting mass, so the measured gain is too small) -> $n(\text{O})$ comes out too small -> **Mg : O ratio too high, the formula looks Mg-rich** | Rub the ribbon with sandpaper until shiny |
-| Some magnesium oxide smoke escapes | $m_{\text{MgO}}$ too small | Cover the crucible in good time but leave a gap |
-| Magnesium reacts with $\text{N}_2$ in air to form $\text{Mg}_3\text{N}_2$ | Mass of oxygen too small, Mg:O ratio too high | Account for possible nitride formation when interpreting the result |
-| Incomplete reaction | Magnesium not fully oxidised | Cool, reheat, and reweigh to constant mass (multiple cycles) |
+| Some product escapes | Gain too small, so calculated O is low and apparent Mg:O is high | Use the lidded apparatus under teacher guidance |
+| Some magnesium forms nitride | Gain smaller than if the same Mg all formed MgO. The gain includes N and cannot all be assigned to O; apparent Mg:O is high in the MgO-only calculation | State the method limitation rather than treating gain as a direct oxygen measurement |
+| Incomplete reaction | Unreacted magnesium gains less mass; apparent Mg:O is high | Repeat heating, cooling and weighing to constant mass under laboratory instructions |
 
 ### B. Determining the Water of Crystallisation in Hydrated Copper(II) Sulfate
 
-**Aim**: calculate the value of $x$ in $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ from the mass change on heating.
+**Water of crystallisation** is water incorporated into a hydrate's crystal structure, not simply moisture on its surface. Calculate x in $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ from the mass change, assuming the loss under the stated conditions is water only.
 
 **Reaction**: $\text{CuSO}_4 \cdot x\text{H}_2\text{O}(s) \xrightarrow{\Delta} \text{CuSO}_4(s) + x\text{H}_2\text{O}(g)$
 
@@ -765,13 +777,13 @@ $$\text{Empirical formula} = \text{MgO}$$
 | After second heating and cooling | 21.730 |
 | After third heating and cooling | 21.730 |
 
-Use the final constant mass, 21.730 g. The anhydrous CuSO₄ has mass 21.730 − 18.540 = 3.190 g. The water lost is 23.530 − 21.730 = 1.800 g. Hence n(CuSO₄) = 3.190 ÷ 159.5 = 0.0200 mol and n(H₂O) = 1.800 ÷ 18.0 = 0.100 mol, so x = 5.
+Use the constant mass, 21.730 g. The masses are 3.190 g of anhydrous CuSO₄ and 1.800 g of water. With the 0620 periodic table (Cu = 64, S = 32, O = 16), M(CuSO₄) = 160 g/mol and M(H₂O) = 18 g/mol. Thus x = (1.800 ÷ 18) ÷ (3.190 ÷ 160) ≈ 5.02. With the water-only assumption and ordinary weighing uncertainty, infer x = 5 and CuSO₄·5H₂O. If the question gives other Aᵣ values, use those.
 
 **Calculation**:
 - $m_{\text{crystals}} = m_2 - m_1$
 - $m_{\text{anhydrous CuSO}_4} = m_3 - m_1$
 - $m_{\text{H}_2\text{O}} = m_{\text{crystals}} - m_{\text{anhydrous CuSO}_4}$
-- $x = \frac{n_{\text{H}_2\text{O}}}{n_{\text{CuSO}_4}} = \frac{m_{\text{H}_2\text{O}}/18}{m_{\text{anhydrous CuSO}_4}/159.5}$
+- $x = \frac{n_{\text{H}_2\text{O}}}{n_{\text{CuSO}_4}} = \frac{m_{\text{H}_2\text{O}}/18}{m_{\text{anhydrous CuSO}_4}/160}$ (table values for this example; supplied values take priority).
 
 **Common errors**:
 - Insufficient heating — water of crystallisation not fully driven off → $m_{\text{anhydrous}}$ too large → $x$ too small

@@ -58,32 +58,54 @@ Diatomic elements include H₂, O₂, N₂, F₂, Cl₂, Br₂ and I₂.
 | 碳酸根 carbonate | $\text{CO}_3^{2-}$ |
 | 氢氧根 hydroxide | $\text{OH}^-$ |
 
-**考纲其他专题点名的物质 → 化学式**（3.1.1 要求「会写 subject content 里出现过的物质的化学式」；下面只列考纲原文确实点了名的，未点名的不要臆造）：
+**考纲化学式复习索引（Core 3.1.1，精选，不是完整清单）。** 要会写的是官方 subject content（pp. 12–39）中点名的元素与化合物。用下列条款定位；复习每章时同时检查该章列出的物质。元素符号核对官方周期表；需要区分原子符号与元素单质的分子式。
+
+**Syllabus formula index (Core 3.1.1, selected entries).** The requirement covers elements and compounds named in the official subject content, pp. 12–39, not just this table. Check the named examples as you revise each topic. Distinguish an element symbol from the formula of its elemental substance.
 
 | 名称（考纲原文） | 化学式 | 出处专题 |
 |---|---|---|
-| aluminium oxide | $\text{Al}_2\text{O}_3$ | 7.2 |
-| calcium oxide | $\text{CaO}$ | 10.3 |
-| calcium carbonate | $\text{CaCO}_3$ | 7.2 / 10.3 |
-| carbon dioxide | $\text{CO}_2$ | 1.1 / 10.3 |
+| aluminium oxide | $\text{Al}_2\text{O}_3$ | 7.2 / 9.6 |
+| calcium oxide | $\text{CaO}$ | 7.2 / 9.6 / 10.3 |
+| calcium carbonate | $\text{CaCO}_3$ | 9.6 |
+| carbon dioxide | $\text{CO}_2$ | 7.2 / 10.3 |
 | carbon monoxide | $\text{CO}$ | 10.3 |
 | sulfur dioxide | $\text{SO}_2$ | 10.3 |
-| sulfur trioxide | $\text{SO}_3$ | 10.3 |
+| sulfur trioxide | $\text{SO}_3$ | 6.3.8–10（Contact process） |
+| vanadium(V) oxide | V₂O₅ | 6.3.10 |
+| potassium manganate(VII) | KMnO₄ | 6.4 / 12.5 |
 | sodium chloride（含「concentrated aqueous sodium chloride」） | $\text{NaCl}$ | 4.1 |
-| sodium hydroxide | $\text{NaOH}$ | 12.5 / 10.1 |
+| sodium hydroxide | $\text{NaOH}$ | 12.5 |
 | barium nitrate | $\text{Ba(NO}_3)_2$ | 12.5 |
 | silver nitrate | $\text{AgNO}_3$ | 12.5 |
-| potassium iodide | $\text{KI}$ | 12.5 |
-| iron(III) oxide（含 hydrated iron(III) oxide） | $\text{Fe}_2\text{O}_3$；水合约 $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$ | 9.5 |
+| potassium iodide | $\text{KI}$ | 6.4.10 |
+| iron(III) oxide；hydrated iron(III) oxide | Fe₂O₃；锈的课程简式 Fe₂O₃·xH₂O（x 不固定） | 9.5 / 9.6 |
+| cryolite | Na₃AlF₆ | 9.6 |
 | lead(II) bromide | $\text{PbBr}_2$ | 4.1 |
 | silicon(IV) oxide | $\text{SiO}_2$ | 2.6 |
-| copper(II) sulfate | $\text{CuSO}_4$ | 4.1 |
-| ethanoic acid | $\text{CH}_3\text{COOH}$ | 7.1 / 11.7 |
+| copper(II) sulfate | CuSO₄；五水合物 CuSO₄·5H₂O | 4.1 / 6.3 / 10.1 |
+| cobalt(II) chloride | CoCl₂；六水合物 CoCl₂·6H₂O | 6.3 / 10.1 |
+| ethane；ethene；but-1-ene | C₂H₆；C₂H₄；C₄H₈ | 11.2 / 11.4–5 |
+| ethanoic acid | 分子式 C₂H₄O₂；缩写结构式 CH₃COOH | 7.1 / 11.2 / 11.7 |
 
-**由名称写式三步**：①用上面的离子表认出阳离子与阴离子；②按电荷交叉配比到电中性（Na⁺ + CO₃²⁻ → Na₂CO₃）；③离子式必须约到最简整数比，分子式不约（P₄O₁₀ 是分子式，不能约）。名称以 -ide 结尾通常只含两种元素，-ate 含氧（命名表见 `IG_CHEM_EXAM_HANDBOOK_cn.md`）。
+**补查路径／Where to continue.** Topic 2 §§2.5–2.6（指定点叉图与结构）、Topic 4 §4.1（电解质）、Topic 5 §5.1（能量例）、Topic 6 §§6.3–6.4（工业与氧化还原）、Topic 7 §§7.1–7.3（酸碱盐与氧化物）、Topic 8 §§8.2–8.5（各族例）、Topic 9 §§9.4–9.6（反应、腐蚀与矿物）、Topic 10 §§10.1–10.3（水、肥料与空气）、Topic 11 §§11.1–11.8（指定有机物，从名称连到分子式／结构式）、Topic 12 §12.5（检验试剂与气体）。范围最终以官方各条款为准，题面给陌生物种时按题给信息。
 
 **由模型或图示推化学式**：数出一个单元中各元素的原子数目，把这些数目写成化学式中各元素右下角的下标。
-**From a model or a diagram**: count the number of atoms of each element present in one unit of the model and write those numbers as the subscripts of the formula.
+**From a model or diagram.** Identify one molecule before counting. H–O–H has two H atoms and one O atom, giving H₂O. A subscript of 1 is omitted. Do not reduce a molecular formula.
+
+**Core 自测／Try it.** 数出下面图中每种原子，写分子式。Count each kind of atom and write the molecular formula.
+
+~~~text
+  H   H
+  |   |
+H–C–C–H
+  |   |
+  H   H
+~~~
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>C₂H₆。分子式保留实际原子数，不约成 CH₃。Keep the actual atom counts; do not reduce to CH₃.</p>
+</details>
 
 ### 3.1.2 分子式 (Molecular Formula)
 *考纲 3.1.2（Core）*
@@ -127,7 +149,9 @@ where $n$ is a positive integer ($n = 1, 2, 3, \dots$), known as the **multiplic
 ### 3.1.4 离子化合物化学式的推导：电荷守恒原理 (Deriving Formulae for Ionic Compounds: The Principle of Charge Neutrality)
 *考纲 3.1.6（Supplement）*
 
-**由图写式。** H–O–H 含两个 H 和一个 O，因此分子式为 H₂O。离子晶格图则要将离子数化为最简整数比。下图只表示一个晶格片段。
+**Supplement｜由晶格图写式。** 把离子数化为最简整数比。**式单位（formula unit）**是用这个最简比表示的晶格组成单位，不是独立分子。下图只表示一个具有代表性的片段。
+
+**Supplement — Read a lattice diagram.** Reduce the ion counts to the simplest whole-number ratio. A **formula unit** describes that ratio in the lattice; it is not a discrete molecule. The drawing below is a representative portion of the lattice.
 
 ~~~text
 F⁻    Ca²⁺    F⁻       F⁻    Ca²⁺    F⁻
@@ -146,11 +170,14 @@ The chemical formula of an ionic compound is not derived through the concept of 
 一个稳定的离子化合物必须是**整体电中性的**，即：
 A stable ionic compound must be **overall electrically neutral**, meaning:
 $$\sum_i q_i N_i = 0$$
+
+$q_i$ 是第 $i$ 类离子的带符号电荷，$N_i$ 是该类离子的数目。换句话说，正负电荷相加为零。$q_i$ is the signed charge of an ion of type $i$ and $N_i$ is its count. The charges add to zero.
 用数学语言表达：若阳离子电荷为 $+a$，阴离子电荷为 $-b$，可先写出未约简的配比 $\text{M}_b\text{X}_a$，使得：
 Expressed mathematically: if the cation has a charge of $+a$ and the anion has a charge of $-b$, then the initial subscript ratio gives $\text{M}_b\text{X}_a$, such that:
 $$a \times (\text{阳离子数}) = b \times (\text{阴离子数})$$
-**交叉法（Criss-cross Method）的本质**：将离子电荷的绝对值交叉作为下标，约至最简，即得化学式。
-**The essence of the criss-cross method**: Take the absolute values of the ion charges and swap them as subscripts, then simplify to the smallest whole-number ratio.
+**Supplement 3.1.6｜已知离子的配比。** 先确定两种离子及其电荷；可交换电荷绝对值作下标，再约至最简并核对净电荷为零。多原子离子作为整体；不能仅凭 `-ide` 或 `-ate` 猜整个式子。
+
+**Supplement 3.1.6.** From known ions and charges, cross the charge magnitudes, simplify the ratio and check that the total charge is zero. Keep a polyatomic ion together. Do not use `-ide` or `-ate` to guess the entire formula.
 
 **例题 Example**：写出由 $\text{Al}^{3+}$ 与 $\text{SO}_4^{2-}$ 组成的化合物的化学式。
 电荷绝对值 3 与 2 交叉作下标 → 2 个 $\text{Al}^{3+}$ 配 3 个 $\text{SO}_4^{2-}$：$(+3)\times 2 + (-2)\times 3 = 0$。
@@ -159,7 +186,9 @@ $$a \times (\text{阳离子数}) = b \times (\text{阴离子数})$$
 ### 3.1.5 化学方程式的信息层次 (The Information Hierarchy of Chemical Equations)
 *考纲 3.1.4（Core）+ 3.1.7 / 3.1.8（Supplement）*
 
-**从文字方程式到配平。** 镁 + 氧气 → 氧化镁。先写 Mg(s) + O₂(g) → MgO(s)。右边的 MgO 前加 2 使氧原子数相同，再在左边 Mg 前加 2。最终 2Mg(s) + O₂(g) → 2MgO(s)，两边各有两个 Mg 和两个 O 原子。每次调整改前面的系数，化学式的下标保留原值。液态或熔融物用 (l)，溶于水的物质用 (aq)。例如 HCl(g) 是氯化氢气体，HCl(aq) 是盐酸。
+**Core｜从文字方程式到配平。** 镁 + 氧气 → 氧化镁。先写 Mg(s) + O₂(g) → MgO(s)。右边 MgO 前加 2，再在左边 Mg 前加 2，得 2Mg(s) + O₂(g) → 2MgO(s)。只改系数，不改下标。(l) 是液态／熔融，(aq) 是溶在水里。所以 HCl(g) 是氯化氢气体，HCl(aq) 是盐酸。
+
+**Core — From words to a balanced equation.** Magnesium + oxygen → magnesium oxide. Start with Mg(s) + O₂(g) → MgO(s). Put 2 before MgO and then before Mg. Change coefficients, not subscripts. Use (l) for liquid or molten material and (aq) for a substance dissolved in water; HCl(g) and HCl(aq) are different descriptions.
 
 化学方程式是化学反应的**符号化语言**，它在不同层次上传递信息：
 A chemical equation is a **symbolic language** for representing chemical reactions, conveying information at progressively deeper levels:
@@ -189,19 +218,27 @@ $$\sum (\text{atoms of each element in reactants}) = \sum (\text{atoms of each e
 - $(l)$ — liquid
 - $(g)$ — gas
 - $(aq)$ — aqueous solution
-状态符号提供了反应的**相态信息**，对理解反应条件很有用；但**给分口径相反**：`State symbols given in an equation should be ignored unless asked for in the question or stated otherwise in the mark scheme`（`0620_s26_ms_42` Guidance for chemical equations）。题目写了 Include state symbols 才会作为独立给分点（如 `0620_s26_ms_42` 3(e)(iv) 的 M2 = state symbols）。
-State symbols provide **phase information** about the reaction, which is essential for understanding the actual conditions under which the reaction occurs.
+状态符号是考纲要求。题干或该题评分要求写状态符号时，应按实际条件写对；其他情况下不要假定单有状态符号就另给一分。可参考 `0620_s26_ms_42` 的化学方程式通用说明，具体按该题核对。
+
+State symbols are a syllabus skill. Include the correct symbols when the question or its mark scheme requires them; do not assume they are always a separately awarded mark. Follow the instruction and the scheme for the particular item.
 **第五层 — 离子方程式 (Ionic Equation)**：
 对于水溶液中的反应，将可溶性离子化合物拆解为实际存在的离子形式，消去**旁观离子 (Spectator Ions)**，仅展示实际参与反应的离子。
 **Level 5 — Ionic Equation**:
 For reactions occurring in aqueous solution, soluble ionic compounds are dissociated into their constituent ions, and **spectator ions** (ions that do not participate in the reaction) are cancelled out. Only the ions that actually participate in the chemical change are shown.
 离子方程式的核心意义在于：它揭示了反应的**化学本质**——无论反应物的具体形式是什么，只要参与反应的离子相同，其离子方程式就相同。
 
-**拆分与核对。** 把可溶的强电解质写为离子，保留沉淀、气体、水及弱电解质的化学式。只约去两边状态和数量相同的旁观离子。最后核对每种元素的原子数和总电荷。
+**Supplement 3.1.8｜从线索补产物。** 加热固态碳酸镁，已知留下氧化镁，气体使石灰水变浑浊。先由检验判断气体是 CO₂，再写 MgCO₃(s) → MgO(s) + CO₂(g)。两侧各有一个 Mg、一个 C 和三个 O，系数均为 1。
+
+**Supplement — Deduce a missing product.** Heating solid magnesium carbonate leaves magnesium oxide. The gas turns limewater milky, so it is CO₂. The equation is MgCO₃(s) → MgO(s) + CO₂(g). Check one Mg, one C and three O on each side before adding any coefficients.
+
+**Supplement｜拆分与核对。** 强电解质在水中近乎完全以离子存在；弱电解质只部分形成离子。强／弱不是浓／稀。写净离子式时，将可溶的强电解质拆成离子；沉淀、气体、水及弱电解质保留原式。只约去两边相同状态且同量的旁观离子，最后检查原子数和净电荷。
+
+**Supplement — Split and check.** A strong electrolyte forms ions almost completely in water; a weak electrolyte forms them only partly. This is not the same as concentrated or dilute. Separate soluble strong electrolytes into ions. Keep precipitates, gases, water and weak electrolytes in formula form. Cancel unchanged spectator ions and check atoms and charge.
 
 **两个示范流程**
 - *沉淀型*：AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)。完整离子式为 Ag⁺(aq) + NO₃⁻(aq) + Na⁺(aq) + Cl⁻(aq) → AgCl(s) + Na⁺(aq) + NO₃⁻(aq)。约去两侧相同的 Na⁺ 和 NO₃⁻，得 Ag⁺(aq) + Cl⁻(aq) → AgCl(s)。转化前后净电荷均为 0。
-- *金属 + 酸*：Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)。完整离子式为 Mg(s) + 2H⁺(aq) + 2Cl⁻(aq) → Mg²⁺(aq) + 2Cl⁻(aq) + H₂(g)。两侧各消去 2Cl⁻(aq)，得 Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g)。最后核对两边各含 1 个 Mg 和 2 个 H，净电荷均为 +2。
+- *金属 + 强酸／Metal + strong acid*：Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)。从完整离子式消去两侧 2Cl⁻(aq)，得 Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g)。Both sides have one Mg, two H and net charge +2.
+- *弱酸反例／Weak acid example*：CH₃COOH(aq) + OH⁻(aq) → CH₃COO⁻(aq) + H₂O(l)。乙酸保留分子式，不先拆成 H⁺ 和 CH₃COO⁻。Keep the formula of ethanoic acid; see Topic 7 §7.1 for strong and weak acids.
 
 当氢离子与氢氧根离子直接发生中和时，净离子方程式为 $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$。
 The profound significance of the ionic equation is that it reveals the **chemical essence** of the reaction — regardless of the specific form of the reactants, as long as the participating ions are the same, the ionic equation is identical. For neutralisation by hydroxide ions, the net ionic equation is:
@@ -256,27 +293,25 @@ Atoms are extraordinarily tiny particles, and their absolute masses are far too 
 $$A_r \text{ of an element} = \frac{\text{the average mass of one atom of the element}}{\frac{1}{12} \times \text{the mass of one atom of }^{12}\text{C}}$$
 **这一定义的四个关键内涵**：
 **Four critical aspects of this definition**:
-**（1）参照标准的选择**：选择 $^{12}\text{C}$（碳-12同位素）作为基准，将它的质量定义为 12 个原子质量单位。因此 $\frac{1}{12}$ 的 $^{12}\text{C}$ 原子质量就是 **1 个原子质量单位 (atomic mass unit, amu)**（**课外术语**：考纲 3.2.1 只说 "compared to 1/12th of the mass of an atom of ¹²C"，从不使用 amu，答题写定义式即可）。
-**(1) Choice of Reference Standard**: The $^{12}\text{C}$ isotope (carbon-12) is chosen as the benchmark, with its mass defined as exactly 12 atomic mass units. Therefore, $\frac{1}{12}$ of the mass of one $^{12}\text{C}$ atom equals **1 atomic mass unit (amu)**.
-**（2）"平均值"的含义**：自然界中绝大多数元素以**同位素混合物**的形式存在。$A_r$ 不是某一种同位素的原子质量，而是**按天然丰度加权平均后的原子质量**。
-**(2) The Meaning of "Average"**: In nature, the vast majority of elements exist as **mixtures of isotopes**. $A_r$ is not the atomic mass of any single isotope but rather the **weighted average atomic mass** calculated according to the natural abundances of all isotopes.
-数学表达为：
-Mathematically expressed as:
-$$A_r = \frac{\sum_{i} (m_i \times \text{abundance}_i)}{\sum_{i} \text{abundance}_i}$$
-或转换为百分比形式：
-Or converted to percentage form:
-$$A_r = \frac{\sum_{i} (m_i \times \text{abundance}_i\%)}{100}$$
-其中 $m_i$ 是第 $i$ 种同位素的相对质量，$\text{abundance}_i$ 是其丰度。题目以质量数近似相对同位素质量时，用所给质量数。
-Here $m_i$ is the relative mass of isotope $i$ and $\text{abundance}_i$ is its abundance. Use the mass number when the question gives it as an approximation for the relative isotopic mass.
+**（1）参照标准／Reference.** 答题用碳-12 原子质量的 1/12 作比较基准。Use one twelfth of the mass of a carbon-12 atom as the reference.
+
+**选读／Optional.** 这个基准质量也叫统一原子质量单位，记为 u；考纲 Aᵣ 的定义不要求这个单位名称。The reference mass is one unified atomic mass unit (u); the syllabus definition does not require its name.
+
+**（2）加权平均／Weighted average（Supplement 2.3.4 计算）。** Aᵣ 是相对同位素质量的加权平均，不是有质量单位的量。$m_i$ 是无单位相对同位素质量；如丰度是 75%，百分数数值 $p_i$ 取 75，小数丰度 $f_i$ 取 0.75。题给质量数近似时才代质量数。
+
+Aᵣ is a weighted average of dimensionless relative isotopic masses $m_i$. For an abundance of 75% set the percentage number $p_i$ to 75 or the fraction $f_i$ to 0.75. Use a mass number only as a stated approximation.
+
+$$A_r = \frac{\sum_i m_i p_i}{100} = \sum_i m_i f_i$$
 **（3）$A_r$ 是无量纲量**：因为它是两个质量的比值，单位"约去"了。但在本课程的精度下，$A_r$ 的数值等于"1 mol 该元素原子的质量（以克为单位）"。
 **(3) $A_r$ is Dimensionless**: Because it is a ratio of two masses, the units "cancel out." However, **numerically**, the $A_r$ value is equal at this precision to "the mass (in grams) of 1 mole of atoms of that element" — this coincidence is the cornerstone of the mole concept.
-**（4）$A_r$ 与质量数的关系**：对于某一种特定的同位素，其质量数（质子数+中子数）近似等于该同位素的相对原子质量（取整）。但元素的 $A_r$ 由于包含了各种同位素的加权平均，通常不是整数。
-**(4) $A_r$ vs. Mass Number**: For a specific isotope, the mass number (sum of protons and neutrons) approximately equals the relative atomic mass of that isotope (when rounded). However, the $A_r$ of an element is usually not an integer because it takes the weighted average of all isotopes.
+**（4）质量数／Mass number.** 单一同位素的质量数（质子数＋中子数）可作粗略的相对同位素质量近似；不能把它当作这个元素的加权 Aᵣ。The mass number may approximate the relative mass of a specified isotope, not the element's weighted Aᵣ.
 
 ### 3.2.3 相对分子质量 (Relative Molecular Mass, $M_r$) (Relative Molecular Mass ($M_r$))
 *考纲 3.2.2（Core）*
 
-例如 Cl 原子的 Aᵣ 为 35.5，Cl₂ 的 Mᵣ 为 71，NaCl 的相对式量为 58.5。它们都是无单位的比值。NaCl 的摩尔质量为 58.5 g/mol。
+例如元素 Cl 的 Aᵣ 为 35.5，Cl₂ 的 Mᵣ 为 71，NaCl 的相对式量为 58.5，均无单位。**连接 Supplement：** NaCl 的摩尔质量为 58.5 g/mol。
+
+For example, Aᵣ(Cl) = 35.5, Mᵣ(Cl₂) = 71 and the relative formula mass of NaCl is 58.5. These numbers are unitless. **Supplement link:** the molar mass of NaCl is 58.5 g/mol.
 
 **定义**：
 **Definition**:
@@ -325,13 +360,15 @@ The **mole** is the **crucial connecting point** that resolves this contradictio
 
 ### 3.3.2 摩尔的定义 (Definition of the Mole)
 *考纲 3.3.2（Supplement）*
-**摩尔 (mole, mol)** 是物质的量 (amount of substance) 的单位（课外：mol 自 2019 年起是 SI 七个基本单位之一；考纲 3.3.2 只说 "the unit of amount of substance"）。
-The **mole (mol)** is the SI base unit for the amount of substance.
+**摩尔（mole, mol）** 是物质的量的单位。The **mole (mol)** is the unit of amount of substance.
+
+**选读／Optional.** mol 是 SI 基本单位之一；体系分类不是 3.3.2 的答题要求。The mole is an SI base unit; the classification is not needed for syllabus 3.3.2.
 **定义**：1 摩尔任何物质含有约 $6.02 \times 10^{23}$ 个基本实体（原子、分子、离子、电子、或其他指定粒子）。这个数字称为 **阿伏伽德罗常数 (Avogadro Constant, $L$ 或 $N_A$)**。
 **Definition**: One mole of any substance contains approximately $6.02 \times 10^{23}$ elementary entities (atoms, molecules, ions, electrons, or other specified particles). This number is called the **Avogadro Constant ($L$ or $N_A$)**.
 $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
-**这一数值的意义**：因为 1 mol 永远含有 $6.02 \times 10^{23}$ 个粒子，所以 1 mol 某元素原子的质量（以克为单位）在数值上等于该元素的 $A_r$——这正是 $n = m / M$ 可以直接使用的原因。
-**Significance of the value**: because 1 mol always contains $6.02 \times 10^{23}$ particles, the mass of 1 mol of atoms of an element, in grams, is numerically equal to its $A_r$ — which is why $n = m / M$ can be used directly.
+**使用近似值。** 1 mol 含约 $6.02 \times 10^{23}$ 个指定实体；题目给出不同精度的 Nₐ 时按题值。按本课程精度，元素原子的摩尔质量（g/mol）的数值等于其 Aᵣ。
+
+**Course approximation.** One mole contains about $6.02 \times 10^{23}$ specified entities. Use the Nₐ stated in the question. At course precision, the molar mass in g/mol for atoms of an element has the same numerical value as Aᵣ.
 
 ### 3.3.3 核心关系：摩尔—质量—粒子数的三角关系 (The Core Relationship: The Triangle of Moles, Mass, and Number of Particles)
 *考纲 3.3.3（Supplement）*
@@ -339,11 +376,13 @@ $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
 > **有效数字规则（先看这条，再算）**
 > 1. **题目给了位数就照题目**（to 1 decimal place / to 3 significant figures）。
 > 2. 题目没给，答案是考官按 mark scheme 上写的位数取整后判的：`credit should be awarded when rounded by the examiner to the number of significant figures given in the mark scheme`（`0620_s26_ms_41` Calculation specific guidance）。
-> 3. **多步题的中途值一律写到 ≥3 位**（`ALLOW ECF … correct to at least 3 significant figures`，`0620_s26_ms_41` 6(b)(i)），只在最后一步取整；本节例算把答案写成 2 位只是为了对齐题给数据，**考试不要中途就取整**。
+> 3. 多步计算保留计算器中间精度，最后按题目舍入。某题 `ALLOW ECF … correct to at least 3 significant figures` 是该题的后续给分条件（`0620_s26_ms_41` 6(b)(i)），不是所有题统一要求中间值只写三位。
 > 4. 已公布的官方答案常见 **3 位**（如 `0620_w24_ms_43` 3(a) = `78.8 (%)`），所以本笔记不写"一律 2 位"。
 > 5. **$N_A$ 以题目给的值为准**：现行卷会直接写 `Assume Avogadro's constant = 6 × 10²³`（`0620_s26_qp_21` Q9），照用题给值。
 
-**先指定所数的粒子。** 1.00 mol NaCl 含约 6.02 × 10²³ 个化学式单位；相应有 6.02 × 10²³ 个 Na⁺ 和同样多的 Cl⁻。若给出 3.01 × 10²³ 个化学式单位，则 n = 0.500 mol，质量约为 29.3 g。
+**先指定所数的粒子。** 1.00 mol NaCl 含约 6.02 × 10²³ 个式单位，每式单位对应一个 Na⁺ 和一个 Cl⁻。若有 3.01 × 10²³ 个式单位，则 n = 0.500 mol，质量约 29.3 g。
+
+**Specify what you count.** Each NaCl formula unit corresponds to one Na⁺ and one Cl⁻. Using Nₐ = 6.02 × 10²³ mol⁻¹, 3.01 × 10²³ formula units correspond to 0.500 mol or about 29.3 g.
 
 三个变量之间的基本关系构成化学计算的核心支柱：
 The fundamental relationship between three variables forms the central pillar of all stoichiometric calculations:
@@ -374,8 +413,11 @@ This chain enables **bidirectional conversion between macroscopic quantities (ma
 
 **例题 Example (a)**：求 8.0 g $\text{NaOH}$ 的物质的量（$M = 40\text{ g/mol}$）。
 $n = m / M = 8.0\text{ g} \div 40\text{ g mol}^{-1} = 0.20\text{ mol}$（题目数据 2 位 → 答 2 位；中途值不取整）
-**例题 Example (b)**：某化合物 0.25 mol 的质量为 20 g，求其摩尔质量。
-$M = m / n = 20\text{ g} \div 0.25\text{ mol} = 80\text{ g mol}^{-1}$（题目数据 2 位 → 答 2 位；中途值不取整）
+**例题 (b)／Example.** 某化合物 0.25 mol 的质量为 2.0 × 10¹ g；求摩尔质量和 Mᵣ。A 0.25 mol sample of a compound has a mass of 2.0 × 10¹ g. Find its molar mass and Mᵣ.
+
+$M = m/n = 8.0 \times 10^1\ \text{g mol}^{-1}$；$M_r = 8.0 \times 10^1$（无单位／unitless）。
+
+**反求原子的 Aᵣ／Reverse for Aᵣ.** 0.250 mol 某元素原子质量为 6.00 g。因此原子摩尔质量为 24.0 g/mol，而 Aᵣ 为 24.0，无单位。For 0.250 mol of atoms with mass 6.00 g, the molar mass is 24.0 g/mol; the relative atomic mass is 24.0 without a unit.
 
 **Supplement 自测。** 0.250 mol MgCl₂ 含多少个化学式单位和多少个 Cl⁻？
 
@@ -386,12 +428,9 @@ $M = m / n = 20\text{ g} \div 0.25\text{ mol} = 80\text{ g mol}^{-1}$（题目�
 
 ### 3.3.4 摩尔气体体积 (Molar Gas Volume)
 *考纲 3.3.4（Supplement）*
-气体体积与物质的量之间的换算比固体和液体更为简洁，因为**在相同温度和压强下，等量的任何气体占据相同的体积**。
-Converting between gas volume and amount of substance is simpler than for solids and liquids because **under the same temperature and pressure, equal amounts of any gas occupy the same volume**.
-**核心原理**：在**室温常压 (r.t.p.: room temperature and pressure)**条件下，1 mol 任何气体所占体积为 $24 \text{ dm}^3$。
-**Core Principle**: At **room temperature and pressure (r.t.p.)** 1 mole of any gas occupies a volume of $24 \text{ dm}^3$.
+**Supplement 3.3.4.** 在近似气体模型中，同温同压下，等量的气体占相同体积。0620 在 r.t.p.（room temperature and pressure）取摩尔体积 **24 dm³/mol**。若题设条件或摩尔体积不同，使用题给口径，不自动套 24。
 
-> r.t.p. 按本课程惯例取 **20 °C、1 atm（101 kPa）**；考纲 3.3.4 本身只给 24 dm³ 不定义数值。**只要题目写 at r.t.p. 就用 24 dm³/mol**；题目若改成其他温度/压强（如 25 °C 或 s.t.p.），就不许套 24。
+In the approximate gas model, equal amounts of gas occupy equal volumes at the same temperature and pressure. For 0620 use **24 dm³/mol** at r.t.p. unless the question supplies another value. Do not apply it automatically at different conditions.
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 
 **例题 Example**：求 r.t.p. 下 0.25 mol $\text{CO}_2$ 所占的体积。
@@ -461,7 +500,7 @@ Here n_A and n_B are the amounts consumed, and n_C and n_D are the amounts forme
 2. Determine the amount (in mol) of the known substance: $n_{\text{known}}$
 3. Use the coefficient ratio to find the amount of the unknown substance: $n_{\text{unknown}}$
 4. Convert to mass, volume, or concentration as required
-**从质量到物质的量的通用流程**：
+**由一种物质的质量算另一种物质的质量**：
 **General pathway from mass to mass**:
 $$\text{mass of A} \xrightarrow{\div M_A} n_A \xrightarrow{\times \frac{\text{coefficient of B}}{\text{coefficient of A}}} n_B \xrightarrow{\times M_B} \text{mass of B}$$
 
@@ -471,12 +510,9 @@ $M(\text{MgCl}_2) = 24 + 2(35.5) = 95\text{ g/mol}$，故 $m = 0.10 \times 95 = 
 
 ### 3.3.7 限量试剂 (Limiting Reactant) 的概念 (The Concept of the Limiting Reactant)
 *考纲 3.3.5（Supplement）*
-当两种或多种反应物的量不是严格按照化学计量比提供时，其中一种反应物将**先于其他反应物耗尽**，从而限制产物生成的总量。
-When two or more reactants are not provided in the exact stoichiometric ratio, one reactant will **run out before the others**, thus limiting the total amount of product that can be formed.
-**限量试剂 (Limiting Reactant/Limiting Reagent)**：在给定用量下**不会剩余、被完全消耗**的反应物；它决定产物的**理论最大量**。判据只是「各反应物的 n ÷ 方程式系数，比大小」，不要按"谁先用完"的字面意思去理解；若两者按系数比恰好相等，则同时耗尽，此时不能（也不必）指定限量试剂。
-**Limiting Reactant (Limiting Reagent)**: The reactant that is **consumed completely first** in a chemical reaction. It determines the **theoretical maximum** amount of product that can be formed.
-**过量反应物 (Excess Reactant)**：在反应结束后仍有剩余的反应物。
-**Excess Reactant**: The reactant(s) that remain(s) after the reaction has finished.
+**限量试剂／Limiting reactant.** 按同一配平方程式和完全反应的模型，起始 n ÷ 系数最小的反应物限制**理论最大产量**。若比值并列最小，没有唯一限量试剂；若比值较大，在这套模型下会过量。比较的是能反应多少，不是反应快慢或谁在时间上先耗完。
+
+In the complete-reaction model for the stated balanced equation, the reactant with the smallest initial n divided by coefficient limits the **theoretical maximum** yield. A tie for the minimum gives no unique limiting reactant. A reactant with a larger ratio is in excess in this model. The comparison is not about reaction speed or the time at which a substance is used up.
 **核心判断方法**：
 1. 计算各反应物的物质的量
 2. 用各物质的物质的量除以各自在化学方程式中的系数
@@ -490,15 +526,17 @@ When two or more reactants are not provided in the exact stoichiometric ratio, o
 - 若 $\frac{n_A}{a} > \frac{n_B}{b}$，则 B 是限量试剂
 - 若 $\frac{n_A}{a} = \frac{n_B}{b}$，则恰好完全反应（无过量）
 
-**例题 Example**：2.0 mol $\text{N}_2$ 与 3.0 mol $\text{H}_2$ 混合：$\text{N}_2 + 3\text{H}_2 \rightarrow 2\text{NH}_3$。判断哪种反应物为限量试剂，并求生成的 $\text{NH}_3$ 物质的量。
+**例题／Example：理论量，不是实际产量。** 2.0 mol N₂ 与 3.0 mol H₂ 混合。按 N₂ + 3H₂ ⇌ 2NH₃ 的净生成方向，假设限制用量的反应物完全转化，求理论上最多能生成多少 NH₃。Assuming complete conversion for the calculation, find the limiting reactant and the theoretical amount of ammonia.
 $\dfrac{n(\text{N}_2)}{1} = 2.0$，$\dfrac{n(\text{H}_2)}{3} = 1.0$ → 比值更小的是 $\text{H}_2$，故 $\text{H}_2$ 为限量试剂。
-$n(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$（题目数据 2 位 → 答 2 位；中途值不取整）
+$n_{\text{theoretical}}(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$。
 The mathematical principle behind this method is: for the reaction $a\text{A} + b\text{B} \rightarrow \text{products}$, compare $\frac{n_A}{a}$ and $\frac{n_B}{b}$:
 - If $\frac{n_A}{a} < \frac{n_B}{b}$, then A is the limiting reactant
 - If $\frac{n_A}{a} > \frac{n_B}{b}$, then B is the limiting reactant
 - If $\frac{n_A}{a} = \frac{n_B}{b}$, the reactants are in exact stoichiometric proportion (neither is in excess)
 
-**检查剩余量。** 上例 3.0 mol H₂ 消耗 1.0 mol N₂，因此还剩 1.0 mol N₂。若题目给的是质量或溶液的浓度和体积，先分别换成 mol，再除系数。
+**理论剩余量。** 在该完全反应模型中，3.0 mol H₂ 对应消耗 1.0 mol N₂，理论上剩 1.0 mol N₂。合成氨是可逆反应；没有转化率或平衡等信息，不能从起始量读出实际产量或剩余量。
+
+**Theoretical excess.** At full conversion of H₂ this model leaves 1.0 mol N₂. Ammonia formation is reversible. Initial amounts alone do not fix the actual yield or the amount left over.
 
 **自测｜同一题用到质量、浓度和气体体积（Supplement）。** 2.40 g Mg 与 50.0 cm³、2.00 mol/dm³ 的 HCl 溶液反应。沿用 Mg + 2HCl → MgCl₂ + H₂。求限量试剂、在 r.t.p. 生成的 H₂ 体积和剩余 Mg 的质量。取 Aᵣ(Mg) = 24。
 
@@ -510,11 +548,13 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 ### 3.3.8 滴定计算 (Titration Calculations)
 *考纲 3.3.6（Supplement）*
 
-**Supplement｜由滴定数据求浓度或体积。** 每次滴定的体积等于滴定管末读数减初读数。合适的指示剂在接近化学计量等量点时变色。移液管量取的固定体积和由滴定管求出的平均体积对应不同溶液。
-**Supplement.** The titre is the final burette reading minus the initial reading. A suitable indicator changes colour close to the equivalence point. The fixed volume measured with a pipette and the mean titre refer to different solutions.
+**术语（Core 实验语境 12.2／Supplement 计算 3.3.6）。** 滴定体积（titre）＝滴定管末读数减初读数。**等量点**是加入量与被测物按方程式系数比恰好反应的位置；**终点**是观察到指示剂变色的位置。用合适指示剂使两者接近，但不是同一定义。移液管固定体积与滴定管平均体积是不同溶液的读数。
 
-**示例｜由原始读数求浓度。** 用移液管取 20.00 cm³ 未知浓度的 NaOH 溶液放入锥形瓶，滴定管装 0.1000 mol/dm³ 的 H₂SO₄。题设规定相差不超过 0.10 cm³ 的正式滴定值可取平均。
-**Worked example.** A conical flask contains 20.00 cm³ of NaOH solution of unknown concentration, measured with a pipette. The burette contains 0.1000 mol/dm³ H₂SO₄. In this example, accurate titres within 0.10 cm³ of each other can be averaged.
+**Terms.** The titre is the final minus the initial burette reading. At the **equivalence point** the amounts have been combined in the balanced-equation ratio. The **end-point** is the observed colour change of the indicator; a suitable indicator changes close to equivalence. The pipetted volume and mean titre refer to different solutions.
+
+**示例｜由原始读数求浓度。** 用移液管取 20.00 cm³ 未知浓度的 NaOH 溶液放入锥形瓶，滴定管装 0.1000 mol/dm³ 的 H₂SO₄。本题把相差不超过 0.10 cm³ 的正式读数视作**相符**，可取平均。相符反映读数接近，不证明无系统误差。
+
+**Worked example.** The flask contains 20.00 cm³ of the unknown NaOH and the burette contains 0.1000 mol/dm³ H₂SO₄. Average the **concordant** non-rough titres, within 0.10 cm³ of each other in this question. Agreement does not prove accuracy; use the criterion stated in each question.
 
 | 读数 / cm³ | 粗滴定 | 第一次 | 第二次 | 第三次 |
 |---|---:|---:|---:|---:|
@@ -528,14 +568,10 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 | Final | 20.80 | 20.40 | 20.10 | 20.65 |
 | Titre | 20.60 | 20.10 | 20.00 | 20.45 |
 
-1. 第一次的滴定体积为 20.40 − 0.30 = 20.10 cm³。排除粗滴定及不相符的 20.45 cm³，取 20.10 和 20.00 的平均值 20.05 cm³。
-2. 配平反应：H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l)。
-3. 用平均滴定体积算酸的物质的量：0.1000 × 0.02005 = 0.002005 mol。
-4. 系数比为 1:2，消耗 NaOH 0.004010 mol。除以锥形瓶中 NaOH 溶液的体积 0.02000 dm³，得到 **0.2005 mol/dm³**。
-1. Run 1 gives 20.40 − 0.30 = 20.10 cm³. Exclude the rough titre and 20.45 cm³. Average 20.10 and 20.00 to get 20.05 cm³.
-2. Balance the equation: H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l).
-3. Use the mean titre to calculate the amount of acid: 0.1000 × 0.02005 = 0.002005 mol.
-4. The 1:2 coefficient ratio gives 0.004010 mol NaOH. Divide by the 0.02000 dm³ of solution in the flask to obtain **0.2005 mol/dm³**.
+1. **选取滴定值／Select titres.** 第一次为 20.40 − 0.30 = 20.10 cm³。排除粗滴定和 20.45 cm³，平均 20.10 与 20.00 得 20.05 cm³。Ignore rough and non-concordant titres.
+2. **列配平方程／Balance.** H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l).
+3. **求酸的量／Find acid amount.** 0.1000 × 0.02005 = 0.002005 mol（用平均滴定体积换算成 dm³）。
+4. **按系数比换算／Use the 1:2 coefficient ratio.** n(NaOH) = 0.004010 mol，除以锥形瓶中 NaOH 的体积 0.02000 dm³，得到 **0.2005 mol/dm³**。Use the flask volume at this step, not the mean titre.
 
 对配平方程式 aA + bB → 产物，等量点满足 $n_A/a=n_B/b$。代入 $n=cV$ 可得 $c_A V_A/a=c_B V_B/b$。用 mol/dm³ 计算物质的量或浓度时，体积用 dm³。
 For the balanced equation aA + bB → products, at equivalence $n_A/a=n_B/b$. Substituting $n=cV$ gives $c_A V_A/a=c_B V_B/b$. Use dm³ for the volume when calculating an amount or a concentration in mol/dm³.
@@ -560,6 +596,8 @@ See Topic 7 §7.4 for the practical method and preparation of a salt.
 *考纲 3.3.7（Supplement）*
 
 质量百分数可按 100 g 样品换成克数。若求得原子数比 1:1.5，两项同乘 2 得 2:3。分子式倍数只有在与正整数的差可由数据精度解释时才取整。
+
+Treat percentages as mass in a 100 g sample. Multiply both parts of 1:1.5 by 2 to get 2:3. Round a molecular multiplier to an integer only if the difference is consistent with the precision of the data.
 
 **实验式推导的逻辑链条**：
 **The Logical Chain for Deriving an Empirical Formula**:
@@ -655,7 +693,9 @@ $\%\text{H} = \dfrac{2 \times 1}{18} \times 100\% = 11.1\%$；$\%\text{O} = \dfr
 ### 3.3.12 百分比纯度 (Percentage Purity)
 *考纲 3.3.8（Supplement）*
 
-**联用例题。** 5.0 g 石灰石样品与足量酸反应，若只有其中的 CaCO₃ 产生 CO₂，且在 r.t.p. 收集 0.960 dm³ CO₂，则 n(CO₂) = 0.0400 mol，按 1:1 得 CaCO₃ 质量 4.00 g，样品纯度为 80%。同一产物的百分比产率以理论产量为分母，元素的质量百分比以化合物质量为分母。
+**联用例题。** 5.0 g 石灰石样品与足量酸反应，若只有 CaCO₃ 产生 CO₂，且 CO₂ 全部收集到 0.960 dm³（r.t.p.），则 n(CO₂) = 0.0400 mol，按 1:1 得 CaCO₃ 质量 4.00 g，样品纯度为 80%。
+
+**Combined example.** If only CaCO₃ in a 5.0 g limestone sample produces CO₂ and all 0.960 dm³ of it is collected at r.t.p., the 1:1 ratio gives 0.0400 mol or 4.00 g of CaCO₃. Purity is 80%. It is not percentage yield, which compares the actual and theoretical amounts of the same product.
 
 **定义**：样品中目标纯物质的含量。
 **Definition**: The proportion of the target pure substance within a given sample.
@@ -717,8 +757,8 @@ $\text{百分比纯度} = 92\%$（题目数据 2 位 → 答 2 位；中途值�
 | 粒子数（阿伏加德罗常数） | 用阿伏加德罗常数求粒子数 |
 | 用 r.t.p. 下的摩尔气体体积换算物质的量与体积（Supplement 3.3.4） | 由质量求物质的量，按系数比求气体物质的量，再用 24 dm³/mol 或 24 000 cm³/mol 算体积（Supplement 3.3.4–5） |
 | 识别浓度单位 g/dm³ 与 mol/dm³（Core 3.3.1），换算 cm³ 与 dm³（Supplement 3.3.5） | 计算浓度与溶液体积，按单位要求换算（Supplement 3.3.5） |
-| 根据物质的量和方程式系数判断限量试剂（Supplement 3.3.5） | 算出各反应物的物质的量并按系数比较，证明谁先耗尽。题目要求时再求产物量（Supplement 3.3.5） |
-| 先算理论产量，再用实际产量除以理论产量求百分比产率（Supplement 3.3.8） | 计算百分比产率、纯度与元素的质量百分比（Supplement 3.3.8） |
+| 比较各反应物的起始 n ÷ 系数，判定谁限制理论产量（Supplement 3.3.5） | 比较按系数折算的起始量，求理论产量；并列最小无唯一限量试剂，实际量需题给信息（Supplement 3.3.5） |
+| 百分比产率＝实际产量 ÷ 理论产量 × 100%（同一产物、同一单位；Supplement 3.3.8） | 计算百分比产率、纯度与元素的质量百分比（Supplement 3.3.8） |
 | 从给定的滴定体积和浓度选择正确的计算结果（Supplement 3.3.6） | 从题给数据确定滴定体积，先求已知溶液中溶质的物质的量，再用系数比求待测浓度。若问 g/dm³，把求出的 mol/dm³ 乘以摩尔质量（Supplement 3.3.6）。 |
 
 Paper 4 的滴定计算实例见 May/Jun 2023 0620/42 Q4(g)。
@@ -728,16 +768,18 @@ Paper 4 的滴定计算实例见 May/Jun 2023 0620/42 Q4(g)。
 
 ## 附：化学计量学关键实验操作指南
 
+**AO3／English counterpart.** 以下中文操作与例题可到独立英文版的 Appendix A（氧化镁）、B（结晶水）和 C（电解水）逐节对照；操作以学校实验室的指导为准。Use the corresponding Appendix A–C in the English edition for the parallel worked examples.
+
 ### A. 实验式的测定——氧化镁的合成
 
 每次称量应保持坩埚盖的使用一致。
 
 
-**实验目的**：通过镁在空气中燃烧前后质量变化，测定氧化镁的实验式，理解质量守恒定律的应用。
+**实验目的**：用样品增重估计参与反应的氧，求 MgO 的实验式。称量的样品从空气获得了氧，所以样品本身会增重；质量守恒须把参加反应的气体也计入。
 
 **反应**：$2\text{Mg}(s) + \text{O}_2(g) \rightarrow 2\text{MgO}(s)$
 
-**装置**：坩埚（或蒸发皿）、泥三角、三脚架、本生灯（或酒精喷灯）、天平、坩埚钳
+**装置**：带盖坩埚、泥三角、三脚架、本生灯、天平、坩埚钳。每次称量用同一坩埚与盖，按教师指示使用热器材。
 
 **详细步骤**：
 
@@ -773,13 +815,13 @@ $$\text{实验式} = \text{MgO}$$
 | 误差来源 | 影响 | 改进方法 |
 |---------|------|---------|
 | 镁条表面的氧化膜未打磨 | $m_{\text{Mg}}$ 偏大（已存在的氧化膜被计入初始质量，后续增重偏小）→ 算出的 $n(\text{O})$ 偏小 → **Mg : O 比偏高，实验式看起来 Mg 偏多** | 用砂纸打磨镁条至光亮 |
-| 部分氧化镁白烟逸散 | $m_{\text{MgO}}$ 偏小 | 适时盖上坩埚盖但留缝 |
-| 镁与空气中的 $\text{N}_2$ 反应生成 $\text{Mg}_3\text{N}_2$ | 氧的质量偏小，Mg:O 比偏高 | 说明氮化物造成的偏差 |
-| 反应不完全 | 镁未完全氧化 | 冷却后再加热至恒重（多次加热称量）|
+| 部分氧化镁逸散 | 测得增重偏小，按该增重算的 O 偏少，表观 Mg:O 偏高 | 使用同一带盖装置，遵循教师操作要求 |
+| 镁与空气中的 N₂ 形成氮化物 | 与等量 Mg 完全成 MgO 的预期相比增重较少，且增重包含氮，不能全归给 O；按全是 MgO 算，表观 Mg:O 偏高 | 把氮化物列为方法限制，不把增重当实测氧含量 |
+| 反应不完全 | 未反应的 Mg 增重少，表观 Mg:O 偏高 | 按指导反复加热、冷却、称量至恒重 |
 
 ### B. 水合硫酸铜中结晶水含量的测定
 
-**实验目的**：通过加热前后质量变化，计算 $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ 中的 $x$ 值。
+**结晶水（water of crystallisation）**是水合物晶体结构中的水分子，不只是表面沾湿的水。通过加热前后质量变化，求 $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ 的 x。假设所选条件下只失去结晶水。
 
 **反应**：$\text{CuSO}_4 \cdot x\text{H}_2\text{O}(s) \xrightarrow{\Delta} \text{CuSO}_4(s) + x\text{H}_2\text{O}(g)$
 
@@ -803,13 +845,13 @@ $$\text{实验式} = \text{MgO}$$
 | 第二次加热、冷却后 | 21.730 |
 | 第三次加热、冷却后 | 21.730 |
 
-取最后的恒重 21.730 g。无水 CuSO₄ 为 21.730 − 18.540 = 3.190 g，水为 23.530 − 21.730 = 1.800 g。n(CuSO₄) = 3.190 ÷ 159.5 = 0.0200 mol，n(H₂O) = 1.800 ÷ 18.0 = 0.100 mol，所以 x = 5。
+取恒重 21.730 g。无水 CuSO₄ 质量为 3.190 g，失水 1.800 g。按 0620 官方周期表（Cu＝64、S＝32、O＝16），M(CuSO₄)＝160 g/mol，M(H₂O)＝18 g/mol。由 (1.800 ÷ 18) ÷ (3.190 ÷ 160) 得 x≈5.02；在只失水且称量有实验误差的模型下，最接近整数 5，故写 CuSO₄·5H₂O。若题目给不同 Aᵣ，按题给值。
 
 **计算**：
 - $m_{\text{晶体}} = m_2 - m_1$
 - $m_{\text{无水CuSO}_4} = m_3 - m_1$
 - $m_{\text{H}_2\text{O}} = m_{\text{晶体}} - m_{\text{无水CuSO}_4}$
-- $x = \frac{n_{\text{H}_2\text{O}}}{n_{\text{CuSO}_4}} = \frac{m_{\text{H}_2\text{O}}/18}{m_{\text{无水CuSO}_4}/159.5}$
+- $x = \frac{n_{\text{H}_2\text{O}}}{n_{\text{CuSO}_4}} = \frac{m_{\text{H}_2\text{O}}/18}{m_{\text{无水CuSO}_4}/160}$（本例表值；题给值优先）
 
 **常见误差**：
 - 加热不充分，结晶水未完全失去 → $m_{\text{无水}}$ 偏大 → $x$ 偏小

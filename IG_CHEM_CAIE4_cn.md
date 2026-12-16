@@ -31,43 +31,32 @@ This definition embodies three key elements:
              +--------------+
 ~~~
 
-**Core｜先认装置和两极。** 直流电源正端接阳极，负端接阴极。两极浸在电解质中。熔融盐和盐的水溶液都可由可移动的离子导电。
+**Core｜先认装置和两极。** 直流电源正端接阳极，负端接阴极。两极与电解质接触；熔融盐和盐水溶液中可由可移动离子传递电荷。
+
+**Core.** The positive terminal connects to the anode and the negative terminal to the cathode in this electrolytic cell. Both electrodes contact the electrolyte, which conducts by mobile ions.
 
 #### 外加电源如何驱动电解 (How an External Power Supply Drives Electrolysis)
 
-外电源提供电能，维持两极间的电势差，使电极上的化学反应持续进行。
-
-For a non-spontaneous electrochemical reaction, this means that without external energy input the reaction **will not occur**. Electrolysis works precisely by injecting **electrical energy** to overcome this thermodynamic barrier, forcing the reaction to proceed in the "unnatural" direction.
-
-Understood from an energy perspective:
-
-$$\text{Electric Energy Input} \xrightarrow{\text{converts to}} \text{Chemical Energy (stored in products)}$$
-
-This is why electrolysis is a process that **converts electrical energy into chemical energy**.
+外电源提供电能，驱动电极反应。The external supply provides electrical energy to drive the electrode reactions.
 
 #### 电解池的核心组件剖析 (In-Depth Analysis of the Core Components of an Electrolytic Cell)
 一个完整的电解池由以下**三个必不可少的组成部分**构成：
 A complete electrolytic cell consists of the following **three indispensable components**:
 **(a) 电源（Power Supply / DC Source）**
-电源提供**直流电 (Direct Current, DC)**（**拓展**：考纲 4.1.1 只说 "by the passage of an electric current"）。交流电会使两极极性周期反转、产物在两极交替产生，所以实验室与工业电解都用直流电。
-The power supply provides **Direct Current (DC)**. This is critically important — alternating current (AC) would reverse the polarity of the electrodes periodically, making stable electrolysis impossible.
-电源的作用是在两个电极之间建立**电势差 (Potential Difference)**，单位为伏特 (V)。这个电势差必须**足够大以驱动**电解反应，否则电解无法进行。
-The power supply establishes a **potential difference** between the two electrodes, measured in volts (V). This potential difference must be **large enough to drive** the electrolysis reaction; otherwise, electrolysis cannot proceed.
+**装置说明（选读）／Optional setup detail.** 本课程的装置使用直流，让两个电极的角色保持固定。考纲定义写「通电分解」，无需加入直流或电压阈值。The course diagrams use direct current to keep the electrode roles fixed. The syllabus definition requires an electric current, not a stated current type or voltage threshold.
 **(b) 电极（Electrodes）**
-电极是浸入电解质中的**导体**，通常为**石墨（碳）**或**铂**——两者均为**惰性电极（Inert Electrodes）**——在本课程条件下它们不提供离子（区别于 Cu 阳极），只提供电子转移的界面；**但并不绝对不反应**：石墨阳极产氧时会被氧化出少量 CO₂（见本章附录）。
-Electrodes are **conductors** immersed in the electrolyte. In the syllabus model, **graphite (carbon)** and **platinum** provide a surface for electron transfer and supply no ions of their own. A graphite anode can produce a little carbon dioxide when oxygen forms, as described in the appendix.
+电极是与电解质接触的导体。在指定条件下，**惰性电极**的材料不作为主要电极反应的反应物，如课内用石墨或铂的例子。石墨在真实实验中可能有少量副反应，见附录 B。
+
+Electrodes are conductors in contact with the electrolyte. In the stated conditions, an **inert electrode** is not treated as a reactant in the main electrode reaction; graphite and platinum are the course examples. Graphite may take part in side reactions in practice; see Appendix B.
 **两极的定义与命名**：
 **Definitions and polarities of the two electrodes**:
 
-| 电极 | 极性 | 发生的反应 | 电子流向 |
-|------|------|-----------|---------|
-| **阳极 (Anode)** | **正极 (+)** | **氧化 (Oxidation)** | 电子**离开**阳极，流入外电路 |
-| **阴极 (Cathode)** | **负极 (-)** | **还原 (Reduction)** | 电子**进入**阴极，来自外电路 |
+| 电极 / Electrode | 电解池极性 / Polarity in an electrolytic cell（Core 4.1.2） |
+|---|---|
+| 阳极 / Anode | 正极 / Positive (+) |
+| 阴极 / Cathode | 负极 / Negative (−) |
 
-| Electrode | Polarity | Reaction Occurring | Electron Flow |
-|-----------|----------|-------------------|---------------|
-| **Anode** | **Positive (+)** | **Oxidation** | Electrons **leave** the anode, flowing into the external circuit |
-| **Cathode** | **Negative (-)** | **Reduction** | Electrons **enter** the cathode, coming from the external circuit |
+电极氧化还原与外电路电子方向见 §4.1.2（Supplement 4.1.8、4.1.11）。See §4.1.2 for electron transfer, oxidation and reduction.
 **一个重要记忆口诀**：在电解池中，**正极连正极，负极连负极**——电源的正极连接电解池的阳极（正极），电源的负极连接电解池的阴极（负极）。
 **An important mnemonic**: In an electrolytic cell, **positive connects to positive, negative connects to negative** — the positive terminal of the power supply connects to the anode (positive) of the electrolytic cell, and the negative terminal of the power supply connects to the cathode (negative).
 **(c) 电解质（Electrolyte）**
@@ -79,15 +68,15 @@ Differences between molten state and aqueous state electrolytes:
 
 | 状态 | 离子来源 | 特点 |
 |------|---------|------|
-| **熔融态 (Molten)** | 纯离子化合物受热熔化 | 仅有该化合物的离子存在，无 $\text{H}^+$ 和 $\text{OH}^-$ |
+| **熔融态 (Molten)** | 如纯熔融 PbBr₂ 的阳、阴离子 | 没有水引入竞争物种；不表示所有熔体都不含 OH⁻ |
 | **水溶液态 (Aqueous)** | 离子化合物溶解于水 | 水或溶液中的 H⁺、OH⁻ 也可能参与电极反应 |
 
 | State | Source of Ions | Characteristics |
 |-------|---------------|-----------------|
-| **Molten** | Pure ionic compound heated until melted | Only the ions of that compound are present; no $\text{H}^+$ and $\text{OH}^-$ |
+| **Molten** | Ions of a pure melt such as PbBr₂ | No competing species from water; this does not rule out OH⁻ in every melt |
 | **Aqueous** | Ionic compound dissolved in water | Water or the H⁺ or OH⁻ in solution may also participate at the electrodes |
 
-**Core｜认产物，再描述现象。** 从熔融 PbBr₂ 开始。Pb²⁺ 向阴极移动，形成铅。Br⁻ 向阳极移动，形成 Br₂。下表三组均使用惰性电极（石墨或铂）。
+**Core｜认产物，再描述现象。** 下表三种指定体系都按石墨或铂作惰性电极处理。**Core.** The three specified systems below use inert electrodes, such as graphite or platinum.
 
 | 电解质 | 阴极产物与可见现象 | 阳极产物与可见现象 |
 |---|---|---|
@@ -120,6 +109,8 @@ Differences between molten state and aqueous state electrolytes:
 ~~~
 
 阳极的电子沿导线流向电源正端，电源负端经另一根导线把电子送入阴极。电解质内部由可移动的离子传递电荷。
+
+Electrons move from the anode to the positive supply terminal along one wire and from the negative terminal to the cathode along the other. Mobile ions transfer charge inside the electrolyte.
 
 #### 电极界面的电子得失（氧化与还原）
 
@@ -154,7 +145,7 @@ Differences between molten state and aqueous state electrolytes:
 
 ---
 
-**Supplement 自测｜换一侧接线。** 确认 X、Y 各是哪一极，然后标出两段导线里的电子及熔体中的 Na⁺、Cl⁻ 各自的方向。
+**Supplement 自测｜换一侧接线。** 确认 X、Y 各是哪一极，然后标出两段导线里的电子及熔体中的 Na⁺、Cl⁻ 各自的方向。Name X and Y; mark electron directions in both wires and the directions of Na⁺ and Cl⁻ in the melt.
 
 ~~~text
                  DC supply
@@ -168,15 +159,16 @@ Differences between molten state and aqueous state electrolytes:
 
 <details class="note">
 <summary>参考答案</summary>
-<p>X 接负端，是阴极；Y 接正端，是阳极。电子沿一段导线从电源负端到 X，沿另一段从 Y 到电源正端。Na⁺ 向 X，Cl⁻ 向 Y。这三处的电荷传递同时发生。</p>
+<p>X 接负端，是阴极；Y 接正端，是阳极。电子从电源负端到 X，从 Y 到电源正端。Na⁺ 向 X，Cl⁻ 向 Y。</p>
+<p>X is the cathode and Y is the anode. Electrons travel from the negative supply terminal to X and from Y to the positive terminal. Na⁺ moves towards X and Cl⁻ towards Y.</p>
 </details>
 
 ### 4.1.3 阳极与阴极反应的产物规律与适用条件
 *考纲 4.1.3–5（Core）*
 
-先判断电解质是熔融物还是水溶液，再确认电极材料。使用惰性电极时，阴极生成金属或氢气，阳极生成氢以外的非金属。对熔融的二元离子化合物，根据阳离子和阴离子分别预测两极产物。
+先判断电解质是熔融物还是水溶液，再确认电极材料。在本节指定的惰性电极体系中，阴极生成金属或氢气，阳极生成氢以外的非金属。**二元化合物**只由两种元素组成；MgCl₂ 也只含镁、氯两种元素。「二元」不数离子个数。对本课程纯熔融二元化合物的例子，分别由阳离子和阴离子判断产物。
 
-First identify whether the electrolyte is molten or aqueous, then check the electrode material. With inert electrodes, the cathode produces a metal or hydrogen and the anode produces a non-metal other than hydrogen. For a molten binary ionic compound, use the cation and anion to predict the two products.
+Identify melt or solution, then check the electrodes. In the specified inert-electrode cases, the cathode gives a metal or hydrogen and the anode a non-metal other than hydrogen. A **binary compound** contains two elements; MgCl₂ counts Mg and Cl, not three ions. For the course's pure molten binary examples, predict the products separately from the cation and anion.
 
 比较水溶液时，保持惰性电极条件相同。浓 NaCl 溶液的阴极和阳极分别产 H₂ 和 Cl₂，稀 H₂SO₄ 溶液分别产 H₂ 和 O₂。更换溶液时，按新条件重新判断两极。水溶卤化物的产物预测和半方程见 §4.1.5（Supplement 4.1.10–11）。铜电极与 CuSO₄ 溶液的组合见 §4.1.7（Supplement 4.1.9）。
 
@@ -186,8 +178,9 @@ Compare the solutions with inert electrodes in both cases. Concentrated aqueous 
 *考纲 4.1.3(a) / 4.1.5（Core）+ 4.1.11（Supplement）*
 
 #### 为什么熔融态最简单？ (Why is the Molten State the Simplest?)
-当离子化合物以熔融态存在时，电解质中**只有一种阳离子和一种阴离子**，不存在竞争性离子。因此产物预测是**最直接的**：
-When an ionic compound exists in the molten state, the electrolyte contains **only one type of cation and one type of anion** — there are no competing ions. Therefore, product prediction is **most straightforward**:
+纯熔融 PbBr₂、MgCl₂ 等例子各有一种阳离子与一种阴离子，没有水带来的竞争。这个结论不适用于所有熔体：混盐可有多种离子，熔融氢氧化物可自带 OH⁻。
+
+Pure melts such as PbBr₂ and MgCl₂ have one kind of cation and one kind of anion, without competition from water. Mixed melts can contain several ion types, and molten hydroxides can supply their own OH⁻.
 例如用惰性电极电解熔融氯化镁：
 For example, predict the products of molten magnesium chloride with inert electrodes:
 $$\text{阴极还原: } \text{Mg}^{2+}(l) + 2e^- \rightarrow \text{Mg}$$
@@ -199,34 +192,20 @@ In the molten state, the ionic compound's crystal lattice has been broken down, 
 
 #### 电极反应的本质——半方程（Ionic Half-Equations） (The Nature of Electrode Reactions — Ionic Half-Equations)
 
-**写式顺序。** 先写反应物和真实产物，再配平原子，最后加电子配平净电荷。以 Br₂ 为例，左边要有 2Br⁻，总电荷为 −2，右边写 Br₂ + 2e⁻。Pb²⁺ 变为 Pb 时左边加 2e⁻，两边电荷均为零。
+**Supplement 4.1.11｜离子半方程。** 半方程只写一个电极上发生的氧化或还原，并用电子表示电荷得失。先写反应物和产物，配平原子，再用电子配平净电荷。2Br⁻ → Br₂ + 2e⁻ 的两边都是 −2；Pb²⁺ + 2e⁻ → Pb 的两边都是零。
+
+**Supplement 4.1.11 — Ionic half-equation.** It shows the oxidation or reduction at one electrode, with electrons included. Balance atoms first and charge last. The two sides of 2Br⁻ → Br₂ + 2e⁻ each have charge −2; both sides of Pb²⁺ + 2e⁻ → Pb are neutral.
 
 > 核对两边的原子数和总电荷。阳极氧化失电子，电子写在右侧。阴极还原得电子，电子写在左侧。状态符号按题目要求写，部分分按该小题的评分表核对。
 
-每个电极上发生的反应可以用**离子半方程**表示。这类方程必须满足：
-Reactions occurring at each electrode can be represented by **ionic half-equations**. These equations must satisfy:
-1. **质量守恒**：方程两端原子种类和数量相等
-2. **电荷守恒**：方程两端总电荷数相等
-3. **电子数量的显式表达**
-1. **Conservation of mass**: equal numbers and types of atoms on both sides
-2. **Conservation of charge**: equal total charge on both sides
-3. **Explicit expression of electron count**
-**半方程的一般形式**：
-**General forms of half-equations**:
-阴极（还原半方程）：
-Cathode (reduction half-equation):
-$$\text{Ox} + ne^- \rightarrow \text{Red}$$
-阳极（氧化半方程）：
-Anode (oxidation half-equation):
-$$\text{Red} \rightarrow \text{Ox} + ne^-$$
-这里 Ox 代表氧化态（Oxidised form），Red 代表还原态（Reduced form）。
-Here, Ox represents the oxidised form and Red represents the reduced form.
+**按题作答。** 若只问 Core 的产物，写物质名或化学式；若问半方程，再写电子。If asked only for the Core products, identify them; include electrons when a half-equation is required.
 
 **Core 自测｜换成氧化物。** 用惰性电极电解熔融 ZnO。分别写两极产物。
 
 <details class="note">
 <summary>参考答案</summary>
-<p>阴极得到锌，阳极得到氧气。可先找出 Zn²⁺ 和 O²⁻。写半方程时，从 Zn 和 O₂ 出发，按原子数和净电荷配平。</p>
+<p>Core：阴极得到锌，阳极得到氧气。Cathode: zinc. Anode: oxygen.</p>
+<p>Supplement 延伸：Zn²⁺ + 2e⁻ → Zn；2O²⁻ → O₂ + 4e⁻。Only write these if half-equations are asked for.</p>
 </details>
 
 ### 4.1.5 水溶液态电解——竞争反应的深层原理
@@ -247,11 +226,9 @@ Water can react directly at electrodes. H⁺ in acidic solution and OH⁻ in alk
 
 An ion is discharged when it **gains or loses electrons at an electrode**. Migration is the movement of ions through the electrolyte.
 
-阴极可能还原金属离子，也可能生成氢气。**生成氢气时默认写 H⁺ 得电子**：$2\text{H}^+ + 2e^- \rightarrow \text{H}_2$。
-> 给分表口径：`0620_s24_ms_41` 3(c)(ii) 的 M1 就是 `H⁺ + e⁻ on left hand side`（`0620_s25_ms_22` Q11 的答案也是 H⁺ 式）。写水式 `2H₂O + 2e⁻ → H₂ + 2OH⁻` 只在**题面已给 H₂O/OH⁻ 物种**或**该卷明确允许**时用（`0620_s26_ms_41` 5(a)(iii) 是以 `Special case` 字样接受的）。不要把它当成"中性溶液的标准写法"。
+**半方程先看题设。** 酸性体系若给 H⁺，写 `2H⁺ + 2e⁻ → H₂`；若要表示中性或碱性体系中水被还原并形成 OH⁻，写 `2H₂O + 2e⁻ → H₂ + 2OH⁻`。只问产物时写氢气，不必选半方程。单题评分表的认可范围不能替代题设条件。
 
-Reduction at the cathode may deposit a metal or produce hydrogen. **When hydrogen is formed, write H⁺ gaining electrons by default**: $2\text{H}^+ + 2e^- \rightarrow \text{H}_2$.
-> Mark-scheme wording: `0620_s24_ms_41` 3(c)(ii) M1 is literally `H⁺ + e⁻ on left hand side`. The water version `2H₂O + 2e⁻ → H₂ + 2OH⁻` is used only when the question has already given H₂O/OH⁻ **or** that paper explicitly allows it (`0620_s26_ms_41` 5(a)(iii) accepts it as a `Special case`).
+**Read the reaction conditions before writing.** For the acidic H⁺ form use `2H⁺ + 2e⁻ → H₂`. To show direct water reduction and formation of hydroxide in a neutral or alkaline example use `2H₂O + 2e⁻ → H₂ + 2OH⁻`. If only the product is requested, give hydrogen. Check the particular item's expected species rather than carrying one mark scheme to every system.
 定性分析可以从**反应性系列 (Reactivity Series)** 推导：
 A qualitative analysis can be derived from the **Reactivity Series**:
 $$\text{反应性越强的金属，其阳离子越难获得电子}$$
@@ -291,17 +268,24 @@ $$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
 
 常用课程例中，Na、K、Mg 比氢活泼，Cu、Ag 比氢不活泼。NaCl 从熔融变成水溶液后，水可以在阴极还原，产物变为 H₂。对比稀、浓 NaCl 水溶液，阴极产物相同，阳极产物随浓度改变。
 
-**半方程与溶液条件。** 阴极生成氢气时，酸性体系可写 2H⁺ + 2e⁻ → H₂。若要表示中性或碱性溶液中水被还原，并说明 OH⁻ 怎样产生，写 2H₂O + 2e⁻ → H₂ + 2OH⁻。阳极生成氧气常写 4OH⁻ → 2H₂O + O₂ + 4e⁻，酸性条件下也可用 2H₂O → O₂ + 4H⁺ + 4e⁻ 表示，便于与酸性阴极式相加。两种阳极写法可通过两侧同加 H⁺，用 H⁺ + OH⁻ → H₂O 并约去水互相转换。作答时使用题设给定的物种和条件。**默认优先级**：阴极 $2\text{H}^+ + 2e^- \rightarrow \text{H}_2$；阳极 $4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + 4e^-$（见 §4.1.6）。
+**阳极产氧的两种写法。** 题给 OH⁻ 时写 `4OH⁻ → 2H₂O + O₂ + 4e⁻`；酸性总反应需要与阴极式相加时，可写 `2H₂O → O₂ + 4H⁺ + 4e⁻`。把前式两侧同加等量 H⁺，中和并约去两侧重复的水，可得后式。依题给物种和目的选用，不设所有水溶液通用的默认式。
 
-**Supplement 自测。** 按课程模型，用石墨电极电解稀 KCl 水溶液和浓 KBr 水溶液。分别预测两极产物，并为稀 KCl 的阳极写出以 OH⁻ 表示的半方程。
+**Two oxygen half-equation forms.** Use the OH⁻ form if OH⁻ is specified and the water/H⁺ form for an acidic representation when needed. Adding H⁺ to both sides of the OH⁻ form, combining H⁺ and OH⁻ and cancelling water gives the acidic form. Use the species and conditions in the question.
+
+**Supplement 自测（纸面预测）。** 电极都假设为石墨。① 比较稀 KCl 和浓 KCl：只改变浓度。② 比较浓 KCl 和浓 KBr：只改变卤化物。分别写两极产物，再为稀 KCl 写以 OH⁻ 表示的阳极式。这是常见课程体系的近似，不是所有卤化物的浓度阈值。
+
+**Supplement check (paper prediction).** For graphite electrodes, compare dilute and concentrated KCl first, then compare concentrated KCl and KBr. Predict both products and write the dilute KCl anode half-equation using OH⁻. The course cases do not specify a universal concentration threshold.
 
 <details class="note">
 <summary>参考答案</summary>
-<p>稀 KCl：阴极 H₂，阳极 O₂；4OH⁻ → 2H₂O + O₂ + 4e⁻。浓 KBr：阴极 H₂，阳极 Br₂。两种溶液中 K⁺ 均留在溶液中。</p>
+<p>三组阴极均为 H₂，K⁺ 留在溶液中。阳极按题序分别为 O₂、Cl₂、Br₂；稀 KCl 阳极式 4OH⁻ → 2H₂O + O₂ + 4e⁻。</p>
+<p>Hydrogen forms at all three cathodes; K⁺ remains in solution. The anode products are O₂, Cl₂ and Br₂ respectively. For dilute KCl use 4OH⁻ → 2H₂O + O₂ + 4e⁻.</p>
 </details>
 
 ### 4.1.6 典型电解体系的理论深度解析
-*考纲 4.1.3（Core）+ 4.1.9（Supplement）*
+*考纲 4.1.3（Core，指定体系的产物与现象）＋4.1.9（Supplement，CuSO₄）＋4.1.11（Supplement，以下各半方程）*
+
+读 Core 时先找产物和可见现象。每处半方程是 Supplement 4.1.11，不是识别产物时必须写的答案。For Core, read the product and observation lines in the first three systems. Constructing half-equations is Supplement 4.1.11.
 
 #### 熔融 PbBr₂ 电解的理论分析 (Molten PbBr₂ Electrolysis)
 **电解质**：纯熔融 $\text{PbBr}_2$
@@ -375,15 +359,16 @@ $$2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
 **阳极反应**：水被氧化，生成氧气和 H⁺。在酸性条件下，用下式方便与阴极式相加。
 **Anode reaction**: Water is oxidised to oxygen and H⁺. This form is convenient for adding the half-equations in acidic solution.
 $$2\text{H}_2\text{O}(l) \rightarrow \text{O}_2(g) + 4\text{H}^+(aq) + 4e^-$$
-**观察现象**：阴极产生氢气气泡，阳极产生氧气气泡。气体体积比为 $2:1$（$\text{H}_2:\text{O}_2$），与水的组成一致。
-**Observation**: hydrogen bubbles at the cathode, oxygen bubbles at the anode. The gas volume ratio is $2:1$ ($\text{H}_2:\text{O}_2$), consistent with the composition of water.
-阴极半方程乘 2 后与阳极式相加，消去 4e⁻ 与 4H⁺。同温同压收集气体时，系数比给出体积比。
+**可见现象／Observation.** 两极均有无色气泡。氢气与氧气的身份按气体检验区分。Colourless bubbles appear at both electrodes; use the separate gas tests to identify them.
+
+**理论预测／Theoretical prediction.** 阴极式乘 2 与阳极式相加，约去 4e⁻ 和 4H⁺。若完整计量生成气体且同温同压，则 H₂:O₂ 体积比为 2:1。Double the cathode equation and cancel 4e⁻ and 4H⁺. At equal temperature and pressure, with the gases fully accounted for, the predicted volume ratio is 2:1; it is not an observed ratio by definition.
 
 **总反应**：
 **Overall equation**:
 $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \text{O}_2(g)$$
-值得注意的是，这个总方程中 **$\text{H}_2\text{SO}_4$ 实际上并未被消耗** ，它仅仅起到了**增强溶液电导率**的作用（纯水因离子浓度极低而几乎不导电）。
-Note that in this overall equation **$\text{H}_2\text{SO}_4$ is not actually consumed** — it only serves to **increase the conductivity** of the solution (pure water conducts almost no electricity because of its extremely low ion concentration).
+稀硫酸提供可移动离子。所用酸性半方程中 H⁺ 参与反应，但在总式抵消；硫酸没有净消耗，水发生净分解。
+
+Dilute sulfuric acid provides mobile ions. H⁺ takes part in the acidic half-equations but cancels on adding them. Sulfuric acid is not consumed overall; water undergoes net decomposition.
 
 #### CuSO₄ 水溶液电解的理论分析（惰性电极） (CuSO₄ Solution Electrolysis (Inert Electrodes))
 **电解质**：$\text{CuSO}_4(aq)$
@@ -408,19 +393,17 @@ $$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
 > The scheme wording is **pink** (`0620_w24_ms_41` 3(e)(iv) = `pink AND solid`; the question paper `0620_w24_qp_43` itself writes `pink-brown solid`). Avoid purple-red.
 **阳极竞争**：$\text{SO}_4^{2-}$ vs $\text{OH}^-$
 **Anode competition**: $\text{SO}_4^{2-}$ vs $\text{OH}^-$
-硫酸根在这些条件下作为旁观离子，**OH⁻（来自水）在惰性阳极被氧化**。
-Sulfate is a spectator ion in these conditions; **OH⁻ from water is oxidised at the inert anode**.
-**阳极实际反应（考试写这条）**：
-**Actual anode reaction (write this one)**:
+在指定条件下硫酸根在主要反应中是旁观离子；惰性阳极生成氧气。In the stated conditions sulfate is a spectator in the main reaction; oxygen forms at the inert anode.
+
+**阳极产氧的 OH⁻ 写法／OH⁻ form for oxygen formation**：
 $$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
 > 此类题若按 OH⁻ 失电子给分，用 OH⁻ 式作答。May/Jun 2024 0620/43 Q3(c)(ii) 分别考查含氧负离子失电子和整式正确，各 1 分。
 
-仅在**题面已给 H⁺ 物种**、或要把阴阳两极配成酸性总式时，才改用下面这条等价式：
-Only switch to the equivalent form below if the question has already given H⁺ **or** you need an acidic overall equation:
+以下是该产氧反应的酸性表示，和酸性总式相加时方便。题面若明确要求 OH⁻，仍写上式。The following form represents oxygen formation in acidic notation. Use the OH⁻ form when the question specifies OH⁻.
 $$2\text{H}_2\text{O}(l) \rightarrow \text{O}_2(g) + 4\text{H}^+(aq) + 4e^-$$
 **观察现象**：阳极产生**无色气泡**（氧气）。给分措辞：**bubbles**（`0620_s25_ms_42` 3(b)(iii) 这一个词独占 1 分）。
 **Observation**: colourless bubbles (oxygen) at the anode. Mark point: **bubbles**.
-将阴极式乘 2 后与阳极式相加，约去 4e⁻。阳极消耗 OH⁻（相当于生成 H⁺），因此酸性增强。
+将阴极式乘 2 后与产氧式相加，约去 4e⁻。酸性表示留下 H⁺，可解释溶液酸性增强。Double the cathode equation to cancel 4e⁻; the acidic form shows net H⁺ production in this model.
 
 **总反应**：
 **Overall equation**:
@@ -440,14 +423,12 @@ Note: $\text{H}_2\text{SO}_4$ gradually forms in the solution, so the solution b
 
 
 #### 惰性电极（Inert Electrodes）
-惰性电极**不参与化学反应**，仅提供电子交换的表面。典型材料：
-Inert electrodes **do not participate in chemical reactions**; they only provide a surface for electron exchange. Typical materials:
+**惰性**限定在题设体系：电极材料不作为主要电极反应的反应物，提供电子传递界面。In the stated system, an inert electrode provides an interface for electron transfer and is not a reactant in the main reaction.
 - **石墨/碳 (Graphite/Carbon)**：层状结构，可导电，在本章例题中通常视为惰性
 - **铂 (Platinum)**：贵金属，极稳定，可反复使用，但成本高昂
 - **Graphite / carbon**: layered structure, conducts electricity, commonly treated as inert in the course examples
 - **Platinum**: noble metal, extremely stable, reusable, but expensive
-在惰性电极下，阳极产物来自**电解质的阴离子**或**水中的 $\text{OH}^-$**。
-With inert electrodes, the anode product comes from the **electrolyte's anions** or **water's $\text{OH}^-$**.
+在这些惰性电极例子中，阳极发生阴离子或水的氧化。In these inert-electrode examples, anions or water can be oxidised at the anode.
 
 #### 活性电极（Active Electrodes）——以铜电极为例 (Active Electrodes — The Copper Electrode Example)
 活性电极**本身参与化学反应**。最典型的例子是用**铜电极**电解 $\text{CuSO}_4$ 溶液。
@@ -464,18 +445,18 @@ The cathode mass **increases**.
 $$\text{Cu}(s) \rightarrow \text{Cu}^{2+}(aq) + 2e^-$$
 阳极质量**减少**（铜逐渐溶解进入溶液）。
 The anode mass **decreases** (copper gradually dissolves into the solution).
-**核心原理**：
-**Core principle**:
-当使用活性金属（如 Cu）做阳极时，金属本身失去电子的倾向**远大于**阴离子放电的倾向。因此，阳极金属**主动溶解**进入溶液，形成了离子。
-When an active metal (such as Cu) is used as the anode, the metal's own tendency to lose electrons is **far greater** than that of the anions to discharge. Therefore, the anode metal **actively dissolves** into the solution, supplying ions.
-**Important conclusion**: with active electrodes, the **metal electrode itself is consumed** at the anode, while the concentration of metal ions in solution **stays approximately constant in this model** (the $\text{Cu}^{2+}$ dissolving from the anode exactly replenishes the $\text{Cu}^{2+}$ deposited at the cathode). This is the principle behind copper plating with a soluble copper anode.
-**重要结论**：当使用活性电极时，阳极的**金属电极本身被消耗**，而溶液中的金属离子浓度在这一铜电极模型中**近似保持不变**（因为从阳极溶解的 $\text{Cu}^{2+}$ 刚好补充了在阴极析出的 $\text{Cu}^{2+}$）。这是可溶铜阳极用于镀铜的依据。
+**为何称活性电极？** 在 CuSO₄ 水溶液中，铜阳极参与主要反应并溶出 Cu²⁺。这和铜在反应性序列中比氢不活泼并不矛盾。若两极的主要反应都只涉及 Cu/Cu²⁺，同量电子对应等量铜，溶液蓝色可近似不变。这不是所有活性电极体系的结论。
 
-**自测｜只更换一个电极（Supplement）。** 电解 CuSO₄ 水溶液。第一组使用石墨阳极和铜阴极；第二组把阳极换成铜，其余相同。指出两组阴极的共同现象，预测阳极和溶液各有什么差异，并为两种阳极各写一个半方程。
+**Why call it an active electrode?** The copper anode participates in the main reaction in aqueous CuSO₄; this does not mean copper ranks above hydrogen. When the two main reactions are Cu/Cu²⁺ only, equal transferred charge corresponds to equal quantities of copper dissolved and deposited, so the blue colour stays approximately constant. Do not extend this result to every active electrode.
+
+**自测｜只更换一个电极（Supplement）。** 两组均用 CuSO₄ 水溶液及铜阴极。第一组用石墨阳极，第二组改用铜阳极。比较阴极、阳极和溶液；石墨阳极半方程以 OH⁻ 表示。
+
+**Change one electrode.** Both runs use aqueous CuSO₄ and a copper cathode. Replace only the graphite anode with copper in the second run. Compare the cathode, anode and solution in both cases; use the OH⁻ form for the graphite anode equation.
 
 <details class="note">
 <summary>参考答案</summary>
-<p>两组阴极都会沉积铜，质量增加。由于阴极本身是铜，可通过比较实验前后的质量确认。第一组石墨阳极产生氧气，半方程为 4OH⁻(aq) → 2H₂O(l) + O₂(g) + 4e⁻。Cu²⁺ 减少，溶液蓝色变浅。第二组铜阳极质量减少，半方程为 Cu(s) → Cu²⁺(aq) + 2e⁻。理想情况下，阳极补充的 Cu²⁺ 抵消阴极消耗的 Cu²⁺，溶液蓝色基本不变。</p>
+<p>两组阴极均沉积铜、质量增大。石墨阳极产氧，Cu²⁺ 减少，蓝色变浅；铜阳极溶出 Cu²⁺，理想情况下维持蓝色。若题给 OH⁻，产氧式为 4OH⁻ → 2H₂O + O₂ + 4e⁻；铜阳极式为 Cu → Cu²⁺ + 2e⁻。</p>
+<p>Both cathodes gain mass. The graphite anode gives O₂ and the solution fades. The copper anode loses mass, replenishing Cu²⁺ in the ideal case. The examples above show the OH⁻ form and the copper oxidation equation.</p>
 </details>
 
 ### 4.1.8 电镀（Electroplating）的完整理论
@@ -487,15 +468,15 @@ When an active metal (such as Cu) is used as the anode, the metal's own tendency
 **目的**：
 1. **改善外观**（如镀金、镀银，使其更美观）
 2. **提高抗腐蚀性**（如镀铬、镀锌，保护基底金属不被氧化）
-3. **增强耐磨性**（如镀铬，增加表面硬度）——**拓展**：考纲 4.1.6 只列"改善外观 + 耐腐蚀"两条，答题以那两条为主
 **Purposes**:
 1. **Improve appearance** (e.g. gold- or silver-plating for decoration)
 2. **Improve corrosion resistance** (e.g. chromium- or zinc-plating to protect the base metal from oxidation)
-3. **Increase wear resistance** (e.g. chromium-plating for a harder surface)
+
+**选读／Optional purpose.** 工业上某些镀层也能改善耐磨性；4.1.6 只要求外观与耐腐蚀。Some coatings improve wear resistance; 4.1.6 requires appearance and corrosion resistance.
 
 #### 电镀池的构造 (The Construction of an Electroplating Cell)
 
-**镀铜示例。** 待镀钢片接电源负端作阴极，铜片接正端作阳极，电解液含 Cu²⁺，如硫酸铜溶液。下表适用于采用可溶金属阳极的课程装置。
+**Core 镀铜示例（可溶阳极）。** 待镀钢片接负端作阴极，铜片接正端作阳极，电解液含 Cu²⁺。只在这种可溶阳极模型中，才把镀层金属指定为阳极。**Core copper-plating example.** For this soluble-anode model, use the object at the cathode, copper at the anode and an electrolyte containing Cu²⁺.
 
 电镀池是一个**特殊的电解池**，其设计高度针对性地利用了活性电极的原理：
 An electroplating cell is a **special electrolytic cell** whose design exploits the principle of active electrodes:
@@ -513,6 +494,8 @@ An electroplating cell is a **special electrolytic cell** whose design exploits 
 | Electrolyte | **A soluble salt solution of the coating metal** | Supplies the cations of the coating metal |
 
 #### 电镀的微观过程 (The Microscopic Process of Electroplating)
+
+**Supplement 4.1.11｜以下是半方程示例，不是 4.1.6–7 的 Core 装置描述要求。** The following half-equations are Supplement, not required for the Core description of the setup.
 **阳极过程**（镀层金属溶解）：
 **Anode process** (coating metal dissolves):
 $$\text{M}(s) \rightarrow \text{M}^{n+}(aq) + ne^-$$
@@ -560,9 +543,11 @@ $$\text{Ox} + ne^- \rightleftharpoons \text{Red}$$
 例如：
 For example:
 $$\text{Cu}^{2+} + 2e^- \rightleftharpoons \text{Cu}$$
-$$\text{--- 氧化还原对: Cu}^{2+} \text{ (氧化态 Oxidised form)}, \text{Cu} \text{ (还原态 Reduced form)}$$
+$$\text{Cu}^{2+}\text{ (oxidised form)},\quad\text{Cu}\text{ (reduced form)}$$
 $$2\text{Cl}^- \rightleftharpoons \text{Cl}_2 + 2e^-$$
-$$\text{--- 氧化还原对: Cl}_2 \text{ (氧化态 Oxidised form)}, \text{Cl}^- \text{ (还原态 Reduced form)}$$
+$$\text{Cl}_2\text{ (氧化型物种 / oxidised form)},\quad\text{Cl}^-\text{ (还原型物种 / reduced form)}$$
+
+Ox 与 Red 指两种形式的**物种**，不是氧化数。Ox and Red label species, not their numerical oxidation states.
 
 ## 4.2 氢氧燃料电池 (Hydrogen-Oxygen Fuel Cell)
 
@@ -571,7 +556,9 @@ $$\text{--- 氧化还原对: Cl}_2 \text{ (氧化态 Oxidised form)}, \text{Cl}^
 ### 4.2.1 燃料电池的根本原理——从化学能到电能的直接转化
 *考纲 4.2.1（Core）*
 
-氢氧燃料电池使用氢气和氧气发电，水是唯一的化学产物。电解水的逆反应关系指两个装置的总反应。
+**Core。** 氢氧燃料电池用氢气和氧气发电；水是唯一的化学产物。**Core.** A hydrogen–oxygen fuel cell uses hydrogen and oxygen to generate electricity. Water is the only chemical product.
+
+**选读机理图／Optional mechanism diagram.** 下面是质子交换膜型示例，不要求记住膜的构造或极性图。
 
 ~~~text
              e− ----------[ load ]---------->
@@ -579,87 +566,41 @@ $$\text{--- 氧化还原对: Cl}_2 \text{ (氧化态 Oxidised form)}, \text{Cl}^
     H2 ----> |    ion-conducting medium     | <---- O2
              |                               | ----> H2O
 ~~~
-图示为酸性质子交换膜燃料电池。阳极氧化，阴极还原；这种命名也用于电解池。
+这种电池中 H⁺ 由阳极通过膜到阴极，电子走外电路通过 `load`（用电元件）。阳极氧化、阴极还原；不要把电解池的正负号搬到这里。In this proton-exchange membrane example H⁺ crosses the membrane, while electrons travel through the external electrical load. Anode and cathode denote oxidation and reduction, not fixed signs for every device.
 
 
-#### 燃料电池 vs 电解池：可逆关系 (Fuel Cells vs. Electrolytic Cells: A Reversible Relationship)
-电解池和燃料电池在能量转化方向上互为**逆过程**：
-$$\text{电解池: } \text{Electrical Energy} \rightarrow \text{Chemical Energy}$$
-$$\text{燃料电池: } \text{Chemical Energy} \rightarrow \text{Electrical Energy}$$
+#### 水电解与氢氧燃料电池的总反应 (Water Electrolysis and the Fuel-Cell Overall Reaction)
+
+只比较这两个体系的总反应方向：水电解消耗电能，氢氧燃料电池输出电能。This compares the net reactions of these two systems, not arbitrary electrolysis or the reversible performance of one apparatus.
 $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \text{O}_2(g)$$
 
 #### 氢氧燃料电池的总体反应 (The Overall Reaction of a Hydrogen-Oxygen Fuel Cell)
-氢氧燃料电池的**总反应**极其简洁——本质上就是**电解水的逆过程**，只是以受控的方式进行：
-The **overall reaction** of a hydrogen-oxygen fuel cell is remarkably simple — it is essentially the **reverse of the electrolysis of water**, carried out in a controlled manner:
+氢氧燃料电池的总反应与上面的水电解总反应方向相反：The net hydrogen–oxygen fuel-cell reaction runs in the opposite chemical direction to water electrolysis:
 $$\boxed{2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)}$$
-但这看似简单的总反应背后，在燃料电池内部被分解为两个空间上分离的半反应，电子被迫通过外电路，从而**产生可用的电流**。
-But behind this seemingly simple overall reaction, inside the fuel cell it is separated into two spatially distinct half-reactions, forcing electrons to travel through the external circuit, thereby **generating a usable electric current**.
+**选读／Optional.** 两处电极反应分开，电子通过外电路形成电流。Separate electrode reactions allow electrons to carry the current through the external circuit.
 
 ### 4.2.2 燃料电池 vs 汽油发动机——多维度深度比较
 *考纲 4.2.2（Supplement）*
 
-**Supplement 自测。** 对比氢氧燃料电池和汽油发动机，各给一项燃料电池的优势和劣势。若氢由化石燃料制得，哪条结论仍然成立？
+**Supplement 自测。** 对比氢氧燃料电池和汽油发动机，各给一项燃料电池的优势和劣势。若氢由化石燃料制得，哪条结论仍成立？Give one advantage and one drawback compared with a petrol engine. Which claim still holds if hydrogen is made from fossil fuel?
 
 <details class="note">
 <summary>参考答案</summary>
-<p>燃料电池使用端的化学产物只有水，无直接 CO₂ 排放。氢气难储运，或加氢站覆盖较少。化石燃料制氢可能排放 CO₂，但电池使用端仍只产生水。</p>
+<p>燃料电池的电堆反应只产水，不直接排放 CO₂；氢气难储运，且加氢站数量要看地区。化石燃料制氢可排放 CO₂，不改变电堆反应产物。</p>
+<p>The cell reaction gives only water and no direct CO₂. Hydrogen can be hard to store or transport, and stations may be scarce. Producing hydrogen may emit CO₂ without changing the cell reaction.</p>
 </details>
 
-#### 能量效率比较 (Energy Efficiency Comparison)
-**汽油发动机**：
-**Gasoline/Petrol Engine**:
-汽油发动机是基于**热机 (Heat Engine)** 循环的，燃料中很大一部分能量以废热形式排出：
-Gasoline engines operate on a **heat engine** cycle, so a large part of the fuel's energy is lost as waste heat:
-**燃料电池**：
-**Fuel Cell**:
-燃料电池直接将化学能转化为电能，**不经过热能这一中间步骤**，因此废热损失小得多。
-Fuel cells convert chemical energy directly into electrical energy, **bypassing the intermediate thermal energy step**, so they waste far less energy as heat.
+#### 按同一边界比较 (Compare Like for Like)
 
-#### 环境影响比较 (Environmental Impact Comparison)
+| 范围 / Boundary | 汽油发动机 / Petrol engine | 氢氧燃料电池 / Hydrogen–oxygen fuel cell |
+|---|---|---|
+| 使用端能量 / Point-of-use energy | 汽油燃烧，热机输出机械功。Combustion provides energy for mechanical work. | 电堆直接发电，但也放热。The stack produces electricity directly and gives off heat. |
+| 使用端反应产物 / Direct reaction products | 完全燃烧生成 CO₂ 和水；实际尾气还可含 CO、NOₓ 或微粒。Complete combustion gives CO₂ and water; actual exhaust may include CO, NOₓ or particles. | 电堆反应只产水，无直接 CO₂ 或燃烧尾气；这不保证整车零颗粒。The stack reaction gives water only, without direct CO₂ or combustion exhaust; vehicle particles are a separate matter. |
+| 燃料供应 / Fuel supply | 汽油来自化石资源，已有广泛的供油网络。Petrol is fossil-derived and has established supply networks. | 氢气体积大、储运较难；可需重型储罐或较高压储存，补能便利取决于地区。Hydrogen can be hard to store or transport, and refuelling depends on local infrastructure. |
 
-| 方面 | 汽油发动机 | 氢氧燃料电池 |
-|------|-----------|-------------|
-| **直接产物** | $\text{CO}_2, \text{H}_2\text{O}, \text{NO}_x, \text{CO}$, 未燃烃类 | **仅有 $\text{H}_2\text{O}$** |
-| **温室气体** | 大量 $\text{CO}_2$ 排放 | 使用端无直接 CO₂ 排放 |
-| **使用端空气污染物** | $\text{NO}_x$、$\text{CO}$（有毒）、微粒 | **零** |
-| **使用端酸雨相关排放** | $\text{NO}_x$ 和 $\text{SO}_2$（若含硫燃料） | **零** |
+**比较的条件。** 不凭是否直接发电断言整个系统总是更高效。比较效率时要说明同一能量边界及运行条件；若比较全流程，还要计入燃料生产和运输。天然气制氢可能排放 CO₂，电解制氢的排放与用电来源有关。具体储氢温度、制氢方程与催化剂细节不是 4.2.2 的记忆要求。
 
-| Aspect | Petrol Engine | Hydrogen-Oxygen Fuel Cell |
-|--------|---------------|---------------------------|
-| **Direct products** | $\text{CO}_2, \text{H}_2\text{O}, \text{NO}_x, \text{CO}$, unburned hydrocarbons | **$\text{H}_2\text{O}$ only** |
-| **Greenhouse gases** | Large amounts of $\text{CO}_2$ emitted | No direct CO₂ emissions at point of use |
-| **Air pollutants at point of use** | $\text{NO}_x$ (photochemical smog), $\text{CO}$ (toxic), particulates | **Zero** |
-| **Acid-rain emissions at point of use** | $\text{NO}_x$ and $\text{SO}_2$ (if sulfur-containing fuel) | **Zero** |
-
-#### 实际应用中的挑战 (Practical Application Challenges)
-**燃料电池的劣势**：
-**Disadvantages of Fuel Cells**:
-1. **氢气储存与运输的困难**
-1. **Difficulty in hydrogen storage and transport**
-   氢气在室温常压下密度很低（2 ÷ 24 ≈ 0.083 g dm⁻³），储存方式包括
-   - **高压压缩**
-   - **低温液化**（-253°C）
-   - **金属氢化物储存**
-    Hydrogen has low density at r.t.p. (2 ÷ 24 ≈ 0.083 g dm⁻³). Storage options include
-    - **Cryogenic liquefaction** (-253°C)
-    - **Metal hydride storage**
-   这些储存方式各有额外的设备、质量或能耗成本。
-    Storage imposes design and cost trade-offs, including added mass or energy use.
-2. **氢气生产的能源成本**
-2. **Energy cost of hydrogen production**
-   目前大部分工业氢气来自**天然气重整**（steam methane reforming）：
-    Currently, most industrial hydrogen comes from **steam methane reforming** (natural gas reforming):
-   $$\text{CH}_4 + \text{H}_2\text{O} \rightarrow \text{CO} + 3\text{H}_2$$（**背景知识，非考纲要求**：25 套卷从未要求书写重整方程；劣势题的可得分点是下面的储氢与加氢站那几条）
-   蒸汽重整消耗化石燃料，后续水煤气变换使 CO 与水蒸气生成更多氢气和 $\text{CO}_2$。使用低排放电力电解水可以生产低排放氢气，但电解水需要电能——全流程排放取决于电力来源等因素。
-    Steam reforming uses fossil fuel. Subsequent water-gas shift converts CO and steam into more hydrogen and $\text{CO}_2$. Electrolysis powered by low-carbon electricity can produce low-emissions hydrogen — life-cycle emissions depend in part on how that electricity is generated.
-3. **催化剂成本**
-3. **Catalyst cost**
-   铂 (Pt) 催化剂极其昂贵，且易被 $\text{CO}$ 中毒（如果氢气中含有 $\text{CO}$ 杂质）。
-    Platinum (Pt) catalysts are extremely expensive and are easily poisoned by $\text{CO}$ (if the hydrogen contains $\text{CO}$ impurities).
-4. **基础设施缺乏**——加氢站稀少，补能与续航受网点限制（MS 用词：`fewer (hydrogen) filling stations`，`0620_w24_ms_41` 5(a)(ii)）。同一份 MS 还接受 `hydrogen needs to be stored at high pressure`、`hydrogen hard to store`、`heavy tanks needed to store hydrogen`、`less efficient`——这几条就是劣势题的现成答案。
-4. **Lack of infrastructure** — few hydrogen refuelling stations, which limits where the vehicles can be used (MS wording: `fewer (hydrogen) filling stations`, `0620_w24_ms_41` 5(a)(ii)). The same scheme also accepts `hydrogen needs to be stored at high pressure`, `hydrogen hard to store`, `heavy tanks needed to store hydrogen` and `less efficient`.
-**汽油发动机的劣势**：不可再生、污染物排放、效率低、化石燃料耗竭。
-**Disadvantages of Petrol Engines**: Non-renewable, pollutant emissions, low efficiency, depletion of fossil fuels.
+**Comparison limits.** Direct electrical production alone does not rank overall efficiencies. Compare like boundaries and operating conditions. A whole-chain comparison includes fuel production and transport. Making hydrogen from natural gas can emit CO₂; the emissions from electrolytic hydrogen depend on the electricity supply. Engineering temperatures, reforming equations and catalyst details are not required by 4.2.2.
 
 ### 4.2.3 电解与燃料电池的深层统一视角
 *考纲 无独立条款：理解性内容*
@@ -671,24 +612,24 @@ Fuel cells convert chemical energy directly into electrical energy, **bypassing 
 | **能量转化** | 电能 → 化学能 | 化学能 → 电能 |
 | **反应自发性** | 非自发 | 自发 |
 | **电极极性** | 阳极 (+), 阴极 (-) | 阳极 (-), 阴极 (+) |
-| **阳极反应** | 氧化，例如电解硫酸铜溶液时铜阳极发生 Cu → Cu²⁺ + 2e⁻ | 燃料氧化 |
-| **阴极反应** | 阳离子或水还原 | 还原（氧气还原） |
+| **阳极反应** | 水电解中在阳极产生氧气 | 氧化氢气 |
+| **阴极反应** | 水电解中在阴极产生氢气 | 还原氧气 |
 | **外加电源** | 需要 | 不需要（本身就是电源） |
 
-### 4.2.4 电解与电化学的核心总结
+### 4.2.4 电解与电化学的本章速查
 *考纲 章末总结，无条款*
 
 电解和燃料电池是电化学的一体两面，统一于**电子在电极界面转移**这一根本过程：
 
-$$\boxed{\text{电化学核心} \rightarrow \text{电子在电极与离子之间的转移}}$$
+$$\boxed{\text{电化学要点} \rightarrow \text{电极和反应物种之间转移电子}}$$
 
-#### 五大核心概念清单
+#### 按考纲分层的速查
 
-1. **电解的本质**：电能驱动非自发化学反应，实现物质分解
-2. **电荷同时在三处传递**：导线中电子移动，电极界面得失电子，电解质内离子迁移
-3. **预测产物**：先看电解质形态和电极材料，再按两极分别考虑金属反应性及卤化物浓度
-4. **电极材料的角色**：惰性电极仅提供界面，活性电极参与反应（阳极溶解）
-5. **燃料电池**：总反应与电解水相反，化学能直接转化为电能，产物只有水
+1. **Core：电解**是用电流分解熔融或水溶液中的离子化合物；先辨电极和电解质，记指定体系的产物和现象。
+2. **Supplement：电荷路径**涉及导线中的电子、电极上反应物种的电子得失，以及电解质中的离子移动。反应物种也可以是水，不全是离子。
+3. **Supplement：水溶液预测**先核对形态与电极，再按常见题设条件考虑金属反应性、卤化物和浓度。
+4. **Supplement：比较 CuSO₄ 体系。** 惰性电极按不参与主要反应处理；铜阳极在指定体系中溶出。
+5. **Core：氢氧燃料电池**用氢和氧发电，水是唯一化学产物；其总反应与水电解方向相反。车辆优劣比较属 Supplement。
 
 #### 电化学的能量转化统一框架
 
@@ -700,7 +641,7 @@ $$
 \end{aligned}
 $$
 
-这三种电化学装置构成了完整的电化学体系，它们共享相同的物理化学原理——**在电极界面发生电子转移**——只是应用方向和能量转化形式不同而已。
+电镀是电解的一个应用；电解与燃料电池都涉及电极和反应物种间的电子转移。这个对照是理解模型，不是说它们的装置可无损互换。
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 
@@ -725,45 +666,40 @@ $$
 
 ## 附：电化学关键实验操作指南
 
+只比较水电解与氢氧燃料电池的能量方向及电极角色，不表示任何电解池可逆转作燃料电池。This comparison concerns water electrolysis and the hydrogen–oxygen fuel cell, not reversal of an arbitrary electrolytic cell.
+
 ### A. 电解硫酸铜溶液实验
 
-**实验目的**：观察电解 $\text{CuSO}_4$ 溶液时阴阳极的变化，验证放电顺序规律。
+**AO3｜实验目的与范围。** 用教师批准的烧杯、石墨电极、CuSO₄ 水溶液和直流装置观察这一指定体系；它不能独立验证所有放电规律。若只用这些器材，只记录可见现象。若要鉴定气体，需另备教师批准的独立采样装置（集气口只对准阳极，上方为单独样品容器）。样品检验不在接通电源的主装置旁进行。
 
-**装置**：直流电源、导线、石墨电极（惰性）×2、250 mL 烧杯、$\text{CuSO}_4(aq)$（约 0.5 mol/dm³）、鳄鱼夹
+| 记录项目 | 可写的现象 | 解释或判别 |
+|---|---|---|
+| 阴极与溶液 | 阴极出现粉红色固体，溶液蓝色可逐渐变浅 | Cu²⁺ 被还原，溶液中的 Cu²⁺ 减少 |
+| 阳极 | 可见气泡 | 这是观察，不单凭气泡鉴定气体 |
+| 单独的阳极样品（有批准装置时） | 带火星木条复燃 | 样品含氧气 |
 
-**步骤与观察**：
-
-| 步骤 | 操作 | 现象 | 原理 |
-|------|------|------|------|
-| 1 | 将两石墨电极插入 $\text{CuSO}_4$ 溶液，接通直流电源（约 6V），在通电时收集阳极气体样品 | 阴极表面逐渐出现**粉红色固体**；阳极表面出现**气泡**（给分词常为 `bubbles`） | $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}(s)$（阴极还原）；$4\text{OH}^- \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + 4e^-$（阳极氧化）|
-| 2 | 电解一段时间后断开电源，取出阴极观察 | 阴极表面覆盖一层**粉红色铜层**（MS: pink） | 铜的析出证明 $\text{Cu}^{2+}$ 在阴极被还原 |
-| 3 | 收集阳极气体样品后，用**带火星的木条**检验 | 木条**复燃** | 确认阳极产生的气体是氧气 |
-| 4 | 观察溶液颜色变化 | 蓝色**逐渐变浅** | $\text{Cu}^{2+}$ 浓度因析出而降低 |
+**English counterpart.** See independent English Appendix A for the same observations and conditional sampling. Contrast the graphite run with the copper-electrode run in §4.1.7; the comparison, not a single run, isolates the effect of changing the anode.
 
 ### B. 电解水的实验（稀硫酸）
 
-**实验目的**：验证水电解所得氢气与氧气的体积比为 2 : 1，进而推出元素质量比 H : O = 1 : 8。
+**AO3｜三项任务分开。** 依教师批准的水电解装置，先记录两极气泡，再分别鉴别气体；若要测体积比，还需独立、有刻度的量测支路，例如合适的 Hofmann 电解器。普通倒扣试管可作定性观察，不能替代刻度。读体积须使两侧气体温压可比，并比较同一收集时段。不要用气体体积比猜气体身份。
 
-**装置**：Hoffman 电解器（或代用装置：直流电源、石墨电极、装有稀 $\text{H}_2\text{SO}_4$ 的水槽、两支倒扣的装满溶液的试管）
+| 项目 | 实验题应记录什么 |
+|---|---|
+| 观察 | 阴、阳极各有无色气泡；不以颜色或气泡声作鉴定 |
+| 鉴别 | 仅比较教师指导下分别测试的独立小样：阴极样品遇点燃木条有爆鸣声；阳极样品使带火星木条复燃 |
+| 定量 | 用两个独立的有刻度支路记录气体体积和单位；同温同压比较，与理论值核对 |
 
-**关键步骤**：
-1. 向水中加入少量稀 $\text{H}_2\text{SO}_4$（或 $\text{NaOH}$）——纯水几乎不导电，加入电解质增强导电性
-2. 接通直流电源（约 6V-12V），观察两极气泡产生
-3. 阴极（负极）：同温同压下收集的气体体积**约为阳极的 2 倍**——气体为 $\text{H}_2$
-4. 阳极（正极）：收集的气体体积约为阴极的一半——气体为 $\text{O}_2$
-
-**气体检验**：
-- 用点燃的木条靠近阴极收集的气体 → **爆鸣声**（氢气）
-- 用带火星木条靠近阳极收集的气体 → **复燃**（氧气）
+**English counterpart.** See Appendix B in the independent English version. It separates observation, identification and measurement in the same way.
 
 **体积比 2:1 的解释**：水分子式为 $\text{H}_2\text{O}$，每 2 个水分子电解生成 2 个 $\text{H}_2$ 分子和 1 个 $\text{O}_2$ 分子：
 
 $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 
 **常见误差来源**：
-- 氧气在水中的溶解度略高于氢气，导致收集到的 $\text{O}_2$ 体积比理论值略小
-- 阳极可能产生少量 $\text{CO}_2$（若使用碳电极，碳可被 $\text{O}_2$ 氧化）
-- 若换成 NaCl 溶液，惰性阳极的产物取决于浓度。按课程模型，浓溶液的阳极产物是 Cl₂，稀溶液的是 O₂
+- 气体溶解、漏气、温压差异或读数误差都可能改变比值。若氧气相对损失较多，H₂:O₂ 的实测比值会偏大，不能由一次比值断言唯一原因。
+- 石墨阳极可能有副反应，改变气样组成；这不同于课程的主要产物预测。
+- **不要把 NaCl 当成这项水电解实验的电解质替换品。** 氯化物会改变阳极体系；浓、稀盐溶液的纸面对照见 §4.1.5。
 
 **自测｜观察、鉴别和误差各回答什么？** 电解稀硫酸时，分别在阴极和阳极收集到 23.6 cm³、11.0 cm³ 的无色气体。写出鉴别两种气体的现象。计算实测体积比，并给出实测比值可能偏离 2:1 的一个原因。
 
