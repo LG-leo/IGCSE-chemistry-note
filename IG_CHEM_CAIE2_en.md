@@ -86,22 +86,33 @@ $$N = A - Z$$
 ### 2.2.4 Nuclide Notation
 *Syllabus 2.3.2 (Core)*
 
-**Read the notation.** Lower left Z counts protons, upper left A minus Z counts neutrons, and a neutral atom has Z electrons. For ³⁵Cl⁻, Z is 17, so there are 17 protons, 18 neutrons and 18 electrons.
+**Read the notation.** $X$ is the element symbol. The upper-left mass number $A$ counts protons and neutrons. The lower-left proton number $Z$ identifies the element. For an ion, write its charge $q$ at the upper right, with the magnitude before the sign, as in $2-$ or $2+$. Leave the upper right blank for a neutral atom. A single charge is written as $+$ or $-$.
 
+$${}^{A}_{Z}\mathrm{X} \qquad {}^{A}_{Z}\mathrm{X}^{q}$$
 
-$$^{A}_{Z}\text{X}$$
+Find neutrons from $A-Z$. A neutral atom has $Z$ electrons. To find the charge of a monatomic ion, subtract the number of electrons from the number of protons. For example, $^{12}_{6}\mathrm{C}$ has 6 protons, 6 neutrons and 6 electrons.
 
-For example, $^{12}_{6}\text{C}$ indicates:
+**Core check.** Complete the particle counts, then use the counts in the last row to write the full ion symbol.
 
-- Number of protons = $6$ (therefore it is the element carbon)
-- Mass number = $12$
-- Number of neutrons = $12 - 6 = 6$
+| Atom or ion | Protons | Neutrons | Electrons |
+|---|---:|---:|---:|
+| $^{35}_{17}\mathrm{Cl}$ | … | … | … |
+| $^{37}_{17}\mathrm{Cl}^{-}$ | … | … | … |
+| $^{63}_{29}\mathrm{Cu}^{+}$ | … | … | … |
+| … | 16 | 17 | 18 |
 
-**Core check.** Compare a neutral ³⁵Cl atom with a ³⁷Cl⁻ ion. How many protons, neutrons and electrons does each contain?
-
-<details class="note">
+<details class="note" markdown="1">
 <summary>Answer</summary>
-<p>Each has 17 protons. Neutral ³⁵Cl has 18 neutrons and 17 electrons. ³⁷Cl⁻ has 20 neutrons and 18 electrons. The charge affects only the electron count.</p>
+
+| Atom or ion | Protons | Neutrons | Electrons |
+|---|---:|---:|---:|
+| $^{35}_{17}\mathrm{Cl}$ | 17 | 18 | 17 |
+| $^{37}_{17}\mathrm{Cl}^{-}$ | 17 | 20 | 18 |
+| $^{63}_{29}\mathrm{Cu}^{+}$ | 29 | 34 | 28 |
+| $^{33}_{16}\mathrm{S}^{2-}$ | 16 | 17 | 18 |
+
+In the last row, 16 protons identify S, $16+17=33$ gives the mass number, and $16-18=-2$ gives the charge. May/June 2024 Paper 41 Q2 awards separate marks in this row for the two numbers in their correct positions, the element symbol and the charge.
+
 </details>
 
 ### 2.2.5 The Electron Shell Model
@@ -189,18 +200,11 @@ The negative sign in the upper right indicates that this chlorine atom has **gai
 ### 2.3.3 Why Chemical Properties Are Identical — A Deeper Explanation
 *Syllabus 2.3.3 (Supplement)*
 
-The fact that isotopes have **identical chemical properties** has a profound physical reason:
+**Model explanation.** Isotopes of the same element have the **same number of electrons** and therefore the **same electronic configuration**. This gives them the **same chemical properties**.
 
-The essence of a chemical reaction is the **interaction between extranuclear electrons**. Isotopes have **exactly the same**:
+Neutral atoms have one electron for each proton, so the same proton number gives the same electron count. The different neutron counts distinguish the isotopes.
 
-1. **Number of protons** (which determines the nuclear charge)
-2. **Number of electrons** (in the case of neutral atoms)
-3. **Electron configuration** (the shell structure is identical; **this is the mark point**)
-> **There is only one mark point**: `same electronic configuration`. Of the three items above, only item 3 states it; items 1-2 (protons, electrons) are intermediate links, so **do not offer them as three separate reasons**.
-> The distractors are set exactly here: `they have the same number of electrons as protons`, `they have the same number of protons` (`0620_s24_ms_21` Q6 = C; `0620_w24_ms_22` Q3).
-> Write it as a chain: same nuclear charge -> same number of electrons and therefore the **same electronic configuration** -> same chemical properties.
-
-Therefore isotopes of the same element have the **same chemical properties** — they have the **same number of electrons** and therefore the **same electronic configuration**.
+**Exam example.** February/March 2020 Paper 22 Q5 accepts the option that gives the same number of outer-shell electrons. In structured answers, explain the link between electron count and electronic configuration. The mark allocation depends on the question's mark scheme.
 
 ### 2.3.4 Why Physical Properties Differ
 *Syllabus No separate clause (2.3 has only four items); extension*
@@ -290,8 +294,8 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 
 **The core of a dot-and-cross diagram**: using dots and crosses to represent electrons from different atoms, clearly showing the **transfer process** and the final electron configuration of each ion. The brilliance of this diagrammatic method is that it shows not only the result but also the **origin and destination of the electrons**.
 
-- Draw **only the outer shell** of each atom or ion
-- Put each ion in **square brackets** with its charge written outside, e.g. $[\text{Na}]^+$ and $[\text{Cl}]^-$
+- **Follow the shell instruction.** The NaCl, MgO and MgCl₂ sketches show the outer shells. In a completion question, keep any shells already drawn and add the missing electrons.
+- Put each ion in **square brackets** with its charge written outside, e.g. $[\text{Na}]^+$ and $[\text{Cl}]^-$.
 
 **Supplement 2.4.6 — MgO.** Transfer need not be one electron per atom. Mg ($2,8,2$) loses two and O ($2,6$) gains two, giving a 1:1 ion ratio.
 
@@ -305,31 +309,33 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 [   ××   ]     [   ••   ]    [   ••   ]
 ~~~
 
-**Dot-and-cross check.** Core: draw the ions in LiF from scratch, including brackets and charges. Supplement: complete the diagram for MgF₂. The inner electrons are shown below each symbol inside the brackets. Add the outer electrons around each symbol and the charges outside the brackets. Use dots for electrons originally on F and crosses for those originally on Mg.
+**Core check.** Draw the outer shells of the ions in LiF. Include square brackets and charges. Use crosses for electrons originally on Li and dots for electrons originally on F.
+
+<details class="note" markdown="1">
+<summary>LiF answer</summary>
+
+Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transferred cross.
 
 ~~~text
-    [        ]...       [        ]...       [        ]...
-    [   F    ]          [   Mg   ]          [   F    ]
-    [  (••)  ]          [  (××)  ]          [  (••)  ]
-    [        ]          [        ]          [        ]
+[ × Li × ]⁺   [    ••    ]⁻
+              [ •• F •×  ]
+              [    ••    ]
 ~~~
 
-<details class="note">
-<summary>Answer</summary>
-<p>Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transferred cross. In MgF₂, the new outer shell of Mg²⁺ has eight crosses and each F⁻ has seven dots and one cross. Show one ion with charge 2+ and two with charge 1−.</p>
 </details>
 
-**Completed outer shells.** If the question has already drawn inner shells, retain them in your diagram.
+**Supplement check.** Complete the MgF₂ diagram. Keep the two electrons already shown on each inner shell. Add the outer-shell electrons and write each charge outside its brackets. Use dots for electrons originally on F and crosses for electrons originally on Mg.
 
-~~~text
-LiF  [ × Li × ]⁺   [    ••    ]⁻
-                   [ •• F •×  ]
-                   [    ••    ]
+![Three bracketed ions labelled F, Mg and F, each with two inner electrons, an empty outer shell and a blank for its charge](assets/images/topic2-dot-cross-mgf2-question.svg)
 
-MgF₂ [    ••    ]⁻ [    ××    ]²⁺ [    ••    ]⁻
-     [ •• F •×  ]  [ ×× Mg ×× ]   [ •• F •×  ]
-     [    ••    ]  [    ××    ]   [    ••    ]
-~~~
+<details class="note" markdown="1">
+<summary>MgF₂ answer</summary>
+
+Each ion has two electrons in its inner shell and eight in its outer shell. The outer shell of Mg²⁺ has eight crosses. Each F⁻ has seven dots and one transferred cross in its outer shell. The charges are −, 2+ and − from left to right.
+
+![Completed F⁻, Mg²⁺ and F⁻ ions. Each retains its two inner electrons. The outer shells have seven dots and one cross on each F⁻ and eight crosses on Mg²⁺](assets/images/topic2-dot-cross-mgf2-answer.svg)
+
+</details>
 
 ### 2.4.4 The Giant Ionic Lattice Structure
 *Syllabus 2.4.5 (Supplement)*
@@ -426,30 +432,33 @@ When drawing dot-and-cross diagrams for covalent molecules, the following core p
 <p>In both diagrams, draw three shared pairs, each containing one electron from N and one from its neighbour. Nitrogen retains one lone pair. H has no lone pairs. Each F in NF₃ retains three lone pairs.</p>
 </details>
 
-After the check, compare these six Core diagrams.
+**Core diagrams.** The H₂ example shows one shared pair. In these five diagrams, each overlap holds a shared pair for a single bond. The marks outside the overlaps are lone pairs.
+
+![Outer-shell diagrams for Cl₂, HCl, H₂O, NH₃ and CH₄. Each Cl has three lone pairs, the O in H₂O has two, the N in NH₃ has one and the C in CH₄ has none](assets/images/topic2-dot-cross-core.svg)
 
 ~~~text
-Core
-H₂     H[•×]H
-Cl₂    (•• •• ••)Cl[•×]Cl(×× ×× ××)
-H₂O    H[×•]O(•• ••)[•×]H
-CH₄            H
-              [×•]
-        H[×•] C [•×]H
-              [•×]
-               H
-NH₃    H[×•] N(••) [•×]H
-              [•×]
-               H
-HCl    H[×•]Cl(•• •• ••)
-
 NF₃ transfer check (• from N, × from F)
                     F(×× ×× ××)
                         [×•]
    (×× ×× ××)F[×•] N(••) [•×]F(×× ×× ××)
 ~~~
 
-**Supplement.** A double bond has two shared pairs, as in O₂, and a triple bond has three, as in N₂. Draw O₂ and count the lone pairs on each oxygen before checking CO₂ and C₂H₄. The backbone of CH₃OH is H₃C–O–H.
+**Supplement.** A double bond has two shared pairs, as in O₂. A triple bond has three, as in N₂.
+
+**Paper 4 practice.** Complete the dot-and-cross diagram of O₂. Show only the outer-shell electrons. Use dots for electrons from one O atom and crosses for electrons from the other.
+
+![Two overlapping outer shells, each labelled O, with no electrons drawn](assets/images/topic2-dot-cross-o2-question.svg)
+
+<details class="note" markdown="1">
+<summary>O₂ answer</summary>
+
+Put two dots and two crosses in the overlap to show the two shared pairs. Put two lone pairs on each oxygen outside the overlap. May/June 2024 Paper 43 Q3(a)(ii) awards one mark for the double bond and one for the four non-bonding electrons on each O atom.
+
+![O₂ with two dots and two crosses in the overlap, four dots outside the overlap on the left and four crosses outside it on the right](assets/images/topic2-dot-cross-o2-answer.svg)
+
+</details>
+
+The backbone of CH₃OH is H₃C–O–H.
 
 ~~~text
 Supplement
@@ -463,7 +472,6 @@ C₂H₄           H          H
                C [•× •×] C
               [•○]      [×○]
                H          H
-O₂     (•• ••)O[•× •×]O(×× ××)
 CO₂    (×× ××)O[×• ×•]C[•○ •○]O(○○ ○○)
 N₂      (••)N[•× •× •×]N(××)
 ~~~
@@ -561,25 +569,21 @@ Diamond and graphite are both elemental carbon; their different structures and m
 
 ---
 
-**Supplement check.** Letters A–I mark unlabelled sites in a fragment of the SiO₂ network. Lines at the edge continue into the rest of the network. Use the bonds at each site to identify Si and O. Why can't the formula be obtained by counting atoms in this fragment?
+**Supplement check.** A–I mark atom sites in a fragment of the SiO₂ network. Each solid line leading from a site is a bond. A dashed continuation beyond the frame indicates that the same bond leads to an atom outside the view. Count the bonds at each site to identify Si and O. Explain how the whole network gives the ratio in SiO₂.
 
-~~~text
-        |
-     -- A --
-        |
-        B
-        |
-        C -- D -- E --
-       / \       / \
-      F   G
-      |   |
-   -- H   I --
-     / \ / \
-~~~
+![SiO₂ network fragment with sites A–I. Dashed lines beyond the frame show where a bond continues to a site outside the view](assets/images/topic2-silica-network.svg)
 
 <details class="note">
 <summary>Answer</summary>
 <p>A, C, E, H and I are Si, each with four bonds. B, D, F and G are O, each with two. In the whole network each Si has four O neighbours and each O is shared between two Si atoms, giving Si:O = 1:2. The crop omits atoms beyond the edges.</p>
+</details>
+
+**Paper 4 practice.** Explain why graphite has a much higher melting point than carbon monoxide, CO. Refer to the structure of graphite, the attractions between particles in both substances, and the energy needed to overcome them.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Graphite has a giant covalent structure with strong covalent bonds between carbon atoms within the layers. Carbon monoxide consists of simple molecules with weaker intermolecular attractions. Less energy is needed to overcome the attractions between CO molecules than to disrupt the strong covalent network in graphite.</p>
+<p>May/June 2024 Paper 43 Q3(a)(iv) credits graphite's giant covalent structure, attractions between CO molecules, and their relative weakness.</p>
 </details>
 
 ## 2.7 Metallic Bonding
@@ -610,6 +614,28 @@ The theoretical model for metallic bonding is called the **Sea of Electrons Mode
 | Mg | Electrostatic attraction between positive ions and delocalised electrons | Delocalised electrons |
 
 When Br₂ boils, the weak attractions **between Br₂ molecules** are overcome.
+
+**Paper 4 practice.** Complete the missing entries for the particles involved in strong bonding. Give the symbol and particle type for each entry requested.
+
+| Substance | Type of strong bonding | Symbols of particles involved | Particle types |
+|---|---|---|---|
+| NaCl | Ionic | Na⁺ and Cl⁻ | Ions |
+| Br₂ | … | … | … |
+| Mg | … | … and e⁻ | Ions and electrons |
+| SiO₂ | Covalent | … and … | … |
+
+<details class="note" markdown="1">
+<summary>Answer</summary>
+
+| Substance | Type of strong bonding | Symbols of particles involved | Particle types |
+|---|---|---|---|
+| Br₂ | Covalent | Br and Br | Atoms |
+| Mg | Metallic | Mg²⁺ and e⁻ | Positive ions and delocalised electrons |
+| SiO₂ | Covalent | Si and O | Atoms |
+
+In Br₂, the strong covalent bond joins two Br atoms within each molecule. The Si–O bonds extend throughout the network. The table follows the skills tested in May/June 2026 Paper 42 Q2(a)(i).
+
+</details>
 
 ### 2.7.2 Structural Explanation of Metallic Properties
 *Syllabus 2.7.2 (Supplement); the Core properties comparison appears in a separate 9.1.1 note below.*
@@ -644,10 +670,10 @@ When an external force is applied to a metal, the **layers of positive ions can 
 | --- | --- |
 | Distinguish an element, a compound and a mixture from particle diagrams. Identify the different kinds of particles, then inspect their composition (Core 2.1.1) | Describe the differences between elements, compounds and mixtures (Core 2.1.1) |
 | Relative charge and mass of proton, neutron, electron | State relative charges and masses; define proton number and nucleon number; complete a particle table |
-| Deduce proton, neutron and electron counts from nuclide notation and charge (Core 2.2.3–4, 2.3.2) | Complete a particle table for atoms and ions. Subtract proton number from mass number for neutrons and adjust the electron count for the charge (Core 2.2.3–4, 2.3.2) |
+| Deduce proton, neutron and electron counts from nuclide notation and charge (Core 2.2.3–4, 2.3.2) | Complete a particle table in both directions. Find particle counts from an atom or ion symbol, or use the counts to write its full symbol (Core 2.2.3–4, 2.3.2) |
 | Electronic configuration ($Z$ = 1–20); group and period from it | Give the electronic configuration; link outer electrons to group and shells to period |
-| Identify isotopes (Core 2.3.1–2) and select the electronic explanation for their identical chemical properties (Supplement 2.3.3) | Define isotopes (Core 2.3.1). Explain their identical chemical properties using their identical electronic configurations and calculate $A_r$ from relative isotopic masses and abundances (Supplement 2.3.3–4) |
-| Identify the structure type from properties and select the forces overcome during melting (Supplement 2.4.7, 2.5.5) | Explain melting-point differences using strong electrostatic attractions between ions and weak intermolecular forces between simple molecules (Supplement 2.4.7, 2.5.5) |
+| Identify isotopes (Core 2.3.1–2) and select the electronic explanation for their identical chemical properties (Supplement 2.3.3) | Define isotopes (Core 2.3.1). Explain their identical chemical properties using the same electron count and therefore the same electronic configuration. Calculate $A_r$ from relative isotopic masses and abundances (Supplement 2.3.3–4) |
+| Identify the structure type from properties and select the forces overcome during melting (Supplement 2.4.7, 2.5.5) | Explain melting-point differences by comparing the strong attractions in an ionic or giant covalent structure with the weak attractions between simple molecules (Supplement 2.4.7, 2.5.5) |
 | Which substance conducts (solid / molten / aqueous) | Explain why ionic compounds conduct when molten or aqueous but not when solid |
 | Select a dot-and-cross diagram by checking shared pairs and lone pairs. For example, each C=O double bond in CO₂ has two shared pairs (Supplement 2.5.4) | Draw dot-and-cross diagrams for ions formed from Groups I and VII and for H₂, Cl₂, H₂O, CH₄, NH₃ and HCl (Core 2.4.3, 2.5.2). Practise other metal and non-metal ions and CH₃OH, C₂H₄, O₂, CO₂ and N₂ for Supplement (2.4.6, 2.5.4). Label the charges on ions. |
 | Write the formula of an ionic compound | Deduce the formula from ion charges or from a diagram; describe the formation of ions and ionic bonds |

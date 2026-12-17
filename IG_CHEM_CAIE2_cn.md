@@ -96,27 +96,41 @@ $$N = A - Z$$
 ### 2.2.4 核素表示法 (Nuclide Notation)
 *考纲 2.3.2（Core）*
 
-**读符号。** 左下角 Z 给出质子数，左上角 A 减 Z 给出中子数。右上角无电荷时电子数等于 Z。³⁵Cl⁻ 有 17 个质子、18 个中子、18 个电子。
+**读符号。** $X$ 是元素符号。左上角 $A$ 是质量数，等于质子数与中子数之和。左下角 $Z$ 是质子数，用来确定元素。离子的电荷 $q$ 写在右上角，数字在前、正负号在后，例如 $2-$ 或 $2+$。电荷大小为 1 时只写 $+$ 或 $-$，中性原子的右上角留空。
 
-**Read the notation.** Lower left Z gives protons and upper left A minus Z gives neutrons. A neutral atom has Z electrons. ³⁵Cl⁻ has 17 protons, 18 neutrons and 18 electrons.
+**Read the notation.** $X$ is the element symbol. The upper-left mass number $A$ counts protons and neutrons. The lower-left proton number $Z$ identifies the element. For an ion, write the charge $q$ at the upper right, with the magnitude before the sign, as in $2-$ or $2+$. Write a single charge as $+$ or $-$. Leave the upper right blank for a neutral atom.
 
-$$^{A}_{Z}\text{X}$$
-例如 $^{12}_{6}\text{C}$ 表示：
-- 质子数 = $6$（因此是碳元素）
-- 质量数 = $12$
-- 中子数 = $12 - 6 = 6$
-For example, $^{12}_{6}\text{C}$ indicates:
+$${}^{A}_{Z}\mathrm{X} \qquad {}^{A}_{Z}\mathrm{X}^{q}$$
 
+中子数是 $A-Z$。中性原子的电子数等于 $Z$，单原子离子的电荷数等于质子数减电子数。例如 $^{12}_{6}\mathrm{C}$ 有 6 个质子、6 个中子、6 个电子。
 
-- Number of protons = $6$ (therefore it is the element carbon)
-- Mass number = $12$
-- Number of neutrons = $12 - 6 = 6$
+Find neutrons from $A-Z$. A neutral atom has $Z$ electrons. For a monatomic ion, subtract the electron count from the proton count to find the charge. For example, $^{12}_{6}\mathrm{C}$ has 6 protons, 6 neutrons and 6 electrons.
 
-**Core 自测｜读原子与离子符号。** 对比中性的 ³⁵Cl 原子与 ³⁷Cl⁻。两者的质子数、中子数、电子数各是多少？
+**Core 自测。** 补出前三行的粒子数，再根据最后一行的粒子数写出完整的离子符号。
 
-<details class="note">
+**Core check.** Complete the particle counts, then use the counts in the last row to write the full ion symbol.
+
+| 原子或离子 Atom or ion | 质子 Protons | 中子 Neutrons | 电子 Electrons |
+|---|---:|---:|---:|
+| $^{35}_{17}\mathrm{Cl}$ | … | … | … |
+| $^{37}_{17}\mathrm{Cl}^{-}$ | … | … | … |
+| $^{63}_{29}\mathrm{Cu}^{+}$ | … | … | … |
+| … | 16 | 17 | 18 |
+
+<details class="note" markdown="1">
 <summary>参考答案</summary>
-<p>两者各有 17 个质子。³⁵Cl 有 18 个中子和 17 个电子，³⁷Cl⁻ 有 20 个中子和 18 个电子。离子电荷只影响电子数。</p>
+
+| 原子或离子 Atom or ion | 质子 Protons | 中子 Neutrons | 电子 Electrons |
+|---|---:|---:|---:|
+| $^{35}_{17}\mathrm{Cl}$ | 17 | 18 | 17 |
+| $^{37}_{17}\mathrm{Cl}^{-}$ | 17 | 20 | 18 |
+| $^{63}_{29}\mathrm{Cu}^{+}$ | 29 | 34 | 28 |
+| $^{33}_{16}\mathrm{S}^{2-}$ | 16 | 17 | 18 |
+
+最后一行中，16 个质子确定元素为 S，质量数是 $16+17=33$，电荷数是 $16-18=-2$。2024 年 5/6 月 Paper 41 Q2 对这一行的质量数和质子数及其位置、元素符号、电荷分别给分。
+
+In the last row, 16 protons identify S, $16+17=33$ gives the mass number, and $16-18=-2$ gives the charge. May/June 2024 Paper 41 Q2 awards separate marks in this row for the two numbers in their correct positions, the element symbol and the charge.
+
 </details>
 
 ### 2.2.5 电子壳层模型 (The Electron Shell Model)
@@ -226,23 +240,18 @@ The negative sign in the upper right indicates that this chlorine atom has **gai
 
 ### 2.3.3 化学性质相同的原因——深层解释 (Why Chemical Properties Are Identical — A Deeper Explanation)
 *考纲 2.3.3（Supplement）*
-同位素的**化学性质完全相同**，这一事实具有深刻的物理原因：
-The fact that isotopes have **identical chemical properties** has a profound physical reason:
-化学反应的实质是**核外电子之间的相互作用**。同位素具有**完全相同**的：
-1. **质子数**（决定了核电荷数）
-2. **电子数**（中性原子时）
-3. **电子排布**（电子壳层结构完全相同；**这一条才是给分点**）
-> **给分点只有一个**：`same electronic configuration`。上面三条里只有第 3 条是它的正确表述，前两条（质子数、电子数）只是推导链的中间环节，**不要并列报成三个理由**。
-> 真题干扰项就设在这里：`they have the same number of electrons as protons`、`they have the same number of protons`（`0620_s24_ms_21` Q6 答 C；`0620_w24_ms_22` Q3）。
-> 答题把因果链写成：核电荷相同 → 电子数与**电子排布**相同 → 化学性质相同。
-The essence of a chemical reaction is the **interaction between extranuclear electrons**. Isotopes have **exactly the same**:
-因此，同位素具有**相同的化学性质**——它们具有相同的电子数，因而具有相同的电子排布。
-1. **Number of protons** (which determines the nuclear charge)
-2. **Number of electrons** (in the case of neutral atoms)
-3. **Electron configuration** (the shell structure is identical)
 
+**答题示例。** 同一元素的同位素具有**相同的电子数**，因此**电子排布相同**，所以**化学性质相同**。
 
-Therefore isotopes of the same element have the **same chemical properties** — they have the **same number of electrons** and therefore the **same electronic configuration**.
+**Model explanation.** Isotopes of the same element have the **same number of electrons** and therefore the **same electronic configuration**. This gives them the **same chemical properties**.
+
+中性原子的质子数等于电子数，所以质子数相同的同位素原子具有相同的电子数。中子数不同是它们之间的区别。
+
+Neutral atoms have one electron for each proton, so the same proton number gives the same electron count. The different neutron counts distinguish the isotopes.
+
+**真题示例。** 2020 年 2/3 月 Paper 22 Q5 的正确选项写的是「最外层电子数相同」。结构题要写清电子数与电子排布之间的因果关系，具体得分看该题评分细则。
+
+**Exam example.** February/March 2020 Paper 22 Q5 accepts the option that gives the same number of outer-shell electrons. In structured answers, explain the link between electron count and electronic configuration. The mark allocation depends on the question's mark scheme.
 
 ### 2.3.4 物理性质不同的原因 (Why Physical Properties Differ)
 *考纲 无独立条款（2.3 只有 4 条）；属拓展*
@@ -340,10 +349,8 @@ Chlorine ($2,8,7$) has 7 outer-shell electrons and tends to gain 1 → forms $\t
 An electron transfers from sodium to chlorine, and both ions achieve a **stable electron configuration**.
 **点叉图（Dot-and-Cross Diagram）** 的核心：用点和叉分别表示不同原子提供的电子，清晰展示电子的**转移过程**和最终各离子的电子排布。这种图示法的精髓在于它不仅展示了结果，更展示了**电子的来源和去向**。
 **The core of a dot-and-cross diagram**: using dots and crosses to represent electrons from different atoms, clearly showing the **transfer process** and the final electron configuration of each ion. The brilliance of this diagrammatic method is that it shows not only the result but also the **origin and destination of the electrons**.
-- 只画出每个原子或离子的**最外层**电子
-- 将每个离子写在**方括号**内，电荷标在括号右上角，如 $[\text{Na}]^+$、$[\text{Cl}]^-$
-- Draw **only the outer shell** of each atom or ion
-- Put each ion in **square brackets** with its charge written outside, e.g. $[\text{Na}]^+$ and $[\text{Cl}]^-$
+- **按题目要求画电子层。** NaCl、MgO 和 MgCl₂ 的示意图只显示外层。遇到补图题，保留题目已画出的电子层，再补上缺少的电子。**Follow the shell instruction.** The NaCl, MgO and MgCl₂ sketches show the outer shells. In a completion question, keep any shells already drawn and add the missing electrons.
+- 将每个离子画在**方括号**内，电荷标在括号右上角，如 $[\text{Na}]^+$、$[\text{Cl}]^-$。Put each ion in **square brackets** with its charge written outside, e.g. $[\text{Na}]^+$ and $[\text{Cl}]^-$.
 
 **Supplement 2.4.6｜MgO 示例。** 并非每个原子只转移一个电子。Mg（$2,8,2$）失去两个电子，O（$2,6$）得到两个电子，离子数仍为 1:1。
 
@@ -359,37 +366,41 @@ An electron transfers from sodium to chlorine, and both ions achieve a **stable 
 [   ××   ]     [   ••   ]    [   ••   ]
 ~~~
 
-**点叉图自测。** Core：从空白画出 LiF 中的离子，同时显示带电粒子的括号和电荷。Supplement：为 MgF₂ 补图。括号内下方已标出各离子的内层电子，围绕离子符号补外层，在方括号外添电荷。F 原子原有的外层电子用点，Mg 原有的电子用叉。
-**Dot-and-cross check.** Core: draw the ions in LiF from scratch, including brackets and charges. Supplement: complete the diagram for MgF₂. The inner electrons are shown below each symbol inside the brackets. Add the outer electrons around each symbol and the charges outside the brackets. Use dots for electrons originally on F and crosses for those originally on Mg.
+**Core 自测。** 画出 LiF 中两个离子的最外层电子，并标出方括号和电荷。Li 原有的电子用叉，F 原有的电子用点。
+
+**Core check.** Draw the outer shells of the ions in LiF. Include square brackets and charges. Use crosses for electrons originally on Li and dots for electrons originally on F.
+
+<details class="note" markdown="1">
+<summary>LiF 答案／Answer</summary>
+
+Li⁺ 的最外层有两个电子，F⁻ 的最外层有七个点和一个转入的叉。
+
+Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transferred cross.
 
 ~~~text
-    [        ]...       [        ]...       [        ]...
-    [   F    ]          [   Mg   ]          [   F    ]
-    [  (••)  ]          [  (××)  ]          [  (••)  ]
-    [        ]          [        ]          [        ]
+[ × Li × ]⁺   [    ••    ]⁻
+              [ •• F •×  ]
+              [    ••    ]
 ~~~
 
-<details class="note">
-<summary>参考答案</summary>
-<p>Li⁺ 外层有 2 个电子，F⁻ 外层有七个点和一个转入的叉。Mg²⁺ 的新外层有八个叉，两个 F⁻ 各有七点一叉。标 [Mg]²⁺ 和两个 [F]⁻，按要求画出外层。</p>
 </details>
 
-<details class="note">
-<summary>Answer</summary>
-<p>Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transferred cross. In MgF₂, the new outer shell of Mg²⁺ has eight crosses and each F⁻ has seven dots and one cross. Show one ion with charge 2+ and two with charge 1−.</p>
+**Supplement 自测。** 完成 MgF₂ 点叉图。保留每个内层已画出的两个电子，补出外层电子，并在方括号外写出各离子的电荷。F 原有的电子用点，Mg 原有的电子用叉。
+
+**Supplement check.** Complete the MgF₂ diagram. Keep the two electrons already shown on each inner shell. Add the outer-shell electrons and write each charge outside its brackets. Use dots for electrons originally on F and crosses for electrons originally on Mg.
+
+![三个带方括号的离子标为 F、Mg、F。各图已画两个内层电子，外层和电荷留空](assets/images/topic2-dot-cross-mgf2-question.svg)
+
+<details class="note" markdown="1">
+<summary>MgF₂ 答案／Answer</summary>
+
+每个离子有两个内层电子和八个外层电子。Mg²⁺ 的外层有八个叉。每个 F⁻ 的外层有七个点和一个转入的叉。从左到右的电荷标记为 −、2+、−。
+
+Each ion has two electrons in its inner shell and eight in its outer shell. The outer shell of Mg²⁺ has eight crosses. Each F⁻ has seven dots and one transferred cross in its outer shell. The charges are −, 2+ and − from left to right.
+
+![完整的 F⁻、Mg²⁺、F⁻。每个离子保留两个内层电子，F⁻ 外层各有七点一叉，Mg²⁺ 外层有八个叉](assets/images/topic2-dot-cross-mgf2-answer.svg)
+
 </details>
-
-**成图／Completed answers（只显示各离子的最外层；若题已画内层，保留题图）。**
-
-~~~text
-LiF  [ × Li × ]⁺   [    ••    ]⁻
-                   [ •• F •×  ]
-                   [    ••    ]
-
-MgF₂ [    ••    ]⁻ [    ××    ]²⁺ [    ••    ]⁻
-     [ •• F •×  ]  [ ×× Mg ×× ]   [ •• F •×  ]
-     [    ••    ]  [    ××    ]   [    ••    ]
-~~~
 
 ### 2.4.4 离子化合物的巨晶格结构 (The Giant Ionic Lattice Structure)
 *考纲 2.4.5（Supplement）*
@@ -511,32 +522,41 @@ When drawing dot-and-cross diagrams for covalent molecules, the following core p
 <p>In both diagrams, draw three shared pairs, each containing one electron from N and one from its neighbour. Nitrogen retains one lone pair. H has no lone pairs. Each F in NF₃ retains three lone pairs.</p>
 </details>
 
-先完成上面的自测，再核对六个 Core 分子的成图。
-After the check, compare these six Core diagrams. NF₃ is transfer practice with information supplied; its completed text key is given below (each F retains three lone pairs).
+**Core 成图。** 前面的 H₂ 图显示一对共用电子。以下五个分子图中，每个重叠区内的一对共用电子形成一个单键，重叠区外成对的电子为孤对。
+
+**Core diagrams.** The H₂ example shows one shared pair. In these five diagrams, each overlap holds a shared pair for a single bond. The marks outside the overlaps are lone pairs.
+
+![Cl₂、HCl、H₂O、NH₃ 和 CH₄ 的外层点叉图。各 Cl 有三对孤对，水中的 O 有两对，氨中的 N 有一对，甲烷中的 C 无孤对](assets/images/topic2-dot-cross-core.svg)
 
 ~~~text
-Core
-H₂     H[•×]H
-Cl₂    (•• •• ••)Cl[•×]Cl(×× ×× ××)
-H₂O    H[×•]O(•• ••)[•×]H
-CH₄            H
-              [×•]
-        H[×•] C [•×]H
-              [•×]
-               H
-NH₃    H[×•] N(••) [•×]H
-              [•×]
-               H
-HCl    H[×•]Cl(•• •• ••)
-
 NF₃ transfer check / 迁移练习（• from N, × from F）
                     F(×× ×× ××)
                         [×•]
    (×× ×× ××)F[×•] N(••) [•×]F(×× ×× ××)
 ~~~
 
-**Supplement｜增加共用电子对。** 双键有两对共用电子，例如 O₂ 的 O=O。三键有三对，例如 N₂ 的 N≡N。先画 O₂，检查每个 O 还有多少孤对，再看 CO₂ 和 C₂H₄。CH₃OH 的骨架是 H₃C–O–H。
-**Supplement.** A double bond has two shared pairs, as in O₂, and a triple bond has three, as in N₂. Draw O₂ and count the lone pairs on each oxygen before checking CO₂ and C₂H₄. The backbone of CH₃OH is H₃C–O–H.
+**Supplement。** 双键有两对共用电子，例如 O₂ 的 O=O。三键有三对，例如 N₂ 的 N≡N。
+
+**Supplement.** A double bond has two shared pairs, as in O₂. A triple bond has three, as in N₂.
+
+**Paper 4 练习。** 在题给的两个圆圈中补全 O₂ 的点叉图。只画最外层电子，用点和叉区分来自两个 O 原子的电子。
+
+**Paper 4 practice.** Complete the dot-and-cross diagram of O₂. Show only the outer-shell electrons. Use dots for electrons from one O atom and crosses for electrons from the other.
+
+![两个相互重叠的外层圆圈，各标一个 O，电子留空](assets/images/topic2-dot-cross-o2-question.svg)
+
+<details class="note" markdown="1">
+<summary>O₂ 答案／Answer</summary>
+
+重叠区有两点两叉，表示两对共用电子，每个 O 在重叠区外各有两对孤对。2024 年 5/6 月 Paper 43 Q3(a)(ii) 的双键给一分，两个 O 各画对四个非成键电子给另一分。
+
+Put two dots and two crosses in the overlap to show the two shared pairs. Put two lone pairs on each oxygen outside the overlap. May/June 2024 Paper 43 Q3(a)(ii) awards one mark for the double bond and one for the four non-bonding electrons on each O atom.
+
+![完整 O₂ 点叉图，重叠区内两点两叉，左侧外层有四个点，右侧外层有四个叉](assets/images/topic2-dot-cross-o2-answer.svg)
+
+</details>
+
+CH₃OH 的骨架是 H₃C–O–H。The backbone of CH₃OH is H₃C–O–H.
 
 ~~~text
 Supplement
@@ -550,7 +570,6 @@ C₂H₄           H          H
                C [•× •×] C
               [•○]      [×○]
                H          H
-O₂     (•• ••)O[•× •×]O(×× ××)
 CO₂    (×× ××)O[×• ×•]C[•○ •○]O(○○ ○○)
 N₂      (••)N[•× •× •×]N(××)
 ~~~
@@ -668,22 +687,11 @@ C---C---C                        C       C
 
 ---
 
-**Supplement 自测｜读 SiO₂ 局部网络。** A–I 是待填位置，画面边缘的线继续连向图外。根据每个位置连接几条键，填入 Si 或 O。为什么不能用这一截的粒子数写化学式？
-**Supplement check.** Letters A–I mark unlabelled sites in a fragment of the SiO₂ network. Lines at the edge continue into the rest of the network. Use the bonds at each site to identify Si and O. Why can't the formula be obtained by counting atoms in this fragment?
+**Supplement 自测。** A–I 是 SiO₂ 局部网络中的原子位置。每条从原子引出的实线代表一条键，边框外的虚线表示同一条键连到图外原子。数出每个位置的键数来辨认 Si 和 O，再说明整个网络中 Si 与 O 的个数比。
 
-~~~text
-        |
-     -- A --
-        |
-        B
-        |
-        C -- D -- E --
-       / \       / \
-      F   G
-      |   |
-   -- H   I --
-     / \ / \
-~~~
+**Supplement check.** A–I mark atom sites in a fragment of the SiO₂ network. Each solid line leading from a site is a bond. A dashed continuation beyond the frame indicates that the same bond leads to an atom outside the view. Count the bonds at each site to identify Si and O. Explain how the whole network gives the ratio in SiO₂.
+
+![SiO₂ 局部网络中标出了 A–I，边框外的虚线标明哪些键连到图外原子](assets/images/topic2-silica-network.svg)
 
 <details class="note">
 <summary>参考答案</summary>
@@ -693,6 +701,18 @@ C---C---C                        C       C
 <details class="note">
 <summary>Answer</summary>
 <p>A, C, E, H and I are Si, each with four bonds. B, D, F and G are O, each with two. In the whole network each Si has four O neighbours and each O is shared between two Si atoms, giving Si:O = 1:2. The crop omits atoms beyond the edges.</p>
+</details>
+
+**Paper 4 练习。** 解释为什么石墨的熔点远高于一氧化碳 CO。写出石墨的结构、两种物质粒子之间的作用力，以及克服这些作用力所需能量的差异。
+
+**Paper 4 practice.** Explain why graphite has a much higher melting point than carbon monoxide, CO. Refer to the structure of graphite, the attractions between particles in both substances, and the energy needed to overcome them.
+
+<details class="note">
+<summary>参考答案／Answer</summary>
+<p>石墨是巨型共价结构，每层的碳原子之间有强共价键。一氧化碳由简单分子组成，分子间的作用力较弱。克服 CO 分子间作用力所需的能量比破坏石墨中强共价键所需的能量少。</p>
+<p>Graphite has a giant covalent structure with strong covalent bonds between carbon atoms within the layers. Carbon monoxide consists of simple molecules with weaker intermolecular attractions. Less energy is needed to overcome the attractions between CO molecules than to disrupt the strong covalent network in graphite.</p>
+<p>2024 年 5/6 月 Paper 43 Q3(a)(iv) 分别考查石墨的巨型共价结构、CO 分子之间存在作用力，以及这种作用力相对较弱。</p>
+<p>May/June 2024 Paper 43 Q3(a)(iv) credits graphite's giant covalent structure, attractions between CO molecules, and their relative weakness.</p>
 </details>
 
 ## 2.7 金属键（Metallic Bonding）
@@ -736,8 +756,34 @@ The theoretical model for metallic bonding is called the **Sea of Electrons Mode
 | Graphite | C atoms covalently bonded within each layer | Delocalised electrons within the layers |
 | Mg | Electrostatic attraction between positive ions and delocalised electrons | Delocalised electrons |
 
-把 Br₂ 的沸腾解释与表中第一栏对照。沸腾时克服的是 **Br₂ 分子之间**的弱作用。
+表中列出了 Br₂ 分子内的共价键。沸腾时克服的是 **Br₂ 分子之间**的弱作用。
 When Br₂ boils, the weak attractions **between Br₂ molecules** are overcome.
+
+**Paper 4 练习。** 补出表中强键的类型、参与成键的粒子符号及粒子类型。
+
+**Paper 4 practice.** Complete the missing entries for the particles involved in strong bonding. Give the symbol and particle type for each entry requested.
+
+| 物质 Substance | 强键类型 Type of strong bonding | 粒子符号 Particle symbols | 粒子类型 Particle types |
+|---|---|---|---|
+| NaCl | 离子键 Ionic | Na⁺、Cl⁻ | 离子 Ions |
+| Br₂ | … | … | … |
+| Mg | … | …、e⁻ | 离子和电子 Ions and electrons |
+| SiO₂ | 共价键 Covalent | …、… | … |
+
+<details class="note" markdown="1">
+<summary>参考答案／Answer</summary>
+
+| 物质 Substance | 强键类型 Type of strong bonding | 粒子符号 Particle symbols | 粒子类型 Particle types |
+|---|---|---|---|
+| Br₂ | 共价键 Covalent | Br、Br | 原子 Atoms |
+| Mg | 金属键 Metallic | Mg²⁺、e⁻ | 正离子和离域电子 Positive ions and delocalised electrons |
+| SiO₂ | 共价键 Covalent | Si、O | 原子 Atoms |
+
+每个 Br₂ 分子的强共价键连接两个 Br 原子。Si–O 键遍布整个网络。本题练习的技能对应 2026 年 5/6 月 Paper 42 Q2(a)(i)。
+
+In Br₂, the strong covalent bond joins two Br atoms within each molecule. The Si–O bonds extend throughout the network. The table follows the skills tested in May/June 2026 Paper 42 Q2(a)(i).
+
+</details>
 
 ### 2.7.2 金属性质的结构解释 (Structural Explanation of Metallic Properties)
 *考纲 2.7.2（Supplement）；9.1.1 的性质比较见本节独立跨章卡。*
@@ -779,10 +825,10 @@ When an external force is applied to a metal, the **layers of positive ions can 
 | --- | --- |
 | 从粒子图判断单质、化合物或混合物，先数不同种粒子，再看每种粒子的组成（Core 2.1.1） | 描述单质、化合物与混合物的区别（Core 2.1.1） |
 | 质子、中子、电子的相对电荷与相对质量 | 说出相对电荷与相对质量；定义质子数与核子数；填写粒子表 |
-| 由核素符号和电荷推出质子、中子、电子数（Core 2.2.3–4、2.3.2） | 填写原子和离子的粒子数表。用质量数减质子数求中子数，按电荷调整电子数（Core 2.2.3–4、2.3.2） |
+| 由核素符号和电荷推出质子、中子、电子数（Core 2.2.3–4、2.3.2） | 填写原子和离子的粒子数表。既能由符号得出粒子数，也能由粒子数反写完整符号（Core 2.2.3–4、2.3.2） |
 | 电子排布（$Z$ = 1–20）；由此判断族与周期 | 写出电子排布；把最外层电子与族、电子层与周期对应起来 |
-| 识别同位素（Core 2.3.1–2），选择能用电子排布解释同位素化学性质相同的陈述（Supplement 2.3.3） | 定义同位素（Core 2.3.1），用相同的电子排布解释化学性质相同，并用相对同位素质量和丰度计算 $A_r$（Supplement 2.3.3–4） |
-| 由性质判断结构类型，识别熔化时须克服的作用力（Supplement 2.4.7、2.5.5） | 解释离子晶体与简单分子的熔点差异，分别写出强离子间静电吸引和弱分子间作用力（Supplement 2.4.7、2.5.5） |
+| 识别同位素（Core 2.3.1–2），选择能用电子排布解释同位素化学性质相同的陈述（Supplement 2.3.3） | 定义同位素（Core 2.3.1），以「电子数相同，因此电子排布相同」解释化学性质相同。用相对同位素质量和丰度计算 $A_r$（Supplement 2.3.3–4） |
+| 由性质判断结构类型，识别熔化时须克服的作用力（Supplement 2.4.7、2.5.5） | 比较离子晶体或巨型共价结构中的强键与简单分子之间的弱作用力，解释熔点差异（Supplement 2.4.7、2.5.5） |
 | 哪种物质能导电（固态/熔融/水溶液） | 解释离子化合物熔融或溶于水时导电、固态时不导电 |
 | 选出正确的点叉图，检查共用电子对和孤对电子。例如 CO₂ 的每个 C=O 双键有两对共用电子（Supplement 2.5.4） | 画点叉图。第 I、VII 族形成的离子和 H₂、Cl₂、H₂O、CH₄、NH₃、HCl 属 Core（2.4.3、2.5.2）。其他金属与非金属形成的离子以及 CH₃OH、C₂H₄、O₂、CO₂、N₂ 属 Supplement（2.4.6、2.5.4）。离子图要标电荷。 |
 | 写出离子化合物的化学式 | 由离子电荷或图示推出化学式；描述离子与离子键的形成 |

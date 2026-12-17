@@ -33,6 +33,8 @@
 
 # TOPIC 1: States of Matter — 物质状态深度原理全解析
 
+用粒子模型描述固、液、气三态的粒子间距、排列和运动。判读加热与冷却曲线的斜段和平台，说明温度和压强如何影响气体体积，并用粒子运动解释扩散。
+
 ---
 
 ## 1.1 物质三态的定义性差异 (Defining Differences of the Three States)
@@ -71,19 +73,19 @@ In a solid, attractions hold particles near fixed positions, where the particles
 - **Mode of motion**: Particles only **vibrate** around fixed positions. Vibration amplitude increases with temperature.
 **宏观表现**：
 - **固定形状**：粒子不能在固体内自由换位，因此固体保持自身形状。
-- **固定体积**：粒子间距基本恒定，压缩性极小。
+- **体积一定**：在给定的温度和压强下，固体有一定的体积。粒子紧密排列，难以压缩。
 - **高密度**（通常）：粒子紧密堆积。
 - **通常扩散很慢**：在本模型中，粒子主要在固定位置附近振动。
 **Macroscopic manifestations**:
 - **Fixed shape**: Particles do not readily change positions in a solid, so it keeps its shape.
-- **Fixed volume**: Particle separation is essentially constant, with minimal compressibility.
+- **Definite volume**: At a given temperature and pressure, a solid has a definite volume. Its closely packed particles leave little room for compression.
 - **High density** (typically): Particles are densely packed.
 - **Usually very slow diffusion**: In this model particles mainly vibrate about fixed positions.
 
 ### 1.1.2 液态（Liquid）
 *考纲 1.1.1 / 1.1.2（Core）*
-熔化后，液体部分的粒子仍彼此靠近，并能相互滑动。
-Once enough of the solid has melted, the particles in its liquid portion remain close together but can move past one another.
+液态粒子彼此靠近，并能相互滑过。
+In a liquid, particles remain close together and can move past one another.
 **结构特征**：
 - **粒子间距**：粒子仍彼此靠近。
 - **排列方式**：粒子靠得近，但不保持晶体式的规则排列（random arrangement）。
@@ -93,10 +95,10 @@ Once enough of the solid has melted, the particles in its liquid portion remain 
 - **Arrangement**: Particles are close but do not keep a regular crystal-like arrangement.
 - **Mode of motion**: Particles move and can slide past one another.
 **宏观表现**：
-- **无固定形状，有固定体积**：粒子可以相对滑动，因此液体能**流动**并**适应容器形状**，但粒子不会逃逸到容器之外（除非蒸发）。
+- **无固定形状，体积一定**：液体能流动、能倒出，形状随它所占的那部分容器而变。粒子彼此靠近，因此液体在给定的温度和压强下有一定的体积。
 - **几乎不可压缩**：粒子彼此靠近，压缩空间很小。
 
-Liquids have a fixed volume in the simple model but take the shape of the part of the container they occupy. They are difficult to compress because their particles are already close together.
+At a given temperature and pressure liquids have a definite volume and take the shape of the part of the container they occupy. They are difficult to compress because their particles are already close together.
 
 ### 1.1.3 气态（Gas）
 *考纲 1.1.1 / 1.1.2（Core）*
@@ -111,32 +113,40 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 - **Arrangement**: **Completely disordered**—particles are randomly distributed anywhere in space, with no ordered structure whatsoever.
 - **Mode of motion**: Particles move rapidly in random directions. Between collisions they travel approximately in straight lines and may change direction after a collision.
 **Macroscopic manifestations**:
-- **No fixed shape, no fixed volume**: Gases will **fill any container**, regardless of its shape or volume.
+- **No fixed shape, no fixed volume**: A gas fills the space available to it in a closed container.
 - **Highly compressible**: Because there is extensive empty space between particles, applying pressure can dramatically reduce gas volume.
-- **Expansibility**: If constraints are removed, gases spontaneously diffuse into larger spaces.
 - **Low density**: Compared with the same substance as a solid or liquid under ordinary conditions, a gas has fewer particles per unit volume and generally less mass per unit volume. Particle number density counts particles; mass density is mass divided by volume.
 **宏观表现**：
-- **无固定形状，无固定体积**：气体会**充满任何容器**，无论容器的形状和体积如何。
+- **无固定形状，无固定体积**：气体会充满封闭容器内它能到达的空间。
 - **可压缩性极强**：因粒子间有大量空间，施加压强可以大幅减小气体体积。
-- **可膨胀性**：若移除约束，气体将自发扩散到更大的空间。
 - **低密度**：在通常条件下，同一物质处于气态时，单位体积内粒子较少，质量密度通常也较低。**粒子数密度**数的是每单位体积的粒子，**质量密度**是质量除以体积；用粒子数不能直接比较不同物质的质量密度。
 
-**Core 自测。** 在不看正文的情况下，用粒子间距、排列和运动三项比较固体与液体。冰熔化和食盐溶于水分别叫什么？
+**Core 自测。** 补齐表中关于粒子间距、排列和运动的六个空格。
+
+| 物态 | 粒子间距 | 粒子排列 | 粒子运动 |
+|---|---|---|---|
+| 固态 | ？ | 规则排列 | ？ |
+| 液态 | 彼此靠近 | ？ | ？ |
+| 气态 | ？ | ？ | 快速随机运动 |
+
+冰块变成液态水，以及食盐晶粒加入水中后消失、形成澄清溶液，这两种物理变化分别叫什么？
 
 <details class="note">
 <summary>参考答案</summary>
-<p>固体与液体的粒子都靠得很近。典型固体粒子排列规则，在固定位置附近振动；液体粒子的排列较不规则，可以彼此移动。冰由固态变成液态，发生熔化。食盐进入水中形成水溶液，发生溶解。</p>
+<p>固态粒子靠得近，在简化模型中排列规则，并在固定位置附近振动。液态粒子也靠得近，排列无固定规则，能相互滑过。气态粒子相距远、随机排列，并沿随机方向快速运动。冰发生熔化，食盐发生溶解。</p>
 </details>
 
 ## 1.2 三态之间的相互转化：能量视角 (Interconversion Between the Three States: An Energy Perspective)
 
-**Core｜先认方向。** 固→液是熔化，液→固是凝固，液→气可通过蒸发或沸腾发生，气→液是冷凝。固体进入水中形成水溶液称为溶解。
+**Core｜先认方向。** 固→液是熔化，液→固是凝固，液→气可通过蒸发或沸腾发生，气→液是冷凝。
+
+**相关物理变化（考纲 6.1.1）。** 食盐晶粒在水中形成溶液，属于溶解（dissolving）。状态符号 (aq) 表示物质在水溶液中。其他状态符号见 Topic 3。
 
 ### 1.2.1 状态变化中的能量分配 (Energy Distribution During State Changes)
 *考纲 1.1.3（Core）+ 1.1.5（Supplement）*
 
 - **一个物态内升温**。粒子平均动能增加，温度上升。
-- **熔化（固→液）和沸腾（液→气）**。纯物质在固定压强下出现两相共存时，仍在吸收能量。能量用来克服粒子间的吸引，使排列或间距改变，粒子平均动能在课程模型中保持不变。
+- **熔化（固→液）和沸腾（液→气）**。在固定压强下，纯物质发生熔化或沸腾时会继续吸收能量。能量用来克服粒子间的吸引，使排列或间距改变，温度和粒子的平均动能保持不变。
 - **冷凝（气→液）和凝固（液→固）**。在同样的条件下，物质在平台期向环境放出能量，直到状态转变完成。
 - **物态改变时粒子的身份保留**。例如冰熔化后仍由 H₂O 分子组成。熔融氯化钠则仍含 Na⁺ 和 Cl⁻。关于不同结构中的作用力，见 Topic 2 的离子键和分子间作用力。
 
@@ -147,27 +157,27 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 
 | 比较 | 蒸发 | 沸腾 |
 |---|---|---|
-| 发生位置 | 液体表面 | 液体内部形成气泡 |
-| 温度 | 物质处于液态时即可发生 | 达到该压强下的沸点 |
+| 发生位置 | 液体表面 | 液体内部形成由该物质的蒸气组成的气泡 |
+| 温度 | 低于沸点时也可发生 | 达到该压强下的沸点 |
 
 蒸发的粒子解释和湿度、风速的影响见 §1.9–1.10。
+
+**根据熔点和沸点判断物态。** 使用纯物质在同一压强下的熔点和沸点。低于熔点时为固态，高于熔点且低于沸点时为液态，高于沸点时为气态。恰好达到相变温度时，还要看观察结果或过程的进度。例如，同一压强下氟的熔点为 −220 °C，沸点为 −188 °C，所以 −200 °C 时是液态。
+
+**Paper 2 自测。** 某纯物质在给定压强下的熔点为 −8 °C，在 20 °C 时为液态。在同一压强下，12 °C 和 68 °C 哪一个可能是它的沸点？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>68 °C。20 °C 已高于该物质的熔点。若沸点为 12 °C，在同一压强下它到 20 °C 时就应呈气态。68 °C 符合题中的液态条件。</p>
+</details>
 
 ## 1.3 加热与冷却曲线的深度解读 (Deep Interpretation of Heating and Cooling Curves)
 
 **考纲 1.1.5（Supplement）**　用动能粒子理论解释物态变化并判读曲线。
 
-~~~text
-T                               T
-|                     / gas     | gas \
-|         B _________/          |      \_________ B
-|          / liquid             |                 \ liquid
-| M ______/                     |                  \______ M
-|  / solid                      |                          \ solid
-+--------------------> t        +---------------------------> t
-          heating                           cooling
-~~~
+![温度随时间变化的加热和冷却曲线。加热先经过平台 M，再经过平台 B。冷却先经过 B，再经过 M。](assets/images/topic1-state-change-curves.png)
 
-M 为熔点／凝固点，B 为沸点／冷凝点。平台上两相共存。例如只看到一段温度下降的液态曲线，随后出现平台，再降温时样品已全为固态，则图中的唯一平台是凝固。该图是纯物质、压强恒定的示意。时间轴上的平台长短和斜率还受质量、净传热速率等因素影响。
+M 为熔点／凝固点，B 为沸点／冷凝点。相变进行时两相共存。例如只看到一段温度下降的液态曲线，随后出现平台，再降温时样品已全为固态，则图中的唯一平台是凝固。该图是纯物质、压强恒定的示意。时间轴上的平台长短和斜率还受质量、净传热速率等因素影响。
 
 
 ### 1.3.1 加热曲线 (Heating Curve)
@@ -215,33 +225,30 @@ A heating curve shows how **temperature changes with time or energy supplied dur
 
 ### 1.3.2 冷却曲线 (Cooling Curve)
 *考纲 1.1.5（Supplement）*
-冷却时，各物态变化的次序与加热时相反。各降温段的形状取决于散热速率。
-A cooling curve follows the phase changes in reverse order. The shape of each cooling segment depends on the rate of heat loss.
-**五阶段**：
-1. **气态降温**：热能散失，粒子动能降低，温度下降
-2. **气→液转变（冷凝）**：温度不变（平台），粒子**释放势能**（粒子聚拢，吸引力做功），释放的能量以热能形式散失
-3. **液态降温**：温度下降
-4. **液→固转变（凝固）**：温度不变（平台），粒子排列成晶格，释放势能
-5. **固态降温**：温度下降
-**Five stages**:
-1. **Gas cooling**: Thermal energy dissipates, particle kinetic energy decreases, temperature falls
-2. **Gas → Liquid transition (condensation)**: Temperature constant (plateau), particles **release potential energy** (particles draw together, attractive forces do work), released energy dissipates as heat
-3. **Liquid cooling**: Temperature falls
-4. **Liquid → Solid transition (freezing)**: Temperature constant (plateau), particles arrange into a crystal lattice, releasing potential energy
-5. **Solid cooling**: Temperature falls
+冷却时，各物态变化的次序与加热时相反。斜段越陡，降温越快。在同一物态下，若散热速率相同，热容较大的样品降温较慢。
+
+A cooling curve follows the phase changes in reverse order. A steeper downward slope shows a faster drop in temperature. During cooling within one state, a sample with greater thermal capacity cools more slowly at the same rate of energy loss.
+
+**五阶段 / Five stages**
+
+1. **气态降温（Gas cooling）。** 样品向环境传递能量，粒子平均动能减小，温度下降。Energy transfers to the surroundings. Average particle kinetic energy and temperature fall.
+2. **冷凝（Condensation）。** 粒子靠得更近。样品向环境传递能量，温度和粒子平均动能保持不变。Particles come closer together as energy transfers to the surroundings. Temperature and average kinetic energy stay constant.
+3. **液态降温（Liquid cooling）。** 粒子平均动能减小，温度下降。Average particle kinetic energy and temperature fall.
+4. **凝固（Freezing）。** 粒子逐渐处于固定位置附近。样品向环境传递能量，温度和粒子平均动能保持不变。Particles settle into fixed positions as energy transfers to the surroundings. Temperature and average kinetic energy stay constant.
+5. **固态降温（Solid cooling）。** 粒子振动减弱，平均动能减小，温度下降。Particles vibrate less vigorously as average kinetic energy and temperature fall.
 
 **读图要点**（冷却）：若从气态冷却直到全为固态，第一个平台对应的温度是**冷凝点**，第二个平台对应的温度是**凝固点**，分别等于沸点与熔点。
 
-**练习**　氟的熔点为 −220°C，沸点为 −188°C。由于 −220°C < −200°C < −188°C，氟在 −200°C 时呈液态。
+**Supplement 自测｜先加热，再冷却。** 在固定压强下，把某纯液体加热到全为气态后继续升温。随后把样品冷却到全为固态，再继续降温。指出图上三个平台依次发生什么变化，并解释为何前两个平台等高。
 
-**Supplement 自测｜先加热，再冷却。** 固定压强下，把某纯液体加热到全为气态后继续升温，再冷却至全为固态。指出图上三个平台依次发生什么变化，并解释为何前两个平台等高。
-
-![先上升并经过一个平台，再下降并经过两个平台。前两个平台等高](assets/images/topic1-heating-cooling.png)
+![温度随时间先升至高平台，再升到峰值。之后降到同样高度的平台，再降到较低的平台，最后继续下降。](assets/images/topic1-heating-cooling.png)
 
 <details class="note">
 <summary>参考答案</summary>
 <p>依次为沸腾、冷凝、凝固。固定压强下，同一纯物质的沸点和冷凝点相同。沸腾时吸收能量，冷凝和凝固时向环境传递能量。</p>
 </details>
+
+**Paper 2 练习。** 做 2025 年 5/6 月 Paper 22 第 2 题时，检查曲线是否升到沸点以上、冷凝平台是否与沸腾平台等高，以及凝固平台是否更低。逐项用这些条件排除选项。
 
 ### 1.3.3 加热/冷却曲线的实验测定——以硬脂酸为例
 *考纲 1.1.5（Supplement，相变的粒子解释与理论判读）；AO3（Paper 5／6，记录与判读实验数据，考纲 pp. 41–42）*
@@ -272,13 +279,13 @@ Stearic acid is solid at room temperature and can be melted in a water bath. Its
 **实验步骤**：
 
 1. 将硬脂酸装入试管中（约 1/3 高度），将温度计插入硬脂酸中
-2. 将试管放入盛有热水的烧杯中水浴加热
+2. 将试管放入水浴，记下 0 s 时的初始温度，再开始加热。
 3. 每 30 秒记录一次温度，观察硬脂酸的状态（固态→部分熔化→完全熔化）
 4. 当硬脂酸完全熔化后，继续加热约 2 分钟（观察液态升温阶段）
-5. 将试管从热水中取出，在空气中自然冷却，继续每 30 秒记录温度
+5. 按实验要求取出并固定热试管，在空气中自然冷却。将试管离开水浴时的温度记为冷却记录的 0 s，继续每 30 秒记录。
 6. 标记开始和完成凝固的观察时刻。完全凝固后按同一间隔继续记录若干点，供判读固态降温段。
 
-**Method and recording.** Use a teacher-supervised water bath. Keep the thermometer bulb in the middle of the sample; if it touches the wall, the reading can be biased towards the bath temperature. Use the same recording interval throughout a run. Continue taking readings for a short time after the sample has completely melted on heating and after it has completely solidified on cooling. Handle hot glass only under laboratory instructions.
+**Method and recording.** Use a teacher-supervised water bath. Keep the thermometer bulb in the middle of the sample and clear of the tube wall. Record the initial temperature at 0 s before heating. Start a new timing record at 0 s as the sample leaves the bath for cooling. Use the same recording interval through each run and continue for a short time after each transition. Follow laboratory instructions for handling hot glass.
 
 **数据记录与曲线绘制**：
 
@@ -321,24 +328,25 @@ Use time on the horizontal axis and temperature on the vertical axis. On heating
 | 时间 / s | 0 | 30 | 60 | 90 | 120 | 150 | 180 |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 温度 / °C | 76 | 72 | 69 | 69 | 69 | 66 | 63 |
+| 观察到的物态 | 液态 | 液态 | 固液共存 | 固液共存 | 固液共存 | 固态 | 固态 |
 
-这组模拟数据中，样品最初完全是液体，最后完全是固体。估计凝固温度，指出平台上的两个物态，并解释样品为何仍向环境传递能量。
+根据模拟冷却记录，估计凝固温度，指出样品在哪个时间区间内完成凝固，并解释样品为何在平台期仍向环境传递能量。
 
-In this simulation the sample starts fully liquid and ends fully solid. Estimate the freezing temperature, identify the two states on the plateau and explain how the sample can still transfer energy to its surroundings.
+Use this simulated cooling record to estimate the freezing temperature and give the interval in which the sample finished freezing. Explain how the sample can still transfer energy to its surroundings during the plateau.
 
 <details class="note">
 <summary>参考答案</summary>
-<p>约 69 °C。60–120 s 的读数形成平台，固体和液体共存。凝固时粒子重新排列，样品向环境放出能量；平台温度和粒子平均动能近似不变。实际起止可能落在两次读数之间。</p>
-<p>About 69 °C. From 60 to 120 s the readings form a plateau, with solid and liquid present. The sample transfers energy as its particles rearrange. Temperature and mean kinetic energy stay approximately constant. The transition may start or finish between readings.</p>
+<p>约 69 °C。120 s 时样品仍有液态部分，150 s 时已完全凝固，所以凝固在 120 s 之后、150 s 或之前完成。平台期内，粒子重新排列，样品向环境传递能量。温度和粒子平均动能近似不变。</p>
+<p>About 69 °C. The sample is still partly liquid at 120 s and solid at 150 s, so freezing finishes after 120 s and by 150 s. On the plateau, energy transfers to the surroundings as the particles rearrange. Temperature and average particle kinetic energy stay approximately constant.</p>
 </details>
 
 ---
 
 ## 1.4 气体体积与温度、压强的深度原理 (Deep Principles of Gas Volume, Temperature, and Pressure)
 
-**Core｜先判断趋势。** 气体量一定时，恒压加热使体积增大，恒温加压使体积缩小。
+**Core｜先判断趋势。** 气体量一定时，恒压升温使体积增大，恒压降温使体积减小。恒温加压使体积减小，恒温降压使体积增大。
 
-**Core trend.** For a fixed amount of gas, heating at constant pressure increases its volume. Increasing pressure at constant temperature reduces its volume.
+**Core trends.** For a fixed amount of gas, at constant pressure its volume increases on heating and decreases on cooling. At constant temperature its volume decreases as pressure increases and increases as pressure decreases.
 
 ### 1.4.1 微观机制 (Microscopic Mechanism)
 *考纲 1.1.4（Core）+ 1.1.6（Supplement）*
@@ -349,11 +357,11 @@ All three comparisons keep the particle count fixed. **Pressure** is force per u
 
 | 保持不变 | 改变 | 粒子解释与结果 |
 |---|---|---|
-| 外压（活塞可自由移动） | 升温 | 粒子变快，内压暂时大于外压。活塞向外移动，体积增大，直到内外压重新平衡。 |
-| 温度 | 外压增大 | 活塞向内移动。平均动能不变，但粒子在更小空间中更频繁地撞壁，内压增大并与新的外压平衡。 |
+| 外压（活塞可自由移动） | 升温 | 粒子变快，内压暂时大于外压。活塞向外移动，直到内外压重新平衡。粒子总数一定，体积增大，因此粒子平均间距增大。 |
+| 温度 | 外压增大 | 活塞向内移动，粒子平均间距缩小，单位面积的容器壁被撞击的频率增大，内压上升到与新的外压平衡。温度相同，粒子平均动能不变。 |
 | 体积（刚性容器，模型应用） | 升温 | 粒子变快，撞同一片壁更频繁，每次撞击通常也更强，压强增大；体积不变。 |
 
-At constant external pressure a movable piston moves out on heating until pressures balance. At constant temperature, compression makes wall impacts more frequent without increasing the mean speed. In a rigid container the volume cannot change, so on heating the pressure increases instead. The rigid container is a related model application, not a further volume rule.
+At constant external pressure a movable piston moves out on heating until pressures balance. The same number of particles occupies a larger volume, so their average separation increases. Isothermal compression brings the particles closer and increases collision frequency on a given area of wall while average speed stays the same. In a rigid container heating increases the pressure at fixed volume.
 
 **自测｜同种气体升温，容器不同。** A 装在密封刚性容器中，B 装在密封且带有可移动活塞的容器中，活塞受到的外压恒定。分别判断升温后体积和压强。
 
@@ -361,15 +369,18 @@ At constant external pressure a movable piston moves out on heating until pressu
 
 <details class="note">
 <summary>参考答案</summary>
-<p>A 的体积固定，撞壁更频繁且通常更强，压强增大。B 的体积增大，最终内压重新与恒定外压平衡。</p>
-<p>A: pressure rises while volume is fixed. B: volume increases; final pressure matches the same external pressure again.</p>
+<p>A 的体积固定，撞壁更频繁且通常更强，压强增大。B 的体积和粒子平均间距增大，最终内压重新与恒定的外压平衡。</p>
+<p>In A, pressure rises at fixed volume. In B, volume and average separation increase, and final pressure matches the same external pressure again.</p>
 </details>
 
-**Supplement 自测｜恒温降压。** 降低活塞外侧压强并保持温度不变。平衡后，体积、粒子平均速率和撞壁频率怎样变化？Lower the pressure outside a movable piston at constant temperature. Predict the volume, mean speed and frequency of wall impacts after it settles.
+**Supplement 自测｜恒温降压。** 降低活塞外侧压强并保持温度不变。平衡后，体积、粒子平均速率和单位面积容器壁的受撞击频率怎样变化？哪一种碰撞产生气体对容器的压强？
+
+Lower the pressure outside a movable piston at constant temperature. Predict the volume, mean particle speed and collision rate on a given area of wall after it settles. Which collisions exert gas pressure on the container?
 
 <details class="note">
 <summary>参考答案</summary>
-<p>体积增大，平均速率不变，粒子撞壁频率降低。Volume increases, mean speed is unchanged and impacts with the walls become less frequent.</p>
+<p>体积和粒子平均间距增大，平均速率不变，单位面积容器壁的受撞击频率降低。气体粒子撞击容器壁产生压强。</p>
+<p>Volume and average separation increase. Mean particle speed stays the same, and collisions with a given area of wall become less frequent. Collisions with the container walls exert gas pressure.</p>
 </details>
 
 ## 1.5 扩散（Diffusion）的深度原理 (Deep Principles of Diffusion)
@@ -377,12 +388,12 @@ At constant external pressure a movable piston moves out on heating until pressu
 ### 1.5.1 扩散的本质 (The Nature of Diffusion)
 *考纲 1.2.1（Core）*
 
-想象等大的相邻区域中，左侧有 8 个粒子，右侧有 2 个。粒子都可越过分界线，起初左向右的总数通常更多。浓度均匀后，粒子仍向两边运动，两方向的净交换为零。
+想象等大的相邻区域中，左侧有 8 个粒子，右侧有 2 个。粒子可向两边跨过分界线。起初左边可跨过分界线的粒子较多，因此平均来看，从左到右的粒子比从右到左的多。浓度均匀后，粒子仍会向两边运动，平均净迁移量为零。
 
 扩散是粒子因**随机运动**而从较高浓度处向较低浓度处的净移动。这里的浓度指单位体积内所讨论物质的粒子数。
 Diffusion is the net movement of particles from higher to lower concentration due to their **random motion**. Here, concentration means the number of particles of the substance being considered per unit volume.
 
-### 1.5.2 分子质量对扩散速率的影响（定性）(Effect of Molecular Mass on Diffusion Rate)
+### 1.5.2 相对分子质量对扩散速率的影响（定性）(Effect of Relative Molecular Mass on Diffusion Rate)
 *考纲 1.2.2（Supplement）*
 
 相对分子质量 Mᵣ 是分子中各原子的相对原子质量之和（详见 Topic 3 §3.2）。在同温、相近实验条件下用它比较气体扩散。
@@ -392,8 +403,6 @@ In the classic diffusion experiment with two reacting gases, the position of the
 **变式。** 同温、相近条件下，CH₄（Mᵣ＝16）可比 HCl（Mᵣ＝36.5）扩散得快；这个比较并不形成 NH₄Cl 白环。白环不仅需要两种气体到达同一处，还需要它们能生成固体产物。
 
 **Transfer check.** Under comparable conditions at the same temperature, CH₄ (Mᵣ = 16) diffuses faster than HCl (Mᵣ = 36.5), but it does not form an NH₄Cl ring. Such a ring requires two gases that react to make a solid when they meet.
-
-In exam questions that ask “which gas travels farther in the same time?” or “where does the white smoke appear?”, the answer is: the lighter gas travels faster, and the white smoke appears closer to the heavier gas side.
 
 **白环实验。** 玻璃管两端释放 HCl(g) 与 NH₃(g)。同温下 NH₃（Mᵣ = 17）比 HCl（Mᵣ = 36.5）轻，扩散得较快，因此相同时间内扩散前沿走得更远，反应形成的白环偏向 HCl 端。
 
@@ -420,18 +429,14 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 Other conditions being comparable, heating raises average particle **speed**. In the same system a greater **concentration gradient** (change in concentration per unit distance) can increase net transfer per unit time without making an individual particle faster. **Mean free path** is the average distance travelled between collisions; the mass density of the medium alone does not rank different diffusion systems.
 
 ## 1.6 理论的基本假设 (Fundamental Assumptions of the Theory)
-动能粒子理论（Kinetic Particle Theory）是基于以下五个基本假设构建的微观模型：
-Kinetic Particle Theory is a microscopic model built on the following five basic assumptions:
-1. **物质由大量微小粒子组成**：这些粒子可以是原子、分子或离子，取决于物质的种类
-2. **粒子始终在运动**：固体粒子在固定位置附近振动，流体粒子能移动。
-3. **粒子之间可有吸引**：在本课程的简化模型中，吸引通常随距离增大而减弱，帮助解释固体、液体和相变。
-4. **升温时平均动能增大**：在动能粒子模型中，粒子的运动变得更剧烈。
-5. **粒子间存在空隙**：不同状态下的粒子间距差异巨大
-1. **Matter is composed of a large number of tiny particles**: These particles can be atoms, molecules, or ions, depending on the type of substance
-2. **Particles are always moving**: solid particles vibrate about fixed positions. Particles in liquids and gases can move from place to place.
-3. **Particles can attract one another**: In the course model the attraction generally weakens with separation, helping to explain solids, liquids and changes of state.
-4. **Average kinetic energy increases with temperature**: in the particle model, heating within one state makes particle motion more vigorous.
-5. **Gaps exist between particles**: The differences in interparticle distances across states are enormous
+
+动能粒子理论（kinetic particle theory）使用以下五条假设描述物质。
+
+1. **物质由大量微小粒子组成。** 粒子可以是原子、分子或离子。Matter is made of tiny particles, which can be atoms, molecules or ions.
+2. **粒子始终在运动。** 固态粒子在固定位置附近振动，液态和气态粒子能从一处移到另一处。Particles in a solid vibrate about fixed positions. Particles in liquids and gases can move from place to place.
+3. **粒子之间可有吸引。** 简化模型中，吸引通常随间距增大而减弱，有助于解释物态和相变。Particles can attract each other. The attraction generally weakens with separation in the course model.
+4. **升温时平均动能增大。** 在同一物态内升温时，粒子的运动变得更剧烈。Heating within one state increases the particles' average kinetic energy.
+5. **粒子之间有空隙。** 气态粒子的间距比固态和液态粒子大得多。Particles in gases are much farther apart than those in solids and liquids.
 
 **选读／Optional model detail.** 若把粒子推得非常近，排斥可占优；这不是三态作答必背的力程结论。At sufficiently small separation repulsion can dominate; the range and balance of forces are not required for a description of the three states.
 
@@ -442,9 +447,9 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 | 粒子间距 separation | 彼此靠近 | 彼此靠近 | 相距很远 |
 | 粒子排列 arrangement | 简化模型中规则排列 | 不保持规则排列 | 随机分布 |
 | 粒子运动 motion | 在固定位置附近振动 | 随机运动，可相互滑过 | 快速随机运动 |
-| 吸引力的作用 | 粒子在固定位置附近振动 | 粒子靠近且可相互移动 | 简单气体模型中影响很小 |
+| 吸引力的作用 | 使粒子保持在固定位置附近 | 使粒子保持靠近，同时仍能相互移动 | 简单气体模型中影响很小 |
 
-> `0620_w25_ms_42` 1(a) 是给词填空的例子。`touching`、`apart`、`uniform`、`random`、`vibrate` 是该题词表里的用语，不是所有开放题必用词。开放题写清间距、排列和运动。Follow the given words for the cited word-bank item; other questions may require a description in your own words.
+> 2025 年 10/11 月 Paper 42（`0620_w25_qp_42`）第 1(a) 题给出部分已填的表格，要求补齐间距、排列和运动三列中的六个空格。评分标准（`0620_w25_ms_42`）注明此题共 3 分，例如用 `uniform` 描述固态粒子的排列，用 `vibrate` 描述固态粒子的运动。
 
 | Feature | Solid | Liquid | Gas |
 |---------|-------|--------|-----|
@@ -479,7 +484,8 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 
 ## 1.11 答题模板（状态变化与扩散）
 
-英文对照见独立英文版 §1.11。下列是描述示例；给词题按题面选择。Examples, not a word list that all questions require.
+英文对照见独立英文版 §1.11。
+
 **三个“状态核心结论”**
 - **固态**：在简化模型中粒子靠得近、排列规则，在固定位置附近振动；形状和体积固定。
 - **液态**：粒子靠得近、无固定规则排列，能相互滑过；体积固定，形状可变。
@@ -489,14 +495,14 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 纯物质在固定压强下熔化或沸腾时，吸收的能量用于**克服粒子间作用力**（增加势能），所以在熔化和沸腾时温度保持不变。
 
 **考题答法模板**
-1. **为什么加热时温度不变？**——输入的热能用于克服粒子间的吸引力、增加粒子势能，而不是增加平均动能，所以温度不变。
+1. **为什么纯物质在固定压强下熔化时温度不变？**——输入的能量用于克服粒子间的吸引力、增加粒子势能，粒子的平均动能和温度保持不变。
 2. **为什么熔化/沸腾需要吸热？**——能量用来克服粒子间吸引，使粒子重新排列或分离。
 3. **为什么液体能流动？**——粒子有足够能量彼此滑动，但仍受吸引力束缚，因此体积不变。
 4. **为什么气体能被压缩？**——气体粒子之间有很大空隙。
 5. **为什么固定体积的气体压强随温度升高而增大？**——粒子运动更快，碰撞容器壁更频繁、更猛烈。
-6. **为什么轻气体扩散更快？**——同温下各气体粒子的平均平动动能相同，$M_r$ 越小平均速度越大。
+6. **为什么相对分子质量较小的气体扩散更快？**——同温下各气体粒子的平均平动动能相同，$M_r$ 较小的气体分子的平均速率较大，因此在相近条件下扩散得更快。
 7. **为什么 NH₃ 与 HCl 的白烟偏向 HCl 一侧？**——NH₃（$M_r=17$）比 HCl（$M_r=36.5$）轻、跑得快，反应区更靠近较重的一侧。
-8. **Explain why gases diffuse.** *Particles move randomly; overall they spread from higher to lower concentration.* 若题面只问粒子为何能移动，按该题要求说明粒子在随机运动。可对照 `0620_w25_qp_42` 1(c)(i)。
+8. **Explain diffusion.** *Particles move randomly, with net movement from higher to lower concentration.* 2025 年 10/11 月 Paper 42 第 1(c)(i) 题问气体为什么会扩散，答出粒子在运动即可得该题的 1 分。第 1(c)(ii) 题问同温下决定气体相对扩散速率的因素，答 *relative molecular mass*（相对分子质量）。
 9. **Deduce the state at the given temperature and pressure.** 先写物态，再比较给定温度与熔点、沸点。如果纯物质恰处于相变温度，要看过程或观察信息；不能只凭等温值断定是全固态、全液态或全气态。
 
 **最容易混淆的两点**
@@ -504,7 +510,7 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 - **白烟不是水蒸气**：白烟是反应生成的 NH₄Cl 固体微粒。
 
 **一页背诵版**
-固体近、有序、振动；液体近、滑动、体积固定；气体远、无序、充满容器；纯物质在固定压强下熔化、沸腾时，温度不变，吸收的能量用于克服粒子间吸引。比较两种气体的扩散速率时，保持温度和其他实验条件相近。
+固体粒子靠得近，简化模型中排列规则，在固定位置附近振动。液体粒子靠得近，能相互滑过。气体粒子相距远，在可到达的空间里随机运动。纯物质在固定压强下熔化或沸腾时，吸收的能量用于克服粒子间吸引，温度不变。气体量一定时，恒压升温使体积增大，恒温加压使体积减小。粒子随机运动使物质由高浓度处向低浓度处净扩散。同温、其他条件相近时，相对分子质量较小的气体扩散较快。
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 

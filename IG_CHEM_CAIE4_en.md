@@ -13,23 +13,43 @@
 
 **Electrolysis** is defined as: the process in which an **ionic compound**, when molten or in aqueous solution, undergoes **chemical decomposition** by the passage of an **electric current**.
 
-This definition embodies three key elements:
+**Core practice.** Complete the definition. Electrolysis is the decomposition of an … compound, when … or …, by the passage of an electric current. [May/June 2025 0620/42 Q3(a)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s25_qp_42.pdf#page=6)
 
-1. **Presence of an electric current** — an external power source provides energy
-2. **Presence of an ionic compound** — providing freely moving charged particles
-3. **Occurrence of decomposition** — chemical bonds are broken, substances undergo fundamental transformation
+<details class="note">
+<summary>Answer</summary>
+<p>Ionic, molten, in aqueous solution.</p>
+</details>
 
 ~~~text
-                 DC supply
-                 (+)   (−)
-                  |     |
-                anode  cathode
-             +----|-----|----+
-             |  electrolyte |
-             +--------------+
+                    DC supply
+                    (+)   (−)
+                     │     │
+            anode →  │     │  ← cathode
+               ┌─────│─────│─────┐
+               │~~~~~│~~~~~│~~~~~│ ← electrolyte
+               │~~~~~╵~~~~~╵~~~~~│
+               └─────────────────┘
 ~~~
 
-**Core.** The positive terminal of the DC supply connects to the anode and the negative terminal to the cathode. Both electrodes touch the electrolyte. Mobile ions carry charge in a molten salt or an aqueous salt solution.
+**Core.** The positive terminal connects to the anode and the negative terminal to the cathode. Both electrode tips extend into the electrolyte, shown by the shaded region below the liquid surface.
+
+**Core practice.** Identify the components labelled X, Y and Z.
+
+~~~text
+                    DC supply
+                    (+)   (−)
+                     │     │
+                X →  │     │  ← Y
+               ┌─────│─────│─────┐
+               │~~~~~│~~~~~│~~~~~│ ← Z
+               │~~~~~╵~~~~~╵~~~~~│
+               └─────────────────┘
+~~~
+
+<details class="note">
+<summary>Answer</summary>
+<p>X is the anode, Y is the cathode and Z is the electrolyte.</p>
+</details>
 
 #### How an External Power Supply Drives Electrolysis
 
@@ -68,7 +88,7 @@ Differences between molten state and aqueous state electrolytes:
 | State | Source of Ions | Characteristics |
 |-------|---------------|-----------------|
 | **Molten** | Ions of a pure melt such as PbBr₂ | No competing species from water; this does not rule out OH⁻ in every melt |
-| **Aqueous** | Ionic compound dissolved in water | Water or the H⁺ or OH⁻ in solution may also participate at the electrodes |
+| **Aqueous** | Dissolved salts such as NaCl release ions from their lattice. Acids such as dilute sulfuric acid provide ions by ionising in water | Water, H⁺ or OH⁻ can participate at the electrodes, depending on the solution |
 
 ---
 
@@ -76,7 +96,7 @@ Differences between molten state and aqueous state electrolytes:
 
 | Electrolyte | Cathode product and observation | Anode product and observation |
 |---|---|---|
-| Molten PbBr₂ | Lead, visible as a **grey solid** after cooling | Bromine, red-brown vapour |
+| Molten PbBr₂ | Lead, liquid droplets while hot and a **grey solid** after cooling | Bromine, red-brown vapour |
 | Concentrated aqueous NaCl | Hydrogen, colourless bubbles | Chlorine, yellow-green gas |
 | Dilute H₂SO₄ | Hydrogen, colourless bubbles | Oxygen, colourless bubbles |
 
@@ -105,6 +125,8 @@ This is the **core mechanism** for understanding electrolysis. The charge transf
 ~~~
 
 Electrons move along one wire from the anode to the positive supply terminal. Along the other wire, electrons move from the negative supply terminal to the cathode. Mobile ions transfer charge inside the electrolyte.
+
+In the exam diagram with electrode 1 as the anode and 2 as the cathode, the notation 1 → 2 summarises the two electron directions along the external wires. Positive ions move towards electrode 2 through the electrolyte. [Feb/March 2026 0620/22 Q10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_m26_qp_22.pdf#page=5)
 
 #### Electron Gain and Loss at the Electrode Interfaces (Oxidation and Reduction)
 
@@ -139,7 +161,7 @@ Charge transfer in the wires, at the electrodes and in the electrolyte occurs si
 
 ---
 
-**Supplement check.** Name electrodes X and Y. Add arrows for electrons in both wires and for Na⁺ and Cl⁻ in the melt.
+**Supplement practice.** Name electrodes X and Y. Add arrows for electrons in both wires and for Na⁺ and Cl⁻ in the melt. Explain which species loses electrons and which gains them at the two electrodes.
 
 ~~~text
                  DC supply
@@ -151,9 +173,14 @@ Charge transfer in the wires, at the electrodes and in the electrolyte occurs si
              +--------------+
 ~~~
 
+1. When the signs are hidden, another diagram labels electrode P “oxidation” and electrode Q “reduction”. Identify the electrodes and their signs.
+2. In the X/Y cell, replace the melt with concentrated aqueous NaCl and use inert electrodes. Which electrode does Na⁺ move towards, and which species is reduced there?
+
 <details class="note">
-<summary>Answer</summary>
-<p>X is the cathode and Y is the anode. Electrons move from the negative supply terminal to X along one wire and from Y to the positive supply terminal along the other. Na⁺ moves towards X and Cl⁻ towards Y. Charge transfer occurs simultaneously in the wires, at the electrodes and in the melt.</p>
+<summary>Answers</summary>
+<p>Molten NaCl. X is the cathode and Y is the anode. Electrons move from the negative terminal to X and from Y to the positive terminal. Na⁺ migrates towards X and gains electrons to form sodium. Cl⁻ migrates towards Y and loses electrons to form chlorine.</p>
+<p>1. Oxidation identifies P as the positive anode. Reduction identifies Q as the negative cathode.</p>
+<p>2. Na⁺ still moves towards X, the cathode. Water is reduced there to hydrogen and Na⁺ remains in solution.</p>
 </details>
 
 ### 4.1.3 Product Rules and Their Conditions
@@ -161,7 +188,19 @@ Charge transfer in the wires, at the electrodes and in the electrolyte occurs si
 
 Identify melt or solution, then check the electrodes. In the specified inert-electrode cases the cathode gives a metal or hydrogen and the anode a non-metal other than hydrogen. A **binary compound** contains two elements; MgCl₂ counts Mg and Cl, not three ions. For the course's pure molten binary examples, predict the products separately from the cation and anion.
 
-Compare the solutions with inert electrodes in both cases. Concentrated aqueous NaCl gives H₂ at the cathode and Cl₂ at the anode, while dilute H₂SO₄ gives H₂ at the cathode and O₂ at the anode. Predict both products again when the electrolyte changes. See §4.1.5 for aqueous halides and half-equations (Supplement 4.1.10–11) and §4.1.7 for copper electrodes in aqueous CuSO₄ (Supplement 4.1.9).
+**Core practice.** Fill all four cells for electrolysis with inert electrodes. [May/June 2026 0620/21 Q12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_21.pdf#page=4)
+
+| Electrolyte | Cathode product | Anode product |
+|---|---|---|
+| Concentrated aqueous NaCl | … | … |
+| Dilute sulfuric acid | … | … |
+
+<details class="note">
+<summary>Answer</summary>
+<p>Concentrated aqueous NaCl gives hydrogen at the cathode and chlorine at the anode. Dilute sulfuric acid gives hydrogen at the cathode and oxygen at the anode. First identify the shared cathode product, then use the two different anode products to select the row.</p>
+</details>
+
+See §4.1.5 for aqueous halides and half-equations (Supplement 4.1.10–11) and §4.1.7 for copper electrodes in aqueous CuSO₄ (Supplement 4.1.9).
 
 ---
 
@@ -172,15 +211,24 @@ Compare the solutions with inert electrodes in both cases. Concentrated aqueous 
 
 Pure melts such as PbBr₂ and MgCl₂ have one kind of cation and one kind of anion, without competition from water. Mixed melts can contain several ion types, and molten hydroxides can supply their own OH⁻.
 
-For example, predict the products of molten magnesium chloride with inert electrodes:
+**Core practice.** Which is binary, MgCl₂ or KNO₃? For electrolysis of molten MgCl₂ with inert electrodes, name the product at each electrode.
 
-$$\text{Cathode reduction: } \text{Mg}^{2+}(l) + 2e^- \rightarrow \text{Mg}$$
+<details class="note">
+<summary>Answer</summary>
+<p>MgCl₂ contains two types of element, Mg and Cl. KNO₃ contains three, K, N and O. Molten MgCl₂ gives magnesium at the cathode and chlorine at the anode.</p>
+</details>
 
-$$\text{Anode oxidation: } 2\text{Cl}^{-}(l) \rightarrow \text{Cl}_2(g) + 2e^-$$
+**Supplement follow-up.** Write the half-equations. For the state symbols shown here, assume that at the pressure in the question MgCl₂ is molten and the temperature is between the melting and boiling points of magnesium.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Cathode (reduction) Mg²⁺(l) + 2e⁻ → Mg(l)</p>
+<p>Anode (oxidation) 2Cl⁻(l) → Cl₂(g) + 2e⁻</p>
+</details>
 
 #### Deep Principles of Molten Electrolysis
 
-In the molten state, the ionic compound's crystal lattice has been broken down, the electrostatic attraction between ions has been overcome by thermal energy, and the ions can **move freely**, so they can carry charge through the melt once a voltage is applied.
+In a solid ionic lattice, the ions occupy fixed positions. When the compound melts, the lattice breaks down and the ions can move through the liquid and carry charge. “Mobile ions” is the marking point for conduction in molten PbCl₂. [Topic 2, ionic conductivity](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE2_en.md#245-physicochemical-explanation-of-ionic-compound-properties) · [Oct/Nov 2023 0620/42 Q4(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
 
 #### The Nature of Electrode Reactions — Ionic Half-Equations
 
@@ -193,12 +241,26 @@ If asked only for the Core products, give their names or formulae. Include elect
 
 ---
 
-**Core check.** Predict the two electrode products when molten ZnO is electrolysed with inert electrodes.
+**Core practice.** Choose the products when molten ZnO is electrolysed with inert electrodes. Read the anode column first. [May/June 2025 0620/22 Q10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s25_qp_22.pdf#page=4)
+
+| Option | Anode | Cathode |
+|---|---|---|
+| A | zinc | oxygen |
+| B | hydrogen | oxygen |
+| C | oxygen | zinc |
+| D | oxygen | hydrogen |
 
 <details class="note">
 <summary>Answer</summary>
-<p>Core: zinc at the cathode and oxygen at the anode.</p>
-<p>Supplement extension only: Zn²⁺ + 2e⁻ → Zn and 2O²⁻ → O₂ + 4e⁻. Write these only when asked for half-equations.</p>
+<p>A swaps the two correct products between the electrodes. B introduces hydrogen without a hydrogen source and places oxygen at the cathode. C is correct. Oxide ions lose electrons to form oxygen at the anode and zinc ions gain electrons to form zinc at the cathode. D puts oxygen at the correct electrode but incorrectly applies the aqueous hydrogen rule at the cathode.</p>
+<p>Supplement half-equations. Zn²⁺ + 2e⁻ → Zn and 2O²⁻ → O₂ + 4e⁻.</p>
+</details>
+
+**Supplement practice.** Balance the reduction of Al³⁺ to Al. Include electrons and check the total charge on both sides.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Al³⁺ + 3e⁻ → Al. A single Al³⁺ ion gains three electrons. Both sides have net charge zero.</p>
 </details>
 
 ### 4.1.5 Aqueous Electrolysis — Deep Principles of Competitive Reactions
@@ -209,7 +271,7 @@ If asked only for the Core products, give their names or formulae. Include elect
 
 #### Why is Aqueous Electrolysis More Complex?
 
-When an ionic compound dissolves in water, besides the cations and anions provided by the compound itself, the electrolyte also contains **ions from water**:
+A salt such as NaCl dissolves and releases ions already present in its solid lattice. An acid such as sulfuric acid provides ions by ionising in water. Water itself also ionises very slightly in the usual syllabus representation:
 
 $$\text{H}_2\text{O}(l) \rightleftharpoons \text{H}^+(aq) + \text{OH}^-(aq)$$
 
@@ -221,33 +283,15 @@ An ion is discharged when it **gains or loses electrons at an electrode**. Migra
 
 **Read the conditions before writing.** For the acidic H⁺ form use `2H⁺ + 2e⁻ → H₂`. To show direct water reduction and hydroxide formation in a neutral or alkaline example use `2H₂O + 2e⁻ → H₂ + 2OH⁻`. If asked only for the product, give hydrogen. Match the particular item's expected species rather than carrying one mark scheme to every system.
 
-A qualitative analysis can be derived from the **Reactivity Series**:
+May/June 2025 Paper 22 Q11 specifies dilute aqueous NaCl and platinum electrodes. Its keyed choice for the hydrogen half-equation is 2H⁺ + 2e⁻ → H₂. The water form above shows the formation of OH⁻ in the neutral-water model. [Question](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s25_qp_22.pdf#page=5) · [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s25_ms_22.pdf#page=2)
 
-$$\text{The more reactive the metal, the harder it is for its cation to gain electrons}$$
-
-This is because highly reactive metals (such as K, Na) lose electrons very easily to form cations; the reverse process — the cation regaining electrons — is correspondingly **extremely difficult**.
-
-
-
-**Key conclusions**:
-
+For the aqueous systems in this course, use the metal’s position relative to hydrogen to predict the cathode product.
 - In the course model, ions of metals less reactive than hydrogen, such as copper or silver, can be reduced to the metal at the cathode.
 - When the aqueous solution contains ions of a metal more reactive than hydrogen, such as sodium, potassium, calcium or magnesium, hydrogen is typically formed and the metal ions remain in solution.
 
 #### The Principle of Anode Discharge Order
 
-At the anode, various anions compete to lose electrons. **Whichever can lose electrons more easily discharges first**.
-
-For oxyanions (such as $\text{SO}_4^{2-}, \text{NO}_3^-$), their structures are very **stable** and extremely difficult to oxidise. In the course examples with inert electrodes, oxygen forms through the oxidation of water or $\text{OH}^-$:
-
-$$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
-
-**Anode products with inert electrodes**
-
-**Key conclusions**:
-
-- Concentrated aqueous NaCl gives chlorine at an inert anode. Dilute aqueous NaCl gives oxygen in the syllabus model.
-- Oxyanions ($\text{SO}_4^{2-}, \text{NO}_3^-, \text{CO}_3^{2-}$ etc.) are very difficult to discharge, and oxygen forms at the inert anode in these examples.
+For the stated aqueous cases with inert electrodes, a halide may be oxidised to a halogen, or oxygen may form from water or OH⁻. The product depends on the electrolyte and conditions. In the syllabus model concentrated NaCl gives chlorine and dilute NaCl gives oxygen. In the CuSO₄ example, sulfate remains a spectator and oxygen forms at the inert anode.
 
 
 #### Three forms of the same salt
@@ -271,6 +315,13 @@ In the course examples Na, K and Mg are more reactive than hydrogen, while Cu an
 <p>Hydrogen forms at all three cathodes; K⁺ remains in solution. The anode products are O₂, Cl₂ and Br₂ respectively. For dilute KCl use 4OH⁻ → 2H₂O + O₂ + 4e⁻.</p>
 </details>
 
+**Supplement practice · Change the cation.** Compare aqueous NaCl and CuCl₂ on paper. Use the same inert electrode material and the same Cl⁻ concentration, high enough for chlorine to be the predicted anode product in both. Predict the two cathode products and explain why equal salt concentrations would give an unfair comparison.
+
+<details class="note">
+<summary>Answer</summary>
+<p>NaCl gives H₂ at the cathode. CuCl₂ gives Cu. Both anodes give Cl₂ under the stated conditions. Each formula unit of CuCl₂ supplies two Cl⁻ ions, while each formula unit of NaCl supplies one. Equal salt concentrations would therefore give different chloride concentrations.</p>
+</details>
+
 ### 4.1.6 In-Depth Theoretical Analysis of Typical Electrolysis Systems
 *Syllabus 4.1.3 (Core: specified products and observations), 4.1.9 (Supplement: CuSO₄), and 4.1.11 (Supplement: all half-equations below)*
 
@@ -287,7 +338,7 @@ For Core, read the product and observable change in each of the first three syst
 $$\text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l)$$
 
 **Observation.** Above lead's melting point, liquid lead forms at the cathode. After cooling, it can be seen as a grey solid. Use the temperature or observation point given in the question to describe its state.
-> Oct/Nov 2023 0620/42 Q4(b)(iv) asked for a cathode observation in molten lead(II) chloride electrolysis. The mark scheme accepted `grey solid`.
+> In the similar case of molten lead(II) chloride, the observation mark requires both “grey” and “solid”. “Shiny” is optional. [Oct/Nov 2023 0620/42 Q4(b)(iv)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
 
 **Anode reaction** — $\text{Br}^-$ loses electrons and is oxidised to bromine molecules:
 
@@ -299,7 +350,17 @@ $$2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^-$$
 
 $$\text{PbBr}_2(l) \xrightarrow{\text{electrolysis}} \text{Pb}(l) + \text{Br}_2(g)$$
 
-This is a typical **competition-free** electrolysis case; the products are completely predictable.
+**Supplement practice.** Which statements about molten PbBr₂ are correct? Check the direction of motion and the redox verb in each claim. [Feb/March 2020 0620/22 Q10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_m20_qp_22.pdf#page=5)
+
+1. Pb²⁺ moves to the anode and is oxidised.
+2. Pb²⁺ moves to the cathode and is reduced.
+3. Br⁻ moves to the anode and is oxidised.
+4. Br⁻ moves to the cathode and is reduced.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Statements 2 and 3. Pb²⁺ is a cation, so it moves to the cathode and gains electrons (reduction). Br⁻ is an anion, so it moves to the anode and loses electrons (oxidation).</p>
+</details>
 
 #### Concentrated NaCl Solution Electrolysis
 
@@ -327,11 +388,13 @@ In the course model for concentrated brine with inert electrodes, chloride is ox
 
 $$2\text{Cl}^-(aq) \rightarrow \text{Cl}_2(g) + 2e^-$$
 
-**Observation**: yellow-green gas (chlorine) at the anode.
+**Observation and test.** Yellow-green chlorine gas forms at the anode. The syllabus test is that damp litmus paper is bleached white. The 2023 molten PbCl₂ item gives separate marks for litmus paper and bleaching. [Topic 12, gas tests](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE12_en.md#1255-chemical-principles-of-gas-identification) · [Oct/Nov 2023 0620/42 Q4(b)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
 
-**Remaining solution**: Water reduction produces OH⁻ at the cathode, and Na⁺ remains in solution. In a cell with the anode and cathode products separated, sodium hydroxide solution can be collected. Add the half-equations and cancel the electrons to obtain the overall equation.
+**Remaining solution.** Water reduction produces OH⁻ at the cathode, and Na⁺ remains in solution. With the anode and cathode products kept separate, sodium hydroxide solution can be collected. Adding the half-equations and cancelling electrons gives the net ionic equation:
 
-**Overall equation**:
+$$2\text{Cl}^-(aq) + 2\text{H}_2\text{O}(l) \rightarrow \text{H}_2(g) + \text{Cl}_2(g) + 2\text{OH}^-(aq)$$
+
+**Overall equation with the products kept separate**
 
 $$2\text{NaCl}(aq) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} \text{H}_2(g) + \text{Cl}_2(g) + 2\text{NaOH}(aq)$$
 
@@ -339,9 +402,7 @@ $$2\text{NaCl}(aq) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} \t
 
 **Electrolyte**: dilute $\text{H}_2\text{SO}_4(aq)$
 
-**Ions present**:
-- From H₂SO₄: $\text{H}^+$, $\text{SO}_4^{2-}$
-- From water: $\text{H}^+$, $\text{OH}^-$
+**Species in solution.** The acid supplies most of the H⁺. Sulfate ions are present, and the concentration of free OH⁻ is very low in the acidic solution. Water participates directly at the anode.
 
 **Cathode reaction**: $\text{H}^+$ gains electrons and is reduced to hydrogen:
 
@@ -353,13 +414,27 @@ $$2\text{H}_2\text{O}(l) \rightarrow \text{O}_2(g) + 4\text{H}^+(aq) + 4e^-$$
 
 **Observation.** Colourless bubbles appear at both electrodes. The separate gas tests identify hydrogen and oxygen.
 
-**Theoretical prediction.** Double the cathode equation and add it to the anode equation, cancelling 4e⁻ and 4H⁺. At equal temperature and pressure, with the gases fully accounted for, the predicted H₂:O₂ volume ratio is 2:1. This is not an observed ratio by definition.
+**Theoretical prediction.** Double the cathode equation to match the four electrons from the anode:
+
+| Half-equation | Reactants → products |
+|---|---|
+| Cathode × 2 | 4H⁺(aq) + 4e⁻ → 2H₂(g) |
+| Anode | 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻ |
+
+Add the equations and cancel 4e⁻ and 4H⁺. The 2 in front of H₂ gives a predicted H₂:O₂ volume ratio of 2:1 when both gases are fully accounted for and compared at the same temperature and pressure.
 
 **Overall equation**:
 
 $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \text{O}_2(g)$$
 
 Dilute sulfuric acid provides mobile ions. H⁺ takes part in the acidic half-equations but cancels when they are added. Sulfuric acid is not consumed overall; water undergoes net decomposition.
+
+**Supplement practice.** Suppose the solution volume decreases solely because water is consumed, with acid retained. Predict the changes in the amount and concentration of the acid.
+
+<details class="note">
+<summary>Answer</summary>
+<p>The amount of acid remains the same. The solution volume falls, so acid concentration increases.</p>
+</details>
 
 #### CuSO₄ Solution Electrolysis (Inert Electrodes)
 
@@ -377,32 +452,56 @@ Cu lies below H in the reactivity series, so $\text{Cu}^{2+}$ gains electrons mo
 
 $$\text{Cu}^{2+}(aq) + 2e^- \rightarrow \text{Cu}(s)$$
 
-**Observation**: a **pink solid** of copper deposits on the cathode; the blue colour of the solution gradually fades.
-> The scheme wording is **pink** (`0620_w24_ms_41` 3(e)(iv) = `pink AND solid`; the question paper `0620_w24_qp_43` itself writes `pink-brown solid`). Avoid purple-red.
+**Observation.** A **pink solid** of copper deposits on the cathode. As Cu²⁺ is removed, the blue colour fades, assuming the solution volume stays approximately constant. In the platinum-electrode item, “paler blue” and “becomes colourless” are accepted observations. [May/June 2025 0620/42 Q3(b)(ii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s25_ms_42.pdf#page=9)
 
-**Anode competition**: $\text{SO}_4^{2-}$ vs $\text{OH}^-$
+| Task | What earns the mark |
+|---|---|
+| Describe the cathode observation. [Oct/Nov 2024 0620/41 Q3(e)(iv)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w24_ms_41.pdf#page=7) | Both **pink** and **solid** |
+| Name the product given the observation “pink-brown solid”. [Oct/Nov 2024 0620/43 Q2(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w24_ms_43.pdf#page=6) | **Copper** |
 
-In these conditions sulfate is a spectator in the main reaction; oxygen forms at the inert anode.
+**Oxygen formation at the inert anode**
 
-**OH⁻ form for oxygen formation**:
+Sulfate remains a spectator in the course model. When the question uses OH⁻ to represent oxygen evolution, use this half-equation.
 
 $$4\text{OH}^-(aq) \rightarrow 2\text{H}_2\text{O}(l) + \text{O}_2(g) + 4e^-$$
 
-> Use the OH⁻ form when the marking point calls for OH⁻ losing electrons. May/June 2024 0620/43 Q3(c)(ii) awarded one mark for a negatively charged OH species losing electrons and one for the correct equation.
+> May/June 2024 0620/43 Q3(c)(ii) awarded one mark for a negatively charged OH species losing electrons and one for the correct equation. [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s24_ms_43.pdf#page=7)
 
-The following form represents oxygen formation in acidic notation. Use the OH⁻ form when the question specifies OH⁻:
+For the acidic solution representation of the same oxygen-evolution reaction, write water as the reactant and H⁺ among the products.
 
 $$2\text{H}_2\text{O}(l) \rightarrow \text{O}_2(g) + 4\text{H}^+(aq) + 4e^-$$
 
 **Observation**: colourless bubbles (oxygen) at the anode. Mark point: **bubbles** (`0620_s25_ms_42` 3(b)(iii), 1 mark for that word alone).
 
-Double the cathode equation and add the anode equation to cancel 4e⁻. The anode consumes OH⁻ (equivalent to producing H⁺), which explains the increase in acidity.
+Double the cathode equation and add the acidic anode equation. Cancelling 4e⁻ leaves 4H⁺ among the net products.
 
 **Overall equation**:
 
 $$2\text{CuSO}_4(aq) + 2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{Cu}(s) + \text{O}_2(g) + 2\text{H}_2\text{SO}_4(aq)$$
 
-Note: $\text{H}_2\text{SO}_4$ gradually forms in the solution, so the solution becomes more acidic.
+Here $\text{H}_2\text{SO}_4(aq)$ represents the increasingly acidic sulfate solution. The sulfate ions remain in solution as spectator ions.
+
+**Supplement practice · Oxygen half-equation.** Write the anode half-equation for oxygen formation using OH⁻ for aqueous CuSO₄ and platinum electrodes. [May/June 2025 0620/42 Q3(b)(iv) mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s25_ms_42.pdf#page=9)
+
+<details class="note">
+<summary>Answer and marks</summary>
+<p>4OH⁻ → 2H₂O + O₂ + 4e⁻. One mark is available for either a negatively charged OH species losing electrons or for H₂O and O₂ as the only products besides electrons. Both features earn two marks. The correct balanced equation earns all three.</p>
+</details>
+
+**Supplement practice · Products and observations.** Both solutions use graphite electrodes. Complete the four blank cells. [Oct/Nov 2024 0620/43 Q2(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w24_qp_43.pdf#page=4)
+
+| Electrolyte | Anode observation | Anode product | Cathode observation | Cathode product |
+|---|---|---|---|---|
+| Concentrated aqueous KI | (1) … | (2) … | Bubbles of colourless gas | (3) … |
+| Aqueous CuSO₄ | Bubbles of colourless gas | Oxygen | Pink-brown solid | (4) … |
+
+Then balance the iodide oxidation half-equation starting from I⁻ → I₂. Check both the iodine count and the total charge.
+
+<details class="note">
+<summary>Answers</summary>
+<p>(1) Brown solution or black solid. (2) Iodine. (3) Hydrogen. (4) Copper.</p>
+<p>2I⁻ → I₂ + 2e⁻. Each side has two iodine atoms and a total charge of −2.</p>
+</details>
 
 ---
 
@@ -411,8 +510,8 @@ Note: $\text{H}_2\text{SO}_4$ gradually forms in the solution, so the solution b
 
 | Aqueous CuSO₄ | Cathode | Anode | Solution |
 |---|---|---|---|
-| Graphite electrodes | **Pink copper** deposits (MS: `pink AND solid`), mass increases | Bubbles of oxygen | Blue colour fades |
-| Copper electrodes | Copper deposits and mass increases | Copper dissolves and mass decreases | Blue colour remains approximately constant in the ideal case |
+| Graphite electrodes | Pink copper solid deposits and mass increases | Bubbles of oxygen | Blue colour fades at approximately constant solution volume |
+| Copper electrodes | Copper deposits and mass increases | Copper dissolves, mass decreases and no bubbles are seen in the ideal case | Blue colour stays approximately constant at approximately constant solution volume |
 
 With copper electrodes, 2 mol of electrons transferred corresponds to 1 mol of copper dissolving at the anode and 1 mol depositing at the cathode.
 
@@ -425,6 +524,13 @@ In the stated system, an inert electrode provides an interface for electron tran
 - **Platinum**: noble metal, extremely stable, reusable, but expensive
 
 In these inert-electrode examples, anions or water can be oxidised at the anode.
+
+**Supplement practice.** Give two reasons graphite is used for the electrodes in this system. [Oct/Nov 2024 0620/41 Q3(e)(ii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w24_qp_41.pdf#page=7)
+
+<details class="note">
+<summary>Answer</summary>
+<p>Graphite conducts electricity. It is treated as chemically inert in the stated system. These are separate marking points.</p>
+</details>
 
 #### Active Electrodes — The Copper Electrode Example
 
@@ -442,15 +548,23 @@ The cathode mass **increases**.
 
 $$\text{Cu}(s) \rightarrow \text{Cu}^{2+}(aq) + 2e^-$$
 
-The anode mass **decreases** (copper gradually dissolves into the solution).
+The anode mass **decreases** as copper dissolves. In the ideal copper-electrode run there are no visible bubbles at the copper anode. A graphite anode gives oxygen bubbles. [Oct/Nov 2024 0620/41 Q3(e)(vi)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w24_ms_41.pdf#page=8)
 
-**Why call it an active electrode?** The copper anode participates in the main reaction in aqueous CuSO₄; this does not mean copper ranks above hydrogen. When the two main reactions are Cu/Cu²⁺ only, equal transferred charge corresponds to equal quantities of copper dissolved and deposited, so the blue colour stays approximately constant. Do not extend this result to every active electrode.
+**Why call it an active electrode?** The copper anode supplies Cu²⁺ in the main reaction. When the only electrode reactions are Cu/Cu²⁺, equal amounts of copper dissolve and deposit. The blue colour stays approximately constant if the solution volume does too.
 
-**Try it — Change just one electrode (Supplement).** Both runs use aqueous CuSO₄ and a copper cathode. Replace only the graphite anode with copper in the second run. Compare each electrode and the solution; use the OH⁻ form for the graphite anode half-equation.
+**Supplement practice · Change the anode material.** Compare two runs on paper. Use a graphite anode in the first and a copper anode in the second, with the same prepared copper cathode. Match the starting CuSO₄ concentration, solution volume and temperature, the current and the run time. Keep the electrodes’ shape, dimensions, immersed surface areas, immersion depths and spacing the same. This matches the average current per unit immersed area. Predict the electrode and solution observations and write the graphite anode half-equation using OH⁻.
 
 <details class="note">
 <summary>Answer</summary>
-<p>Copper deposits on both cathodes and their mass increases. As the cathodes are already copper, weighing them before and after can help confirm deposition. In the first run, oxygen forms at the graphite anode according to 4OH⁻(aq) → 2H₂O(l) + O₂(g) + 4e⁻. The solution becomes paler as Cu²⁺ is removed. In the second run, the copper anode loses mass according to Cu(s) → Cu²⁺(aq) + 2e⁻. In the ideal case, copper ions formed at the anode replace those used at the cathode, so the blue colour stays approximately constant.</p>
+<p>Copper deposits at the cathode in both runs. Compare the mass of the clean, dry cathode before and after each run to detect the deposit on an already copper-coloured surface.</p>
+<p>The graphite anode gives oxygen bubbles, 4OH⁻(aq) → 2H₂O(l) + O₂(g) + 4e⁻. As Cu²⁺ is removed the solution becomes paler. The copper anode loses mass, Cu(s) → Cu²⁺(aq) + 2e⁻, with no bubbles in the ideal run. The Cu²⁺ it supplies replaces the ions used at the cathode, so at about constant volume the colour stays about the same.</p>
+</details>
+
+**Supplement practice · Ideal mass balance.** If the copper anode loses 0.32 g and the two Cu/Cu²⁺ reactions are the only electrode reactions, what mass should the cathode gain?
+
+<details class="note">
+<summary>Answer</summary>
+<p>0.32 g. Two electrons are transferred per copper atom dissolved or deposited. The same charge passes both electrodes, so equal amounts and masses of copper are transferred.</p>
 </details>
 
 ---
@@ -472,10 +586,11 @@ The anode mass **decreases** (copper gradually dissolves into the solution).
 
 **Copper-plating example.** Connect the steel object to the negative terminal and a copper strip to the positive terminal. Use an electrolyte containing Cu²⁺, such as aqueous copper(II) sulfate. The table describes the course model with a soluble metal anode.
 
+The spoon-plating item awards separate marks for a copper anode, the spoon as the cathode and a solution of a named copper salt. [May/June 2022 0620/43 Q5(b)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s22_ms_43.pdf#page=9)
 
-An electroplating cell is a **special electrolytic cell** whose design exploits the principle of active electrodes:
+In this setup the soluble copper anode is an active electrode. It supplies Cu²⁺ as copper is deposited on the steel.
 
-| Component | Material | Role |
+| Component in a cell with a soluble anode | Material | Role |
 |------|------|------|
 | Cathode | **The object to be plated** (e.g. iron spoon, steel article) | The coating metal deposits on its surface |
 | Anode | **The coating metal** (pure metal, e.g. Cu or Ag) | Continuously dissolves, replenishing the metal ions in solution |
@@ -495,15 +610,27 @@ The anode's coating metal atoms lose electrons and enter the solution as cations
 
 $$\text{M}^{n+}(aq) + ne^- \rightarrow \text{M}(s)$$
 
-The $\text{M}^{n+}$ ions in solution gain electrons on the surface of the object being plated, being reduced to metal atoms that deposit uniformly as the coating.
+The $\text{M}^{n+}$ ions gain electrons and deposit as metal on the exposed cathode surface in contact with the electrolyte. On a shaped object the coating thickness can vary across that surface.
 
 ---
 
-**Core check.** Electroplate a copper spoon with silver in a cell with a soluble anode. Choose the anode material, the object at the cathode and a suitable electrolyte.
+**Core practice.** To plate the copper spoon with silver, label the spoon's supply terminal Y with its sign. Choose copper or silver for the other electrode and aqueous copper(II) chloride or aqueous silver nitrate for the electrolyte. Give the two syllabus purposes of electroplating. [May/June 2026 0620/22 Q11](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_22.pdf#page=4)
+
+~~~text
+              DC supply
+                X     Y
+                │     │
+          ┌─────│─────│──────┐
+          │~~~~~│~~~~~│~~~~~~│
+          │~~~~~╵~~~~(_)~~~~~│ ← electrolyte
+          └──────────────────┘
+                     spoon
+~~~
 
 <details class="note">
 <summary>Answer</summary>
-<p>Use silver at the positive anode and the copper spoon at the negative cathode. Use a solution containing Ag⁺, such as aqueous silver nitrate.</p>
+<p>Y is negative because the spoon is the cathode. X is positive and its electrode is silver. Aqueous silver nitrate supplies the Ag⁺ ions. Reversing the electrodes would make the spoon the anode. A solution supplying only Cu²⁺ could not deposit silver.</p>
+<p>The two purposes are to improve appearance and to increase resistance to corrosion.</p>
 </details>
 
 ### 4.1.9 The Deep Connection Between Electrode Reactions and Redox
@@ -516,8 +643,10 @@ The reactions at each electrode of an electrolytic cell correspond precisely to 
 | | Anode (+) | Cathode (−) |
 |---|---|---|
 | **Reaction type** | **Oxidation** | **Reduction** |
-| **Electron behaviour** | Loses electrons | Gains electrons |
+| **Electron transfer** | The reacting species loses electrons | The reacting species gains electrons |
 | **Oxidation number change** | Oxidation number **increases** | Oxidation number **decreases** |
+
+The reacting species can be an ion, a molecule such as water, or an electrode material such as copper.
 
 #### Conjugate Redox Pairs
 
@@ -547,32 +676,48 @@ $$\text{--- Redox pair: Cl}_2 \text{ (oxidised form)}, \text{Cl}^- \text{ (reduc
 
 **Core.** A hydrogen–oxygen fuel cell uses hydrogen and oxygen to generate electricity. Water is the only chemical product.
 
+**Core practice.** Name both reactants, the useful output and the only chemical product.
+
+<details class="note">
+<summary>Answer</summary>
+<p>The reactants are hydrogen and oxygen. The useful output is electricity and the only chemical product is water.</p>
+</details>
+
 **Optional mechanism diagram — proton-exchange membrane example.**
 
 ~~~text
-             e− ----------[ load ]---------->
-        (−) anode                       cathode (+)
-    H2 ----> |    ion-conducting medium     | <---- O2
-             |                               | ----> H2O
+                ┌── e⁻ → ──[ electrical load ]───→──┐
+                │                                   │
+          (−) anode                            cathode (+)
+    H₂ in ────→ │      H⁺ → through membrane ───→   │ ←── O₂ in
+                │                                   │ ───→ H₂O out
 ~~~
-In this proton-exchange membrane example H⁺ crosses the membrane, while electrons travel through the external electrical load. Anode and cathode denote oxidation and reduction, not fixed signs for every device.
+
+H⁺ moves through the membrane from anode to cathode. The cell supplies current through the connected load while hydrogen and oxygen are supplied. In a vehicle, air can supply the oxygen.
 
 
 #### The Overall Reaction of a Hydrogen-Oxygen Fuel Cell
 
-The net hydrogen–oxygen fuel-cell reaction runs in the opposite chemical direction to water electrolysis:
+**Core practice (4.2.1 and 3.1.4).** Write the formulae of the two reactants and the chemical product. Then balance the symbol equation. [May/June 2023 0620/41 Q5(c)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s23_qp_41.pdf#page=9)
+
+<details class="note">
+<summary>Answer and marks</summary>
+<p>One mark for the three formulae H₂, O₂ and H₂O. One mark for 2H₂ + O₂ → 2H₂O. The mark scheme gives the equation without state symbols.</p>
+</details>
+
+**Liquid-water example.** If the product water is liquid, the equation includes the following state symbols.
 
 $$\boxed{2\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\text{H}_2\text{O}(l)}$$
 
-**Optional.** Separate electrode reactions allow electrons to carry the current through the external circuit.
+Use the state of water specified by the question when state symbols are required.
 
 #### Water Electrolysis and the Fuel-Cell Overall Reaction
 
-Water electrolysis takes electrical energy in, while the hydrogen–oxygen fuel cell delivers electrical energy. This compares the net reactions of these two systems, not arbitrary electrolysis or the reversible performance of one apparatus:
+In these two systems the net chemical reactions run in opposite directions. The fuel cell has an electrical output and transfers heat to the surroundings. Its chemical product is water.
 
 $$\text{Electrolytic cell: } \text{Electrical Energy} \rightarrow \text{Chemical Energy}$$
 
-$$\text{Fuel cell: } \text{Chemical Energy} \rightarrow \text{Electrical Energy}$$
+$$\text{Fuel cell: } \text{Chemical energy} \rightarrow \text{Electrical output} + \text{Heat to surroundings}$$
 
 $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \text{O}_2(g)$$
 
@@ -588,15 +733,24 @@ $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \tex
 <p>At the point of use the only chemical product is water, so the cell releases no direct CO₂. Hydrogen can be difficult to store or transport, or refuelling may be limited. Producing the hydrogen may emit CO₂, while the cell itself still produces only water.</p>
 </details>
 
+**Supplement practice.** Give one advantage of the hydrogen–oxygen fuel cell and one of the petrol vehicle in the exam comparison. [Feb/March 2026 0620/22 Q11](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_m26_qp_22.pdf#page=5)
+
+<details class="note">
+<summary>Answer</summary>
+<p>The keyed pair is no direct CO₂ from the hydrogen–oxygen cell and greater range on a full tank for the petrol vehicle in this comparison. In practice, range depends on the vehicles being compared, including fuel capacity and consumption.</p>
+</details>
+
 #### Compare Like for Like
 
 | Boundary | Petrol engine | Hydrogen–oxygen fuel cell |
 |---|---|---|
 | Point-of-use energy | Combustion provides energy for mechanical work. | The stack produces electricity directly and gives off heat. |
 | Direct reaction products | Complete combustion gives CO₂ and water; actual exhaust may also include CO, NOₓ or particles. | The stack reaction gives water only, without direct CO₂ or combustion exhaust. Vehicle particles are a separate matter. |
-| Fuel supply | Petrol is fossil-derived and has established supply networks. | Hydrogen can be hard to store or transport, may need heavy or high-pressure tanks, and refuelling depends on local infrastructure. |
+| Fuel storage and supply | Petrol is liquid under normal vehicle storage conditions and has established supply networks. | At ordinary pressure hydrogen occupies a large volume for a given amount of stored energy. A high-pressure tank can make storage more compact. Refuelling depends on local infrastructure. |
 
-**Comparison limits.** Direct electrical production alone does not rank overall efficiencies. Compare like boundaries and operating conditions. The whole chain includes fuel production and transport. Making hydrogen from natural gas can emit CO₂; the emissions from electrolytic hydrogen depend on the electricity supply. Engineering temperatures, reforming equations and catalyst details are not required by 4.2.2.
+**Efficiency.** For the one-mark prompt, “more efficient” is one accepted advantage of the fuel cell. For a fuller comparison, calculate efficiency as useful energy output divided by energy input, using the same system boundary and comparable operating conditions. [May/June 2023 0620/41 Q5(c)(ii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s23_ms_41.pdf#page=10)
+
+For a fuel-chain comparison, include production and transport. Making hydrogen from natural gas can emit CO₂. The emissions from electrolytic hydrogen depend on the electricity supply.
 
 ---
 
@@ -607,7 +761,7 @@ $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \tex
 
 | Property | Electrolytic Cell | Fuel Cell |
 |----------|------------------|-----------|
-| **Energy conversion** | Electrical → Chemical | Chemical → Electrical |
+| **Energy conversion** | Electrical input drives chemical change | Chemical energy supplies electricity and transfers heat to the surroundings |
 | **Reaction spontaneity** | Non-spontaneous | Spontaneous |
 | **Electrode polarities** | Anode (+), Cathode (-) | Anode (-), Cathode (+) |
 | **Anode reaction** | Oxygen production during water electrolysis | Hydrogen oxidation |
@@ -634,7 +788,7 @@ $$\boxed{\text{Key idea} \rightarrow \text{Electron transfer between electrodes 
 $$
 \begin{aligned}
 \text{Electrolytic Cell} &: \quad \text{Electrical Energy} \rightarrow \text{Chemical Energy} \\
-\text{Fuel Cell} &: \quad \text{Chemical Energy} \rightarrow \text{Electrical Energy} \\
+\text{Fuel Cell} &: \quad \text{Chemical Energy} \rightarrow \text{Electrical Output} + \text{Heat to Surroundings} \\
 \text{Electroplating Cell} &: \quad \text{Electrical Energy} + \text{Anode Metal} \xrightarrow{\text{deposition}} \text{Cathode Coating}
 \end{aligned}
 $$
@@ -649,7 +803,7 @@ Electroplating is an application of electrolysis, not a separate general class o
 | --- | --- |
 | Identify the definition of electrolysis and the parts of the cell (Core 4.1.1–2). Trace electrons in the external circuit and ions within the electrolyte on a diagram (Supplement 4.1.8). | Complete the definition with ionic compound, molten or aqueous, and decomposition by an electric current (Core 4.1.1). Describe electron movement in the wires, electron gain or loss at the electrodes and ion movement in the electrolyte (Supplement 4.1.8). |
 | Predict products from a molten binary compound (Core 4.1.5) and identify the directions of ions and whether they gain or lose electrons (Supplement 4.1.8) | Give the products and visible observations for molten PbBr₂. Use the stated temperature or observation point to describe the state of lead (Core 4.1.3). |
-| Compare products from concentrated aqueous NaCl and dilute H₂SO₄ with inert electrodes (Core 4.1.3). Predict products from a given dilute or concentrated aqueous halide (Supplement 4.1.10). | Give the products and observations at each inert electrode for concentrated aqueous NaCl and dilute H₂SO₄ (Core 4.1.3) |
+| Compare products from concentrated aqueous NaCl and dilute H₂SO₄ with inert electrodes (Core 4.1.3). [May/June 2026 0620/21 Q12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_21.pdf#page=4) Predict products from a given dilute or concentrated aqueous halide (Supplement 4.1.10). | Give the products and observations at each inert electrode for concentrated aqueous NaCl and dilute H₂SO₄ (Core 4.1.3) |
 | Identify the electrode products from aqueous CuSO₄ with the stated electrode materials (Supplement 4.1.9) | Compare electrolysis of aqueous CuSO₄ with inert or copper electrodes. Say whether the blue colour fades and whether the anode replenishes Cu²⁺ (Supplement 4.1.9). |
 | Select the purpose of electroplating and the electrode positions of the plating metal and object (Core 4.1.6–7) | Choose the plating metal as anode, the object as cathode and an electrolyte containing ions of the plating metal (Core 4.1.7) |
 | Identify the reactants, product and energy output of a hydrogen–oxygen fuel cell (Core 4.2.1) | Write the overall reaction between hydrogen and oxygen to form water (Core 4.2.1, 3.1.4). Compare direct vehicle emissions, storage and supply with a petrol engine (Supplement 4.2.2). |
@@ -670,7 +824,7 @@ For half-equation practice, see May/June 2025 0620/22 Q11 for selecting an equat
 
 | Item | Observation | Interpretation |
 |---|---|---|
-| Cathode and solution | A pink solid deposits; the blue colour can fade | Cu²⁺ is reduced and removed from the solution |
+| Cathode and solution | A pink solid deposits. The blue colour can fade at approximately constant solution volume | Cu²⁺ is reduced and removed from the solution |
 | Anode | Bubbles | Observation alone does not identify the gas |
 | Separate anode sample, if an approved sampling setup is provided | A glowing splint relights | Oxygen is present |
 
@@ -702,14 +856,39 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 <p>The cathode gas gives a squeaky pop with a lighted splint: it is hydrogen. The anode gas relights a glowing splint: it is oxygen. The measured H₂:O₂ ratio is about 2.15:1. If a greater fraction of oxygen than hydrogen dissolves in the liquid, the measured ratio is higher than 2:1.</p>
 </details>
 
+**AO3 paper practice · Gas volume readings**
+
+1. A graduated collector holds 2.0 cm³ of air at the start and reads 14.0 cm³ at the end. The readings are at the same temperature and pressure, with no gas lost. Compare the final reading with the increase in volume. What does the collector now contain?
+2. The diagram shows separate sealed gas spaces above a single connected liquid. The H₂-side surface is lower. At equilibrium, which gas has the higher pressure? What conditions are needed to compare the gas volumes?
+3. The predicted H₂ and O₂ volumes are 24.0 and 12.0 cm³. The measured volumes at the same temperature and pressure are 20.0 and 10.0 cm³. Compare the measured and predicted ratios. What do the absolute volumes tell you?
+
+~~~text
+    H₂ (sealed)         O₂ (sealed)
+   ┌──────────┐        ┌──────────┐
+   │   gas    │        │   gas    │
+   │          │        ├──────────┤ ← higher surface
+   ├──────────┤        │~~~~~~~~~~│
+   │~~~~~~~~~~└────────┘~~~~~~~~~~│
+   │~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~│
+   └──────────────────────────────┘
+       lower H₂ surface
+~~~
+
+<details class="note">
+<summary>Answers</summary>
+<p>1. The final reading of 14.0 cm³ overstates the gas collected during the run by 2.0 cm³. The increase is 12.0 cm³. The gas sample contains the product gas and the initial air.</p>
+<p>2. The liquid has equal pressure at a common depth in the connection. From the lower left surface to that depth there is a shorter liquid column, so the H₂ gas pressure is higher. Compare the gas volumes at equal temperature and pressure, or convert both to the same conditions.</p>
+<p>3. Both ratios are 2:1, but 20.0 ÷ 24.0 = 10.0 ÷ 12.0 = 5/6. Both volumes are low by the same fraction. A ratio of 2:1 can therefore occur even with equal fractional losses.</p>
+</details>
+
 ### C. Electrolysis of Molten Lead(II) Bromide (Demonstration)
 
-**Teacher demonstration and observation only.** The demonstration involves lead compounds, hot molten material and toxic bromine vapour. It requires a suitably equipped and ventilated school laboratory and appropriate chemical handling.
+**Teacher demonstration only.** The demonstration involves lead compounds, hot molten material and toxic bromine vapour. It requires a suitably equipped school laboratory with a fume cupboard.
 
 
-**Aim**: demonstrate the electrolysis of a molten ionic compound and verify that ions can move freely and conduct electricity in the molten state.
+**Aim.** Observe evidence of electrical conduction and decomposition in molten lead(II) bromide. A current through the cell indicates conduction, and the electrode products are evidence of decomposition. In the molten-salt model, mobile ions carry charge through the liquid.
 
-**Apparatus**: crucible, heater (or Bunsen burner), graphite electrodes ×2, DC supply, wires, solid $\text{PbBr}_2$
+**Apparatus.** Crucible, heater, two graphite electrodes, DC supply, ammeter or current indicator, wires and solid $\text{PbBr}_2$.
 
 **Key points**:
 1. Heat solid $\text{PbBr}_2$ in a crucible until it melts (melting point about 373°C)
@@ -717,10 +896,10 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 3. Cathode (negative). Lead forms. It is liquid above its melting point and appears as a grey solid after cooling.
 4. Anode (positive): a **red-brown gas** is produced (bromine vapour, toxic! — must be done in a fume cupboard)
 
-**Safety note**: this experiment involves toxic bromine vapour and high temperatures and is usually a teacher demonstration. Bromine is strongly pungent and corrosive — a fume cupboard is essential.
-
 $$ \text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l) \quad \text{(cathode)} $$
 
 $$ 2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^- \quad \text{(anode)} $$
+
+**Teacher demonstration only.** The teacher uses a fume cupboard and handles the lead compounds and hot apparatus.
 
 ---

@@ -382,7 +382,7 @@ def clip(text: str) -> str:
 
 
 def paragraphs(lines: list):
-    """Yield paragraphs: consecutive prose lines joined, blocks/headings dropped.
+    """Yield paragraphs: consecutive prose lines joined, code blocks and headings dropped.
 
     Sources are hard-wrapped, so a single line is often a mid-sentence fragment
     ("… three key elements:" was in fact a list lead-in).  Joining the lines of one
@@ -403,9 +403,9 @@ def paragraphs(lines: list):
         return None
 
     current_lang = None
-    for line in lines:
+    for line, fenced in zip(lines, fence_map(lines)):
         text = line.strip()
-        if not text or text[0] in "#|<>!*=" or BULLET_RE2.match(text) or HR_RE.match(text):
+        if fenced or not text or text[0] in "#|<>!*=" or BULLET_RE2.match(text) or HR_RE.match(text):
             joined = flush()
             if joined:
                 yield joined

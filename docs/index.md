@@ -22,7 +22,7 @@ hide:
 
     ---
 
-    物质之所以呈现出固态、液态、气态这三种截然不同的宏观形式，根源在于微观粒子的三大特征：间距、排列方式和运动模式。这三者之间并非独立，而是紧密交织、互为因果。
+    用粒子模型描述固、液、气三态的粒子间距、排列和运动。判读加热与冷却曲线的斜段和平台，说明温度和压强如何影响气体体积，并用粒子运动解释扩散。
 
     [中文笔记](cn/topic1.md){ .md-button } · [English](en/topic1.md)
 
@@ -141,7 +141,7 @@ hide:
 
     ---
 
-    ~~~text solid liquid gas +---------+ +---------+ +---------+
+    Use the particle model to describe solids, liquids and gases, read heating and cooling curves, and explain gas volume and diffusion.
 
     [English notes](en/topic1.md){ .md-button } · [中文](cn/topic1.md)
 
