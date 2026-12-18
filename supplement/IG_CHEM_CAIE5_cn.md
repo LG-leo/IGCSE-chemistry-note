@@ -75,7 +75,7 @@ The sign convention requires emphasis on **physical intuition**:
 
 在放热反应的能量图中：
 In the energy diagram for an exothermic reaction:
-![放热反应途径：生成物低于反应物](assets/images/topic5-exothermic-profile.png)
+![放热反应途径：生成物低于反应物](../assets/images/topic5-exothermic-profile.png)
 
 图中 R、P 仅作示意（R 表示反应物，P 表示生成物）：Eₐ 用（近）垂直的单向箭头从反应物能级向上量到峰顶；ΔH 用单向（只有一个箭头）的（近）垂直箭头从反应物能级向下画到生成物能级，不得斜画。**考试画图时，必须在反应物能级和生成物能级上写出题目给定的化学式（按配平方程，如 3H₂(g) + CO₂(g) 与 CH₃OH(g) + H₂O(g)），不能只写 “reactants / products” 字样**——本库 MS 明确拒收仅写 “reactants” 和 “products” 的标签。
 R and P are schematic shorthand here (R = reactants, P = products). Draw Eₐ as a (near) vertical single upward arrow from the reactant level to the peak; draw ΔH as a single (near) vertical arrow (only one arrowhead) from the reactant level down to the product level — never diagonally. **In an exam you must write the given chemical formulae (from the balanced equation, e.g. 3H₂(g) + CO₂(g) and CH₃OH(g) + H₂O(g)) on the reactant and product lines — not the words "reactants" and "products"**; mark schemes reject those words as labels when formulae are asked for.
@@ -97,7 +97,7 @@ Key features:
 
 在吸热反应的能量图中：
 In the energy diagram for an endothermic reaction:
-![吸热反应途径：生成物高于反应物](assets/images/topic5-endothermic-profile.png)
+![吸热反应途径：生成物高于反应物](../assets/images/topic5-endothermic-profile.png)
 
 R、P 仅作示意（R 表示反应物，P 表示生成物）：Eₐ 用（近）垂直的单向箭头从反应物能级向上量到峰顶；ΔH 用单向（只有一个箭头）的（近）垂直箭头从反应物能级向上画到生成物能级。**考试画图时必须写出题目给定的化学式（按配平方程），不能只写 “reactants / products” 字样**。
 R and P are schematic shorthand (R = reactants, P = products). Draw Eₐ as a (near) vertical single upward arrow from the reactant level to the peak; draw ΔH as a single (near) vertical arrow (only one arrowhead) from the reactant level up to the product level. **In an exam, write the given chemical formulae (from the balanced equation) on the reactant and product lines — the words "reactants / products" are not accepted.**
@@ -115,7 +115,7 @@ Key differences:
 
 **补图自测。** 正反应 A → B 的 ΔH = −35 kJ/mol，Eₐ = 90 kJ/mol。在图上补 A、B、Eₐ 和 ΔH。
 
-![未标注的反应能量图](assets/images/topic5-blank-profile.png)
+![未标注的反应能量图](../assets/images/topic5-blank-profile.png)
 
 <details class="note">
 <summary>参考答案</summary>

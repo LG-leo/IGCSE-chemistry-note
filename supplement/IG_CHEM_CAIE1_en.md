@@ -156,7 +156,7 @@ See §§1.9–1.10 for the particle explanation and the effects of humidity and 
 ## 1.3 Deep Interpretation of Heating and Cooling Curves
 *Syllabus 1.1.5 (Supplement): explain changes of state using the particle model and interpret heating and cooling curves*
 
-![Temperature against time for heating and cooling. Heating passes through M then B. Cooling passes through B then M.](assets/images/topic1-state-change-curves.png)
+![Temperature against time for heating and cooling. Heating passes through M then B. Cooling passes through B then M.](../assets/images/topic1-state-change-curves.png)
 
 M is the melting/freezing temperature and B is the boiling/condensation temperature. Two states coexist while the change is in progress. In a graph that starts with a cooling liquid and ends with a cooling solid, the single plateau shows freezing. These are schematic curves for a pure substance at fixed pressure. Slopes and plateau durations on a time axis also depend on sample mass and the rate of energy transfer.
 
@@ -206,7 +206,7 @@ A cooling curve follows the phase changes in reverse order. A steeper downward s
 
 **Supplement check.** At constant pressure, a pure liquid is heated until it is entirely gaseous, and the gas is heated further. The sample is then cooled until it is entirely solid, and the solid is cooled further. Name the three plateaus in order and explain why the first two are at the same temperature.
 
-![Temperature against time. The line rises to an upper plateau, rises to a peak, falls to a plateau at the same height, then descends to a lower plateau and finally falls again.](assets/images/topic1-heating-cooling.png)
+![Temperature against time. The line rises to an upper plateau, rises to a peak, falls to a plateau at the same height, then descends to a lower plateau and finally falls again.](../assets/images/topic1-heating-cooling.png)
 
 <details class="note">
 <summary>Answer</summary>

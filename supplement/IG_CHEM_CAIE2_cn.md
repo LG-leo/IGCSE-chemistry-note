@@ -438,7 +438,7 @@ Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transfer
 
 **Supplement check.** Complete the MgF₂ diagram. Keep the two electrons already shown on each inner shell. Add the outer-shell electrons and write each charge outside its brackets. Use dots for electrons originally on F and crosses for electrons originally on Mg.
 
-![三个带方括号的离子标为 F、Mg、F。各图已画两个内层电子，外层和电荷留空](assets/images/topic2-dot-cross-mgf2-question.svg)
+![三个带方括号的离子标为 F、Mg、F。各图已画两个内层电子，外层和电荷留空](../assets/images/topic2-dot-cross-mgf2-question.svg)
 
 <details class="note" markdown="1">
 <summary>MgF₂ 答案／Answer</summary>
@@ -447,7 +447,7 @@ Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transfer
 
 Each ion has two electrons in its inner shell and eight in its outer shell. The outer shell of Mg²⁺ has eight crosses. Each F⁻ has seven dots and one transferred cross in its outer shell. The charges are −, 2+ and − from left to right.
 
-![完整的 F⁻、Mg²⁺、F⁻。每个离子保留两个内层电子，F⁻ 外层各有七点一叉，Mg²⁺ 外层有八个叉](assets/images/topic2-dot-cross-mgf2-answer.svg)
+![完整的 F⁻、Mg²⁺、F⁻。每个离子保留两个内层电子，F⁻ 外层各有七点一叉，Mg²⁺ 外层有八个叉](../assets/images/topic2-dot-cross-mgf2-answer.svg)
 
 </details>
 
@@ -543,7 +543,7 @@ In H₂ each atom shares one electron with the other. The shared pair fills the 
 
 For a neutral molecule, draw overlapping outer shells and put each shared pair in the overlap; keep lone pairs on the relevant atom. Do not add ion brackets or charges. Square brackets in the later ASCII keys are text dividers, not part of the drawing. Use different marks for the electron origins.
 
-![H₂ 点叉图：重叠的外层内各有一个点与叉 / H₂ dot-and-cross diagram showing one shared pair in the overlap](assets/images/topic2-dot-cross-h2.svg)
+![H₂ 点叉图：重叠的外层内各有一个点与叉 / H₂ dot-and-cross diagram showing one shared pair in the overlap](../assets/images/topic2-dot-cross-h2.svg)
 
 绘制共价分子的点叉图时，需要理解的核心原则：
 When drawing dot-and-cross diagrams for covalent molecules, the following core principles must be understood:
@@ -589,7 +589,7 @@ When drawing dot-and-cross diagrams for covalent molecules, the following core p
 
 **Core diagrams.** The H₂ example shows one shared pair. In these five diagrams, each overlap holds a shared pair for a single bond. The marks outside the overlaps are lone pairs.
 
-![Cl₂、HCl、H₂O、NH₃ 和 CH₄ 的外层点叉图。各 Cl 有三对孤对，水中的 O 有两对，氨中的 N 有一对，甲烷中的 C 无孤对](assets/images/topic2-dot-cross-core.svg)
+![Cl₂、HCl、H₂O、NH₃ 和 CH₄ 的外层点叉图。各 Cl 有三对孤对，水中的 O 有两对，氨中的 N 有一对，甲烷中的 C 无孤对](../assets/images/topic2-dot-cross-core.svg)
 
 ~~~text
 NF₃ transfer check / 迁移练习（• from N, × from F）
@@ -606,7 +606,7 @@ NF₃ transfer check / 迁移练习（• from N, × from F）
 
 **Paper 4 practice.** Complete the dot-and-cross diagram of O₂. Show only the outer-shell electrons. Use dots for electrons from one O atom and crosses for electrons from the other.
 
-![两个相互重叠的外层圆圈，各标一个 O，电子留空](assets/images/topic2-dot-cross-o2-question.svg)
+![两个相互重叠的外层圆圈，各标一个 O，电子留空](../assets/images/topic2-dot-cross-o2-question.svg)
 
 <details class="note" markdown="1">
 <summary>O₂ 答案／Answer</summary>
@@ -615,7 +615,7 @@ NF₃ transfer check / 迁移练习（• from N, × from F）
 
 Put two dots and two crosses in the overlap to show the two shared pairs. Put two lone pairs on each oxygen outside the overlap. May/June 2024 Paper 43 Q3(a)(ii) awards one mark for the double bond and one for the four non-bonding electrons on each O atom.
 
-![完整 O₂ 点叉图，重叠区内两点两叉，左侧外层有四个点，右侧外层有四个叉](assets/images/topic2-dot-cross-o2-answer.svg)
+![完整 O₂ 点叉图，重叠区内两点两叉，左侧外层有四个点，右侧外层有四个叉](../assets/images/topic2-dot-cross-o2-answer.svg)
 
 </details>
 
@@ -777,7 +777,7 @@ C---C---C                        C       C
 
 **Supplement check.** A–I mark atom sites in a fragment of the SiO₂ network. Each solid line leading from a site is a bond. A dashed continuation beyond the frame indicates that the same bond leads to an atom outside the view. Count the bonds at each site to identify Si and O. Explain how the whole network gives the ratio in SiO₂.
 
-![SiO₂ 局部网络中标出了 A–I，边框外的虚线标明哪些键连到图外原子](assets/images/topic2-silica-network.svg)
+![SiO₂ 局部网络中标出了 A–I，边框外的虚线标明哪些键连到图外原子](../assets/images/topic2-silica-network.svg)
 
 <details class="note">
 <summary>参考答案</summary>

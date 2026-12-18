@@ -56,11 +56,14 @@ in parallel **Chinese and English** editions: mechanism first, then how it shows
 
 ## 目录结构 / Files
 
-根目录的 `IG_*.md`、`CAIE_*.md` 是**唯一内容源**，`docs/` 下的网页由脚本生成（见下文"构建"）。
+主题笔记按考纲层级分成两套，放在两个文件夹里：**`core/`** 是只含 Core 条款的 **Core 核心版**，
+**`supplement/`** 是 Core + Supplement 全部内容的 **Supplement 完整版**。两个文件夹里的文件名相同
+（`IG_CHEM_CAIE{n}_{cn,en}.md`）；根目录保留其余内容源（`IG_CHEM_EXAM_*`、`IG_CAIE_CHEMISTRY_*`、
+`CAIE_*.md`、`periodic_table_IGCSE.md` 等）。`docs/` 下的网页由脚本生成（见下文"构建"）。
 
 ### 1. 十二个主题 / 12 topics
 
-| Topic | 中文 | English | 文件（CN / EN） |
+| Topic | 中文 | English | 文件（`core/` 与 `supplement/` 下同名，CN / EN） |
 |---|---|---|---|
 | 1 | 物质状态 | States of Matter | `IG_CHEM_CAIE1_cn.md` / `IG_CHEM_CAIE1_en.md` |
 | 2 | 原子、元素与化合物 | Atoms, Elements and Compounds | `IG_CHEM_CAIE2_cn.md` / `IG_CHEM_CAIE2_en.md` |
@@ -130,7 +133,7 @@ mkdocs serve                        # 本地预览 http://127.0.0.1:8000
 需要 Python 3.9+。`python tools/build_docs.py --check` 只校验、不写文件；
 `mkdocs build --strict` 会把任何断链、缺文件或未进 nav 的页面当成错误——CI 就是用这条命令把关的。
 
-**`docs/` 是生成产物，不要手改。** 改内容请改根目录的源 `.md`，然后重新运行 `build_docs.py`；
+**`docs/` 是生成产物，不要手改。** 改内容请改 `core/`、`supplement/` 或根目录对应的源 `.md`，然后重新运行 `build_docs.py`；
 `docs/cn/`、`docs/en/`、`docs/extras/`、`docs/assets/` 以及 `site/` 均已 gitignore。
 
 ## 部署 / Deployment
@@ -150,7 +153,7 @@ mkdocs serve                        # 本地预览 http://127.0.0.1:8000
 
 ## 怎么用 / How to use
 
-- **先看网页版**：侧栏分「中文笔记 / English Notes / 备考专项」三组，同号 Topic 的中英两页互相指向（页面 head 带 `hreflang`）；搜索框按 jieba 分词，中英都能搜。
+- **先看网页版**：侧栏分「中文笔记 / English Notes / 备考专项」三组；中英笔记各有 **Core 核心版**（`cn/core/`、`en/core/`）与 **Supplement 完整版**（`cn/`、`en/`）两套，同号 Topic 的中英两页互相指向（页面 head 带 `hreflang`）；搜索框按 jieba 分词，中英都能搜。
 - **考前一周**：`IG_CAIE_CHEMISTRY_KEY_POINT.md` 过一遍清单，配合 `IG_CHEM_EXAM_HANDBOOK_*` 速查手册。
 - **背元素**：网页版 `/extras/periodic-table/` 是按 0620 考点裁过的双语周期表（60 个元素，可打印）；要看单个元素的常用性质就开 `/extras/periodic-table-standalone.html`（鼠标悬停在元素格上出 tooltip，触屏设备体验有限）。
 - **刷题前**：`IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md` 背命令词（*state / describe / explain / suggest / deduce*）——答题语言不对，知识点对也拿不到分。
@@ -162,8 +165,9 @@ mkdocs serve                        # 本地预览 http://127.0.0.1:8000
 
 ## 说明 / Notes
 
-- 内容对齐 Cambridge IGCSE Chemistry **0620（2026–2028）** 考纲。笔记里**没有**逐条的 Core / Supplement 标记，
-  分层信息要靠考纲本身判断。正文**不用**「衔接说明」之类的引用块标注超纲取舍——该类说明已按统一口径清除。
+- 内容对齐 Cambridge IGCSE Chemistry **0620（2026–2028）** 考纲。每个 `### N.x.y` 标题下一行用斜体标注对应考纲条款
+  及其 Core / Supplement 归属；主题笔记据此拆成 `core/`（Core 核心版）与 `supplement/`（Supplement 完整版）
+  两套，网页版两套都提供。正文**不用**「衔接说明」之类的引用块标注超纲取舍——该类说明已按统一口径清除。
 - 各主题的收尾小节分两类（6 个「★ 核心思想总结」/ 6 个「总结性思考·总结·附：实验操作指南」），属历史累积差异，不做二次改写。
 - 发现错误或遗漏，欢迎开 issue 或直接 PR。
 

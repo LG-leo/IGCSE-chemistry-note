@@ -72,7 +72,7 @@ The sign convention requires emphasis on **physical intuition**:
 
 In the energy diagram for an exothermic reaction:
 
-![Exothermic profile: products below reactants](assets/images/topic5-exothermic-profile.png)
+![Exothermic profile: products below reactants](../assets/images/topic5-exothermic-profile.png)
 
 R and P are schematic shorthand here (R = reactants, P = products). Draw Eₐ as a (near) vertical single upward arrow from the reactant level to the peak; draw ΔH as a single (near) vertical arrow (only one arrowhead) from the reactant level down to the product level — never diagonally. **In an exam you must write the given chemical formulae (from the balanced equation, e.g. 3H₂(g) + CO₂(g) and CH₃OH(g) + H₂O(g)) on the reactant and product lines — not the words "reactants" and "products"**; mark schemes reject those words as labels when formulae are asked for.
 
@@ -88,7 +88,7 @@ Key features:
 
 In the energy diagram for an endothermic reaction:
 
-![Endothermic profile: products above reactants](assets/images/topic5-endothermic-profile.png)
+![Endothermic profile: products above reactants](../assets/images/topic5-endothermic-profile.png)
 
 R and P are schematic shorthand (R = reactants, P = products). Draw Eₐ as a (near) vertical single upward arrow from the reactant level to the peak; draw ΔH as a single (near) vertical arrow (only one arrowhead) from the reactant level up to the product level. **In an exam, write the given chemical formulae (from the balanced equation) on the reactant and product lines — the words "reactants / products" are not accepted.**
 
@@ -101,7 +101,7 @@ Key differences:
 
 **Complete the diagram.** For A → B, forward ΔH = −35 kJ/mol and Eₐ = 90 kJ/mol. Add A, B, Eₐ and ΔH.
 
-![Unlabelled reaction profile](assets/images/topic5-blank-profile.png)
+![Unlabelled reaction profile](../assets/images/topic5-blank-profile.png)
 
 <details class="note">
 <summary>Answer</summary>

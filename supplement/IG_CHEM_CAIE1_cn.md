@@ -176,7 +176,7 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 ## 1.3 加热与冷却曲线的深度解读 (Deep Interpretation of Heating and Cooling Curves)
 *考纲 1.1.5（Supplement）：用动能粒子理论解释物态变化并判读加热与冷却曲线*
 
-![温度随时间变化的加热和冷却曲线。加热先经过平台 M，再经过平台 B。冷却先经过 B，再经过 M。](assets/images/topic1-state-change-curves.png)
+![温度随时间变化的加热和冷却曲线。加热先经过平台 M，再经过平台 B。冷却先经过 B，再经过 M。](../assets/images/topic1-state-change-curves.png)
 
 M 为熔点／凝固点，B 为沸点／冷凝点。相变进行时两相共存。例如只看到一段温度下降的液态曲线，随后出现平台，再降温时样品已全为固态，则图中的唯一平台是凝固。该图是纯物质、压强恒定的示意。时间轴上的平台长短和斜率还受质量、净传热速率等因素影响。
 
@@ -242,7 +242,7 @@ A cooling curve follows the phase changes in reverse order. A steeper downward s
 
 **Supplement 自测｜先加热，再冷却。** 在固定压强下，把某纯液体加热到全为气态后继续升温。随后把样品冷却到全为固态，再继续降温。指出图上三个平台依次发生什么变化，并解释为何前两个平台等高。
 
-![温度随时间先升至高平台，再升到峰值。之后降到同样高度的平台，再降到较低的平台，最后继续下降。](assets/images/topic1-heating-cooling.png)
+![温度随时间先升至高平台，再升到峰值。之后降到同样高度的平台，再降到较低的平台，最后继续下降。](../assets/images/topic1-heating-cooling.png)
 
 <details class="note">
 <summary>参考答案</summary>

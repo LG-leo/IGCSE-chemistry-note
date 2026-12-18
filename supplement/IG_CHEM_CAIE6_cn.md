@@ -156,7 +156,7 @@ The **chain for every factor**: a change in concentration, pressure or surface a
 | A 收集气体 / cm³ | 0 | 15 | 29 | 40 | 47 | 50 | 50 |
 | B 收集气体 / cm³ | 0 | 32 | 46 | 50 | 50 | 50 | 50 |
 
-![较快和较慢的产气曲线最后到达同一体积](assets/images/topic6-rate-curves.png)
+![较快和较慢的产气曲线最后到达同一体积](../assets/images/topic6-rate-curves.png)
 
 **以 H₂O₂ 分解为例。** 初始浓度最高，速率最快；随后 H₂O₂ 浓度下降，碰撞频率降低（单位时间内碰撞次数减少）；若反应完全，速率降到零时 H₂O₂ 已耗尽。用棉塞瓶称量时，O₂ 离开导致质量下降。升温题分别写粒子平均动能增加、碰撞更频繁、达到活化能的碰撞比例变大。
 

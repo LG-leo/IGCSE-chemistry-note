@@ -133,7 +133,7 @@ $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With
 | Gas collected in A / cm³ | 0 | 15 | 29 | 40 | 47 | 50 | 50 |
 | Gas collected in B / cm³ | 0 | 32 | 46 | 50 | 50 | 50 | 50 |
 
-![Faster and slower gas-volume curves reaching the same final volume](assets/images/topic6-rate-curves.png)
+![Faster and slower gas-volume curves reaching the same final volume](../assets/images/topic6-rate-curves.png)
 
 **Hydrogen peroxide decomposition.** The concentration of H₂O₂ is highest at the start and falls as it reacts, lowering the collision frequency (fewer collisions per unit time). When decomposition is complete the H₂O₂ has been used up. If a flask with a cotton-wool plug is weighed, its mass decreases as oxygen escapes. For a higher temperature, explain the higher average kinetic energy, higher collision frequency and larger proportion of collisions meeting the activation energy.
 

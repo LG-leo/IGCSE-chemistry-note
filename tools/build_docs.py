@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Stage the root notes into ``docs/`` for the MkDocs build.
+"""Stage the source notes into ``docs/`` for the MkDocs build.
 
-The notes live at the repository root (``IG_CHEM_CAIE1..14_*``, ``CAIE_*``,
-``IG_CAIE_CHEMISTRY_*``, ``periodic_table_IGCSE.md``) so that GitHub renders them
-directly.  MkDocs needs a single ``docs_dir``; this script is the only generator:
+The 12 topic notes live in two editions: ``core/IG_CHEM_CAIE1..12_*`` (Core-only)
+and ``supplement/IG_CHEM_CAIE1..12_*`` (complete Core + Supplement edition).
+The remaining sources (``IG_CHEM_EXAM_*``, ``IG_CAIE_CHEMISTRY_*``, ``CAIE_*``,
+``periodic_table_IGCSE.md``) stay at the repository root.  MkDocs needs a single
+``docs_dir``; this script is the only generator:
 
   1. reads ``tools/pages.json`` (the manifest: every published page, source -> target),
   2. strips the boilerplate credit lines,
@@ -518,11 +520,13 @@ def render_page(entry: dict, lines: list, problems: Problems, stats: dict,
 
     title = (title or entry.get("nav") or Path(entry["dest"]).stem).strip()
     body = "\n".join(lines) + "\n"
-    # Topic sources are at the repository root, while generated pages can be nested.
+    # Topic sources live in the repository root or in core/ / supplement/, while
+    # generated pages can be nested (cn/core/topic1.md -> ../../assets/...).
+    # Normalise every source link (assets/ or ../assets/) to the page's own depth.
     depth = len(Path(entry["dest"]).parent.parts)
-    body = re.sub(r"(!\[[^]\n]*\]\()(?=assets/)",
-                  lambda match: match[1] + "../" * depth, body)
-    lang = entry["group"] if entry["group"] in ("cn", "en") else None
+    body = re.sub(r"(!\[[^]\n]*\]\()(?:\.\./)*assets/",
+                  lambda match: match[1] + "../" * depth + "assets/", body)
+    lang = entry["group"].split("-")[0] if entry["group"].split("-")[0] in ("cn", "en") else None
     head = front_matter(title, describe(lines, "%s · IGCSE Chemistry 0620" % title, lang))
 
     prepend = entry.get("prepend") or []
@@ -675,12 +679,10 @@ def verify_math_rendering(pages: dict, problems: Problems, stats: dict) -> None:
 # --------------------------------------------------------------------------- index
 def build_index(manifest: dict, rendered: dict, stats: dict) -> str:
     pages = manifest["pages"]
-    cn_topics = [p for p in pages if p["group"] == "cn" and p.get("topic")]
-    en_topics = [p for p in pages if p["group"] == "en" and p.get("topic")]
-    cn_extra = [p for p in pages if p["group"] == "cn" and not p.get("topic")]
-    en_extra = [p for p in pages if p["group"] == "en" and not p.get("topic")]
-    groups = {g: [p for p in pages if p["group"] == g]
-              for g in ("syllabus", "drills", "language")}
+
+    def in_group(name: str) -> list:
+        return [p for p in pages if p["group"] == name]
+
     repo = "https://github.com/LG-leo/IGCSE-chemistry-note"
 
     def cards(entries: list, lang: str) -> str:
@@ -710,9 +712,11 @@ def build_index(manifest: dict, rendered: dict, stats: dict) -> str:
         standalone_link = ("[交互式元素周期表 / Interactive periodic table](%s){ .md-button }\n"
                            % standalone)
 
+    cn_core, cn_supp = in_group("cn-core"), in_group("cn-supplement")
+    en_core, en_supp = in_group("en-core"), in_group("en-supplement")
     body = f"""---
-title: "IGCSE Chemistry 0620 笔记 · 12 个 Topic 中英双语"
-description: "Cambridge IGCSE Chemistry 0620（2026–2028）深度原理笔记：12 个主题、中英双语、{len(pages)} 份文档，外加 AO2 跨主题框架、速查手册与备考专项，点开即读。"
+title: "IGCSE Chemistry 0620 笔记 · Core 核心版 + Supplement 完整版 · 中英双语"
+description: "Cambridge IGCSE Chemistry 0620（2026–2028）深度原理笔记：12 个主题、中英双语，分 Core 核心版与 Supplement 完整版两套，共 {len(pages)} 份文档，外加 AO2 跨主题框架、速查手册与备考专项，点开即读。"
 hide:
   - navigation
   - toc
@@ -720,44 +724,72 @@ hide:
 
 # IGCSE Chemistry 0620 笔记
 
-**12 个主题 · {len(pages)} 份文档 · 中英双语 · 对齐 2026–2028 考纲 Core 与 Supplement**
+**Core 核心版 + Supplement 完整版 · 12 个主题 · {len(pages)} 份文档 · 中英双语 · 对齐 2026–2028 考纲**
 
-[中文版起点 :material-arrow-right:](cn/topic1.md){{ .md-button .md-button--primary }}
-[English start](en/topic1.md){{ .md-button }}
+[中文 Core 核心版 :material-arrow-right:](cn/core/topic1.md){{ .md-button .md-button--primary }}
+[中文 Supplement 完整版](cn/topic1.md){{ .md-button }}
+[English Core](en/core/topic1.md){{ .md-button }}
+[English Supplement](en/topic1.md){{ .md-button }}
 {standalone_link}
-## 中文笔记 · 选一个 Topic 开始
+## 中文笔记 · Core 核心版（只含 Core）
 
 <div class="grid cards" markdown>
 
-{cards(cn_topics + cn_extra, "cn")}
+{cards(cn_core, "cn")}
 
 </div>
 
-## English notes · pick a topic
+## 中文笔记 · Supplement 完整版（Core + Supplement）
 
 <div class="grid cards" markdown>
 
-{cards(en_topics + en_extra, "en")}
+{cards(cn_supp, "cn")}
 
 </div>
+
+### 跨主题框架与速查手册
+
+{skill_list(in_group("cn-extra"))}
+
+## English Notes · Core Edition (Core only)
+
+<div class="grid cards" markdown>
+
+{cards(en_core, "en")}
+
+</div>
+
+## English Notes · Supplement Complete Edition (Core + Supplement)
+
+<div class="grid cards" markdown>
+
+{cards(en_supp, "en")}
+
+</div>
+
+### AO2 framework & handbook
+
+{skill_list(in_group("en-extra"))}
 
 ## 备考专项 / Exam skills
 
 ### 考纲与总览 / Syllabus & Overview
 
-{skill_list(groups["syllabus"])}
+{skill_list(in_group("syllabus"))}
 
 ### 专项训练 / Skills drills
 
-{skill_list(groups["drills"])}
+{skill_list(in_group("drills"))}
 
 ### 答题语言 / Exam language
 
-{skill_list(groups["language"])}
+{skill_list(in_group("language"))}
 
 ## 这套笔记怎么组织
 
-- **主题即章节**：12 个主题各有一份中文、一份英文文档，两版同源同结构，小节标题一一对应。
+- **两套版本，按需选读**：每个主题各有 **Core 核心版**（只含考纲 Core 条款）与 **Supplement 完整版**（Core + Supplement 全部内容）两份中英双语文档。
+  考 Core 的同学读 Core 版即可；考 Extended 的同学读 Supplement 完整版。
+- **主题即章节**：12 个主题的中英两版同源同结构，小节标题一一对应。
 - **原理优先、带完整步骤**：主题页先讲机理再给结论，而不是罗列事实——《化学反应》讲碰撞理论与
   Le Chatelier 原理，《化学计量学》把摩尔、气体体积、浓度与滴定串成一条链；关键计算给出完整
   代入过程（摩尔与气体体积、滴定、焓变、产率与纯度）。多数主题页末尾另有总结性小节。
@@ -776,7 +808,7 @@ hide:
 ## 边界声明
 
 - 本笔记为个人整理，**非 CAIE 官方教材**；考纲条目与层级一律以官方 syllabus 为准。
-- 正文不标注超纲取舍；考纲覆盖情况以 `IG_chem_syllabus.md` 为准逐条核对。
+- 正文按 Core / Supplement 分版收录，覆盖情况以 `IG_chem_syllabus.md` 为准逐条核对。
 - 源码、考纲摘要与构建脚本：[GitHub 仓库]({repo}) · 构建与部署说明见仓库的 `SITE.md`。
 """
     return body
@@ -787,6 +819,16 @@ def quote(label: str) -> str:
     return '"%s"' % label.replace('"', "'")
 
 
+def collect_groups(nav: list) -> set:
+    """All group ids declared in the (arbitrarily nested) nav tree."""
+    groups = set()
+    for node in nav:
+        if "group" in node:
+            groups.add(node["group"])
+        groups |= collect_groups(node.get("children", []))
+    return groups
+
+
 def build_nav(manifest: dict, rendered: dict) -> tuple:
     pages = manifest["pages"]
     by_group = {}
@@ -795,19 +837,22 @@ def build_nav(manifest: dict, rendered: dict) -> tuple:
 
     lines = ["nav:", "  - %s: %s" % (quote(manifest["site"]["home_nav"]), manifest["site"]["index"])]
     leaves = 1
-    for node in manifest["nav"]:
+
+    def render(node: dict, depth: int) -> list:
+        nonlocal leaves
+        pad = "  " * depth
+        out = ["%s- %s:" % (pad, quote(node["label"]))]
         if "group" in node:
-            lines.append("  - %s:" % quote(node["label"]))
             for entry in by_group.get(node["group"], []):
-                lines.append("      - %s: %s" % (quote(entry["nav"]), entry["dest"]))
+                out.append("%s  - %s: %s" % (pad, quote(entry["nav"]), entry["dest"]))
                 leaves += 1
-            continue
-        lines.append("  - %s:" % quote(node["label"]))
-        for child in node.get("children", []):
-            lines.append("      - %s:" % quote(child["label"]))
-            for entry in by_group.get(child["group"], []):
-                lines.append("          - %s: %s" % (quote(entry["nav"]), entry["dest"]))
-                leaves += 1
+        else:
+            for child in node.get("children", []):
+                out.extend(render(child, depth + 1))
+        return out
+
+    for node in manifest["nav"]:
+        lines.extend(render(node, 1))
     return "\n".join(lines) + "\n", leaves
 
 
@@ -855,8 +900,7 @@ def main() -> int:
             problems.add("清单不能再定义首页 %s（它是生成的）", dest)
         if not dest.endswith(".md"):
             problems.add("清单目标页必须是 .md：%s", dest)
-        if entry["group"] not in {n["group"] for n in manifest["nav"] if "group" in n} | \
-                {c["group"] for n in manifest["nav"] for c in n.get("children", [])}:
+        if entry["group"] not in collect_groups(manifest["nav"]):
             problems.add("%s: 未知的 nav 分组 %s", dest, entry["group"])
 
     rendered = build_pages(manifest, problems, stats)
@@ -866,7 +910,7 @@ def main() -> int:
     for entry in pages:
         info = stats["written"].get(entry["dest"])
         if info:
-            lang = info["group"] if info["group"] in ("cn", "en") else None
+            lang = info["group"].split("-")[0] if info["group"].split("-")[0] in ("cn", "en") else None
             info["desc"] = describe(info["lines"], "%s · IGCSE Chemistry 0620" % info["title"], lang)
 
     index = build_index(manifest, rendered, stats)

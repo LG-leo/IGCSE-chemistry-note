@@ -1,6 +1,6 @@
 ---
-title: "IGCSE Chemistry 0620 笔记 · 12 个 Topic 中英双语"
-description: "Cambridge IGCSE Chemistry 0620（2026–2028）深度原理笔记：12 个主题、中英双语、45 份文档，外加 AO2 跨主题框架、速查手册与备考专项，点开即读。"
+title: "IGCSE Chemistry 0620 笔记 · Core 核心版 + Supplement 完整版 · 中英双语"
+description: "Cambridge IGCSE Chemistry 0620（2026–2028）深度原理笔记：12 个主题、中英双语，分 Core 核心版与 Supplement 完整版两套，共 69 份文档，外加 AO2 跨主题框架、速查手册与备考专项，点开即读。"
 hide:
   - navigation
   - toc
@@ -8,13 +8,118 @@ hide:
 
 # IGCSE Chemistry 0620 笔记
 
-**12 个主题 · 45 份文档 · 中英双语 · 对齐 2026–2028 考纲 Core 与 Supplement**
+**Core 核心版 + Supplement 完整版 · 12 个主题 · 69 份文档 · 中英双语 · 对齐 2026–2028 考纲**
 
-[中文版起点 :material-arrow-right:](cn/topic1.md){ .md-button .md-button--primary }
-[English start](en/topic1.md){ .md-button }
+[中文 Core 核心版 :material-arrow-right:](cn/core/topic1.md){ .md-button .md-button--primary }
+[中文 Supplement 完整版](cn/topic1.md){ .md-button }
+[English Core](en/core/topic1.md){ .md-button }
+[English Supplement](en/topic1.md){ .md-button }
 [交互式元素周期表 / Interactive periodic table](extras/periodic-table-standalone.html){ .md-button }
 
-## 中文笔记 · 选一个 Topic 开始
+## 中文笔记 · Core 核心版（只含 Core）
+
+<div class="grid cards" markdown>
+
+-   __Topic 1 · 物质状态__
+
+    ---
+
+    用粒子模型描述固、液、气三态的粒子间距、排列和运动。判读加热与冷却曲线的斜段和平台，说明温度和压强如何影响气体体积，并用粒子运动解释扩散。
+
+    [中文笔记](cn/core/topic1.md){ .md-button } · [English](en/core/topic1.md)
+
+-   __Topic 2 · 原子、元素与化合物__
+
+    ---
+
+    化合物的许多性质可以与组成它的单质显著不同。例如钠是活泼金属，氯是黄绿色气体；氯化钠是由 Na⁺ 和 Cl⁻ 组成的离子晶体，不保留金属钠的活泼性或氯气的颜色。这不是说它们的每项性质都必须不同。
+
+    [中文笔记](cn/core/topic2.md){ .md-button } · [English](en/core/topic2.md)
+
+-   __Topic 3 · 化学计量学__
+
+    ---
+
+    分子式的前提条件是物质以独立分子形式存在。对于以分子形式存在的共价化合物（如水 、甲烷 、乙醇 ；注意 是缩写结构式，不是分子式），分子式精确描述了每个分子的原子构成。
+
+    [中文笔记](cn/core/topic3.md){ .md-button } · [English](en/core/topic3.md)
+
+-   __Topic 4 · 电化学__
+
+    ---
+
+    外电源提供电能，驱动电极反应。The external supply provides electrical energy to drive the electrode reactions.
+
+    [中文笔记](cn/core/topic4.md){ .md-button } · [English](en/core/topic4.md)
+
+-   __Topic 5 · 化学能量学__
+
+    ---
+
+    这三个层次相互联系、层层递进，共同构成了化学能量学的完整理论体系。掌握它们的内在逻辑关系，是真正理解化学动力学的关键所在。
+
+    [中文笔记](cn/core/topic5.md){ .md-button } · [English](en/core/topic5.md)
+
+-   __Topic 6 · 化学反应__
+
+    ---
+
+    有气泡或温度变化时，先确认这些现象来自什么过程。沸水产生的气泡是水蒸气，仍是 H₂O。酸与碳酸盐反应放出的气体可用石灰水检验，证明有新物质 CO₂ 生成。有些化学反应也可逆。
+
+    [中文笔记](cn/core/topic6.md){ .md-button } · [English](en/core/topic6.md)
+
+-   __Topic 7 · 酸、碱与盐__
+
+    ---
+
+    酸中的 离子从金属原子处获得电子，被还原为 气体。金属充当还原剂（失去电子）， 充当氧化剂（获得电子）。本质上这是一个氧化还原反应。
+
+    [中文笔记](cn/core/topic7.md){ .md-button } · [English](en/core/topic7.md)
+
+-   __Topic 8 · 元素周期表__
+
+    ---
+
+    这一规律源自原子为达到稀有气体稳定电子构型（八隅体规则）而倾向于获得或失去电子的特性。同一族元素的最外层电子数相同，因此它们要到达该构型所需得失的电子数也相同，于是形成电荷相同的离子、发生同一类型的反应。
+
+    [中文笔记](cn/core/topic8.md){ .md-button } · [English](en/core/topic8.md)
+
+-   __Topic 9 · 金属__
+
+    ---
+
+    金属的延展性 (Ductility)——可拉成细丝，和可锻性 (Malleability)——可锤打成薄片，这两种性质是金属区别于离子晶体和共价晶体的重要特征。
+
+    [中文笔记](cn/core/topic9.md){ .md-button } · [English](en/core/topic9.md)
+
+-   __Topic 10 · 环境化学__
+
+    ---
+
+    蒸馏水是通过蒸馏 (Distillation) 过程纯化的水。蒸馏的原理是利用沸点差异：水受热变成水蒸气（蒸发），水蒸气遇冷重新凝结为液态水。在这个过程中，水中的非挥发性杂质（如溶解的矿物质、金属离子、微生物等）被留在蒸馏烧瓶中，而纯净的水蒸气被冷凝收集。因此蒸馏水中几乎不含任何溶解的化学杂质。
+
+    [中文笔记](cn/core/topic10.md){ .md-button } · [English](en/core/topic10.md)
+
+-   __Topic 11 · 有机化学__
+
+    ---
+
+    有机化学是研究碳化合物的化学。碳的特殊性在于其成键能力：碳原子的最外层有 4 个电子，可通过形成4 个共价键达到稳定的八电子构型。碳原子之间还可以形成稳定的 C—C 单键和 C=C 双键，并能连接成直链和支链。这种自连 (Catenation) 能力是有机物种类浩瀚如海的根本原因。
+
+    [中文笔记](cn/core/topic11.md){ .md-button } · [English](en/core/topic11.md)
+
+-   __Topic 12 · 实验技术与化学分析__
+
+    ---
+
+    化学是一门定量科学，任何实验都离不开对物理量的精确测量。测量的本质是将待测物理量与一个标准单位进行比较。在化学实验中，最基本、最核心的可测量物理量包括：时间 (time)、温度 (temperature)、质量 (mass) 和 体积…
+
+    [中文笔记](cn/core/topic12.md){ .md-button } · [English](en/core/topic12.md)
+
+
+</div>
+
+## 中文笔记 · Supplement 完整版（Core + Supplement）
 
 <div class="grid cards" markdown>
 
@@ -30,7 +135,7 @@ hide:
 
     ---
 
-    粒子图的例子：O–O O–O 只含一种元素；O–C–O O–C–O 是同一种化合物的分子；O–O O–C–O 同时出现则是混合物。
+    化合物的许多性质可以与组成它的单质显著不同。例如钠是活泼金属，氯是黄绿色气体；氯化钠是由 Na⁺ 和 Cl⁻ 组成的离子晶体，不保留金属钠的活泼性或氯气的颜色。这不是说它们的每项性质都必须不同。
 
     [中文笔记](cn/topic2.md){ .md-button } · [English](en/topic2.md)
 
@@ -38,7 +143,7 @@ hide:
 
     ---
 
-    化学式存在两个核心层级：分子式 (Molecular Formula) 和 实验式 (Empirical Formula)。
+    分子式的前提条件是物质以独立分子形式存在。对于以分子形式存在的共价化合物（如水 、甲烷 、乙醇 ；注意 是缩写结构式，不是分子式），分子式精确描述了每个分子的原子构成。
 
     [中文笔记](cn/topic3.md){ .md-button } · [English](en/topic3.md)
 
@@ -46,7 +151,7 @@ hide:
 
     ---
 
-    电源提供直流电 (Direct Current, DC)。这是至关重要的——交流电会使电极极性周期性反转，无法实现稳定的电解。
+    外电源提供电能，驱动电极反应。The external supply provides electrical energy to drive the electrode reactions.
 
     [中文笔记](cn/topic4.md){ .md-button } · [English](en/topic4.md)
 
@@ -54,7 +159,7 @@ hide:
 
     ---
 
-    宇宙中一切变化都伴随着能量的转化。化学反应中所涉及的能量，主要储存于化学键（chemical bonds） 之中，以化学势能（chemical potential energy） 的形式存在。
+    图中 R、P 仅作示意（R 表示反应物，P 表示生成物）：Eₐ 用（近）垂直的单向箭头从反应物能级向上量到峰顶；ΔH 用单向（只有一个箭头）的（近）垂直箭头从反应物能级向下画到生成物能级，不得斜画。考试画图时，必须在反应物能级和生成物能级上写出题目给定的化学式（按配平方程，如 3H₂(g) +…
 
     [中文笔记](cn/topic5.md){ .md-button } · [English](en/topic5.md)
 
@@ -62,7 +167,7 @@ hide:
 
     ---
 
-    催化剂通过改变反应机理、提供一条活化能更低的新路径来加速反应，催化剂不改变反应的总焓变 ，不改变反应物的本征能量差，它只降低从反应物到产物需要跨越的能垒高度。
+    有气泡或温度变化时，先确认这些现象来自什么过程。沸水产生的气泡是水蒸气，仍是 H₂O。酸与碳酸盐反应放出的气体可用石灰水检验，证明有新物质 CO₂ 生成。有些化学反应也可逆。
 
     [中文笔记](cn/topic6.md){ .md-button } · [English](en/topic6.md)
 
@@ -114,26 +219,118 @@ hide:
 
     [中文笔记](cn/topic12.md){ .md-button } · [English](en/topic12.md)
 
--   __AO2 跨主题框架__
+
+</div>
+
+### 跨主题框架与速查手册
+
+- [AO2 跨主题框架](cn/ao2.md)
+- [考试速查手册](cn/handbook.md)
+
+## English Notes · Core Edition (Core only)
+
+<div class="grid cards" markdown>
+
+-   __Topic 1 · States of Matter__
 
     ---
 
-    任何涉及质量、物质的量、浓度、气体体积、产率或纯度的主题，都能与化学计量学（Topic 3）组合成定量计算题。
+    Use the particle model to describe solids, liquids and gases, read heating and cooling curves, and explain gas volume and diffusion.
 
-    [中文笔记](cn/ao2.md){ .md-button } · [English](en/ao2.md)
+    [English notes](en/core/topic1.md){ .md-button } · [中文](cn/core/topic1.md)
 
--   __考试速查手册__
+-   __Topic 2 · Atoms, Elements and Compounds__
 
     ---
 
-    相同条件下，相对分子质量 越小的气体扩散越快（1.2）。
+    An element identifies atoms with the same proton number. An elemental substance is a pure substance made of only one element and cannot be broken…
 
-    [中文笔记](cn/handbook.md){ .md-button } · [English](en/handbook.md)
+    [English notes](en/core/topic2.md){ .md-button } · [中文](cn/core/topic2.md)
+
+-   __Topic 3 · Stoichiometry__
+
+    ---
+
+    The molecular formula answers the fundamental question: "In a single independent unit of this molecule, how many atoms of each type are present?"
+
+    [English notes](en/core/topic3.md){ .md-button } · [中文](cn/core/topic3.md)
+
+-   __Topic 4 · Electrochemistry__
+
+    ---
+
+    The external supply provides electrical energy to drive the electrode reactions.
+
+    [English notes](en/core/topic4.md){ .md-button } · [中文](cn/core/topic4.md)
+
+-   __Topic 5 · Chemical Energetics__
+
+    ---
+
+    These three levels are interconnected and build upon each other, together forming the complete theoretical system of chemical energetics.
+
+    [English notes](en/core/topic5.md){ .md-button } · [中文](cn/core/topic5.md)
+
+-   __Topic 6 · Chemical Reactions__
+
+    ---
+
+    Use observations, including bubbles or a temperature change, to identify what happened.
+
+    [English notes](en/core/topic6.md){ .md-button } · [中文](cn/core/topic6.md)
+
+-   __Topic 7 · Acids, Bases and Salts__
+
+    ---
+
+    The reason acids exhibit chemical activity is fundamentally that they can provide ions (protons).
+
+    [English notes](en/core/topic7.md){ .md-button } · [中文](cn/core/topic7.md)
+
+-   __Topic 8 · The Periodic Table__
+
+    ---
+
+    Thus, moving downward in the table means adding a complete electron shell.
+
+    [English notes](en/core/topic8.md){ .md-button } · [中文](cn/core/topic8.md)
+
+-   __Topic 9 · Metals__
+
+    ---
+
+    Metals are good thermal and electrical conductors — a direct piece of evidence for the "electron sea" model.
+
+    [English notes](en/core/topic9.md){ .md-button } · [中文](cn/core/topic9.md)
+
+-   __Topic 10 · Chemistry of the Environment__
+
+    ---
+
+    The syllabus requires two chemical tests for water, both based on hydration reactions that produce colour changes.
+
+    [English notes](en/core/topic10.md){ .md-button } · [中文](cn/core/topic10.md)
+
+-   __Topic 11 · Organic Chemistry__
+
+    ---
+
+    Organic chemistry is the study of carbon compounds. Carbon's uniqueness lies in its bonding capacity: the carbon atom has four electrons in its…
+
+    [English notes](en/core/topic11.md){ .md-button } · [中文](cn/core/topic11.md)
+
+-   __Topic 12 · Experimental Techniques and Chemical Analysis__
+
+    ---
+
+    Chemistry is a quantitative science, and every experiment relies on the precise measurement of physical quantities.
+
+    [English notes](en/core/topic12.md){ .md-button } · [中文](cn/core/topic12.md)
 
 
 </div>
 
-## English notes · pick a topic
+## English Notes · Supplement Complete Edition (Core + Supplement)
 
 <div class="grid cards" markdown>
 
@@ -149,7 +346,7 @@ hide:
 
     ---
 
-    An element is a pure substance composed of only one type of atom, which cannot be broken down into simpler substances by chemical methods.
+    An element identifies atoms with the same proton number. An elemental substance is a pure substance made of only one element and cannot be broken…
 
     [English notes](en/topic2.md){ .md-button } · [中文](cn/topic2.md)
 
@@ -157,7 +354,7 @@ hide:
 
     ---
 
-    Chemical formulae exist at two core levels: the Molecular Formula and the Empirical Formula.
+    This section introduces molecular formulae (Core 3.1.2) and empirical formulae (Supplement 3.1.5).
 
     [English notes](en/topic3.md){ .md-button } · [中文](cn/topic3.md)
 
@@ -165,7 +362,7 @@ hide:
 
     ---
 
-    For a non-spontaneous electrochemical reaction, this means that without external energy input the reaction will not occur.
+    The external supply provides electrical energy to drive the electrode reactions.
 
     [English notes](en/topic4.md){ .md-button } · [中文](cn/topic4.md)
 
@@ -173,7 +370,7 @@ hide:
 
     ---
 
-    Every change in the universe involves the transformation of energy.
+    In a chemical reaction, atoms are rearranged. Compare the energies of the reactants and products, then use the energy absorbed in breaking bonds and…
 
     [English notes](en/topic5.md){ .md-button } · [中文](cn/topic5.md)
 
@@ -181,7 +378,7 @@ hide:
 
     ---
 
-    For a collision to be effective, the total kinetic energy of the colliding particles must be at least the activation energy, , so that bonds in the…
+    Use observations, including bubbles or a temperature change, to identify what happened.
 
     [English notes](en/topic6.md){ .md-button } · [中文](cn/topic6.md)
 
@@ -233,24 +430,13 @@ hide:
 
     [English notes](en/topic12.md){ .md-button } · [中文](cn/topic12.md)
 
--   __AO2 cross-topic framework__
-
-    ---
-
-    Any topic involving mass, moles, concentration, gas volume, yield, or purity can combine with Stoichiometry (Topic 3) to form quantitative…
-
-    [English notes](en/ao2.md){ .md-button } · [中文](cn/ao2.md)
-
--   __Quick-reference handbook__
-
-    ---
-
-    Under the same conditions, a gas with the lower relative molecular mass, , diffuses faster (1.2).
-
-    [English notes](en/handbook.md){ .md-button } · [中文](cn/handbook.md)
-
 
 </div>
+
+### AO2 framework & handbook
+
+- [AO2 cross-topic framework](en/ao2.md)
+- [Quick-reference handbook](en/handbook.md)
 
 ## 备考专项 / Exam skills
 
@@ -282,7 +468,9 @@ hide:
 
 ## 这套笔记怎么组织
 
-- **主题即章节**：12 个主题各有一份中文、一份英文文档，两版同源同结构，小节标题一一对应。
+- **两套版本，按需选读**：每个主题各有 **Core 核心版**（只含考纲 Core 条款）与 **Supplement 完整版**（Core + Supplement 全部内容）两份中英双语文档。
+  考 Core 的同学读 Core 版即可；考 Extended 的同学读 Supplement 完整版。
+- **主题即章节**：12 个主题的中英两版同源同结构，小节标题一一对应。
 - **原理优先、带完整步骤**：主题页先讲机理再给结论，而不是罗列事实——《化学反应》讲碰撞理论与
   Le Chatelier 原理，《化学计量学》把摩尔、气体体积、浓度与滴定串成一条链；关键计算给出完整
   代入过程（摩尔与气体体积、滴定、焓变、产率与纯度）。多数主题页末尾另有总结性小节。
@@ -301,5 +489,5 @@ hide:
 ## 边界声明
 
 - 本笔记为个人整理，**非 CAIE 官方教材**；考纲条目与层级一律以官方 syllabus 为准。
-- 正文不标注超纲取舍；考纲覆盖情况以 `IG_chem_syllabus.md` 为准逐条核对。
+- 正文按 Core / Supplement 分版收录，覆盖情况以 `IG_chem_syllabus.md` 为准逐条核对。
 - 源码、考纲摘要与构建脚本：[GitHub 仓库](https://github.com/LG-leo/IGCSE-chemistry-note) · 构建与部署说明见仓库的 `SITE.md`。
