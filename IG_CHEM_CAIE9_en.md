@@ -8,9 +8,14 @@
 2. **Core · Explain where materials come from and how they are protected.** Describe what each blast furnace stage does, and distinguish the oxygen-and-water conditions for rusting from barrier methods.
 3. **Supplement · Explain with particles or electrons.** Use different-sized atoms for alloys, electron loss for displacement and sacrificial protection, and ionic half-equations for aluminium extraction.
 
+> **Note on numbering:** Section numbers in these notes are internal numbering; the corresponding syllabus clauses are given in the italic note under each section heading.
+
 ## 9.1 Properties of Metals and Non-Metals
 
 ### 9.1.1 In-Depth Analysis of Metallic Bonding Theory
+*Syllabus No separate clause: background understanding*
+
+> **Extension (optional).** This section deepens metallic-bonding theory beyond the syllabus requirements and is for background understanding only.
 
 The unique physical properties of metals originate from **Metallic Bonding**, a distinctive mode of chemical bonding.
 
@@ -29,6 +34,7 @@ This explains why different metals have vastly different melting points and hard
 - Fe (involves d-electrons, additional covalent-like bonding): mp 1538°C
 
 ### 9.1.2 A Unified Explanation of Thermal and Electrical Conductivity
+*Syllabus 9.1.1(a)(b) (Core)*
 
 **Electrical Conductivity**: Under an applied electric field, **delocalized electrons** in the metal can flow directionally, forming an electric current. Delocalized electrons are therefore called an "electron gas" or "free electron gas."
 
@@ -36,9 +42,10 @@ This explains why different metals have vastly different melting points and hard
 
 Metals are **good thermal and electrical conductors** — a direct piece of evidence for the "electron sea" model.
 
-**Non-metals** are generally **poor conductors** of electricity, because they have no delocalized electrons.
+**Non-metals** (such as sulfur and iodine) are generally **poor conductors of both heat and electricity**: most non-metal structures lack freely moving electrons or ions (molecular non-metals such as $\text{S}_8$ and $\text{I}_2$, and giant covalent non-metals such as diamond); non-metals therefore have poor thermal conductivity and are often used as thermal insulators. **Graphite is an exception**: it is a giant covalent non-metal, but it has delocalized electrons within its layers, so it conducts both electricity and heat.
 
 ### 9.1.3 The Atomic-Level Explanation of Ductility and Malleability
+*Syllabus 9.1.1(c) (Core)*
 
 **Ductility**—the ability to be drawn into wires—and **Malleability**—the ability to be hammered into thin sheets—are properties that distinguish metals from ionic and covalent crystals.
 
@@ -50,8 +57,10 @@ In a metal crystal, layers of atoms can **slide** under external force without b
 In sharp contrast:
 - **Ionic crystals** (e.g., NaCl): If layers slide, like charges come close together, producing strong repulsion, and the crystal shatters
 - **Covalent crystals** (e.g., diamond): Covalent bonds have strict directional preferences. Sliding layers changes bond angles and causes bond breakage
+- **Non-metals** (e.g. sulfur, iodine): generally **brittle**—they cannot be hammered into sheets or drawn into wires (neither malleable nor ductile), because they lack layers of atoms held by non-directional metallic bonds that can slide
 
 ### 9.1.4 Comparing Melting and Boiling Points: Metals vs. Non-Metals
+*Syllabus 9.1.1(d) (Core)*
 
 **Metals**: Due to metallic bonding, most metals have moderate to high melting points. However, alkali metals (weak metallic bonding) have low melting points, while tungsten (extremely strong metallic bonding) has an exceptionally high melting point.
 
@@ -62,6 +71,7 @@ In sharp contrast:
 **Boiling points** follow the same pattern: metals generally have high boiling points, whereas molecular non-metals have low ones.
 
 ### 9.1.5 Reactions with Dilute Acids — Manifestation of Ionization Tendency
+*Syllabus 9.1.2(a) / 9.4.2(c) (Core)*
 
 The reaction of metals with dilute acids (e.g., dilute HCl, dilute $\text{H}_2\text{SO}_4$) is fundamentally a **redox reaction**:
 
@@ -82,21 +92,24 @@ The reaction can only proceed if the metal is above hydrogen in the Reactivity S
 **Copper, silver and gold** lie below hydrogen, so they do **not** react with dilute hydrochloric acid.
 
 ### 9.1.6 Reactions with Water and Steam
+*Syllabus 9.1.2(b) / 9.4.2(a)(b) (Core)*
 
 Metal-water reactions are also redox processes, where the metal reduces $\text{H}^+$ from water to $\text{H}_2$ gas.
 
 **With Cold Water** (very reactive metals):
-- K, Na, Ca react vigorously with cold water:
+- K and Na react vigorously with cold water:
 
 $$2\text{K}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{KOH}(aq) + \text{H}_2(g)$$
 
 $$2\text{Na}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{NaOH}(aq) + \text{H}_2(g)$$
 
+- Ca also reacts with cold water, but less vigorously than sodium: **effervescence** occurs, the **solid dissolves**, and the **solution turns blue** with universal indicator (alkaline):
+
 $$\text{Ca}(s) + 2\text{H}_2\text{O}(l) \rightarrow \text{Ca}(\text{OH})_2(aq) + \text{H}_2(g)$$
 
-- Mg reacts very slowly with cold water (protective $\text{MgO}$ layer on surface), but hot water accelerates the reaction
+- Mg reacts very slowly with cold water (protective $\text{MgO}$ layer on surface), but hot water accelerates the reaction (Extension, optional; the syllabus requires Mg with steam only)
 
-The vigor of reaction depends on the metal's **reducing strength** and the **solubility of the hydroxide formed**. $\text{Ca}(\text{OH})_2$ is slightly soluble in water and partially covers the calcium surface, making the reaction less violent than with sodium.
+The vigor of reaction depends on the metal's **reducing strength** and the **solubility of the hydroxide formed**. $\text{Ca}(\text{OH})_2$ is slightly soluble in water and partially covers the calcium surface, making the reaction less vigorous than with sodium.
 
 The further up the reactivity series a metal lies, the more readily it loses electrons, and the more vigorously it reacts with water.
 
@@ -106,9 +119,12 @@ $$ \text{Mg}(s) + \text{H}_2\text{O}(g) \rightarrow \text{MgO}(s) + \text{H}_2(g
 
 $$\text{Zn}(s) + \text{H}_2\text{O}(g) \rightarrow \text{ZnO}(s) + \text{H}_2(g)$$
 
+(Reaction of Zn with steam is extension, optional; the syllabus requires only Mg with steam.)
+
 At high temperatures, the energy is sufficient to break through the metal's surface oxide layer, allowing the reaction to continue.
 
 ### 9.1.7 Reactions with Oxygen
+*Syllabus 9.1.2(c) (Core)*
 
 The vigor and product type of metal combustion in oxygen directly reflect reactivity:
 
@@ -119,21 +135,24 @@ $$2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$$
 
 Emits brilliant white light, producing a white solid
 
+Calcium burns in oxygen with an **orange-red flame**.
+
 - **Moderately reactive metals** (Zn, Fe): React when heated in oxygen:
 
 $$3\text{Fe} + 2\text{O}_2 \rightarrow \text{Fe}_3\text{O}_4 \text{ (iron(II,III) oxide, when iron burns in oxygen)}$$
 
 $$2\text{Zn} + \text{O}_2 \rightarrow 2\text{ZnO}$$
 
-- **Unreactive metals** (Cu, Ag): Only react slowly at high temperatures:
+- **Unreactive metals** (Cu, Ag): copper reacts slowly with oxygen on heating to form black $\text{CuO}$; silver does not react directly with oxygen under normal heating conditions ($\text{Ag}_2\text{O}$ decomposes on heating):
 
 $$2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$$
 
-- **Extremely unreactive metals** (Au, Pt): Do not react with oxygen even at high temperatures
+- **Extremely unreactive metals** (Au; Pt is extension, optional): Do not react with oxygen even at high temperatures
 
 ---
 
 ## 9.2 Uses of Metals in Terms of Their Physical Properties
+*Syllabus 9.2.1 (Core)*
 
 - **Aluminium — aircraft manufacture**: because of its **low density**.
 - **Aluminium — overhead electrical cables**: because of its **low density** and **good electrical conductivity**.
@@ -145,20 +164,23 @@ $$2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$$
 ## 9.3 Alloys — Structure and Properties
 
 ### 9.3.1 Definition and Classification of Alloys
+*Syllabus 9.3.1 (Core)*
 
 An alloy is a **mixture of a metal with other elements (which can be metallic or non-metallic)** , typically produced by melting the components together and cooling.
 
-An alloy is a **mixture**, not a compound: the components do not have a fixed stoichiometric ratio. Structurally it is a **solid solution** (or contains small amounts of intermetallic phases); for syllabus purposes it is treated as a mixture.
+An alloy is a **mixture**, not a compound: the components do not have a fixed stoichiometric ratio. Structurally it is a **solid solution** (or contains small amounts of intermetallic phases); for syllabus purposes it is treated as a mixture. (Extension, optional: the terms solid solution and intermetallic phase.)
 
 ### 9.3.2 Why Alloys Are Harder and Stronger (Syllabus 9.3.5)
+*Syllabus 9.3.2 (Core) + 9.3.5 (Supplement)*
 
 In an alloy the atoms of the added element are of **different sizes** from those of the metal, so the layers of atoms **can no longer slide over each other**. The alloy is therefore **harder and stronger** than the pure metal, and is more useful.
 
 ### 9.3.3 Microstructural Analysis of Typical Alloys
+*Syllabus 9.3.1(a)(b) / 9.3.3 (Core)*
 
 **Brass** — an alloy of copper and zinc; it is **harder** than pure copper while retaining good ductility and corrosion resistance.
 
-**Stainless Steel** — Alloy of Fe + Cr + Ni + C:
+**Stainless Steel** — Alloy of Fe + Cr + Ni + C (the Cr₂O₃ film, 10.5% Cr and carbide details below are extension, optional):
 - Pure iron rusts when exposed to air (forms loose, flaky $\text{Fe}_2\text{O}_3\cdot x\text{H}_2\text{O}$ that does not protect the interior)
 - Adding Cr (at least 10.5%) causes Cr to preferentially form a dense, self-repairing $\text{Cr}_2\text{O}_3$ film on the surface
 - This oxide film is extremely thin (only a few nanometers), transparent, firmly bonded to the substrate, and effectively **blocks O₂ and H₂O** from diffusing inward
@@ -168,6 +190,7 @@ In an alloy the atoms of the added element are of **different sizes** from those
 - Because it is hard and resistant to rusting, stainless steel is used in **cutlery**
 
 ### 9.3.4 Reading Diagrams of Alloy Structure
+*Syllabus 9.3.4 (Core)*
 
 A diagram of a metal or alloy shows the atoms as circles packed in layers. Two features are used to tell them apart:
 - **Pure metal**: all the circles are the **same size** and are arranged in **regular rows**; the layers can slide, so the metal is soft and malleable.
@@ -180,12 +203,14 @@ So when a question shows several lattice diagrams, the alloy is the one with **m
 ## 9.4 The Reactivity Series — Principles and Deep Explanations
 
 ### 9.4.1 The Complete Reactivity Series
+*Syllabus 9.4.1 (Core)*
 
 $$\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \text{Zn} > \text{Fe} > \text{H} > \text{Cu} > \text{Ag} > \text{Au}$$
 
 It is notable that **carbon (C)** and **hydrogen (H)** are also included. Carbon is not a metal but serves as an important **reducing agent** in metal extraction; hydrogen provides the reference line for determining whether a metal can react with acids.
 
 ### 9.4.2 Relative Reactivity — The Tendency to Form Positive Ions
+*Syllabus 9.4.3 (Core) + 9.4.4 (Supplement)*
 
 The relative reactivity of a metal can be described in terms of its **tendency to form positive ions**: the more readily a metal loses its outer electron(s) to form a cation, the more reactive it is.
 
@@ -193,7 +218,7 @@ The relative reactivity of a metal can be described in terms of its **tendency t
 - **Transition metals (e.g. Fe)**: several electrons must be lost to reach the common ion, and the metallic bonding is strong → **low to moderate reactivity**
 - **Less reactive metals (Cu, Ag, Au)**: their cations form only with difficulty → **very low reactivity**
 
-A more reactive metal therefore **displaces** a less reactive metal from a solution of its ions (see the Appendix).
+A more reactive metal therefore **displaces** a less reactive metal from a solution of its ions (see the Appendix). For $\text{MgSO}_4$ solution: K, Na and Ca lie above Mg and are more reactive (in aqueous solution they react with water first); Zn, Fe, Cu and Ag lie below Mg and cannot displace $\text{Mg}^{2+}$ to form Mg.
 
 **Rank metals from evidence.** “Yes” means the solid metal in that row displaces the metal in the column. A dash means untested.
 
@@ -206,6 +231,7 @@ A more reactive metal therefore **displaces** a less reactive metal from a solut
 X displaces Y and Y displaces Z, so X > Y > Z. These two results suffice even though X was never tested with Z. Use soluble salts and comparable conditions.
 
 ### 9.4.3 Aluminum's "Apparent Unreactivity" and Its Essence
+*Syllabus 9.4.5 (Supplement)*
 
 Aluminum sits between magnesium and zinc in the reactivity series, making it a fairly reactive metal. Yet in everyday experience, we observe that aluminum does not appear to react noticeably with water or dilute acids—we can even cook with aluminum pots without them corroding.
 
@@ -224,15 +250,17 @@ When fresh aluminum is exposed to air, a layer of $\text{Al}_2\text{O}_3$ approx
 
 This oxide layer gives aluminum excellent **practical corrosion resistance**, despite being thermodynamically quite reactive. Only when this oxide layer is removed (e.g. by reaction with strong alkali) does aluminum reveal its true reactive nature.
 
-**Explain a delayed displacement.** If aluminium initially shows no visible change in zinc salt solution, its oxide layer limits contact between the metal and the solution. If the question says the layer is later removed, exposed aluminium can lose electrons and Zn²⁺ can gain electrons to form zinc. Reactivity predicts whether displacement is possible. The condition of the surface explains the delay.
+**Explain a delayed displacement.** If aluminium initially shows no visible change in zinc salt solution, its oxide layer limits contact between the metal and the solution. If the question says the layer is later removed, exposed aluminium can lose electrons and Zn²⁺ can gain electrons to form zinc. Reactivity predicts whether displacement is possible. The condition of the surface explains the delay. Example: 0620/43 Oct–Nov 2025 Q3(b): after the oxide layer is removed, aluminium displaces zinc from the zinc salt solution: $2\text{Al} + 3\text{Zn}^{2+} \rightarrow 2\text{Al}^{3+} + 3\text{Zn}$.
 
 ---
 
 ## 9.5 Corrosion of Metals and Its Prevention
+*Syllabus 9.5.1 / 9.5.2 / 9.5.3 (Core)*
 
-**Core.** Iron and steel need both oxygen and water to rust, forming hydrated iron(III) oxide. Paint, grease and plastic coatings act as barriers to oxygen or water.
+**Core.** Iron and steel need both oxygen and water to rust, forming hydrated iron(III) oxide ($\text{Fe}_2\text{O}_3\cdot x\text{H}_2\text{O}$). Paint, grease and plastic coatings act as barriers to oxygen or water.
 
 ### 9.5.1 Optional background · The Electrochemical Mechanism of Rusting
+*Syllabus 9.5.1 (Core); electrochemical mechanism is extension, optional*
 
 **Rusting** specifically refers to the corrosion of iron and steel, which is fundamentally different from corrosion of other metals (such as copper turning green or aluminum forming an oxide layer). Rust has a loose, porous, water-absorbing structure that **cannot protect the underlying metal**; instead, it continuously absorbs moisture and oxygen, allowing corrosion to spread progressively inward.
 
@@ -244,14 +272,14 @@ The $\text{Fe}(\text{OH})_3$ then gradually loses water, giving rust:
 
 Rust is **hydrated iron(III) oxide**, and its formula can be written as $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$, where $x$ is variable (dependent on environmental humidity), typically between 1 and 3.
 
-Rusting requires **three conditions simultaneously**:
-1. **Iron** (or iron-containing steel)
-2. **Oxygen** (from air)
-3. **Water** (liquid water or water vapor in high-humidity environments)
+Rusting requires **two conditions to be met simultaneously** (iron is the reactant, not a condition):
+1. **Oxygen** (from air)
+2. **Water** (liquid water or water vapor in high-humidity environments)
 
 None can be omitted. This explains why iron objects can remain rust-free for millennia in completely dry desert environments, and why iron fully immersed in deoxygenated water does not rust either.
 
 ### 9.5.2 The Principle and Limitations of Barrier Methods
+*Syllabus 9.5.2 / 9.5.3 (Core)*
 
 **Barrier Methods** involve covering the iron surface with a protective layer that **physically excludes oxygen and water**. These are the most common and economical anti-rust methods.
 
@@ -264,6 +292,7 @@ Common barrier coatings:
 The fundamental limitation of barrier methods: **Once the barrier layer is damaged, protection is immediately lost, and the damaged area may experience accelerated corrosion due to electrochemical effects.**
 
 ### 9.5.3 The Electrochemical Principle of Galvanizing and Sacrificial Protection
+*Syllabus 9.5.4 / 9.5.5 (Supplement)*
 
 **Supplement · Check whether the coating is intact.** An intact zinc coating acts as a barrier to oxygen and water. After a scratch, zinc still in contact with the iron is more reactive and loses electrons preferentially, providing sacrificial protection. For magnesium blocks attached to a steel boat, explain that magnesium is more reactive than iron and loses electrons preferentially. The blocks can protect exposed steel. See 0620/43 May–June 2024 Q6(c).
 
@@ -284,12 +313,13 @@ This is the essence of **Sacrificial Protection**: using a more reactive metal (
 4. Zinc forms a protective basic zinc carbonate layer in air, keeping its corrosion rate manageable
 
 ### 9.5.4 The Central Role of the Reactivity Series in Corrosion Prevention
+*Syllabus 9.5.4 / 9.5.5 (Supplement)*
 
 All electrochemical corrosion prevention methods are theoretically based on the **reactivity series**:
 
 - **Zinc protects iron**: Zn is above Fe in the reactivity series → Zn corrodes preferentially → Fe is protected
-- **Magnesium protects iron**: Mg is even more reactive than Zn, providing stronger protection in extreme environments (e.g., ships' hulls in seawater, underground pipelines)
-- **Tin cannot protect iron**: Sn is below Fe in the reactivity series (Sn is less reactive than Fe), so when tin-plated iron (tinplate) is damaged, the iron **corrodes faster** (Fe becomes the anode, Sn becomes the cathode)
+- **Magnesium protects iron** (Extension, optional): Mg is even more reactive than Zn, providing stronger protection in extreme environments (e.g., ships' hulls in seawater, underground pipelines)
+- **Tin cannot protect iron** (Extension, optional): Sn is below Fe in the reactivity series (Sn is less reactive than Fe), so when tin-plated iron (tinplate) is damaged, the iron **corrodes faster** (Fe becomes the anode, Sn becomes the cathode)
 
 This reveals the practical value of the reactivity series in materials science: **The choice of which metal to use as a protective layer depends on the protected metal's position in the series.**
 
@@ -298,24 +328,29 @@ This reveals the practical value of the reactivity series in materials science: 
 ## 9.6 Extraction of Metals
 
 ### 9.6.1 The Correspondence Between Extraction Method and the Reactivity Series
+*Syllabus 9.6.1 (Core)*
 
 The form in which a metal occurs naturally and the method by which it is extracted depend entirely on its position in the reactivity series:
 
 | Reactivity | Natural Form | Extraction Method | Example |
 |------------|-------------|------------------|---------|
-| Very low (Au, Ag) | Native (elemental form) | Physical separation | Gold panning |
-| Low (Cu, Hg) | Compounds (sulfides, oxides) | Heating/roasting reduction | Copper smelting |
-| Moderate (Zn, Fe, Pb) | Compounds (oxides, carbonates) | **Reduction with carbon** | Blast furnace (iron) |
+| Very low (Au) | Native (elemental form) | Physical separation | Gold panning |
+| Very low (Ag) | Compounds (mainly sulfide Ag₂S, chloride AgCl) | Chemical extraction/reduction | Silver extraction |
+| Low (Cu, Hg*) | Compounds (sulfides, oxides) | Heating/roasting reduction | Copper smelting |
+| Moderate (Zn, Fe, Pb*) | Compounds (mainly sulfides ZnS and PbS; iron mainly as oxide Fe₂O₃) | Roasting to oxide then **reduction with carbon** | Blast furnace (iron) |
 | High (Mg, Al) | Compounds (oxides, chlorides) | **Electrolysis of molten compounds** | Aluminum smelting |
 | Very high (Na, K, Ca) | Compounds (chlorides, carbonates) | **Electrolysis of molten compounds** | Sodium from molten NaCl |
+
+\* Hg and Pb are not in the syllabus 9.4.1 reactivity series and are extension examples only.
 
 The essence of this correspondence is **energy**. The more reactive a metal, the more stable its compounds, and the more energy is required to reduce them to the elemental state. Carbon reduction (chemical reduction) obtains its energy from burning carbon; electrolysis uses electrical energy, which can provide a much greater energy input.
 
 ### 9.6.2 Blast Furnace Iron Extraction — The Five Required Processes
+*Syllabus 9.6.2 (Core) + 9.6.4 (Supplement)*
 
 **Core · Read the furnace by function.** Coke burns to supply heat and makes CO₂. Coke then reacts with CO₂ to make CO, which reduces iron(III) oxide in hematite. In a separate sequence, limestone decomposes to calcium oxide and carbon dioxide. Calcium oxide reacts with silicon dioxide to form slag. At Supplement, write one balanced symbol equation for each stage. For a question about adding limestone, explain both how calcium oxide is formed and how it removes the impurity. See 0620/43 May–June 2024 Q6(a)(iv).
 
-**Practice.** Name two gases leaving the top of a blast furnace. Nitrogen enters with the hot air. Carbon dioxide forms when carbon monoxide reduces iron(III) oxide.
+**Practice.** Name two gases leaving the top of a blast furnace. (0620/41 May–June 2024 Q6(a)(v); the mark scheme accepts any two of nitrogen, carbon dioxide or argon.) Nitrogen enters with the hot air. Carbon dioxide forms when carbon monoxide reduces iron(III) oxide.
 
 1. **Burning of carbon (coke)** — the coke burns in the hot air blast, **providing heat** and producing carbon dioxide:
    $$\text{C}(s) + \text{O}_2(g) \rightarrow \text{CO}_2(g)$$
@@ -331,6 +366,7 @@ The essence of this correspondence is **energy**. The more reactive a metal, the
 
 5. **Formation of slag** — the calcium oxide produced removes the silica ($\text{SiO}_2$) impurity as calcium silicate, which floats on the molten iron and is tapped off separately:
    $$\text{CaO}(s) + \text{SiO}_2(s) \rightarrow \text{CaSiO}_3(l)$$
+   This step is an **acid-base reaction**: the acidic oxide $\text{SiO}_2$ reacts with the basic oxide CaO to form the salt $\text{CaSiO}_3$.
 
 The iron produced is molten at the temperature of the furnace and is tapped off from the bottom; it contains some dissolved carbon (**pig iron**).
 
@@ -350,13 +386,16 @@ Uses of slag: although it is a "waste product" of ironmaking, slag can be used i
                 └────────────┘
 ~~~
 
-Hematite is the ore, iron(III) oxide is the compound reduced, and carbon monoxide is the gaseous reducing agent. For the two equations showing how limestone removes silica, start with CaCO₃ → CaO + CO₂ and then write CaO + SiO₂ → CaSiO₃.
+Hematite is the ore, iron(III) oxide is the compound reduced, and carbon monoxide is the gaseous reducing agent. For the two equations showing how limestone removes silica, start with CaCO₃ → CaO + CO₂ (thermal decomposition) and then write CaO + SiO₂ → CaSiO₃ (acid-base reaction).
 
 ### 9.6.3 Electrolytic Extraction of Aluminum — Energy and Material Challenges
+*Syllabus 9.6.3 (Core) + 9.6.5 (Supplement)*
 
 **Core to Supplement.** Start with bauxite as the ore and electrolysis as the extraction method. Cryolite lets the mixture be electrolysed at a lower temperature. At the anode, oxide ions lose electrons to form oxygen, which reacts with carbon and consumes the anode. For a half-equation, write the ion and product first, then balance the charge with electrons. See 0620/22 Oct–Nov 2024 Q26.
 
-Aluminum is the most abundant metallic element in the Earth's crust (about 8% of soil), yet before the Hall-Héroult process was developed in 1886, aluminum was more expensive than gold. The core difficulty is: **aluminum is too reactive to be reduced from its oxide by carbon.**
+> **Extension (optional).** The Hall–Héroult historical background and specific values such as 2072°C and 950°C in this section go beyond the syllabus and are for background understanding only.
+
+Aluminum is the most abundant metallic element in the Earth's crust (about 8% of the Earth's crust by mass), yet before the Hall–Héroult process was developed in 1886, aluminum was more expensive than gold. The core difficulty is: **aluminum is too reactive to be reduced from its oxide by carbon.**
 
 **Ore**: The main ore of aluminum is **bauxite**, with the main component being $\text{Al}_2\text{O}_3 \cdot x\text{H}_2\text{O}$ (hydrated aluminum oxide). Bauxite typically contains $\text{Fe}_2\text{O}_3$ and $\text{SiO}_2$ as impurities.
 
@@ -406,11 +445,11 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 | Recall the reactivity series (with C and H) | State the order of the reactivity series |
 | Reactivity order from acid or water results | Describe reactions with cold water, steam and dilute HCl; explain from position in the series |
 | Will a displacement reaction occur? | Explain displacement with aqueous ions (Mg, Zn, Fe, Cu, Ag) in terms of tendency to form positive ions |
-| — | Explain the apparent unreactivity of aluminium in terms of its oxide layer |
+| Aluminium oxide layer: explain why aluminium appears unreactive (role of the oxide layer) | Explain the apparent unreactivity of aluminium in terms of its oxide layer |
 | Match the extraction method to reactivity | Describe the ease of obtaining a metal from its ore, related to position in the series |
 | Blast furnace: the stages | Describe each stage; write the five symbol equations |
 | Aluminium: bauxite and electrolysis | Role of cryolite, why the carbon anodes are replaced, half-equations at each electrode |
-| Identify an alloy from a diagram; link properties to use | Define an alloy; explain why alloys are harder (different-sized atoms, layers cannot slide) |
+| Identify an alloy from a diagram; explain why alloys are harder (different-sized atoms, layers cannot slide) — structure explanation is examined in P2; link properties to use | Define an alloy; state that alloys are harder and stronger than pure metals and more useful; properties and uses of alloys |
 | Conditions for rusting | Rusting needs air (oxygen) and water; forms hydrated iron(III) oxide |
 | Barrier methods | Barrier methods; galvanising; sacrificial protection (reactivity series and electron loss) |
 
@@ -425,7 +464,7 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 
 **Principle**: in the reactivity series, a metal higher up can **displace** a metal lower down from its salt solution. The extent and rate of the reaction reflect the difference in reactivity between the metals.
 
-**Apparatus**: 6 test tubes, tweezers, sandpaper, $\text{CuSO}_4$ solution, $\text{FeSO}_4$ solution, $\text{ZnSO}_4$ solution, $\text{AgNO}_3$ solution, zinc strip, iron strip, copper strip, silver strip
+**Apparatus**: 6 test tubes, tweezers, sandpaper, $\text{CuSO}_4$ solution, $\text{FeSO}_4$ solution, $\text{ZnSO}_4$ solution, $\text{MgSO}_4$ solution, $\text{AgNO}_3$ solution, magnesium ribbon, zinc strip, iron strip, copper strip, silver strip
 
 **Detailed steps and observations**:
 
@@ -437,12 +476,15 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 | 4 | Put a copper strip into $\text{AgNO}_3$ solution | **Silvery-white solid** appears on the copper surface; solution gradually turns blue | Cu > Ag (Cu displaces Ag; $\text{Cu}^{2+}$ formed turns the solution blue) |
 | 5 | Put a zinc strip into $\text{FeSO}_4$ solution | Grey-black solid appears on the zinc surface | Zn > Fe (Zn displaces Fe) |
 | 6 | Put a zinc strip into $\text{AgNO}_3$ solution | Much silvery-white solid appears on the zinc surface (silver tree) | Zn > Ag (Zn displaces Ag, vigorous reaction) |
-| 7 | Put a magnesium ribbon into $\text{ZnSO}_4$ solution | Grey-black solid slowly appears; the reaction is much less vigorous than Zn + $\text{CuSO}_4$ | Mg > Zn (Mg displaces Zn) |
+| 7 | Put a magnesium ribbon into $\text{ZnSO}_4$ solution | Grey-black solid (zinc) appears rapidly; the reaction is vigorous and exothermic, more vigorous than Zn + $\text{CuSO}_4$ | Mg > Zn (Mg displaces Zn) |
 | 8 | Put a magnesium ribbon into $\text{FeSO}_4$ solution | Grey-black solid appears; the tube warms up | Mg > Fe (Mg displaces Fe) |
+| 9 | Put a zinc strip into $\text{MgSO}_4$ solution | **No visible change** (no solid forms, solution colour unchanged) | Zn < Mg (Zn cannot displace Mg) |
+
+**Displacement with Mg²⁺:** K, Na and Ca lie above Mg and are more reactive (in aqueous solution they react with water first); Zn, Fe, Cu and Ag lie below Mg and cannot displace $\text{Mg}^{2+}$ to form Mg.
 
 **Reactivity series built from the observations**:
 
-$$ \text{Zn} > \text{Fe} > \text{Cu} > \text{Ag} $$
+$$ \text{Mg} > \text{Zn} > \text{Fe} > \text{Cu} > \text{Ag} $$
 
 **Writing ionic equations** (using experiment 1 as an example):
 
@@ -467,8 +509,8 @@ Ionic equation: $\text{Zn}(s) + \text{Cu}^{2+}(aq) \rightarrow \text{Zn}^{2+}(aq
 **Conclusion**:
 
 Rusting requires **both** conditions to be met simultaneously:
-1. **Water** ($\text{H}_2\text{O}$) present
-2. **Oxygen** ($\text{O}_2$) present
+1. **Oxygen** ($\text{O}_2$) present
+2. **Water** ($\text{H}_2\text{O}$) present
 
 **The clever use of controls**:
 - The oil layer in tube 2 — prevents atmospheric oxygen dissolving into the water
@@ -483,7 +525,7 @@ Rusting requires **both** conditions to be met simultaneously:
 **General equations**: $\text{M}(s) + 2\text{H}^+(aq) \rightarrow \text{M}^{2+}(aq) + \text{H}_2(g)$ (divalent metals)
 $2\text{M}(s) + 2\text{H}^+(aq) \rightarrow 2\text{M}^+(aq) + \text{H}_2(g)$ (monovalent metals)
 
-**Procedure**: take four test tubes, add 5 cm³ of dilute $\text{HCl}$ (about 1.0 mol/dm³) to each, add equal amounts (about 1 cm long) of magnesium ribbon, zinc granules, iron strip, and copper strip respectively; observe the rate of bubble production.
+**Procedure**: take four test tubes, add 5 cm³ of dilute $\text{HCl}$ (about 1.0 mol/dm³) to each, add equal amounts (about 1 cm long) of magnesium ribbon, zinc granules, iron strip, and copper strip respectively; observe the rate of bubble production. (Note: because magnesium ribbon, zinc granules, iron strip and copper strip have different forms, "about 1 cm long" is not equivalent in moles or surface area; for a strict comparison, keep the amount in moles and the surface area of each metal the same.)
 
 **Record**:
 
@@ -505,6 +547,8 @@ $$ \text{Al}_2\text{O}_3 + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2
 $$ 2\text{Al} + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2 $$
 
 ### D. Demonstration: Alkali Metals Reacting with Water
+
+> **Extension (optional).** Li is not in the syllabus 9.4.2 reactivity series list, and alkali metal trends belong to Topic 8; the syllabus requires only K, Na and Ca with cold water.
 
 **Aim**: observe the vigour of Li, Na, K with water, verifying that reactivity increases downward.
 

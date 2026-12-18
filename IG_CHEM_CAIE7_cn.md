@@ -8,11 +8,15 @@
 2. **Core · 选择制法并分离可溶盐。** 根据起始物选实验路线。酸与碱溶液用滴定，酸与合适的固体反应时加过量固体再过滤。浓缩盐溶液、冷却、过滤并干燥晶体。
 3. **Supplement · 解释并跨章应用。** 用质子转移和解离程度解释酸碱性质，判断两性氧化物，用沉淀法制不溶盐。滴定或水合物题给出数值时，再用 Topic 3 的摩尔比。
 
+> 说明：本笔记的小节号（如 7.3.1、7.3.2）为内部编号，与考纲条款号并不一一对应；对应考纲条款见每节标题下的斜体考纲标注。
+
 ## 7.1 酸碱的特性与理论体系 (Properties of Acids and Bases and Their Theoretical Framework)
 
 **Core · 先判产物，再写现象。** 镁与稀盐酸生成氯化镁和氢气，可观察到冒泡。碳酸钙与稀盐酸生成氯化钙、水和二氧化碳，也会冒泡。要鉴别气体，氢气用点燃的木条听爆鸣声，二氧化碳用石灰水看是否变浑浊。
 
 ### 7.1.1 酸的特征性质及其分子层面解释 (Characteristic Properties of Acids and Their Molecular-Level Explanation)
+*考纲 7.1.1 / 7.1.2 / 7.1.5 / 7.1.6 / 7.1.8（Core）*
+
 酸之所以表现出化学活性，核心在于它们能提供 **$\text{H}^+$ 离子（质子）**。
 The reason acids exhibit chemical activity is fundamentally that they can provide **$\text{H}^+$ ions (protons)**.
 
@@ -39,6 +43,8 @@ The evolution of bubbles ($\text{CO}_2$) is the characteristic sign of this reac
 **Core · 先会读指示剂颜色。** 石蕊遇酸呈红色、遇碱呈蓝色。甲基橙遇酸呈红色、遇碱呈黄色。百里酚酞（thymolphthalein）遇酸呈无色、在足够强的碱性条件下呈蓝色。若从碱溶液开始加酸，用百里酚酞时终点颜色变化为蓝色 → 无色。作答前先看题目把哪一种溶液装进滴定管。真题参照 0620/43 Oct–Nov 2024 Q4(a)。
 
 ### 7.1.2 选读 · 指示剂的显色原理 (The Principle of Indicator Color Change)
+*考纲 7.1.2 / 7.1.5 / 7.1.7（Core）；显色原理属选读拓展*
+
 酸碱指示剂是**弱有机酸或弱碱**，其**分子形式（$\text{HIn}$）**与**离子形式（$\text{In}^-$）**具有不同的颜色。
 Acid-base indicators are **weak organic acids or bases** whose **molecular form ($\text{HIn}$)** and **ionic form ($\text{In}^-$)** have different colors.
 在酸性溶液中，$\text{H}^+$ 浓度高，平衡向左移动，以分子形式（$\text{HIn}$）为主，显示颜色 A：
@@ -62,8 +68,10 @@ In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shif
 **Comparing solutions with universal indicator paper**: put a drop of the solution on the paper and compare the colour with the pH colour chart — the paper gives both a **colour** and a **pH**, from which **neutrality (pH 7)**, **relative acidity** (lower pH, higher $[\text{H}^+]$) and **relative alkalinity** (higher pH, lower $[\text{H}^+]$) are compared.
 
 ### 7.1.3 碱、碱性氧化物与可溶性碱 (alkali) 的概念辨析 (Conceptual Differentiation: Base, Basic Oxide, and Alkali)
-**碱 (Base)**：广义上，任何能与酸反应生成盐和水的物质。大多数为金属的**氧化物**或**氢氧化物**。
-**Base**: In the broad sense, any substance that reacts with an acid to form a salt and water. Most are **oxides** or **hydroxides** of metals.
+*考纲 7.1.3 / 7.1.4（Core）*
+
+**碱 (Base)**：金属的**氧化物**或**氢氧化物**（考纲定义：bases are oxides or hydroxides of metals）。碱能与酸反应生成盐和水。
+**Base**: An **oxide** or **hydroxide** of a metal (syllabus definition: bases are oxides or hydroxides of metals). Bases react with acids to form a salt and water.
 **可溶性碱 (alkali)**：能溶于水的碱（考纲定义：alkalis are soluble bases）。可溶性碱一定是碱，但碱不一定可溶（如 $\text{CuO}$ 是碱但不溶于水，因此不属于可溶性碱）。
 **Alkali**: A base that is **soluble in water**. All alkalis are bases, but not all bases are soluble in water (e.g., $\text{CuO}$ is a base but is insoluble, so it is not an alkali).
 **碱的特性反应**：
@@ -80,6 +88,8 @@ In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shif
 The reaction with ammonium salts is a **characteristic identification test** for bases — the base provides $\text{OH}^-$, which reacts with $\text{NH}_4^+$ to produce $\text{NH}_3$ gas (pungent odor, turns damp red litmus paper blue).
 
 ### 7.1.4 Brønsted-Lowry 酸碱质子理论（深度） (Brønsted-Lowry Proton Theory of Acids and Bases (Deep Dive))
+*考纲 7.1.9（Supplement）*
+
 相比于 Arrhenius 理论的局限性（仅限水溶液），**Brønsted-Lowry 理论**更具普适性：
 Compared to the Arrhenius theory (limited to aqueous solutions), the **Brønsted-Lowry theory** is more universal:
 - **酸** = 能**给出质子** ($\text{H}^+$) 的物质
@@ -88,6 +98,8 @@ Compared to the Arrhenius theory (limited to aqueous solutions), the **Brønsted
 - **Base** = a substance that can **accept a proton** ($\text{H}^+$)
 
 ### 7.1.5 强酸与弱酸的深度对比 (Deep Comparison of Strong and Weak Acids)
+*考纲 7.1.10–7.1.12（Supplement）*
+
 强酸与弱酸的核心区别在于**电离度**——即溶质分子中实际解离为离子的比例。
 The core difference between strong and weak acids lies in the **degree of dissociation** — the proportion of solute molecules that actually dissociate into ions.
 
@@ -97,8 +109,8 @@ The core difference between strong and weak acids lies in the **degree of dissoc
 | 平衡符号 | $\rightarrow$（单向） | $\rightleftharpoons$（平衡） |
 | 溶液中的离子 | 几乎全部以离子形式存在 | 分子和离子共存 |
 | 相同浓度下的 pH | **更低**（$[\text{H}^+]$ 更大） | **更高**（$[\text{H}^+]$ 较小） |
-| 导电性 | **更强**（更多自由离子） | **更弱**（较少自由离子） |
-| 反应速率 | **更快**（$\text{H}^+$ 即时可用） | **较慢**（需不断电离补充 $\text{H}^+$） |
+| 导电性（同浓度、同温） | **更强**（完全电离，自由移动离子浓度更高） | **更弱**（仅部分电离，自由移动离子浓度更低） |
+| 反应速率（同浓度、同温、同条件） | **更快**（$\text{H}^+$ 浓度更高） | **较慢**（$\text{H}^+$ 浓度更低，主要靠弱酸分子部分电离持续补充） |
 
 | Property | Strong Acid | Weak Acid |
 |----------|-------------|-----------|
@@ -108,8 +120,8 @@ The core difference between strong and weak acids lies in the **degree of dissoc
 | pH at same concentration | **Lower** ($[\text{H}^+]$ is larger) | **Higher** ($[\text{H}^+]$ is smaller) |
 | Electrical conductivity | **Higher** (more free ions) | **Lower** (fewer free ions) |
 | Reaction rate | **Faster** ($\text{H}^+$ immediately available) | **Slower** (must continuously dissociate to replenish $\text{H}^+$) |
-**强酸的电离**是个"一次性"过程——所有酸分子同时解离，不存在逆反应。
-**Dissociation of a strong acid** is a "one-shot" process — all acid molecules dissociate simultaneously; no reverse reaction occurs.
+**强酸的电离**：强酸在水溶液中**完全解离**（近似 100%，如 $\text{HCl}$ 是强电解质，几乎全部以离子形式存在）；弱酸（如 $\text{CH}_3\text{COOH}$）则仅部分解离并存在平衡。
+**Dissociation of a strong acid**: a strong acid is **completely dissociated** in aqueous solution (approximately 100%; a strong electrolyte such as $\text{HCl}$ exists almost entirely as ions), whereas a weak acid such as $\text{CH}_3\text{COOH}$ is only partially dissociated and forms an equilibrium.
 $$\text{HCl}(aq) \rightarrow \text{H}^+(aq) + \text{Cl}^-(aq)$$
 **弱酸的电离**是个**平衡过程**——分子在不断电离的同时，离子也在不断重新结合：
 **Dissociation of a weak acid** is an **equilibrium process** — while molecules are continuously dissociating, ions are also continuously recombining:
@@ -118,6 +130,7 @@ $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\tex
 1. **强酸/弱酸**只由**电离程度**决定：强酸完全电离，弱酸部分电离。这与浓度无关——稀 $\text{HCl}$ 仍是强酸，浓 $\text{CH}_3\text{COOH}$ 仍是弱酸。
 2. 相同物质的量浓度下，盐酸比乙酸溶液的氢离子浓度大，pH 更低。
 3. pH 可以比较溶液的酸性。浓度不同时，不能仅凭 pH 判断酸本身的强弱。
+4. 同浓度稀溶液（如 0.1 mol/dm³）：强酸 pH ≈ 0–1，弱酸（如乙酸）pH 约 3–6。
 
 等体积、等物质的量浓度的盐酸和乙酸均为一元酸，完全中和所需 NaOH 的量相同。完全中和 1 mol H₂SO₄ 则需 2 mol NaOH。
 
@@ -137,8 +150,10 @@ $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\tex
 The acidity/basicity of oxides is a direct reflection of an element's **metallic/non-metallic character**.
 
 ### 7.2.1 酸性氧化物 (Acidic Oxides)
-**来源**：**非金属元素**与氧结合。
-**Source**: **Non-metallic elements** combining with oxygen.
+*考纲 7.2.1（Core）*
+
+**来源**：通常由**非金属元素**与氧结合形成；多数非金属氧化物为酸性氧化物（$\text{CO}$、$\text{NO}$ 等为中性氧化物，不属此类）。
+**Source**: Usually formed when **non-metallic elements** combine with oxygen; most non-metal oxides are acidic (CO, NO and similar are neutral oxides, not acidic).
 **化学本质**：与水反应生成**含氧酸**，或与碱反应生成盐和水。
 **Chemical essence**: React with water to form **oxyacids**, or react with bases to form salt and water.
 $$\text{Non-metal oxide} + \text{H}_2\text{O} \rightarrow \text{Acid}$$
@@ -150,8 +165,10 @@ $$\text{SO}_2 + \text{H}_2\text{O} \rightleftharpoons \text{H}_2\text{SO}_3$$
 Most acidic oxides are **molecular compounds** (covalent bonds) with relatively low melting points.
 
 ### 7.2.2 碱性氧化物 (Basic Oxides)
-**来源**：**金属元素**与氧结合。
-**Source**: **Metallic elements** combining with oxygen.
+*考纲 7.2.1（Core）*
+
+**来源**：多为**金属元素**与氧结合形成的氧化物（并非所有金属氧化物都显碱性，例如 $\text{Mn}_2\text{O}_7$、$\text{CrO}_3$ 呈酸性）。
+**Source**: Mostly oxides formed when **metallic elements** combine with oxygen (not all metal oxides are basic — for example $\text{Mn}_2\text{O}_7$ and $\text{CrO}_3$ are acidic).
 **化学本质**：与酸反应生成盐和水。大多数**不**与水直接反应（除 $\text{Na}_2\text{O}, \text{K}_2\text{O}, \text{CaO}$ 等活泼金属氧化物）。
 **Chemical essence**: React with acids to form salt and water. Most **do not** react directly with water (except for reactive metal oxides like $\text{Na}_2\text{O}, \text{K}_2\text{O}, \text{CaO}$).
 $$\text{Metal oxide} + \text{Acid} \rightarrow \text{Salt} + \text{Water}$$
@@ -162,6 +179,8 @@ $$\text{CuO} + 2\text{H}^+ \rightarrow \text{Cu}^{2+} + \text{H}_2\text{O}$$
 Basic oxides are usually **ionic compounds** with high melting points and lattice structures.
 
 ### 7.2.3 两性氧化物——酸碱的双重人格 (Amphoteric Oxides — The Dual Personality of Acid-Base Behavior)
+*考纲 7.2.2–7.2.3（Supplement）；键合本质属拓展*
+
 两性 (Amphoteric) 氧化物**既能与酸反应又能与碱反应**，皆生成盐和水。
 Amphoteric oxides **can react with both acids and bases**, in each case forming a salt and water.
 两性氧化物的出现位置：元素周期表中**金属区与非金属区的过渡地带**——如 $\text{Al}_2\text{O}_3$ 和 $\text{ZnO}$。
@@ -196,6 +215,7 @@ ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
 例如要制备 BaSO₄，可混合 BaCl₂(aq) 和 Na₂SO₄(aq)。生成的 BaSO₄ 在滤渣中，NaCl 留在溶液中。用蒸馏水洗滤渣可除去残留的可溶盐。真题参照 0620/43 May–June 2024 Q5(a) 和 0620/42 Oct–Nov 2025 Q3(f)。
 
 ### 7.3.1 溶解性通则 (Solubility Rules)
+*考纲 7.3.2(a)–(f)（Core）*
 
 | 盐类 | 溶解性规律 |
 |------|-----------|
@@ -218,6 +238,8 @@ ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
 **选读 · 离子固体溶解。** 分开晶格中的离子需要能量，水合时释放能量。溶解性还受到其他因素影响，课程题目使用上表的经验规则。
 
 ### 7.3.2 可溶性盐的制备原理 (Principles of Preparing Soluble Salts)
+*考纲 7.3.1(a)–(d)（Core）*
+
 **方法一：酸 + 碱（滴定法）**
 - 适用条件：酸和碱都是可溶的
 - 难点：无法通过"过量法"判断反应终点（两者都是溶液，看不出反应完成的信号）
@@ -226,7 +248,7 @@ ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
   - 指示剂变色时到达**终点 (end-point)**
   - 精确记录到达终点所需的体积
   - 用相同体积的酸和碱重新混合（**不加指示剂**），得到纯盐溶液
-  - 蒸发结晶得到固体盐
+  - 加热溶液至饱和（结晶点），冷却使其结晶，过滤收集晶体并干燥（参见附录 A 第 5–7 步）
 **Method One: Acid + Alkali (Titration Method)**
 - Applicable conditions: both acid and alkali are soluble
 - Difficulty: the endpoint cannot be determined by an "excess method" (both are solutions; there is no visible signal of completion)
@@ -235,7 +257,7 @@ ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
   - The indicator changes color at the **end-point**
   - Precisely record the volume required to reach the endpoint
   - Re-mix the same volumes of acid and alkali (**without indicator**) to obtain a pure salt solution
-  - Evaporate to crystallize to obtain solid salt
+  - Heat the solution to saturation (crystallisation point), allow to cool to crystallise, filter off the crystals and dry them (see Appendix A steps 5–7)
 **例题——制盐所需酸的体积**：25.0 cm³、0.200 mol/dm³ 的 $\text{NaOH}$ 恰好被 0.100 mol/dm³ 的 $\text{H}_2\text{SO}_4$ 中和，求所需酸的体积。
 
 1. $n(\text{NaOH}) = c \times V = 0.200 \times 0.0250 = 5.00 \times 10^{-3}$ mol
@@ -252,12 +274,12 @@ ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
 - 适用条件：金属在反应性顺序中位于氢之前，且与酸反应生成可溶性盐
 - 原理：金属与酸反应直到酸耗尽，多余的金属可通过**过滤**除去
 - 优点：操作简单，不需要滴定或指示剂
-- 滤液 = 纯盐溶液 → 蒸发结晶
+- 滤液 = 纯盐溶液 → 加热至饱和（结晶点）、冷却结晶、过滤并干燥晶体
 **Method Two: Acid + Excess Metal**
 - Applicable conditions: the metal is above hydrogen in the reactivity series and forms a soluble salt with the acid
 - Principle: the metal reacts with the acid until the acid is exhausted; excess metal can be removed by **filtration**
 - Advantage: simple operation, no titration or indicator required
-- Filtrate = pure salt solution → evaporate to crystallize
+- Filtrate = pure salt solution → heat to saturation (crystallisation point), cool to crystallise, filter and dry the crystals
 **方法三：酸 + 过量不溶性碱**
 - 适用条件：碱（金属氧化物或氢氧化物）不溶于水
 - 原理：固体碱与酸反应，碱逐渐被消耗，当酸完全反应后，过量的固体碱不溶解，可用**过滤**除去
@@ -285,6 +307,8 @@ ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
 这道题的单位按**水的体积**给出。如果题目用每 100 cm³ 溶液，直接按**溶液体积**代入对应数据。
 
 ### 7.3.3 不可溶性盐的制备——沉淀法 (Preparation of Insoluble Salts — The Precipitation Method)
+*考纲 7.3.4（Supplement）*
+
 **沉淀法 (Precipitation)** 的核心原理：将两种可溶性盐在水中混合，使目标离子结合成**不溶性盐**析出。
 The core principle of **precipitation**: mix two soluble salts in water so that the target ions combine to form an **insoluble salt** that precipitates out.
 $$\text{Soluble salt A} + \text{Soluble salt B} \rightarrow \text{Insoluble salt} + \text{Soluble salt}$$
@@ -307,15 +331,19 @@ The complete operational procedure of precipitation:
 
 **从目标沉淀选择原料。** 纸笔题若要求生成 BaSO₄，先分别找含 Ba²⁺ 和 SO₄²⁻ 的可溶盐，例如 Ba(NO₃)₂ 和 Na₂SO₄。BaCO₃ 本身难溶，不能作为这道题的可溶钡盐。净离子式为 Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)。若问从混合物得到纯固体，可按“过滤收集→用少量蒸馏水洗涤以除去可溶杂质→干燥”写。
 
-**跨章应用：少量氨水与过量氨水。** 题给 Zn²⁺ 时，少量氨水可出现白色 Zn(OH)₂ 沉淀，过量氨水使它重新溶解。把少量 Zn²⁺ 溶液直接滴入过量氨水时，可能看不到持久的沉淀。Cr³⁺ 与少量氨水形成灰绿色 Cr(OH)₃。检验表见 Topic 12。
+**拓展／选读（Extension / Optional）· 跨章应用：少量氨水与过量氨水。** 本段涉及 Zn²⁺、Cr³⁺ 与氨水的沉淀与溶解，属 Topic 12 离子检验的拓展内容，超出 7.3.4 沉淀法范围。题给 Zn²⁺ 时，少量氨水可出现白色 Zn(OH)₂ 沉淀，过量氨水使它重新溶解。把少量 Zn²⁺ 溶液直接滴入过量氨水时，可能看不到持久的沉淀。Cr³⁺ 与少量氨水形成灰绿色 Cr(OH)₃。检验表见 Topic 12。
 
 ### 7.3.4 结晶水与含水盐的深度分析 (Deep Analysis of Water of Crystallisation and Hydrated Salts)
+*考纲 7.3.3（Core）+ 7.3.5（Supplement）*
+
 **水合 (Hydration)**：某些离子化合物在结晶过程中，将水分子**以固定比例**结合到晶体结构中。这些水分子并非"湿的"水，而是以氢键或配位键**化学结合**在晶格中。
 **Hydration**: Certain ionic compounds, during crystallisation, incorporate water molecules **in a fixed ratio** into the crystal structure. These water molecules are not "wet" water; they are **chemically bonded** into the crystal lattice through hydrogen bonds or coordination bonds.
-- **无水 (Anhydrous)**：不含结晶水
-- **水合 (Hydrated)**：含特定数量的结晶水
-- **Anhydrous**: contains no water of crystallisation
-- **Hydrated**: contains a specific number of water molecules of crystallisation
+**结晶水 (Water of crystallisation)**：含水晶体中存在的水分子（考纲 7.3.5 定义：the water molecules present in hydrated crystals）。
+**Water of crystallisation**: the water molecules present in hydrated crystals.
+- **无水 (Anhydrous)**：不含水
+- **水合 (Hydrated)**：含化学结合水的物质（即含有结晶水）
+- **Anhydrous**: contains no water
+- **Hydrated**: a substance that is chemically combined with water (contains water of crystallisation)
 **结晶水对物质性质的影响**：
 - **颜色变化**：最显著的特征。如 $\text{CuSO}_4$ 无水时为**白色**，水合后为**蓝色**；$\text{CoCl}_2$ 无水时为**蓝色**，水合后为**粉红色**
 - **晶体形态**：含水盐通常形成规则的大晶体
@@ -357,6 +385,8 @@ The **•** here does not represent a multiplication sign for a chemical bond, b
 若给出“蓝色无水氯化物遇水变粉红”，线索指向 CoCl₂，所含金属是钴。若题问水合晶体的式子，写 CoCl₂·6H₂O。颜色变化可作为检验水存在的证据，水的其他检验见 Topic 10。
 
 ### 7.3.5 中和反应的离子方程式 (The Ionic Equation for Neutralisation)
+*考纲 7.1.8（Core）*
+
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 当酸提供的 H⁺ 与碱溶液提供的 OH⁻ 直接生成水时，用这条净离子方程式。把未发生变化的旁观离子约去。
 Use this net ionic equation when H⁺ from the acid and OH⁻ from the alkali combine to form water. Cancel unchanged spectator ions.
@@ -374,6 +404,8 @@ Use this net ionic equation when H⁺ from the acid and OH⁻ from the alkali co
 ## 7.4 酸碱滴定 (Acid-Base Titration) —— 精确定量的艺术 (Acid-Base Titration — The Art of Precise Quantification)
 
 ### 7.4.1 滴定的核心原理 (The Core Principle of Titration)
+*考纲 无独立条款：实验操作拓展（配合 7.3.1(a) Core 滴定法制盐）*
+
 滴定是分析化学中最基本的**定量分析技术**。其核心在于：利用一种**已知浓度的标准溶液（滴定剂/titrant）**，通过**精确测量体积**，与**未知浓度的待测溶液（分析物/analyte）**发生完全的化学反应，从而计算待测溶液的浓度。
 Titration is the most fundamental **quantitative analysis technique** in analytical chemistry. Its core idea: using a **standard solution of known concentration (the titrant)**, and by **precisely measuring volumes**, a **complete chemical reaction** is carried out with the **solution of unknown concentration (the analyte)**, from which the concentration of the analyte is calculated.
 滴定的四个关键要素：
@@ -388,6 +420,8 @@ The four key elements of titration:
 4. **Conical flask**: the reaction vessel, convenient for swirling to mix
 
 ### 7.4.2 滴定操作的技术原理 (Technical Principles of Titration Procedure)
+*考纲 无独立条款：实验操作拓展（配合 7.3.1(a) Core 滴定法制盐）*
+
 **滴定管读数**：滴定管是倒刻度设计（0 刻度在上方），液面呈凹液面（meniscus）。读数时视线应与**凹液面最低点**保持水平，避免**视差误差 (parallax error)**。
 **Reading the burette**: the burette has a reversed scale (the 0 mark is at the top), and the liquid surface forms a meniscus. When reading, the eye must be level with the **lowest point of the meniscus** to avoid **parallax error**.
 **半滴操作**：接近终点时，应采用"半滴"操作——谨慎旋转活塞，使滴定管尖端出现半滴溶液但不完全滴落，用锥形瓶内壁触碰使其进入反应体系。这在颜色变化极其敏锐的反应中至关重要。
@@ -396,6 +430,8 @@ The four key elements of titration:
 **End-point confirmation**: the end-point is reached when the solution in the conical flask shows a **persistent colour change after swirling** (the colour depends on the indicator and titration direction). Before the accurate titrations, a **rough titration** should first be performed to find the approximate end-point volume, followed by 2–3 **accurate titrations**.
 
 ### 7.4.3 滴定计算的化学计量学基础 (The Stoichiometric Basis of Titration Calculations)
+*考纲 无独立条款：定量计算拓展（配合 7.3.1(a) Core 与 Topic 3）*
+
 对于反应 $a\text{Acid} + b\text{Base} \rightarrow \text{products}$：
 For the reaction $a\text{Acid} + b\text{Base} \rightarrow \text{products}$:
 在反应恰好完全时：
@@ -409,6 +445,8 @@ This is the **underlying formula** of all titration calculations. Volumes must b
 $$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
 
 ### 7.4.4 酸碱滴定的完整操作流程 (The Complete Procedure of an Acid-Base Titration)
+*考纲 无独立条款：实验操作拓展（配合 7.3.1(a) Core 滴定法制盐）*
+
 **准备阶段**：
 1. **洗涤**：滴定管先用自来水冲洗，再用去离子水润洗 2-3 次，最后用待装溶液润洗 2-3 次（确保管内无残留水稀释溶液）
 2. **装液**：将滴定剂装入滴定管至零刻度以上，打开活塞排出尖端气泡，调整液面至零刻度
@@ -453,11 +491,15 @@ $$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
 Understanding the **universality** of the following ionic equations is the key to mastering acid-base chemistry. Regardless of the specific cations or anions in the reactants (as long as they are soluble), the net ionic reaction is exactly the same.
 
 ### 7.5.1 中和反应（强酸 + 强碱） (Neutralisation (Strong Acid + Strong Base))
+*考纲 7.1.8（Core）*
+
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 以盐酸和氢氧化钠溶液为例，Na⁺ 和 Cl⁻ 是旁观离子，净反应是 H⁺ 与 OH⁻ 结合。
 This is the simplest and most important ionic equation in chemistry. Mixing any strong acid (providing $\text{H}^+$) with any strong base (providing $\text{OH}^-$), the net reaction is the combination of proton and hydroxide ion.
 
 ### 7.5.2 酸 + 金属氧化物 (Acid + Metal Oxide)
+*考纲 7.1.1(b)（Core）*
+
 $$\text{2H}^+(aq) + \text{CuO}(s) \rightarrow \text{Cu}^{2+}(aq) + \text{H}_2\text{O}(l)$$
 金属氧化物（碱性氧化物）不溶于水，但可以与酸中的 $\text{H}^+$ 反应。金属氧化物中的 $\text{O}^{2-}$ 离子接受两个 $\text{H}^+$，生成水分子。注意：$\text{CuO}$ 是固体，在离子方程式中**不能拆分为离子**（保持化学式形式）。
 Metal oxides (basic oxides) are insoluble in water but react with the $\text{H}^+$ in acids. The $\text{O}^{2-}$ ion in the metal oxide accepts two $\text{H}^+$, forming water molecules. Note: $\text{CuO}$ is a solid and **cannot be split into ions** in the ionic equation (it keeps its chemical formula form).
@@ -465,17 +507,23 @@ Metal oxides (basic oxides) are insoluble in water but react with the $\text{H}^
 For soluble basic oxides (e.g. $\text{Na}_2\text{O}$), the oxide first reacts with water to form $\text{OH}^-$, and the subsequent neutralisation still returns to $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$.
 
 ### 7.5.3 酸 + 金属碳酸盐 (Acid + Metal Carbonate)
+*考纲 7.1.1(c)（Core）*
+
 $$\text{2H}^+(aq) + \text{CaCO}_3(s) \rightarrow \text{Ca}^{2+}(aq) + \text{H}_2\text{O}(l) + \text{CO}_2(g)$$
 $$\text{2H}^+(aq) + \text{CO}_3^{2-}(aq) \rightarrow \text{H}_2\text{O}(l) + \text{CO}_2(g) \quad \text{(for soluble carbonates)}$$
 碳酸盐与酸反应的驱动力在于：生成的 $\text{H}_2\text{CO}_3$ 极不稳定，立即分解为 $\text{H}_2\text{O}$ 和 $\text{CO}_2$（气体逸出），使反应彻底进行。
 The carbonate-acid reaction proceeds rapidly because the $\text{H}_2\text{CO}_3$ formed is extremely unstable and decomposes rapidly into water and carbon dioxide, so the reaction goes to completion.
 
 ### 7.5.4 酸 + 金属（活泼金属） (Acid + Metal (Reactive Metals))
+*考纲 7.1.1(a)（Core）*
+
 $$\text{Mg}(s) + 2\text{H}^+(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{H}_2(g)$$
 这是**氧化还原反应**，而非酸碱中和！金属原子失去电子被氧化，$\text{H}^+$ 获得电子被还原。只有反应性序列中位于氢**之前**的金属才能发生此反应。
 This is a **redox reaction**, not acid-base neutralisation! The metal atoms lose electrons and are oxidised; $\text{H}^+$ gains electrons and is reduced. Only metals **above hydrogen** in the reactivity series can undergo this reaction.
 
 ### 7.5.5 碱 + 铵盐（氨气生成反应） (Base + Ammonium Salt (Ammonia Production))
+*考纲 7.1.4(b)（Core）*
+
 $$\text{NH}_4^+(aq) + \text{OH}^-(aq) \rightarrow \text{NH}_3(g) + \text{H}_2\text{O}(l)$$
 这是碱的**特征鉴别反应**——任何可溶性碱（提供 $\text{OH}^-$）与任何铵盐（提供 $\text{NH}_4^+$）加热时均产生氨气。加热是必要的，因为：
 1. 加快反应速率
@@ -489,6 +537,8 @@ The ammonia produced has a **characteristic pungent smell** and turns **damp red
 ## 7.6 酸碱指示剂的化学原理与变色机制 (The Chemical Principle and Colour-Change Mechanism of Acid-Base Indicators)
 
 ### 7.6.1 选读 · 指示剂的通用原理 (The General Principle of Indicators)
+*考纲 无独立条款：理解性内容（配合 7.1.2 / 7.1.5 Core）*
+
 所有酸碱指示剂都是**弱有机酸**（或弱有机碱），其分子形式（$\text{HIn}$）与离子形式（$\text{In}^-$）具有**不同的颜色**。指示剂的变色取决于溶液中的 $\text{H}^+$ 浓度：
 All acid-base indicators are **weak organic acids** (or weak organic bases) whose molecular form ($\text{HIn}$) and ionic form ($\text{In}^-$) have **different colours**. The colour of the indicator depends on the $\text{H}^+$ concentration in the solution:
 $$\text{HIn}(aq) \rightleftharpoons \text{H}^+(aq) + \text{In}^-(aq)$$
@@ -503,6 +553,10 @@ By **Le Chatelier's Principle**:
 **Colour-change interval**: the indicator does not change colour at one exact pH value but gradually over a **range about 2 pH units wide**
 
 ### 7.6.2 常见指示剂的详细特征 (Detailed Characteristics of Common Indicators)
+*考纲 无独立条款：选读拓展（配合 7.1.2 / 7.1.5 Core）*
+
+**拓展／选读（Extension / Optional）。** 本节细化指示剂的变色区间、适用滴定等，超出考纲 7.1.2 / 7.1.5 只要求酸碱变色的范围；考纲要求的颜色见 7.1.1 与 7.1.2。
+
 **甲基橙 (Methyl Orange)**：
 - 化学本质：偶氮类染料，弱碱（在水溶液中其钠盐形式电离）
 - 酸式色：**红色**（pH < 3.1）
@@ -534,13 +588,17 @@ By **Le Chatelier's Principle**:
 **百里酚酞 (Thymolphthalein)**：
 - 酸式色：无色（pH < 9.3）
 - 碱式色：蓝色（pH > 10.5）
-- 适用滴定：弱酸-强碱滴定（当弱酸极弱时，终点 pH 更高，百里酚酞在约 pH 9.5–10.5 的蓝色→无色变化更易观察）
+- 适用滴定：弱酸-强碱滴定（当弱酸极弱时，终点 pH 更高，百里酚酞在约 pH 9.5–10.5 由**无色变为蓝色**，比在较低 pH 变色的指示剂更易观察）
 **Thymolphthalein**:
 - Acid colour: colourless (pH < 9.3)
 - Base colour: blue (pH > 10.5)
-- Suitable titration: weak acid – strong base (when the weak acid is very weak the end-point pH is higher still, and thymolphthalein's change over about pH 9.5 – 10.5 is easier to see than an indicator that changes at a lower pH)
+- Suitable titration: weak acid – strong base (when the weak acid is very weak the end-point pH is higher still, and thymolphthalein changes from colourless to blue over about pH 9.5 – 10.5, easier to see than an indicator that changes at a lower pH)
 
 ### 7.6.3 万能指示剂 (Universal Indicator)
+*考纲 无独立条款：选读拓展（配合 7.1.7 Core）*
+
+**拓展／选读（Extension / Optional）。** 万能指示剂的典型配方与变色机制属考纲外背景；考纲 7.1.7 只要求用万能指示剂试纸的颜色与 pH 比较溶液。
+
 万能指示剂并非单一化合物，而是**多种指示剂的精心配比混合物**。其设计原理基于**协同变色 (cooperative color change)**——各组分指示剂在不同的 pH 区间依次变色，总体呈现出从红到紫的连续色彩渐变。典型的万能指示剂配方包含：甲基橙、甲基红、溴百里酚蓝等。
 The universal indicator is not a single compound but a **carefully formulated mixture of several indicators**. Its design principle is based on **cooperative colour change** — each component indicator changes colour successively in a different pH interval, producing an overall continuous colour gradient from red to purple. A typical universal indicator formulation includes methyl orange, methyl red and bromothymol blue, etc.
 万能指示剂的优势在于提供了**半定量的 pH 信息**——通过与标准色卡比对，可以估测 pH 值精确到约 0.5 个单位。
@@ -554,7 +612,7 @@ The advantage of the universal indicator is that it provides **semi-quantitative
 
 | 层级 | 核心问题 | 核心答案 |
 |------|---------|---------|
-| **酸碱定义** | 什么是酸？什么是碱？ | Arrhenius: $\text{H}^+$ 供体 / $\text{OH}^-$ 供体；Brønsted-Lowry: 质子供体 / 质子受体 |
+| **酸碱定义** | 什么是酸？什么是碱？ | Arrhenius: 在水溶液中产生 $\text{H}^+$（酸）/ $\text{OH}^-$（碱）作为唯一阳离子/阴离子；Brønsted-Lowry: 质子供体 / 质子受体 |
 | **强弱之分** | 强酸与弱酸有何不同？ | 电离度：完全电离 vs 部分电离；决定了 $[\text{H}^+]$、导电性和反应速率 |
 | **氧化物分类** | 氧化物如何分类？ | 酸性（非金属）、碱性（金属）、两性（过渡地带）、中性（如 CO, NO） |
 | **盐的制备** | 如何制备目标盐？ | 取决于溶解度：可溶盐用酸+过量固体法或滴定法；不可溶盐用沉淀法 |
@@ -567,15 +625,16 @@ The advantage of the universal indicator is that it provides **semi-quantitative
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
-| 酸与金属/碱/碳酸盐的产物 | 写出酸与金属、酸与碱、酸与碳酸盐的方程式 |
+| 酸与金属/碱/碳酸盐的产物 | 根据题给方程式判断酸与金属、酸与碱、酸与碳酸盐反应的产物、现象或作摩尔计算 |
 | 指示剂颜色（石蕊、甲基橙、百里酚酞、万能指示剂） | 描述酸碱中的指示剂颜色；用万能指示剂比较 pH |
-| 碱与可溶碱（碱液）的区别；碱 + 铵盐 | 碱 + 铵盐 → NH₃；溶液中含 H⁺ 与 OH⁻；H⁺ + OH⁻ → H₂O |
-| 强酸与弱酸 | 用电离程度定义；HCl（→）与乙酸（⇌）；比较 pH、导电性与反应速率 |
-| 布朗斯特-劳里酸碱 | 定义酸为质子给予体、碱为质子接受体 |
+| 碱 + 铵盐 | 碱与可溶碱（碱液）的区别；碱 + 铵盐 → NH₃；溶液中含 H⁺ 与 OH⁻；H⁺ + OH⁻ → H₂O |
+| 强酸与弱酸 | 用电离程度定义；HCl（→）与乙酸（⇌）；比较同浓度溶液的 pH |
+| 布朗斯特-劳里酸碱 | 定义碱为质子接受体 |
 | 氧化物分类 | 酸性（SO₂、CO₂）、碱性（CuO、CaO）、两性（Al₂O₃、ZnO），并给方程式 |
 | 选择制备方法；溶解性规则 | 描述用滴定法或以过量金属/碱/碳酸盐制备可溶盐 |
 | 水合与无水 | 定义结晶水（CuSO₄·5H₂O、CoCl₂·6H₂O） |
-| 溶质、溶剂、溶液、饱和、残渣、滤液 | 定义这些术语 |
+| 滴定步骤与装置；终点颜色 | 描述滴定并预测终点颜色变化 |
+| — | 由滴定读数求平均体积，按系数比计算浓度或体积 |
 | — | 用沉淀法制备难溶盐，并写出离子方程式 |
 
 ---

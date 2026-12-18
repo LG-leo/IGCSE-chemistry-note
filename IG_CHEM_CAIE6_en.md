@@ -8,11 +8,13 @@
 2. **Supplement · Explain with a model.** Use collision frequency and activation energy for rate. Use equal forward and reverse rates for dynamic equilibrium. Keep rate, equilibrium position and the amount finally made distinct.
 3. **Supplement · Apply the model to an unfamiliar system.** Explain one change at a time, using the gas coefficients, the heat of the stated reaction or changes in oxidation number as appropriate.
 
+**Note on numbering.** The section numbers in these notes are internal numbering, not syllabus clause numbers; the syllabus clauses covered by each section are given in the italic syllabus label below its heading.
+
 ## 6.1 Physical and Chemical Changes
 
 **Core · Look for a new substance.** When ice melts, the arrangement and movement of the particles change, and the substance is still H₂O. This is a physical change. When calcium carbonate reacts with dilute hydrochloric acid, carbon dioxide and other new substances form. This is a chemical change.
 
-Use observations to identify what happened. Bubbles in boiling water contain water vapour, still H₂O. In the acid–carbonate reaction, limewater identifies the new substance carbon dioxide. Some chemical reactions are reversible.
+Use observations, including bubbles or a temperature change, to identify what happened. Bubbles in boiling water contain water vapour, still H₂O. In the acid–carbonate reaction, limewater identifies the new substance carbon dioxide. Some chemical reactions are reversible.
 
 ---
 
@@ -21,10 +23,12 @@ Use observations to identify what happened. Bubbles in boiling water contain wat
 **Core · Describe the effect first.** All else being equal, increasing concentration, compressing reacting gases, increasing the surface area of a solid, raising the temperature or adding a suitable catalyst can increase the rate. Enzymes are biological catalysts. A catalyst is unchanged at the end of the reaction. Compare the steepness of the curves or the time taken to reach the same reading before explaining why.
 
 ### 6.2.1 The Deep Principles of Collision Theory
+*Syllabus 6.2.5 (Supplement)*
 
 **Supplement.** Reacting particles must collide and have at least the activation energy $E_a$ for a reaction to occur. To explain the effect of a condition, decide whether it changes the number of particles per unit volume, collision frequency, particle kinetic energy or activation energy. A faster reaction has more successful collisions per unit time.
 
 ### 6.2.2 In-Depth Mechanistic Analysis of Factors Affecting Rate
+*Syllabus 6.2.1–6.2.2 (Core) + 6.2.6–6.2.7 (Supplement)*
 
 #### (1) Concentration — The Frequency Dimension
 
@@ -38,13 +42,13 @@ The essence of pressure is the impact of gas particles on container walls. Incre
 
 $$P \propto \frac{n}{V}$$
 
-For gases, pressure is directly proportional to particle number density.
+At the same temperature (for the same gas), pressure is directly proportional to particle number density.
 
 #### (3) Surface Area (Solids) — The Exposure Dimension
 
 When solids react, only **surface particles** can come into contact with other reactants. Increasing surface area means:
 - More atoms/ions are exposed at the reaction interface
-- Increased collision probability
+- More collisions per unit time (increased collision frequency)
 - However, particles inside the solid are bound by the lattice and cannot participate in the reaction until the surface layer has reacted
 
 Crushing a solid into smaller pieces $\rightarrow$ total surface area is **inversely proportional to particle size** ($\propto 1/d$) $\rightarrow$ more particles are exposed at the surface $\rightarrow$ rate increases.
@@ -53,7 +57,7 @@ Crushing a solid into smaller pieces $\rightarrow$ total surface area is **inver
 
 Temperature's effect on rate is a **deep energy effect**, encompassing two levels of change:
 
-**Level One**: Average particle kinetic energy increases $\rightarrow$ particles move faster $\rightarrow$ collision frequency increases (linear effect)
+**Level One**: Average particle kinetic energy increases $\rightarrow$ particles move faster $\rightarrow$ collision frequency increases (more collisions per unit time)
 
 **Level Two**: More particles acquire energy $\geq E_a$ $\rightarrow$ a greater proportion of collisions meet the activation energy
 
@@ -66,10 +70,10 @@ $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With
 **Key characteristics of catalysts**:
 - **Chemical composition unchanged** before and after the reaction
 - **Do not change the equilibrium position** (they accelerate forward and reverse reactions equally)
-- **Exhibit selectivity** — different catalysts catalyze different reactions
-- **Can be poisoned** — certain impurities adsorb onto the catalyst surface, rendering it inactive
+- **Exhibit selectivity** (Extension optional) — different catalysts catalyze different reactions
+- **Can be poisoned** (Extension optional) — certain impurities adsorb onto the catalyst surface, rendering it inactive
 
-Regarding **enzymes** as biological catalysts: enzymes exhibit high specificity (lock-and-key model or induced-fit model for substrate binding to the active site). The optimum temperature and optimum pH of an enzyme are determined by the thermal stability of the enzyme protein's three-dimensional structure. Exceeding the optimal conditions leads to enzyme **denaturation** — irreversible destruction of the enzyme's three-dimensional structure and loss of activity.
+**Extension (optional): Enzymes.** Enzymes are biological catalysts with high specificity (substrate binding at the active site by the **lock-and-key** or **induced-fit** model). Each enzyme has an optimum temperature and an optimum pH: too high a temperature destroys the protein's three-dimensional structure, causing irreversible **denaturation** and loss of activity; a pH away from the optimum changes the charges and conformation at the active site and lowers activity.
 
 **The chain for every factor**: a change in concentration, pressure or surface area alters the **frequency of collisions**, while a change in temperature or the addition of a catalyst alters the **proportion of collisions with energy $\geq E_a$** (the proportion of effective collisions) — either way the **rate** changes.
 
@@ -81,7 +85,10 @@ Regarding **enzymes** as biological catalysts: enzymes exhibit high specificity 
 | Raise the temperature | Increases | Increases |
 | Add a catalyst at constant temperature | Approximately unchanged in the course model | Increases because the alternative pathway has lower activation energy |
 
+> Exam wording: write "collision frequency increases/decreases" or "more/fewer collisions per unit time"; mark schemes ignore "collision probability increases/decreases" and "fewer collisions", and do not refer to collisions with the container walls.
+
 ### 6.2.3 Measuring and Reading Rates
+*Syllabus 6.2.3–6.2.4 (Core) + 6.2.8 (Supplement)*
 
 - **Cumulative gas volume** rises with time. Record it with a gas syringe. Collection over water requires a gas that is sparingly soluble in water.
 - **Mass remaining** falls as gas escapes. Record it with a balance. For a light gas such as hydrogen, volume may be easier to measure reliably because the mass loss can be very small.
@@ -92,26 +99,31 @@ Regarding **enzymes** as biological catalysts: enzymes exhibit high specificity 
 
 | Method | Quantity measured | Suitable reactions | Apparatus | Advantages | Limitations |
 |---|---|---|---|---|---|
-| **Mass loss method** | Decrease in system mass | Reactions with gas escaping (Mg + acid, CaCO₃ + acid) | Electronic balance + cotton wool | Simple and intuitive; continuous readings | Difficult to read when gas escapes quickly; affected by air buoyancy |
+| **Mass loss method** | Decrease in system mass | Reactions with gas escaping (Mg + acid, CaCO₃ + acid) | Electronic balance + cotton wool | Simple and intuitive; continuous readings | Time intervals that are too large make the exact end-point hard to know; difficult to read when gas escapes quickly; small mass changes give large reading errors |
 | **Gas volume method** | Increase in gas volume | Gas-producing reactions (Mg + acid) | Gas syringe or collection over water | Sensitive even with light gases | Gas can leak. Collection over water requires low solubility |
 | **Turbidity/colour method** | Precipitate formation or colour change | Sodium thiosulfate + acid (sulfur precipitate); iodine + starch (decolourisation) | Stopwatch + colour comparison | Suitable for precipitation reactions | End-point judged subjectively |
 | **Disappearing cross method** | Time for precipitate to obscure a cross | Na₂S₂O₃ + HCl (S precipitate) | Paper with cross + stopwatch | Simple; low cost | Measures single time points only; needs repeats |
 
 **Selection principle**: the quantity measured must be **monotonically related** to the concentration change of a reactant/product and observable in real time; use the disappearing cross for turbidity reactions and the gas syringe for gas-producing reactions.
 
+**Evaluating the mass-loss method.** If a table records the mass only every 30 s, the time intervals are too large to determine the exact time when the reaction stops (0620/43 Oct–Nov 2024 Q5(a)(iii)).
+
 ### 6.2.4 Worked Example of a Rate Experiment: CaCO₃ + HCl
+*Syllabus 6.2.3–6.2.4 (Core) + 6.2.8 (Supplement)*
+
+#### (1) Hydrochloric acid and marble chips ($\text{CaCO}_3$) — Gas Volume Method
 
 **Reaction**: $\text{CaCO}_3(s) + 2\text{HCl}(aq) \rightarrow \text{CaCl}_2(aq) + \text{H}_2\text{O}(l) + \text{CO}_2(g)$
 
 **Apparatus A — gas syringe**: conical flask + rubber bung + delivery tube → gas syringe. Drop the marble chips in, add a measured volume of acid, bung immediately, and read the syringe every 10 s; plot volume of $\text{CO}_2$ against time.
 
-**Apparatus B — mass loss**: stand the conical flask on a balance, plug the mouth with cotton wool (gas must escape, spray must not), and record the mass every minute; plot mass against time.
+**Apparatus B — mass loss**: stand the conical flask on a balance, plug the mouth with cotton wool (gas must escape, spray must not), and record the mass at short regular intervals; intervals that are too large make the exact end-point hard to determine. Plot mass against time.
 
-**Variables**: to test concentration keep the mass and chip size of the $\text{CaCO}_3$ and the volume of acid the same and change only the acid concentration; to test surface area keep the acid the same and use one lump, small chips, then powder.
+**Variables**: to test concentration keep the mass and chip size of the $\text{CaCO}_3$, the temperature and the volume of acid the same and change only the acid concentration; to test surface area keep the mass of the $\text{CaCO}_3$, the temperature and the concentration and volume of acid the same, and use one lump, small chips, then powder.
 
 **Handling the data**:
 - Draw a tangent at t = 0. For gas volume or cumulative mass lost, use its gradient. For mass remaining, take the negative of the gradient to obtain a positive rate of mass loss.
-- At the same temperature and pressure, equal amounts of CaCO₃ give equal final volumes if enough HCl is present and all gas is collected. At completion, n(CO₂) = min[n(CaCO₃), n(HCl)/2]. With 0.010 mol CaCO₃ at r.t.p., 0.010 mol HCl gives 120 cm³ of CO₂, whereas 0.020 mol HCl gives 240 cm³. Check the limiting reactant before attributing a lower plateau to gas loss.
+- At the same temperature and pressure, equal amounts of CaCO₃ give equal final volumes if enough HCl is present and all gas is collected. At completion, n(CO₂) = min[n(CaCO₃), n(HCl)/2]. With 0.010 mol CaCO₃ at r.t.p. (20 °C, 1 atm), 0.010 mol HCl gives 120 cm³ of CO₂, whereas 0.020 mol HCl gives 240 cm³. Check the limiting reactant before attributing a lower plateau to gas loss.
 - Powdered $\text{CaCO}_3$ gives the steepest initial gradient and reaches the final volume soonest.
 
 **Sketch a second gas-volume curve.** A and B use the same amount of a limiting reactant. B reacts at a higher temperature. Both gas volumes are measured at the same temperature and pressure. B starts steeper and levels off sooner. Both curves have the same final volume. At a specified time, draw a tangent and use two points on that tangent to find ΔV/Δt.
@@ -123,7 +135,7 @@ Regarding **enzymes** as biological catalysts: enzymes exhibit high specificity 
 
 ![Faster and slower gas-volume curves reaching the same final volume](assets/images/topic6-rate-curves.png)
 
-**Hydrogen peroxide decomposition.** The concentration of H₂O₂ is highest at the start and falls as it reacts, lowering the collision frequency. When decomposition is complete the H₂O₂ has been used up. If a flask with a cotton-wool plug is weighed, its mass decreases as oxygen escapes. For a higher temperature, explain the higher average kinetic energy, higher collision frequency and larger proportion of collisions meeting the activation energy.
+**Hydrogen peroxide decomposition.** The concentration of H₂O₂ is highest at the start and falls as it reacts, lowering the collision frequency (fewer collisions per unit time). When decomposition is complete the H₂O₂ has been used up. If a flask with a cotton-wool plug is weighed, its mass decreases as oxygen escapes. For a higher temperature, explain the higher average kinetic energy, higher collision frequency and larger proportion of collisions meeting the activation energy.
 
 **Calculate a rate.** Mass falls from 52.0 g to 51.2 g in 20 s, so the average rate of mass loss is $(52.0-51.2)/20 = 0.040$ g/s. If the tangent at 20 s falls by 0.30 g over 10 s, the rate at that instant is 0.030 g/s. For the distinction between collision frequency and the energy threshold, see the table in 0620/42 Oct–Nov 2024 Q3(e)(iii).
 
@@ -132,6 +144,7 @@ Regarding **enzymes** as biological catalysts: enzymes exhibit high specificity 
 ## 6.3 Reversible Reactions and Chemical Equilibrium
 
 ### 6.3.1 Deep Understanding of Reversibility
+*Syllabus 6.3.1–6.3.2 (Core)*
 
 Not all reactions proceed to completion. **Reversible reactions** are fundamentally characterized by the fact that the forward and reverse directions **can occur simultaneously under the same conditions**; the reaction does not go to "completion" but instead tends toward a **dynamic equilibrium** state.
 
@@ -141,9 +154,15 @@ The symbol $\rightleftharpoons$ represents reversibility, which is fundamentally
 
 Read reversibility from the ⇌ arrow. Read whether the forward reaction is endothermic or exothermic from the sign of its ΔH.
 
-**Core · Describe the reversible changes.** Heating blue CuSO₄·5H₂O gives white CuSO₄. Adding water restores the blue colour. Heating pink CoCl₂·6H₂O gives blue CoCl₂. Adding water restores the pink colour. Use ⇌ to show reversibility.
+**Core · Describe the reversible changes.** Hydrated copper(II) sulfate, CuSO₄·5H₂O, is blue; heating it drives off the water of crystallisation and leaves white anhydrous copper(II) sulfate, CuSO₄. Adding water to the white anhydrous salt turns it blue again. Hydrated cobalt(II) chloride, CoCl₂·6H₂O, is pink; heating gives blue anhydrous cobalt(II) chloride, CoCl₂. Adding water to the blue anhydrous salt turns it pink again. Both changes are reversible and shown with ⇌:
+$$\text{CuSO}_4\cdot5\text{H}_2\text{O}(s) \rightleftharpoons \text{CuSO}_4(s) + 5\text{H}_2\text{O}(l)$$
+$$\text{CoCl}_2\cdot6\text{H}_2\text{O}(s) \rightleftharpoons \text{CoCl}_2(s) + 6\text{H}_2\text{O}(l)$$
+
+**Core check.** (1) Write the equation for heating blue CuSO₄·5H₂O to give white anhydrous CuSO₄ and state the colour change. (2) What is observed when water is added to white anhydrous CuSO₄? (3) Write the equation for heating CoCl₂·6H₂O.
+Answers: (1) $\text{CuSO}_4\cdot5\text{H}_2\text{O}(s) \rightleftharpoons \text{CuSO}_4(s) + 5\text{H}_2\text{O}(l)$, blue → white; (2) white → blue, forming blue CuSO₄·5H₂O; (3) $\text{CoCl}_2\cdot6\text{H}_2\text{O}(s) \rightleftharpoons \text{CoCl}_2(s) + 6\text{H}_2\text{O}(l)$, pink → blue.
 
 ### 6.3.2 The Rigorous Definition of Dynamic Equilibrium
+*Syllabus 6.3.3 (Supplement)*
 
 In a **closed system**, matter cannot enter or escape, but energy can be exchanged.
 
@@ -161,12 +180,13 @@ $$[\text{Reactants}] = \text{constant}, \quad [\text{Products}] = \text{constant
 - In any unit of time, the number of reactant molecules consumed by the forward reaction equals the number of reactant molecules regenerated by the reverse reaction
 
 ### 6.3.3 The Deep Logic of Le Chatelier's Principle
+*Syllabus 6.3.4 (Supplement)*
 
 Le Chatelier's Principle can be stated as:
 
 $$ \text{System perturbed} \rightarrow \text{Shifts to counteract perturbation} \rightarrow \text{New equilibrium achieved} $$
 
-This principle is essentially a manifestation of the **Second Law of Thermodynamics** in chemical equilibrium — the system always tends to **minimize the impact of external intervention**.
+Le Chatelier's principle is a summary of the observed direction of shift in reversible equilibria; answers should give the specific reason (unequal forward and reverse rates, change in the number of gas molecules, or endothermic/exothermic direction) rather than a vague "Second Law" statement.
 
 **The chain behind every prediction**: a change in conditions makes the **forward and reverse rates unequal**; the faster direction is the one the position of equilibrium moves towards, and the movement stops when the two rates are equal again.
 
@@ -195,9 +215,9 @@ Define the change in the number of gas molecules: $$\Delta n_g = (c+d) - (a+b)$$
 - If $\Delta n_g > 0$: the forward reaction **increases the number of gas molecules**
 - If $\Delta n_g = 0$: the number of gas molecules does not change
 
-**When pressure is increased**: the system shifts toward the direction with **fewer gas molecules** to reduce the pressure — under compression, decreasing the number of molecules lowers the pressure.
+**When pressure is increased** (e.g. by compressing the gas): the system shifts toward the side with **fewer gas molecules** (fewer moles of gas), which tends to reduce the pressure again and so opposes the increase.
 
-**When pressure is decreased**: the system shifts toward the direction with **more gas molecules** — increasing volume gives more molecules space to move.
+**When pressure is decreased** (e.g. by increasing the volume): the system shifts toward the side with **more gas molecules** (more moles of gas), which tends to increase the pressure again and so opposes the decrease.
 
 **Important note**: if the number of gas molecules is equal before and after the reaction ($\Delta n_g = 0$), a change in pressure **does not affect** the equilibrium position.
 
@@ -222,6 +242,7 @@ Catalysts **simultaneously and equally** lower the activation energies of both f
 | Remove catalyst | No change | Decreases |
 
 ### 6.3.4 The Deep Principles of the Haber Process and Contact Process
+*Syllabus 6.3.5–6.3.11 (Supplement)*
 
 These two industrial processes are classic examples of the **trade-off between rate and equilibrium**.
 
@@ -250,7 +271,7 @@ $$\text{N}_2(g) + 3\text{H}_2(g) \rightleftharpoons 2\text{NH}_3(g) \quad \Delta
 
 $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delta H = -196 \text{ kJ/mol}$$
 
-**Sources of the reactants**: sulfur dioxide from burning sulfur or roasting sulfide ores; oxygen from air.
+**Sources of the reactants**: sulfur dioxide from burning sulfur or roasting sulfide ores (e.g. pyrite, $\text{FeS}_2$); oxygen from air.
 
 **Equilibrium Analysis**:
 - Strongly exothermic ($\Delta H = -196 \text{ kJ/mol}$): low temperature favors $\text{SO}_3$ yield
@@ -266,24 +287,26 @@ $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 
 **Safety considerations**: $\text{SO}_2$ is a toxic gas; $\text{SO}_3$ is highly corrosive. Equipment sealing and safety protection are critical. $\text{SO}_3$ cannot be dissolved directly in water (it forms an acid mist that corrodes equipment); instead, it is dissolved in concentrated sulfuric acid to form oleum.
 
-### 6.3.5 Industrial Catalysts at a Glance (high-frequency exam summary)
+### 6.3.5 Industrial Catalysts at a Glance
+*Syllabus 6.3.7 / 6.3.10 (Supplement)*
 
 | Reaction / process | Catalyst | Key points |
 |---|---|---|
-| Haber process (ammonia synthesis) | **Iron** (Fe, with small amounts of promoters) | Lowers activation energy so an acceptable rate is maintained at 450 °C |
+| Haber process (ammonia synthesis) | **Iron** (Fe, with small amounts of promoters — Extension optional) | Lowers activation energy so an acceptable rate is maintained at 450 °C |
 | Contact process (SO₂ → SO₃) | **Vanadium(V) oxide** (V₂O₅) | Speeds up oxidation of SO₂ at 450°C |
 | Decomposition of hydrogen peroxide (laboratory demo) | **Manganese(IV) oxide** (MnO₂) | Classic demonstration; MnO₂ is not consumed |
 | Biological catalysts | **Enzymes** | Highly efficient, specific, work at room temperature and pressure |
 
-**Two iron rules about catalysts** (frequent traps in Papers 1/2):
-- A catalyst **does not change the position of equilibrium** (it speeds up forward and reverse reactions equally) → it **does not increase the equilibrium yield**
-- A catalyst is **not consumed and can be recovered**; only a small amount is needed (it participates but is regenerated)
+**Two iron rules**: a catalyst **does not change the position of equilibrium and does not raise the yield** (forward and reverse reactions are speeded up equally); a catalyst is **not consumed and can be recovered**, and only a small amount is needed.
 
 ---
 
 ## 6.4 Redox Reactions — The Universal Language of Electron Transfer
 
 ### 6.4.1 The Triple Definition System of Redox
+*Syllabus 6.4.2–6.4.3 (Core) + 6.4.6–6.4.7 (Supplement)*
+
+**Redox reactions involve simultaneous oxidation and reduction.** One substance is oxidised while another is reduced; the two processes occur together and cannot happen separately.
 
 Redox can be understood along the **historical development of concepts** in three levels, each progressively penetrating deeper into the essence:
 
@@ -297,7 +320,10 @@ These three levels are not contradictory; they are **progressively more encompas
 1. It does not depend on whether "electron transfer is explicit" — in covalent bond reactions, electrons are not completely transferred, but oxidation numbers can still be assigned
 2. It can identify the redox nature of various types of reactions
 
+**Identifying by gain and loss of oxygen (Core).** In $\text{Fe}_2\text{O}_3(s) + 3\text{CO}(g) \rightarrow 2\text{Fe}(s) + 3\text{CO}_2(g)$, $\text{Fe}_2\text{O}_3$ loses oxygen and is reduced, while $\text{CO}$ gains oxygen and is oxidised. Oxidation and reduction occur simultaneously, so this is a redox reaction.
+
 ### 6.4.2 The Complete Rules for Determining Oxidation Numbers
+*Syllabus 6.4.1 (Core) + 6.4.9 (Supplement)*
 
 Oxidation Number (Oxidation State) is a **formal charge** assignment tool, not a real charge.
 
@@ -313,7 +339,7 @@ A **Roman numeral** after the element name states its oxidation number, e.g. iro
 
 **Rule 4**: The **sum** of the oxidation numbers of all atoms in a polyatomic ion = the charge on the ion.
 
-**Rule 5** (Priority Rules): Certain elements have relatively fixed oxidation numbers in compounds:
+**Rule 5** (priority rules — a supplementary rule beyond the four rules in syllabus 6.4.9; Extension optional): Certain elements have relatively fixed oxidation numbers in compounds:
 - **Oxygen** is usually $-2$ ($+2$ when combined with fluorine, $-1$ in peroxides)
 - **Hydrogen** is usually $+1$ ($-1$ in metal hydrides, e.g., $\text{NaH}$)
 
@@ -322,6 +348,7 @@ A **Roman numeral** after the element name states its oxidation number, e.g. iro
 **Polyatomic ions and brackets.** All oxidation numbers in Cr₂O₇²⁻ sum to −2. If each Cr is x, then 2x + 7(−2) = −2, giving x = +6. In Al(NO₃)₃, three NO₃⁻ ions balance Al³⁺. In one NO₃⁻ ion, y + 3(−2) = −1, so N is +5.
 
 ### 6.4.3 Core Mnemonic Framework for Electron Transfer in Redox
+*Syllabus 6.4.6–6.4.8 (Supplement)*
 
 $$\text{Loss of Electrons} = \text{Oxidation} \quad (\text{LEO})$$
 $$\text{Gain of Electrons} = \text{Reduction} \quad (\text{GER})$$
@@ -329,6 +356,7 @@ $$\text{Gain of Electrons} = \text{Reduction} \quad (\text{GER})$$
 i.e., **LEO the Lion says GER**.
 
 ### 6.4.4 The Essence of Oxidising and Reducing Agents
+*Syllabus 6.4.11–6.4.13 (Supplement)*
 
 $$ \text{Oxidising Agent (Oxidant)} + ne^- \rightarrow \text{Reduced Form} $$
 $$ \text{Reducing Agent (Reductant)} \rightarrow \text{Oxidised Form} + ne^- $$
@@ -345,19 +373,25 @@ Key conceptual chain:
 $$ \text{Oxidising agent (OA): } \text{OA} \xrightarrow{\text{receives } e^-} \text{reduced} $$
 $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{oxidised} $$
 
-### 6.4.5 Color Changes of Common Oxidising and Reducing Agents
+**Identifying the agents in a full equation.** Oxidation and reduction occur together, so the oxidising agent and reducing agent appear as a pair in the same equation.
+- $\text{Fe}_2\text{O}_3(s) + 3\text{CO}(g) \rightarrow 2\text{Fe}(s) + 3\text{CO}_2(g)$: the oxidation number of Fe falls from $+3$ to $0$, so $\text{Fe}_2\text{O}_3$ is **reduced** and is the **oxidising agent**; the oxidation number of C rises from $+2$ to $+4$, so $\text{CO}$ is **oxidised** and is the **reducing agent**. In terms of oxygen, $\text{Fe}_2\text{O}_3$ loses oxygen and $\text{CO}$ gains oxygen.
+- $\text{Mg}(s) + \text{CuSO}_4(aq) \rightarrow \text{MgSO}_4(aq) + \text{Cu}(s)$ (ionic equation: $\text{Mg}(s) + \text{Cu}^{2+}(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{Cu}(s)$): Mg rises from $0$ to $+2$ and loses electrons, so it is **oxidised** and is the **reducing agent**; $\text{Cu}^{2+}$ falls from $+2$ to $0$ and gains electrons, so it is **reduced** and $\text{CuSO}_4$ is the **oxidising agent**.
+- $\text{C}(s) + \text{CO}_2(g) \rightarrow 2\text{CO}(g)$: the oxidation number of carbon in the element rises from $0$ to $+2$, so C is **oxidised** and is the **reducing agent**; the oxidation number of carbon in $\text{CO}_2$ falls from $+4$ to $+2$, so $\text{CO}_2$ is **reduced** and is the **oxidising agent**.
 
-**Acidified potassium manganate(VII) ($\text{KMnO}_4$ / $\text{H}^+$)**:
+### 6.4.5 Color Changes of Common Oxidising and Reducing Agents
+*Syllabus 6.4.10 (Supplement)*
+
+**Acidified potassium manganate(VII) (acidified $\text{KMnO}_4$ / $\text{H}^+$)**:
 - Purple $\text{MnO}_4^- \rightarrow$ colourless $\text{Mn}^{2+}$
 - Mn oxidation number decreases from $+7 \rightarrow +2$ (decrease of 5), it is reduced
-- Potassium manganate(VII) is a **strong oxidising agent**
-- Color change: **purple $\rightarrow$ colourless** is a clear indication that a redox reaction has occurred
+- Acidified potassium manganate(VII) is a **strong oxidising agent**
+- Conditions: use **acidified** potassium manganate(VII) (usually acidified with dilute sulfuric acid) and add it **dropwise / in limited amount**; if $\text{KMnO}_4$ is in excess the solution stays purple. So **purple → colourless** shows that a redox reaction has occurred with the added reducing agent, but the colour change alone does not tell how far the reaction has gone.
 
 **Potassium iodide ($\text{KI}$)**:
 - Colourless $\text{I}^- \rightarrow$ yellow-brown $\text{I}_2$
 - I oxidation number increases from $-1 \rightarrow 0$ (increase), it is oxidised
 - Potassium iodide is a **reducing agent**
-- Color change: **colourless $\rightarrow$ yellow-brown** indicates the reaction has occurred
+- Conditions: colourless $\text{I}^-$ must be **oxidised by an added oxidising agent** (e.g. acidified $\text{KMnO}_4$, chlorine water) to form $\text{I}_2$; the solution turns yellow to yellow-brown, deeper when the $\text{I}_2$ concentration is higher (dark brown at high concentration).
 
 ## Paper 2 / Paper 4 Question Types
 
@@ -365,29 +399,29 @@ $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Physical or chemical change? | Describe the differences between physical and chemical changes |
-| Interpret a volume/mass vs time graph | Sketch and interpret rate graphs; calculate rate from a gradient or tangent |
+| Physical or chemical change? | — (no direct "describe the differences" question found in the available past-paper bank) |
+| Interpret a volume/mass vs time graph | Sketch and interpret rate graphs (gradient/tangent rate calculation not found in the available bank) |
 | Effect of concentration, pressure, surface area, temperature, catalyst | Explain each effect using collision theory (particles per unit volume, collision frequency, energy ≥ $E_a$) |
-| Catalyst and enzyme statements | A catalyst lowers $E_a$; enzymes as biological catalysts |
-| Choose the apparatus (gas syringe, balance) | Describe and evaluate practical methods; plan an experiment and identify variables |
-| Reversible sign ⇌; hydrated/anhydrous CuSO₄ and CoCl₂ | Define equilibrium (equal rates, constant concentrations); explain the effect of heating and of adding water |
+| Catalyst statements (enzymes: no direct question found in the available bank) | A catalyst lowers $E_a$ (enzymes: no direct question found in the available bank) |
+| Choose the apparatus (an apparatus-choice question exists; options are images) | Describe and evaluate practical methods (e.g. time intervals too large); planning experiments and identifying variables not found in the available bank |
+| Reversible sign ⇌; hydrated/anhydrous CuSO₄ and CoCl₂ | Define equilibrium (equal rates, constant concentrations); explaining the direction change on heating/adding water not found in the available bank |
 | Le Chatelier: temperature, pressure, concentration, catalyst | Predict and explain the shift in equilibrium from the information given |
-| Haber and Contact: equation, sources, conditions | State equation, sources and conditions, and explain the choice (rate vs yield, safety, economics) |
+| Haber and Contact: equation, sources, conditions | State equation, sources and conditions; "why these conditions are chosen (rate vs yield, safety, economics)" not found in the available bank |
 | What is oxidised/reduced; oxidation numbers; oxidising and reducing agents | Define redox three ways; assign oxidation numbers; identify the agents |
-| Colour changes with acidified KMnO₄ and KI | Describe the observations: KMnO₄ purple → colourless; KI colourless → brown (I₂) |
+| Colour changes with acidified KMnO₄ and KI | Describe the observations: acidified KMnO₄ purple → colourless; KI colourless → yellow-brown (I₂) not found as a direct colour mark |
 
----
-
+> "Not found in the available bank" means that no direct Paper 4 question was found in the available past-paper bank; that row is based on the syllabus learning outcomes.
 
 ---
 
 ## ★ Topic 6 Summary of Core Ideas
+*Syllabus Chapter summary, no clause*
 
 The topic of chemical reactions builds a complete system for understanding "how reactions proceed":
 
 | Dimension | Core question | Core answer |
 |------|---------|---------|
-| **Nature of change** | Physical vs chemical change | Whether chemical bonds are broken/formed |
+| **Nature of change** | Physical vs chemical change | First check **whether a new substance is formed**; bond changes are only a supplementary view (e.g. melting ice breaks intermolecular forces, not covalent bonds) |
 | **Rate of reaction** | How fast is the reaction? Why? | Collision frequency × fraction of effective collisions, controlled by concentration/temperature/surface area/catalyst |
 | **Chemical equilibrium** | How far does the reaction go? What happens when conditions change? | Le Chatelier's principle — the system shifts to counteract the disturbance |
 | **Industrial applications** | How are the principles applied in production? | The Haber process (450°C, 20 000 kPa, Fe) and the Contact process (450°C, 200 kPa, V₂O₅) demonstrate the engineering wisdom of balancing rate–yield–cost |

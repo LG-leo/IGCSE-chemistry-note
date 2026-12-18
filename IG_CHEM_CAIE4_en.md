@@ -7,7 +7,7 @@
 ---
 
 ### 4.1.1 The Essential Definition and Underlying Principles of Electrolysis
-*Syllabus 4.1.1 / 4.1.2 (Core)*
+*Syllabus 4.1.1 / 4.1.2 / 4.1.3 / 4.1.6–7 (Core)*
 
 #### What is Electrolysis?
 
@@ -65,7 +65,7 @@ A complete electrolytic cell consists of the following **three indispensable com
 
 **(b) Electrodes**
 
-Electrodes are conductors in contact with the electrolyte. In the stated conditions, an **inert electrode** is not treated as a reactant in the main electrode reaction; graphite and platinum are course examples. Graphite may take part in side reactions in practice; see Appendix B.
+Electrodes are conductors in contact with the electrolyte. In the stated conditions, an **inert electrode** is not treated as a reactant in the main electrode reaction; graphite and platinum are course examples. Graphite may take part in side reactions that affect gas composition in practice; see Appendix B.
 
 **Definitions and polarities of the two electrodes**:
 
@@ -264,7 +264,7 @@ If asked only for the Core products, give their names or formulae. Include elect
 </details>
 
 ### 4.1.5 Aqueous Electrolysis — Deep Principles of Competitive Reactions
-*Syllabus 4.1.3(b)(c) (Core) + 4.1.10–11 (Supplement)*
+*Syllabus 4.1.3(b) (Core) + 4.1.10–11 (Supplement)*
 
 **Prediction sequence.** Identify melt or solution, check electrode materials, list candidate reactions for each electrode, then consider concentration and metal reactivity relative to hydrogen. See Topic 9 for the reactivity series.
 
@@ -305,6 +305,8 @@ Use inert electrodes in all three cases. Identify the form first and predict the
 | Concentrated aqueous | H₂ | Cl₂ |
 
 In the course examples Na, K and Mg are more reactive than hydrogen, while Cu and Ag are less reactive. In aqueous NaCl, water can be reduced at the cathode and hydrogen forms. Changing from dilute to concentrated NaCl changes the anode product in the course model. Hydrogen still forms at the cathode.
+
+**Exam anchors.** [Feb/March 2026 0620/42 Q3(d)(i)(ii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_m26_qp_42.pdf#page=7) asks for an inert non-metal and metal electrode (MS: graphite, platinum) and the cathode product for molten, dilute and concentrated NaCl (MS: sodium, hydrogen, hydrogen). [May/June 2024 0620/41 Q3(c)(i)(ii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s24_qp_41.pdf#page=5) (dilute NaF: definition of electrolysis, cathode hydrogen half-equation MS 2H⁺ + 2e⁻ → H₂) and [May/June 2024 0620/43 Q3(c)(ii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s24_qp_43.pdf#page=5) (dilute KCl: anode oxygen half-equation MS 4OH⁻ → 2H₂O + O₂ + 4e⁻). [May/June 2026 0620/41 Q5(a)(i)–(vi)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_41.pdf#page=10) (dilute NaCl): electrolysis, two reasons for graphite (inert / good conductor), cathode half-equation (MS accepts 2H⁺ + 2e⁻ → H₂ and notes 2H₂O + 2e⁻ → 2OH⁻ + H₂ as a special case), explanation of anode oxygen (OH⁻ is negative, etc.), charge particle in wires electron(s), and concentrated NaCl products Cl₂ / H₂.
 
 **Two oxygen half-equation forms.** If OH⁻ is specified, use `4OH⁻ → 2H₂O + O₂ + 4e⁻`. For an acidic representation when adding half-equations, use `2H₂O → O₂ + 4H⁺ + 4e⁻`. Adding H⁺ to both sides of the OH⁻ form, combining H⁺ and OH⁻ and cancelling water gives the acidic form. Match the question's species and conditions.
 
@@ -350,7 +352,7 @@ $$2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^-$$
 
 $$\text{PbBr}_2(l) \xrightarrow{\text{electrolysis}} \text{Pb}(l) + \text{Br}_2(g)$$
 
-**Supplement practice.** Which statements about molten PbBr₂ are correct? Check the direction of motion and the redox verb in each claim. [Feb/March 2020 0620/22 Q10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_m20_qp_22.pdf#page=5)
+**Supplement practice.** Which statements about molten PbBr₂ are correct? Check the direction of motion and the redox verb in each claim. [Feb/March 2020 0620/22 Q10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_m20_qp_22.pdf#page=5) (outside this bank ◻)
 
 1. Pb²⁺ moves to the anode and is oxidised.
 2. Pb²⁺ moves to the cathode and is reduced.
@@ -388,7 +390,7 @@ In the course model for concentrated brine with inert electrodes, chloride is ox
 
 $$2\text{Cl}^-(aq) \rightarrow \text{Cl}_2(g) + 2e^-$$
 
-**Observation and test.** Yellow-green chlorine gas forms at the anode. The syllabus test is that damp litmus paper is bleached white. The 2023 molten PbCl₂ item gives separate marks for litmus paper and bleaching. [Topic 12, gas tests](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE12_en.md#1255-chemical-principles-of-gas-identification) · [Oct/Nov 2023 0620/42 Q4(b)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
+**Observation and test.** Yellow-green chlorine gas forms at the anode. The syllabus test is damp litmus paper; the mark-scheme observation is bleached / goes white. The 2023 molten PbCl₂ item gives separate marks for litmus paper and bleaching. [Topic 12, gas tests](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE12_en.md#1255-chemical-principles-of-gas-identification) · [Oct/Nov 2023 0620/42 Q4(b)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
 
 **Remaining solution.** Water reduction produces OH⁻ at the cathode, and Na⁺ remains in solution. With the anode and cathode products kept separate, sodium hydroxide solution can be collected. Adding the half-equations and cancelling electrons gives the net ionic equation:
 
@@ -428,6 +430,8 @@ Add the equations and cancel 4e⁻ and 4H⁺. The 2 in front of H₂ gives a pre
 $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \text{O}_2(g)$$
 
 Dilute sulfuric acid provides mobile ions. H⁺ takes part in the acidic half-equations but cancels when they are added. Sulfuric acid is not consumed overall; water undergoes net decomposition.
+
+**Exam anchor.** [Oct/Nov 2025 0620/42 Q4(a)(vi)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w25_qp_42.pdf#page=8) asks only for the two gaseous products of dilute sulfuric acid with inert electrodes (MS: hydrogen, oxygen); it does not assign them to electrodes or ask for observations.
 
 **Supplement practice.** Suppose the solution volume decreases solely because water is consumed, with acid retained. Predict the changes in the amount and concentration of the acid.
 
@@ -488,18 +492,22 @@ Here $\text{H}_2\text{SO}_4(aq)$ represents the increasingly acidic sulfate solu
 <p>4OH⁻ → 2H₂O + O₂ + 4e⁻. One mark is available for either a negatively charged OH species losing electrons or for H₂O and O₂ as the only products besides electrons. Both features earn two marks. The correct balanced equation earns all three.</p>
 </details>
 
-**Supplement practice · Products and observations.** Both solutions use graphite electrodes. Complete the four blank cells. [Oct/Nov 2024 0620/43 Q2(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w24_qp_43.pdf#page=4)
+**Supplement practice · Products and observations (exam item).** Both solutions use graphite electrodes. Complete the four blank cells. [Oct/Nov 2024 0620/43 Q2(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w24_qp_43.pdf#page=4)
 
 | Electrolyte | Anode observation | Anode product | Cathode observation | Cathode product |
 |---|---|---|---|---|
 | Concentrated aqueous KI | (1) … | (2) … | Bubbles of colourless gas | (3) … |
 | Aqueous CuSO₄ | Bubbles of colourless gas | Oxygen | Pink-brown solid | (4) … |
 
-Then balance the iodide oxidation half-equation starting from I⁻ → I₂. Check both the iodine count and the total charge.
-
 <details class="note">
 <summary>Answers</summary>
 <p>(1) Brown solution or black solid. (2) Iodine. (3) Hydrogen. (4) Copper.</p>
+</details>
+
+**Self-made extension (not a sub-question of the original).** Original Q2(b)(ii) asks for the anode oxygen half-equation for CuSO₄, not iodide. Balance the iodide oxidation half-equation starting from I⁻ → I₂. Check both the iodine count and the total charge.
+
+<details class="note">
+<summary>Answer</summary>
 <p>2I⁻ → I₂ + 2e⁻. Each side has two iodine atoms and a total charge of −2.</p>
 </details>
 
@@ -570,7 +578,7 @@ The anode mass **decreases** as copper dissolves. In the ideal copper-electrode 
 ---
 
 ### 4.1.8 The Complete Theory of Electroplating
-*Syllabus 4.1.6 / 4.1.7 (Core)*
+*Syllabus 4.1.6 / 4.1.7 (Core) + 4.1.11 (Supplement)*
 
 #### The Purpose and Principle of Electroplating
 
@@ -586,7 +594,7 @@ The anode mass **decreases** as copper dissolves. In the ideal copper-electrode 
 
 **Copper-plating example.** Connect the steel object to the negative terminal and a copper strip to the positive terminal. Use an electrolyte containing Cu²⁺, such as aqueous copper(II) sulfate. The table describes the course model with a soluble metal anode.
 
-The spoon-plating item awards separate marks for a copper anode, the spoon as the cathode and a solution of a named copper salt. [May/June 2022 0620/43 Q5(b)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s22_ms_43.pdf#page=9)
+The spoon-plating item awards separate marks for a copper anode, the spoon as the cathode and a solution of a named copper salt. [May/June 2022 0620/43 Q5(b)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s22_ms_43.pdf#page=9) (outside this bank ◻)
 
 In this setup the soluble copper anode is an active electrode. It supplies Cu²⁺ as copper is deposited on the steel.
 
@@ -614,7 +622,7 @@ The $\text{M}^{n+}$ ions gain electrons and deposit as metal on the exposed cath
 
 ---
 
-**Core practice.** To plate the copper spoon with silver, label the spoon's supply terminal Y with its sign. Choose copper or silver for the other electrode and aqueous copper(II) chloride or aqueous silver nitrate for the electrolyte. Give the two syllabus purposes of electroplating. [May/June 2026 0620/22 Q11](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_22.pdf#page=4)
+**Core practice (exam item) · Silver-plating a copper spoon: choose the row.** The apparatus below is used to electroplate a copper spoon with silver. Which row is correct? [May/June 2026 0620/22 Q11](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_22.pdf#page=4)
 
 ~~~text
               DC supply
@@ -627,14 +635,27 @@ The $\text{M}^{n+}$ ions gain electrons and deposit as metal on the exposed cath
                      spoon
 ~~~
 
+| Option | Electrolyte | Cathode | Anode |
+|---|---|---|---|
+| A | aqueous silver nitrate | copper spoon | silver |
+| B | aqueous copper(II) chloride | copper spoon | silver |
+| C | aqueous silver nitrate | silver | copper spoon |
+| D | aqueous copper(II) nitrate | silver | copper spoon |
+
 <details class="note">
 <summary>Answer</summary>
-<p>Y is negative because the spoon is the cathode. X is positive and its electrode is silver. Aqueous silver nitrate supplies the Ag⁺ ions. Reversing the electrodes would make the spoon the anode. A solution supplying only Cu²⁺ could not deposit silver.</p>
-<p>The two purposes are to improve appearance and to increase resistance to corrosion.</p>
+<p>A. Aqueous silver nitrate supplies Ag⁺, the copper spoon is the cathode and silver is the anode.</p>
+</details>
+
+**Self-made extension (not a sub-question of the original).** Original Q11 only asks which row is correct. Label the spoon's supply terminal Y with its sign, and give the two syllabus purposes of electroplating.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Y is negative, making the spoon the cathode. X is positive and its electrode is silver. Reversed terminals would make the spoon the anode. The two purposes are to improve appearance and to increase resistance to corrosion.</p>
 </details>
 
 ### 4.1.9 The Deep Connection Between Electrode Reactions and Redox
-*Syllabus 4.1.11 (Supplement); "conjugate redox pairs" is an extension*
+*Syllabus 4.1.11 (Supplement); "conjugate redox pairs" and oxidation-number change are extension/optional*
 
 #### Oxidation and Reduction in Electrolysis
 
@@ -644,7 +665,7 @@ The reactions at each electrode of an electrolytic cell correspond precisely to 
 |---|---|---|
 | **Reaction type** | **Oxidation** | **Reduction** |
 | **Electron transfer** | The reacting species loses electrons | The reacting species gains electrons |
-| **Oxidation number change** | Oxidation number **increases** | Oxidation number **decreases** |
+| **Oxidation number change (background, Topic 6.4 / optional)** | Oxidation number **increases** | Oxidation number **decreases** |
 
 The reacting species can be an ion, a molecule such as water, or an electrode material such as copper.
 
@@ -654,6 +675,7 @@ The reacting species can be an ion, a molecule such as water, or an electrode ma
 
 **Optional background.** See Topic 6 for oxidation numbers. When Cu²⁺ gains electrons to form Cu, its oxidation number falls from +2 to 0.
 
+Each half-reaction involves a **conjugate redox pair**.
 
 Here Ox and Red label the **oxidised and reduced forms of species**, not the numerical oxidation states. The extra notation is not required for 0620:
 
@@ -683,6 +705,8 @@ $$\text{--- Redox pair: Cl}_2 \text{ (oxidised form)}, \text{Cl}^- \text{ (reduc
 <p>The reactants are hydrogen and oxygen. The useful output is electricity and the only chemical product is water.</p>
 </details>
 
+**Exam anchor.** [Oct/Nov 2024 0620/41 Q5(a)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w24_qp_41.pdf#page=10) asks for the name of the substance that combines with hydrogen in a fuel cell (MS: oxygen); 5(a)(ii) in the same question asks for one advantage and one disadvantage (see §4.2.2).
+
 **Optional mechanism diagram — proton-exchange membrane example.**
 
 ~~~text
@@ -698,7 +722,7 @@ H⁺ moves through the membrane from anode to cathode. The cell supplies current
 
 #### The Overall Reaction of a Hydrogen-Oxygen Fuel Cell
 
-**Core practice (4.2.1 and 3.1.4).** Write the formulae of the two reactants and the chemical product. Then balance the symbol equation. [May/June 2023 0620/41 Q5(c)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s23_qp_41.pdf#page=9)
+**Core practice (4.2.1 and 3.1.4).** Write the formulae of the two reactants and the chemical product. Then balance the symbol equation. [May/June 2023 0620/41 Q5(c)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s23_qp_41.pdf#page=9) (outside this bank ◻)
 
 <details class="note">
 <summary>Answer and marks</summary>
@@ -748,7 +772,7 @@ $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \tex
 | Direct reaction products | Complete combustion gives CO₂ and water; actual exhaust may also include CO, NOₓ or particles. | The stack reaction gives water only, without direct CO₂ or combustion exhaust. Vehicle particles are a separate matter. |
 | Fuel storage and supply | Petrol is liquid under normal vehicle storage conditions and has established supply networks. | At ordinary pressure hydrogen occupies a large volume for a given amount of stored energy. A high-pressure tank can make storage more compact. Refuelling depends on local infrastructure. |
 
-**Efficiency.** For the one-mark prompt, “more efficient” is one accepted advantage of the fuel cell. For a fuller comparison, calculate efficiency as useful energy output divided by energy input, using the same system boundary and comparable operating conditions. [May/June 2023 0620/41 Q5(c)(ii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s23_ms_41.pdf#page=10)
+**Efficiency.** Whether efficiency is an advantage depends on what is compared and the assumptions: “more efficient” is accepted as a fuel-cell advantage in the one-mark prompt, while the [Oct/Nov 2024 0620/41 Q5(a)(ii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w24_ms_41.pdf#page=9) mark scheme accepts “more efficient” as an advantage and “less efficient” as a disadvantage, so the claim must match the argument. For a fuller comparison, calculate efficiency as useful energy output divided by energy input, using the same system boundary and comparable operating conditions. Outside this bank ◻: [May/June 2023 0620/41 Q5(c)(ii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s23_ms_41.pdf#page=10)
 
 For a fuel-chain comparison, include production and transport. Making hydrogen from natural gas can emit CO₂. The emissions from electrolytic hydrogen depend on the electricity supply.
 
@@ -801,12 +825,12 @@ Electroplating is an application of electrolysis, not a separate general class o
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Identify the definition of electrolysis and the parts of the cell (Core 4.1.1–2). Trace electrons in the external circuit and ions within the electrolyte on a diagram (Supplement 4.1.8). | Complete the definition with ionic compound, molten or aqueous, and decomposition by an electric current (Core 4.1.1). Describe electron movement in the wires, electron gain or loss at the electrodes and ion movement in the electrolyte (Supplement 4.1.8). |
-| Predict products from a molten binary compound (Core 4.1.5) and identify the directions of ions and whether they gain or lose electrons (Supplement 4.1.8) | Give the products and visible observations for molten PbBr₂. Use the stated temperature or observation point to describe the state of lead (Core 4.1.3). |
-| Compare products from concentrated aqueous NaCl and dilute H₂SO₄ with inert electrodes (Core 4.1.3). [May/June 2026 0620/21 Q12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_21.pdf#page=4) Predict products from a given dilute or concentrated aqueous halide (Supplement 4.1.10). | Give the products and observations at each inert electrode for concentrated aqueous NaCl and dilute H₂SO₄ (Core 4.1.3) |
-| Identify the electrode products from aqueous CuSO₄ with the stated electrode materials (Supplement 4.1.9) | Compare electrolysis of aqueous CuSO₄ with inert or copper electrodes. Say whether the blue colour fades and whether the anode replenishes Cu²⁺ (Supplement 4.1.9). |
-| Select the purpose of electroplating and the electrode positions of the plating metal and object (Core 4.1.6–7) | Choose the plating metal as anode, the object as cathode and an electrolyte containing ions of the plating metal (Core 4.1.7) |
-| Identify the reactants, product and energy output of a hydrogen–oxygen fuel cell (Core 4.2.1) | Write the overall reaction between hydrogen and oxygen to form water (Core 4.2.1, 3.1.4). Compare direct vehicle emissions, storage and supply with a petrol engine (Supplement 4.2.2). |
+| Identify the definition of electrolysis and the parts of the cell (Core 4.1.1–2): in this bank P2 only s24/21 Q14 is a concept choice (MS C: ionic compounds are broken down), with no full-definition or label-the-parts item. Trace electrons in the external circuit and ions in the electrolyte on a diagram (Supplement 4.1.8): m26/22 Q10 (MS A), s26/21 Q13 (MS A). | Complete the definition with ionic compound, molten or aqueous, and decomposition by an electric current (Core 4.1.1): s25/42 Q3(a), w24/43 Q2(a), s24/41 and s24/43 Q3(c)(i). No single item in this bank's P4 set covers all three charge-transfer elements (Supplement 4.1.8); they appear separately: s26/41 Q5(a)(v) wire charge particle electron(s), 5(a)(iv) involves OH⁻ moving to the anode, w24/42 Q2(d)(ii) anode loses electrons. |
+| Predict products from a molten binary compound (Core 4.1.5): s25/22 Q10 molten ZnO (MS C), w24/22 Q13 molten NaCl (MS D). Ion directions: s26/21 Q13, m26/22 Q10; no P2 item in this bank asks whether species gain or lose electrons (Supplement 4.1.8). | PbCl₂ variant (w23/42 Q4(b)): chlorine at the anode is given, and the item asks for the anode half-equation, the chlorine test and the cathode observation (MS “(shiny) grey AND solid”). No direct molten PbBr₂ products/observations/lead-state item in this bank's P4 set (only s24/43 Q1(b) asks to name the process for producing lead from molten PbBr₂; MS: electrolysis). Use the stated temperature or observation point to describe the state of lead (Core 4.1.3). |
+| Compare products from concentrated aqueous NaCl and dilute H₂SO₄ with inert electrodes (Core 4.1.3). [May/June 2026 0620/21 Q12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_21.pdf#page=4) (MS B). Predict products from a given dilute or concentrated aqueous halide (Supplement 4.1.10): this bank's P2 has only concentrated NaCl (same Q12) and the dilute NaCl cathode half-equation (s25/22 Q11, MS A), with no dilute-vs-concentrated prediction item. | Give the products at each inert electrode for concentrated aqueous NaCl and dilute H₂SO₄ (Core 4.1.3): concentrated NaCl in s26/41 Q5(a)(vi) (MS: anode chlorine, cathode hydrogen) and m26/42 Q3(d)(ii) (molten sodium / dilute hydrogen / concentrated hydrogen); dilute H₂SO₄ in w25/42 Q4(a)(vi) (MS: hydrogen and oxygen, not assigned to electrodes). For both systems this bank's P4 asks products only, not observations; 4.1.10 also has P4 items s26/41 Q5(a) (dilute NaCl) and w24/43 Q2(b)(i) (concentrated KI). |
+| Identify the electrode products from aqueous CuSO₄ with the stated electrode materials (Supplement 4.1.9): w24/22 Q12 (graphite, MS A), s26/22 Q13 (copper electrodes, MS D), s24/21 Q13 (copper-plating, MS D). | Compare electrolysis of aqueous CuSO₄ with inert or copper electrodes. Say whether the blue colour fades and whether the anode replenishes Cu²⁺ (Supplement 4.1.9): s25/42 Q3(b)(ii)(iv), 3(c)(ii); w24/41 Q3(e)(iii)–(vi); w24/43 Q2(b)(i), 2(c)(i)–(iii). |
+| Select the purpose of electroplating and the electrode positions of the plating metal and object (Core 4.1.6–7): no P2 item in this bank asks the purposes; electrode positions appear in s26/22 Q11 (MS A: aqueous silver nitrate / copper spoon / silver) and s24/21 Q13 (copper-plating a metal object, MS D). | No electroplating item in this bank's P4 set (0 hits across 17 sessions for electroplating / plating / spoon); the electroplating items are in P2 (left column), and s22/43 Q5(b) is outside this bank ◻ (reference only). Content: plating metal as anode, object as cathode, electrolyte containing ions of the plating metal (Core 4.1.7). |
+| Identify the reactants, product and energy output of a hydrogen–oxygen fuel cell (Core 4.2.1): s25/22 Q12 (MS C), s26/21 Q14 (MS A). Also m26/22 Q11 tests the fuel-cell vs petrol advantage comparison (Supplement 4.2.2, MS C). | No item in this bank's P4 set asks for the overall equation 2H₂ + O₂ → 2H₂O (Core 4.2.1, 3.1.4; writing the equation appears only outside this bank, s23/41 Q5(c)(i) ◻). The P4 fuel-cell item w24/41 Q5(a)(i)(ii) asks to name the substance that combines with hydrogen (MS: oxygen) and gives one advantage and one disadvantage (MS: water only / no CO₂ / more efficient; high-pressure storage / hard to store / heavy tanks / fewer filling stations / less efficient), covering point-of-use emissions and storage/supply (Supplement 4.2.2). |
 | Select a half-equation with balanced atoms and total charge and electrons on the correct side (Supplement 4.1.11) | Construct balanced half-equations from the given species, with electron loss at the anode and electron gain at the cathode (Supplement 4.1.11) |
 
 For half-equation practice, see May/June 2025 0620/22 Q11 for selecting an equation and May/June 2024 0620/43 Q3(c)(ii) for writing one.
@@ -819,6 +843,7 @@ For half-equation practice, see May/June 2025 0620/22 Q11 for selecting an equat
 ## Appendix: Key Experimental Procedures for Electrochemistry
 
 ### A. Electrolysis of Copper(II) Sulfate Solution
+*Syllabus No separate clause: practical extension (AO3)*
 
 **AO3 — Aim and scope.** Observe this specified graphite/CuSO₄ system in a teacher-approved beaker, electrode and DC arrangement. A single run cannot establish every discharge rule. With observation apparatus only, report the visible changes. If gas identification is part of the plan, also provide a school-approved separate sampling arrangement (anode-only collection opening and a separate sample container). Do not test a sample next to the live apparatus.
 
@@ -831,6 +856,7 @@ For half-equation practice, see May/June 2025 0620/22 Q11 for selecting an equat
 Compare with the copper electrode case in §4.1.7: changing the anode in a comparison tests a different question from observing just one arrangement.
 
 ### B. Electrolysis of Water (Dilute Sulfuric Acid)
+*Syllabus No separate clause: practical extension (AO3)*
 
 **AO3 — Three separate tasks.** Use a teacher-approved water-electrolysis setup. First observe both electrodes, then identify the separate gas samples. For a volume ratio use independently graduated collectors, for example a suitable Hofmann voltameter, at matched temperature and pressure and over the same collection interval. Ungraduated inverted tubes can show a qualitative difference, not an accurate ratio. Do not use that ratio to identify the gases.
 
@@ -882,6 +908,7 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 </details>
 
 ### C. Electrolysis of Molten Lead(II) Bromide (Demonstration)
+*Syllabus No separate clause: practical extension (AO3)*
 
 **Teacher demonstration only.** The demonstration involves lead compounds, hot molten material and toxic bromine vapour. It requires a suitably equipped school laboratory with a fume cupboard.
 

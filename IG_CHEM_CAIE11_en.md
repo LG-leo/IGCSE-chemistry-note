@@ -8,13 +8,16 @@
 2. **Core · Predict the simplest outcomes.** Use the bromine-water observation, name the products of ethanoic acid reactions, recall the two routes to ethanol, and show how ethene forms poly(ethene).
 3. **Supplement · Transfer the rules to unfamiliar structures.** Number carbon chains, check candidate isomers by formula and connectivity, name esters from their two reactants, and trace a polymer through each linkage and across the boundary between units.
 
+> **Note on numbering**: the section numbers in these notes (e.g. `11.8.5`) are internal numbers and do not always match the syllabus statement numbers; the syllabus statements covered by each section are given in the italic line under its heading.
+
 ## 11.1 Formulae, Functional Groups and Terminology
 
 Organic chemistry is the study of **carbon compounds**. Carbon's uniqueness lies in its **bonding capacity**: the carbon atom has four electrons in its outermost shell and can form **4 covalent bonds** to achieve a stable octet configuration. Carbon atoms can also link to one another with **stable C—C single bonds and C=C double bonds**, forming **straight chains and branched chains**. This **catenation** ability is the fundamental reason for the vast diversity of organic compounds.
 
 ### 11.1.1 The Homologous Series and Its Characteristics
+*Syllabus 11.1.4 (Core) + 11.1.9 (Supplement)*
 
-A **homologous series** is one of the most fundamental concepts in organic chemistry. A homologous series is a family of compounds that share the **same functional group** and **same general formula**.
+A **homologous series** is one of the most fundamental concepts in organic chemistry. A homologous series is a family of **similar compounds** that have the **same functional group** and therefore **similar chemical properties**; they share the **same general formula**, consecutive members differ by a $-\text{CH}_2-$ unit, and their physical properties show a gradual trend.
 
 A complete homologous series exhibits all of the following characteristics, which form a logical progression from structure to properties:
 
@@ -35,7 +38,7 @@ Adjacent members differ in composition by one $\text{CH}_2$ unit. For example, m
 As molecular mass (i.e., carbon chain length) increases, the **intermolecular forces between the molecules** get stronger, leading to **regular, gradual changes** in physical properties:
 - Boiling points gradually increase
 - Melting points gradually increase (though may show alternating patterns)
-- Density gradually increases (but remains lower than water)
+- Density generally increases (in alkane/alkene series it usually remains lower than water; this does not apply to carboxylic acids)
 - State changes from gas → liquid → solid
 - Water solubility gradually decreases (longer carbon chains increase hydrophobicity)
 
@@ -44,6 +47,7 @@ As molecular mass (i.e., carbon chain length) increases, the **intermolecular fo
 Because the **functional group is the same**, the **types and patterns of chemical reactions** are consistent. For example, all alkanes undergo combustion and substitution reactions; all alkenes undergo addition reactions. However, reaction rates may differ depending on chain length and molecular structure.
 
 ### 11.1.2 General Formulae and Functional Groups of the Four Key Series
+*Syllabus 11.1.2 / 11.1.3 / 11.1.5 (Core)*
 
 **Alkanes**: $\text{C}_n\text{H}_{2n+2}$
 
@@ -62,18 +66,20 @@ The functional group of alcohols is the **hydroxyl group ($-\text{OH}$)** . The 
 The functional group of carboxylic acids is the **carboxyl group ($-\text{COOH}$)** , which consists of a carbonyl group ($\text{C}=\text{O}$) and a hydroxyl group ($-\text{OH}$). Due to the electron-withdrawing effect of the carbonyl group, the O—H bond polarity is enhanced, making H more easily dissociable as $\text{H}^+$. Therefore, carboxylic acids exhibit **weak acidity**.
 
 ### 11.1.3 Saturated and Unsaturated Compounds
+*Syllabus 11.1.5 / 11.1.6 (Core)*
 
 **Saturated compounds** have only single bonds between carbon atoms. Alkanes are saturated hydrocarbons.
 
 **Unsaturated compounds** have at least one carbon–carbon multiple bond. In alkenes, addition takes place across C=C.
 
 ### 11.1.4 Types of Chemical Formula
+*Syllabus 11.1.1 (Core) + 11.1.7 (Supplement)*
 
 In organic chemistry, the same molecule can be described using different levels of chemical formulae, ranging from simple to detailed:
 
 **Molecular Formula**: Indicates only the **total number of atoms of each element** in the molecule, e.g., $\text{C}_4\text{H}_{10}$. The molecular formula cannot distinguish between isomers.
 
-A **structural formula** specifies how atoms are connected. CH₂=CH₂, CH₃CH₂OH and CH₃COOCH₃ are examples with different molecular formulae. Butane (CH₃CH₂CH₂CH₃) and 2-methylpropane (CH₃CH(CH₃)CH₃) are structural isomers because both have formula C₄H₁₀ but different connectivity.
+A **structural formula** specifies how atoms are connected, giving an unambiguous description of the arrangement of atoms in a molecule; the three examples given in the syllabus are CH₂=CH₂, CH₃CH₂OH and CH₃COOCH₃. Structural formulae also distinguish isomers with the same molecular formula: butane (CH₃CH₂CH₂CH₃) and 2-methylpropane (CH₃CH(CH₃)CH₃) both have formula C₄H₁₀ but different connectivity. Similarly, C₂H₆O can represent ethanol (CH₃CH₂OH) or methoxymethane (dimethyl ether, CH₃OCH₃).
 
 **Displayed Formula**: Shows all atoms and all bonds, displaying **every atom and every covalent bond** in the molecule as a complete diagram.
 
@@ -90,6 +96,7 @@ Br-C-C-Br        H-C-C-Br
 **One composition, different connectivity.** C₃H₇OH can describe CH₃CH₂CH₂OH (propan-1-ol) or CH₃CH(OH)CH₃ (propan-2-ol). Specify the position of –OH to identify the compound. For a displayed formula, draw every C, H and O atom and every bond.
 
 ### 11.1.5 Structural Isomerism
+*Syllabus 11.1.8 (Supplement)*
 
 **Structural Isomers**: Compounds that have the **same molecular formula but different structural formulae**. Isomerism exists because carbon atoms can be connected in different ways.
 
@@ -115,6 +122,7 @@ $$\text{CH}_3-\text{CH}=\text{CH}-\text{CH}_3 \quad \text{But-2-ene}$$
 Different positions of the double bond lead to different molecular structures and differences in physical properties and some chemical properties.
 
 ### 11.1.6 Functional Groups — The Core That Determines Chemical Properties
+*Syllabus 11.1.3 (Core)*
 
 The concept of functional groups is the foundation for classifying organic chemistry. **A functional group is an atom or group of atoms within a molecule that determines its specific chemical reactivity.**
 
@@ -134,7 +142,7 @@ This "functional group determines properties, carbon chain affects physical prop
 | $\text{CH}_3\text{COOH}$ | ethanoic acid | eth- + -oic acid |
 | $-\text{CH}_3$ / $-\text{C}_2\text{H}_5$ | methyl / ethyl | meth- / eth- + -yl |
 
-**Position numbering**: number the chain from the end that gives the C=C double bond or the –OH group the lowest number — $\text{CH}_3\text{CH}_2\text{CH}=\text{CH}_2$ is but-1-ene ($\text{CH}_3\text{CH}=\text{CH}\text{CH}_3$ is but-2-ene), and $\text{CH}_3\text{CH}(\text{OH})\text{CH}_3$ is propan-2-ol.
+**Position numbering**: number the chain from the end that gives the C=C double bond or the –OH group the lowest number — $\text{CH}_3\text{CH}_2\text{CH}=\text{CH}_2$ is but-1-ene, $\text{CH}_3\text{CH}=\text{CH}\text{CH}_3$ is but-2-ene, and $\text{CH}_3\text{CH}(\text{OH})\text{CH}_3$ is propan-2-ol.
 
 Number from the end nearer the –OH group.
 
@@ -151,15 +159,94 @@ H-C-C-C-C-O-H              H-C-C-C-C-H
                                H
 ~~~
 
+**Core: displayed formulae of five compounds.** Syllabus 11.2.1 requires naming and drawing the displayed formulae of methane, ethane, ethene, ethanol and ethanoic acid (a displayed formula shows every atom and every bond):
+
+~~~text
+methane
+  H
+  |
+H-C-H
+  |
+  H
+
+ethane
+  H H
+  | |
+H-C-C-H
+  | |
+  H H
+
+ethene
+  H     H
+   \   /
+    C = C
+   /   \
+  H     H
+
+ethanol
+  H H
+  | |
+H-C-C-O-H
+  | |
+  H H
+
+ethanoic acid
+  H O
+  | ║
+H-C-C-O-H
+  |
+  H
+~~~
+
+**Carboxylic acids with up to four carbon atoms (Supplement).** Names, molecular formulae and structural formulae of the four unbranched carboxylic acids:
+
+| Name | Molecular formula | Structural formula |
+|---|---|---|
+| methanoic acid | $\text{CH}_2\text{O}_2$ (HCOOH) | HCOOH |
+| ethanoic acid | $\text{C}_2\text{H}_4\text{O}_2$ (CH₃COOH) | CH₃COOH |
+| propanoic acid | $\text{C}_3\text{H}_6\text{O}_2$ (CH₃CH₂COOH) | CH₃CH₂COOH |
+| butanoic acid | $\text{C}_4\text{H}_8\text{O}_2$ (CH₃CH₂CH₂COOH) | CH₃CH₂CH₂COOH |
+
+The empirical formula of butanoic acid is $\text{C}_2\text{H}_4\text{O}$. Displayed formulae of the four acids:
+
+~~~text
+methanoic acid
+  O
+  ║
+H-C-O-H
+
+ethanoic acid
+  H O
+  | ║
+H-C-C-O-H
+  |
+  H
+
+propanoic acid
+  H H O
+  | | ║
+H-C-C-C-O-H
+  | |
+  H H
+
+butanoic acid
+  H H H O
+  | | | ║
+H-C-C-C-C-O-H
+  | | |
+  H H H
+~~~
+
 **Esters**: the alkyl group from the alcohol comes first, then the acid part ending in -oate — ethanol + ethanoic acid → **ethyl ethanoate** ($\text{CH}_3\text{COOC}_2\text{H}_5$).
 
 For Supplement naming, the unbranched alkane, alkene, alcohol or carboxylic acid can have up to four carbon atoms. For an unbranched ester, the four-carbon limit applies to each starting alcohol and carboxylic acid.
 
-**Check each naming clue (Supplement).** In butan-2-ol, but- gives four carbons, -ol gives an –OH group, and 2 locates it on carbon 2. CH₃CH₂CH(OH)CH₃ fits when numbered from the right. See 0620/22 May–June 2025 Q32. For an ester, locate –C(=O)–O– first. In propyl butanoate, the three-carbon part from propanol is attached to the single-bonded oxygen. The four-carbon acid part includes the carbonyl carbon. The ester has seven carbons.
+**Check each naming clue (Supplement).** In butan-2-ol, but- gives four carbons, -ol gives an –OH group, and 2 locates it on carbon 2. CH₃CH₂CH(OH)CH₃ fits when numbered from the right. See 0620/22 May–June 2025 Q32. For an ester, locate –C(=O)–O– first. In propyl butanoate, the three-carbon part from propanol is attached to the single-bonded oxygen. The four-carbon acid part (butanoic acid) includes the carbonyl carbon. The ester has seven carbons.
 
 ## 11.3 Fuels
 
 ### 11.3.1 Fossil Fuels
+*Syllabus 11.3.1–4 (Core)*
 
 **Fossil fuels** are combustible substances formed from the remains of ancient organisms over millions of years of geological processes. The three main fossil fuels are:
 
@@ -170,6 +257,7 @@ For Supplement naming, the unbranched alkane, alkene, alcohol or carboxylic acid
 **Hydrocarbons** are compounds containing **only carbon and hydrogen** atoms. Petroleum is exactly such a complex mixture, containing hundreds of different hydrocarbons.
 
 ### 11.3.2 Fractional Distillation — Physical Separation Using Boiling Point Differences
+*Syllabus 11.3.5 / 11.3.6 (Core)*
 
 **Fractional distillation** is a physical process that separates the components of petroleum (called **fractions**) based on their **differences in boiling points**. This is not a chemical reaction.
 
@@ -193,6 +281,7 @@ Petroleum is first heated to about 400°C, causing most components to vapourise.
 The origin of these trends lies in the **strength of the intermolecular forces**: longer hydrocarbon chains have stronger intermolecular forces, so more thermal energy (a higher temperature) is needed to overcome them and allow the molecules to enter the gas phase. Stronger intermolecular forces also mean that the liquid flows less easily, i.e. its viscosity is higher.
 
 ### 11.3.3 Uses of the Fractions
+*Syllabus 11.3.7 (Core)*
 
 | Fraction | Carbon Range | Main Uses |
 |----------|:------------:|-----------|
@@ -208,12 +297,14 @@ The origin of these trends lies in the **strength of the intermolecular forces**
 ## 11.4 Alkanes
 
 ### 11.4.1 Structure and Stability of Alkanes
+*Syllabus 11.4.1 (Core)*
 
 Alkanes are the simplest organic compounds. **The bonding in alkanes is single covalent**: every C—C and C—H bond is a single bond, and each carbon atom forms four bonds. Alkanes are therefore **saturated hydrocarbons**.
 
 Since all bonds are **strong and of very low polarity**, alkanes are **generally unreactive** compounds. The name "paraffin" (from Latin *parum affinis*, meaning "little affinity") reflects this low reactivity.
 
 ### 11.4.2 Reactions of Alkanes
+*Syllabus 11.4.2 (Core)*
 
 Although alkanes are generally unreactive, two important reactions can occur under appropriate conditions:
 
@@ -224,6 +315,7 @@ Alkanes are excellent fuels because the oxidation of C—H and C—C bonds relea
 $$\text{C}_n\text{H}_{2n+2} + \left(\frac{3n+1}{2}\right)\text{O}_2 \rightarrow n\text{CO}_2 + (n+1)\text{H}_2\text{O}$$
 
 ### 11.4.3 Substitution with Chlorine
+*Syllabus 11.4.2 (Core) + 11.4.3 / 11.4.4 (Supplement)*
 
 **Reaction 2 — Substitution with Chlorine**
 
@@ -255,14 +347,16 @@ Cl--C---C---C--H   H--C---C---C--H
 ## 11.5 Alkenes
 
 ### 11.5.1 Structure and Unsaturation of Alkenes
+*Syllabus 11.1.6 / 11.5.1 (Core)*
 
 The characteristic functional group of alkenes is the **carbon-carbon double bond ($\text{C}=\text{C}$)** , which is the key to understanding all the chemical properties of alkenes.
 
 **Structure of the double bond**: the two carbon atoms of the C=C group share **two pairs of electrons**, so the bonding includes a double carbon—carbon covalent bond. The second bond of the double bond is weaker, so in chemical reactions it breaks first while the single bond stays intact — this is the microscopic reason why **addition reactions** can occur.
 
-Alkenes are called **unsaturated hydrocarbons** because their molecules contain fewer hydrogen atoms than the corresponding alkanes ($\text{C}_n\text{H}_{2n}$ vs $\text{C}_n\text{H}_{2n+2}$). The term "unsaturated" means that the double bond can accept additional atoms to become "saturated."
+**Definition of unsaturated**: a molecule contains at least one carbon–carbon bond that is not a single bond (for example a $\text{C}=\text{C}$ double bond or a $\text{C}\equiv\text{C}$ triple bond, an unsaturated bond). In an answer, state that it contains a carbon–carbon double bond (an unsaturated bond) or at least one C–C bond that is not a single bond. Alkenes are called **unsaturated hydrocarbons**; they also contain fewer hydrogen atoms than the corresponding alkanes ($\text{C}_n\text{H}_{2n}$ vs $\text{C}_n\text{H}_{2n+2}$), and "unsaturated" means that the double bond can accept additional atoms to become "saturated."
 
 ### 11.5.2 Manufacture of Alkenes — Cracking
+*Syllabus 11.5.2 / 11.5.3 (Core)*
 
 The **cracking** of alkanes (especially long-chain alkanes) is the main industrial method for producing alkenes. Cracking is carried out **using a high temperature and a catalyst** (the syllabus does not require the exact temperature or the name of the catalyst).
 
@@ -291,6 +385,7 @@ $$\text{C}_n\text{H}_{2n+2} \rightarrow \text{C}_n\text{H}_{2n} + \text{H}_2$$
 **Use a given product ratio.** If C₁₀H₂₂ cracks into ethene and one alkane in a 2:1 mole ratio, put 2C₂H₄ on the product side first. Subtract four C and eight H atoms to give C₆H₁₄. The balanced equation is C₁₀H₂₂ → 2C₂H₄ + C₆H₁₄.
 
 ### 11.5.3 Distinguishing Saturated from Unsaturated — The Bromine Water Test
+*Syllabus 11.5.4 (Core)*
 
 This is an important and practical test, and the chemical principle behind it is worth understanding in depth.
 
@@ -307,6 +402,7 @@ $$\text{C}_2\text{H}_4 + \text{Br}_2 \rightarrow \text{C}_2\text{H}_4\text{Br}_2
 The disappearance of colour is because $\text{Br}_2$ molecules (reddish-brown) are consumed and converted into colourless organic bromine compounds. This reaction is rapid and the visual change is distinct, making it the classic method for distinguishing saturated from unsaturated hydrocarbons.
 
 ### 11.5.4 Addition Reactions of Alkenes — A Unified Principle
+*Syllabus 11.5.5 / 11.5.6 (Supplement)*
 
 **Addition reactions** are the characteristic reactions of alkenes. All addition reactions follow a consistent pattern:
 
@@ -316,11 +412,21 @@ That is: **the second bond of the double bond breaks while the single bond remai
 
 The syllabus requires three specific addition reactions:
 
-**(1) Addition with Bromine/Bromine Water** (used for identification — see above)
+**(1) Addition with Bromine/Bromine Water** (used for identification — see above; the displayed formula of the product 1,2-dibromoethane is given in 11.1.4 as BrCH₂CH₂Br)
 
 **(2) Addition with Hydrogen — Hydrogenation**
 
 $$\text{C}_2\text{H}_4 + \text{H}_2 \xrightarrow{\text{Ni catalyst}} \text{C}_2\text{H}_6 \quad \text{(ethane)}$$
+
+The product has structural formula CH₃CH₃ and displayed formula:
+
+~~~text
+  H H
+  | |
+H-C-C-H
+  | |
+  H H
+~~~
 
 This reaction requires **nickel** as a catalyst (and appropriate heating). The H—H bond in the hydrogen molecule ($\text{H}_2$) is very strong (bond energy 436 kJ/mol), so the catalyst is needed if the reaction is to take place at a practical rate.
 
@@ -329,6 +435,16 @@ Industrial application: **Hydrogenation** of vegetable oils (which contain unsat
 **(3) Addition with Steam — Hydration**
 
 $$\text{C}_2\text{H}_4 + \text{H}_2\text{O} \xrightarrow{\text{acid catalyst}} \text{C}_2\text{H}_5\text{OH} \quad \text{(ethanol)}$$
+
+The product has structural formula CH₃CH₂OH and displayed formula:
+
+~~~text
+  H H
+  | |
+H-C-C-O-H
+  | |
+  H H
+~~~
 
 This reaction requires **phosphoric or sulfuric acid** as a catalyst under conditions of high temperature (300°C) and high pressure (60 atm / 6000 kPa). This is an important industrial method for **producing ethanol** (alongside fermentation).
 
@@ -339,6 +455,7 @@ This reaction requires **phosphoric or sulfuric acid** as a catalyst under condi
 Ethanol ($\text{CH}_3\text{CH}_2\text{OH}$ or $\text{C}_2\text{H}_5\text{OH}$) is one of the most important alcohols, with the hydroxyl ($-\text{OH}$) functional group.
 
 ### 11.6.1 Methods of Producing Ethanol — Comparing the Two Routes
+*Syllabus 11.6.1 (Core) + 11.6.4 (Supplement)*
 
 **Method 1: Fermentation**
 
@@ -386,6 +503,7 @@ $$\text{C}_2\text{H}_4 + \text{H}_2\text{O} \xrightarrow{\text{acid catalyst}, 3
 The two routes fundamentally contrast **renewable vs fossil resources**, **biological catalysis vs chemical catalysis**, and **batch vs continuous processing**.
 
 ### 11.6.2 Combustion of Ethanol (as a Fuel)
+*Syllabus 11.6.2 / 11.6.3 (Core)*
 
 Ethanol is a liquid fuel that burns completely and cleanly:
 
@@ -398,6 +516,7 @@ Applications of ethanol as a fuel include:
 **Balance using the stated products.** If incomplete combustion of ethanol gives only CO and water, balance C and H first. The products contain five O atoms. Ethanol supplies one and 2O₂ supplies the other four: C₂H₅OH + 2O₂ → 2CO + 3H₂O.
 
 ### 11.6.3 Ethanol as a Solvent
+*Syllabus 11.6.3 (Core)*
 
 Because the ethanol molecule contains both a polar hydroxyl group (enabling miscibility with water) and a non-polar ethyl group (enabling dissolution of many organic substances), ethanol is an **excellent polar organic solvent**, widely used in:
 - Cosmetics, perfumes, and personal care products
@@ -410,6 +529,7 @@ Because the ethanol molecule contains both a polar hydroxyl group (enabling misc
 ## 11.7 Carboxylic Acids
 
 ### 11.7.1 The Carboxyl Group and the Weak Acidity of Carboxylic Acids
+*Syllabus No separate clause: background understanding*
 
 The general formula of carboxylic acids is $\text{C}_n\text{H}_{2n+1}\text{COOH}$, with the functional group being the **carboxyl group ($-\text{COOH}$)** . The carboxyl group consists of a **carbonyl group ($\text{C}=\text{O}$)** and a **hydroxyl group ($-\text{OH}$)** .
 
@@ -418,6 +538,7 @@ Carboxylic acids are **weak acids** rather than strong acids, because their diss
 $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\text{COO}^-(aq)$$
 
 ### 11.7.2 Typical Reactions of Carboxylic Acids
+*Syllabus 11.7.1 (Core)*
 
 The syllabus requires three typical reactions, all reflecting the properties of carboxylic acids as **acids**:
 
@@ -441,10 +562,15 @@ Carboxylic acids react with carbonates to form **carboxylate salts**, **carbon d
 
 $$2\text{CH}_3\text{COOH} + \text{Na}_2\text{CO}_3 \rightarrow 2\text{CH}_3\text{COONa} + \text{CO}_2 + \text{H}_2\text{O}$$
 $$2\text{CH}_3\text{COOH} + \text{CaCO}_3 \rightarrow (\text{CH}_3\text{COO})_2\text{Ca} + \text{CO}_2 + \text{H}_2\text{O}$$
+$$\text{Ethanoic acid} + \text{Sodium carbonate} \rightarrow \text{Sodium ethanoate} + \text{Carbon dioxide} + \text{Water}$$
+$$\text{Ethanoic acid} + \text{Calcium carbonate} \rightarrow \text{Calcium ethanoate} + \text{Carbon dioxide} + \text{Water}$$
+
+The salts formed are sodium ethanoate and calcium ethanoate; write both the name and the formula of the salt in an answer.
 
 This demonstrates that carboxylic acids are **stronger acids than carbonic acid** (acetic acid reacts with carbonates to release CO₂).
 
 ### 11.7.3 Formation of Ethanoic Acid
+*Syllabus 11.7.2 (Supplement)*
 
 The oxidation of ethanol gives ethanoic acid; the overall change required is:
 
@@ -453,9 +579,9 @@ $$\text{Ethanol} \rightarrow \text{Ethanoic acid}$$
 
 **Method 1: Chemical Oxidation**
 
-Using **acidified potassium manganate(VII) ($\text{KMnO}_4/\text{H}^+$)** as the oxidising agent. The $\text{MnO}_4^-$ ion (purple) is reduced to $\text{Mn}^{2+}$ (almost colourless) during the reaction, so the **purple colour fading** can serve as an indicator of reaction progress:
+Using **acidified aqueous potassium manganate(VII) ($\text{KMnO}_4(aq)/\text{H}^+$)** as the oxidising agent. State both conditions in an answer: **acidified** (commonly with dilute sulfuric acid) and **aqueous**. The $\text{MnO}_4^-$ ion (purple) is reduced to $\text{Mn}^{2+}$ (almost colourless) during the reaction, so the **purple colour fading** can serve as an indicator of reaction progress:
 
-$$\text{CH}_3\text{CH}_2\text{OH} + 2[\text{O}] \xrightarrow{\text{KMnO}_4/\text{H}^+} \text{CH}_3\text{COOH} + \text{H}_2\text{O}$$
+$$\text{CH}_3\text{CH}_2\text{OH} + 2[\text{O}] \xrightarrow{\text{acidified KMnO}_4(aq)} \text{CH}_3\text{COOH} + \text{H}_2\text{O}$$
 
 **Method 2: Biological Oxidation (Vinegar Production)**
 
@@ -466,10 +592,13 @@ $$\text{C}_2\text{H}_5\text{OH} + \text{O}_2 \xrightarrow{\text{Acetobacter}} \t
 When ethanol (alcoholic beverages) is exposed to air, bacteria use ethanol as an energy source, carrying out oxidation reactions catalysed by enzymes to produce ethanoic acid — this is the chemical essence of how wine turns sour.
 
 ### 11.7.4 Esterification
+*Syllabus 11.7.3 (Supplement)*
 
 **Esterification** is a **condensation reaction** between a **carboxylic acid** and an **alcohol**, catalysed by **concentrated sulfuric acid**:
 
-$$\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \xrightarrow{\text{H}_2\text{SO}_4} \text{CH}_3\text{COOC}_2\text{H}_5 + \text{H}_2\text{O}$$
+$$\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \overset{\text{H}_2\text{SO}_4}{\rightleftharpoons} \text{CH}_3\text{COOC}_2\text{H}_5 + \text{H}_2\text{O}$$
+
+(The equation is written with the reversible sign $\rightleftharpoons$; the review table and Appendix C use the same notation.)
 
 **Analysis of the reaction**:
 - This is a **reversible reaction** (concentrated sulfuric acid additionally acts as a **dehydrating agent**, absorbing the water produced and shifting the equilibrium to the right, thus increasing the yield)
@@ -496,6 +625,7 @@ H---C---C---O---C---C---H
 ## 11.8 Polymers
 
 ### 11.8.1 Basic Concepts of Polymerisation
+*Syllabus 11.8.1 (Core)*
 
 A **polymer** is a **large molecule** composed of many **repeat units** linked by chemical bonds, with molecular masses typically ranging from thousands to millions. The small starting molecules that form polymers are called **monomers**.
 
@@ -503,7 +633,10 @@ $$\text{Number of monomers} \rightarrow \text{Polymer} + \text{possible small mo
 
 The extent of polymerisation is expressed by the **degree of polymerisation ($n$)** , i.e., the number of monomer units in the polymer molecule.
 
+**Plastics** are materials made from polymers.
+
 ### 11.8.2 Addition Polymerisation
+*Syllabus 11.8.2 (Core)*
 
 **Definition and characteristics**: Monomer molecules contain C=C double bonds. During polymerisation, the **double bond opens**, and monomer molecules link together to form a long chain, **with no small molecule by-products**.
 
@@ -516,6 +649,7 @@ $$n\ \text{CH}_2=\text{CH}_2 \rightarrow [-\text{CH}_2-\text{CH}_2-]_n$$
 - Polymer: **Poly(ethene) / Polyethylene (PE)**
 
 ### 11.8.3 Condensation Polymerisation
+*Syllabus 11.8.6 / 11.8.8–10 (Supplement)*
 
 **Definition and characteristics**: Monomers with two or more reactive groups link together, and each bond formation is accompanied by the **elimination of a small molecule** (usually water). Each step is a **condensation reaction** forming new covalent bonds.
 
@@ -525,17 +659,21 @@ The syllabus requires two types of condensation polymers:
 
 - **Monomers**: A **dicarboxylic acid** (containing two $-\text{COOH}$ groups) and a **diamine** (containing two $-\text{NH}_2$ groups)
 - **Reaction**: Carboxyl groups react with amino groups to form **amide bonds ($-\text{CO}-\text{NH}-$)** , eliminating water molecules
-- **Repeat unit structure**: $[-\text{CO}-(\text{CH}_2)_n-\text{CO}-\text{NH}-(\text{CH}_2)_m-\text{NH}-]$
+- **Repeat unit structure**: $\left[-\text{CO}-(\text{CH}_2)_x-\text{CO}-\text{NH}-(\text{CH}_2)_y-\text{NH}-\right]_n$
 
 **Nylon** was one of the first synthetic fibres. It is strong and elastic, used for clothing, ropes, and other applications.
+
+**A specific example — nylon-6,6.** Made from hexanedioic acid ($\text{HOOC}(\text{CH}_2)_4\text{COOH}$) and hexane-1,6-diamine ($\text{H}_2\text{N}(\text{CH}_2)_6\text{NH}_2$); the repeat unit is $\left[-\text{CO}-(\text{CH}_2)_4-\text{CO}-\text{NH}-(\text{CH}_2)_6-\text{NH}-\right]_n$.
 
 **(2) Polyesters — PET as an Example**
 
 - **Monomers**: A **dicarboxylic acid** (containing two $-\text{COOH}$ groups) and a **diol** (containing two $-\text{OH}$ groups)
 - **Reaction**: Carboxyl groups react with hydroxyl groups to form **ester bonds ($-\text{CO}-\text{O}-$)** , eliminating water molecules
-- **Repeat unit structure**: $[-\text{CO}-\text{C}_6\text{H}_4-\text{CO}-\text{O}-(\text{CH}_2)_2-\text{O}-]$
+- **Repeat unit structure**: $\left[-\text{CO}-\text{C}_6\text{H}_4-\text{CO}-\text{O}-(\text{CH}_2)_2-\text{O}-\right]_n$
 
 **PET** is used for plastic bottles (drinks bottles) and polyester fibres (clothing). (The full name is not required.)
+
+In both repeat-unit formulae the subscript $n$ outside the square brackets is the degree of polymerisation (as in 11.8.1); $x$ and $y$ inside the brackets are numbers of methylene groups and must not be confused with $n$.
 
 **Comparison of Addition vs Condensation Polymerisation**:
 
@@ -548,8 +686,14 @@ The syllabus requires two types of condensation polymers:
 | Bond type | C—C single bonds | Amide bonds or ester bonds |
 
 ### 11.8.4 Environmental Challenges of Plastics
+*Syllabus 11.8.3–5 (Core)*
 
-The chemical stability of plastics is both an advantage (durability, corrosion resistance) and a disadvantage (difficulty degrading in the natural environment), leading to serious environmental challenges:
+**Plastics are made from polymers.** The chemical stability, low density and durability of plastics are both an advantage (durability, corrosion resistance) and the cause of disposal problems:
+- **High chemical stability (non-biodegradable)**: strong bonds in the polymer backbone and no natural breakdown route mean plastics can persist for hundreds of years → landfill sites fill up and plastic accumulates in the oceans
+- **Low density and large volume**: plastics are easily carried by wind and water → large amounts end up in the ocean and are difficult to collect
+- **Burning chlorine-containing or carbon-based plastics**: PVC produces $\text{HCl}$ when burned, and burning with a limited supply of oxygen produces $\text{CO}$ → toxic gases are released
+
+These properties lead to the following environmental challenges:
 
 **(1) Landfill**
 Plastics can persist in landfill sites for **hundreds of years** without decomposing, occupying valuable landfill space. Even partial degradation may release microplastics into soil and groundwater.
@@ -561,10 +705,12 @@ Large quantities of plastic waste eventually reach the oceans. Marine animals (s
 Burning plastics produces **toxic gases**. Chlorine-containing plastics such as PVC (polyvinyl chloride) produce **hydrogen chloride ($\text{HCl}$)** when burned, and plastics burned in a limited supply of oxygen produce **carbon monoxide ($\text{CO}$)**.
 
 ### 11.8.5 Converting a Polymer Back into Monomers
+*Syllabus 11.8.11 (Supplement)*
 
 **PET can be converted back into monomers and then re-polymerised**: under the right conditions the polymer is broken down into its monomers, and these monomers are then joined together again to make new PET. This reduces plastic waste and saves the raw materials needed to make new plastic.
 
 ### 11.8.6 Proteins — Natural Polyamides
+*Syllabus 11.8.12 / 11.8.13 (Supplement)*
 
 **Proteins** are among the most important macromolecules in living organisms. Their essence is that of **natural polyamides**.
 
@@ -589,12 +735,14 @@ This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found i
 **Count residues, distinct R groups and peptide bonds separately.** H₂N–CH(R₁)–CO–NH–CH(R₂)–CO–NH–CH(R₁)–COOH is a linear peptide with three residues and two different R groups. Its two new –C(=O)–NH– links account for two water molecules. In a displayed amino acid, bond the central C to H, R, NH₂ and C(=O)–OH.
 
 ### 11.8.7 Deducing Repeat Units
+*Syllabus 11.8.6–8 (Supplement)*
 
 **From an alkene to an addition polymer:** (1) open the C=C; (2) draw a bond out of each of the two carbons to join the next unit; (3) put the unit in square brackets with $n$ outside. For propene, $\text{CH}_3-\text{CH}=\text{CH}_2$ gives the repeat unit $[-\text{CH}(\text{CH}_3)-\text{CH}_2-]_n$.
 
 **From a polymer back to the monomer(s):** take one repeat unit out of the brackets, remove the two "joining" bonds and close the C—C back into a C=C — e.g. $[-\text{CH}_2-\text{CH}(\text{Cl})-]_n$ comes from chloroethene, $\text{CH}_2=\text{CHCl}$.
 
-**For condensation polymers:** (1) identify the two functional groups at the linkages ($-\text{COO}-$ or $-\text{CONH}-$); (2) break each linkage by adding —OH to the acid side and —H to the alcohol/amine side; (3) the two fragments are the monomers, and the —OH plus —H that were added form the water eliminated. For example, the ester linkage in PET splits into a dicarboxylic acid and a diol.
+**For condensation polymers — from monomers to the repeat unit:** (1) identify the two functional groups of the monomers ($-\text{COOH}$ and $-\text{OH}$, or $-\text{COOH}$ and $-\text{NH}_2$); (2) remove OH from the acid and H from the amine/alcohol; (3) join the remaining parts to form an ester or amide linkage; (4) the removed OH and H combine to form water.
+**From a condensation polymer back to the monomers:** (1) identify the linkage ($-\text{COO}-$ ester or $-\text{CONH}-$ amide); (2) break each linkage by adding $-\text{OH}$ to the acid side and $-\text{H}$ to the alcohol/amine side; (3) the two fragments are the two monomers, and the added $-\text{OH}$ and $-\text{H}$ form the water eliminated. For example, the ester linkage in PET splits into a dicarboxylic acid (with two $-\text{COOH}$ groups) and a diol (with two $-\text{OH}$ groups).
 
 **Draw a continuous two-unit section.** Connect the two units in one chain and show continuation bonds at both ends. These examples show a side group in an addition polymer and the links in a polyester. Check the bond across the boundary between units.
 
@@ -621,15 +769,15 @@ R and S are the carbon skeletons of the given diol and dicarboxylic acid. Each e
 |---|---|---|---|---|
 | **Substitution** | Alkane + halogen | Ultraviolet light (UV) | Haloalkane + hydrogen halide | CH₄ + Cl₂ → CH₃Cl + HCl |
 | **Combustion** | Organic compound + O₂ | Ignition | CO₂ + H₂O | CH₄ + 2O₂ → CO₂ + 2H₂O |
-| **Addition** | Alkene + H₂ | Ni/Pt catalyst, heat | Alkane | C₂H₄ + H₂ → C₂H₆ |
+| **Addition** | Alkene + H₂ | Ni catalyst (syllabus requirement) | Alkane | C₂H₄ + H₂ → C₂H₆ |
 | **Addition** | Alkene + halogen | Room temperature, no catalyst | Dihaloalkane | C₂H₄ + Br₂ → C₂H₄Br₂ |
 | **Addition (hydration)** | Alkene + H₂O | H₃PO₄ catalyst, heat + pressure | Alcohol | C₂H₄ + H₂O → C₂H₅OH |
-| **Addition polymerisation** | Alkene monomers | High temperature/pressure + catalyst | Addition polymer | nC₂H₄ → poly(ethene) |
-| **Condensation polymerisation** | Bifunctional monomers | Acid catalyst, heat | Condensation polymer + small molecule (water) | Dicarboxylic acid + diol → polyester |
-| **Oxidation** | Ethanol | KMnO₄ / acidified, or bacterial oxidation | Carboxylic acid | C₂H₅OH → CH₃COOH |
-| **Esterification** | Carboxylic acid + alcohol | Conc. H₂SO₄ catalyst, heat | Ester + water | CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O |
-| **Cracking** | Long-chain alkane | High temperature + catalyst | Short-chain alkane + alkene | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
-| **Hydrogenation** | Alkene + H₂ | Ni catalyst | Alkane | Vegetable oil → margarine |
+| **Addition polymerisation** | Alkene monomers | Conditions not required (a catalyst may be used) | Addition polymer | nC₂H₄ → poly(ethene) |
+| **Condensation polymerisation** | Bifunctional monomers | Not specified by syllabus (the esterification step needs an acid catalyst) | Condensation polymer + small molecule (water) | Dicarboxylic acid + diol → polyester |
+| **Oxidation** | Ethanol | Acidified aqueous KMnO₄, or bacterial oxidation | Carboxylic acid | C₂H₅OH → CH₃COOH |
+| **Esterification** | Carboxylic acid + alcohol | Conc. H₂SO₄ catalyst, heat | Ester + water | CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O |
+| **Cracking** | Long-chain alkane | High temperature + catalyst (name not required) | Short-chain alkane + alkene | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
+| **Hydrogenation** | Alkene + H₂ | Ni catalyst (syllabus requirement) | Alkane | Vegetable oil → margarine |
 
 **Tip for identifying reaction types**: watch the **functional group changes** — double bond disappears = addition; H replaced by halogen = substitution; small molecules join into a big molecule = polymerisation; a big molecule splits into small ones = cracking; gain of oxygen/loss of hydrogen = oxidation.
 
@@ -659,17 +807,19 @@ The knowledge system of organic chemistry can be summarised by the following fra
 | --- | --- |
 | Identify the homologous series | Define homologous series; general formulae; features (−CH₂− difference, trend in properties, similar reactions) |
 | Name and draw alkanes and alkenes | Name and draw structural and displayed formulae (incl. but-1-ene, but-2-ene) |
-| Structural isomers | Define and draw structural isomers (C₄H₁₀, C₄H₈) |
-| Saturated vs unsaturated; bromine water | Test to distinguish them, and the result |
-| Fractional distillation; cracking | Fractions: trends in chain length, volatility, b.p., viscosity and uses; cracking conditions, reasons and products |
+| Structural isomers | Define and draw structural isomers (C₄H₁₀: not found in the paper bank; C₄H₈: one counting question only) |
+| Saturated vs unsaturated (bromine water test: not found in the paper bank) | Test to distinguish them and the result — (not found in the paper bank; only one counting question on C₄H₈ decolourising bromine water) |
+| Fractional distillation: trends in fraction properties and uses | Cracking: conditions, reasons and products; fractional distillation/fraction trends and uses — (not found in the paper bank) |
 | Alkane reactions | Combustion; monosubstitution with Cl₂ (UV light supplies the activation energy) |
 | Alkene reactions | Addition with Br₂, H₂ (Ni) and steam (acid catalyst); draw the product |
-| Functional group; name and draw alcohols and acids | Define functional group; name and draw up to four carbons (incl. propan-1-ol, propan-2-ol) |
-| Ethanol manufacture and uses | Fermentation (25–35 °C, yeast, no O₂) vs hydration (300 °C, 60 atm, acid catalyst); advantages and disadvantages |
-| Ethanoic acid; oxidation of ethanol | With metals, bases and carbonates; acidified KMnO₄ and bacterial oxidation; esters from acid + alcohol |
+| Functional group; name and draw alcohols and acids | Identify/draw functional groups and use homologous-series terms; name and draw up to four carbons (incl. propan-1-ol, propan-2-ol) |
+| Ethanol manufacture and uses (incl. advantages/disadvantages of both routes) | Conditions for fermentation (25–35 °C, yeast, no O₂) vs hydration (300 °C, 60 atm, acid catalyst); advantages/disadvantages — (not found in the paper bank) |
+| Ethanoic acid; oxidation of ethanol — (not found in the paper bank) | With metals, bases and carbonates; oxidation by acidified aqueous KMnO₄ and bacterial oxidation; esters from acid + alcohol |
 | Polymer, monomer and repeat unit | Addition polymerisation of ethene; deduce the repeat unit from the monomer and vice versa |
 | Addition vs condensation | Describe the differences; draw a polyamide (diacid + diamine) and a polyester (diacid + diol) |
-| Plastics and proteins | Disposal (landfill, oceans, toxic gases on burning); natural polyamides from amino acids and the amide linkage |
+| Plastics: disposal (landfill, oceans, toxic gases on burning) | Proteins: natural polyamides from amino acids and the amide linkage; plastics disposal — (not found in the paper bank) |
+
+> Note: "not found in the paper bank" means no question of this type was found in the searched text of the current bank (6 Paper 2 papers, 17 Paper 4 papers); "—" means the cell is not listed or not found, not that the syllabus excludes it.
 
 ---
 
@@ -679,6 +829,8 @@ The knowledge system of organic chemistry can be summarised by the following fra
 ## Appendix: Key Experimental Procedures for Organic Chemistry
 
 ### A. Distinguishing Alkanes from Alkenes — The Bromine Water Test
+
+> **Extension (beyond the syllabus)**: this experiment uses cyclohexane ($\text{C}_6\text{H}_{12}$) and cyclohexene ($\text{C}_6\text{H}_{10}$) as examples. They are a **cycloalkane (alicyclic hydrocarbon)** and a **cycloalkene** respectively; their general formulae differ from those of the open-chain alkanes/alkenes (cycloalkanes $\text{C}_n\text{H}_{2n}$, cycloalkenes $\text{C}_n\text{H}_{2n-2}$) and they are not members of the syllabus homologous series (open-chain alkanes $\text{C}_n\text{H}_{2n+2}$, open-chain alkenes $\text{C}_n\text{H}_{2n}$). This is extension content; the test principle is the same.
 
 **Aim**: use the bromine water decolourisation reaction to distinguish alkanes from alkenes and understand the characteristic reaction of the unsaturated bond.
 
@@ -690,17 +842,19 @@ The knowledge system of organic chemistry can be summarised by the following fra
 
 | Step | Operation | Observation |
 |------|------|------|
-| 1 | Place 2 cm³ of cyclohexane ($\text{C}_6\text{H}_{12}$, alkane) in one test tube and 2 cm³ of cyclohexene ($\text{C}_6\text{H}_{10}$, alkene) in another | Both are colourless liquids |
-| 2 | Add 2–3 drops of bromine water (orange-brown) to each tube and shake | Cyclohexane: **two layers**; upper (organic) layer stays colourless or pale orange, lower (aqueous) layer orange-brown **does not fade** |
+| 1 | Place 2 cm³ of cyclohexane ($\text{C}_6\text{H}_{12}$, cycloalkane/alicyclic hydrocarbon, extension example) in one test tube and 2 cm³ of cyclohexene ($\text{C}_6\text{H}_{10}$, cycloalkene, extension example) in another | Both are colourless liquids |
+| 2 | Add 2–3 drops of bromine water (orange-brown) to each tube and shake | Cyclohexane: **two layers**; upper (organic) layer turns **orange-red**, lower (aqueous) layer becomes paler (bromine is extracted into the organic layer; no reaction occurs) |
 | 3 | Observe and compare the colour changes | Cyclohexene: the orange-brown colour of the bromine water **fades immediately**; after shaking the liquid becomes colourless and clear |
 
 **Principle**:
 - The C=C double bond of the alkene opens and bromine atoms add across the double bond, forming a colourless dibromoalkane: $\text{C}_6\text{H}_{10} + \text{Br}_2 \rightarrow \text{C}_6\text{H}_{10}\text{Br}_2$
-- Alkanes do not undergo addition with bromine water, so its colour is unchanged
+- Alkanes do not undergo addition with bromine water, so the orange colour does not fade because of a reaction; however, bromine is more soluble in the organic layer, so after shaking it is extracted into the upper organic layer (orange-red) and the aqueous layer becomes paler. This agrees with 11.5.3.
 
-**Note**: if an alkane + bromine water mixture is exposed to **UV light** for a long time, a substitution reaction occurs ($\text{C}_6\text{H}_{12} + \text{Br}_2 \xrightarrow{UV} \text{C}_6\text{H}_{11}\text{Br} + \text{HBr}$) and the bromine water slowly fades. But at room temperature away from light this reaction is extremely slow, in sharp contrast to the immediate reaction of alkenes.
+**Note**: if an alkane + bromine water mixture is exposed to **UV light** for a long time, a substitution reaction occurs ($\text{C}_6\text{H}_{12} + \text{Br}_2 \xrightarrow{UV} \text{C}_6\text{H}_{11}\text{Br} + \text{HBr}$) and the colour of the bromine/bromine water fades as bromine is used up. But at room temperature away from light this reaction is extremely slow, in sharp contrast to the immediate reaction of alkenes.
 
-### B. Oxidation of Ethanol — Formation of Ethanal and Ethanoic Acid
+### B. Oxidation of Ethanol — Formation of Ethanal and Ethanoic Acid (Extension, optional)
+
+> **Extension (optional).** The copper-catalysed oxidation, ethanal and related content in this section are not required by syllabus 11.7.2 (2026–2028); the syllabus requires only oxidation of ethanol by **acidified aqueous potassium manganate(VII)** and **bacterial oxidation** during vinegar production (see 11.7.3).
 
 **Aim**: observe the copper-catalysed oxidation of ethanol and verify that primary alcohols can be oxidised to aldehydes and acids.
 

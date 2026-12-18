@@ -36,6 +36,8 @@ Use the particle model to describe solids, liquids and gases, read heating and c
 
 ---
 
+> **Note on numbering:** Section numbers in these notes are internal numbering, not syllabus clause numbers; the syllabus clauses for each section are given in the italic syllabus annotation under its heading.
+
 ## 1.1 Defining Differences of the Three States
 
 **Start with the particle model.** A particle can be an atom, a molecule or an ion. To identify a state, compare particle spacing, arrangement and motion. During a change of state, the substance is still made of the same particles.
@@ -79,7 +81,7 @@ In a liquid, particles remain close together and can move past one another.
 
 **Structural characteristics**:
 - **Particle separation**: The particles remain close together.
-- **Arrangement**: Particles are close but do not keep a regular crystal-like arrangement.
+- **Arrangement**: Particles are close but have no fixed regular arrangement.
 - **Mode of motion**: Particles move and can slide past one another.
 
 **Macroscopic manifestations**:
@@ -87,19 +89,19 @@ In a liquid, particles remain close together and can move past one another.
 - **Nearly incompressible**: The particles are close together, leaving very little space for compression.
 
 ### 1.1.3 Gas
-*Syllabus 1.1.1 / 1.1.2 (Core)*
+*Syllabus 1.1.1 / 1.1.2 (Core); the check at the end of this section also touches 1.1.3 (Core) and 6.1.1 (Core)*
 
 Gas particles are much farther apart than in a liquid. In the simple gas model, attractions between them have little effect on their motion.
 
 **Structural characteristics**:
 - **Particle separation**: The particles are much farther apart than in liquids or solids.
-- **Arrangement**: **Completely disordered**—particles are randomly distributed anywhere in space, with no ordered structure whatsoever.
+- **Arrangement**: Disordered in the simple gas model—particles are randomly distributed throughout the space available to them, with no fixed regular arrangement.
 - **Mode of motion**: Particles move rapidly in random directions. Between collisions they travel approximately in straight lines and may change direction after a collision.
 
 **Macroscopic manifestations**:
 - **No fixed shape, no fixed volume**: A gas fills the space available to it in a closed container.
 - **Highly compressible**: Because there is extensive empty space between particles, applying pressure can dramatically reduce gas volume.
-- **Low density**: Compared with the same substance as a solid or liquid under ordinary conditions, a gas has fewer particles per unit volume and generally less mass per unit volume. Particle number density counts particles; mass density is mass divided by volume.
+- **Low density**: Compared with the same substance as a solid or liquid under ordinary conditions, a gas has fewer particles per unit volume and generally less mass per unit volume. Particle number density counts particles; mass density is mass divided by volume. Particle counts alone cannot compare mass densities of different substances.
 
 ---
 
@@ -152,8 +154,7 @@ See §§1.9–1.10 for the particle explanation and the effects of humidity and 
 </details>
 
 ## 1.3 Deep Interpretation of Heating and Cooling Curves
-
-**Syllabus 1.1.5 (Supplement).** Explain changes of state using the particle model and interpret heating and cooling curves.
+*Syllabus 1.1.5 (Supplement): explain changes of state using the particle model and interpret heating and cooling curves*
 
 ![Temperature against time for heating and cooling. Heating passes through M then B. Cooling passes through B then M.](assets/images/topic1-state-change-curves.png)
 
@@ -192,7 +193,7 @@ A heating curve shows how **temperature changes with time or energy supplied dur
 ### 1.3.2 Cooling Curve
 *Syllabus 1.1.5 (Supplement)*
 
-A cooling curve follows the phase changes in reverse order. A steeper downward slope shows a faster drop in temperature. During cooling within one state, a sample with greater thermal capacity cools more slowly at the same rate of energy loss.
+A cooling curve follows the phase changes in reverse order. A steeper downward slope shows a faster drop in temperature. **Extension (optional):** during cooling within one state, a sample with greater thermal capacity cools more slowly at the same rate of energy loss (thermal capacity is not a Topic 1 syllabus clause).
 
 **Five stages**:
 1. **Gas cooling.** The sample transfers energy to the surroundings. Average particle kinetic energy and temperature fall.
@@ -215,9 +216,9 @@ A cooling curve follows the phase changes in reverse order. A steeper downward s
 **Paper 2 practice.** In May/June 2025 Paper 22 Q2, reject any graph whose trace never rises above the boiling plateau or whose condensation plateau is at a different temperature from the boiling plateau. The freezing plateau is lower.
 
 ### 1.3.3 Measuring a Heating and Cooling Curve — Stearic Acid
-*Syllabus 1.1.5 (Supplement: particle explanation and theory); AO3 (Papers 5 and 6: experimental recording and interpretation, pp. 41–42)*
+*Syllabus 1.1.5 (Supplement: particle explanation and theory); extension/optional (experimental application, AO3; stearic acid details are outside the Topic 1 clauses)*
 
-Record time / s, temperature / °C and observed state for the solid–liquid transition. Supercooling (liquid remaining below its freezing point before solidifying), delayed heat transfer and sample composition can alter a measured plateau. Stearic acid is an example: its formula and exact melting point are not required for this skill.
+**Extension (optional).** Record time / s, temperature / °C and observed state for the solid–liquid transition. Supercooling (liquid remaining below its freezing point before solidifying), delayed heat transfer and sample composition can alter a measured plateau. Stearic acid is an example: its formula and exact melting point are not required for this skill.
 
 
 **Aim**: record the temperature of stearic acid as it is heated and then cooled, and locate the melting and freezing plateaus on the curve.
@@ -253,6 +254,13 @@ Use this simulated cooling record to estimate the freezing temperature and give 
 <p>About 69 °C. The sample is still partly liquid at 120 s and solid at 150 s, so freezing finishes after 120 s and by 150 s. On the plateau, energy transfers to the surroundings as the particles rearrange. Temperature and average particle kinetic energy stay approximately constant.</p>
 </details>
 
+**P4-style practice｜Boiling plateau.** A pure substance is heated at constant pressure until it boils and continues boiling for 4 minutes. Explain, in terms of kinetic particle theory: (a) why the temperature stays constant while some liquid remains; (b) why the temperature rises again after all the liquid has boiled.
+
+<details class="note">
+<summary>Answer and mark points</summary>
+<p>(a) The energy supplied overcomes attractions between particles so that they separate into the gas and does not increase their average kinetic energy (1 mark). The temperature therefore stays constant (1 mark). (b) Once all the substance is gaseous, the energy supplied increases the average kinetic energy of the particles, so the temperature rises again (1 mark).</p>
+</details>
+
 ## 1.4 Deep Principles of Gas Volume, Temperature, and Pressure
 
 **Core trends.** For a fixed amount of gas, at constant pressure its volume increases on heating and decreases on cooling. At constant temperature its volume decreases as pressure increases and increases as pressure decreases.
@@ -264,7 +272,7 @@ All three comparisons keep the particle count fixed. **Pressure** is force per u
 
 | Fixed condition | Change | Particle explanation and result |
 |---|---|---|
-| External pressure (movable piston) | Raise the temperature | Faster particles initially raise the internal pressure above the external pressure. The piston moves out until the pressures balance. The same number of particles occupies a larger volume, so their average separation increases. |
+| External pressure (movable piston) | Raise the temperature | Faster particles. For very slow, quasi-static heating the internal pressure stays essentially equal to the constant external pressure: the piston moves out and the volume increases to maintain the balance (with rapid heating the internal pressure can briefly exceed the external pressure and push the piston out). The same number of particles occupies a larger volume, so their average separation increases. |
 | Temperature | Increase the external pressure | The piston moves in. The average separation decreases and the particles strike a given area of wall more often. The pressure rises to match the new external pressure. Average kinetic energy stays the same at the same temperature. |
 | Volume (rigid container; model application) | Raise the temperature | Faster particles strike the same area of wall more often and typically more strongly. Pressure rises, but volume cannot change. |
 
@@ -280,6 +288,16 @@ All three comparisons keep the particle count fixed. **Pressure** is force per u
 <details class="note">
 <summary>Answer</summary>
 <p>Volume and average separation increase. Average particle speed stays the same, and collisions with a given area of wall become less frequent. Collisions with the container walls exert gas pressure.</p>
+</details>
+
+**P4-style practice｜Gas volume and pressure.**
+
+1. A fixed amount of gas is sealed behind a movable piston under constant external pressure. The gas is heated slowly and allowed to settle. Describe how the volume changes and explain this in terms of particle motion and average separation.
+2. At constant temperature, the external pressure on the gas is increased and the gas is allowed to settle. Describe how the collision frequency on a given area of the container wall changes and explain why.
+
+<details class="note">
+<summary>Answer and mark points</summary>
+<p>1. Volume increases (1 mark): heating raises the average kinetic energy and speed of the particles; the piston moves out and the volume increases, so the average separation increases while the internal pressure stays equal to the constant external pressure (1 mark).<br>2. The collision frequency on a given area of wall increases (1 mark): average particle speed is unchanged at constant temperature, but the volume decreases and the particles become closer together, so more particles strike the same area of wall in a given time until the internal pressure equals the new external pressure (1 mark).</p>
 </details>
 
 ## 1.5 Deep Principles of Diffusion
@@ -298,7 +316,7 @@ Diffusion is the net movement of particles from higher to lower concentration du
 Relative molecular mass Mᵣ is the sum of the relative atomic masses in a molecule (see Topic 3 §3.2). Compare gases at the same temperature under otherwise similar conditions.
 
 
-At the same temperature, gas particles have the same average translational kinetic energy, so the gas with the smaller $M_r$ moves at a higher average speed and therefore diffuses faster.
+At the same temperature and pressure in the same apparatus, gas particles have the same average translational kinetic energy, so the gas with the smaller $M_r$ moves at a higher average speed and therefore diffuses faster.
 
 In the classic diffusion experiment with two reacting gases, the position of the visible reaction zone depends on which gas travels faster. For example, if NH$_3$ and HCl diffuse toward each other from opposite ends, the white smoke of NH$_4$Cl forms closer to the HCl side because NH$_3$ is lighter and travels faster:
 
@@ -314,13 +332,26 @@ In the stated two-gas demonstration, the faster-diffusing gas travels further fr
 </details>
 
 ### 1.5.3 Other Factors Affecting Diffusion Rate
-*Optional applications of 1.2.1 / 1.2.2, not a separate syllabus list.*
+*Syllabus No separate clause: optional applications (linked to 1.2.1 / 1.2.2)*
 
 Other conditions being comparable, heating raises average particle **speed**. In the same system a greater **concentration gradient** (change in concentration per unit distance) can increase net transfer per unit time without making an individual particle faster. **Mean free path** is the average distance travelled between collisions; the mass density of the medium alone does not rank different diffusion systems.
+
+**P2-style multiple choice｜Direction of net diffusion.** Cotton wool soaked in concentrated ammonia solution is placed at one end of a long glass tube, and cotton wool soaked in concentrated hydrochloric acid at the other. Which statement about the motion of the gas particles in the tube is correct?
+
+- A. Particles of both gases move only from higher to lower concentration and stop moving once the concentration is uniform.
+- B. Particles of both gases are always in random motion; in a region near either end, the average net movement is from higher to lower concentration.
+- C. Once the gas concentration is uniform, net diffusion continues and the white ring keeps moving towards the centre of the tube.
+- D. At room temperature gas particles only vibrate about fixed positions and start to move only when heated.
+
+<details class="note">
+<summary>Answer</summary>
+<p>B. Gas particles are always in random motion and still cross any boundary after the concentration is uniform, but the net transfer of particles is zero on average (so A and C are wrong). D is wrong: gas particles move rapidly at room temperature.</p>
+</details>
 
 ---
 
 ## 1.6 Fundamental Assumptions of the Theory
+*Syllabus No separate clause: basic assumptions of kinetic particle theory, underpinning 1.1.1 / 1.1.2 (Core), 1.1.5 / 1.1.6 (Supplement) and 1.2.1 (Core)*
 
 Kinetic Particle Theory is a microscopic model built on the following five basic assumptions:
 
@@ -328,48 +359,56 @@ Kinetic Particle Theory is a microscopic model built on the following five basic
 2. **Particles are always moving**: solid particles vibrate about fixed positions. Particles in liquids and gases can move from place to place.
 3. **Particles can attract one another**: In the course model the attraction generally weakens with separation, helping to explain solids, liquids and changes of state.
 4. **Average kinetic energy increases with temperature**: in the particle model, heating within one state makes particle motion more vigorous.
-5. **Gaps exist between particles**: The differences in interparticle distances across states are enormous
+5. **Gaps exist between particles**: Particles in gases are much farther apart than those in solids and liquids.
 
 **Optional model detail.** At sufficiently small separation repulsion can dominate. The range and balance of forces are not required for a description of the three states.
 
 ## 1.7 Comparison of Particle Behavior in Each State
+*Syllabus 1.1.1 / 1.1.2 (Core)*
 
 | Feature | Solid | Liquid | Gas |
 |---------|-------|--------|-----|
-| Particle separation | Close together | Close together | Far apart |
-| Particle arrangement | Regular in the model | No fixed regular arrangement | Randomly distributed |
-| Particle motion | Vibrate about fixed positions | Move randomly and can slide past one another | Fast random motion |
+| Particle separation | Close together | Close together (MS: `touching`) | Far apart (MS: `apart`) |
+| Particle arrangement | Regular in the model (MS: `uniform`) | No fixed regular arrangement (MS: `random`) | Randomly distributed |
+| Particle motion | Vibrate about fixed positions (MS: `vibrate`) | Move randomly and can slide past one another (MS: `random`) | Fast random motion |
 | Role of attractions | Hold particles near fixed positions | Keep particles close while they move past one another | Small effect in the simple gas model |
 
-> October/November 2025 Paper 42 (`0620_w25_qp_42`) Q1(a) gives a partly completed table. Fill the six missing cells across separation, arrangement and motion. The mark scheme (`0620_w25_ms_42`) gives three marks for the item and uses entries such as `uniform` for solid arrangement and `vibrate` for solid motion.
+> October/November 2025 Paper 42 (`0620_w25_qp_42`) Q1(a) gives a partly completed table and asks you to fill the six missing cells across particle separation, arrangement and motion (3 marks). Q1(b) asks you to name each physical change (melting, condensing/condensation, dissolving). The mark scheme (`0620_w25_ms_42`) uses these words for the six missing cells: solid arrangement `uniform`, solid motion `vibrate`; liquid separation `touching`, liquid arrangement `random`, liquid motion `random`; gas separation `apart`. Phrases such as `Regular in the model`, `Close together` and `Far apart` are descriptive synonyms; use the mark-scheme words in answers.
 
 ## 1.8 Application of the Theory—Explaining Macroscopic Phenomena
+*Syllabus 1.1.1 / 1.1.2 (Core)*
 
 ### Why do solids have fixed shapes?
+*Syllabus 1.1.1 / 1.1.2 (Core)*
 
 Attractions hold particles near fixed positions, so the solid maintains a fixed shape.
 
 ### Why can liquids flow?
+*Syllabus 1.1.1 / 1.1.2 (Core)*
 
 The kinetic energy of liquid particles is sufficient to partially overcome attractive forces, allowing particles to slide and move among neighboring particles. However, attractive forces are still strong enough to prevent particles from flying apart (maintaining constant volume).
 
 ### Why do gases fill containers?
+*Syllabus 1.1.1 / 1.1.2 (Core)*
 
 Gas particles move freely through the available space. Their continuous collisions with the container walls produce gas pressure.
 
 ---
 
 ## 1.9 Microscopic Mechanism of Evaporation
+*Syllabus 1.1.3 (Core: evaporation) + 1.1.5 (Supplement: particle explanation of evaporation)*
 
-**Supplement 1.1.5.** Particles with more kinetic energy at the surface are more likely to escape into the gas. Without enough replacement energy, the liquid left behind can cool.
+Particles with more kinetic energy at the surface are more likely to escape into the gas. Without enough replacement energy, the liquid left behind can cool.
 
 **Optional application.** With other conditions fixed, warming or a larger exposed surface can increase net evaporation. Moving air removes nearby vapour; for water, more humid air allows more particles to return and can slow net evaporation.
 
 ## 1.10 Evaporative Cooling Effect
+*Syllabus 1.1.3 (Core) + 1.1.5 (Supplement); optional application*
 
 **Optional example.** Evaporating sweat takes energy from skin. At the same air temperature and wind speed, drier air can favour net evaporation and allow more cooling.
 
 ## 1.11 Answer Templates and Common Confusions (States of Matter and Diffusion)
+*Syllabus 1.1.1–1.1.4 (Core) + 1.1.5 / 1.1.6 (Supplement) + 1.2.1 (Core) / 1.2.2 (Supplement)*
 
 **Three core statements**
 - Solid: particles are close and regularly arranged in the model. They vibrate about fixed positions; the solid has fixed shape and volume.
@@ -381,10 +420,10 @@ Gas particles move freely through the available space. Their continuous collisio
 **Templates**
 1. Why is the temperature constant during melting? — *Energy is used to overcome the forces between the particles and increase their potential energy, not their average kinetic energy, so the temperature does not change.*
 2. Why do melting and boiling absorb energy? — *Energy is transferred to overcome attractions and allow the particles to rearrange or separate.*
-3. Why can a liquid flow? — *Its particles have enough energy to slide past one another, but the forces still hold them together, so the volume stays fixed.*
+3. Why can a liquid flow? — *The kinetic energy of its particles is sufficient to partially overcome attractions so that the particles can slide past one another, but the attractions are still strong enough to prevent them from flying apart, so the volume stays fixed.*
 4. Why can a gas be compressed? — *There is a lot of empty space between the gas particles.*
 5. Why does gas pressure rise when temperature rises at fixed volume? — *The particles move faster, so they hit the container walls more often and more forcefully.*
-6. Why does a gas with a lower Mᵣ diffuse faster? — *At the same temperature gas particles have the same average translational kinetic energy. The molecules with the smaller Mᵣ move faster on average, so the gas spreads faster under comparable conditions.*
+6. Why does a gas with a lower Mᵣ diffuse faster? — *At the same temperature and pressure in the same apparatus, gas particles have the same average translational kinetic energy. The molecules with the smaller Mᵣ move faster on average, so the gas spreads faster.*
 7. Why does the NH₃/HCl ring form nearer the HCl end? — *NH₃ (Mᵣ = 17) is lighter than HCl (Mᵣ = 36.5), so it travels further and the reaction zone is closer to the heavier gas.*
 8. **Explain diffusion.** *Particles move randomly, with net movement from higher to lower concentration.* October/November 2025 Paper 42 Q1(c)(i) asks why gases diffuse and awards one mark for saying that particles move. Q1(c)(ii) asks what determines their relative rates at constant temperature. Its one-mark answer is *relative molecular mass*.
 9. **Deduce the state at the given temperature and pressure.** Give the state and compare the temperature with the melting and boiling points. For a pure substance exactly at a transition temperature, use the process or observations to decide; the temperature alone cannot tell you that the sample is wholly in one state.
@@ -397,15 +436,17 @@ Gas particles move freely through the available space. Their continuous collisio
 
 ## Paper 2 / Paper 4 Question Types
 
-> Papers 2 and 4 are both Extended. Core and Supplement labels refer to content in the 0620 (2026–2028) syllabus. Use the table to practise recognising what a question asks and structuring your answer.
+> Papers 2 and 4 are both Extended. Core and Supplement labels refer to content in the 0620 (2026–2028) syllabus. The table is checked against the past-paper bank used for these notes (six Paper 2 and seventeen Paper 4 papers; see also the note on Paper 3 below). "Not seen in the bank" means only that no matching question was found in this bank, not that the question type never occurs. Use the table to practise recognising what a question asks and structuring your answer.
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Compare the given temperature with melting and boiling points to identify the state, or use the state to infer a possible melting or boiling point (Core 1.1.1–3) | Describe particle separation, arrangement and motion in all three states. For example, solid particles vibrate about fixed positions (Core 1.1.2) |
-| Infer the state or change of state from the arrangement, motion or change in particle count in equal volumes (Core 1.1.2–3) | Explain changes of state using particle attractions, separation and energy. As a pure substance boils at constant pressure, it absorbs energy while mean kinetic energy stays constant (Supplement 1.1.5) |
-| Identify heating or cooling and the initial state and temperature before naming a plateau. For one plateau see the cooling check in §1.3.3 (Supplement 1.1.5) | Explain the states and energy transfers on slopes and plateaux. Two phases can coexist on a plateau; a temperature reading alone does not show that the transition is complete (Supplement 1.1.5) |
-| Identify which variable is held constant, then predict how changing temperature or pressure affects gas volume (Core 1.1.4) | Explain volume changes using particle motion and separation. For example, when a gas is heated at constant pressure, it expands and the average particle separation increases (Supplement 1.1.6) |
-| Identify the direction of net diffusion (Core 1.2.1) and compare gas diffusion rates using $M_r$ under the same conditions (Supplement 1.2.2) | Use random motion to explain net diffusion from higher to lower concentration (Core 1.2.1) and explain how $M_r$ affects the diffusion rate of a gas (Supplement 1.2.2) |
+| Compare the given temperature with melting and boiling points to identify the state (Core 1.1.1–3; in the bank: `0620_w24_qp_22` Q1). Inferring a melting or boiling point range from a known state: not seen in the bank for Paper 2 | Describe particle separation, arrangement and motion in the three states (Core 1.1.2; in the bank: `0620_w25_qp_42` Q1(a), with mark-scheme words such as `uniform` for solid arrangement and `vibrate` for solid motion). Q1(b) of the same paper names physical changes (melting and condensing/condensation are Core 1.1.3; dissolving is Core 6.1.1) |
+| Infer the state or change of state from particle arrangement, motion, or changes in spacing and energy during a change of state (Core 1.1.2–3; in the bank: `0620_s26_qp_22` Q1, `0620_s24_qp_21` Q2, `0620_s26_qp_21` Q2). Change in particle count in equal volumes: not seen in the bank for Paper 2 | Explain changes of state using particle attractions, separation and energy; a pure substance absorbs energy on the boiling plateau at constant pressure while mean kinetic energy stays constant (Supplement 1.1.5). Not seen in the bank for Paper 4 (`0620_w25_qp_42` Q1(a)(b) only completes a table and names changes) |
+| Identify heating or cooling and the initial state and temperature before naming a plateau (Supplement 1.1.5; in the bank: `0620_s25_qp_22` Q2). A "single plateau" cooling question is not seen in the bank for Paper 2 (the cooling check in §1.3.3 uses simulated data) | Explain the states and energy transfers on slopes and plateaux; two phases can coexist on a plateau, so a temperature reading alone does not show that the transition is complete (Supplement 1.1.5). Not seen in the bank for Paper 4 |
+| Identify which variable is held constant, then predict how changing temperature affects gas volume (Core 1.1.4; in the bank: `0620_m26_qp_22` Q1, `0620_s24_qp_21` Q1); explain changes in gas pressure or volume using particle motion, collisions and average kinetic energy (Supplement 1.1.6; in the bank: `0620_w24_qp_22` Q2, `0620_s26_qp_21` Q3, `0620_s26_qp_22` Q2). A direct "pressure → volume" question is not seen in the bank for Paper 2 | Explain volume changes using particle motion and separation, for example a gas expanding on heating at constant pressure and the average particle separation increasing (Supplement 1.1.6, involving the Core 1.1.4 trend). Not seen in the bank for Paper 4 |
+| Compare gas diffusion rates using $M_r$ under the same conditions (Supplement 1.2.2; in the bank: `0620_m26_qp_22` Q2, `0620_s24_qp_21` Q3). Direction of net diffusion: not seen in the bank for Paper 2 | Describe, in terms of particles, why gases diffuse (Core 1.2.1; `0620_w25_qp_42` Q1(c)(i) MS: `motion / movement of particles`, 1 mark); state what determines the relative rate of diffusion of gases at constant temperature (Supplement 1.2.2; Q1(c)(ii) MS: `relative molecular mass`, 1 mark). The mark scheme does not require "random" or "higher to lower concentration" for these two parts; that explanatory mark point appears in the Paper 3 note below |
+
+> **Note on Paper 3 (Core 1.2.1).** This table lists Papers 2 and 4 only. The only Paper 3 paper in the bank is `0620_s24_qp_31`; its Q6(f) is a three-mark diffusion question, and the mark scheme (`0620_s24_ms_31`) includes diffusion, particle motion/collisions/travel, random motion/in every direction, particles spreading and mixing, particles hitting the filter paper, and movement from higher to lower concentration. There are no Paper 1 or Paper 5 papers in the bank, and Paper 6 has no Topic 1 question.
 
 ---
 

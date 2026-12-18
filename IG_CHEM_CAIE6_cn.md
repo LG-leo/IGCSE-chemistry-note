@@ -8,6 +8,8 @@
 2. **Supplement · 用模型解释。** 速率题用碰撞频率和活化能，动态平衡用正逆反应速率相等。分别判断反应速率、平衡位置和最后生成的量。
 3. **Supplement · 迁移到陌生反应。** 每次只分析一个变化，按题意找气体系数、正反应的吸放热方向或氧化数变化作为依据。
 
+**编号说明。** 本笔记的小节号为内部编号，不是考纲条款号；每小节对应的考纲条款见标题下的斜体考纲标注。
+
 ## 6.1 物理变化与化学变化 (Physical and Chemical Changes)
 
 **Core · 看有没有生成新物质。** 冰融化时，水由固态变为液态，粒子的排列和运动改变，仍是 H₂O，所以是物理变化。碳酸钙与稀盐酸反应生成二氧化碳等新物质，所以是化学变化。
@@ -21,10 +23,13 @@
 **Core 先练描述。** 在其他条件相同的情况下，提高浓度、压缩反应气体、增大固体表面积、升高温度或加入催化剂都可以加快速率。酶是生物催化剂。催化剂在反应结束时保持不变。先用曲线的陡峭程度或达到相同读数所需的时间比较快慢，下一节再解释原因。
 
 ### 6.2.1 碰撞理论的深度原理 (The Deep Principles of Collision Theory)
+*考纲 6.2.5（Supplement）*
 
 **Supplement。** 反应粒子必须碰撞，且碰撞粒子至少要有活化能 $E_a$ 才可能发生反应。解释一种条件的作用时，判断它改变了单位体积粒子数、碰撞频率、粒子动能，还是活化能。速率加快意味着单位时间内有效碰撞次数增加。
 
 ### 6.2.2 各因素影响速率的微观机理深度解析 (In-Depth Mechanistic Analysis of Factors Affecting Rate)
+*考纲 6.2.1–6.2.2（Core）+ 6.2.6–6.2.7（Supplement）*
+
 #### （1）浓度 — 频率维度
 浓度增大 = 单位体积内的**粒子数密度**增大。
 Increasing concentration = increasing the **number density** of particles per unit volume.
@@ -34,24 +39,24 @@ Increasing concentration = increasing the **number density** of particles per un
 压强的本质是气体粒子对容器壁的撞击力。增大压强（体积减小）$\rightarrow$ 粒子间距缩小 $\rightarrow$ 单位体积内粒子数增加 $\rightarrow$ 与增大浓度等效。
 The essence of pressure is the impact of gas particles on container walls. Increasing pressure (decreasing volume) $\rightarrow$ particle spacing decreases $\rightarrow$ number of particles per unit volume increases $\rightarrow$ equivalent to increasing concentration.
 $$P \propto \frac{n}{V}$$
-即对于气体，压强与粒子数密度成正比。
-For gases, pressure is directly proportional to particle number density.
+即同温下（同种气体），气体的压强与粒子数密度成正比。
+At the same temperature (for the same gas), pressure is directly proportional to particle number density.
 #### （3）表面积（固体）— 暴露维度
 固体反应时，只有**表面粒子**可与其他反应物接触。增大表面积意味着：
 - 更多原子/离子暴露在反应界面上
-- 碰撞概率增大
+- 单位时间内碰撞次数（碰撞频率）增大
 - 但对于固体内部粒子，它们被晶格束缚，无法参与反应，直到表层反应完毕
 When solids react, only **surface particles** can come into contact with other reactants. Increasing surface area means:
 - More atoms/ions are exposed at the reaction interface
-- Increased collision probability
+- More collisions per unit time (increased collision frequency)
 - However, particles inside the solid are bound by the lattice and cannot participate in the reaction until the surface layer has reacted
 粉粹固体（颗粒变小）$\rightarrow$ 总表面积与**颗粒尺寸成反比**（$\propto 1/d$）$\rightarrow$ 表面暴露的粒子更多 $\rightarrow$ 速率加快。
 Crushing a solid into smaller pieces $\rightarrow$ total surface area is **inversely proportional to particle size** ($\propto 1/d$) $\rightarrow$ more particles are exposed at the surface $\rightarrow$ rate increases.
 #### （4）温度 — 能量维度（最关键）
 温度对速率的影响是**深层的能量效应**，包含两个层面的改变：
 Temperature's effect on rate is a **deep energy effect**, encompassing two levels of change:
-**层面一**：粒子平均动能增大 $\rightarrow$ 运动速度加快 $\rightarrow$ 碰撞频率增大（线性影响）
-**Level One**: Average particle kinetic energy increases $\rightarrow$ particles move faster $\rightarrow$ collision frequency increases (linear effect)
+**层面一**：粒子平均动能增大 $\rightarrow$ 运动速度加快 $\rightarrow$ 碰撞频率增大（单位时间内碰撞次数增多）
+**Level One**: Average particle kinetic energy increases $\rightarrow$ particles move faster $\rightarrow$ collision frequency increases (more collisions per unit time)
 **层面二**：更多粒子获得 $\geq E_a$ 的能量 $\rightarrow$ 达到活化能的碰撞比例增大
 **Level Two**: More particles acquire energy $\geq E_a$ $\rightarrow$ a greater proportion of collisions meet the activation energy
 #### （5）催化剂 — 路径改变维度
@@ -61,15 +66,15 @@ $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With
 **催化剂的关键特性**：
 - 反应前后**化学组成不变**
 - 不改变**平衡位置**（同时加快正逆反应速率）
-- **具有选择性**——不同催化剂催化不同反应
-- **可被毒化**——某些杂质吸附在催化剂表面使其失活
+- **具有选择性**（拓展／选读）——不同催化剂催化不同反应
+- **可被毒化**（拓展／选读）——某些杂质吸附在催化剂表面使其失活
 **Key characteristics of catalysts**:
 - **Chemical composition unchanged** before and after the reaction
 - **Do not change the equilibrium position** (they accelerate forward and reverse reactions equally)
-- **Exhibit selectivity** — different catalysts catalyze different reactions
-- **Can be poisoned** — certain impurities adsorb onto the catalyst surface, rendering it inactive
-关于**酶 (Enzymes)** 作为生物催化剂：酶具有高度专一性（底物与酶的活性位点**锁钥模型**或**诱导契合模型**），酶的最适温度和最适 pH 由酶蛋白结构的热稳定性决定，超出最适条件会导致酶的**变性（denaturation）**——酶的三维结构不可逆破坏，活性丧失。
-Regarding **enzymes** as biological catalysts: enzymes exhibit high specificity (lock-and-key model or induced-fit model for substrate binding to the active site). The optimum temperature and optimum pH of an enzyme are determined by the thermal stability of the enzyme protein's three-dimensional structure. Exceeding the optimal conditions leads to enzyme **denaturation** — irreversible destruction of the enzyme's three-dimensional structure and loss of activity.
+- **Exhibit selectivity** (Extension optional) — different catalysts catalyze different reactions
+- **Can be poisoned** (Extension optional) — certain impurities adsorb onto the catalyst surface, rendering it inactive
+**拓展／选读：酶（Enzymes）。** 酶是生物催化剂，具有高度专一性（底物与酶活性位点通过**锁钥模型**或**诱导契合模型**结合）。酶有最适温度和最适 pH：温度过高会破坏酶蛋白的三维结构，导致不可逆的**变性（denaturation）**而失活；pH 偏离最适值会改变活性位点相关基团的带电状态和构象，从而降低活性。
+**Extension (optional): Enzymes.** Enzymes are biological catalysts with high specificity (substrate binding at the active site by the **lock-and-key** or **induced-fit** model). Each enzyme has an optimum temperature and an optimum pH: too high a temperature destroys the protein's three-dimensional structure, causing irreversible **denaturation** and loss of activity; a pH away from the optimum changes the charges and conformation at the active site and lowers activity.
 
 **各因素的共同链条**：浓度、压强或表面积的变化改变的是**碰撞频率**；升温也会增加碰撞频率。温度的变化或加入催化剂会改变**能量 $\geq E_a$ 的碰撞比例**（即有效碰撞比例）——两者最终都改变反应**速率**。
 The **chain for every factor**: a change in concentration, pressure or surface area alters the **frequency of collisions**, while a change in temperature or the addition of a catalyst alters the **proportion of collisions with energy $\geq E_a$** — either way the **rate** changes.
@@ -82,7 +87,10 @@ The **chain for every factor**: a change in concentration, pressure or surface a
 | 升温 | 增加 | 增加 |
 | 同温下加入催化剂 | 课程模型中基本不变 | 增加，因为新途径的活化能更低 |
 
+> 答题措辞：写“碰撞频率增大/减小”或“单位时间内碰撞次数增多/减少”；评分表忽略“碰撞概率增大/变小”“碰撞变少”等说法，也不要写与容器壁的碰撞。
+
 ### 6.2.3 测量速率和读图 (Measuring and Reading Rates)
+*考纲 6.2.3–6.2.4（Core）+ 6.2.8（Supplement）*
 
 - **累计气体体积**随时间增加，用气体注射器记录。若用排水法，气体需难溶于水。
 - **剩余质量**随气体逸出而下降，用天平记录。若量的是氢气等质量很小的气体，优先考虑量体积，因为失重可能小到难以可靠测量。
@@ -93,21 +101,24 @@ The **chain for every factor**: a change in concentration, pressure or surface a
 
 | 方法 | 测量量 | 适用反应 | 仪器 | 优点 | 局限 |
 |---|---|---|---|---|---|
-| **质量损失法** | 体系质量减少 | 有气体逸出（Mg+酸、CaCO₃+酸） | 电子天平 + 棉花团 | 简单直观，可连续读数 | 气体逸出快时读数困难；受空气浮力影响 |
+| **质量损失法** | 体系质量减少 | 有气体逸出（Mg+酸、CaCO₃+酸） | 电子天平 + 棉花团 | 简单直观，可连续读数 | 读数时间间隔过大时无法确定精确终点；气体逸出快时读数困难；质量变化小时读数误差大 |
 | **气体体积法** | 气体体积增加 | 有气体生成（Mg+酸） | 气体注射器 / 排水集气 | 可量质量很小的气体 | 装置可能漏气。排水法要求气体难溶于水 |
 | **浊度/颜色法** | 沉淀形成或颜色变化 | 硫代硫酸钠+酸（硫沉淀）；碘+淀粉（褪色） | 秒表 + 比色 | 适合沉淀反应 | 终点判断主观 |
 | **消失标记法（十字法）** | 沉淀遮住十字所需时间 | Na₂S₂O₃ + HCl（S 沉淀） | 白纸画十字 + 秒表 | 简单、低成本 | 只能测单次时间点，需多次重复 |
 
 | Method | Quantity measured | Suitable reactions | Apparatus | Advantages | Limitations |
 |---|---|---|---|---|---|
-| **Mass loss method** | Decrease in system mass | Reactions with gas escaping (Mg + acid, CaCO₃ + acid) | Electronic balance + cotton wool | Simple and intuitive; continuous readings | Difficult to read when gas escapes quickly; affected by air buoyancy |
+| **Mass loss method** | Decrease in system mass | Reactions with gas escaping (Mg + acid, CaCO₃ + acid) | Electronic balance + cotton wool | Simple and intuitive; continuous readings | Time intervals that are too large make the exact end-point hard to know; difficult to read when gas escapes quickly; small mass changes give large reading errors |
 | **Gas volume method** | Increase in gas volume | Gas-producing reactions (Mg + acid) | Gas syringe or collection over water | Sensitive even with light gases | Gas can leak. Collection over water requires low solubility |
 | **Turbidity/colour method** | Precipitate formation or colour change | Sodium thiosulfate + acid (sulfur precipitate); iodine + starch (decolourisation) | Stopwatch + colour comparison | Suitable for precipitation reactions | End-point judged subjectively |
 | **Disappearing cross method** | Time for precipitate to obscure a cross | Na₂S₂O₃ + HCl (S precipitate) | Paper with cross + stopwatch | Simple; low cost | Measures single time points only; needs repeats |
 **选择原则**：测量量必须与该反应中某种反应物/产物浓度的变化**单调相关**且可实时观测；浑浊反应优先用十字法，产气反应优先用注射器法。
 **Selection principle**: the quantity measured must be **monotonically related** to the concentration change of a reactant/product and observable in real time; use the disappearing cross for turbidity reactions and the gas syringe for gas-producing reactions.
 
+**评价质量损失法。** 若表格每隔 30 s 才记录一次质量，读数时间间隔过大，无法确定反应恰好停止的时刻（0620/43 Oct–Nov 2024 Q5(a)(iii)）。
+
 ### 6.2.4 典型速率实验的详细操作与设计
+*考纲 6.2.3–6.2.4（Core）+ 6.2.8（Supplement）*
 
 #### （一）盐酸与大理石（$\text{CaCO}_3$）反应——气体体积法
 
@@ -125,16 +136,16 @@ The **chain for every factor**: a change in concentration, pressure or surface a
 **装置B——天平法（质量损失法）**：
 锥形瓶（含反应物）置于电子天平上 → 记录质量随时间减少的数据
 - 反应产生的 $\text{CO}_2$ 逸出，体系总质量减小
-- 每分钟记录一次质量读数
-- 注意：锥形瓶口不能塞紧（否则气体无法逸出），可使用带小孔的橡皮塞或塞棉花
+- 按较短的时间间隔记录质量读数；读数间隔过大会使反应终点难以确定
+- 注意：锥形瓶口不能塞紧（否则气体无法逸出），可使用带小孔的橡皮塞或塞棉花（气体须能逸出，液体飞沫不能逸出）
 
 **改变浓度**　保持大理石质量、颗粒大小、温度和盐酸体积不变，改变盐酸浓度。浓度越高，初始速率越大。
 
-**改变表面积**：保持盐酸浓度和体积相同，使用整块大理石、碎块和粉末分别实验。预期：粉末状大理石反应最快。
+**改变表面积**：保持大理石质量、温度、盐酸浓度和体积相同，只改变大理石颗粒的大小，使用整块大理石、碎块和粉末分别实验。预期：粉末状大理石反应最快。
 
 **数据处理与分析**：
 - 在 t = 0 处作切线。气体体积或累计失重取切线斜率，剩余质量取斜率的相反数，得到正的失重速率。
-- 同温同压下，等量 CaCO₃ 在盐酸足量、完全反应且气体全部收集时终体积相同。反应结束时 n(CO₂) = min[n(CaCO₃), n(HCl)/2]。室温常压下固定 0.010 mol CaCO₃，使用 0.010 mol 或 0.020 mol HCl 分别得到 120 cm³ 或 240 cm³ CO₂。平台偏低时先检查限量试剂，再排查漏气。
+- 同温同压下，等量 CaCO₃ 在盐酸足量、完全反应且气体全部收集时终体积相同。反应结束时 n(CO₂) = min[n(CaCO₃), n(HCl)/2]。在 r.t.p.（室温常压，20 °C、1 atm）下固定 0.010 mol CaCO₃，使用 0.010 mol 或 0.020 mol HCl 分别得到 120 cm³ 或 240 cm³ CO₂。平台偏低时先检查限量试剂，再排查漏气。
 
 **画第二条产气曲线。** A、B 用等量的同一限量试剂，B 的反应温度较高。两份气体都在同一温度和压强下量体积。B 初段更陡、更早到平台；两条曲线的终体积相同。如果题问某时刻的瞬时速率，在该时刻作切线，沿切线取两点计算 ΔV/Δt。
 
@@ -147,7 +158,7 @@ The **chain for every factor**: a change in concentration, pressure or surface a
 
 ![较快和较慢的产气曲线最后到达同一体积](assets/images/topic6-rate-curves.png)
 
-**以 H₂O₂ 分解为例。** 初始浓度最高，速率最快；随后 H₂O₂ 浓度下降，碰撞变少；若反应完全，速率降到零时 H₂O₂ 已耗尽。用棉塞瓶称量时，O₂ 离开导致质量下降。升温题分别写粒子平均动能增加、碰撞更频繁、达到活化能的碰撞比例变大。
+**以 H₂O₂ 分解为例。** 初始浓度最高，速率最快；随后 H₂O₂ 浓度下降，碰撞频率降低（单位时间内碰撞次数减少）；若反应完全，速率降到零时 H₂O₂ 已耗尽。用棉塞瓶称量时，O₂ 离开导致质量下降。升温题分别写粒子平均动能增加、碰撞更频繁、达到活化能的碰撞比例变大。
 
 **算一次速率。** 剩余质量在 20 s 内由 52.0 g 降至 51.2 g，平均失重速率是 $(52.0-51.2)/20 = 0.040$ g/s。若 20 s 处切线每 10 s 下降 0.30 g，该时刻的失重速率是 0.030 g/s。考碰撞解释时，可对照 0620/42 Oct–Nov 2024 Q3(e)(iii) 的碰撞频率／能量表。
 
@@ -156,6 +167,8 @@ The **chain for every factor**: a change in concentration, pressure or surface a
 ## 6.3 可逆反应与化学平衡 (Reversible Reactions and Chemical Equilibrium)
 
 ### 6.3.1 可逆性的深度理解 (Deep Understanding of Reversibility)
+*考纲 6.3.1–6.3.2（Core）*
+
 并非所有反应都能进行完全。**可逆反应**的根本特征是反应的正逆两个方向**在相同条件下可同时发生**，反应不能进行到"彻底"，而是趋向于一个**动态平衡**状态。
 Not all reactions proceed to completion. **Reversible reactions** are fundamentally characterized by the fact that the forward and reverse directions **can occur simultaneously under the same conditions**; the reaction does not go to "completion" but instead tends toward a **dynamic equilibrium** state.
 用符号 $\rightleftharpoons$ 表示可逆性，这与通常反应箭头 $\rightarrow$ 有本质区别：
@@ -167,9 +180,16 @@ The symbol $\rightleftharpoons$ represents reversibility, which is fundamentally
 从方程识别两类信息：⇌ 表示反应可逆；若给的是正反应 ΔH，正负号分别表示正反应吸热或放热。
 Read reversibility from the ⇌ arrow. Read whether the forward reaction is endothermic or exothermic from the sign of its ΔH.
 
-**Core · 先写可逆反应的现象。** 加热蓝色 CuSO₄·5H₂O 得白色 CuSO₄。加水恢复蓝色。加热粉红色 CoCl₂·6H₂O 得蓝色 CoCl₂。加水恢复粉红色。用 ⇌ 表示能沿两个方向进行。
+**Core · 先写可逆反应的现象。** 五水合硫酸铜（hydrated copper(II) sulfate）$\text{CuSO}_4\cdot5\text{H}_2\text{O}$ 是蓝色晶体；加热失去结晶水，生成白色的无水硫酸铜（anhydrous copper(II) sulfate）$\text{CuSO}_4$。向白色无水 $\text{CuSO}_4$ 加水，又变回蓝色水合 $\text{CuSO}_4$。六水合氯化钴（hydrated cobalt(II) chloride）$\text{CoCl}_2\cdot6\text{H}_2\text{O}$ 是粉红色晶体；加热生成蓝色的无水氯化钴（anhydrous cobalt(II) chloride）$\text{CoCl}_2$；向蓝色无水 $\text{CoCl}_2$ 加水，又变回粉红色水合 $\text{CoCl}_2$。两个变化都是可逆反应，用 ⇌ 表示：
+$$\text{CuSO}_4\cdot5\text{H}_2\text{O}(s) \rightleftharpoons \text{CuSO}_4(s) + 5\text{H}_2\text{O}(l)$$
+$$\text{CoCl}_2\cdot6\text{H}_2\text{O}(s) \rightleftharpoons \text{CoCl}_2(s) + 6\text{H}_2\text{O}(l)$$
+
+**Core 自测。** (1) 写出蓝色 CuSO₄·5H₂O 受热生成白色无水 CuSO₄ 的方程式，并指出颜色变化。(2) 向白色无水 CuSO₄ 中加水，观察到什么？(3) 写出 CoCl₂·6H₂O 受热分解的方程式。
+参考答案：(1) $\text{CuSO}_4\cdot5\text{H}_2\text{O}(s) \rightleftharpoons \text{CuSO}_4(s) + 5\text{H}_2\text{O}(l)$，蓝色变为白色；(2) 白色变为蓝色，生成蓝色的 CuSO₄·5H₂O；(3) $\text{CoCl}_2\cdot6\text{H}_2\text{O}(s) \rightleftharpoons \text{CoCl}_2(s) + 6\text{H}_2\text{O}(l)$，粉红色变为蓝色。
 
 ### 6.3.2 动态平衡的严格定义 (The Rigorous Definition of Dynamic Equilibrium)
+*考纲 6.3.3（Supplement）*
+
 **封闭系统 (Closed System)** 中，物质不能逸出或进入，但能量可交换。
 In a **closed system**, matter cannot enter or escape, but energy can be exchanged.
 当系统达到**平衡**时，同时满足：
@@ -188,11 +208,13 @@ $$[\text{Reactants}] = \text{constant}, \quad [\text{Products}] = \text{constant
 - In any unit of time, the number of reactant molecules consumed by the forward reaction equals the number of reactant molecules regenerated by the reverse reaction
 
 ### 6.3.3 Le Chatelier 原理的深层逻辑 (The Deep Logic of Le Chatelier's Principle)
+*考纲 6.3.4（Supplement）*
+
 Le Chatelier 原理可表述为：
 Le Chatelier's Principle can be stated as:
-$$ \text{系统受扰动} \rightarrow \text{向抵消扰动方向移动} \rightarrow \text{达到新平衡} $$
-这个原理实质上是**热力学第二定律**在化学平衡中的体现——系统总是趋向于**最小化外界干预的影响**。
-This principle is essentially a manifestation of the **Second Law of Thermodynamics** in chemical equilibrium — the system always tends to **minimize the impact of external intervention**.
+$$ \text{System perturbed} \rightarrow \text{Shifts to counteract perturbation} \rightarrow \text{New equilibrium achieved} $$
+Le Chatelier 原理是对可逆反应平衡移动方向的规律性总结；答题时要写出具体依据（正逆速率不再相等、气体分子数或吸放热方向），不要用“热力学第二定律”等空泛说法代替解释。
+Le Chatelier's principle is a summary of the observed direction of shift in reversible equilibria; answers should give the specific reason (unequal forward and reverse rates, change in the number of gas molecules, or endothermic/exothermic direction) rather than a vague "Second Law" statement.
 **所有预测背后的链条**：条件改变使**正反应与逆反应的速率不再相等**；速率较快的一方就是平衡移动的方向，当两者重新相等时移动停止。
 **The chain behind every prediction**: a change in conditions makes the **forward and reverse rates unequal**; the faster direction is the one the position of equilibrium moves towards, and the movement stops when the two rates are equal again.
 #### （1）温度变化 — 能量层面的扰动
@@ -206,8 +228,8 @@ For a reversible reaction:
 - **Endothermic direction** ($\Delta H > 0$): absorbs energy
 当系统被加热（注入能量），系统通过**偏向吸收能量的方向**来消耗多余能量，即向**吸热方向**移动。反之，降温时系统向**放热方向**移动，释放更多能量以补偿损失。
 When the system is heated (energy is injected), the system **consumes excess energy by shifting toward the direction that absorbs energy**, i.e., toward the **endothermic direction**. Conversely, when cooled, the system shifts toward the **exothermic direction**, releasing more energy to compensate for the loss.
-$$\text{升温} \rightarrow \text{平衡向吸热方向移动} (\Delta H > 0)$$
-$$\text{降温} \rightarrow \text{平衡向放热方向移动} (\Delta H < 0)$$
+$$\text{Heating} \rightarrow \text{Equilibrium shifts toward endothermic direction} (\Delta H > 0)$$
+$$\text{Cooling} \rightarrow \text{Equilibrium shifts toward exothermic direction} (\Delta H < 0)$$
 #### （2）压强变化 — 体积/分子数维度的扰动
 对于气体反应，改变压强本质上是改变系统的**体积约束**。
 For gas reactions, changing pressure is fundamentally about changing the **volume constraint** on the system.
@@ -221,10 +243,10 @@ Define the change in the number of gas molecules: $$\Delta n_g = (c+d) - (a+b)$$
 - If $\Delta n_g < 0$: the forward reaction **decreases the number of gas molecules**
 - If $\Delta n_g > 0$: the forward reaction **increases the number of gas molecules**
 - If $\Delta n_g = 0$: the number of gas molecules does not change
-**增压**时：系统通过偏向**气体分子数更少**的方向来减小压强——在体积压缩的条件下，减少分子数可降低压强。
-**When pressure is increased**: the system shifts toward the direction with **fewer gas molecules** to reduce the pressure — under compression, decreasing the number of molecules lowers the pressure.
-**减压**时：系统向**气体分子数更多**的方向移动——增大体积使更多分子有空间活动。
-**When pressure is decreased**: the system shifts toward the direction with **more gas molecules** — increasing volume gives more molecules space to move.
+**增压**时（如压缩体积）：系统向**气体分子数更少**的一侧移动，以减弱压强增大（即向气体物质的量较少的一侧移动）。
+**When pressure is increased** (e.g. by compressing the gas): the system shifts toward the side with **fewer gas molecules** (fewer moles of gas), which tends to reduce the pressure again and so opposes the increase.
+**减压**时（如增大体积）：系统向**气体分子数更多**的一侧移动，以减弱压强减小（即向气体物质的量较多的一侧移动）。
+**When pressure is decreased** (e.g. by increasing the volume): the system shifts toward the side with **more gas molecules** (more moles of gas), which tends to increase the pressure again and so opposes the decrease.
 **重要注意**：若反应前后气体分子数相等（$\Delta n_g = 0$），压强变化**不影响**平衡位置。
 **Important note**: if the number of gas molecules is equal before and after the reaction ($\Delta n_g = 0$), a change in pressure **does not affect** the equilibrium position.
 #### （3）浓度变化 — 物质比例的扰动
@@ -234,7 +256,7 @@ Increasing the concentration of a substance = disrupting the equilibrium concent
 催化剂**同时且等量**降低正逆反应的活化能，因此同时等比例加快正逆反应速率。它帮助系统**更快达到平衡**，但**不改变平衡位置**（各物质的平衡浓度不变）。
 Catalysts **simultaneously and equally** lower the activation energies of both forward and reverse reactions, thus proportionally accelerating both forward and reverse rates. They help the system **reach equilibrium faster**, but **do not change the equilibrium position** (the equilibrium concentrations of the substances are unchanged).
 
-**先区分压缩瞬间和达到新平衡后。** 将含棕色 NO₂ 的气体压缩时，瞬间相同数目的 NO₂ 分子挤在更小的体积内，颜色加深。随后 N₂O₄(g) ⇌ 2NO₂(g) 的平衡偏向气体物质的量较少的一侧。例如 2HI(g) ⇌ I₂(g) + H₂(g) 两侧气体系数和相等。压缩会使 I₂(g) 的浓度上升、颜色加深，平衡位置保持原样。
+**先区分压缩瞬间和达到新平衡后。** 将含棕色 NO₂ 的气体压缩时，瞬间相同数目的 NO₂ 分子挤在更小的体积内，颜色加深。随后 N₂O₄(g) ⇌ 2NO₂(g) 的平衡偏向气体物质的量较少的一侧。例如 2HI(g) ⇌ I₂(g) + H₂(g) 两侧气体系数和相等。压缩会使紫色 I₂(g) 的浓度上升、颜色加深，平衡位置保持原样。
 
 **水溶液平衡。** 2H⁺(aq) + 2CrO₄²⁻(aq) ⇌ Cr₂O₇²⁻(aq) + H₂O(l)。这个体系没有气体，课程模型下加压不改变平衡位置。加碱时 OH⁻ 与 H⁺ 结合生成水，H⁺ 浓度降低，平衡向左移动。两侧 Cr 的氧化数均为 +6，这个变化不属于氧化还原。
 
@@ -247,6 +269,8 @@ Catalysts **simultaneously and equally** lower the activation energies of both f
 | 移除催化剂 | 无变化 | 降低 |
 
 ### 6.3.4 哈伯法（Haber Process）与接触法（Contact Process）的深层原理 (The Deep Principles of the Haber Process and Contact Process)
+*考纲 6.3.5–6.3.11（Supplement）*
+
 这两个工业过程是**速率与平衡博弈**的经典案例。
 These two industrial processes are classic examples of the **trade-off between rate and equilibrium**.
 #### 哈伯法
@@ -304,17 +328,18 @@ $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 **Safety considerations**: $\text{SO}_2$ is a toxic gas; $\text{SO}_3$ is highly corrosive. Equipment sealing and safety protection are critical. $\text{SO}_3$ cannot be dissolved directly in water (it forms an acid mist that corrodes equipment); instead, it is dissolved in concentrated sulfuric acid to form oleum.
 
 ### 6.3.5 工业催化剂一览 (Industrial Catalysts at a Glance)
+*考纲 6.3.7 / 6.3.10（Supplement）*
 
 | 反应/过程 | 催化剂 | 要点 |
 |---|---|---|
-| 哈伯法（合成氨） | **铁**（Fe） | 降低 $E_a$，使 450 °C 下仍有可接受的速率 |
+| 哈伯法（合成氨） | **铁**（Fe，含少量助催化剂 promoters——拓展／选读） | 降低 $E_a$，使 450 °C 下仍有可接受的速率 |
 | 接触法（$\text{SO}_2 \rightarrow \text{SO}_3$） | **五氧化二钒**（$\text{V}_2\text{O}_5$） | 加快 450 °C 下 $\text{SO}_2$ 的氧化 |
 | 过氧化氢分解（课堂演示） | **二氧化锰**（$\text{MnO}_2$） | 经典演示；$\text{MnO}_2$ 不被消耗 |
 | 生物催化剂 | **酶** | 高效、专一，常温常压下起作用 |
 
 | Reaction / process | Catalyst | Key points |
 |---|---|---|
-| Haber process (ammonia synthesis) | **Iron** (Fe) | Lowers activation energy so an acceptable rate is maintained at 450 °C |
+| Haber process (ammonia synthesis) | **Iron** (Fe, with small amounts of promoters — Extension optional) | Lowers activation energy so an acceptable rate is maintained at 450 °C |
 | Contact process (SO₂ → SO₃) | **Vanadium(V) oxide** (V₂O₅) | Speeds up oxidation of SO₂ at 450 °C |
 | Decomposition of hydrogen peroxide (laboratory demo) | **Manganese(IV) oxide** (MnO₂) | MnO₂ is not consumed |
 | Biological catalysts | **Enzymes** | Highly efficient, specific, work at room temperature and pressure |
@@ -327,6 +352,11 @@ $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 ## 6.4 氧化还原反应（Redox）— 电子转移的宇宙语言 (Redox Reactions — The Universal Language of Electron Transfer)
 
 ### 6.4.1 氧化还原的三重定义体系 (The Triple Definition System of Redox)
+*考纲 6.4.2–6.4.3（Core）+ 6.4.6–6.4.7（Supplement）*
+
+**氧化还原反应同时包含氧化与还原。** 氧化还原反应（redox reaction）中，氧化与还原**同时发生**（simultaneous oxidation and reduction）：一种物质被氧化的同时，必有另一种物质被还原，两者成对出现，不能单独发生。
+**Redox reactions involve simultaneous oxidation and reduction.** One substance is oxidised while another is reduced; the two processes occur together and cannot happen separately.
+
 氧化还原可以沿着**概念发展的历史脉络**分为三个层次，每个层次逐步深入本质：
 Redox can be understood along the **historical development of concepts** in three levels, each progressively penetrating deeper into the essence:
 
@@ -348,7 +378,12 @@ These three levels are not contradictory; they are **progressively more encompas
 1. It does not depend on whether "electron transfer is explicit" — in covalent bond reactions, electrons are not completely transferred, but oxidation numbers can still be assigned
 2. It can identify the redox nature of various types of reactions
 
+**按氧的得失判断（Core）。** 在 $\text{Fe}_2\text{O}_3(s) + 3\text{CO}(g) \rightarrow 2\text{Fe}(s) + 3\text{CO}_2(g)$ 中，$\text{Fe}_2\text{O}_3$ 失去氧，被还原；$\text{CO}$ 得到氧，被氧化。氧化与还原同时发生，所以这是氧化还原反应。
+**Identifying by gain and loss of oxygen (Core).** In $\text{Fe}_2\text{O}_3(s) + 3\text{CO}(g) \rightarrow 2\text{Fe}(s) + 3\text{CO}_2(g)$, $\text{Fe}_2\text{O}_3$ loses oxygen and is reduced, while $\text{CO}$ gains oxygen and is oxidised. Oxidation and reduction occur simultaneously, so this is a redox reaction.
+
 ### 6.4.2 氧化数的确定规则（完整版） (The Complete Rules for Determining Oxidation Numbers)
+*考纲 6.4.1（Core）+ 6.4.9（Supplement）*
+
 氧化数（Oxidation Number / Oxidation State）是一个**形式电荷**的分配工具，并非真实电荷。
 Oxidation Number (Oxidation State) is a **formal charge** assignment tool, not a real charge.
 元素名称后的**罗马数字**表示其氧化数，如 iron(II) 指 $\text{Fe}^{2+}$（+2）、iron(III) 指 $\text{Fe}^{3+}$（+3）；高锰酸钾 potassium manganate(VII) 中的罗马数字表示 Mn 的氧化数为 +7。
@@ -363,18 +398,20 @@ A **Roman numeral** after the element name states its oxidation number, e.g. iro
 **Rule 3**: The **sum** of the oxidation numbers of all atoms in a compound = $0$ (electroneutrality principle).
 **规则4**：多原子离子中所有原子氧化数的**代数和 = 离子电荷**。
 **Rule 4**: The **sum** of the oxidation numbers of all atoms in a polyatomic ion = the charge on the ion.
-**规则5**（优先级规则）：某些元素的氧化数在化合物中相对固定：
+**规则5**（优先级规则；补充规则，超出考纲 6.4.9 的四条规则，属拓展／选读）：某些元素的氧化数在化合物中相对固定：
 - **氧**通常为 $-2$（与氟结合时为 $+2$，过氧化物中为 $-1$）
 - **氢**通常为 $+1$（金属氢化物中为 $-1$，如 $\text{NaH}$）
-**算例——求 $\text{KMnO}_4$ 中 Mn 的氧化数**：设其为 $x$，则 $(+1) + x + 4(-2) = 0$，解得 $x = +7$；故 potassium manganate(VII) 中的罗马数字为 (VII)。
-**Worked example — oxidation number of Mn in $\text{KMnO}_4$:** let it be $x$; then $(+1) + x + 4(-2) = 0$, which gives $x = +7$ — hence potassium manganate(VII).
-**Rule 5** (Priority Rules): Certain elements have relatively fixed oxidation numbers in compounds:
+**Rule 5** (priority rules — a supplementary rule beyond the four rules in syllabus 6.4.9; Extension optional): Certain elements have relatively fixed oxidation numbers in compounds:
 - **Oxygen** is usually $-2$ ($+2$ when combined with fluorine, $-1$ in peroxides)
 - **Hydrogen** is usually $+1$ ($-1$ in metal hydrides, e.g., $\text{NaH}$)
+**算例——求 $\text{KMnO}_4$ 中 Mn 的氧化数**：设其为 $x$，则 $(+1) + x + 4(-2) = 0$，解得 $x = +7$；故 potassium manganate(VII) 中的罗马数字为 (VII)。
+**Worked example — oxidation number of Mn in $\text{KMnO}_4$:** let it be $x$; then $(+1) + x + 4(-2) = 0$, which gives $x = +7$ — hence potassium manganate(VII).
 
 **多原子离子与括号。** Cr₂O₇²⁻ 中所有原子的氧化数之和为 −2。设每个 Cr 为 x，则 2x + 7(−2) = −2，得 x = +6。Al(NO₃)₃ 中，一个 Al³⁺ 由三个 NO₃⁻ 平衡；在单个 NO₃⁻ 中设 N 为 y，有 y + 3(−2) = −1，得 y = +5。
 
 ### 6.4.3 核心方程记忆法 (Core Mnemonic Framework for Electron Transfer in Redox)
+*考纲 6.4.6–6.4.8（Supplement）*
+
 氧化还原中电子转移的总框架：
 $$\text{Loss of Electrons} = \text{Oxidation} \quad (\text{LEO})$$
 $$\text{Gain of Electrons} = \text{Reduction} \quad (\text{GER})$$
@@ -382,6 +419,8 @@ i.e., **LEO the Lion says GER**.
 即 **LEO the Lion says GER**。
 
 ### 6.4.4 氧化剂与还原剂的本质 (The Essence of Oxidising and Reducing Agents)
+*考纲 6.4.11–6.4.13（Supplement）*
+
 $$ \text{Oxidising Agent (Oxidant)} + ne^- \rightarrow \text{Reduced Form} $$
 $$ \text{Reducing Agent (Reductant)} \rightarrow \text{Oxidised Form} + ne^- $$
 **氧化剂**是**电子受体**——它本身就**被还原**。一个物质的氧化能力的强弱取决于其**获得电子的倾向**。
@@ -398,28 +437,38 @@ Key conceptual chain:
 - In a reaction: **the oxidising agent oxidises another substance** and **is itself reduced**; **the reducing agent reduces another substance** and **is itself oxidised**.
 $$ \text{Oxidising agent (OA): } \text{OA} \xrightarrow{\text{receives } e^-} \text{reduced} $$
 $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{oxidised} $$
+**在完整方程式中判断。** 氧化与还原同时发生，因此同一方程式中氧化剂与还原剂成对出现。
+- $\text{Fe}_2\text{O}_3(s) + 3\text{CO}(g) \rightarrow 2\text{Fe}(s) + 3\text{CO}_2(g)$：Fe 的氧化数由 $+3$ 降至 $0$，$\text{Fe}_2\text{O}_3$ 被**还原**，是**氧化剂**；C 的氧化数由 $+2$ 升至 $+4$，$\text{CO}$ 被**氧化**，是**还原剂**。按氧的得失看，$\text{Fe}_2\text{O}_3$ 失氧、$\text{CO}$ 得氧。
+- $\text{Mg}(s) + \text{CuSO}_4(aq) \rightarrow \text{MgSO}_4(aq) + \text{Cu}(s)$（离子方程式：$\text{Mg}(s) + \text{Cu}^{2+}(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{Cu}(s)$）：Mg 由 $0$ 升至 $+2$，失去电子，被**氧化**，是**还原剂**；$\text{Cu}^{2+}$ 由 $+2$ 降至 $0$，得到电子，被**还原**，$\text{CuSO}_4$ 是**氧化剂**。
+- $\text{C}(s) + \text{CO}_2(g) \rightarrow 2\text{CO}(g)$：单质 C 的氧化数由 $0$ 升至 $+2$，被**氧化**，是**还原剂**；$\text{CO}_2$ 中 C 的氧化数由 $+4$ 降至 $+2$，被**还原**，$\text{CO}_2$ 是**氧化剂**。
+**Identifying the agents in a full equation.** Oxidation and reduction occur together, so the oxidising agent and reducing agent appear as a pair in the same equation.
+- $\text{Fe}_2\text{O}_3(s) + 3\text{CO}(g) \rightarrow 2\text{Fe}(s) + 3\text{CO}_2(g)$: the oxidation number of Fe falls from $+3$ to $0$, so $\text{Fe}_2\text{O}_3$ is **reduced** and is the **oxidising agent**; the oxidation number of C rises from $+2$ to $+4$, so $\text{CO}$ is **oxidised** and is the **reducing agent**. In terms of oxygen, $\text{Fe}_2\text{O}_3$ loses oxygen and $\text{CO}$ gains oxygen.
+- $\text{Mg}(s) + \text{CuSO}_4(aq) \rightarrow \text{MgSO}_4(aq) + \text{Cu}(s)$ (ionic equation: $\text{Mg}(s) + \text{Cu}^{2+}(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{Cu}(s)$): Mg rises from $0$ to $+2$ and loses electrons, so it is **oxidised** and is the **reducing agent**; $\text{Cu}^{2+}$ falls from $+2$ to $0$ and gains electrons, so it is **reduced** and $\text{CuSO}_4$ is the **oxidising agent**.
+- $\text{C}(s) + \text{CO}_2(g) \rightarrow 2\text{CO}(g)$: the oxidation number of carbon in the element rises from $0$ to $+2$, so C is **oxidised** and is the **reducing agent**; the oxidation number of carbon in $\text{CO}_2$ falls from $+4$ to $+2$, so $\text{CO}_2$ is **reduced** and is the **oxidising agent**.
 
 ### 6.4.5 常见氧化剂与还原剂的显色反应 (Color Changes of Common Oxidising and Reducing Agents)
-**酸性高锰酸钾 ($\text{KMnO}_4$ / $\text{H}^+$)**：
+*考纲 6.4.10（Supplement）*
+
+**酸化高锰酸钾（acidified $\text{KMnO}_4$ / $\text{H}^+$）**：
 - 紫色 $\text{MnO}_4^- \rightarrow$ 无色 $\text{Mn}^{2+}$
-- $\text{Mn}$ 的氧化数从 $+7 \rightarrow +2$（降低5），被还原
-- 高锰酸钾是**强氧化剂**
-- 颜色变化：**紫色→无色**是氧化还原反应进行的明确指示
-**Acidified potassium manganate(VII) ($\text{KMnO}_4$ / $\text{H}^+$)**:
+- $\text{Mn}$ 的氧化数从 $+7 \rightarrow +2$（降低 5），被还原
+- 酸化高锰酸钾是**强氧化剂**
+- 条件：需在**酸化**条件下使用（通常加稀硫酸），并**逐滴加入/限量**；若 $\text{KMnO}_4$ 过量，溶液仍呈紫色。因此 **紫色→无色** 说明加入的还原剂与酸化 $\text{KMnO}_4$ 发生了氧化还原反应，但不能单凭褪色判断反应进行的程度。
+**Acidified potassium manganate(VII) (acidified $\text{KMnO}_4$ / $\text{H}^+$)**:
 - Purple $\text{MnO}_4^- \rightarrow$ colourless $\text{Mn}^{2+}$
 - Mn oxidation number decreases from $+7 \rightarrow +2$ (decrease of 5), it is reduced
-- Potassium manganate(VII) is a **strong oxidising agent**
-- Color change: **purple $\rightarrow$ colourless** is a clear indication that a redox reaction has occurred
+- Acidified potassium manganate(VII) is a **strong oxidising agent**
+- Conditions: use **acidified** potassium manganate(VII) (usually acidified with dilute sulfuric acid) and add it **dropwise / in limited amount**; if $\text{KMnO}_4$ is in excess the solution stays purple. So **purple → colourless** shows that a redox reaction has occurred with the added reducing agent, but the colour change alone does not tell how far the reaction has gone.
 **碘化钾 ($\text{KI}$)**：
 - 无色 $\text{I}^- \rightarrow$ 棕黄色 $\text{I}_2$
 - I 的氧化数从 $-1 \rightarrow 0$（升高），被氧化
 - 碘化钾是**还原剂**
-- 颜色变化：**无色→棕黄色**指示反应发生
+- 条件：$\text{I}^-$ 本身无色，需**加入氧化剂**（如酸化 $\text{KMnO}_4$、氯水）才会被氧化生成 $\text{I}_2$；溶液呈黄色至棕黄色，$\text{I}_2$ 浓度越高颜色越深（浓时呈深棕色）。
 **Potassium iodide ($\text{KI}$)**:
 - Colourless $\text{I}^- \rightarrow$ yellow-brown $\text{I}_2$
 - I oxidation number increases from $-1 \rightarrow 0$ (increase), it is oxidised
 - Potassium iodide is a **reducing agent**
-- Color change: **colourless $\rightarrow$ yellow-brown** indicates the reaction has occurred
+- Conditions: colourless $\text{I}^-$ must be **oxidised by an added oxidising agent** (e.g. acidified $\text{KMnO}_4$, chlorine water) to form $\text{I}_2$; the solution turns yellow to yellow-brown, deeper when the $\text{I}_2$ concentration is higher (dark brown at high concentration).
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 
@@ -427,27 +476,29 @@ $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
-| 判断物理变化还是化学变化 | 描述物理变化与化学变化的区别 |
-| 读体积-时间或质量-时间图 | 画并解释速率图；由斜率或切线求速率 |
+| 判断物理变化还是化学变化 | —（现有真题库未检索到“描述两者区别”的直接题） |
+| 读体积-时间或质量-时间图 | 画并解释速率图（由斜率或切线求速率暂无直接检索命中） |
 | 浓度、压强、表面积、温度、催化剂的影响 | 用碰撞理论逐项解释（单位体积粒子数、碰撞频率、能量 ≥ $E_a$ 的粒子比例） |
-| 催化剂与酶的表述 | 催化剂降低 $E_a$；酶是生物催化剂 |
-| 选择装置（气体注射器、天平） | 描述并评价实验方法；设计实验并指明变量 |
-| 可逆符号 ⇌；水合/无水的 CuSO₄ 与 CoCl₂ | 定义平衡（正逆速率相等、浓度不变）；解释加热与加水引起的方向变化 |
+| 催化剂的作用（酶：现有真题库未检索到直接题） | 催化剂降低 $E_a$（酶：现有真题库未检索到直接题） |
+| 选择装置（现有真题库有装置选择题，选项为图片） | 描述并评价实验方法（如读数时间间隔过大）；设计实验并指明变量暂无直接检索命中 |
+| 可逆符号 ⇌；水合/无水的 CuSO₄ 与 CoCl₂ | 定义平衡（正逆速率相等、浓度不变）；解释加热与加水引起的方向变化暂无直接检索命中 |
 | 勒沙特列：温度、压强、浓度、催化剂 | 根据所给信息预测并解释平衡移动方向 |
-| 哈伯法与接触法：方程式、原料、条件 | 写出方程式、原料与条件，并解释为何这样选（速率与产率、安全、成本） |
+| 哈伯法与接触法：方程式、原料、条件 | 写出方程式、原料与条件；“为何这样选（速率与产率、安全、成本）”暂无直接检索命中 |
 | 谁被氧化、谁被还原；氧化数；氧化剂与还原剂 | 用三种定义表述氧化还原；确定氧化数；判断氧化剂与还原剂 |
-| 酸化 KMnO₄ 与 KI 的颜色变化 | 描述现象：KMnO₄ 紫 → 无色；KI 无色 → 棕黄（I₂） |
+| 酸化 KMnO₄ 与 KI 的颜色变化 | 描述现象：酸化 KMnO₄ 紫 → 无色；KI 无色 → 棕黄（I₂）暂无直接颜色给分点 |
+
+> 表中“暂无检索命中/直接题”表示在现有真题库中未检索到直接对应的题，该行按考纲学习目标归纳。
 
 ---
 
-
 ## ★ Topic 6 核心思想总结
+*考纲 章末总结，无条款*
 
 化学反应这一主题构建了理解"反应如何进行"的完整体系：
 
 | 维度 | 核心问题 | 核心答案 |
 |------|---------|---------|
-| **变化本质** | 物理变化 vs 化学变化 | 化学键是否断裂/形成 |
+| **变化本质** | 物理变化 vs 化学变化 | 首要看**是否生成新物质**；化学键/作用力视角仅作补充（如冰融化破坏的是分子间作用力） |
 | **反应速率** | 反应有多快？为什么？ | 碰撞频率 × 有效碰撞比例，由浓度/温度/表面积/催化剂调控 |
 | **化学平衡** | 反应能走多远？条件改变时如何？ | Le Chatelier 原理——系统向抵消扰动的方向移动 |
 | **工业应用** | 如何将原理应用于生产？ | Haber 法（450°C, 20 000 kPa, Fe）和接触法（450°C, 200 kPa, V₂O₅）体现了速率-产率-成本的工程智慧 |

@@ -58,7 +58,7 @@ Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens
 | carbonate | $\text{CO}_3^{2-}$ |
 | hydroxide | $\text{OH}^-$ |
 
-**Syllabus formula index (Core 3.1.1, selected entries).** Learn the formulae of the elements and compounds named in the official subject content, pp. 12–39, not only this table. Check named examples under each topic. Distinguish an element symbol from the formula of its elemental substance.
+**Syllabus formula index (Core 3.1.1, common entries — still not a complete list).** Learn the formulae of the elements and compounds named in the official subject content, pp. 12–39, not only this table. Check named examples under each topic. Distinguish an element symbol from the formula of its elemental substance.
 
 | Name (syllabus wording) | Formula | Topic |
 |---|---|---|
@@ -68,14 +68,14 @@ Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens
 | carbon dioxide | $\text{CO}_2$ | 7.2 / 10.3 |
 | carbon monoxide | $\text{CO}$ | 10.3 |
 | sulfur dioxide | $\text{SO}_2$ | 10.3 |
-| sulfur trioxide | $\text{SO}_3$ | 6.3.8–10 (Contact process) |
-| vanadium(V) oxide | V₂O₅ | 6.3.10 |
+| sulfur trioxide | $\text{SO}_3$ | 6.3.4 (Contact process) |
+| vanadium(V) oxide | V₂O₅ | 6.3.4 |
 | potassium manganate(VII) | KMnO₄ | 6.4 / 12.5 |
 | sodium chloride (incl. "concentrated aqueous sodium chloride") | $\text{NaCl}$ | 4.1 |
 | sodium hydroxide | $\text{NaOH}$ | 12.5 |
 | barium nitrate | $\text{Ba(NO}_3)_2$ | 12.5 |
 | silver nitrate | $\text{AgNO}_3$ | 12.5 |
-| potassium iodide | $\text{KI}$ | 6.4.10 |
+| potassium iodide | $\text{KI}$ | 6.4.5 |
 | iron(III) oxide; hydrated iron(III) oxide | Fe₂O₃; simplified rust formula Fe₂O₃·xH₂O (variable x) | 9.5 / 9.6 |
 | cryolite | Na₃AlF₆ | 9.6 |
 | lead(II) bromide | $\text{PbBr}_2$ | 4.1 |
@@ -87,6 +87,11 @@ Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens
 | glucose | C₆H₁₂O₆ | [10.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE10_en.md#1036-photosynthesis--the-key-link-in-the-carbon-cycle) |
 | ethane; ethene; but-1-ene | C₂H₆; C₂H₄; C₄H₈ | 11.2 / 11.4–5 |
 | ethanoic acid | C₂H₄O₂ (molecular); CH₃COOH (condensed structural) | 7.1 / 11.2 / 11.7 |
+| ammonia | $\text{NH}_3$ | 6.3.4 / 7.1 / 10.2 |
+| methane | $\text{CH}_4$ | 11.2 / 11.3 / 11.4 |
+| calcium hydroxide | $\text{Ca(OH)}_2$ | 7.1 / 7.2 / 12.5 |
+| magnesium carbonate | $\text{MgCO}_3$ | 7.1 / 9.6 |
+| copper(II) carbonate | $\text{CuCO}_3$ | 7.1 / 7.2 / 9.6 |
 
 **Where to continue.** Check Topic 2 §§2.5–2.6 (specified molecules and structures), 4 §4.1 (electrolytes), 5 §5.1 (energy examples), 6 §§6.3–6.4 (industry and redox), 7 §§7.1–7.3 (acid, base, salt and oxide examples), 8 §§8.2–8.5 (group examples), 9 §§9.4–9.6 (reactions, corrosion and ores), 10 §§10.1–10.3 (water, fertilisers, air), 11 §§11.1–11.8 (named organic compounds and their formula types), and 12 §12.5 (tests and gases). Use the official clause for scope and the question for unfamiliar species.
 
@@ -99,20 +104,20 @@ Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens
 <p>The symbols are H, O and Cl. The gas formulae are H₂, O₂ and Cl₂. H₂(g) + Cl₂(g) → 2HCl(g).</p>
 </details>
 
-**Core practice.** Each connected cluster is one molecule. In the diagram, @ represents carbon and o represents hydrogen. Choose one cluster and deduce its molecular formula.
+**Core practice.** Each connected cluster is one molecule. In the diagram, @ represents carbon, o represents hydrogen, N represents nitrogen and O represents oxygen. Choose one cluster and deduce its molecular formula.
 
 ~~~text
-   A                B                C
-  o o              o o              o o
-  | |              | |              | |
-o-@-@-o          o-@-@-o          o-@-@-o
-  | |              | |              | |
-  o o              o o              o o
+    A          B          C
+    o          o
+    |          |
+o - @ - o  o - N - o  o - O - o
+    |
+    o
 ~~~
 
 <details class="note">
 <summary>Answer</summary>
-<p>Cluster A contains two carbon atoms and six hydrogen atoms, giving C₂H₆. The same count applies to either of the other clusters. A molecular formula retains the actual atom counts.</p>
+<p>Cluster A contains one carbon atom and four hydrogen atoms, giving CH₄. Cluster B contains one nitrogen atom and three hydrogen atoms, giving NH₃. Cluster C contains one oxygen atom and two hydrogen atoms, giving H₂O. A molecular formula retains the actual atom counts.</p>
 </details>
 
 **Supplement 2.6.3 · Extended network.** In silicon(IV) oxide each Si is bonded to four O neighbours, and each O is shared by two Si atoms. Count half of each shared O per Si to get Si:O = 1:(4 ÷ 2) = 1:2. The formula is SiO₂. Apply the sharing rule to the cropped network diagram in Topic 2. [Topic 2, giant covalent structures](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE2_en.md#26-giant-covalent-structures)
@@ -354,7 +359,7 @@ This is a direct application of the **Additivity Principle**: the total relative
 **Important Conceptual Distinctions**:
 
 - **Relative Molecular Mass ($M_r$)**: Strictly applies to substances that **exist as discrete molecules** held together by covalent bonds. Examples: $\text{H}_2\text{O}$, $\text{CO}_2$, $\text{CH}_4$.
-- **Relative Formula Mass (also denoted $M_r$)**: Used for substances that **do not exist as discrete molecules**, such as ionic compounds ($\text{NaCl}$, $\text{MgO}$), metals, and giant covalent structures ($\text{SiO}_2$). The calculation method is identical (summing the $A_r$ of all constituent atoms), but the term "molecular" is avoided because no discrete molecular entities exist in the substance.
+- **Relative Formula Mass (also denoted $M_r$)**: Used for substances that **do not exist as discrete molecules**, such as ionic compounds ($\text{NaCl}$, $\text{MgO}$) and giant covalent structures ($\text{SiO}_2$); metals are usually described by $A_r$. The calculation method is identical (summing the $A_r$ of all constituent atoms), but the term "molecular" is avoided because no discrete molecular entities exist in the substance.
 
 **Core practice.** Calculate the relative formula mass of Ca(NO₃)₂ using Ca = 40, N = 14 and O = 16.
 
@@ -374,7 +379,7 @@ The basis of this dimensional analysis is:
 
 $$\text{(relative mass of A)} \times \text{(coefficient of A)} \propto \text{(actual mass of A)}$$
 
-This proportional relationship originates from **Dalton's Atomic Theory**: chemical reactions involve the rearrangement of atoms; atoms themselves are indestructible, and the mass of each type of atom remains unchanged before and after the reaction.
+This proportional relationship originates from **Dalton's Atomic Theory** (Extension, optional; background beyond the syllabus): chemical reactions involve the rearrangement of atoms; atoms themselves are indestructible, and the mass of each type of atom remains unchanged before and after the reaction.
 
 **Example.** The equation $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$ fixes the masses in proportion:
 
@@ -452,6 +457,9 @@ $n = m / M = 8.0\text{ g} \div 40\text{ g mol}^{-1} = 0.20\text{ mol}$ (data 2 s
 **Example (b).** A 0.25 mol sample of a compound has a mass of 2.0 × 10¹ g. Find its molar mass and Mᵣ: $M = m/n = 8.0 \times 10^1\ \text{g mol}^{-1}$, so $M_r = 8.0 \times 10^1$ without a unit.
 
 **Reverse for Aᵣ.** For 0.250 mol of atoms with mass 6.00 g, the molar mass is 24.0 g/mol; the relative atomic mass is 24.0 without a unit.
+
+**Example (n → m).** Find the mass of 0.150 mol CaCO₃ ($M = 100\ \text{g/mol}$).
+$m = n \times M = 0.150\ \text{mol} \times 100\ \text{g mol}^{-1} = 15.0\ \text{g}$ (data 3 s.f. -> answer 3 s.f.; do not round intermediate values).
 
 **Number of particles calculation**:
 
@@ -649,7 +657,7 @@ $n_{\text{theoretical}}(\text{NH}_3) = \dfrac{2}{3} \times 3.0 = 2.0\text{ mol}$
 ### 3.3.8 Titration Calculations
 *Syllabus 3.3.6 (Supplement)*
 
-**Terms (Core experimental context 12.2; Supplement calculations 3.3.6).** The titre is the final minus the initial burette reading. At the **equivalence point** the amounts have been combined in the balanced-equation ratio. The **end-point** is the observed colour change; a suitable indicator changes close to equivalence. The pipetted volume and mean titre refer to different solutions.
+**Terms (Core experimental context 12.2; Supplement calculations 3.3.6).** The titre is the final minus the initial burette reading. At the **equivalence point** the amounts have been combined in the balanced-equation ratio. The **end-point** is the observed indicator colour-change point; a suitable indicator changes close to equivalence. The pipetted volume and mean titre refer to different solutions.
 
 **Worked example.** The flask contains 20.00 cm³ of the unknown NaOH and the burette contains 0.1000 mol/dm³ H₂SO₄. Average the **concordant** non-rough titres, within 0.10 cm³ of each other in this example. Agreement does not prove accuracy; use the criterion stated in each question.
 
@@ -741,7 +749,7 @@ The ratio is close to 1:2:1, so the empirical formula is CH₂O with relative fo
 
 **Further Philosophical Reflection on the Empirical Formula**:
 
-The empirical formula reveals the **most fundamental compositional ratio** of a compound. Two different substances can share the same empirical formula (e.g., $\text{C}_2\text{H}_2$ and $\text{C}_6\text{H}_6$ both have the empirical formula $\text{CH}$). The empirical formula cannot provide information about the size of the molecule. However, its advantage is that it can be obtained **without knowing the molecular mass** — it can be determined purely through chemical analysis (such as combustion analysis).
+The empirical formula reveals the **most fundamental compositional ratio** of a compound. Two different substances can share the same empirical formula (e.g., $\text{C}_2\text{H}_2$ and $\text{C}_6\text{H}_6$ both have the empirical formula $\text{CH}$). The empirical formula cannot provide information about the size of the molecule. However, its advantage is that it can be obtained **without knowing the molecular mass** — it can be determined purely through chemical analysis (such as combustion analysis; Extension, optional, background beyond the syllabus).
 
 **Check a non-integer ratio.** A sample contains 2.40 g of carbon and 0.50 g of hydrogen. Find the empirical formula, then find the molecular formula if Mᵣ is 58.
 
@@ -896,19 +904,22 @@ Use the table for conversions within one substance. To calculate an amount for a
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Select a balanced equation or the correct state symbols (Core 3.1.4) | Use a word equation or the information given to write a symbol equation, supply any missing product, then check atom counts and required state symbols (Core 3.1.4, Supplement 3.1.8) |
-| Select the correct net ionic equation (Supplement 3.1.7) | Write a net ionic equation for precipitation. Cancel spectator ions, check the total charge and add state symbols as required (Supplement 3.1.7) |
-| Distinguish the definition of $M_r$ from those of $A_r$, molecular formula and empirical formula, or calculate $M_r$ (Core 3.1.2, 3.2.1–2, Supplement 3.1.5) | Define $A_r$ and $M_r$, and calculate relative molecular or formula mass (Core 3.2.1–2) |
+| Select a balanced equation (e.g. May/June 2025 0620/22 Q8); select correct state symbols (Core 3.1.4, not seen in the 2023–2026 P2 papers in this library; kept per syllabus) | Use a word equation or the information given to write a symbol equation, supply any missing product, then check atom counts and required state symbols (Core 3.1.4, Supplement 3.1.8) |
+| Select the correct net ionic equation (Supplement 3.1.7; not seen in the 2023–2026 P2 papers in this library; kept as a syllabus-based preparatory type) | Write a net ionic equation for precipitation. Cancel spectator ions, check the total charge and add state symbols as required (Supplement 3.1.7) |
+| Distinguish the definition of $M_r$ from those of $A_r$, molecular formula and empirical formula, or calculate $M_r$ (Core 3.1.2, 3.2.1–2, Supplement 3.1.5) | Define the $A_r$ reference and calculate $M_r$ (no direct "Define $M_r$" item seen in this library's P4 papers; e.g. Oct/Nov 2025 0620/43 Q1(c)(i), Oct/Nov 2024 0620/41 Q4(a)(iii)) (Core 3.2.1–2) |
 | Work out the empirical formula (Supplement 3.3.7) | Convert masses or mass percentages to moles and find the simplest whole-number ratio for the empirical formula. Divide molecular $M_r$ by the relative mass of the empirical formula and multiply each subscript by that factor to find the molecular formula (Supplement 3.3.7). |
-| Use the relative numbers of atoms in a model or diagram to find a formula (Core 3.1.3), or deduce an ionic formula from the ratio of ions or their charges (Supplement 3.1.6) | Read atom counts from a model and write the formula (Core 3.1.3), or write the formula from the simplest whole-number ion ratio in a lattice diagram (Supplement 3.1.6) |
-| Find a reacting mass by simple proportion using coefficient × relative mass (Core 3.2.3). [Oct/Nov 2019 0620/23 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w19_qp_23.pdf#page=4) | Show the mass ratio from the balanced equation and scale it to the given mass (Core 3.2.3) |
-| Convert between amount of substance and mass (Supplement 3.3.3) | Calculate reacting masses in multiple steps using the ratio of coefficients in the balanced equation (Supplement 3.3.5) |
-| Number of particles (Avogadro constant) | Use the Avogadro constant to find the number of particles |
+| Deduce a formula from the numbers of atoms in a model or diagram (Core 3.1.3, not seen in this library's P2 papers); deduce an ionic formula from ion ratio or charge (Supplement 3.1.6, e.g. May/June 2026 0620/22 Q8) | Read atom counts from a model or write a formula from the simplest whole-number ion ratio in a lattice diagram (Core 3.1.3 / Supplement 3.1.6, not seen in this library's P4 papers); deduce a formula from ion charge/name (Supplement 3.1.6, e.g. Feb/March 2026 0620/42 Q2(c)(ii), May/June 2024 0620/41 Q6(d)(ii)) |
+| Find a reacting mass by simple proportion using coefficient × relative mass (Core 3.2.3); ◻ external reference [Oct/Nov 2019 0620/23 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w19_qp_23.pdf#page=4) (not in this library; unverified) | Show the mass ratio from the balanced equation and scale it to the given mass (Core 3.2.3; syllabus-based inference — all P4 reacting-mass items in this library use moles; no mass-ratio scaling item seen) |
+| Convert between amount of substance and mass (Supplement 3.3.3(a)–(c)); find $A_r$/$M_r$ from molar mass (Supplement 3.3.3(d)) | Calculate reacting masses in multiple steps using the ratio of coefficients in the balanced equation (Supplement 3.3.5) |
+| Definition of the mole (1 mol contains 6.02×10²³ particles; Supplement 3.3.2) and number of particles (Supplement 3.3.3(e); e.g. May/June 2024 0620/21 Q12, May/June 2026 0620/21 Q9) | Use the Avogadro constant to find the number of particles (Supplement 3.3.2 / 3.3.3(e); e.g. Oct/Nov 2025 0620/41 Q1(e), Oct/Nov 2024 0620/43 Q4(f)(ii)) |
 | Convert between moles and gas volume using molar gas volume at r.t.p. (Supplement 3.3.4) | Convert mass to moles, find moles of gas from the ratio of coefficients and calculate the volume at r.t.p. using 24 dm³/mol or 24 000 cm³/mol (Supplement 3.3.4–5) |
-| Recognise g/dm³ and mol/dm³ as concentration units (Core 3.3.1) and convert between cm³ and dm³ (Supplement 3.3.5) | Calculate concentration or solution volume and convert units as required (Supplement 3.3.5) |
-| Compare initial n divided by coefficient to identify what limits the theoretical yield (Supplement 3.3.5) | Use the normalised initial amounts to find a theoretical yield. A tie for the minimum gives no unique limiting reactant; an actual amount needs more information (Supplement 3.3.5). |
-| Percentage yield = actual yield ÷ theoretical yield × 100% (same product and units; Supplement 3.3.8) | Calculate percentage yield, percentage purity and percentage composition by mass (Supplement 3.3.8) |
-| Select a calculation result from titration volumes and concentrations (Supplement 3.3.6) | Determine the titre from the data, calculate moles of the known solute and use the ratio of coefficients to find the unknown concentration. For g/dm³, multiply the concentration in mol/dm³ by the molar mass (Supplement 3.3.6). |
+| Recognise g/dm³ and mol/dm³ as concentration units (Core 3.3.1) and convert between cm³ and dm³ (Supplement 3.3.5; this library's P2 items only test mol/dm³ calculations, e.g. May/June 2025 0620/22 Q9; no g/dm³ unit-recognition item seen) | Calculate concentration or solution volume and convert units as required (Supplement 3.3.5) |
+| Compare initial n divided by coefficient to identify what limits the theoretical yield (Supplement 3.3.5) | Use normalised initial amounts to identify the limiting reactant (e.g. Oct/Nov 2024 0620/43 Q4(f)(i)); find the theoretical yield, handle a tie for the minimum (no unique limiting reactant) and note that an actual amount needs more information (Supplement 3.3.5; kept per syllabus, not seen in this library's P4 papers) |
+| Percentage yield = actual yield ÷ theoretical yield × 100% (same product and units; Supplement 3.3.8; e.g. May/June 2024 0620/21 Q10, Feb/March 2026 0620/22 Q8) | Calculate percentage composition by mass (e.g. Oct/Nov 2024 0620/43 Q3(a)); percentage yield and purity kept per Supplement 3.3.8, not seen in the 17 P4 papers in this library |
+| Titration calculations are mainly P4; this library's P2 papers only have titration apparatus/indicator items (e.g. May/June 2026 0620/22 Q21), no calculation item; kept as a syllabus-based preparatory type (Supplement 3.3.6) | Determine the titre from the data, calculate moles of the known solute and use the ratio of coefficients to find the unknown concentration. For g/dm³, multiply the concentration in mol/dm³ by the molar mass (Supplement 3.3.6). |
+| Write the formulae of elements and compounds named in the syllabus (Core 3.1.1) | Write the formulae of elements and compounds named in the syllabus (Core 3.1.1) |
+
+> In the table, "this library" means the 25 past-paper sets available here (6 P2, 1 P3, 17 P4, 1 P6); "not seen" means not detected in this library, not that the item never appeared or will not appear.
 
 For a Paper 4 titration calculation, see May/June 2023 0620/42 Q4(g).
 

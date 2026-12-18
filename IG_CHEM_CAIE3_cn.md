@@ -62,7 +62,7 @@ Diatomic elements include H₂, O₂, N₂, F₂, Cl₂, Br₂ and I₂.
 | 碳酸根 carbonate | $\text{CO}_3^{2-}$ |
 | 氢氧根 hydroxide | $\text{OH}^-$ |
 
-**考纲化学式复习索引（Core 3.1.1，精选，不是完整清单）。** 要会写的是官方 subject content（pp. 12–39）中点名的元素与化合物。用下列条款定位；复习每章时同时检查该章列出的物质。元素符号核对官方周期表；需要区分原子符号与元素单质的分子式。
+**考纲化学式复习索引（Core 3.1.1，高频常见物质，仍非完整清单）。** 要会写的是官方 subject content（pp. 12–39）中点名的元素与化合物。用下列条款定位；复习每章时同时检查该章列出的物质。元素符号核对官方周期表；需要区分原子符号与元素单质的分子式。
 
 **Syllabus formula index (Core 3.1.1, selected entries).** The requirement covers elements and compounds named in the official subject content, pp. 12–39, not just this table. Check the named examples as you revise each topic. Distinguish an element symbol from the formula of its elemental substance.
 
@@ -74,14 +74,14 @@ Diatomic elements include H₂, O₂, N₂, F₂, Cl₂, Br₂ and I₂.
 | carbon dioxide | $\text{CO}_2$ | 7.2 / 10.3 |
 | carbon monoxide | $\text{CO}$ | 10.3 |
 | sulfur dioxide | $\text{SO}_2$ | 10.3 |
-| sulfur trioxide | $\text{SO}_3$ | 6.3.8–10（Contact process） |
-| vanadium(V) oxide | V₂O₅ | 6.3.10 |
+| sulfur trioxide | $\text{SO}_3$ | 6.3.4（Contact process） |
+| vanadium(V) oxide | V₂O₅ | 6.3.4 |
 | potassium manganate(VII) | KMnO₄ | 6.4 / 12.5 |
 | sodium chloride（含「concentrated aqueous sodium chloride」） | $\text{NaCl}$ | 4.1 |
 | sodium hydroxide | $\text{NaOH}$ | 12.5 |
 | barium nitrate | $\text{Ba(NO}_3)_2$ | 12.5 |
 | silver nitrate | $\text{AgNO}_3$ | 12.5 |
-| potassium iodide | $\text{KI}$ | 6.4.10 |
+| potassium iodide | $\text{KI}$ | 6.4.5 |
 | iron(III) oxide；hydrated iron(III) oxide | Fe₂O₃；锈的课程简式 Fe₂O₃·xH₂O（x 不固定） | 9.5 / 9.6 |
 | cryolite | Na₃AlF₆ | 9.6 |
 | lead(II) bromide | $\text{PbBr}_2$ | 4.1 |
@@ -93,6 +93,11 @@ Diatomic elements include H₂, O₂, N₂, F₂, Cl₂, Br₂ and I₂.
 | 葡萄糖 glucose | C₆H₁₂O₆ | [10.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE10_cn.md#1036-光合作用碳循环的关键环节-photosynthesis--the-key-link-in-the-carbon-cycle) |
 | ethane；ethene；but-1-ene | C₂H₆；C₂H₄；C₄H₈ | 11.2 / 11.4–5 |
 | ethanoic acid | 分子式 C₂H₄O₂；缩写结构式 CH₃COOH | 7.1 / 11.2 / 11.7 |
+| ammonia | $\text{NH}_3$ | 6.3.4 / 7.1 / 10.2 |
+| methane | $\text{CH}_4$ | 11.2 / 11.3 / 11.4 |
+| calcium hydroxide | $\text{Ca(OH)}_2$ | 7.1 / 7.2 / 12.5 |
+| magnesium carbonate | $\text{MgCO}_3$ | 7.1 / 9.6 |
+| copper(II) carbonate | $\text{CuCO}_3$ | 7.1 / 7.2 / 9.6 |
 
 **补查路径／Where to continue.** Topic 2 §§2.5–2.6（指定点叉图与结构）、Topic 4 §4.1（电解质）、Topic 5 §5.1（能量例）、Topic 6 §§6.3–6.4（工业与氧化还原）、Topic 7 §§7.1–7.3（酸碱盐与氧化物）、Topic 8 §§8.2–8.5（各族例）、Topic 9 §§9.4–9.6（反应、腐蚀与矿物）、Topic 10 §§10.1–10.3（水、肥料与空气）、Topic 11 §§11.1–11.8（指定有机物，从名称连到分子式／结构式）、Topic 12 §12.5（检验试剂与气体）。范围最终以官方各条款为准，题面给陌生物种时按题给信息。
 
@@ -108,22 +113,22 @@ Diatomic elements include H₂, O₂, N₂, F₂, Cl₂, Br₂ and I₂.
 <p>元素符号 / Symbols: H, O, Cl. 气态单质 / Elemental gases: H₂, O₂, Cl₂. H₂(g) + Cl₂(g) → 2HCl(g).</p>
 </details>
 
-**Core 自测。** 每组相连的粒子表示一个分子，@ 为碳原子，o 为氢原子。任选一组，写出分子式。
+**Core 自测。** 每组相连的粒子表示一个分子，@ 为碳原子，o 为氢原子，N 为氮原子，O 为氧原子。任选一组，写出分子式。
 
-**Core practice.** Each connected cluster represents one molecule, with @ for carbon and o for hydrogen. Choose one cluster and deduce its molecular formula.
+**Core practice.** Each connected cluster represents one molecule, with @ for carbon, o for hydrogen, N for nitrogen and O for oxygen. Choose one cluster and deduce its molecular formula.
 
 ~~~text
-   A                B                C
-  o o              o o              o o
-  | |              | |              | |
-o-@-@-o          o-@-@-o          o-@-@-o
-  | |              | |              | |
-  o o              o o              o o
+    A          B          C
+    o          o
+    |          |
+o - @ - o  o - N - o  o - O - o
+    |
+    o
 ~~~
 
 <details class="note">
 <summary>参考答案 / Answer</summary>
-<p>A 组有两个碳原子、六个氢原子，分子式为 C₂H₆。B、C 两组的原子数分别相同。分子式保留实际原子数。Cluster A contains two carbon and six hydrogen atoms, giving C₂H₆. The other clusters have the same counts. A molecular formula retains the actual atom counts.</p>
+<p>A 组有一个碳原子、四个氢原子，分子式为 CH₄；B 组有一个氮原子、三个氢原子，分子式为 NH₃；C 组有一个氧原子、两个氢原子，分子式为 H₂O。分子式保留实际原子数。Cluster A contains one carbon and four hydrogen atoms, giving CH₄. Cluster B contains one nitrogen and three hydrogen atoms, giving NH₃. Cluster C contains one oxygen and two hydrogen atoms, giving H₂O. A molecular formula retains the actual atom counts.</p>
 </details>
 
 **Supplement 2.6.3｜巨型网络。** 二氧化硅中每个 Si 连接四个 O，每个 O 由两个 Si 共享。按每个相连的 O 计半个，得到 Si:O = 1:(4 ÷ 2) = 1:2，故式为 SiO₂。可用这一规则解释 Topic 2 中截取的网络图。
@@ -209,7 +214,7 @@ $$a \times (\text{阳离子数}) = b \times (\text{阴离子数})$$
 
 **Supplement 自测 / Practice.**
 
-1. 由名称推导溴化亚铁和硝酸锌的化学式。Deduce the formulae of iron(II) bromide and zinc nitrate from the names. [2026 0620/22 Q8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_22.pdf#page=3)
+1. 由名称推导溴化亚铁和硝酸锌的化学式。Deduce the formulae of iron(II) bromide and zinc nitrate from the names. [May/June 2026 0620/22 Q8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_22.pdf#page=3)
 2. 写出硝酸铵和硝酸钙的化学式，并数出硝酸钙式中硝酸根所含的 N、O 原子数。Write the formulae of ammonium nitrate and calcium nitrate. Count the N and O atoms in the nitrate groups of calcium nitrate.
 
 <details class="note">
@@ -324,9 +329,9 @@ $\text{CaCO}_3(s) \rightarrow \text{CaO}(s) + \text{CO}_2(g)$
 
 **Supplement 自测｜补化学式与净离子方程式 / Missing formula and net ionic equations.**
 
-1. Al₂O₃ + NaOH → NaAlO₂ + … 中缺少的产物含 H 和 O。补化学式并配平。Supply the formula of the missing product, which contains H and O, and then balance the equation. [2026 0620/42 Q2(c)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_m26_qp_42.pdf#page=4)
+1. Al₂O₃ + NaOH → NaAlO₂ + … 中缺少的产物含 H 和 O。补化学式并配平。Supply the formula of the missing product, which contains H and O, and then balance the equation. [Feb/March 2026 0620/42 Q2(c)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_m26_qp_42.pdf#page=4)
 2. 写出水溶液中的 Pb²⁺ 与 I⁻ 生成碘化铅沉淀的净离子方程式，核对原子数和净电荷。Write the net ionic equation for precipitation of lead(II) iodide from Pb²⁺ and I⁻. Check atom counts and net charge.
-3. 写出水溶液中的 Pb²⁺ 与硫酸根生成硫酸铅沉淀的离子方程式，补全状态。Write the ionic equation with states for precipitating lead(II) sulfate from aqueous Pb²⁺ and sulfate ions. [2026 0620/42 Q3(e)(iv)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_42.pdf#page=5)
+3. 写出水溶液中的 Pb²⁺ 与硫酸根生成硫酸铅沉淀的离子方程式，补全状态。Write the ionic equation with states for precipitating lead(II) sulfate from aqueous Pb²⁺ and sulfate ions. [May/June 2026 0620/42 Q3(e)(iv)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_42.pdf#page=5)
 
 <details class="note">
 <summary>参考答案 / Answers</summary>
@@ -355,7 +360,7 @@ Atoms are extraordinarily tiny particles, and their absolute masses are far too 
 
 
 
-### 3.2.2 相对原子质量 (Relative Atomic Mass, $A_r$) (Relative Atomic Mass ($A_r$))
+### 3.2.2 相对原子质量 (Relative Atomic Mass, $A_r$)
 *考纲 3.2.1（Core）*
 
 **定义。** 元素的相对原子质量 $A_r$ 是该元素各同位素按丰度加权得到的平均原子质量与一个碳-12 原子质量的十二分之一的比值。
@@ -378,14 +383,14 @@ $$A_r = \frac{\sum_i m_i p_i}{100} = \sum_i m_i f_i$$
 **（4）质量数／Mass number.** 单一同位素的质量数（质子数＋中子数）可作粗略的相对同位素质量近似；不能把它当作这个元素的加权 Aᵣ。The mass number may approximate the relative mass of a specified isotope, not the element's weighted Aᵣ.
 
 **Supplement 2.3.4 自测。** 铟-113 与铟-115 的原子数比为 1:19。用质量数近似相对同位素质量，求 $A_r$，保留一位小数。
-**Practice.** Indium contains one part indium-113 for every 19 parts indium-115. Use mass numbers as relative isotopic masses and calculate $A_r$ to one decimal place. [2026 0620/42 Q2(d)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_m26_qp_42.pdf#page=5)
+**Practice.** Indium contains one part indium-113 for every 19 parts indium-115. Use mass numbers as relative isotopic masses and calculate $A_r$ to one decimal place. [Feb/March 2026 0620/42 Q2(d)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_m26_qp_42.pdf#page=5)
 
 <details class="note">
 <summary>参考答案 / Answer</summary>
 <p>Aᵣ = (113 + 19 × 115) ÷ 20 = 114.9。</p>
 </details>
 
-### 3.2.3 相对分子质量 (Relative Molecular Mass, $M_r$) (Relative Molecular Mass ($M_r$))
+### 3.2.3 相对分子质量 (Relative Molecular Mass, $M_r$)
 *考纲 3.2.2（Core）*
 
 例如元素 Cl 的 Aᵣ 为 35.5，Cl₂ 的 Mᵣ 为 71，NaCl 的相对式量为 58.5，均无单位。**连接 Supplement：** NaCl 的摩尔质量为 58.5 g/mol。
@@ -400,7 +405,7 @@ This is a direct application of the **Additivity Principle**: the total relative
 **重要概念区分**：
 **Important Conceptual Distinctions**:
 - **相对分子质量 ($M_r$)**：严格用于**以共价键结合并以独立分子形式存在**的物质。如 $\text{H}_2\text{O}$、$\text{CO}_2$、$\text{CH}_4$。
-- **相对式量 (Relative Formula Mass, 也记作 $M_r$)**：用于**不以独立分子形式存在**的物质，如离子化合物 ($\text{NaCl}$、$\text{MgO}$)、金属、巨型共价结构 ($\text{SiO}_2$)。计算方式相同（累加各原子的 $A_r$），但术语上不称"分子量"因为该物质中没有独立的分子实体。
+- **相对式量 (Relative Formula Mass, 也记作 $M_r$)**：用于**不以独立分子形式存在**的物质，如离子化合物 ($\text{NaCl}$、$\text{MgO}$)、巨型共价结构 ($\text{SiO}_2$) 等非分子物质（金属单质通常直接用 $A_r$）。计算方式相同（累加各原子的 $A_r$），但术语上不称"相对分子质量"因为该物质中没有独立的分子实体。
 - **Relative Molecular Mass ($M_r$)**: Strictly applies to substances that **exist as discrete molecules** held together by covalent bonds. Examples: $\text{H}_2\text{O}$, $\text{CO}_2$, $\text{CH}_4$.
 - **Relative Formula Mass (also denoted $M_r$)**: Used for substances that **do not exist as discrete molecules**, such as ionic compounds ($\text{NaCl}$, $\text{MgO}$), metals, and giant covalent structures ($\text{SiO}_2$). The calculation method is identical (summing the $A_r$ of all constituent atoms), but the term "molecular" is avoided because no discrete molecular entities exist in the substance.
 
@@ -420,8 +425,8 @@ The core idea is: the ratio of coefficients in a chemical equation equals the **
 这一量纲分析的基础是：
 The basis of this dimensional analysis is:
 $$\text{(relative mass of A)} \times \text{(coefficient of A)} \propto \text{(actual mass of A)}$$
-这种比例关系本质上源于**道尔顿的原子论**：化学反应是原子重新组合的过程，原子本身不灭，每种原子的质量在反应前后保持不变。
-This proportional relationship originates from **Dalton's Atomic Theory**: chemical reactions involve the rearrangement of atoms; atoms themselves are indestructible, and the mass of each type of atom remains unchanged before and after the reaction.
+这种比例关系本质上源于**道尔顿的原子论**（拓展／选读，考纲外背景；Extension, optional）：化学反应是原子重新组合的过程，原子本身不灭，每种原子的质量在反应前后保持不变。
+This proportional relationship originates from **Dalton's Atomic Theory** (Extension, optional; background beyond the syllabus): chemical reactions involve the rearrangement of atoms; atoms themselves are indestructible, and the mass of each type of atom remains unchanged before and after the reaction.
 
 **例题 / Example.** 从 $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$ 求三种物质的反应质量比。Multiply the coefficients by the respective relative masses.
 
@@ -432,7 +437,7 @@ This proportional relationship originates from **Dalton's Atomic Theory**: chemi
 4.0 g H₂ 需要 32 g O₂，生成 36 g H₂O。若改用 2.0 g H₂，三项都乘以 $2.0 \div 4 = 0.50$，得到 2.0 g H₂、16 g O₂、18 g H₂O。
 With 4.0 g H₂, 32 g O₂ reacts and 36 g H₂O forms. With 2.0 g H₂, the same scale factor of 0.50 applies to all three masses.
 
-**Core 自测。** MgCO₃(s) → MgO(s) + CO₂(g)。生成 5.0 g MgO 需要多少 MgCO₃？两者相对式量分别为 84 和 40。Find the mass of MgCO₃ needed to form 5.0 g MgO. [2019 0620/23 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w19_qp_23.pdf#page=4)
+**Core 自测。** MgCO₃(s) → MgO(s) + CO₂(g)。生成 5.0 g MgO 需要多少 MgCO₃？两者相对式量分别为 84 和 40。Find the mass of MgCO₃ needed to form 5.0 g MgO. [Oct/Nov 2019 0620/23 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w19_qp_23.pdf#page=4)
 
 <details class="note">
 <summary>参考答案 / Answer</summary>
@@ -526,6 +531,9 @@ $M = m/n = 8.0 \times 10^1\ \text{g mol}^{-1}$；$M_r = 8.0 \times 10^1$（无�
 
 **反求原子的 Aᵣ／Reverse for Aᵣ.** 0.250 mol 某元素原子质量为 6.00 g。因此原子摩尔质量为 24.0 g/mol，而 Aᵣ 为 24.0，无单位。For 0.250 mol of atoms with mass 6.00 g, the molar mass is 24.0 g/mol; the relative atomic mass is 24.0 without a unit.
 
+**例题｜由物质的量求质量／Example (n → m).** 求 0.150 mol CaCO₃ 的质量（$M = 100\ \text{g/mol}$）。
+$m = n \times M = 0.150\ \text{mol} \times 100\ \text{g mol}^{-1} = 15.0\ \text{g}$（题目数据 3 位 → 答 3 位；中途值不取整）。
+
 **Supplement 自测 / Practice.**
 
 1. 0.250 mol MgCl₂ 含多少个式单位和多少个 Cl⁻？How many formula units and chloride ions are present?
@@ -552,7 +560,7 @@ $V = 6.0\text{ dm}^3$（题目数据 2 位 → 答 2 位；中途值不取整）
 At r.t.p., 1.20 × 10² cm³ = 0.120 dm³, so the amount is 0.120 ÷ 24 = 0.00500 mol to three significant figures.
 
 **Supplement 自测｜由质量求气体体积。** 已知 (NH₄)₂Cr₂O₇ → Cr₂O₃ + N₂ + 4H₂O。1.26 g (NH₄)₂Cr₂O₇ 分解后，在 r.t.p. 生成多少 cm³ N₂？反应物的相对式量为 252。
-**Practice.** Use the given decomposition equation and a relative formula mass of 252 to find the N₂ volume at r.t.p. from 1.26 g of (NH₄)₂Cr₂O₇. [2025 0620/42 Q4(c)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s25_qp_42.pdf#page=9)
+**Practice.** Use the given decomposition equation and a relative formula mass of 252 to find the N₂ volume at r.t.p. from 1.26 g of (NH₄)₂Cr₂O₇. [May/June 2025 0620/42 Q4(c)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s25_qp_42.pdf#page=9)
 
 <details class="note">
 <summary>参考答案（每步一分） / Answer (one mark per step)</summary>
@@ -617,7 +625,7 @@ $c_{\mathrm{mass}} = 4.0\text{ g} \div 0.250\text{ dm}^3 = 16\text{ g/dm}^3$；$
 **由浓度反求体积。** 浓度为 0.200 mol/dm³ 的溶液若含 0.0100 mol 溶质，体积为 0.0100 ÷ 0.200 = 0.0500 dm³，即 50.0 cm³。
 
 **Supplement 自测｜由浓度求溶质质量。** 求 500 cm³、0.50 mol/dm³ 的 NaOH 溶液中 NaOH 的质量。
-**Practice.** Find the mass of NaOH in 500 cm³ of a 0.50 mol/dm³ solution. Use $M(\mathrm{NaOH}) = 40\ \text{g/mol}$. [2025 0620/22 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s25_qp_22.pdf#page=4)
+**Practice.** Find the mass of NaOH in 500 cm³ of a 0.50 mol/dm³ solution. Use $M(\mathrm{NaOH}) = 40\ \text{g/mol}$. [May/June 2025 0620/22 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s25_qp_22.pdf#page=4)
 
 <details class="note">
 <summary>参考答案 / Answer</summary>
@@ -691,7 +699,7 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 - If $\frac{n_A}{a} > \frac{n_B}{b}$, then B is the limiting reactant
 - If $\frac{n_A}{a} = \frac{n_B}{b}$, the reactants are in exact stoichiometric proportion (neither is in excess)
 
-**理论剩余量。** 在该完全反应模型中，3.0 mol H₂ 对应消耗 1.0 mol N₂，理论上剩 1.0 mol N₂。合成氨是可逆反应；没有转化率或平衡等信息，不能从起始量读出实际产量或剩余量。
+**理论剩余量。** 在该完全反应模型中，3.0 mol H₂ 对应消耗 1.0 mol N₂，理论上剩 1.0 mol N₂。合成氨是可逆反应；没有转化率或平衡等信息，不能从起始量读出实际产量或剩余量。比较归一化后的量之前，先把质量或溶液数据换算成起始物质的量。
 
 **Theoretical excess.** At full conversion of H₂ this model leaves 1.0 mol N₂. Ammonia formation is reversible. Initial amounts alone do not fix the actual yield or the amount left over.
 
@@ -705,8 +713,8 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 **Supplement 自测｜比较起始量 / Compare starting amounts.**
 
 1. 同一反应改用 0.050 mol Mg 和 0.100 mol HCl。完全反应后可生成多少 H₂？哪种反应物过量？Find the amount of H₂ formed and identify any reactant in excess.
-2. 真题直接给 0.10 mol Mg，另给 100 cm³、1.0 mol/dm³ 的 HCl。r.t.p. 下，H₂ 体积选 1.2 dm³ 还是 2.4 dm³？说明干扰项的来由。The exam gives the amount of Mg directly. Choose the H₂ volume at r.t.p. and explain the distractor. [2026 0620/22 Q10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_22.pdf#page=4)
-3. Mg(s) + H₂O(g) → MgO(s) + H₂(g)。3.6 g Mg 与 1.8 g 水蒸气反应，假设 MgO 产率为 100%。用 Mg = 24、H = 1、O = 16 及 $N_A = 6 \times 10^{23}\ \text{mol}^{-1}$ 求 H₂ 分子数。Calculate the number of H₂ molecules formed from 3.6 g Mg and 1.8 g steam, assuming 100% MgO yield. [2026 0620/21 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_21.pdf#page=4)
+2. 真题直接给 0.10 mol Mg，另给 100 cm³、1.0 mol/dm³ 的 HCl。r.t.p. 下，H₂ 体积选 1.2 dm³ 还是 2.4 dm³？说明干扰项的来由。The exam gives the amount of Mg directly. Choose the H₂ volume at r.t.p. and explain the distractor. [May/June 2026 0620/22 Q10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_22.pdf#page=4)
+3. Mg(s) + H₂O(g) → MgO(s) + H₂(g)。3.6 g Mg 与 1.8 g 水蒸气反应，假设 MgO 产率为 100%。用 Mg = 24、H = 1、O = 16 及 $N_A = 6 \times 10^{23}\ \text{mol}^{-1}$ 求 H₂ 分子数。Calculate the number of H₂ molecules formed from 3.6 g Mg and 1.8 g steam, assuming 100% MgO yield. [May/June 2026 0620/21 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_21.pdf#page=4)
 
 <details class="note">
 <summary>参考答案 / Answers</summary>
@@ -718,45 +726,34 @@ The mathematical principle behind this method is: for the reaction $a\text{A} + 
 ### 3.3.8 滴定计算 (Titration Calculations)
 *考纲 3.3.6（Supplement）*
 
-**术语（Core 实验语境 12.2／Supplement 计算 3.3.6）。** 滴定体积（titre）＝滴定管末读数减初读数。**等量点**是加入量与被测物按方程式系数比恰好反应的位置；**终点**是观察到指示剂变色的位置。用合适指示剂使两者接近，但不是同一定义。移液管固定体积与滴定管平均体积是不同溶液的读数。
+**术语（Core 实验语境 12.2／Supplement 计算 3.3.6）。** 滴定体积（titre）＝滴定管末读数减初读数。**化学计量点（等当点，equivalence point）**是加入量与被测物按方程式系数比恰好反应的点；**滴定终点（end-point）**是观察到指示剂变色的点（变色点）。用合适指示剂使两者接近，但不是同一定义。移液管固定体积与滴定管平均体积是不同溶液的读数。
 
 **Terms.** The titre is the final minus the initial burette reading. At the **equivalence point** the amounts have been combined in the balanced-equation ratio. The **end-point** is the observed colour change of the indicator; a suitable indicator changes close to equivalence. The pipetted volume and mean titre refer to different solutions.
 
-**示例｜由原始读数求浓度。** 用移液管取 20.00 cm³ 未知浓度的 NaOH 溶液放入锥形瓶，滴定管装 0.1000 mol/dm³ 的 H₂SO₄。本题把相差不超过 0.10 cm³ 的正式读数视作**相符**，可取平均。相符反映读数接近，不证明无系统误差。
+**示例｜由原始读数求浓度。** 用移液管取 20.00 cm³ 未知浓度的 NaOH 溶液放入锥形瓶，滴定管装 0.1000 mol/dm³ 的 H₂SO₄。本题把相差不超过 0.10 cm³ 的正式读数视作**相符**，可取平均。相符反映读数接近，不证明无系统误差；按各题给出的相符标准判断。
 
 **Worked example.** The flask contains 20.00 cm³ of the unknown NaOH and the burette contains 0.1000 mol/dm³ H₂SO₄. Average the **concordant** non-rough titres, within 0.10 cm³ of each other in this question. Agreement does not prove accuracy; use the criterion stated in each question.
 
-| 读数 / cm³ | 粗滴定 | 第一次 | 第二次 | 第三次 |
+| 读数 / cm³ | 粗滴定 / Rough | 第一次 / Run 1 | 第二次 / Run 2 | 第三次 / Run 3 |
 |---|---:|---:|---:|---:|
-| 初读数 | 0.20 | 0.30 | 0.10 | 0.20 |
-| 末读数 | 20.80 | 20.40 | 20.10 | 20.65 |
-| 滴定体积 | 20.60 | 20.10 | 20.00 | 20.45 |
-
-| Reading / cm³ | Rough | Run 1 | Run 2 | Run 3 |
-|---|---:|---:|---:|---:|
-| Initial | 0.20 | 0.30 | 0.10 | 0.20 |
-| Final | 20.80 | 20.40 | 20.10 | 20.65 |
-| Titre | 20.60 | 20.10 | 20.00 | 20.45 |
+| 初读数 / Initial | 0.20 | 0.30 | 0.10 | 0.20 |
+| 末读数 / Final | 20.80 | 20.40 | 20.10 | 20.65 |
+| 滴定体积 / Titre | 20.60 | 20.10 | 20.00 | 20.45 |
 
 1. **选取滴定值／Select titres.** 第一次为 20.40 − 0.30 = 20.10 cm³。排除粗滴定和 20.45 cm³，平均 20.10 与 20.00 得 20.05 cm³。Ignore rough and non-concordant titres.
 2. **列配平方程／Balance.** H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l).
 3. **求酸的量／Find acid amount.** 0.1000 × 0.02005 = 0.002005 mol（用平均滴定体积换算成 dm³）。
 4. **按系数比换算／Use the 1:2 coefficient ratio.** n(NaOH) = 0.004010 mol，除以锥形瓶中 NaOH 的体积 0.02000 dm³，得到 **0.2005 mol/dm³**。Use the flask volume at this step, not the mean titre.
 
-对配平方程式 aA + bB → 产物，等量点满足 $n_A/a=n_B/b$。代入 $n=cV$ 可得 $c_A V_A/a=c_B V_B/b$。用 mol/dm³ 计算物质的量或浓度时，体积用 dm³。
+对配平方程式 aA + bB → 产物，化学计量点（等当点）满足 $n_A/a=n_B/b$。代入 $n=cV$ 可得 $c_A V_A/a=c_B V_B/b$。用 mol/dm³ 计算物质的量或浓度时，体积用 dm³。
 For the balanced equation aA + bB → products, at equivalence $n_A/a=n_B/b$. Substituting $n=cV$ gives $c_A V_A/a=c_B V_B/b$. Use dm³ for the volume when calculating an amount or a concentration in mol/dm³.
 
 **变式｜反求体积。** 25.0 cm³ 的 0.160 mol/dm³ NaOH 要用多少 cm³ 的 0.100 mol/dm³ H₂SO₄ 恰好中和？
 **Check the reverse calculation.** What volume in cm³ of 0.100 mol/dm³ H₂SO₄ is required to neutralise 25.0 cm³ of 0.160 mol/dm³ NaOH?
 
 <details class="note">
-<summary>参考答案</summary>
-<p>NaOH 为 0.160 × 0.0250 = 0.00400 mol。酸需 0.00200 mol，体积为 0.00200 ÷ 0.100 = 0.0200 dm³ = 20.0 cm³。</p>
-</details>
-
-<details class="note">
-<summary>Answer</summary>
-<p>The NaOH amount is 0.160 × 0.0250 = 0.00400 mol, so 0.00200 mol of acid is needed. Its volume is 0.00200 ÷ 0.100 = 0.0200 dm³ = 20.0 cm³.</p>
+<summary>参考答案 / Answer</summary>
+<p>NaOH 为 0.160 × 0.0250 = 0.00400 mol。酸需 0.00200 mol，体积为 0.00200 ÷ 0.100 = 0.0200 dm³ = 20.0 cm³。The NaOH amount is 0.160 × 0.0250 = 0.00400 mol, so 0.00200 mol of acid is needed. Its volume is 0.00200 ÷ 0.100 = 0.0200 dm³ = 20.0 cm³.</p>
 </details>
 
 **Supplement 自测｜选取和使用滴定体积 / Choosing and using the titre.**
@@ -774,7 +771,7 @@ For the balanced equation aA + bB → products, at equivalence $n_A/a=n_B/b$. Su
 
 **Supplement 自测｜浓度换算和份样放大 / Reporting and scaling.**
 
-1. 滴定得到 0.0500 mol/dm³ H₂SO₄。先求摩尔质量，再求以 g/dm³ 表示的浓度。Find the molar mass and convert 0.0500 mol/dm³ H₂SO₄ to g/dm³. [2023 0620/42 Q4(g)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s23_qp_42.pdf#page=9)
+1. 滴定得到 0.0500 mol/dm³ H₂SO₄。先求摩尔质量，再求以 g/dm³ 表示的浓度。Find the molar mass and convert 0.0500 mol/dm³ H₂SO₄ to g/dm³. [May/June 2023 0620/42 Q4(g)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s23_qp_42.pdf#page=9)
 2. 从 250.0 cm³ 容量瓶中取 25.0 cm³ NaOH 溶液，用 10.0 cm³、0.100 mol/dm³ 的 H₂SO₄ 恰好中和。用上面的反应方程式，先求份样再求整瓶的 NaOH 物质的量。A 25.0 cm³ portion of NaOH solution from a 250.0 cm³ flask requires 10.0 cm³ of 0.100 mol/dm³ H₂SO₄. Find the amount of NaOH in the portion and in the whole flask.
 
 <details class="note">
@@ -830,7 +827,7 @@ The ratio is close to 1:2:1, giving CH₂O with relative formula mass 30. The mu
 
 **关于实验式的进一步哲学思考**：
 **Further Philosophical Reflection on the Empirical Formula**:
-实验式揭示的是化合物的**最基本组成比例特征**。两种不同的物质可能具有相同的实验式（如 $\text{C}_2\text{H}_2$ 和 $\text{C}_6\text{H}_6$ 的实验式均为 $\text{CH}$），实验式无法提供分子大小的信息。但实验式的优势在于它不需要知道分子量——可以通过纯化学分析手段（如燃烧分析）直接获得。
+实验式揭示的是化合物的**最基本组成比例特征**。两种不同的物质可能具有相同的实验式（如 $\text{C}_2\text{H}_2$ 和 $\text{C}_6\text{H}_6$ 的实验式均为 $\text{CH}$），实验式无法提供分子大小的信息。但实验式的优势在于它不需要知道相对分子质量——可以通过纯化学分析手段（如燃烧分析；拓展／选读，考纲外背景）直接获得。
 The empirical formula reveals the **most fundamental compositional ratio** of a compound. Two different substances can share the same empirical formula (e.g., $\text{C}_2\text{H}_2$ and $\text{C}_6\text{H}_6$ both have the empirical formula $\text{CH}$). The empirical formula cannot provide information about the size of the molecule. However, its advantage is that it can be obtained **without knowing the molecular mass** — it can be determined purely through chemical analysis (such as combustion analysis).
 
 **自测｜比值含小数。** 一个样品含 2.40 g C 和 0.50 g H。求实验式。如果化合物的 Mᵣ = 58，求它的分子式。
@@ -842,7 +839,7 @@ The empirical formula reveals the **most fundamental compositional ratio** of a 
 
 **Supplement 自测｜根据数据推化学式 / Formulae from data.**
 
-1. 样品含 83.33% C 和 16.67% H（质量百分比），求实验式。Find the empirical formula from these mass percentages. [2024 0620/43 Q7(a)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s24_qp_43.pdf#page=13)
+1. 样品含 83.33% C 和 16.67% H（质量百分比），求实验式。Find the empirical formula from these mass percentages. [May/June 2024 0620/43 Q7(a)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s24_qp_43.pdf#page=13)
 2. 某化合物仅含 C、H、O，C 和 H 的质量百分比分别为 52.2% 和 13.0%。求 O 的质量百分比，再求实验式。Find the percentage of oxygen and the empirical formula.
 3. 某题给实验式 CH₂ 和精确的 $M_r = 40$。两者能否描述同一种分子？应复核哪些数据或步骤？Can these values describe the same molecule? What should you recheck?
 
@@ -879,7 +876,7 @@ $$\text{Percentage Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}}
 
 **Supplement 自测｜产率正算与反算 / Percentage yield in both directions.**
 
-1. C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂。90 g 葡萄糖实际生成 6.8 g 乙醇。根据相对分子质量 180 和 46，求乙醇的理论质量和百分比产率。Calculate the theoretical mass and percentage yield of ethanol. [2019 0620/23 Q10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w19_qp_23.pdf#page=4)
+1. C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂。90 g 葡萄糖实际生成 6.8 g 乙醇。根据相对分子质量 180 和 46，求乙醇的理论质量和百分比产率。Calculate the theoretical mass and percentage yield of ethanol. [Oct/Nov 2019 0620/23 Q10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w19_qp_23.pdf#page=4)
 2. 若产率为 80.0%，要实际获得 4.00 g 产物，所需理论产量是多少？Find the theoretical mass needed to obtain 4.00 g at 80.0% yield.
 
 <details class="note">
@@ -918,7 +915,7 @@ $\%\text{H} = \dfrac{2 \times 1}{18} \times 100\% = 11.1\%$；$\%\text{O} = \dfr
 合计 $11.1\% + 88.9\% = 100.0\%$，写到一位小数（四位有效数字）。The displayed sum has one decimal place and four significant figures.
 
 **Supplement 自测｜矿物中的硫。** 按原题给的式子计算 BaSO₄、PbS、CaSO₄、FeS₂ 中硫的质量百分比，哪个最大？用 Ba = 137、Pb = 207、Ca = 40、Fe = 56、S = 32、O = 16。
-**Practice.** Use the printed formulae to compare sulfur mass percentages and identify the highest one. [2020 0620/22 Q34](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w20_qp_22.pdf#page=11)
+**Practice.** Use the printed formulae to compare sulfur mass percentages and identify the highest one. [Oct/Nov 2020 0620/22 Q34](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w20_qp_22.pdf#page=11)
 
 <details class="note">
 <summary>参考答案 / Answer</summary>
@@ -953,7 +950,7 @@ $$\text{Percentage Purity} = \frac{\text{mass of pure substance in sample}}{\tex
 | 元素质量百分比 / Elemental composition by mass | 化合物中该元素质量 / Mass of the element in the compound | 化合物总质量 / Total mass of the compound |
 
 - **产率**反映形成并成功收集了多少产物
-- **纯度**衡量的是**产物的纯净程度**
+- **纯度**衡量的是**样品中目标纯物质的含量**
 - **Yield** reflects how much product was formed and recovered
 - **Purity** measures how much of the sample is the target substance
 一个反应可以有很高的产率但产物纯度很低（生成了大量副产物），也可以有很低的产率但分离出的纯品纯度很高。
@@ -995,19 +992,22 @@ $\text{百分比纯度} = 92\%$（题目数据 2 位 → 答 2 位；中途值�
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
-| 选出配平的方程式或正确的状态符号（Core 3.1.4） | 根据文字方程式或已知信息写出方程式，补全缺失产物，然后核对各元素原子数和题目所需状态符号（Core 3.1.4、Supplement 3.1.8） |
-| 选择正确的净离子方程式（Supplement 3.1.7） | 写沉淀反应的净离子方程式，约去旁观离子，核对总电荷并按要求标状态符号（Supplement 3.1.7） |
-| 辨别 $M_r$ 的定义与 $A_r$、分子式及实验式的定义，或计算 $M_r$（Core 3.1.2、3.2.1–2，Supplement 3.1.5） | 定义 $A_r$ 与 $M_r$，计算相对分子质量或相对式量（Core 3.2.1–2） |
+| 选出配平的方程式（本库如 May/June 2025 0620/22 Q8）；选出正确的状态符号（Core 3.1.4，本库 2023–2026 P2 未见，按考纲保留） | 根据文字方程式或已知信息写出方程式，补全缺失产物，然后核对各元素原子数和题目所需状态符号（Core 3.1.4、Supplement 3.1.8） |
+| 选择正确的净离子方程式（Supplement 3.1.7；本库 2023–2026 P2 未见，按考纲保留为预备题型） | 写沉淀反应的净离子方程式，约去旁观离子，核对总电荷并按要求标状态符号（Supplement 3.1.7） |
+| 辨别 $M_r$ 的定义与 $A_r$、分子式及实验式的定义，或计算 $M_r$（Core 3.1.2、3.2.1–2，Supplement 3.1.5） | $A_r$ 定义基准与计算 $M_r$（直接 Define $M_r$ 本库 P4 未见，如 Oct/Nov 2025 0620/43 Q1(c)(i)、Oct/Nov 2024 0620/41 Q4(a)(iii)）（Core 3.2.1–2） |
 | 求实验式（Supplement 3.3.7） | 由质量或质量百分比求各元素的物质的量，化成最简整数比得实验式。用分子 $M_r$ 除以实验式的相对式量求倍数，再乘各下标得分子式（Supplement 3.3.7） |
-| 由模型或图示中原子的数目推出化学式（Core 3.1.3），或用离子个数比或电荷推出离子化合物的化学式（Supplement 3.1.6） | 从模型读出原子个数并写化学式（Core 3.1.3），或从晶格图里的离子最简整数比写化学式（Supplement 3.1.6） |
-| 用系数 × 相对质量建立比例并求反应质量（Core 3.2.3）。[2019 0620/23 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w19_qp_23.pdf#page=4) | 由配平方程式给出质量比，再按已知质量同比缩放（Core 3.2.3） |
-| 物质的量与质量互算（Supplement 3.3.3） | 按配平方程式的系数比做多步反应质量计算（Supplement 3.3.5） |
-| 粒子数（阿伏加德罗常数） | 用阿伏加德罗常数求粒子数 |
+| 由模型或图示中原子的数目推出化学式（Core 3.1.3，库内 P2 未见）；由离子个数比或电荷推出离子化合物的化学式（Supplement 3.1.6，如 May/June 2026 0620/22 Q8） | 从模型读出原子个数或从晶格图离子最简整数比写化学式（Core 3.1.3 / Supplement 3.1.6，库内 P4 未见）；由离子电荷/名称推化学式（Supplement 3.1.6，如 Feb/March 2026 0620/42 Q2(c)(ii)、May/June 2024 0620/41 Q6(d)(ii)） |
+| 用系数 × 相对质量建立比例并求反应质量（Core 3.2.3）；◻ 外部引用 [Oct/Nov 2019 0620/23 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w19_qp_23.pdf#page=4)（本库未收录，无法核验） | 由配平方程式给出质量比，再按已知质量同比缩放（Core 3.2.3；考纲推断，本库 17 套 P4 反应质量题均用摩尔，库内未见质量比缩放题） |
+| 物质的量与质量互算（Supplement 3.3.3(a)–(c)）；由摩尔质量反求 $A_r$/$M_r$（Supplement 3.3.3(d)） | 按配平方程式的系数比做多步反应质量计算（Supplement 3.3.5） |
+| 摩尔定义（1 mol 含 6.02×10²³ 个粒子；Supplement 3.3.2）与粒子数计算（Supplement 3.3.3(e)；本库如 May/June 2024 0620/21 Q12、May/June 2026 0620/21 Q9） | 用阿伏加德罗常数求粒子数（Supplement 3.3.2 / 3.3.3(e)；本库如 Oct/Nov 2025 0620/41 Q1(e)、Oct/Nov 2024 0620/43 Q4(f)(ii)） |
 | 用 r.t.p. 下的摩尔气体体积换算物质的量与体积（Supplement 3.3.4） | 由质量求物质的量，按系数比求气体物质的量，再用 24 dm³/mol 或 24 000 cm³/mol 算体积（Supplement 3.3.4–5） |
-| 识别浓度单位 g/dm³ 与 mol/dm³（Core 3.3.1），换算 cm³ 与 dm³（Supplement 3.3.5） | 计算浓度与溶液体积，按单位要求换算（Supplement 3.3.5） |
-| 比较各反应物的起始 n ÷ 系数，判定谁限制理论产量（Supplement 3.3.5） | 比较按系数折算的起始量，求理论产量；并列最小无唯一限量试剂，实际量需题给信息（Supplement 3.3.5） |
-| 百分比产率＝实际产量 ÷ 理论产量 × 100%（同一产物、同一单位；Supplement 3.3.8） | 计算百分比产率、纯度与元素的质量百分比（Supplement 3.3.8） |
-| 从给定的滴定体积和浓度选择正确的计算结果（Supplement 3.3.6） | 从题给数据确定滴定体积，先求已知溶液中溶质的物质的量，再用系数比求待测浓度。若问 g/dm³，把求出的 mol/dm³ 乘以摩尔质量（Supplement 3.3.6）。 |
+| 识别浓度单位 g/dm³ 与 mol/dm³（Core 3.3.1），换算 cm³ 与 dm³（Supplement 3.3.5；本库 P2 仅见 mol/dm³ 计算，如 May/June 2025 0620/22 Q9，g/dm³ 单位识别题未见） | 计算浓度与溶液体积，按单位要求换算（Supplement 3.3.5） |
+| 比较各反应物的起始 n ÷ 系数，判定谁限制理论产量（Supplement 3.3.5） | 比较按系数折算的起始量，判定限量试剂（本库如 Oct/Nov 2024 0620/43 Q4(f)(i)）；求理论产量、并列最小无唯一限量试剂、实际量需题给信息（Supplement 3.3.5，按考纲保留，本库 P4 未见） |
+| 百分比产率＝实际产量 ÷ 理论产量 × 100%（同一产物、同一单位；Supplement 3.3.8；本库如 May/June 2024 0620/21 Q10、Feb/March 2026 0620/22 Q8） | 计算元素的质量百分比（本库如 Oct/Nov 2024 0620/43 Q3(a)）；百分比产率与纯度按考纲 3.3.8 保留，本库 17 套 P4 未见（Supplement 3.3.8） |
+| 滴定计算主考 P4；本库 P2 仅见滴定装置/指示剂题（如 May/June 2026 0620/22 Q21），无计算题，按考纲保留预备（Supplement 3.3.6） | 从题给数据确定滴定体积，先求已知溶液中溶质的物质的量，再用系数比求待测浓度。若问 g/dm³，把求出的 mol/dm³ 乘以摩尔质量（Supplement 3.3.6）。 |
+| 写考纲点名元素与化合物的化学式（Core 3.1.1） | 写考纲点名元素与化合物的化学式（Core 3.1.1） |
+
+> 表中「本库」指库内 25 套真题（6 套 P2、1 套 P3、17 套 P4、1 套 P6）；「未见」仅表示该库未检出，不代表历年从未考过或今后不考。
 
 Paper 4 的滴定计算实例见 May/Jun 2023 0620/42 Q4(g)。
 
@@ -1117,7 +1117,7 @@ In the hydrated salt, $x$ is the number of water molecules per CuSO₄ formula u
 <p>再加热、冷却、称量，直到连续读数一致。盐为 0.805 ÷ 161 = 0.00500 mol，水为 0.630 ÷ 18.0 = 0.0350 mol，x = 7。</p>
 </details>
 
-**Supplement 自测 / Practice.** 0.454 g NiSO₄·xH₂O 失去结晶水后剩下 0.310 g 无水 NiSO₄。用题给相对质量 NiSO₄ = 155、H₂O = 18 求 $x$。Find $x$ from the hydrated and anhydrous masses. [2023 0620/43 Q4(c)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_qp_43.pdf#page=8)
+**Supplement 自测 / Practice.** 0.454 g NiSO₄·xH₂O 失去结晶水后剩下 0.310 g 无水 NiSO₄。用题给相对质量 NiSO₄ = 155、H₂O = 18 求 $x$。Find $x$ from the hydrated and anhydrous masses. [Oct/Nov 2023 0620/43 Q4(c)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_qp_43.pdf#page=8)
 
 <details class="note">
 <summary>参考答案 / Answer</summary>

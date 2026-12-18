@@ -1,6 +1,8 @@
 # TOPIC 2: Atoms, Elements and Compounds — In-Depth Principles Expansion
 
 > This topic is the **foundation** of chemistry. Starting from the most fundamental question — "what is matter made of" — it builds a complete cognitive framework from microscopic particles to macroscopic substances. Below is a detailed exposition, section by section, focusing on principles and in-depth explanation.
+>
+> **Note on section numbers:** Section numbers in these notes (e.g. 2.4.4, 2.4.5) are internal labels and do not always match the 0620 syllabus clause numbers; the clauses a section covers are given in the italic syllabus label under its heading. Common mismatches: 2.2.4 → 2.3.2; 2.3.4 → no separate clause; 2.3.5 → 2.3.4; 2.4.4 → 2.4.5; 2.4.5 → 2.4.4 + 2.4.7.
 
 ---
 
@@ -20,7 +22,7 @@ Each element is represented by a unique **element symbol** (e.g., H, O, Fe), wit
 
 A **compound** is a pure substance formed by two or more elements **chemically bonded together**, with a **fixed composition ratio**. This "fixed ratio" originates from the **integer-ratio nature of electron sharing or transfer** that constitutes chemical bonds.
 
-Many properties of a compound can differ markedly from those of its constituent elements. For example, sodium chloride consists of Na⁺ and Cl⁻ in an ionic lattice; it does not retain the reactivity of sodium metal or the colour of chlorine gas. Individual properties need not always differ.
+Many properties of a compound can differ markedly from those of its constituent elements. For example, sodium is a reactive metal and chlorine is a yellow-green gas; sodium chloride consists of Na⁺ and Cl⁻ in an ionic lattice and does not retain the reactivity of sodium metal or the colour of chlorine gas. Individual properties need not always differ.
 
 ### 2.1.3 The Distinctive Nature of Mixtures
 *Syllabus 2.1.1 (Core)*
@@ -42,12 +44,19 @@ A **mixture** contains two or more substances that are not chemically combined w
 
 **Core principle of separating mixtures**: Exploiting the differences in **physical properties** between components — such as boiling point (distillation), solubility (crystallization), particle size (filtration), and migration rate in different media (chromatography).
 
+**Core short-answer check.** In one sentence each, distinguish an element, a compound and a mixture, and state how a mixture can be separated by physical methods.
+
+<details class="note">
+<summary>Answer</summary>
+<p>An element is a pure substance containing only one element that cannot be broken down by chemical methods; a compound consists of two or more elements chemically bonded in a fixed ratio; a mixture contains two or more substances in variable proportions whose components keep their chemical identities and can be separated by physical methods (e.g. distillation, filtration).</p>
+</details>
+
 ---
 
 ## 2.2 Atomic Structure and the Periodic Table
 
 ### 2.2.1 The Inner World of the Atom
-*Syllabus 2.2.1 (Core)*
+*Syllabus 2.2.1 / 2.2.2 (Core)*
 
 An atom has a central nucleus surrounded by electrons in shells. The shell diagram shows energy levels.
 
@@ -63,10 +72,24 @@ The **nucleus** contains protons and usually contains neutrons; ¹H has just one
 
 The electrical neutrality of an atom requires: **number of protons = number of electrons**.
 
-### 2.2.2 The Electrostatic Attraction That Holds the Atom Together
-*Syllabus 2.2.1 / 2.2.2 (Core)*
+**Core check (2.2.2).** Without looking at the table, state the relative charge and relative mass of a proton, a neutron and an electron, and say which particle's mass is negligible.
 
-The stability of the atom rests on the **electrostatic attraction** between the positively charged nucleus and the negatively charged electrons: this attraction keeps the electrons in their shells around the nucleus.
+<details class="note">
+<summary>Answer</summary>
+<p>Proton: relative charge +1, relative mass 1; neutron: 0, 1; electron: −1, 1/1840 (negligible).</p>
+</details>
+
+**Core short-answer check (2.2.1).** In one sentence, describe the structure of an atom (what the nucleus contains and where the electrons are).
+
+<details class="note">
+<summary>Answer</summary>
+<p>An atom has a central nucleus containing protons and neutrons surrounded by electrons in shells.</p>
+</details>
+
+### 2.2.2 The Electrostatic Attraction That Holds the Atom Together
+*Syllabus No separate clause: model explanation/extension of 2.2.1 (Core)*
+
+The stability of the atom rests on the **electrostatic attraction** between the positively charged nucleus and the negatively charged electrons: this attraction keeps the electrons in their shells around the nucleus. (Extension/model explanation, not a separate syllabus clause.)
 
 ### 2.2.3 The Proton Number Determines Everything
 *Syllabus 2.2.3 / 2.2.4 (Core)*
@@ -138,7 +161,7 @@ Electrons are arranged around the nucleus in **energy levels**, called **electro
 </details>
 
 ### 2.2.6 The Deep Connection Between Electron Configuration and the Periodic Table
-*Syllabus 2.2.6 (Core); the metallic-character trend belongs to 8.1.2*
+*Syllabus 2.2.6 (Core); the metallic-character trend belongs to 8.1.2; the "Octet Rule" is a model explanation/extension (not a syllabus term)*
 
 **Atom-to-ion practice.** K (2,8,8,1) → K⁺ (2,8,8), Ca (2,8,8,2) → Ca²⁺ (2,8,8), Cl (2,8,7) → Cl⁻ (2,8,8). Use the neutral atom when deducing period and group.
 
@@ -162,7 +185,7 @@ The exquisite structure of the Periodic Table directly stems from the **rules of
 - The outermost shell is completely filled (He has 2; others have 8)
 - This **filled-shell configuration** is **extremely stable** in terms of energy
 - Therefore, noble gases are **highly unreactive**, forming almost no chemical bonds
-- Other elements achieve a similar noble gas configuration by **losing, gaining, or sharing electrons** — this is the essence of the **Octet Rule**
+- Other elements achieve a similar noble gas configuration by **losing, gaining, or sharing electrons** — this is the essence of the **Octet Rule** (extension/model explanation, not a syllabus term)
 
 **Model limit.** The octet rule helps predict many main-group examples in this chapter. H has two electrons around it in the covalent examples here; He already has a full first shell. This is not a universal rule for every species.
 
@@ -204,10 +227,10 @@ The negative sign in the upper right indicates that this chlorine atom has **gai
 
 Neutral atoms have one electron for each proton, so the same proton number gives the same electron count. The different neutron counts distinguish the isotopes.
 
-**Exam example.** February/March 2020 Paper 22 Q5 accepts the option that gives the same number of outer-shell electrons. In structured answers, explain the link between electron count and electronic configuration. The mark allocation depends on the question's mark scheme.
+**Exam example.** May/June 2024 Paper 21 Q6 — the keyed answer is "They have the same electronic configuration". In structured answers, explain the link between electron count and electronic configuration. The mark allocation depends on the question's mark scheme.
 
 ### 2.3.4 Why Physical Properties Differ
-*Syllabus No separate clause (2.3 has only four items); extension*
+*Syllabus No separate clause: 2.3 has only four items; extension/optional*
 
 **Optional.** For specified isotope atoms compare their **relative isotopic masses**, not the abundance-weighted Aᵣ of the element. For molecules containing different isotopes compare the molecular masses. Lighter gas particles generally diffuse faster under comparable conditions; a larger mass per particle implies a higher mass density only when comparing similar particle number densities.
 
@@ -240,7 +263,7 @@ $A_r$ has no unit; 35.5 is given to 3 s.f.
 </details>
 
 ### 2.3.6 Simple Uses of Isotopes
-*Syllabus No separate clause; marked in the text as not required*
+*Syllabus No separate clause: background extension/optional*
 
 Isotopes have a wide range of practical applications:
 
@@ -266,10 +289,24 @@ Na⁺ and Cl⁻ have full outer shells. Fe²⁺ and Fe³⁺ illustrate that the 
 
 **Anions** form when atoms gain electrons, e.g. Cl + e⁻ → Cl⁻.
 
+**Core short-answer check.** Describe how a sodium atom forms Na⁺ and how a chlorine atom forms Cl⁻, and give their electronic configurations.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Sodium (2,8,1) loses its 1 outer-shell electron to form Na⁺ (2,8); chlorine (2,8,7) gains 1 electron to form Cl⁻ (2,8,8).</p>
+</details>
+
 ### 2.4.2 The Physical Nature of the Ionic Bond
 *Syllabus 2.4.2 (Core)*
 
 An **ionic bond** is the **strong electrostatic attraction** between oppositely charged ions — the cations and the anions.
+
+**Core check.** In one sentence, define an ionic bond, making sure to include the three key points: strong, electrostatic attraction, between oppositely charged ions.
+
+<details class="note">
+<summary>Answer</summary>
+<p>An ionic bond is a strong electrostatic attraction between oppositely charged ions. All three key points are needed.</p>
+</details>
 
 ### 2.4.3 Electron Transfer and the Octet Rule
 *Syllabus 2.4.3 (Core) + 2.4.6 (Supplement)*
@@ -354,11 +391,13 @@ Ionic compounds do not exist as **individual ion pairs**; instead, they form a *
 
 **Key features of a sodium chloride lattice**:
 
-- **Cations and anions alternate in their arrangement**, with each cation surrounded by anions and vice versa
+- **Cations and anions are arranged in a regular (repeating, ordered) arrangement that alternates**, with each cation surrounded by anions and vice versa — i.e. a **regular arrangement of alternating positive and negative ions**
 - The entire crystal is a gigantic **three-dimensional network** connected by ionic bonds
-- There is no concept of a "single molecule": the lattice is one continuous arrangement of alternating positive and negative ions
+- There is no concept of a "single molecule": the lattice is one continuous **regular** arrangement of **alternating** positive and negative ions
 
-The lattice arrangement is stable because the overall electrostatic interaction lowers the energy.
+**Answer template (2.4.5).** A description must include both **regular** (repeating/ordered arrangement) and **alternating** (positive and negative ions alternate). Writing only "arrangement" or only "alternating" is incomplete. Model sentence: *Ionic compounds form a giant ionic lattice — a regular arrangement of alternating positive and negative ions, held together by strong electrostatic attraction.*
+
+The regular, alternating arrangement is stable because the overall electrostatic interaction lowers the energy of the lattice.
 
 ### 2.4.5 Physicochemical Explanation of Ionic Compound Properties
 *Syllabus 2.4.4 (Core) + 2.4.7 (Supplement); "hard and brittle" is an extension*
@@ -394,6 +433,13 @@ To melt or boil an ionic compound, one must **overcome a vast number of ionic bo
 A **covalent bond** is a chemical bond formed when two atoms **share a pair of electrons** so that **both atoms achieve noble gas electronic configurations** (the second half of syllabus 2.5.1 — a definition question needs it). In contrast to the **electron transfer** of ionic bonding, the core of covalent bonding is **electron sharing**.
 
 In H₂ each atom shares one electron with the other. The shared pair fills the first shell of each hydrogen atom.
+
+**Core check.** State the definition of a covalent bond, including both "a pair of electrons shared" and "leading to noble gas electronic configurations".
+
+<details class="note">
+<summary>Answer</summary>
+<p>A covalent bond is formed when a pair of electrons is shared between two atoms leading to noble gas electronic configurations.</p>
+</details>
 
 ### 2.5.2 Types of Covalent Bonds
 *Syllabus 2.5.2 (Core) + 2.5.4 (Supplement)*
@@ -476,6 +522,17 @@ CO₂    (×× ××)O[×• ×•]C[•○ •○]O(○○ ○○)
 N₂      (••)N[•× •× •×]N(××)
 ~~~
 
+**Paper 2 style check.** Which statement about a correct dot-and-cross diagram of CO₂ is correct?
+A. Each C=O double bond has two shared pairs, each O has 2 lone pairs and C has no lone pairs
+B. Each C=O double bond has one shared pair and each O has 2 lone pairs
+C. C and O are joined by single bonds and O has 3 lone pairs
+D. C has 1 lone pair
+
+<details class="note">
+<summary>Answer</summary>
+<p>A. CO₂ is O=C=O: each C=O double bond has two shared pairs, each O also has 2 lone pairs, and the central C has no lone pairs.</p>
+</details>
+
 ### 2.5.4 The Nature of Intermolecular Forces
 *Syllabus 2.5.3 (Core) + 2.5.5 (Supplement)*
 
@@ -490,12 +547,19 @@ All that must be overcome on melting or boiling is the **weak intermolecular for
 
 **Electrical conductivity.** Simple molecular substances generally conduct poorly because they lack mobile charged particles. A substance that forms ions in water can conduct in aqueous solution.
 
+**Supplement check.** Explain why a simple molecular compound such as liquid Cl₂O does not conduct electricity, and state when its aqueous solution could conduct.
+
+<details class="note">
+<summary>Answer</summary>
+<p>A simple molecular compound consists of neutral molecules: it contains no ions and no mobile electrons, so it does not conduct (no ions / no mobile electrons). If the substance dissolves in water and forms mobile ions, the resulting aqueous solution can conduct.</p>
+</details>
+
 ---
 
 ## 2.6 Giant Covalent Structures
 
 ### 2.6.1 Diamond
-*Syllabus 2.6.1 (Core)*
+*Syllabus 2.6.1 (Core) + 2.6.2(b) (Core)*
 
 **Structural features**:
 - Each carbon atom is covalently bonded to 4 neighboring carbon atoms
@@ -543,7 +607,7 @@ C---C---C                        C       C
 The dotted bond marks a neighbour behind the plane of the sketch. Each carbon shown in the graphite ring also bonds to a third carbon in its layer.
 
 ### 2.6.3 The Contrast Between Diamond and Graphite — A Revelation
-*Syllabus 2.6.2 (Core); "allotrope" is not a syllabus term*
+*Syllabus 2.6.1–2.6.2 (Core) synthesis; "allotrope" is an optional term, not a syllabus term*
 
 Diamond and graphite are both elemental carbon; their different structures and mobile-electron arrangements give them different properties.
 
@@ -659,7 +723,7 @@ When an external force is applied to a metal, the **layers of positive ions can 
 
 <details class="note">
 <summary>Answer</summary>
-<p>A is most consistent with an ionic compound. Mobile ions carry charge in the melt. B is most consistent with graphite. Weak attractions between layers let them slide, and delocalised electrons carry charge within the layers. A high melting point or solid-state conductivity on its own would be insufficient to identify the structure.</p>
+<p>A is most consistent with an ionic compound. Mobile ions carry charge in the melt. B is most consistent with graphite: graphite is a layered non-metal structure with strong covalent bonds within each layer (the delocalised electrons carry charge) and only weak forces between layers, so it is soft and the layers slide easily; in the solid, delocalised electrons within the layers carry the charge. Metals (e.g. Na, K) also conduct as solids, have positive-ion layers that can slide and may be soft; however, metallic bonding is the electrostatic attraction between positive ions and a sea of delocalised electrons, not a layered structure of strong covalent bonds with weak interlayer forces. B's "soft, with layers that slide past one another easily" therefore matches graphite's weak interlayer forces, so a metal is excluded. A high melting point or solid-state conductivity on its own would be insufficient to identify the structure.</p>
 </details>
 
 ## Paper 2 / Paper 4 Question Types
@@ -668,20 +732,21 @@ When an external force is applied to a metal, the **layers of positive ions can 
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Distinguish an element, a compound and a mixture from particle diagrams. Identify the different kinds of particles, then inspect their composition (Core 2.1.1) | Describe the differences between elements, compounds and mixtures (Core 2.1.1) |
-| Relative charge and mass of proton, neutron, electron | State relative charges and masses; define proton number and nucleon number; complete a particle table |
-| Deduce proton, neutron and electron counts from nuclide notation and charge (Core 2.2.3–4, 2.3.2) | Complete a particle table in both directions. Find particle counts from an atom or ion symbol, or use the counts to write its full symbol (Core 2.2.3–4, 2.3.2) |
+| Distinguish an element, a compound and a mixture from particle diagrams. Identify the different kinds of particles, then inspect their composition (Core 2.1.1) | Describe the differences between elements, compounds and mixtures (Core 2.1.1) — no direct question in the 17 Paper 4 papers in this library; only classification edge items (e.g. w24_qp_42 Q1(a), s25_qp_43 Q1(a)) |
+| Relative charge and mass of proton, neutron, electron (Core 2.2.2) — no direct Paper 2 question in the 6 papers here; indirect only: s24_qp_21 Q4 (atomic-structure statements), m26_qp_22 Q3 (X²⁺ ion) | State relative charges and masses (e.g. w25_qp_41 Q1(a), s25_qp_41 Q2(a)); define nucleon number (w24_qp_41 Q2(a)); define proton number — only indirectly in this library (e.g. s26_qp_41 Q1(a)(iii) "23 protons", w23_qp_42 Q1(c) "atomic number 14"); complete a particle table (Core 2.2.2–4) |
+| Deduce proton, neutron and electron counts from nuclide notation and charge (Core 2.2.3–4, 2.3.2) — no direct Paper 2 question in the 6 papers here; closest: particle-count table (s26_qp_22 Q5), Zn counts (s25_qp_22 Q3), X²⁺ inference (m26_qp_22 Q3) | Complete a particle table in both directions. Find particle counts from an atom or ion symbol, or use the counts to write its full symbol (Core 2.2.3–4, 2.3.2) |
 | Electronic configuration ($Z$ = 1–20); group and period from it | Give the electronic configuration; link outer electrons to group and shells to period |
-| Identify isotopes (Core 2.3.1–2) and select the electronic explanation for their identical chemical properties (Supplement 2.3.3) | Define isotopes (Core 2.3.1). Explain their identical chemical properties using the same electron count and therefore the same electronic configuration. Calculate $A_r$ from relative isotopic masses and abundances (Supplement 2.3.3–4) |
+| Identify isotopes (Core 2.3.1–2: s24_qp_21 Q6, w24_qp_22 Q3, s26_qp_22 Q5) and select the electronic explanation for their identical chemical properties (Supplement 2.3.3); also calculate $A_r$ from relative isotopic masses and abundances (Supplement 2.3.4: s25_qp_22 Q5, s26_qp_21 Q4) | Define isotopes (Core 2.3.1). Explain their identical chemical properties using the same electron count and therefore the same electronic configuration. Calculate $A_r$ from relative isotopic masses and abundances (Supplement 2.3.3–4) |
 | Identify the structure type from properties and select the forces overcome during melting (Supplement 2.4.7, 2.5.5) | Explain melting-point differences by comparing the strong attractions in an ionic or giant covalent structure with the weak attractions between simple molecules (Supplement 2.4.7, 2.5.5) |
-| Which substance conducts (solid / molten / aqueous) | Explain why ionic compounds conduct when molten or aqueous but not when solid |
-| Select a dot-and-cross diagram by checking shared pairs and lone pairs. For example, each C=O double bond in CO₂ has two shared pairs (Supplement 2.5.4) | Draw dot-and-cross diagrams for ions formed from Groups I and VII and for H₂, Cl₂, H₂O, CH₄, NH₃ and HCl (Core 2.4.3, 2.5.2). Practise other metal and non-metal ions and CH₃OH, C₂H₄, O₂, CO₂ and N₂ for Supplement (2.4.6, 2.5.4). Label the charges on ions. |
-| Write the formula of an ionic compound | Deduce the formula from ion charges or from a diagram; describe the formation of ions and ionic bonds |
-| Match diamond and graphite structures to properties and uses (Core 2.6.1–2), or compare diamond and SiO₂ (Supplement 2.6.3–4) | Explain graphite conductivity using mobile delocalised electrons and link structure to the specified uses as lubricants, electrodes or cutting tools (Core 2.6.1–2). Use giant covalent structure to explain properties that SiO₂ and diamond share (Supplement 2.6.3–4). |
-| Use the metallic bonding model to assess statements about conductivity, malleability or ductility (Supplement 2.7.1–2) | Describe the electrostatic attraction between positive ions in a giant metallic lattice and delocalised electrons. Explain why the attraction persists as the layers of ions slide (Supplement 2.7.1–2) |
-
----
-
+| Judge electrical conductivity and its reasons (solid / molten / aqueous) (Core 2.4.4(b), 2.5.3(b)) — no exact "which substance conducts" MCQ in this library; close items: s24_qp_21 Q7, m26_qp_22 Q7, s25_qp_22 Q6, s26_qp_21 Q5, w24_qp_22 Q5 | Explain why ionic compounds conduct when molten or aqueous but not when solid |
+| Select a dot-and-cross diagram by checking shared pairs and lone pairs (Supplement 2.5.4) — no dot-and-cross text found in the 6 Paper 2 papers here (diagrams may be lost by OCR); close items: w24_qp_22 Q6 (CO₂ covalent-bond diagram), s24_qp_21 Q8 (shared electrons in N₂ and C₂H₄), Q9 (total electrons in NH₃) | Draw dot-and-cross diagrams (Core 2.4.3, 2.5.2; Supplement 2.4.6, 2.5.4). Observed in the 17 Paper 4 papers here: ionic — NaCl, MgO, MgS, MgF₂, AlF₃ (2.4.3, 2.4.6); covalent — F₂, O₂, N₂, Cl₂O, SCl₂, SnCl₄, NCl₃, NF₃, CH₃OH, ethanol, ethanoic acid (2.5.2, 2.5.4). Dot-and-cross diagrams of the syllabus examples H₂, Cl₂, H₂O, CH₄, NH₃, HCl and of C₂H₄, CO₂ were not found here. Label the charges on ions. |
+| Write the formula of an ionic compound | Deduce the formula from ion charges or from a diagram (e.g. s24_qp_41 Q6(d)(ii), s26_qp_42 Q4(b), w25_qp_43 Q3(f)); describe the formation of ions — this library has "describe how atoms form positive ions" (s24_qp_42 Q2(a)(i)), but no Paper 4 question directly asking to describe the formation of ionic bonds |
+| Match diamond and graphite structures to properties and uses (Core 2.6.1–2), or compare diamond and SiO₂ (Supplement 2.6.3–4) | Explain graphite conductivity using delocalised electrons (s24_qp_43 Q3(a)(i), s25_qp_42 Q2(c)(i)(ii)) and link it to electrodes (s26_qp_41 Q5(a)(ii), w24_qp_41 Q3(e)(ii)) and lubricants (w24_qp_43 Q1(h)) (Core 2.6.1–2). Giant covalent SiO₂ (w24_qp_43 Q1(g), s23_qp_42 Q1(b), w25_qp_43 Q2(b)(i)) and a substance similar to SiO₂ (s26_qp_42 Q2(b)(ii), MS: diamond); no Paper 4 question here directly tests diamond in cutting tools (see Paper 2 s26_qp_22 Q7), nor asks for an explanation of the similar properties (Supplement 2.6.3–4) |
+| Use the metallic bonding model to assess statements about conductivity, malleability or ductility (Supplement 2.7.1–2) | Describe the electrostatic attraction between positive ions in a giant metallic lattice and delocalised electrons (s25_qp_41 Q3(a)(i), w25_qp_41 Q2(b), s25_qp_43 Q3(a)(i)–(iii)); explain why the attraction persists as the layers of ions slide — no direct Paper 4 question in the 17 papers here; this explanation appears only in Paper 2 (s26_qp_21 Q6, w24_qp_22 Q9) (Supplement 2.7.1–2) |
+| Nucleus (protons, neutrons) and electron shells (Core 2.2.1) — closest in this library: s24_qp_21 Q4 (atomic-structure statements) | Electronic configurations of atoms and ions (Core 2.2.5) — s25_qp_41 Q2(c) (Ca 2,8,8,2 and a negative ion with the same configuration), s25_qp_43 Q2(c) (O 2,6 and a positive ion with the same configuration); particle table: see row 3 |
+| Identify ions (including their electronic configurations) (Core 2.2.5) — s25_qp_22 Q4 (2,8,8 particle; MS: Ar/Cl⁻) | Giant ionic lattice as a regular arrangement of alternating positive and negative ions (Supplement 2.4.5) — s26_qp_42 Q2(b)(i) |
+| Formation of ions and ionic bonding (Core 2.4.1–2.4.2) — w24_qp_22 Q4 (which pair of elements forms a compound with a strong attraction between oppositely charged ions) | Define a covalent bond (a pair of electrons shared between two atoms, giving noble gas configurations) (Core 2.5.1) — s25_qp_42 Q2(a) (MS: pair of electrons / shared between two atoms) |
+| Why simple molecular substances do not conduct (Core 2.5.3(b), Supplement 2.5.5(b)) — no direct question in the 6 Paper 2 papers here | Explain the poor conductivity of simple molecular substances (Core 2.5.3(b), Supplement 2.5.5(b)) — s25_qp_42 Q2(b)(iv) (liquid Cl₂O poor conductor: no ions / no mobile electrons) |
 
 ---
 

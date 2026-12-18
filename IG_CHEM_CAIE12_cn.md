@@ -4,6 +4,8 @@
 
 ## 学习顺序
 
+> 说明：本笔记的小节号（如 12.1.2）为内部编号，与考纲条款号并不一一对应；各节实际对应的考纲条款见每节标题下的斜体标注。
+
 1. **Core · 从任务倒推仪器和方法。** 先认清要测的量、要回收的物质及能用来分离的性质。过滤后分别指出滤渣和滤液里有什么。
 2. **Core · 把现象和结论分开。** 定性分析每项检验另取一份。分别记录逐滴加入时的沉淀颜色，以及试剂过量后发生的变化。色谱先认起点线，再比较同一张图上的斑点。
 3. **Supplement 与实验应用 · 用数据支持结论。** 从起点线量距离计算 $R_f$，用 Topic 3 的计量方法处理滴定数据，练习设计能回收题目所列全部物质的路线。Paper 6 用附表核对试剂和预期现象。
@@ -11,14 +13,20 @@
 ## 12.1 Experimental Design — 实验设计
 
 ### 12.1.1 实验测量的基础概念 (Fundamental Concepts of Experimental Measurements)
+*考纲 12.1.1（Core）*
+
 化学是一门**定量科学**，任何实验都离不开对物理量的精确测量。测量的本质是将待测物理量与一个**标准单位**进行比较。在化学实验中，最基本、最核心的可测量物理量包括：**时间 (time)**、**温度 (temperature)**、**质量 (mass)** 和 **体积 (volume)**。每个物理量的测量都对应着特定设计的仪器，而仪器的选择直接决定了测量结果的**精度 (precision)** 和**准确度 (accuracy)**。
 Chemistry is a **quantitative science**, and every experiment relies on the precise measurement of physical quantities. The essence of measurement is comparing a quantity to be measured against a **standard unit**. In chemical experiments, the most fundamental and core measurable physical quantities include: **time**, **temperature**, **mass**, and **volume**. Each physical quantity corresponds to specifically designed instruments, and the choice of instrument directly determines the **precision** and **accuracy** of the measurement results.
 
 ### 12.1.2 时间测量仪器 (Time Measurement Instruments)
+*考纲 12.1.1(a)（Core）*
+
 **秒表 (Stop-watch)** 是化学动力学实验中最核心的时间测量工具。秒表的最小分度值（通常为 0.01 s 或 0.1 s）决定了测量的**分辨率 (resolution)**，但在实际操作中，人为反应延迟（通常在 0.2-0.3 s 之间）才是制约测量精度的主要因素。因此，当反应速率极快时，应当采用**数据采集器 (data logger)** 配合传感器进行自动计时，以消除人为误差。
 **Stop-watches** are the most essential time-measuring tools in chemical kinetics experiments. The smallest scale division of a stop-watch (typically 0.01 s or 0.1 s) determines the **resolution** of the measurement. However, in practical operation, human reaction delay (typically between 0.2–0.3 s) is the main factor limiting measurement precision. Therefore, when reaction rates are very fast, **data loggers** with sensors should be used for automatic timing to eliminate human error.
 
 ### 12.1.3 温度测量仪器 (Temperature Measurement Instruments)
+*考纲 12.1.1(b)（Core）*
+
 **温度计 (Thermometer)** 的测温原理基于物质的热膨胀性质。常见的**液体玻璃温度计**利用汞或酒精的热胀冷缩——温度升高时，液体体积膨胀，沿毛细管上升；温度降低时，液体体积收缩，液柱下降。温度计的**量程 (range)** 和**分度值 (scale division)** 必须与实验需求匹配：
 **Thermometers** operate on the principle of **thermal expansion** of substances. Common **liquid-in-glass thermometers** utilise the expansion of mercury or alcohol — when temperature rises, the liquid volume increases and the column rises along the capillary tube; when temperature falls, the liquid contracts and the column descends. The **range** and **scale division** of a thermometer must match the experimental requirements:
 - **普通温度计**：量程 $-10^\circ\text{C}$ 至 $110^\circ\text{C}$，分度值 $1^\circ\text{C}$，适用于日常实验
@@ -29,6 +37,8 @@ A core principle of temperature measurement is **thermal equilibrium** — the t
 **Temperature calibration** is a non-negligible issue. Thermometer scales are based on the **fixed-point calibration method** — using the freezing point ($0^\circ\text{C}$) and boiling point ($100^\circ\text{C}$, under standard atmospheric pressure) of water as two reference points. If the thermometer reading deviates at these two points, all measured values require correction.
 
 ### 12.1.4 质量测量仪器 (Mass Measurement Instruments)
+*考纲 12.1.1(c)（Core）*
+
 **天平 (Balance)** 的测量原理经历了从机械到电子的演变。在 IGCSE 层面主要使用两种：
 **Balances** have evolved from mechanical to electronic principles. At the IGCSE level, two main types are used:
 **电子天平 (Electronic Balance / Digital Balance)** 将质量直接显示在数字读数屏上，分度值通常为 $0.01\,\text{g}$ 或 $0.001\,\text{g}$。
@@ -47,6 +57,8 @@ When using a balance, the following principles must be understood:
 - **Error Propagation**: When using the "method of differences" (weighing before and after a reaction, e.g., measuring $\text{CO}_2$ gas release), the errors from two weighings are superimposed
 
 ### 12.1.5 体积测量仪器 (Volume Measurement Instruments)
+*考纲 12.1.1(d)(e)(f)(g)（Core）*
+
 体积测量是化学实验中最精细的操作环节，不同的仪器在设计原理上存在本质差异。
 Volume measurement is one of the most precise operations in chemical experiments, with different instruments having fundamentally different design principles.
 **滴定管 (Burette)**：
@@ -59,7 +71,7 @@ Volume measurement is one of the most precise operations in chemical experiments
 A burette is an instrument for precisely **dispensing** variable volumes of liquid. Its design is based on the following principles:
 - The slender, uniformly-bore glass tube ensures significant changes in liquid column height per unit volume, thereby improving reading precision
 - The **stopcock** controls flow rate, with precision down to one drop (approximately $0.05\,\text{cm}^3$)
-- Readings must be taken at the **lowest point of the meniscus**; this is because the cohesive forces within water are greater than the adhesive forces between water and glass, forming a concave meniscus (mercury forms a convex meniscus)
+- Readings must be taken at the **lowest point of the meniscus**; water forms a concave meniscus because the **adhesive forces between water and glass are greater than the cohesive forces between water molecules**, so the water creeps up the glass wall (mercury is the opposite — cohesion beats adhesion, giving a convex meniscus)
 - Standard burettes have a capacity of $50.00\,\text{cm}^3$ with a scale division of $0.1\,\text{cm}^3$; readings are recorded **to 0.05 cm³** (the second decimal place is estimated as 0 or 5)
 $$\text{读取体积} = V_{\text{终}} - V_{\text{始}}$$
 **容量移液管 (Volumetric Pipette)**：
@@ -69,7 +81,7 @@ A volumetric pipette is an instrument for precisely **transferring** a fixed vol
 **量筒 (Measuring Cylinder)**：
 量筒用于粗略测量液体体积，其原理只是**几何关系**：量筒为等截面柱体，液体体积与液柱高度成正比（$V = \pi r^2 h$），因此可由刻度直读体积。量筒的分度值远大于滴定管和移液管，通常为 $1\,\text{cm}^3$ 或 $0.5\,\text{cm}^3$，适合不需要高精度的操作。使用时必须放置在水平台面上垂直读数，视线与弯月面最低点平齐（**视差消除**）。
 **Measuring Cylinder**:
-Measuring cylinders are used for approximate volume measurements. Their design is based on the **reverse application of Archimedes' displacement principle** — a given volume of liquid occupies a height proportional to it in a cylindrical container. The scale division of a measuring cylinder is much larger than that of a burette or volumetric pipette, typically $1\,\text{cm}^3$ or $0.5\,\text{cm}^3$, making it suitable for operations not requiring high precision. When in use, it must be placed on a level surface and read vertically, with the line of sight level with the lowest point of the meniscus (**parallax elimination**).
+Measuring cylinders are used for approximate volume measurements. Their design is simply **geometry** — the tube has a uniform cross-section, so the volume of liquid is proportional to the height of the column ($V = \pi r^2 h$) and the volume can be read directly from the scale. The scale division of a measuring cylinder is much larger than that of a burette or volumetric pipette, typically $1\,\text{cm}^3$ or $0.5\,\text{cm}^3$, making it suitable for operations not requiring high precision. When in use, it must be placed on a level surface and read vertically, with the line of sight level with the lowest point of the meniscus (**parallax elimination**).
 **气体注射器 (Gas Syringe)**：
 气体注射器是专门用于测量**气体体积**的仪器。其核心结构是一个带有活塞的密封玻璃筒，当气体通过导管进入注射器时，推动活塞向外移动，通过刻度读取气体体积。气体注射器的最大优势在于可以在**密闭系统**中实时监控气体产生量，适用于反应速率研究。典型容量为 $100\,\text{cm}^3$ 或 $50\,\text{cm}^3$，分度值为 $1\,\text{cm}^3$。
 **Gas Syringe**:
@@ -78,6 +90,8 @@ A gas syringe is a specialised instrument for measuring **gas volumes**. Its cor
 If the temperature changes during the experiment, even if the amount of substance $n$ remains constant, the volume $V$ will change due to variations in $T$. Therefore, when comparing volume readings at different times, the temperature must be kept constant, or a temperature correction must be applied.
 
 ### 12.1.6 实验方案的优劣评价原则 (Principles for Evaluating Experimental Methods)
+*考纲 12.1.2（Core）*
+
 评价一个实验方法的优劣，需要从多个维度综合考量：
 Evaluating the merits of an experimental method requires consideration from multiple dimensions:
 **精度 (Precision)**：多次重复测量结果的**一致程度**，反映**随机误差**的大小。高精度意味着测量值之间的离散度小，但不一定接近真实值。
@@ -92,8 +106,29 @@ Evaluating the merits of an experimental method requires consideration from mult
 **Safety**: Whether the chemical substances and operational steps involved in the experiment present any hazards.
 **经济性和时间效率 (Economic and Time Efficiency)**：实验的成本、耗时以及所需仪器设备的可获得性。
 **Economic and Time Efficiency**: The cost, time required, and availability of necessary apparatus and equipment.
+**具体仪器与方法的优缺点示例（考纲 12.1.2）**：
+
+- **量筒 vs 滴定管 / 容量移液管**：量筒精度较低（±0.5 cm³），但读数快捷、适合粗略量取；滴定管精度高（±0.05 cm³），但需润洗、排气泡并读数两次，较费时且只能测可变体积；容量移液管移取固定体积最精确（±0.06 cm³），但只能量取标称的单一体积
+- **电子天平 vs 机械天平**：电子天平读数直接、精度高（0.01 g 或 0.001 g）；机械天平精度较低，更依赖水平调节与校准
+- **气体注射器 vs 量筒/排水集气**：气体注射器可在密闭系统中实时读取气体体积，但装置较贵、量程有限；排水集气/量筒较简单，但气体潮湿且不易连续实时读数
+- **过滤 vs 倾析 (decanting)**：过滤能得到澄清滤液并回收固体，但速度较慢；倾析操作快捷，但固液分离不完全
+- **水浴加热 vs 直接明火加热**：水浴加热受热均匀、更安全（适用于易燃液体），但升温较慢且温度上限受水的沸点限制
+
+**答题示例**：问“如何改进装置使结果更准确？”——可答“用滴定管代替量筒”（use a burette instead of a measuring cylinder；参照 0620/61 May–June 2024 Q2(f)(iii)）。评价时要先指出原方法的误差来源，再给出更精确的替代仪器或方法。
+
+**Examples of advantages and disadvantages of specific apparatus and methods (Syllabus 12.1.2)**:
+
+- **Measuring cylinder vs burette / volumetric pipette**: a measuring cylinder is less precise (±0.5 cm³) but quick and suitable for rough volumes; a burette is precise (±0.05 cm³) but needs rinsing, bubble removal and two readings, and is slower; a volumetric pipette is the most precise for a fixed volume (±0.06 cm³) but delivers only one nominal volume
+- **Electronic balance vs mechanical balance**: an electronic balance gives a direct, precise reading (0.01 g or 0.001 g); a mechanical balance is less precise and depends more on levelling and calibration
+- **Gas syringe vs measuring cylinder / collection over water**: a gas syringe allows real-time readings in a closed system, but is more expensive and has a limited capacity; collection over water or a measuring cylinder is simpler, but the gas is damp and continuous real-time readings are difficult
+- **Filtration vs decanting**: filtration gives a clear filtrate and recovers the solid, but is slower; decanting is quick but separation is incomplete
+- **Water-bath heating vs direct heating**: a water bath heats evenly and is safer for flammable liquids, but heating is slower and the temperature is limited by the boiling point of water
+
+**Answer example**: when asked "How can the apparatus be changed to give more accurate results?", a suitable answer is "use a burette instead of a measuring cylinder" (see 0620/61 May–June 2024 Q2(f)(iii)). Identify the source of error in the original method first, then give the more precise alternative.
 
 ### 12.1.7 溶液的基本概念 (Basic Concepts of Solutions)
+*考纲 12.1.3(a)–(f)（Core）*
+
 理解溶液相关术语的严格定义，是正确进行实验操作和数据分析的基础。
 Understanding the strict definitions of solution-related terminology is a prerequisite for correct experimental operation and data analysis.
 **溶剂 (Solvent)**：溶解其他物质的物质，通常是实验中用量最大的组分。在水溶液中，水是溶剂。溶剂的选择取决于**"相似相溶"原理 (like dissolves like)**——极性溶剂溶解极性溶质，非极性溶剂溶解非极性溶质。
@@ -113,7 +148,9 @@ $$\text{Solubility} = \frac{\text{mass of solute (g)}}{\text{100 g solvent}} \qu
 **滤液 (Filtrate)**：通过过滤器后得到的澄清液体或溶液。滤液中含有所有能通过滤纸微孔的粒子——即溶剂和所有可溶性溶质。
 **Filtrate**: The clear liquid or solution that has **passed through a filter**. The filtrate contains all particles capable of passing through the pores of the filter paper — i.e., the solvent and all soluble solutes.
 
-### 12.1.8 数据表设计与异常值处理 (Designing Data Tables and Handling Anomalous Results)
+### 12.1.8 数据表设计与异常值处理 (Designing Data Tables and Handling Anomalous Results)（拓展／选读）
+*考纲 无独立条款：拓展／选读（实验数据处理）*
+
 **数据表的基本规范**（Paper 5/6 直接考"设计表格"）：
 - **列标题必须包含物理量名称和单位**，单位用斜杠表示：如 `Volume of gas / cm³`、`Mass / g`、`Time / s`
 - 表格的**第一列通常是自变量**（实验者改变的量），后续列是因变量（被测量的量）
@@ -137,7 +174,9 @@ $$\text{Solubility} = \frac{\text{mass of solute (g)}}{\text{100 g solvent}} \qu
 **有效数字的一致性**：同一列数据的有效数字位数应一致（如 24.0、23.9、24.1），不可混用 24 与 23.95。
 **Consistency of significant figures**: values in the same column should have the same number of significant figures (e.g. 24.0, 23.9, 24.1) — never mix 24 with 23.95.
 
-### 12.1.9 百分比误差与不确定度（Percentage Error and Uncertainty）
+### 12.1.9 百分比误差与不确定度（Percentage Error and Uncertainty）（拓展／选读）
+*考纲 无独立条款：拓展／选读（实验数据处理）*
+
 **不确定度（uncertainty）**：任何测量仪器都有精度限制，仪器的最小刻度决定了一次读数的**最大可能误差**。常见仪器的读数精度（IGCSE 常考）：
 **Uncertainty**: every measuring instrument has a precision limit; the smallest scale division determines the **maximum possible error** of one reading. Common instrument precisions (frequently examined):
 
@@ -185,6 +224,8 @@ $$\text{Percentage error} = \frac{\text{uncertainty}}{\text{measured value}} \ti
 ## 12.2 Acid-Base Titrations — 酸碱滴定
 
 ### 12.2.1 滴定法的基本原理 (Fundamental Principles of Titration)
+*考纲 12.2.1 / 12.2.2（Core）*
+
 酸碱滴定是一种**定量分析技术 (quantitative analytical technique)**，其核心原理基于**中和反应 (neutralisation reaction)**：
 Acid-base titration is a **quantitative analytical technique** whose core principle is based on the **neutralisation reaction**:
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
@@ -192,6 +233,8 @@ $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 The essence of titration is: a solution of known concentration (the **titrant**) is gradually added from a burette to a known volume of a solution of unknown concentration (the **analyte**). By observing the colour change of an **indicator**, the moment when the reaction is just complete is identified — this is the point the titration is aiming at.
 
 ### 12.2.2 滴定装置的核心组件 (Core Components of the Titration Apparatus)
+*考纲 12.2.1(a)(b)(c)（Core）*
+
 **滴定管 (Burette)**：
 滴定管的设计体现了几何精度与流体力学原理的结合。管身的均匀内径确保每单位高度对应的体积变化一致，从而将体积读数转化为线性位移进行测量。滴定管的精密刻度使得操作者可以精确控制加入液体的量，最小可达约 $0.05\,\text{cm}^3$（一滴）。读数时，必须将滴定管**垂直固定**在铁架台上，眼睛水平对齐弯月面最低点，以消除**视差 (parallax error)**。
 **Burette**:
@@ -205,10 +248,12 @@ The volumetric pipette ensures precise liquid transfer through accurate volume c
 **Conical Flask (Erlenmeyer Flask)** :
 The conical flask has specific functional design considerations: its narrow neck effectively prevents liquid splashing during swirling; its wide base facilitates thorough mixing of the titrant and analyte, either by magnetic stirrer or manual swirling. During titration, a **white tile** should be placed under the conical flask to make the indicator colour change more clearly visible.
 
-**指示剂 (Indicator)**：向锥形瓶中滴加 2-3 滴**合适的指示剂 (a suitable indicator)**，它通过颜色变化指示**终点 (end-point)**。
-**Indicator**: 2–3 drops of a **suitable indicator** are added to the conical flask; it marks the **end-point** by a colour change.
+**指示剂 (Indicator)**：向锥形瓶中滴加 2-3 滴**合适的指示剂 (a suitable indicator)**，它通过颜色变化指示**终点 (end-point)**。滴定所用的“合适指示剂”需在终点附近有敏锐、单一的颜色突变，不能用颜色连续渐变的广谱指示剂（universal indicator）。
+**Indicator**: 2–3 drops of a **suitable indicator** are added to the conical flask; it marks the **end-point** by a colour change. A suitable indicator for a titration must give a sharp, single colour change near the end-point; universal indicator is not suitable because it shows a continuous range of colours.
 
 ### 12.2.3 滴定指示剂的原理 (Principles of Titration Indicators)
+*考纲 12.2.1(c) / 12.2.2（Core）*
+
 酸碱指示剂本身是**弱有机酸或弱碱**，其分子结构在 **酸式 (HIn)** 与**碱式 (In$^-$)** 之间具有不同的颜色。这两种形式之间存在一个**质子转移平衡**：
 Acid-base indicators are themselves **weak organic acids or bases**, whose molecular structures exhibit different colours between their **acid form (HIn)** and **base form (In$^-$)** . A **proton transfer equilibrium** exists between these two forms:
 $$\text{HIn}(aq) \rightleftharpoons \text{H}^+(aq) + \text{In}^-(aq)$$
@@ -221,18 +266,23 @@ According to Le Chatelier's principle:
 - In an alkaline environment (low $[\text{H}^+]$), the equilibrium shifts right, and **Colour B** dominates
 
 ### 12.2.4 滴定终点的判定 (Determining the End-Point)
+*考纲 12.2.2（Core）*
+
 **终点 (end-point)** 是指示剂发生颜色变化的那一刻——即实验上“反应恰好完全”的信号。终点的判定方式因指示剂类型而异：
 The **end-point** is the moment when the indicator changes colour — the experimentally observed sign that the reaction is just complete. The method of determining the end-point varies depending on the type of indicator:
-- **百里酚酞 (Thymolphthalein)**：在酸性溶液中无色，在碱性溶液中变为蓝色。终点是从无色到第一次出现稳定的淡蓝色。
-- **甲基橙 (Methyl orange)**：在酸性溶液中红色，在碱性溶液中黄色。终点是从红色经橙色变为黄色。
+- **百里酚酞 (Thymolphthalein)**：在酸性溶液中无色，在碱性溶液中蓝色。碱滴入酸时，终点是从无色到第一次出现稳定的淡蓝色；酸滴入碱时，终点是蓝色刚好消失变为无色。
+- **甲基橙 (Methyl orange)**：在酸性溶液中红色，在碱性溶液中黄色。碱滴入酸时，终点是从红色经橙色变为黄色；酸滴入碱时，颜色从黄色经橙色（橙红）变为红色。
 
-**如何为给定滴定选择合适指示剂**：指示剂的变色范围必须落在**终点附近 pH 的突跃范围**内，这样颜色变化与反应恰好完全几乎同时发生；若变色范围落在突跃之外，颜色变化会早于或晚于反应终点，滴定体积即出错。
-- **Thymolphthalein**: Colourless in acidic solutions, turns blue in alkaline solutions. When alkali is added to acid, look for the first persistent pale blue. If acid is added to alkali, the blue disappears.
-- **Methyl orange**: Red in acidic solutions, yellow in alkaline solutions. The end-point is from red, through orange, to yellow.
+**如何为给定滴定选择合适指示剂**：指示剂的变色范围必须落在**终点附近 pH 的突跃范围**内，这样颜色变化与反应恰好完全几乎同时发生；若变色范围落在突跃之外，颜色变化会早于或晚于反应终点，滴定体积即出错。广谱指示剂（universal indicator）不适合用于酸碱滴定：它在整个 pH 范围内连续呈现红→橙→黄→绿→蓝→紫等多种颜色，颜色变化过多且为渐变，没有单一、敏锐的突变终点，无法判断反应恰好完全的那一刻（参照 0620/43 Oct–Nov 2024 Q4(a)(ii)）。
+- **Thymolphthalein**: Colourless in acidic solutions, blue in alkaline solutions. When alkali is added to acid, look for the first persistent pale blue; when acid is added to alkali, the end-point is when the blue just disappears and becomes colourless.
+- **Methyl orange**: Red in acidic solutions, yellow in alkaline solutions. When alkali is added to acid, the end-point is from red through orange to yellow; when acid is added to alkali, the colour changes from yellow through orange (orange-red) to red.
+**Choosing a suitable indicator**: the indicator must change colour **within the sharp pH change at the end-point** (the near-vertical section of the titration curve), so that the colour change and the complete reaction almost coincide. If the indicator changes outside that range, the colour change comes before or after the reaction is complete and the titre is wrong. Universal indicator is **not** a suitable indicator for a titration: it shows many colours (red → orange → yellow → green → blue → purple) continuously across the pH range, so there are too many colour changes and no single sharp end-point to show exactly when the reaction is complete (see 0620/43 Oct–Nov 2024 Q4(a)(ii)).
 操作中的关键技巧：当接近终点时，应当 **"半滴半滴"地加入**滴定剂——先打开活栓让半滴液体挂在滴定管尖端，用锥形瓶内壁接触这半滴液体，再用洗瓶冲洗内壁并摇匀。这种操作大幅提高了终点的精确定位能力。
 A key operational technique: when approaching the end-point, the titrant should be added **"half-drop by half-drop"** — first open the stopcock to let half a drop hang at the tip of the burette, touch this half-drop to the inner wall of the conical flask, then rinse the wall with deionised water and swirl. This operation significantly improves the precision of locating the end-point.
 
 ### 12.2.5 滴定误差的物理化学来源 (Physicochemical Sources of Titration Errors)
+*考纲 无独立条款：理解性内容*
+
 滴定中的误差来源极其多样，理解其原理是提高实验质量的前提：
 Understanding the diverse sources of error in titration is a prerequisite for improving experimental quality:
 **操作误差**：
@@ -263,6 +313,8 @@ Understanding the diverse sources of error in titration is a prerequisite for im
 - The indicator itself is a weak acid or base and consumes a very small amount of titrant (called the **indicator blank**)
 
 ### 12.2.6 滴定分析中隐含的核心定量关系 (Core Quantitative Relationships in Titration Analysis)
+*考纲 无独立条款：结合 Topic 3 化学计量的理解性内容*
+
 滴定分析的定量基础是**化学计量关系**。对于反应：
 The quantitative basis of titration analysis is **stoichiometric relationships**. For the reaction:
 $$a\text{A} + b\text{B} \rightarrow \text{products}$$
@@ -292,6 +344,8 @@ Where $c$ is concentration (mol/dm³) and $V$ is volume (dm³). This relationshi
 **先判读，再计算。** 同一张色谱图上，从铅笔起点线向上比较斑点的位置；未知样品若在两个不同高度各有一个斑点，说明至少有两种已分开的成分。Supplement：斑点中心离起点线 2.4 cm，溶剂前沿离同一起点线 6.0 cm，则 $R_f=2.4/6.0=0.40$，无单位。显色剂用于显示原本看不见的斑点。如果题目只给图，可用起点线到溶剂前沿的中点判断 $R_f$ 是否大于 0.50。参照 0620/21 May–June 2026 Q40。
 
 ### 12.3.1 色谱分离的物理化学原理 (Physicochemical Principles of Chromatographic Separation)（选读）
+*考纲 12.3.1（Core）；分配平衡等原理属拓展／选读*
+
 色谱法是一类基于**组分在固定相与流动相之间分配差异**的分离技术。在 IGCSE 层面聚焦于**纸色谱 (paper chromatography)**，其核心原理涉及以下几个层面：
 Chromatography is a class of separation techniques based on **differences in the distribution of components between a stationary phase and a mobile phase**. At the IGCSE level, the focus is on **paper chromatography**, whose core principles involve several layers:
 **分配平衡 (Partition Equilibrium)**：
@@ -310,6 +364,8 @@ Where $K$ is the **partition coefficient**. Substances with larger $K$ values te
 The driving force for the upward movement of the solvent along the filter paper is **capillary action**. When the filter paper is immersed in the solvent, the **adhesive forces** between the solvent molecules and the paper fibres are greater than the **cohesive forces** between the solvent molecules themselves, causing the solvent to be "sucked" into the microscopic gaps between fibres.
 
 ### 12.3.2 纸色谱的操作原理 (Operational Principles of Paper Chromatography)
+*考纲 12.3.1（Core）*
+
 纸色谱的操作看似简单，实则每一步都基于特定的化学原理：
 While the operation of paper chromatography may appear simple, each step is based on specific chemical principles:
 **点的制备 (Spotting)**：
@@ -332,6 +388,8 @@ The filter paper is placed in a sealed chromatography tank, with the solvent lev
 3. **Hydrogen bonding ability**: Functional groups capable of hydrogen bonding with the stationary phase (e.g., $-\text{OH}$) slow down movement
 
 ### 12.3.3 $R_f$ 值的物理意义 (Physical Meaning of the $R_f$ Value)
+*考纲 12.3.2 / 12.3.4（Core / Supplement）*
+
 **$R_f$ 值 (Retention Factor / Retardation Factor)** 是描述物质在特定色谱系统中迁移行为的特征常数：
 The **$R_f$ value (Retention Factor / Retardation Factor)** is a characteristic constant describing the migration behaviour of a substance in a specific chromatographic system:
 $$R_f = \frac{\text{色斑中心到基线的距离}}{\text{溶剂前沿到基线的距离}}$$
@@ -350,6 +408,8 @@ The $R_f$ value is a **system-dependent parameter** — the same substance will 
 **Worked example**: the substance travels 4.2 cm from the baseline and the solvent front travels 6.0 cm, so $R_f = 4.2 \div 6.0 = 0.70$.
 
 ### 12.3.4 纯物质与混合物的色谱鉴别 (Chromatographic Identification of Pure Substances and Mixtures)
+*考纲 12.3.2(a)(b)（Core）*
+
 在色谱图上：
 - **纯物质**：在该条件下观察到一个斑点，符合纯物质的表现；不同组分也可能重叠，对应唯一的 $R_f$ 值
 - **混合物**：产生**多个斑点**，每个斑点对应一个组分
@@ -372,10 +432,14 @@ On a chromatogram:
 未知样品与 A、B 在同一条件下对齐，说明含有至少两种组分；Rf 分别为 0.40 和 0.70。
 
 ### 12.3.5 无色物质的检测原理 (Principles for Detecting Colourless Substances)
+*考纲 12.3.3（Supplement）*
+
 无色物质完成纸色谱分离后，用合适的定位剂让斑点显现。考纲不要求记住具体试剂。
 For colourless substances, apply a suitable locating agent after the chromatogram has developed to make the spots visible. The syllabus leaves the choice of agent open.
 
 ### 12.3.6 色谱法的更广泛原理 (Broader Principles of Chromatography)（选读）
+*考纲 无独立条款：拓展／选读（吸附、柱色谱与 TLC）*
+
 纸色谱只是色谱法的一个入门形式。更广义的色谱原理可以推广到：
 Paper chromatography is merely an introductory form of chromatography. The broader principles can be extended to:
 **吸附色谱 (Adsorption Chromatography)**：利用固体吸附剂（如硅胶、氧化铝）对物质的不同吸附能力进行分离。吸附过程本质上是一个**表面相互作用**——吸附剂表面的活性位点与溶质分子之间的极性相互作用。
@@ -390,21 +454,27 @@ Paper chromatography is merely an introductory form of chromatography. The broad
 **给每个目标安排一个出口。** 若乙醇中混有不溶于乙醇的 NaCl 和 ZnCO₃，先过滤并保留乙醇滤液。向滤渣加水溶解 NaCl，再过滤。第二次的滤渣是 ZnCO₃，洗涤后干燥。第二次的滤液含 NaCl，蒸去水得到固体。每次过滤都写清保留哪一部分。参照 0620/61 May–June 2024 Q4。
 
 ### 12.4.1 分离方法的物理化学基础 (Physicochemical Basis of Separation Methods)
+*考纲 12.4.1 / 12.4.2（Core）；磁力分离属拓展／选读*
+
 混合物分离的终极目标是将目标组分从其他物质中**纯化**出来。所有分离方法的本质都是利用混合物中各组分**物理性质**的差异，通过施加某种驱动力来实现空间上的分离。这些物理性质包括：**溶解度**、**沸点**、**粒径**、**密度**、**极性**、**挥发性**、**磁性** 和 **带电性** 等。
 The ultimate goal of separating a mixture is to **purify** the target component from other substances. The essence of all separation methods is to exploit **differences in physical properties** among the components of a mixture by applying some driving force to achieve spatial separation. These physical properties include: **solubility**, **boiling point**, **particle size**, **density**, **polarity**, **volatility**, **magnetism**, and **electrical charge**, among others.
 
-**选择方法的判据**：不溶性固体与液体分离 → **过滤**；从溶液中回收已溶解的固体 → **结晶**；沸点相差较大（$\geq 40\,^\circ\text{C}$）的两种液体 → **简单蒸馏**；沸点相近的两种液体 → **分馏**；某一组分可溶于选定溶剂 → **用合适溶剂溶解**。
-**Choosing the method**: insoluble solid from a liquid → **filtration**; a dissolved solid recovered from its solution → **crystallisation**; two liquids with a large boiling-point difference ($\geq 40\,^\circ\text{C}$) → **simple distillation**; two liquids with close boiling points → **fractional distillation**; one component soluble in a chosen solvent → **dissolving in a suitable solvent**.
-**磁力分离（Magnetic Separation）**：利用组分的**磁性差异**进行分离的方法。铁、镍、钴（及其合金）具有铁磁性，能被磁铁吸引，而其他常见物质（沙、盐、塑料）不能。典型应用：分离铁屑与沙的混合物（如 AO2 框架第 1️⃣6️⃣ 类的"沙 + 盐 + 铁屑"综合题）——先用**磁铁**吸出铁屑（物理分离），再用水溶解盐并**过滤**（沙为残留物），最后**蒸发结晶**回收盐。注意：磁力分离是**物理方法**，不改变物质化学性质；若题目要求"确认某物质是铁"，还需进一步用化学检验（如与稀酸反应产生氢气）。
-**Magnetic Separation**: a method that exploits **differences in magnetism** between components. Iron, nickel, and cobalt (and their alloys) are ferromagnetic and are attracted by a magnet, whereas other common substances (sand, salt, plastic) are not. Typical application: separating iron filings from sand (e.g. the "sand + salt + iron filings" question in AO2 category 1️⃣6️⃣) — first use a **magnet** to remove the iron filings (physical separation), then dissolve the salt in water and **filter** (sand remains as the residue), and finally recover the salt by **evaporation/crystallisation**. Note that magnetic separation is a **physical method** — it does not change chemical properties; if the question asks you to "confirm a substance is iron", you must additionally use a chemical test (e.g. reaction with dilute acid producing hydrogen).
+**选择方法的判据**：不溶性固体与液体分离 → **过滤**；从溶液中回收已溶解的固体 → **结晶**；沸点相差较大（经验上约 $\geq 40\,^\circ\text{C}$，为经验规则，非考纲数值）的两种液体 → **简单蒸馏**；沸点相近的两种液体 → **分馏**；某一组分可溶于选定溶剂 → **用合适溶剂溶解**。
+**Choosing the method**: insoluble solid from a liquid → **filtration**; a dissolved solid recovered from its solution → **crystallisation**; two liquids with a large boiling-point difference (about $40\,^\circ\text{C}$ or more — a working rule, not a syllabus figure) → **simple distillation**; two liquids with close boiling points → **fractional distillation**; one component soluble in a chosen solvent → **dissolving in a suitable solvent**.
+**磁力分离（Magnetic Separation）**（拓展／选读 / Extension (optional)；考纲 12.4.1 仅列 (a)–(e) 五种方法）：利用组分的**磁性差异**进行分离的方法。铁、镍、钴（及其合金）具有铁磁性，能被磁铁吸引，而其他常见物质（沙、盐、塑料）不能。典型应用：分离铁屑与沙的混合物（如 AO2 框架第 1️⃣6️⃣ 类的"沙 + 盐 + 铁屑"综合题）——先用**磁铁**吸出铁屑（物理分离），再用水溶解盐并**过滤**（沙为残留物），最后**蒸发结晶**回收盐。注意：磁力分离是**物理方法**，不改变物质化学性质；若题目要求"确认某物质是铁"，还需进一步用化学检验（如与稀酸反应产生氢气）。
+**Magnetic Separation** (extension / optional; Syllabus 12.4.1 lists only methods (a)–(e)): a method that exploits **differences in magnetism** between components. Iron, nickel, and cobalt (and their alloys) are ferromagnetic and are attracted by a magnet, whereas other common substances (sand, salt, plastic) are not. Typical application: separating iron filings from sand (e.g. the "sand + salt + iron filings" question in AO2 category 1️⃣6️⃣) — first use a **magnet** to remove the iron filings (physical separation), then dissolve the salt in water and **filter** (sand remains as the residue), and finally recover the salt by **evaporation/crystallisation**. Note that magnetic separation is a **physical method** — it does not change chemical properties; if the question asks you to "confirm a substance is iron", you must additionally use a chemical test (e.g. reaction with dilute acid producing hydrogen).
 
 ### 12.4.2 溶解与萃取 (Dissolution and Extraction)
+*考纲 12.4.1(a)（Core）*
+
 **用合适溶剂溶解 (Using a suitable solvent)**：
 这是最基本、最常用的分离手段。其原理基于 **"相似相溶"** 法则——极性溶质溶于极性溶剂，非极性溶质溶于非极性溶剂。在混合物中，如果只有一种组分能溶于特定溶剂，则可通过选择性溶解将其从混合物中萃取出来。
 **Using a suitable solvent**:
 This is the most fundamental and commonly used separation method. Its principle is based on the **"like dissolves like"** rule — polar solutes dissolve in polar solvents, and non-polar solutes dissolve in non-polar solvents. In a mixture, if only one component is soluble in a particular solvent, it can be selectively extracted from the mixture.
 
 ### 12.4.3 过滤 (Filtration)
+*考纲 12.4.1(b)（Core）*
+
 过滤是利用**粒径差异**进行固液分离的技术。其核心原理基于**多孔介质的筛分效应**——滤纸（或滤膜）上分布着大量微米级的孔道，液体（及其中溶解的溶质）可以自由通过，而固体颗粒因尺寸大于孔道直径而被截留。
 Filtration is a technique for solid-liquid separation based on **differences in particle size**. Its core principle relies on the **sieving effect of a porous medium** — filter paper (or filter membrane) contains numerous micron-sized pores through which liquid (and solutes dissolved within it) can pass freely, while solid particles are retained because their size exceeds the pore diameter.
 **重力过滤 (Gravity Filtration)**：
@@ -413,16 +483,36 @@ Filtration is a technique for solid-liquid separation based on **differences in 
 The liquid passes through the filter paper under the influence of gravity alone. The filter paper is folded into a **cone** to increase the filtration area and maintain a consistent three-layer thickness to prevent tearing. During filtration, a glass rod is used to guide the liquid toward the centre of the filter paper, preventing splashing; the filtrate should flow along the inner wall of the container to prevent splashing. The liquid level in the filter paper should be **below** the paper's edge by approximately 0.5 cm; otherwise, solid particles may creep over the edge of the filter paper due to capillary action (the "wicking effect").
 
 ### 12.4.4 结晶 (Crystallisation)
+*考纲 12.4.1(c)（Core）*
+
 结晶是利用**溶解度差异**从溶液中纯化固体物质的方法。其核心原理是：不同物质在同一溶剂中的溶解度随温度变化的程度不同。
 Crystallisation is a method for purifying solid substances from solution based on **differences in solubility**. Its core principle is that different substances exhibit different degrees of change in solubility with temperature in the same solvent.
-缓慢冷却可以获得大而纯的晶体，因为溶质分子有足够时间按热力学最稳定方式排列；快速冷却则导致细小晶体形成，甚至可能包裹杂质。
-Slow cooling yields large, pure crystals because solute molecules have sufficient time to arrange themselves in the most thermodynamically stable manner; rapid cooling results in small crystals, which may even trap impurities.
+缓慢冷却通常得到**较大的晶体**，因为溶质分子有足够时间按热力学最稳定方式排列；快速冷却则形成细小晶体，甚至可能包裹杂质。纯度不靠“冷却慢”保证，而要通过充分过滤、洗涤和干燥获得。
+Slow cooling generally gives **larger crystals** because solute molecules have sufficient time to arrange themselves in the most thermodynamically stable manner; rapid cooling gives small crystals, which may even trap impurities. Purity is not guaranteed by slow cooling alone — it comes from thorough filtering, washing and drying.
+
+**制备纯净晶体的标准步骤**：
+1. **加热至饱和/结晶点**：将溶液加热（水浴或小火，用玻璃棒搅拌）至饱和点或结晶点；可用表面皿蘸取少量溶液冷却观察是否析出晶体，或加入晶种
+2. **冷却结晶**：将饱和溶液静置缓慢冷却，使晶体充分析出
+3. **过滤与洗涤**：过滤（或倾析）收集晶体，用少量冷蒸馏水（或冰水）洗涤，除去表面残留的母液
+4. **干燥**：将晶体置于滤纸上吸干，在烘箱（或温暖处）干燥，得到干燥的纯净晶体样品
+
+配套真题给分点（参照 0620/43 Oct–Nov 2024 Q4(c)、0620/41 Oct–Nov 2024 Q3(d)(iii)）：加热溶液（heat/warm the solution）→ 至饱和点/结晶点（to saturation point / crystallisation point）并冷却（allow to cool）→ 合适的干燥方法（suitable method of drying）。
+
+**Standard procedure for preparing pure crystals**:
+1. **Heat to the saturation / crystallisation point**: heat the solution (water bath or gentle flame, stirring with a glass rod) until saturation or the crystallisation point; test with a drop on a watch glass or add a seed crystal
+2. **Cool to crystallise**: leave the saturated solution to cool slowly so that crystals form
+3. **Filter and wash**: filter (or decant) to collect the crystals and wash them with a little cold distilled water (or ice-cold water) to remove residual mother liquor
+4. **Dry**: drain on filter paper and dry in an oven (or in a warm place) to obtain dry, pure crystals
+
+Assessment points (see 0620/43 Oct–Nov 2024 Q4(c), 0620/41 Oct–Nov 2024 Q3(d)(iii)): heat the solution (heat/warm the solution) → to saturation point / crystallisation point + allow to cool → suitable method of drying.
 
 **定量结晶。** 某盐在恒温下的溶解度为每 100 g 水可溶 40 g 盐。某溶液含 24 g 盐。蒸发到剩 60 g 水时达到饱和（24 ÷ 40 × 100）；若最后只剩 30 g 水，最多仍溶解 12 g（40 × 30 ÷ 100），析出 12 g（24 − 12）。先识别题目给的是每份溶剂的溶解度，还是每份溶液的浓度。
 
 ### 12.4.5 简单蒸馏 (Simple Distillation)
-简单蒸馏是利用**沸点差异**分离**液体与不挥发性固体**或**沸点相差很大（经验上约 $40^\circ\text{C}$ 以上，非考纲数值）的两种液体**的技术。其物理原理如下：
-Simple distillation is a technique for separating **liquids from non-volatile solids** or **two liquids with very different boiling points** ($\geq 40^\circ\text{C}$ difference) based on **boiling point differences**. Its physical principles are as follows:
+*考纲 12.4.1(d)（Core）*
+
+简单蒸馏是利用**沸点差异**分离**液体与不挥发性固体**或**沸点相差很大（经验上约 $40^\circ\text{C}$ 以上，为经验规则，非考纲数值）的两种液体**的技术。其物理原理如下：
+Simple distillation is a technique for separating **liquids from non-volatile solids** or **two liquids with very different boiling points** (about $40^\circ\text{C}$ or more — a working rule, not a syllabus figure) based on **boiling point differences**. Its physical principles are as follows:
 - **加热阶段**：液体吸收热能，分子动能增加，当蒸气压达到外界大气压时，液体沸腾
 - **蒸发阶段**：液体分子获得足够动能突破分子间吸引力，逸出液面进入气相
 - **冷凝阶段**：蒸气分子遇到冷的冷凝管内壁，失去动能，分子间作用力将其拉回液态
@@ -441,6 +531,8 @@ Simple distillation is a technique for separating **liquids from non-volatile so
 - **Liebig Condenser**: The **bottom-in, top-out** design of the cooling water ensures the condenser jacket is always filled with cold water, maximising heat exchange efficiency. The cooling water enters from the lower end and exits from the upper end, creating a **counter-current flow** opposite to the direction of vapour flow, maximising heat transfer efficiency
 
 ### 12.4.6 分馏 (Fractional Distillation)
+*考纲 12.4.1(e)（Core）*
+
 分馏是分离**沸点相近的两种或多种液体混合物**的技术。其超越简单蒸馏的关键在于一个**分馏柱 (fractionating column)**。
 Fractional distillation is a technique for separating **mixtures of two or more liquids with similar boiling points**. The key component that elevates it above simple distillation is the **fractionating column**.
 **分馏柱的物理原理**：
@@ -453,6 +545,8 @@ The fractionating column is packed with glass beads, glass rings, or stainless s
 A **temperature gradient** exists from bottom to top of the fractionating column — the bottom is hottest (close to the boiling point of the liquid in the distillation flask), and the top is coolest (close to the condensation temperature of the distillate). This gradient is particularly crucial when the boiling points of the components in the mixture are close together. During fractional distillation, the thermometer reading gradually rises as the lower-boiling component is progressively distilled off.
 
 ### 12.4.7 纯度的判定 (Determination of Purity)
+*考纲 12.4.3（Core）*
+
 **熔点 (Melting Point)** 和 **沸点 (Boiling Point)** 是物质最基本的物理常数，也是判断纯度的核心指标。
 **Melting Point** and **Boiling Point** are the most fundamental physical constants of a substance and are core indicators for judging purity.
 **熔点测定原理**：
@@ -468,9 +562,11 @@ At standard atmospheric pressure, pure water boils at $100^\circ\text{C}$. If th
 
 ## 12.5 Identification of Ions and Gases — 离子与气体的鉴定
 
-**把两个阶段的现象分开记录。** 对已知含 Cr³⁺ 和 Br⁻ 的溶液，第一份逐滴加 NaOH 溶液，观察绿色沉淀；加至过量，沉淀溶解得到绿色溶液。另一份先加稀硝酸，再加硝酸银溶液，观察乳黄色沉淀。若题目问现象，写颜色、沉淀和变化；若问离子，再写推断。参照 0620/61 May–June 2024 Q3(a–b)。
+**把两个阶段的现象分开记录。** 对已知含 Cr³⁺ 和 Br⁻ 的溶液，第一份逐滴加 NaOH 溶液，观察绿色沉淀；加至过量，沉淀溶解得到绿色溶液。另一份先加稀硝酸，再加硝酸银溶液，观察奶油色（淡黄色）(cream) 沉淀。若题目问现象，写颜色、沉淀和变化；若问离子，再写推断。参照 0620/61 May–June 2024 Q3(a–b)。
 
 ### 12.5.1 定性分析的化学逻辑 (The Chemical Logic of Qualitative Analysis)
+*考纲 无独立条款：理解性内容*
+
 定性分析的目的是确定样品中**存在哪些**离子或分子，而非它们的含量。其方法学基础是**特征化学反应**——每种离子（或气体）与特定试剂反应时会生成具有**唯一可观测特征**的产物。这些特征可以是：**沉淀的颜色**、**气体的释放**、**颜色的变化**或**火焰的颜色**。
 The purpose of qualitative analysis is to determine **which** ions or molecules are present in a sample, not their quantities. Its methodological foundation is **characteristic chemical reactions** — each ion (or gas), when reacted with a specific reagent, produces a product with **unique observable features**. These features can be: **the colour of a precipitate**, **the release of a gas**, **a colour change**, or **a flame colour**.
 一个精密的定性分析方案通常采用**排除法逻辑**——先用分组试剂将离子分成几个大类，再在每一类中用特异性试剂逐一确认。这种系统分析策略沿用经典定性分析方案的做法。
@@ -487,6 +583,8 @@ Paper 6 (Alternative to Practical) **provides qualitative analysis notes** with 
 - The answer format is a fixed three-step structure: **add reagent → observation → conclusion**. Observations must be specific (colour, gas evolved, solubility of precipitate) — never write just "a reaction occurred"
 
 ### 12.5.2 阴离子鉴定的化学原理 (Chemical Principles of Anion Identification)
+*考纲 12.5.1(a)–(e)（Core）；卤化银氨溶性等属拓展／选读*
+
 #### 碳酸根 ($\text{CO}_3^{2-}$) 的鉴定
 **原理**：碳酸盐与强酸（如 $\text{HCl}$）反应生成二氧化碳气体。这个反应的实质是**质子化**——酸中的 $\text{H}^+$ 与碳酸根中的氧原子结合，破坏了 $\text{CO}_3^{2-}$ 的稳定结构：
 **Principle**: Carbonates react with strong acids (such as $\text{HCl}$) to produce carbon dioxide gas. The essence of this reaction is **protonation** — $\text{H}^+$ from the acid combines with oxygen atoms in the carbonate ion, disrupting the stable structure of $\text{CO}_3^{2-}$:
@@ -508,21 +606,24 @@ Where $\text{X} = \text{Cl}, \text{Br}, \text{I}$.
 三种卤化银的**颜色和溶解度**存在差异，以此区分：
 The three silver halides differ in **colour and solubility**, enabling differentiation:
 - $\text{AgCl}$：**白色**沉淀，可溶于稀氨水
-- $\text{AgBr}$：**乳白色至奶油色 (cream)** 沉淀，部分溶于浓氨水
+- $\text{AgBr}$：**奶油色（淡黄色）(cream)** 沉淀，部分溶于浓氨水
 - $\text{AgI}$：**黄色**沉淀，不溶于氨水
 - $\text{AgCl}$: **White** precipitate, soluble in dilute ammonia
-- $\text{AgBr}$: **Cream** precipitate, partially soluble in concentrated ammonia
+- $\text{AgBr}$: **Cream** (pale yellow) precipitate, partially soluble in concentrated ammonia
 - $\text{AgI}$: **Yellow** precipitate, insoluble in ammonia
+
+以上卤化银在氨水中的溶解性为拓展／选读内容；考纲只要求掌握沉淀颜色等现象。
+The solubility of the silver halides in ammonia is extension / optional content; the syllabus requires only the precipitate colours.
 **为什么使用稀 $\text{HNO}_3$ 酸化？**
-加入稀硝酸的目的是**排除干扰离子**。许多非卤素阴离子（如 $\text{CO}_3^{2-}$、$\text{SO}_3^{2-}$、$\text{PO}_4^{3-}$）也能与 $\text{Ag}^+$ 反应生成沉淀（如 $\text{Ag}_2\text{CO}_3$ 为白色沉淀），但这些沉淀在酸性条件下会分解（$\text{Ag}_2\text{CO}_3 + 2\text{H}^+ \rightarrow 2\text{Ag}^+ + \text{H}_2\text{O} + \text{CO}_2$），从而被消除干扰。$\text{AgCl}$、$\text{AgBr}$ 和 $\text{AgI}$ 则不溶于稀硝酸。
-**Why acidify with dilute $\text{HNO}_3$?**
+加入稀硝酸的目的是**排除干扰离子**。许多非卤素阴离子（如 $\text{CO}_3^{2-}$、$\text{SO}_3^{2-}$、$\text{PO}_4^{3-}$）也能与 $\text{Ag}^+$ 反应生成沉淀（如 $\text{Ag}_2\text{CO}_3$ 为白色沉淀），但这些沉淀在酸性条件下会分解（$\text{Ag}_2\text{CO}_3 + 2\text{H}^+ \rightarrow 2\text{Ag}^+ + \text{H}_2\text{O} + \text{CO}_2$），从而被消除干扰。$\text{AgCl}$、$\text{AgBr}$ 和 $\text{AgI}$ 则不溶于稀硝酸。（本段中 $\text{PO}_4^{3-}$ 干扰与 $\text{Ag}_2\text{CO}_3$ 分解属拓展／选读内容。）
+**Why acidify with dilute $\text{HNO}_3$?** (The $\text{PO}_4^{3-}$ interference and $\text{Ag}_2\text{CO}_3$ decomposition below are extension / optional content.)
 The purpose of adding dilute nitric acid is to **eliminate interfering ions**. Many non-halide anions (such as $\text{CO}_3^{2-}$, $\text{SO}_3^{2-}$, $\text{PO}_4^{3-}$) also react with $\text{Ag}^+$ to form precipitates (e.g., $\text{Ag}_2\text{CO}_3$ is a white precipitate), but these precipitates decompose under acidic conditions ($\text{Ag}_2\text{CO}_3 + 2\text{H}^+ \rightarrow 2\text{Ag}^+ + \text{H}_2\text{O} + \text{CO}_2$), thereby eliminating interference. $\text{AgCl}$, $\text{AgBr}$, and $\text{AgI}$ do not dissolve in dilute nitric acid.
 #### 硝酸根 ($\text{NO}_3^-$) 的鉴定
-**原理**：硝酸根在强碱性条件下被活泼金属（铝）**还原**为氨气：
-**Principle**: In strongly alkaline conditions, nitrate is **reduced** to ammonia gas by an active metal (aluminium):
+**原理**：在强碱性条件下（加入 NaOH 溶液），加入**铝箔（aluminium foil）**并**小心温热（warm carefully）**，硝酸根被活泼金属铝**还原**为氨气：
+**Principle**: In strongly alkaline conditions (add aqueous sodium hydroxide), **aluminium foil** is added and the mixture is **warmed carefully**; nitrate is **reduced** to ammonia gas by the active metal aluminium:
 $$3\text{NO}_3^-(aq) + 8\text{Al}(s) + 5\text{OH}^-(aq) + 18\text{H}_2\text{O}(l) \rightarrow 3\text{NH}_3(g) + 8[\text{Al}(\text{OH})_4]^-(aq)$$
-这个反应利用了铝的**强还原性**——铝在碱性溶液中溶解生成 $[\text{Al(OH)}_4]^-$，同时释放出电子，这些电子将 $\text{NO}_3^-$ 中的 $\text{N(V)}$ 还原为 $\text{N(-III)}$（即 $\text{NH}_3$）。生成的氨气用湿润红色石蕊试纸检验，试纸变蓝（碱性）。
-This reaction utilises the **strong reducing power of aluminium** — aluminium dissolves in alkaline solution to form $[\text{Al(OH)}_4]^-$, simultaneously releasing electrons. These electrons reduce $\text{N(V)}$ in $\text{NO}_3^-$ to $\text{N(-III)}$ (i.e., $\text{NH}_3$). The ammonia gas produced is tested with damp red litmus paper, which turns blue (alkaline).
+这个反应利用了铝的**强还原性**——铝在碱性溶液中溶解生成 $[\text{Al(OH)}_4]^-$，同时释放出电子，这些电子将 $\text{NO}_3^-$ 中的 $\text{N(V)}$ 还原为 $\text{N(-III)}$（即 $\text{NH}_3$）。生成的氨气（小心温热时逸出）用湿润红色石蕊试纸检验，试纸变蓝（碱性）。
+This reaction utilises the **strong reducing power of aluminium** — aluminium dissolves in alkaline solution to form $[\text{Al(OH)}_4]^-$, simultaneously releasing electrons. These electrons reduce $\text{N(V)}$ in $\text{NO}_3^-$ to $\text{N(-III)}$ (i.e., $\text{NH}_3$). The ammonia gas produced (released on warming) is tested with damp red litmus paper, which turns blue (alkaline).
 #### 硫酸根 ($\text{SO}_4^{2-}$) 的鉴定
 **原理**：钡离子 ($\text{Ba}^{2+}$) 与硫酸根结合生成**不溶性硫酸钡沉淀**：
 **Principle**: Barium ions ($\text{Ba}^{2+}$) combine with sulfate ions to form an **insoluble barium sulfate precipitate**:
@@ -536,13 +637,15 @@ The two purposes of acidifying with dilute $\text{HNO}_3$:
 1. To eliminate interference from $\text{CO}_3^{2-}$, $\text{SO}_3^{2-}$, $\text{PO}_4^{3-}$ and other ions (their precipitates with $\text{Ba}^{2+}$ are acid-soluble)
 2. To provide an acidic environment that prevents the formation of $\text{BaCO}_3$ precipitate
 #### 亚硫酸根 ($\text{SO}_3^{2-}$) 的鉴定
-**原理**：亚硫酸根具有**还原性**，能将高锰酸根 ($\text{MnO}_4^-$) 还原为 $\text{Mn}^{2+}$：
-**Principle**: Sulfite ions have **reducing properties** and can reduce manganate(VII) ions ($\text{MnO}_4^-$) to $\text{Mn}^{2+}$:
+**原理**：亚硫酸根具有**还原性**；在酸性条件下（**酸化高锰酸钾溶液，acidified aqueous potassium manganate(VII)**，通常用稀硫酸或稀盐酸酸化），能将高锰酸根 ($\text{MnO}_4^-$) 还原为 $\text{Mn}^{2+}$：
+**Principle**: Sulfite ions have **reducing properties**; in acidic conditions (**acidified aqueous potassium manganate(VII)**, usually acidified with dilute sulfuric or hydrochloric acid), they reduce manganate(VII) ions ($\text{MnO}_4^-$) to $\text{Mn}^{2+}$:
 $$\text{5SO}_3^{2-}(aq) + 2\text{MnO}_4^-(aq) + 6\text{H}^+(aq) \rightarrow 5\text{SO}_4^{2-}(aq) + 2\text{Mn}^{2+}(aq) + 3\text{H}_2\text{O}(l)$$
-$\text{MnO}_4^-$ 呈深紫色，$\text{Mn}^{2+}$ 几乎无色，因此反应现象为**紫色高锰酸钾溶液褪色**。这一反应的本质是 **$\text{S(IV)}$ 被氧化为 $\text{S(VI)}$**，同时 **$\text{Mn(VII)}$ 被还原为 $\text{Mn(II)}$**，是一个典型的**氧化还原反应**。
-$\text{MnO}_4^-$ is deep purple in colour, while $\text{Mn}^{2+}$ is nearly colourless. Therefore, the observed phenomenon is **purple potassium manganate(VII) solution turning colourless**. The essence of this reaction is that **$\text{S(IV)}$ is oxidised to $\text{S(VI)}$** while **$\text{Mn(VII)}$ is reduced to $\text{Mn(II)}$** — a classic **redox reaction**.
+$\text{MnO}_4^-$ 呈深紫色，$\text{Mn}^{2+}$ 几乎无色，因此反应现象为**酸化高锰酸钾溶液由紫色变为无色（purple to colourless）**。这一反应的本质是 **$\text{S(IV)}$ 被氧化为 $\text{S(VI)}$**，同时 **$\text{Mn(VII)}$ 被还原为 $\text{Mn(II)}$**，是一个典型的**氧化还原反应**。
+$\text{MnO}_4^-$ is deep purple in colour, while $\text{Mn}^{2+}$ is nearly colourless. Therefore, the observed phenomenon is **acidified potassium manganate(VII) solution changing from purple to colourless**. The essence of this reaction is that **$\text{S(IV)}$ is oxidised to $\text{S(VI)}$** while **$\text{Mn(VII)}$ is reduced to $\text{Mn(II)}$** — a classic **redox reaction**.
 
 ### 12.5.3 阳离子鉴定的化学原理 (Chemical Principles of Cation Identification)
+*考纲 12.5.2(a)–(h)（Core）*
+
 #### 氢氧化钠与氨水沉淀法
 使用 $\text{NaOH}$ 或 $\text{NH}_3$ 溶液鉴定阳离子的核心原理是：多数过渡金属阳离子和某些主族阳离子与 $\text{OH}^-$ 反应生成**不溶性氢氧化物沉淀**，这些沉淀具有**特征颜色**。部分两性氢氧化物在过量 $\text{OH}^-$ 中可重新溶解。
 The core principle of using $\text{NaOH}$ or $\text{NH}_3$ solutions to identify cations is: most transition metal cations and certain main group cations react with $\text{OH}^-$ to form **insoluble hydroxide precipitates**, which have **characteristic colours**. Some amphoteric hydroxides can re-dissolve in excess $\text{OH}^-$.
@@ -565,27 +668,27 @@ Reaction with ammonia: $\text{Al(OH)}_3$ does **not** dissolve in excess ammonia
 **$\text{NH}_4^+$ (Ammonium ions)** :
 Reacts with $\text{OH}^-$ to release ammonia gas:
 $$\text{NH}_4^+(aq) + \text{OH}^-(aq) \rightarrow \text{NH}_3(g) + \text{H}_2\text{O}(l)$$
-检验 NH₄⁺ 时，取新样品加入 NaOH 溶液并温热。逸出的氨气使湿润的红色石蕊试纸变蓝。氨水本身也能产生这一现象，不能用作该检验的试剂。
+检验 NH₄⁺ 时，取新样品加入 NaOH 溶液并温热（与 NaOH 反应生成 NH₃），逸出的氨气使湿润的红色石蕊试纸变蓝。注意：氨水本身也能使湿润红色石蕊试纸变蓝，故检验 NH₄⁺ 不能用氨水；NH₄⁺ 与氨水一栏记为“—”（无沉淀、无氨气放出）。
 
-To test for NH₄⁺, add aqueous sodium hydroxide and warm gently. Ammonia turns damp red litmus paper blue. Aqueous ammonia would itself give this result.
+To test for NH₄⁺, add aqueous sodium hydroxide and warm gently; NH₃ is given off and turns damp red litmus paper blue. Aqueous ammonia itself would also turn the paper blue, so ammonia solution is not the test reagent; for NH₄⁺ with aqueous ammonia, record "—" (no precipitate, no ammonia released).
 **$\text{Ca}^{2+}$（钙离子）**：
-与 $\text{OH}^-$ 反应生成白色 $\text{Ca(OH)}_2$ 沉淀。$\text{Ca(OH)}_2$ 的溶解度属于"微溶"级别（$0.16\,\text{g}/100\,\text{g}\,\text{H}_2\text{O}$ at $20^\circ\text{C}$），因此沉淀通常不如 $\text{Mg(OH)}_2$ 致密，可能需要较高浓度才能观察到明显沉淀；改用**氨水**时**不产生沉淀（或仅有极浅的浑浊）**。
+与 $\text{OH}^-$ 反应生成白色 $\text{Ca(OH)}_2$ 沉淀。$\text{Ca(OH)}_2$ 的溶解度属于"微溶"级别（$0.16\,\text{g}/100\,\text{g}\,\text{H}_2\text{O}$ at $20^\circ\text{C}$），因此可能需要较高浓度才能观察到明显白色沉淀；生成的白沉淀在**过量 NaOH 中不溶**（insoluble in excess）；改用**氨水**时**不产生沉淀（或仅有极浅的白色浑浊：no ppt. or very slight white ppt.）**。
 **$\text{Ca}^{2+}$ (Calcium ions)** :
-Reacts with $\text{OH}^-$ to form a white $\text{Ca(OH)}_2$ precipitate. $\text{Ca(OH)}_2$ is classified as "slightly soluble" ($0.16\,\text{g}/100\,\text{g}\,\text{H}_2\text{O}$ at $20^\circ\text{C}$). Therefore, the precipitate is typically less dense than $\text{Mg(OH)}_2$ and may require higher concentrations to be clearly observable; with aqueous ammonia **no precipitate (or only a very faint one) is seen**.
+Reacts with $\text{OH}^-$ to form a white $\text{Ca(OH)}_2$ precipitate. $\text{Ca(OH)}_2$ is classified as "slightly soluble" ($0.16\,\text{g}/100\,\text{g}\,\text{H}_2\text{O}$ at $20^\circ\text{C}$). Therefore, higher concentrations may be required to observe a clear white precipitate; the white precipitate is **insoluble in excess NaOH**; with aqueous ammonia **no precipitate (or only a very slight white precipitate: no ppt. or very slight white ppt.) is seen**.
 **$\text{Cr}^{3+}$（铬(III)离子）**：
 与 $\text{OH}^-$ 反应生成**灰绿色** $\text{Cr(OH)}_3$ 沉淀。$\text{Cr(OH)}_3$ 也是两性氢氧化物，在过量 $\text{NaOH}$ 中溶解生成绿色的 $[\text{Cr(OH)}_4]^-$（或 $\text{CrO}_2^-$）：
 **$\text{Cr}^{3+}$ (Chromium(III) ions)** :
 Reacts with $\text{OH}^-$ to form a **grey-green** $\text{Cr(OH)}_3$ precipitate. $\text{Cr(OH)}_3$ is also amphoteric, dissolving in excess $\text{NaOH}$ to form a green solution of $[\text{Cr(OH)}_4]^-$ (or $\text{CrO}_2^-$):
 $$\text{Cr(OH)}_3(s) + \text{OH}^-(aq) \rightarrow [\text{Cr(OH)}_4]^-(aq)$$
-在过量氨水中 $\text{Cr(OH)}_3$ **不溶解**——与 $\text{Al}^{3+}$、$\text{Zn}^{2+}$ 的可靠区分依据是过量 $\text{NaOH}$ 中的行为（$\text{Cr(OH)}_3$ 溶于过量 NaOH 生成深绿色溶液）。
+在过量氨水中 $\text{Cr(OH)}_3$ **不溶解**——与 $\text{Al}^{3+}$、$\text{Zn}^{2+}$ 的可靠区分依据是过量 $\text{NaOH}$ 中的行为（$\text{Cr(OH)}_3$ 溶于过量 NaOH 生成绿色溶液）。
 In excess ammonia, $\text{Cr(OH)}_3$ does **not** dissolve; the reliable distinction from $\text{Al}^{3+}$ and $\text{Zn}^{2+}$ is made on the behaviour in excess $\text{NaOH}$, in which $\text{Cr(OH)}_3$ gives a green solution.
 **$\text{Cu}^{2+}$（铜(II)离子）**：
-与 $\text{OH}^-$ 反应生成**蓝色** $\text{Cu(OH)}_2$ 沉淀：
+与少量 $\text{OH}^-$ 反应生成**浅蓝色 (light blue)**（常简写为蓝色）$\text{Cu(OH)}_2$ 沉淀；该沉淀**不溶于过量 NaOH**（insoluble in excess）：
 **$\text{Cu}^{2+}$ (Copper(II) ions)** :
-Reacts with $\text{OH}^-$ to form a **blue** $\text{Cu(OH)}_2$ precipitate:
+Reacts with a small amount of $\text{OH}^-$ to form a **light blue** (often simply called blue) $\text{Cu(OH)}_2$ precipitate; it is **insoluble in excess NaOH**:
 $$\text{Cu}^{2+}(aq) + 2\text{OH}^-(aq) \rightarrow \text{Cu(OH)}_2(s)$$
-$\text{Cu(OH)}_2$ 是蓝色凝胶状沉淀，在加热时分解为黑色的 $\text{CuO}$：
-$\text{Cu(OH)}_2$ is a blue gelatinous precipitate. Upon heating, it decomposes to black $\text{CuO}$:
+$\text{Cu(OH)}_2$ 是浅蓝色凝胶状沉淀，在加热时分解为黑色的 $\text{CuO}$：
+$\text{Cu(OH)}_2$ is a light-blue gelatinous precipitate. Upon heating, it decomposes to black $\text{CuO}$:
 $$\text{Cu(OH)}_2(s) \xrightarrow{\Delta} \text{CuO}(s) + \text{H}_2\text{O}(g)$$
 与过量氨水反应：$\text{Cu(OH)}_2$ 溶解形成深蓝色的 $[\text{Cu(NH}_3)_4]^{2+}$ 配合物：
 Reaction with excess ammonia: $\text{Cu(OH)}_2$ dissolves to form the deep blue $[\text{Cu(NH}_3)_4]^{2+}$ complex:
@@ -593,12 +696,12 @@ $$\text{Cu(OH)}_2(s) + 4\text{NH}_3(aq) \rightarrow [\text{Cu(NH}_3)_4]^{2+}(aq)
 这个配合物的深蓝色是其特征性标识，来源于 $\text{Cu}^{2+}$ 离子与 $\text{NH}_3$ 分子结合后的电子跃迁。
 The deep blue colour of this complex is a characteristic identifier, originating from **d-d electronic transitions** caused by **ligand field splitting**.
 **$\text{Fe}^{2+}$（铁(II)离子）**：
-与 $\text{OH}^-$ 反应生成**暗绿色** $\text{Fe(OH)}_2$ 沉淀：
+与少量 $\text{OH}^-$ 反应生成**绿色 (green)**（常描述为暗绿色，dull green）$\text{Fe(OH)}_2$ 沉淀；该沉淀**不溶于过量 NaOH**：
 **$\text{Fe}^{2+}$ (Iron(II) ions)** :
-Reacts with $\text{OH}^-$ to form a **dull green** $\text{Fe(OH)}_2$ precipitate:
+Reacts with a small amount of $\text{OH}^-$ to form a **green** (often described as dull green) $\text{Fe(OH)}_2$ precipitate; it is **insoluble in excess NaOH**:
 $$\text{Fe}^{2+}(aq) + 2\text{OH}^-(aq) \rightarrow \text{Fe(OH)}_2(s)$$
-改用**氨水**时同样生成**暗绿色** $\text{Fe(OH)}_2$ 沉淀，且**不溶于过量氨水**。$\text{Fe(OH)}_2$ 在空气中不稳定，会迅速被氧气氧化为红棕色的 $\text{Fe(OH)}_3$：
-$\text{Fe(OH)}_2$ is unstable in air and is rapidly oxidised by oxygen to reddish-brown $\text{Fe(OH)}_3$:
+改用**氨水**时同样生成**绿色（暗绿色）** $\text{Fe(OH)}_2$ 沉淀，且**不溶于过量氨水**。$\text{Fe(OH)}_2$ 在空气中不稳定，会迅速被氧气氧化为红棕色的 $\text{Fe(OH)}_3$：
+**With aqueous ammonia** the same **green** (dull green) $\text{Fe(OH)}_2$ precipitate forms, and it is **insoluble in excess** ammonia. $\text{Fe(OH)}_2$ is unstable in air and is rapidly oxidised by oxygen to reddish-brown $\text{Fe(OH)}_3$:
 $$4\text{Fe(OH)}_2(s) + \text{O}_2(g) + 2\text{H}_2\text{O}(l) \rightarrow 4\text{Fe(OH)}_3(s)$$
 这一氧化过程体现了 **$\text{Fe}^{2+}$ 的还原性**——在空气中 $\text{Fe(II)}$ 会自发氧化为 $\text{Fe(III)}$。
 This oxidation process demonstrates the **reducing nature of $\text{Fe}^{2+}$** — $\text{Fe(II)}$ spontaneously oxidises to $\text{Fe(III)}$ in the presence of air.
@@ -623,13 +726,14 @@ Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but
 **比较滴加顺序。** 少量氨水滴入 Zn²⁺ 溶液时形成白色 Zn(OH)₂ 沉淀；继续加氨水至过量，沉淀溶解。反过来把很少量 Zn²⁺ 滴入已有过量氨的溶液，可能看不到沉淀。若问 Cr³⁺ 与氨水的产物，写“灰绿色的氢氧化铬(III)沉淀”，把颜色和化合物名称都写出。
 
 ### 12.5.4 焰色测试 (Flame Tests) — 观察与判断
+*考纲 12.5.4(a)–(f)（Core）*
 
 **操作**：把**铂丝或镍铬丝**蘸取**浓盐酸**后灼烧，直至火焰无色（以此洗净金属丝），再蘸取样品（或其溶液），伸入无色火焰中，记录火焰颜色。
 **Procedure**: dip a **platinum or nichrome wire** in **concentrated hydrochloric acid**, heat it in the flame until the flame is colourless (this cleans the wire), then dip the wire in the sample (or its solution), hold it in the non-luminous flame and record the flame colour.
 
 | 金属离子 | 火焰颜色 |
 |---------|---------|
-| $\text{Li}^+$ | **深红色 (crimson)** |
+| $\text{Li}^+$ | **红色 (red)**（同义补充：深红色 crimson） |
 | $\text{Na}^+$ | **黄色 (yellow)** |
 | K⁺ | **淡紫色 (lilac)** |
 | $\text{Ca}^{2+}$ | **橙红色 (orange-red)** |
@@ -638,7 +742,7 @@ Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but
 
 | Metal Ion | Flame Colour |
 |-----------|-------------|
-| $\text{Li}^+$ | **Crimson** (red) |
+| $\text{Li}^+$ | **Red** (crimson) |
 | $\text{Na}^+$ | **Yellow** |
 | K⁺ | **Lilac** |
 | $\text{Ca}^{2+}$ | **Orange-red** |
@@ -649,6 +753,8 @@ Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but
 **Optional aid** — Cobalt glass can reduce interference from the yellow sodium flame when observing potassium.
 
 ### 12.5.5 气体鉴定的化学原理 (Chemical Principles of Gas Identification)
+*考纲 12.5.3(a)–(f)（Core）*
+
 #### 氨气 ($\text{NH}_3$)
 氨气是**碱性气体**。将其暴露于**湿润的红色石蕊试纸**时，氨气溶解在试纸的水分中形成 $\text{OH}^-$ 离子：
 Ammonia is an **alkaline gas**. When exposed to **damp red litmus paper**, the ammonia dissolves in the moisture on the paper to form $\text{OH}^-$ ions:
@@ -668,8 +774,8 @@ $$\text{Cl}_2(g) + \text{H}_2\text{O}(l) \rightleftharpoons \text{HCl}(aq) + \te
 3. $\text{HOCl}$（次氯酸）具有强氧化性，能将石蕊色素**漂白**，使试纸变为白色
 2. The acidity of $\text{HCl}$ causes the litmus paper to **turn red** first
 3. $\text{HOCl}$ (hypochlorous acid) is a strong oxidising agent that **bleaches** the litmus pigment, turning the paper white
-这一"先红后白"的连续现象是氯气的**特征反应**，也是区分氯气与其他酸性气体（如 $\text{SO}_2$，$\text{SO}_2$ 也能使试纸变红但不完全漂白）的关键。
-This "red first, then white" sequential phenomenon is the **characteristic reaction of chlorine**. It is also the key distinction between chlorine and other acidic gases (such as $\text{SO}_2$ — $\text{SO}_2$ can also turn litmus red but does not fully bleach it).
+这一"先红后白"的连续现象是氯气的**特征反应**。$\text{SO}_2$ 也能使湿润石蕊变红，并具有漂白性，但作用较慢且漂白不如 $\text{Cl}_2$ 彻底；区分二者以 $\text{Cl}_2$ 使湿润石蕊先变红后变白、而 $\text{SO}_2$ 使酸化 $\text{KMnO}_4$ 溶液由紫变无色（§12.5.5 SO₂ 检验）为准。
+This "red first, then white" sequential phenomenon is the **characteristic reaction of chlorine**. $\text{SO}_2$ can also turn damp litmus red and has bleaching properties, but it acts more slowly and less completely than $\text{Cl}_2$; to distinguish them, $\text{Cl}_2$ turns damp litmus red then white, whereas $\text{SO}_2$ turns acidified potassium manganate(VII) solution from purple to colourless (the SO₂ test in Section 12.5.5).
 #### 氢气 ($\text{H}_2$)
 氢气具有**可燃性**。将**点燃的木条**伸入氢气中（或靠近氢气源），氢气与空气中的氧气反应：
 Hydrogen is **combustible**. When a **lighted splint** is inserted into hydrogen (or brought near a source of hydrogen), the hydrogen reacts with oxygen in the air:
@@ -692,6 +798,8 @@ $\text{MnO}_4^-$（紫色）被 $\text{SO}_2$ 还原为几乎无色的 $\text{Mn
 $\text{MnO}_4^-$ (purple) is reduced by $\text{SO}_2$ to nearly colourless $\text{Mn}^{2+}$, so the solution **changes from purple to colourless**. This reaction is identical to the identification of sulfite ions, reflecting the reducing nature of $\text{SO}_2$.
 
 ### 12.5.6 定性分析的系统逻辑 (The Systematic Logic of Qualitative Analysis)
+*考纲 无独立条款：理解性内容*
+
 定性分析并非孤立的单个测试，而是一整套**逻辑判断体系**。在设计鉴定方案时，需要遵循以下原则：
 Qualitative analysis is not a collection of isolated tests, but an entire system of **logical judgement**. When designing an identification scheme, the following principles must be followed:
 **分样排除干扰。** 碳酸根、硫酸根和卤离子各取一份。硫酸根用稀硝酸酸化后加硝酸钡溶液，卤离子用稀硝酸酸化后加硝酸银溶液。
@@ -713,16 +821,18 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
-| 命名仪器（秒表、温度计、天平、滴定管、移液管、量筒、气体注射器） | 命名仪器；说明各方法的优缺点 |
-| 选择分离方法 | 描述并解释溶剂、过滤、结晶、简单蒸馏与分馏；针对给定混合物提出方法 |
+| 仪器识别/选择：现有 P2 真题库涉及滴定管、移液管、量筒；秒表、温度计、天平、气体注射器命名暂无直接题（gas syringe 仅见气体体积计算语境） | 命名仪器；说明实验方法与仪器的优缺点（按考纲归纳，现有 17 套 P4 真题库暂无直接对应题） |
+| 选择分离方法 | 针对给定混合物提出/命名分离方法（现有 P4 真题库仅见以 name the process 形式考蒸馏/分馏的回忆题）；描述并解释溶剂、过滤、结晶、简单蒸馏与分馏（按考纲归纳，现有 P4 真题库暂无“描述并解释”直接题） |
 | 读色谱图 | 有色与无色物质的色谱（定位剂）；计算 $R_f$ |
-| 纯度 | 用熔点、沸点信息判断纯度 |
+| 纯度 | 用熔点、沸点信息判断纯度（按考纲归纳，现有 P4 真题库暂无直接对应题） |
 | 滴定的步骤与装置；终点 | 描述滴定（滴定管、移液管、指示剂、终点） |
-| 气体检验 | NH₃、CO₂、Cl₂、H₂、O₂、SO₂ 的检验 |
-| 阴离子检验 | 碳酸根、Cl⁻/Br⁻/I⁻、硝酸根（铝箔+NaOH）、硫酸根、亚硫酸根 |
-| 阳离子检验 | 用 NaOH 与氨水检验 Al³⁺、NH₄⁺、Ca²⁺、Cr³⁺、Cu²⁺、Fe²⁺、Fe³⁺、Zn²⁺ |
-| 焰色试验 | Li⁺、Na⁺、K⁺、Ca²⁺、Ba²⁺、Cu²⁺ |
+| 气体检验（现有 P2 真题库仅见 1 道间接 NH₃ 题；木条/石灰水检验暂无直接题） | NH₃、CO₂、Cl₂、H₂、O₂、SO₂ 的检验 |
+| 阴离子检验 | 硫酸根（Ba(NO₃)₂ 白色沉淀）与 SO₂ 检验（酸化 KMnO₄ 紫→无色）有直接题；碳酸根、Cl⁻/Br⁻/I⁻、硝酸根（铝箔+NaOH）、亚硫酸根按考纲归纳，现有 P4 真题库暂无直接题 |
+| 阳离子检验 | 现有 P4 真题库直接涉及 Cr³⁺、Zn²⁺、Fe²⁺；用 NaOH 与氨水检验 Al³⁺、NH₄⁺、Ca²⁺、Cr³⁺、Cu²⁺、Fe²⁺、Fe³⁺、Zn²⁺ 按考纲归纳，其余离子暂无直接题 |
+| 焰色试验 | 现有 P4 真题库直接涉及 K⁺（lilac）、Na⁺（yellow）；Li⁺、Na⁺、K⁺、Ca²⁺、Ba²⁺、Cu²⁺ 按考纲归纳，Li⁺/Ca²⁺/Ba²⁺/Cu²⁺ 暂无直接题 |
 | — | 由滴定体积与浓度做滴定计算 |
+
+> 注：上表“暂无直接题”的标注来自本仓库所收 25 套真题（P2 六套、P4 十七套等）的检索统计，仅代表现有题库的下限，零命中不等于不考；标为“按考纲归纳”的条目仍属考纲要求，应照常掌握。
 
 ---
 
@@ -807,7 +917,7 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 **问：为什么配制溶液时容量瓶不能直接加热？**
 答：*容量瓶为精密量器，加热会导致玻璃膨胀变形，使容积不准确。配制时若需加热溶解溶质，应先在烧杯中溶解并冷却至室温后再转移至容量瓶。*
 
-### E. 气体的制备与收集方法
+### E. 气体的制备与收集方法（拓展／选读）
 
 **E.1 气体发生装置的选择**
 
@@ -870,7 +980,7 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 | $\text{Cl}_2$ | 向上排空气法 | 淀粉碘化钾试纸变蓝 |
 | $\text{SO}_2$ | 向上排空气法 | $\text{KMnO}_4$ 紫色褪去 |
 
-考纲不要求各气体的制备试剂与方程式，只要求会选择发生装置与收集方法、并会做验满/检验。
+以上气体制备与收集装置属于拓展／选读内容：本考纲第 12 章条款只列气体检验（§12.5.5），未列出气体制备试剂、方程式或发生装置；气体的鉴定以 §12.5.5 的检验与现象为准。
 
 ### F. 色谱法的详细操作步骤
 

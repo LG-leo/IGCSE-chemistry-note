@@ -1,6 +1,8 @@
 # TOPIC 8: The Periodic Table — 元素周期表（深度扩展）
 ## 学习顺序
 
+> 本笔记的小节号（如 §8.2.3）是内部编号，不一定等于考纲条款号；每节对应的考纲条款见标题下一行的斜体标注。
+
 1. **Core · 先定位元素，再推断性质。** 用质子数、周期和族定位元素。对常见简单离子，先判断失去或得到几个电子，再写电荷。
 2. **Core · 比较各族并预测反应。** 掌握 Cl₂、Br₂、I₂ 在室温常压下的外观及第 I、VII 族的总体趋势。判断置换时，比较加入的卤素与卤离子对应的卤素。掌握过渡元素的特征和稀有气体的满外层。氦的满外层只有 2 个电子。
 3. **Supplement · 读陌生族数据并使用可变氧化数。** 用表中实际呈现的趋势作答。用铁(II)和铁(III)把罗马数字、常见离子和化学式连起来。
@@ -11,6 +13,8 @@
 > **The Periodic Table is an arrangement of elements in order of increasing atomic number (proton number), with elements sharing similar electron configurations placed in the same column (group), and elements in the same row (period) having the same number of occupied electron shells.**
 
 ### 8.1.1 周期表的二维结构：周期与族的物理本质 (The Two-Dimensional Structure: The Physical Essence of Periods and Groups)
+*考纲 8.1.1 / 8.1.3 / 8.1.4（Core）*
+
 周期表之所以是"二维"的，是因为它同时反映了两个独立但相关的物理量：
 The periodic table is "two-dimensional" because it simultaneously reflects two independent yet related physical quantities:
 **横轴——周期 (Period)**：
@@ -39,16 +43,20 @@ Elements in the same group have the **same number of outer-shell electrons (vale
   - For Groups V → VII, **group number = 8 − negative charge of the anion** (e.g., Cl in Group VII forms $\text{Cl}^-$; O in Group VI forms $\text{O}^{2-}$)
 这一规律源自原子为达到**稀有气体稳定电子构型**（八隅体规则）而倾向于获得或失去电子的特性。同一族元素的**最外层电子数相同**，因此它们要到达该构型所需**得失的电子数也相同**，于是形成**电荷相同**的离子、发生**同一类型的反应**。
 This pattern originates from the tendency of atoms to achieve the **stable noble gas electron configuration** (the octet rule) by gaining or losing electrons. Because they share the same number of outer-shell electrons, elements in a group must gain or lose the **same number of electrons** to reach that configuration, so they form ions of the **same charge** and undergo the **same type of reaction**.
-- **过渡元素 (Transition Elements)**：位于第 4、5、6 周期中间的 d 区元素，它们的价电子不仅包括最外层 s 电子，还包括次外层的 d 电子，这使得它们具有独特的性质（见 8.4）。
-- **Transition Elements**: Located in the d-block in the middle of Periods 4, 5, and 6. Their valence electrons include not only the outermost s electrons but also the d electrons of the penultimate shell, giving them unique properties (see Section 8.4).
+- **过渡元素 (Transition Elements)（拓展／选读）**：位于第 4、5、6 周期中间的 d 区元素，它们的价电子不仅包括最外层 s 电子，还包括次外层的 d 电子，这使得它们具有独特的性质（见 8.4）。
+- **Transition Elements (Extension, optional)**: Located in the d-block in the middle of Periods 4, 5, and 6. Their valence electrons include not only the outermost s electrons but also the d electrons of the penultimate shell, giving them unique properties (see Section 8.4).
 
 ### 8.1.2 周期趋势：从左到右的渐变 (Periodic Trends: The Gradual Shift from Left to Right)
+*考纲 8.1.2（Core）*
+
 **金属性 → 非金属性的渐变**是周期表最核心的水平趋势：从左到右，元素的金属性逐渐减弱、非金属性逐渐增强。
 The change from **metallic to non-metallic character** is the most important horizontal trend in the periodic table: going from left to right across a period, elements become **less metallic and more non-metallic**.
-金属与非金属的**分界线**大致沿着 B–Si–As–Te–At（硼、硅、砷、碲、砹）的对角线。分界线附近的元素往往具有**两性**特征。
-The **boundary** between metals and non-metals roughly follows the diagonal line B–Si–As–Te–At (boron, silicon, arsenic, tellurium, astatine). Elements near this boundary often exhibit **amphoteric** behavior.
+**拓展／选读**：金属与非金属的**分界线**大致沿着 B–Si–As–Te–At（硼、硅、砷、碲、砹）的对角线（简化示意，边界附近的 Ge、Sb 等也常归为类金属）。分界线附近的元素常**兼具金属与非金属性质**（常称类金属/半金属，性质介于两者之间，有些具有半导体性质）；其氧化物或氢氧化物**可能**表现**两性**（如 Al₂O₃、ZnO 既能与酸反应又能与碱反应）。“两性”描述的是氧化物/氢氧化物，不是元素本身。
+**Extension (optional):** The **boundary** between metals and non-metals roughly follows the diagonal line B–Si–As–Te–At (boron, silicon, arsenic, tellurium, astatine); this is a simplified line, and elements near it such as Ge and Sb are also often classed as metalloids. Elements near the boundary often have **both metallic and non-metallic properties** (metalloids, with intermediate properties and often semiconducting behaviour); their oxides or hydroxides **may** be **amphoteric** (e.g. Al₂O₃ and ZnO react with both acids and alkalis). “Amphoteric” describes oxides/hydroxides, not the elements themselves.
 
 ### 8.1.3 族趋势：从上到下的核心原因 (Group Trends: The Core Reason for Top-to-Bottom Changes)
+*考纲 8.1.4（Core）*
+
 在同一族中向下移动时，虽然质子数也在递增，但由于**新增了一个完整的电子壳层**，原子半径的增大幅度非常显著，导致：
 When moving downward within the same group, although the number of protons increases, the addition of a **complete new electron shell** causes a dramatic increase in atomic radius. This leads to:
 - **原子半径大幅增大**（这是主导因素）
@@ -69,8 +77,10 @@ Consequently:
 Distance and shielding help explain the reactivity trends discussed here.
 
 ### 8.1.4 利用元素位置预测性质 (Using an Element's Position to Predict Its Properties)
-这是周期表作为化学工具的核心功能：**已知一个元素在周期表中的位置（周期号 + 族号），可以精确预测其大量性质**。
-This is the core function of the periodic table as a chemical tool: **knowing an element's position in the table (period number + group number) allows for accurate prediction of numerous properties.**
+*考纲 8.1.5（Core）+ 8.1.6（Supplement）*
+
+这是周期表作为化学工具的核心功能：**已知一个元素在周期表中的位置（周期号 + 族号），可以按同族、同周期趋势合理推断其性质**（以定性判断和趋势预测为主，具体数值通常只能给出合理范围，不能“精确预测大量性质”）。
+This is the core function of the periodic table as a chemical tool: **knowing an element's position in the table (period number + group number) lets you reasonably predict its properties from group and period trends** (mainly qualitative judgements and trend-based predictions; numerical values can usually only be given as a sensible range, not predicted precisely).
 - **金属/非金属性质**：位于左下方 → 金属性强；位于右上方 → 非金属性强
 - **主族原子的最外层电子数**：按 I–VII 的标法等于族号。简单离子的电荷需按成离子规律判断，例如 Cl 有 7 个最外层电子，Cl⁻ 的电荷为 −1。
 - **离子电荷**：见上文 8.1.1
@@ -88,13 +98,29 @@ It is a **metal**, so its oxide $\text{XO}$ is **basic**; it reacts with water, 
 
 **从线索查周期表。** 12 个质子的原子用原子序数 12 查得 Mg。中性原子有 17 个电子也有 17 个质子，查得 Cl。某卤素的双原子分子 Mᵣ 为 160，则每个原子的 Aᵣ 约为 80，查得 Br，分子为 Br₂。题目问元素符号时写 Br。
 
+**Supplement · 8.1.6 根据所给信息识别同族趋势。** 题目给出一族部分元素的数据表或图时，先按原子序数（周期）顺序排列数据，判断该性质是递增、递减还是出现反常，再按趋势外推未知成员。
+- 第 I 族熔点图（2026 0620/21 Q23）：Li、Na、Rb、Cs 的熔点向下降低，由此判断 K 的熔点约 63.5°C（选项 C）。
+- 稀有气体性质表（2025 0620/22 Q21）：密度和沸点向下递增，Kr 应介于 Ar（1.8 g/dm³，−186°C）与 Xe（5.9 g/dm³，−108°C）之间，选 3.8 g/dm³、−153°C（选项 C）。
+- 第 I 族比较（2025 0620/42 Q5(b)）：熔点最高 Li、密度最大 Fr、最不活泼 Li；同族中位置越靠下越活泼、密度越大。
+解题时只依据表中实际呈现的趋势；比较两个具体元素（如 Na 与 K）时按数据作答，问整族趋势时答总体递变。
+
+**Supplement · 8.1.6 Identifying trends in groups from given information.** When a question gives a table or graph for some elements of a group, arrange the data in order of atomic number (period), decide whether the property increases, decreases or shows an anomaly, then extrapolate to the missing member.
+- Group I melting point graph (2026 0620/21 Q23): melting point decreases down the group from Li, Na, Rb to Cs, so K is about 63.5°C (option C).
+- Noble gas data table (2025 0620/22 Q21): density and boiling point increase down the group, so Kr lies between Ar (1.8 g/dm³, −186°C) and Xe (5.9 g/dm³, −108°C): 3.8 g/dm³ and −153°C (option C).
+- Group I comparison (2025 0620/42 Q5(b)): highest melting point Li, highest density Fr, lowest reactivity Li; further down the group the metal is more reactive and denser.
+Use only the trend the table actually shows; compare two given elements (e.g. Na and K) from their values, and state the overall trend when asked for the group trend.
+
 ## 8.2 第 I 族 — 碱金属 (Alkali Metals) (Group I — The Alkali Metals)
 
-**Core · 用题给数据作答。** Li、Na、K 都是相对较软的金属。下行时熔点下降、活泼性上升，密度总体上升。若表中 Na 为 0.97、K 为 0.86 g/cm³，问这两者谁更密，答 Na。问整族的一般趋势，再写密度总体上升。真题参照 Core 0620/31 May–June 2024 Q2(e–f)。
+**Core · 用题给数据作答。** Li、Na、K 都是相对较软的金属。下行时熔点下降、活泼性上升，密度总体上升。比较两个具体金属时按题给数据作答：若题中给出 Na 为 0.97、K 为 0.86 g/cm³，则 Na 更密；问整族的一般趋势，才写密度总体上升。真题参照 Core 0620/31 May–June 2024 Q2(e–f)：Q2(e) 根据第 I 族熔点趋势预测 K 的熔点（给合理区间即可）并描述 Li 与水的现象；Q2(f) 用 “increase in density / denser” 表述密度向下增大。
+
+**Supplement 8.1.6 · 识别同族趋势。** 若题目给出一族（含未知成员）的数据表或图，先找表中实际呈现的趋势再外推；通用方法与例题见 §8.1.4。
 
 ### 8.2.1 碱金属的原子结构特征 (Atomic Structure Characteristics of Alkali Metals)
-碱金属（锂 Li、钠 Na、钾 K、铷 Rb、铯 Cs、钫 Fr）的共同结构特征是：**最外层只有 1 个电子**（电子构型为 $ns^1$），位于 s 区。这个单电子离原子核较远，受到的库仑引力相对较弱，因此**极容易失去**。
-The common structural feature of alkali metals (lithium Li, sodium Na, potassium K, rubidium Rb, caesium Cs, francium Fr) is: **only 1 electron in the outermost shell** (electron configuration $ns^1$), located in the s-block. This single electron is relatively far from the nucleus and experiences relatively weak attraction from the nucleus, making it **extremely easy to lose**.
+*考纲 8.1.4 / 8.2.1（Core）*
+
+碱金属（锂 Li、钠 Na、钾 K、铷 Rb、铯 Cs、钫 Fr）的共同结构特征是：**最外层只有 1 个电子**（电子构型 $ns^1$、位于 s 区属**拓展／选读**标注）。这个单电子离原子核较远，受到的库仑引力相对较弱，因此**极容易失去**。
+The common structural feature of alkali metals (lithium Li, sodium Na, potassium K, rubidium Rb, caesium Cs, francium Fr) is: **only 1 electron in the outermost shell** (the $ns^1$ notation and s-block label are **extension, optional**). This single electron is relatively far from the nucleus and experiences relatively weak attraction from the nucleus, making it **extremely easy to lose**.
 从核外电子排布的角度看：
 - 失去这个最外层电子后，碱金属离子获得**前一个稀有气体**的稳定电子构型
 - 例如 $\text{Na}$（2,8,1）→ $\text{Na}^+$（2,8），与 Ne 同构
@@ -105,6 +131,8 @@ From the perspective of electron configuration:
 - This great stability of the noble gas configuration provides a strong thermodynamic driving force for electron loss
 
 ### 8.2.2 向下趋势的深度解释 (In-Depth Explanation of Downward Trends)
+*考纲 8.2.1（Core）*
+
 **（1）熔点逐渐降低**
 **(1) Melting Point Gradually Decreases**
 碱金属的熔点从上到下**递减**：
@@ -119,11 +147,11 @@ Melting points of alkali metals decrease from top to bottom:
 - K: 63.4°C
 - Rb: 39.3°C
 - Cs: 28.5°C
-这一趋势的微观解释：碱金属的金属键强度取决于**离域电子与正离子之间的静电吸引力**。由于：
+**拓展／选读 · 微观解释。** 碱金属的金属键强度取决于**离域电子与正离子之间的静电吸引力**。由于：
 1. 原子半径向下递增 → 正离子尺寸增大
 2. 最外层单电子离原子核越来越远 → 离域电子密度降低
 3. 正离子的电荷密度（电荷/体积比）减小
-Microscopic explanation: The strength of metallic bonding in alkali metals depends on the **electrostatic attraction between delocalized electrons and positive ions**. Because:
+**Extension (optional) · Microscopic explanation:** The strength of metallic bonding in alkali metals depends on the **electrostatic attraction between delocalized electrons and positive ions**. Because:
 1. Atomic radius increases downward → positive ions get larger
 2. The single outer electron gets increasingly distant from the nucleus → delocalized electron density decreases
 3. The charge density (charge/volume ratio) of positive ions decreases
@@ -143,6 +171,8 @@ Each step down the group adds a **new electron shell**, so the outermost electro
 This means: **The further down, the more easily the outer electron can be removed, and the stronger the reducing power.**
 
 ### 8.2.3 碱金属与氯气的反应 (Alkali Metals with Chlorine)
+*考纲 8.2.1（Core）*
+
 碱金属在氯气中燃烧，生成**白色离子晶体——金属氯化物**：
 Alkali metals burn in chlorine gas to form **white ionic crystals — metal chlorides**:
 $$2\text{M}(s) + \text{Cl}_2(g) \rightarrow 2\text{MCl}(s)$$
@@ -162,6 +192,7 @@ All alkali metal chlorides ($\text{NaCl}$, $\text{KCl}$, etc.) are white solids,
 通式为 2M(s) + 2H₂O(l) → 2MOH(aq) + H₂(g)。百里酚酞在所得碱性溶液中显蓝色。氢气检验用点燃的木条，听到爆鸣声。
 
 ### 8.2.4 碱金属的化合物及用途 (Alkali Metal Compounds and Their Uses)
+*考纲 无独立条款：拓展／选读*
 
 | 化合物 | 化学式 | 主要用途 |
 |--------|--------|---------|
@@ -186,6 +217,8 @@ All alkali metal chlorides ($\text{NaCl}$, $\text{KCl}$, etc.) are white solids,
 ## 8.3 第 VII 族 — 卤素 (Halogens) (Group VII — The Halogens)
 
 ### 8.3.1 卤素的原子结构特征 (Atomic Structure Characteristics of Halogens)
+*考纲 8.3.1（Core）*
+
 卤素原子最外层有七个电子，得到一个电子形成最外层排满的卤离子。
 
 Halogen atoms have seven outer electrons. Each gains one electron to form a halide ion with a full outer shell.
@@ -194,20 +227,26 @@ Halogens therefore exhibit an extremely strong **tendency to gain electrons**, m
 卤素以**双原子分子** ($\text{X}_2$) 形式存在，因为两个卤素原子之间通过共用一对电子形成**单共价键**：
 Halogens exist as **diatomic molecules ($\text{X}_2$)** , because two halogen atoms share one pair of electrons to form a **single covalent bond**:
 $$\text{X} \cdot + \cdot \text{X} \rightarrow \text{X} : \text{X}$$
-分子间是**弱分子间作用力**，这种力随分子中电子数目的增加而增强。
-The **weak intermolecular forces** between the molecules strengthen as the number of electrons in the molecule increases.
+**拓展／选读**：分子间是**弱分子间作用力**，这种力随分子中电子数目的增加而增强。
+**Extension (optional):** The **weak intermolecular forces** between the molecules strengthen as the number of electrons in the molecule increases.
 
 ### 8.3.2 物理性质向下趋势的深度解释 (In-Depth Explanation of Physical Property Trends Downward)
+*考纲 8.3.1 / 8.3.2（Core）*
+
 **（1）室温下的状态变化**
 **(1) State at Room Temperature**
 - F₂：淡黄色气体
-- Cl₂：黄绿色气体
+- Cl₂：淡黄绿色气体
 - Br₂：红棕色液体（唯一的液态非金属单质）
 - I₂：灰黑色固体（加热时升华——不经液化直接变为紫色蒸气）
 - F₂: Pale yellow gas
-- Cl₂: Yellowish-green gas
+- Cl₂: Pale yellow-green gas
 - Br₂: Red-brown liquid (the only liquid non-metallic element at r.t.p.)
 - I₂: Grey-black solid (sublimes on heating—turns directly from solid to violet vapor without melting)
+
+注：考纲 8.3.2 只要求写出 Cl₂、Br₂、I₂ 在常温常压下的外观；F₂ 数据、I₂ 的升华以及下方熔点、沸点和密度数据属**拓展／选读**。
+Note: syllabus 8.3.2 only requires the appearance of Cl₂, Br₂ and I₂ at r.t.p.; F₂ data, iodine sublimation, and the melting point, boiling point and density trends below are **extension (optional)**.
+
 **（2）熔点和沸点逐渐升高**
 **(2) Melting and Boiling Points Gradually Rise**
 - F₂：mp −220°C, bp −188°C
@@ -226,130 +265,27 @@ The trend is entirely consistent with the strengthening of intermolecular forces
 Since halogens exist as molecules, molecular mass ($M_r$) grows faster than molecular volume, so density increases.
 
 ### 8.3.3 反应性向下减弱的本质原因 (The Fundamental Reason for Decreasing Reactivity Downward)
+*考纲 8.3.1 / 8.3.3（Core）*
+
 卤素的反应性（氧化能力）从 F → I 持续**减弱**，这与碱金属的趋势正好相反。核心根源是同一族中向下**原子半径增大**。
 Halogen reactivity (oxidizing power) decreases continuously from F → I, opposite to the trend for alkali metals. The root cause is the **increase in atomic radius** down the group.
-反应通式（与金属反应生成卤化物）：
-General reaction (with metals to form halides):
+反应通式（与金属反应生成卤化物）：M 为 +1 价金属（如第 I 族的 Na、K）时：
+General reaction (with metals to form halides): for a +1 metal M (e.g. Na and K in Group I):
 $$2\text{M} + \text{X}_2 \rightarrow 2\text{MX}$$
+若 M 为 +2 价金属（如 Mg），则写成 $\text{M} + \text{X}_2 \rightarrow \text{MX}_2$，例如 $\text{Mg} + \text{Cl}_2 \rightarrow \text{MgCl}_2$；卤素作氧化剂，把金属氧化为相应的卤化物。
+For a +2 metal such as Mg, write $\text{M} + \text{X}_2 \rightarrow \text{MX}_2$, for example $\text{Mg} + \text{Cl}_2 \rightarrow \text{MgCl}_2$; the halogen acts as the oxidising agent and converts the metal into its halide.
 电子接受过程：
 Electron acceptance process:
 $$\text{X}_2 + 2e^- \rightarrow 2\text{X}^-$$
 **总结**：反应性 $\text{F}_2 > \text{Cl}_2 > \text{Br}_2 > \text{I}_2$，这是因为随着原子半径增大，原子核对额外电子的吸引力逐渐减弱。
 **Summary**: Reactivity $\text{F}_2 > \text{Cl}_2 > \text{Br}_2 > \text{I}_2$, because as atomic radius increases, the nucleus's attraction for an additional electron weakens progressively.
 
-### 8.3.4 卤素置换反应的深层原理 (Deep Principles of Halogen Displacement Reactions)
+### 8.3.4 卤素置换反应与同族性质预测 (Halogen Displacement Reactions and Predicting Group VII Properties)
+*考纲 8.3.3 / 8.3.4（Core）*
+
 置换反应是卤素反应性差异的直接体现：
 Displacement reactions directly demonstrate the differences in halogen reactivity:
-$$\text{X}_2 + 2\text{Y}^- \rightarrow 2\text{X}^- + \text{Y}_2$$
-其中 X 比 Y 更活泼（在周期表中位置更高）。
-where X is more reactive than Y (higher up in the group).
 
-## 8.4 过渡元素 (Transition Elements)
-
-**Core · 先写比较的方向。** 与第 I 族金属相比，过渡金属通常密度更大、熔点更高。过渡元素会形成有色化合物，元素及其化合物都可作催化剂。若题目已经给了熔点，要求另写两个物理性质，按题目指定的比较方向作答。例如问第 I 族的性质，就写第 I 族金属更软、密度较低。Supplement 再用 Fe²⁺ 和 Fe³⁺ 说明可变氧化数。真题参照 0620/43 May–June 2025 Q6(d)。
-
-### 8.4.1 选读 · 过渡元素的电子构型特征 (Electron Configuration Characteristics of Transition Elements)
-过渡元素的定义：**具有部分填充的 d 电子亚层的元素**（或其常见离子具有部分填充的 d 亚层）。
-Definition of transition elements: **Elements that have partially filled d-electron subshells** (or whose common ions have partially filled d subshells).
-在过渡元素中，最外层 s 电子比次外层 d 电子更容易失去，因此过渡金属通常先失去最外层 s 电子形成阳离子。
-
-### 8.4.2 有色化合物 (Coloured Compounds)
-过渡元素的化合物常呈现颜色，这是考纲对过渡元素列出的性质之一，与主族金属化合物的常见情况不同。
-Transition element compounds are often **coloured**, unlike most compounds of main-group metals.
-颜色取决于具体物质及其状态。无水硫酸铜为白色，硫酸铜溶液为蓝色。加入 NaOH 溶液，Fe²⁺ 生成绿色 Fe(OH)₂ 沉淀，Fe³⁺ 生成红棕色 Fe(OH)₃ 沉淀。
-
-Colour depends on the compound and its state. Anhydrous copper(II) sulfate is white and its aqueous solution is blue. With NaOH(aq), Fe²⁺ gives a green precipitate of Fe(OH)₂ and Fe³⁺ gives a red-brown precipitate of Fe(OH)₃.
-
-### 8.4.3 可变氧化态的原理 (The Principle of Variable Oxidation States)
-过渡元素之所以可呈现多种氧化态，根本原因在于**d 电子和 s 电子的能量相近**，都可以部分或全部参与成键。
-The reason transition elements can exhibit multiple oxidation states is fundamentally that **d-electrons and s-electrons are close in energy**, and both can partially or fully participate in bonding.
-以铁 (Fe) 为例：
-- 电子构型：$[\text{Ar}]\,3d^6\,4s^2$
-- $\text{Fe}^{2+}$（失去两个 4s 电子）：$[\text{Ar}]\,3d^6$
-- $\text{Fe}^{3+}$（失去两个 4s 电子加一个 3d 电子）：$[\text{Ar}]\,3d^5$
-Taking iron (Fe) as an example:
-- Electron configuration: $[\text{Ar}]\,3d^6\,4s^2$
-- $\text{Fe}^{2+}$ (loses both 4s electrons): $[\text{Ar}]\,3d^6$
-- $\text{Fe}^{3+}$ (loses both 4s electrons plus one 3d electron): $[\text{Ar}]\,3d^5$
-
-**由名称写化学式。** 铜(I)中的 (I) 表示 Cu 的氧化数为 +1，氧化物中的 O²⁻ 需要两个 Cu⁺，因此写 Cu₂O。镍(II)离子 Ni²⁺ 需要两个硝酸根，所以写 Ni(NO₃)₂。罗马数字用于名称，化学式的下标由电荷配比决定。另见 Topic 3 §3.1.4 和 Topic 6 §6.4.2。
-
-### 8.4.4 催化活性 (Catalytic Activity)
-过渡元素及其化合物是优良的催化剂，既可以是元素本身，也可以是化合物——如哈伯法中的铁、氨氧化中的铂、接触法制硫酸中的 $\text{V}_2\text{O}_5$（把 $\text{SO}_2$ 氧化为 $\text{SO}_3$）。
-Transition elements and their compounds are excellent catalysts, both as elements and in compounds — iron in the Haber process, platinum in the oxidation of ammonia, and $\text{V}_2\text{O}_5$ in the Contact process for sulfuric acid (where $\text{SO}_2$ is oxidised to $\text{SO}_3$).
-
-### 8.4.5 选读 · 高密度和高熔点的本质原因 (The Essential Reasons for High Density and High Melting Points)
-过渡元素的高密度源自**紧密堆积的金属晶格**和**较大的原子质量**。它们的原子半径在同一周期中从左到右先减小后略微增大，整体偏小，但原子质量持续增大，导致原子体积小而质量大 → 密度高。
-The high density of transition elements stems from **closely packed metallic crystal lattices** and **large atomic masses**. Their atomic radii in the same period first decrease then slightly increase from left to right, remaining relatively small overall, while atomic mass continues to increase—resulting in small atomic volumes with large masses → high density.
-高熔点的根源在于**金属键强度极大**。过渡金属的金属键不仅涉及 s 电子的离域化，还涉及 d 电子的参与。d 电子可以形成额外的共价性键合成分——**d 轨道重叠**增强了原子间的结合力。因此，破坏过渡金属的金属晶格需要大量热能。钨 (W) 的熔点高达 3422°C，是所有金属中最高的。
-The root cause of high melting points lies in the **extremely strong metallic bonding**. Transition metal bonding involves not only delocalized s-electrons but also d-electrons. d-Electrons can form additional covalent-like bonding components—**d-orbital overlap** enhances the binding force between atoms. Therefore, disrupting the transition metal lattice requires substantial thermal energy. Tungsten (W) has the highest melting point of all metals at 3422°C.
-
-**与第 I 族金属比较。**
-
-| 观察或性质 | 第 I 族金属 | 常见过渡金属 |
-|---|---|---|
-| 密度、熔点 | 通常较低 | 通常较高 |
-| 硬度、机械强度 | 通常较软、较不坚固 | 通常较硬、较坚固 |
-| 导电性 | 能导电 | 能导电 |
-| 化学性质 | 常形成 +1 离子 | 常有可变氧化数；一些金属及其化合物可作催化剂 |
-
-若题目已给出熔点和沸点，可选密度和硬度作为另外两项物理差异。若题目要求相同点，可从导电性等共同金属性质作答。
-
-**用混合线索查元素。** 若题给某离子有 24 个电子、带 +3 电荷时，中性原子有 24 + 3 = 27 个电子，按原子序数 27 查到 Co。若题目给了候选符号表，也可按其他章节的线索筛选，例如 Fe 是哈伯法催化剂，Zn 与 Cu 可形成黄铜。候选项能否重复照题干规定。
-
-## 8.5 稀有气体 (Noble Gases)
-
-### 8.5.1 稳定性的本质 (The Essence of Stability)
-稀有气体（He, Ne, Ar, Kr, Xe, Rn）位于周期表最右端，其电子构型为**全满的 s 和 p 轨道**：
-- He：$1s^2$（第一壳层满，仅 2 个电子）
-- Ne：$[\text{He}]\,2s^2\,2p^6$（八隅体）
-- Ar：$[\text{Ne}]\,3s^2\,3p^6$（八隅体）
-- Kr、Xe、Rn：依次类推
-Noble gases (He, Ne, Ar, Kr, Xe, Rn) are positioned at the far right of the periodic table, with electron configurations of **completely filled s and p orbitals**:
-- He: $1s^2$ (first shell full, only 2 electrons)
-- Ne: $[\text{He}]\,2s^2\,2p^6$ (octet)
-- Ar: $[\text{Ne}]\,3s^2\,3p^6$ (octet)
-- Kr, Xe, Rn: and so forth
-这种全满的电子构型具有极高的**稳定性**（能量极低），使得稀有气体几乎没有失去或获得电子的倾向。
-This completely filled electron configuration has extremely high **stability** (very low energy), giving noble gases virtually no tendency to lose or gain electrons.
-因此，要从一个全满的稳定壳层中移走一个电子需要极大的能量。
-Removing an electron from a completely filled, stable shell therefore requires a very large amount of energy.
-从**电子亲和能**的角度看，稀有气体获得一个电子后，新电子必须进入下一个更高的壳层，能量代价极大，因此电子亲和能很小或为正。
-From the perspective of **Electron Affinity**, when a noble gas gains an electron, the new electron must enter the next higher shell, requiring a significant energy cost, so electron affinities are very small or even positive.
-
-### 8.5.2 单原子存在的解释 (Explanation of Monatomic Existence)
-与大多数气态非金属元素（如 $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$）以双原子分子形式存在不同，稀有气体以**单原子气体 (Monatomic Gas)** 形式存在。
-Unlike most gaseous non-metallic elements (e.g., $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$) which exist as diatomic molecules, noble gases exist as **monatomic gases**.
-原因在于：稀有气体的电子构型已经达到稳定状态，原子之间不会形成共价键（因为形成共价键需要共享电子以双方都达到八隅体，而它们已经达到了）。稀有气体原子之间仅存在极弱的**分子间作用力**，因此它们以单原子形式存在，且在低温下即可液化。
-The reason: Noble gases already have a stable electron configuration, so atoms do not form covalent bonds with each other (since covalent bond formation requires electron sharing to achieve an octet for both atoms—they already have one). Only extremely **weak intermolecular forces** exist between noble gas atoms, so they exist as single atoms and can be liquefied only at very low temperatures.
-
-**从卤离子查等电子稀有气体。** Br 是第 4 周期元素，中性 Br 原子有 35 个电子，占据 4 层。Br⁻ 多一个电子，有 36 个电子，因此与原子序数 36 的 Kr 有相同的电子排布。利用周期表的原子序数即可解答。
-
-### 8.5.3 稀有气体的实际用途 (Practical Uses of Noble Gases)
-
-| 气体 | 主要用途 | 原理 |
-|------|---------|------|
-| He | 气球和飞艇填充气 | 密度仅次于氢气，且不可燃（相比氢气的安全性）|
-| He | 核磁共振 (MRI) 低温冷却剂 | 液氦温度极低，可用于极低温环境 |
-| Ne | 霓虹灯（发出红橙色光） | 在高电压下放电激发，发射特征光谱 |
-| Ar | 焊接保护气 | 惰性，防止熔化的金属在高温下与空气反应 |
-| Ar | 灯泡填充气 | 惰性，防止灯丝在高温下氧化烧毁 |
-| Kr | 高性能灯泡 | 比氩更好的隔热性能，提高灯泡效率 |
-| Xe | 摄影闪光灯、汽车前灯 | 放电产生高亮度白光 |
-
-| Gas | Main uses | Principle |
-|------|---------|------|
-| He | Filling balloons and airships | Density second only to hydrogen, but non-flammable (safer than hydrogen) |
-| He | MRI cryogenic coolant | Liquid helium reaches extremely low temperatures, used for very low-temperature environments |
-| Ne | Neon signs (red-orange light) | Excited by high-voltage discharge, emitting characteristic spectra |
-| Ar | Welding shielding gas | Inert; prevents molten metal from reacting with air at high temperatures |
-| Ar | Light bulb filling gas | Inert; prevents the filament from oxidising and burning out at high temperature |
-| Kr | High-performance light bulbs | Better thermal insulation than argon, improving bulb efficiency |
-| Xe | Camera flash, car headlights | Discharge produces high-brightness white light |
-
-## 8.6 第 VII 族卤素——置换反应详析 (Group VII Halogens — Displacement Reactions in Detail)
-
-### 8.6.1 卤素间的置换反应——氧化能力强弱的直接证据 (Displacement Reactions Between Halogens — Direct Evidence of Oxidising Power)
 **卤素置换反应**是考试中高频出现的重点内容。一个卤素可以从其卤化物溶液中**置换**出位于其下方的卤素，因为上方的卤素是更强的氧化剂（更容易获得电子）。
 **Halogen displacement reactions** are high-frequency exam content. A halogen can **displace** the halogen below it from its halide solution, because the halogen above is the stronger oxidising agent (more readily gains electrons).
 反应通式：
@@ -397,19 +333,155 @@ Overall: $$\text{X}_2 + 2\text{Y}^- \rightarrow 2\text{X}^- + \text{Y}_2$$
 
 由此排出 A > C > B，对应氯、溴、碘。若题目给出趋势并让你预测排得更靠下的卤素，可预测它更难从溶液中置换上方元素。
 
+**预测同族其他元素（8.3.4）。** 已知 Cl₂、Br₂、I₂ 在常温常压下的外观与递变，可外推更靠下的卤素（如砹 At₂、tennessine Ts₂）：状态由气→液→固，预测 At₂、Ts₂ 为固体；颜色比 I₂ 更深；密度更大；氧化性（置换能力）弱于 I₂。例如 2025 0620/22 Q23 给出“tennessine 位于第 VII 族 astatine 下方”，可预期它在常温常压下为固体（选项 D）。若题目给出陌生卤素的熔点、沸点或密度数据，先按同族向下递增的趋势排序，再预测未知成员；问“谁最活泼/最能置换”时，选周期表中位置最高的那个。
+**Predicting other Group VII elements (8.3.4).** From the appearances and trends of Cl₂, Br₂ and I₂, you can extrapolate to lower halogens such as astatine (At₂) and tennessine (Ts₂): the state goes gas → liquid → solid, so At₂ and Ts₂ are predicted to be solids; their colour is darker than I₂, their density is greater, and their oxidising power (ability to displace) is weaker than I₂. For example, 2025 0620/22 Q23 asks for the expected state of tennessine, which is below astatine in Group VII: the answer is a solid (option D). If a question gives melting point, boiling point or density data for unfamiliar halogens, rank them by the increasing trend down the group and then predict the missing member. When asked which is most reactive or best at displacing, choose the one highest up the group.
+
+## 8.4 过渡元素 (Transition Elements)
+
+**Core · 先写比较的方向。** 与第 I 族金属相比，过渡金属通常密度更大、熔点更高。过渡元素会形成有色化合物，元素及其化合物都可作催化剂。若题目已经给了熔点，要求另写两个物理性质，按题目指定的比较方向作答。例如问第 I 族的性质，就写第 I 族金属更软、密度较低。Supplement 再用 Fe²⁺ 和 Fe³⁺ 说明可变氧化数。真题参照 0620/43 May–June 2025 Q6(d)。
+
+### 8.4.1 选读 · 过渡元素的电子构型特征 (Electron Configuration Characteristics of Transition Elements)
+*考纲 无独立条款：理解性内容（选读／拓展）*
+
+过渡元素的定义：**具有部分填充的 d 电子亚层的元素**（或其常见离子具有部分填充的 d 亚层）。
+Definition of transition elements: **Elements that have partially filled d-electron subshells** (or whose common ions have partially filled d subshells).
+在过渡元素中，最外层 s 电子比次外层 d 电子更容易失去，因此过渡金属通常先失去最外层 s 电子形成阳离子。
+In transition elements, the outermost s electrons are lost more easily than the penultimate-shell d electrons, so transition metals usually lose their outermost s electrons first to form cations.
+
+### 8.4.2 有色化合物 (Coloured Compounds)
+*考纲 8.4.1(c)（Core）*
+
+过渡元素的化合物常呈现颜色，这是考纲对过渡元素列出的性质之一，与主族金属化合物的常见情况不同。
+Transition element compounds are often **coloured**, unlike most compounds of main-group metals.
+颜色取决于具体物质及其状态。无水硫酸铜为白色，硫酸铜溶液为蓝色。加入 NaOH 溶液，Fe²⁺ 生成绿色 Fe(OH)₂ 沉淀，Fe³⁺ 生成红棕色 Fe(OH)₃ 沉淀。
+常见颜色可按“溶液中的离子 / 沉淀 / 固体”区分：
+- 溶液中的离子：Cu²⁺(aq) 蓝色；Fe²⁺(aq) 浅绿色；Fe³⁺(aq) 黄色至棕色（浓度较高时偏棕黄）。
+- 沉淀：Fe(OH)₂ 绿色；Fe(OH)₃ 红棕色；Cu(OH)₂ 蓝色。
+- 固体：无水 CuSO₄ 白色，遇水变蓝（生成 CuSO₄·5H₂O）；CoCl₂·6H₂O 粉红色。
+
+**颜色对照练习。** 向 FeCl₂ 溶液中加入 NaOH 溶液得到绿色沉淀，向 FeCl₃ 溶液中加入 NaOH 溶液得到红棕色沉淀；而 Fe²⁺(aq) 本身呈浅绿色、Fe³⁺(aq) 呈黄色至棕色。作答时先分清题目问的是溶液中的离子颜色还是氢氧化物沉淀颜色，避免把 Fe²⁺(aq) 的浅绿与 Fe(OH)₂ 的绿色、Fe³⁺(aq) 的棕黄与 Fe(OH)₃ 的红棕混为一谈。
+
+Colour depends on the compound and its state. Anhydrous copper(II) sulfate is white and its aqueous solution is blue. With NaOH(aq), Fe²⁺ gives a green precipitate of Fe(OH)₂ and Fe³⁺ gives a red-brown precipitate of Fe(OH)₃.
+Common colours can be sorted into ions in solution, precipitates and solids:
+- Ions in solution: Cu²⁺(aq) is blue; Fe²⁺(aq) is pale green; Fe³⁺(aq) is yellow to brown (brownish-yellow when more concentrated).
+- Precipitates: Fe(OH)₂ is green; Fe(OH)₃ is red-brown; Cu(OH)₂ is blue.
+- Solids: anhydrous CuSO₄ is white and turns blue on adding water (forming CuSO₄·5H₂O); CoCl₂·6H₂O is pink.
+
+**Colour check exercise.** Adding NaOH(aq) to FeCl₂(aq) gives a green precipitate, while adding NaOH(aq) to FeCl₃(aq) gives a red-brown precipitate; Fe²⁺(aq) itself is pale green and Fe³⁺(aq) is yellow-brown. Decide whether the question asks for the colour of the ion in solution or of the hydroxide precipitate, and do not confuse pale-green Fe²⁺(aq) with green Fe(OH)₂ or yellow-brown Fe³⁺(aq) with red-brown Fe(OH)₃.
+
+### 8.4.3 可变氧化态的原理 (The Principle of Variable Oxidation States)
+*考纲 8.4.2（Supplement）*
+
+过渡元素之所以可呈现多种氧化态，根本原因在于**d 电子和 s 电子的能量相近**，都可以部分或全部参与成键。
+The reason transition elements can exhibit multiple oxidation states is fundamentally that **d-electrons and s-electrons are close in energy**, and both can partially or fully participate in bonding.
+以铁 (Fe) 为例：
+- 电子构型：$[\text{Ar}]\,3d^6\,4s^2$
+- $\text{Fe}^{2+}$（失去两个 4s 电子）：$[\text{Ar}]\,3d^6$
+- $\text{Fe}^{3+}$（失去两个 4s 电子加一个 3d 电子）：$[\text{Ar}]\,3d^5$
+Taking iron (Fe) as an example:
+- Electron configuration: $[\text{Ar}]\,3d^6\,4s^2$
+- $\text{Fe}^{2+}$ (loses both 4s electrons): $[\text{Ar}]\,3d^6$
+- $\text{Fe}^{3+}$ (loses both 4s electrons plus one 3d electron): $[\text{Ar}]\,3d^5$
+
+**由名称写化学式。** 铜(I)中的 (I) 表示 Cu 的氧化数为 +1，氧化物中的 O²⁻ 需要两个 Cu⁺，因此写 Cu₂O。镍(II)离子 Ni²⁺ 需要两个硝酸根，所以写 Ni(NO₃)₂。罗马数字用于名称，化学式的下标由电荷配比决定。另见 Topic 3 §3.1.4 和 Topic 6 §6.4.2。
+
+### 8.4.4 催化活性 (Catalytic Activity)
+*考纲 8.4.1(d)（Core）*
+
+过渡元素及其化合物是优良的催化剂，既可以是元素本身，也可以是化合物——如哈伯法中的铁、氨氧化中的铂、接触法制硫酸中的 $\text{V}_2\text{O}_5$（把 $\text{SO}_2$ 氧化为 $\text{SO}_3$）。
+Transition elements and their compounds are excellent catalysts, both as elements and in compounds — iron in the Haber process, platinum in the oxidation of ammonia, and $\text{V}_2\text{O}_5$ in the Contact process for sulfuric acid (where $\text{SO}_2$ is oxidised to $\text{SO}_3$).
+
+### 8.4.5 选读 · 高密度和高熔点的本质原因 (The Essential Reasons for High Density and High Melting Points)
+*考纲 无独立条款：理解性内容（选读／拓展；8.4.1(a)(b) 的深化解释）*
+
+过渡元素的高密度源自**紧密堆积的金属晶格**和**较大的原子质量**。它们的原子半径在同一周期中从左到右先减小后略微增大，整体偏小，但原子质量持续增大，导致原子体积小而质量大 → 密度高。
+The high density of transition elements stems from **closely packed metallic crystal lattices** and **large atomic masses**. Their atomic radii in the same period first decrease then slightly increase from left to right, remaining relatively small overall, while atomic mass continues to increase—resulting in small atomic volumes with large masses → high density.
+高熔点的根源在于**金属键强度极大**。过渡金属的金属键不仅涉及 s 电子的离域化，还涉及 d 电子的参与。d 电子可以形成额外的共价性键合成分——**d 轨道重叠**增强了原子间的结合力。因此，破坏过渡金属的金属晶格需要大量热能。钨 (W) 的熔点高达 3422°C，是所有金属中最高的。
+The root cause of high melting points lies in the **extremely strong metallic bonding**. Transition metal bonding involves not only delocalized s-electrons but also d-electrons. d-Electrons can form additional covalent-like bonding components—**d-orbital overlap** enhances the binding force between atoms. Therefore, disrupting the transition metal lattice requires substantial thermal energy. Tungsten (W) has the highest melting point of all metals at 3422°C.
+
+**与第 I 族金属比较。**
+
+| 观察或性质 | 第 I 族金属 | 常见过渡金属 |
+|---|---|---|
+| 密度、熔点 | 通常较低（low densities / low melting point） | 通常较高（high densities / high melting point） |
+| 硬度、机械强度 | 通常较软、较不坚固 | 通常较硬、较坚固 |
+| 导电性 | 良导体（good conductor of electricity） | 良导体（good conductor of electricity） |
+| 化合物酸碱性 | 氧化物多为碱性（form basic oxides） | 常见氧化物多为碱性（如 CuO），也有酸性或两性氧化物 |
+| 离子与氧化数 | 常形成 +1 正离子（form positive ions） | 形成正离子，常有可变氧化数（Fe²⁺/Fe³⁺）；一些金属及其化合物可作催化剂 |
+| 盐的溶解性 | 许多盐可溶（soluble salts） | 盐的溶解性随具体盐而定；比较题中 Cu 与第 I 族的相似点包含形成可溶性盐 |
+
+若题目以铜为例比较它与第 I 族金属的相似点，可从列表中选：良导体（good conductor of electricity）、形成碱性氧化物（form basic oxides）、形成可溶性盐（soluble salts）[Oct/Nov 2025 0620/43 Q5(b)(i)]；不同点可选：可变氧化数（variable oxidation states）、形成有色化合物（coloured compounds）、可作催化剂（catalyst）[Oct/Nov 2025 0620/43 Q5(b)(ii)]。若题目比较钠与铁的共同点，“形成碱性氧化物（form basic oxides）”或“形成正离子（form positive ions）”均为 MS 接受的答案 [2024 0620/43 Q6(b)(iii)]。若题目已给出熔点和沸点，可选密度和硬度作为另外两项物理差异。
+
+**用混合线索查元素。** 若题给某离子有 24 个电子、带 +3 电荷时，中性原子有 24 + 3 = 27 个电子，按原子序数 27 查到 Co。若题目给了候选符号表，也可按其他章节的线索筛选，例如 Fe 是哈伯法催化剂，Zn 与 Cu 可形成黄铜。候选项能否重复照题干规定。
+
+## 8.5 稀有气体 (Noble Gases)
+
+### 8.5.1 稳定性的本质 (The Essence of Stability)
+*考纲 8.5.1（Core）*
+
+稀有气体（He, Ne, Ar, Kr, Xe, Rn）位于周期表最右端，其电子构型为**全满的 s 和 p 轨道**：
+- He：$1s^2$（第一壳层满，仅 2 个电子）
+- Ne：$[\text{He}]\,2s^2\,2p^6$（八隅体）
+- Ar：$[\text{Ne}]\,3s^2\,3p^6$（八隅体）
+- Kr、Xe、Rn：依次类推
+Noble gases (He, Ne, Ar, Kr, Xe, Rn) are positioned at the far right of the periodic table, with electron configurations of **completely filled s and p orbitals**:
+- He: $1s^2$ (first shell full, only 2 electrons)
+- Ne: $[\text{He}]\,2s^2\,2p^6$ (octet)
+- Ar: $[\text{Ne}]\,3s^2\,3p^6$ (octet)
+- Kr, Xe, Rn: and so forth
+这种全满的电子构型具有极高的**稳定性**（能量极低），使得稀有气体几乎没有失去或获得电子的倾向。
+This completely filled electron configuration has extremely high **stability** (very low energy), giving noble gases virtually no tendency to lose or gain electrons.
+因此，要从一个全满的稳定壳层中移走一个电子需要极大的能量。
+Removing an electron from a completely filled, stable shell therefore requires a very large amount of energy.
+**拓展／选读 · 电子亲和能。** 从**电子亲和能**的角度看，稀有气体获得一个电子后，新电子必须进入下一个更高的壳层，能量代价极大，因此电子亲和能很小或为正。
+**Extension (optional) · Electron affinity.** From the perspective of **Electron Affinity**, when a noble gas gains an electron, the new electron must enter the next higher shell, requiring a significant energy cost, so electron affinities are very small or even positive.
+
+### 8.5.2 单原子存在的解释 (Explanation of Monatomic Existence)
+*考纲 8.5.1（Core）*
+
+与大多数气态非金属元素（如 $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$）以双原子分子形式存在不同，稀有气体以**单原子气体 (Monatomic Gas)** 形式存在。
+Unlike most gaseous non-metallic elements (e.g., $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, $\text{Cl}_2$) which exist as diatomic molecules, noble gases exist as **monatomic gases**.
+原因在于：稀有气体的电子构型已经达到稳定状态，原子之间不会形成共价键（因为形成共价键需要共享电子以双方都达到八隅体，而它们已经达到了）。稀有气体原子之间仅存在极弱的**分子间作用力**，因此它们以单原子形式存在，且只能在很低的温度下液化。
+The reason: Noble gases already have a stable electron configuration, so atoms do not form covalent bonds with each other (since covalent bond formation requires electron sharing to achieve an octet for both atoms—they already have one). Only extremely **weak intermolecular forces** exist between noble gas atoms, so they exist as single atoms and can be liquefied only at very low temperatures.
+
+**从卤离子查等电子稀有气体。** Br 是第 4 周期元素，中性 Br 原子有 35 个电子，占据 4 层。Br⁻ 多一个电子，有 36 个电子，因此与原子序数 36 的 Kr 有相同的电子排布。利用周期表的原子序数即可解答。
+
+### 8.5.3 稀有气体的实际用途 (Practical Uses of Noble Gases)
+*考纲 无独立条款：拓展／选读*
+
+| 气体 | 主要用途 | 原理 |
+|------|---------|------|
+| He | 气球和飞艇填充气 | 密度仅次于氢气，且不可燃（相比氢气的安全性）|
+| He | 核磁共振 (MRI) 低温冷却剂 | 液氦温度极低，可用于极低温环境 |
+| Ne | 霓虹灯（发出红橙色光） | 在高电压下放电激发，发射特征光谱 |
+| Ar | 焊接保护气 | 惰性，防止熔化的金属在高温下与空气反应 |
+| Ar | 灯泡填充气 | 惰性，防止灯丝在高温下氧化烧毁 |
+| Kr | 高性能灯泡 | 比氩更好的隔热性能，提高灯泡效率 |
+| Xe | 摄影闪光灯、汽车前灯 | 放电产生高亮度白光 |
+
+| Gas | Main uses | Principle |
+|------|---------|------|
+| He | Filling balloons and airships | Density second only to hydrogen, but non-flammable (safer than hydrogen) |
+| He | MRI cryogenic coolant | Liquid helium reaches extremely low temperatures, used for very low-temperature environments |
+| Ne | Neon signs (red-orange light) | Excited by high-voltage discharge, emitting characteristic spectra |
+| Ar | Welding shielding gas | Inert; prevents molten metal from reacting with air at high temperatures |
+| Ar | Light bulb filling gas | Inert; prevents the filament from oxidising and burning out at high temperature |
+| Kr | High-performance light bulbs | Better thermal insulation than argon, improving bulb efficiency |
+| Xe | Camera flash, car headlights | Discharge produces high-brightness white light |
+
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 
-> 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。
+> 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。括号内为 25 套真题库中已核实的代表题号（格式如 2024 0620/21 Q23；其他考试季已注明 Oct/Nov 或 Feb/Mar）；“直接 0”只表示本库未检索到直接设问（只是下界，不能外推为历年从未考过）。
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
-| 周期与族；同周期由金属性到非金属性 | 由位置预测性质；把同族性质相似与最外层电子、族号与离子电荷对应起来 |
-| 第 I 族（Li、Na、K）的递变 | 描述并预测第 I 族性质（熔点下降、密度总体上升、活泼性上升） |
-| 第 VII 族的递变；常温常压下的外观 | 描述卤素递变（密度上升、活泼性下降）；Cl₂ 淡黄绿气体、Br₂ 红棕液体、I₂ 灰黑固体 |
-| 卤素置换反应 | 描述并解释置换反应；写出方程式 |
-| 过渡元素的性质 | 密度与熔点较高、化合物有颜色、可作催化剂、可变氧化数（Fe²⁺/Fe³⁺） |
-| 稀有气体的性质 | 不活泼、单原子；用满外层电子解释 |
-| 由数据判断同族递变 | 由趋势预测陌生元素的性质 |
+| 周期与族（2024 0620/21 Q5；2026 0620/22 Q23；Feb/Mar 2026 0620/22 Q20）；同周期由金属性到非金属性：直接正面设问 0（仅见于 2026 0620/22 Q23 的错误陈述与 Feb/Mar 2026 0620/22 Q20 的干扰项） | 由位置预测性质（2026 0620/41 Q2(a)(ii) Br；Oct/Nov 2024 0620/41 Q2(b)；Feb/Mar 2026 0620/42 Q2(d) In）；把同族性质相似与最外层电子对应（2023 0620/42 Q2(b)）；族号↔离子电荷直接设问 0（多在点叉图中间接考电荷：2026 0620/41 Q3(a)、2025 0620/42 Q5(c)、Feb/Mar 2026 0620/42 Q3(c)） |
+| 第 I 族（Li、Na、K）的递变与物理性质（2026 0620/21 Q23；2026 0620/22 Q24；2025 0620/22 Q22） | 描述并预测第 I 族性质（2025 0620/43 Q6；2025 0620/41 Q6(e)；2025 0620/42 Q5(b)；2024 0620/43 Q6(b)(i)）；完整三条递变的直接设问主要在 Paper 2，这里多为根据信息预测或比较 |
+| 第 VII 族的递变（2024 0620/21 Q28；2026 0620/21 Q24；2025 0620/22 Q23）；常温常压下的外观：直接 0 | 描述卤素递变：活泼性下降（2025 0620/41 Q6(b)；2023 0620/42 Q2(e)(ii)）；常温常压外观（2023 0620/42 Q2(c)；2025 0620/41 Q6(c)；2025 0620/43 Q6(e)(i)）；密度上升：直接 0 |
+| 卤素置换反应（2024 0620/21 Q23；2025 0620/22 Q24；2026 0620/21 Q24） | 描述并解释置换反应；写出方程式（2023 0620/42 Q2(e)(i)–(ii)；2025 0620/43 Q6(e)(ii)；2025 0620/41 Q6(d)(i)；2026 0620/41 Q1(f)；2026 0620/42 Q1(b)(iii)） |
+| 过渡元素的性质（Oct/Nov 2024 0620/22 Q22；Feb/Mar 2026 0620/22 Q22；2024 0620/21 Q29） | 密度与熔点较高、化合物有颜色、可作催化剂、可变氧化数（Fe²⁺/Fe³⁺）（Oct/Nov 2023 0620/42 Q2(b)–(c)；2024 0620/43 Q6(b)；2025 0620/43 Q6(d)；2026 0620/42 Q4(a)–(b)；Oct/Nov 2025 0620/43 Q5(b)；Oct/Nov 2025 0620/42 Q2(d)–(e)） |
+| 稀有气体的性质：直接设问少（2025 0620/22 Q21 为表中趋势预测 Kr，属 8.1.6；2024 0620/21 Q27 的正确项为“Ar 在 VIII 族且外层 8 电子”）；“不活泼/单原子/满外层”直接正面设问 0（monatomic 仅作干扰项出现） | 稀有气体识别（Oct/Nov 2023 0620/42 Q1(a)；2024 0620/42 Q1(a)(iv)；Oct/Nov 2024 0620/43 Q1(b)）；“不活泼”及“用满外层电子解释”直接设问 0 |
+| 由数据判断同族递变（2026 0620/21 Q23；2025 0620/22 Q21；2025 0620/22 Q23；2024 0620/21 Q29；2026 0620/21 Q24） | 由趋势预测陌生元素的性质（2025 0620/42 Q5(b)(i)–(iii)；2025 0620/41 Q6(b)；2025 0620/43 Q6(b)；2026 0620/41 Q2(a)(ii)；2026 0620/42 Q1(b)(iii)）；多为同族已知成员性质辨认，非陌生新元素 |
 
 ---
 
@@ -420,7 +492,7 @@ Overall: $$\text{X}_2 + 2\text{Y}^- \rightarrow 2\text{X}^- + \text{Y}_2$$
 
 | 层次 | 核心原理 | 具体体现 |
 |------|---------|---------|
-| **电子排布** | 原子核外电子按能级壳层填充 | 壳层数 = 周期数；最外层电子数 = 族号 |
+| **电子排布** | 原子核外电子按能级壳层填充 | 壳层数 = 周期数；主族 I–VII 最外层电子数 = 族号（第 VIII 族/0 族为满外层：He 2 电子、Ne/Ar 8 电子，不适用；过渡元素也不看这一规则）|
 | **周期趋势** | 从左到右 | 金属性↓、非金属性↑、原子半径↓ |
 | **族趋势** | 从上到下：新增电子壳层 | 原子半径↑，金属性↑（非金属性↓）|
 | **碱金属 (I)** | 1 个价电子，易失去 | 质软、熔点低；密度与反应性向下递增 |

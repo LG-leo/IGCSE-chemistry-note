@@ -8,11 +8,14 @@
 2. **Core · Prepare and isolate a soluble salt.** Choose the route from the starting materials. Use titration with an alkali, or a suitable excess solid followed by filtration. Concentrate the salt solution, cool, filter and dry the crystals.
 3. **Supplement · Explain and combine.** Describe proton transfer and acid dissociation, classify amphoteric oxides, and prepare an insoluble salt by precipitation. Apply Topic 3 mole ratios when a titration or hydrate question supplies numerical data.
 
+> Note: the section numbers in these notes (e.g. 7.3.1, 7.3.2) are internal numbering and do not match the syllabus clause numbers one-to-one; the syllabus clauses for each section are given in the italic syllabus label under its heading.
+
 ## 7.1 Properties of Acids and Bases and Their Theoretical Framework
 
 **Core · Predict products, then state observations.** Magnesium and dilute hydrochloric acid give magnesium chloride and hydrogen, with fizzing. Calcium carbonate and dilute hydrochloric acid give calcium chloride, water and carbon dioxide, also with fizzing. Test hydrogen with a lighted splint for a squeaky pop and carbon dioxide with limewater for a milky appearance.
 
 ### 7.1.1 Characteristic Properties of Acids and Their Molecular-Level Explanation
+*Syllabus 7.1.1 / 7.1.2 / 7.1.5 / 7.1.6 / 7.1.8 (Core)*
 
 The reason acids exhibit chemical activity is fundamentally that they can provide **$\text{H}^+$ ions (protons)**.
 
@@ -41,6 +44,7 @@ The evolution of bubbles ($\text{CO}_2$) is the characteristic sign of this reac
 **Core · Read the indicator colours first.** Litmus is red in acid and blue in alkali. Methyl orange is red in acid and yellow in alkali. Thymolphthalein is colourless in acid and blue in sufficiently alkaline solution. When titrating an alkaline solution with acid using thymolphthalein, the end-point change is blue to colourless. Check which solution is in the burette. See 0620/43 Oct–Nov 2024 Q4(a).
 
 ### 7.1.2 Optional background · The Principle of Indicator Color Change
+*Syllabus 7.1.2 / 7.1.5 / 7.1.7 (Core); the colour mechanism is optional background*
 
 Acid-base indicators are **weak organic acids or bases** whose **molecular form ($\text{HIn}$)** and **ionic form ($\text{In}^-$)** have different colors.
 
@@ -61,8 +65,9 @@ In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shif
 **Comparing solutions with universal indicator paper**: put a drop of the solution on the paper and compare the colour with the pH colour chart — the paper gives both a **colour** and a **pH**, from which **neutrality (pH 7)**, **relative acidity** (lower pH, higher $[\text{H}^+]$) and **relative alkalinity** (higher pH, lower $[\text{H}^+]$) are compared.
 
 ### 7.1.3 Conceptual Differentiation: Base, Basic Oxide, and Alkali
+*Syllabus 7.1.3 / 7.1.4 (Core)*
 
-**Base**: In the broad sense, any substance that reacts with an acid to form a salt and water. Most are **oxides** or **hydroxides** of metals.
+**Base**: An **oxide** or **hydroxide** of a metal (syllabus definition: bases are oxides or hydroxides of metals). Bases react with acids to form a salt and water.
 
 **Alkali**: A base that is **soluble in water**. All alkalis are bases, but not all bases are soluble in water (e.g., $\text{CuO}$ is a base but is insoluble, so it is not an alkali).
 
@@ -75,6 +80,7 @@ In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shif
 The reaction with ammonium salts is a **characteristic identification test** for bases — the base provides $\text{OH}^-$, which reacts with $\text{NH}_4^+$ to produce $\text{NH}_3$ gas (pungent odor, turns damp red litmus paper blue).
 
 ### 7.1.4 Brønsted-Lowry Proton Theory of Acids and Bases (Deep Dive)
+*Syllabus 7.1.9 (Supplement)*
 
 Compared to the Arrhenius theory (limited to aqueous solutions), the **Brønsted-Lowry theory** is more universal:
 
@@ -82,6 +88,7 @@ Compared to the Arrhenius theory (limited to aqueous solutions), the **Brønsted
 - **Base** = a substance that can **accept a proton** ($\text{H}^+$)
 
 ### 7.1.5 Deep Comparison of Strong and Weak Acids
+*Syllabus 7.1.10–7.1.12 (Supplement)*
 
 The core difference between strong and weak acids lies in the **degree of dissociation** — the proportion of solute molecules that actually dissociate into ions.
 
@@ -91,10 +98,10 @@ The core difference between strong and weak acids lies in the **degree of dissoc
 | Equilibrium symbol | $\rightarrow$ (unidirectional) | $\rightleftharpoons$ (equilibrium) |
 | Ions in solution | Almost entirely in ionic form | Molecules and ions coexist |
 | pH at same concentration | **Lower** ($[\text{H}^+]$ is larger) | **Higher** ($[\text{H}^+]$ is smaller) |
-| Electrical conductivity | **Higher** (more free ions) | **Lower** (fewer free ions) |
-| Reaction rate | **Faster** ($\text{H}^+$ immediately available) | **Slower** (must continuously dissociate to replenish $\text{H}^+$) |
+| Electrical conductivity (same concentration and temperature) | **Higher** (complete dissociation gives a higher concentration of mobile ions) | **Lower** (only partial dissociation gives a lower concentration of mobile ions) |
+| Reaction rate (same concentration, temperature and conditions) | **Faster** (higher $\text{H}^+$ concentration) | **Slower** (lower $\text{H}^+$ concentration; supplied mainly as weak-acid molecules dissociate partially) |
 
-**Dissociation of a strong acid** is a "one-shot" process — all acid molecules dissociate simultaneously; no reverse reaction occurs.
+**Dissociation of a strong acid**: a strong acid is **completely dissociated** in aqueous solution (approximately 100%; a strong electrolyte such as $\text{HCl}$ exists almost entirely as ions), whereas a weak acid such as $\text{CH}_3\text{COOH}$ is only partially dissociated and forms an equilibrium.
 
 $$\text{HCl}(aq) \rightarrow \text{H}^+(aq) + \text{Cl}^-(aq)$$
 
@@ -107,6 +114,7 @@ $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\tex
 1. **Strong vs weak** is decided by the **degree of dissociation** alone: a strong acid is completely dissociated, a weak acid is partially dissociated. Concentration plays no part — dilute $\text{HCl}$ is still a strong acid, and concentrated $\text{CH}_3\text{COOH}$ is still a weak acid.
 2. At equal molar concentrations, HCl has a higher hydrogen ion concentration and lower pH than ethanoic acid.
 3. pH compares solution acidity. When concentrations differ, pH alone cannot establish acid strength.
+4. For dilute solutions of the same concentration (e.g. 0.1 mol/dm³): strong acid pH ≈ 0–1, weak acid (e.g. ethanoic acid) pH about 3–6.
 
 Equal volumes of equimolar HCl and ethanoic acid each neutralise the same amount of NaOH because both acids are monoprotic. Complete neutralisation of 1 mol H₂SO₄ requires 2 mol NaOH.
 
@@ -126,8 +134,9 @@ Calcium reacts with ethanoic acid to form calcium ethanoate. Two CH₃COO⁻ ion
 The acidity/basicity of oxides is a direct reflection of an element's **metallic/non-metallic character**.
 
 ### 7.2.1 Acidic Oxides
+*Syllabus 7.2.1 (Core)*
 
-**Source**: **Non-metallic elements** combining with oxygen.
+**Source**: Usually formed when **non-metallic elements** combine with oxygen; most non-metal oxides are acidic (CO, NO and similar are neutral oxides, not acidic).
 
 **Chemical essence**: React with water to form **oxyacids**, or react with bases to form salt and water.
 
@@ -142,8 +151,9 @@ $$\text{SO}_2 + \text{H}_2\text{O} \rightleftharpoons \text{H}_2\text{SO}_3$$
 Most acidic oxides are **molecular compounds** (covalent bonds) with relatively low melting points.
 
 ### 7.2.2 Basic Oxides
+*Syllabus 7.2.1 (Core)*
 
-**Source**: **Metallic elements** combining with oxygen.
+**Source**: Mostly oxides formed when **metallic elements** combine with oxygen (not all metal oxides are basic — for example $\text{Mn}_2\text{O}_7$ and $\text{CrO}_3$ are acidic).
 
 **Chemical essence**: React with acids to form salt and water. Most **do not** react directly with water (except for reactive metal oxides like $\text{Na}_2\text{O}, \text{K}_2\text{O}, \text{CaO}$).
 
@@ -156,6 +166,7 @@ $$\text{CuO} + 2\text{H}^+ \rightarrow \text{Cu}^{2+} + \text{H}_2\text{O}$$
 Basic oxides are usually **ionic compounds** with high melting points and lattice structures.
 
 ### 7.2.3 Amphoteric Oxides — The Dual Personality of Acid-Base Behavior
+*Syllabus 7.2.2–7.2.3 (Supplement); the bonding explanation is an extension*
 
 Amphoteric oxides **can react with both acids and bases**, in each case forming a salt and water.
 
@@ -193,6 +204,7 @@ The coefficient 2 accounts for both nitrate groups in the salt and both hydrogen
 For BaSO₄, mix BaCl₂(aq) and Na₂SO₄(aq). BaSO₄ is in the residue and NaCl stays in solution. Washing the residue with distilled water removes soluble salts trapped with the solid. See 0620/43 May–June 2024 Q5(a) and 0620/42 Oct–Nov 2025 Q3(f).
 
 ### 7.3.1 Solubility Rules
+*Syllabus 7.3.2(a)–(f) (Core)*
 
 | Salt | Solubility rule |
 |------|-----------------|
@@ -206,6 +218,7 @@ For BaSO₄, mix BaCl₂(aq) and Na₂SO₄(aq). BaSO₄ is in the residue and N
 **Optional background · Dissolving ionic solids.** Separating the ions in a lattice requires energy. Hydrating the ions releases energy. Other factors also affect solubility, so use the empirical rules above for course questions.
 
 ### 7.3.2 Principles of Preparing Soluble Salts
+*Syllabus 7.3.1(a)–(d) (Core)*
 
 **Method One: Acid + Alkali (Titration Method)**
 - Applicable conditions: both acid and alkali are soluble
@@ -215,7 +228,7 @@ For BaSO₄, mix BaCl₂(aq) and Na₂SO₄(aq). BaSO₄ is in the residue and N
   - The indicator changes color at the **end-point**
   - Precisely record the volume required to reach the endpoint
   - Re-mix the same volumes of acid and alkali (**without indicator**) to obtain a pure salt solution
-  - Evaporate to crystallize to obtain solid salt
+  - Heat the solution to saturation (crystallisation point), allow to cool to crystallise, filter off the crystals and dry them (see Appendix A steps 5–7)
 
 **Worked example — volume of acid needed to prepare the salt**: 25.0 cm³ of 0.200 mol/dm³ $\text{NaOH}$ is just neutralised by 0.100 mol/dm³ $\text{H}_2\text{SO}_4$. Calculate the volume of acid needed.
 
@@ -227,7 +240,7 @@ For BaSO₄, mix BaCl₂(aq) and Na₂SO₄(aq). BaSO₄ is in the residue and N
 - Applicable conditions: the metal is above hydrogen in the reactivity series and forms a soluble salt with the acid
 - Principle: the metal reacts with the acid until the acid is exhausted; excess metal can be removed by **filtration**
 - Advantage: simple operation, no titration or indicator required
-- Filtrate = pure salt solution → evaporate to crystallize
+- Filtrate = pure salt solution → heat to saturation (crystallisation point), cool to crystallise, filter and dry the crystals
 
 **Method Three: Acid + Excess Insoluble Base**
 - Applicable conditions: the base (metal oxide or hydroxide) is insoluble in water
@@ -248,6 +261,7 @@ For BaSO₄, mix BaCl₂(aq) and Na₂SO₄(aq). BaSO₄ is in the residue and N
 This solubility is stated per volume of **water**. If the question gives a limit per volume of **solution**, use the solution volume on that basis.
 
 ### 7.3.3 Preparation of Insoluble Salts — The Precipitation Method
+*Syllabus 7.3.4 (Supplement)*
 
 The core principle of **precipitation**: mix two soluble salts in water so that the target ions combine to form an **insoluble salt** that precipitates out.
 
@@ -265,14 +279,17 @@ The complete operational procedure of precipitation:
 
 **Choose starting salts from the target precipitate.** In a written question about BaSO₄, choose a soluble source of Ba²⁺ and a soluble source of SO₄²⁻, such as Ba(NO₃)₂ and Na₂SO₄. Barium carbonate is insoluble, so it cannot act as the soluble barium salt in this question. The net ionic equation is Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s). To obtain the pure solid from the mixture, filter, wash the residue with a little distilled water to remove soluble impurities, then dry.
 
-**Related application: a few drops of ammonia versus excess ammonia.** A few drops of aqueous ammonia can give white Zn(OH)₂ with Zn²⁺. The precipitate redissolves in excess ammonia. Adding a little Zn²⁺ solution directly to excess ammonia may leave no lasting precipitate. Cr³⁺ gives grey-green Cr(OH)₃ with a few drops of aqueous ammonia. See the ion-test table in Topic 12.
+**Extension (optional) · Related application: a few drops of ammonia versus excess ammonia.** This paragraph on the precipitation and dissolution of Zn²⁺ and Cr³⁺ with aqueous ammonia is extension material from the ion tests in Topic 12 and lies beyond the scope of 7.3.4 (precipitation). A few drops of aqueous ammonia can give white Zn(OH)₂ with Zn²⁺. The precipitate redissolves in excess ammonia. Adding a little Zn²⁺ solution directly to excess ammonia may leave no lasting precipitate. Cr³⁺ gives grey-green Cr(OH)₃ with a few drops of aqueous ammonia. See the ion-test table in Topic 12.
 
 ### 7.3.4 Deep Analysis of Water of Crystallisation and Hydrated Salts
+*Syllabus 7.3.3 (Core) + 7.3.5 (Supplement)*
 
 **Hydration**: Certain ionic compounds, during crystallisation, incorporate water molecules **in a fixed ratio** into the crystal structure. These water molecules are not "wet" water; they are **chemically bonded** into the crystal lattice through hydrogen bonds or coordination bonds.
 
-- **Anhydrous**: contains no water of crystallisation
-- **Hydrated**: contains a specific number of water molecules of crystallisation
+**Water of crystallisation**: the water molecules present in hydrated crystals.
+
+- **Anhydrous**: contains no water
+- **Hydrated**: a substance that is chemically combined with water (contains water of crystallisation)
 
 **Effects of water of crystallisation on material properties**:
 - **Color change**: the most notable feature. For example, anhydrous $\text{CuSO}_4$ is **white**, hydrated is **blue**; anhydrous $\text{CoCl}_2$ is **blue**, hydrated is **pink**
@@ -302,6 +319,7 @@ The **•** here does not represent a multiplication sign for a chemical bond, b
 A blue anhydrous chloride that turns pink with water points to CoCl₂, so the metal is cobalt. If asked for the formula of the hydrated crystals, give CoCl₂·6H₂O. This colour change is a test for the presence of water. See Topic 10 for water testing.
 
 ### 7.3.5 The Ionic Equation for Neutralisation
+*Syllabus 7.1.8 (Core)*
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 
@@ -318,6 +336,7 @@ Use this net ionic equation when H⁺ from the acid and OH⁻ from the alkali co
 ## 7.4 Acid-Base Titration — The Art of Precise Quantification
 
 ### 7.4.1 The Core Principle of Titration
+*Syllabus No separate clause: experimental extension (supports 7.3.1(a) Core, preparing soluble salts by titration)*
 
 Titration is the most fundamental **quantitative analysis technique** in analytical chemistry. Its core idea: using a **standard solution of known concentration (the titrant)**, and by **precisely measuring volumes**, a **complete chemical reaction** is carried out with the **solution of unknown concentration (the analyte)**, from which the concentration of the analyte is calculated.
 
@@ -328,6 +347,7 @@ The four key elements of titration:
 4. **Conical flask**: the reaction vessel, convenient for swirling to mix
 
 ### 7.4.2 Technical Principles of Titration Procedure
+*Syllabus No separate clause: experimental extension (supports 7.3.1(a) Core, preparing soluble salts by titration)*
 
 **Reading the burette**: the burette has a reversed scale (the 0 mark is at the top), and the liquid surface forms a meniscus. When reading, the eye must be level with the **lowest point of the meniscus** to avoid **parallax error**.
 
@@ -336,6 +356,7 @@ The four key elements of titration:
 **End-point confirmation**: the end-point is reached when the solution in the conical flask shows a **persistent colour change after swirling** (the colour depends on the indicator and titration direction). Before the accurate titrations, a **rough titration** should first be performed to find the approximate end-point volume, followed by 2–3 **accurate titrations**.
 
 ### 7.4.3 The Stoichiometric Basis of Titration Calculations
+*Syllabus No separate clause: quantitative calculation extension (supports 7.3.1(a) Core and Topic 3)*
 
 For the reaction $a\text{Acid} + b\text{Base} \rightarrow \text{products}$:
 
@@ -352,6 +373,7 @@ This is the **underlying formula** of all titration calculations. Volumes must b
 $$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
 
 ### 7.4.4 The Complete Procedure of an Acid-Base Titration
+*Syllabus No separate clause: experimental extension (supports 7.3.1(a) Core, preparing soluble salts by titration)*
 
 **Preparation stage**:
 1. **Rinsing**: rinse the burette with tap water, then with deionised water 2–3 times, and finally with the solution to be used 2–3 times (to ensure no residual water dilutes the solution)
@@ -383,12 +405,14 @@ $$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
 Understanding the **universality** of the following ionic equations is the key to mastering acid-base chemistry. Regardless of the specific cations or anions in the reactants (as long as they are soluble), the net ionic reaction is exactly the same.
 
 ### 7.5.1 Neutralisation (Strong Acid + Strong Base)
+*Syllabus 7.1.8 (Core)*
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 
 This is the simplest and most important ionic equation in chemistry. Mixing any strong acid (providing $\text{H}^+$) with any strong base (providing $\text{OH}^-$), the net reaction is the combination of proton and hydroxide ion.
 
 ### 7.5.2 Acid + Metal Oxide
+*Syllabus 7.1.1(b) (Core)*
 
 $$\text{2H}^+(aq) + \text{CuO}(s) \rightarrow \text{Cu}^{2+}(aq) + \text{H}_2\text{O}(l)$$
 
@@ -397,6 +421,7 @@ Metal oxides (basic oxides) are insoluble in water but react with the $\text{H}^
 For soluble basic oxides (e.g. $\text{Na}_2\text{O}$), the oxide first reacts with water to form $\text{OH}^-$, and the subsequent neutralisation still returns to $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$.
 
 ### 7.5.3 Acid + Metal Carbonate
+*Syllabus 7.1.1(c) (Core)*
 
 $$\text{2H}^+(aq) + \text{CaCO}_3(s) \rightarrow \text{Ca}^{2+}(aq) + \text{H}_2\text{O}(l) + \text{CO}_2(g)$$
 
@@ -405,12 +430,14 @@ $$\text{2H}^+(aq) + \text{CO}_3^{2-}(aq) \rightarrow \text{H}_2\text{O}(l) + \te
 The carbonate-acid reaction proceeds rapidly because the $\text{H}_2\text{CO}_3$ formed is extremely unstable and decomposes rapidly into water and carbon dioxide, so the reaction goes to completion.
 
 ### 7.5.4 Acid + Metal (Reactive Metals)
+*Syllabus 7.1.1(a) (Core)*
 
 $$\text{Mg}(s) + 2\text{H}^+(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{H}_2(g)$$
 
 This is a **redox reaction**, not acid-base neutralisation! The metal atoms lose electrons and are oxidised; $\text{H}^+$ gains electrons and is reduced. Only metals **above hydrogen** in the reactivity series can undergo this reaction.
 
 ### 7.5.5 Base + Ammonium Salt (Ammonia Production)
+*Syllabus 7.1.4(b) (Core)*
 
 $$\text{NH}_4^+(aq) + \text{OH}^-(aq) \rightarrow \text{NH}_3(g) + \text{H}_2\text{O}(l)$$
 
@@ -425,6 +452,7 @@ The ammonia produced has a **characteristic pungent smell** and turns **damp red
 ## 7.6 The Chemical Principle and Colour-Change Mechanism of Acid-Base Indicators
 
 ### 7.6.1 Optional background · The General Principle of Indicators
+*Syllabus No separate clause: background understanding (supports 7.1.2 / 7.1.5 Core)*
 
 All acid-base indicators are **weak organic acids** (or weak organic bases) whose molecular form ($\text{HIn}$) and ionic form ($\text{In}^-$) have **different colours**. The colour of the indicator depends on the $\text{H}^+$ concentration in the solution:
 
@@ -438,6 +466,9 @@ By **Le Chatelier's Principle**:
 **Colour-change interval**: the indicator does not change colour at one exact pH value but gradually over a **range about 2 pH units wide**
 
 ### 7.6.2 Detailed Characteristics of Common Indicators
+*Syllabus No separate clause: optional extension (supports 7.1.2 / 7.1.5 Core)*
+
+**Extension / Optional.** This section details indicator colour-change intervals and suitable titrations, beyond the syllabus 7.1.2 / 7.1.5 requirement to state their colours in acid and alkali; for the syllabus-required colours, see 7.1.1 and 7.1.2.
 
 **Methyl Orange**:
 - Chemical nature: an azo dye, a weak base (its sodium salt ionises in aqueous solution)
@@ -459,9 +490,12 @@ By **Le Chatelier's Principle**:
 **Thymolphthalein**:
 - Acid colour: colourless (pH < 9.3)
 - Base colour: blue (pH > 10.5)
-- Suitable titration: weak acid – strong base (when the weak acid is very weak the end-point pH is higher still, and thymolphthalein's change over about pH 9.5 – 10.5 is easier to see than an indicator that changes at a lower pH)
+- Suitable titration: weak acid – strong base (when the weak acid is very weak the end-point pH is higher still, and thymolphthalein changes from colourless to blue over about pH 9.5 – 10.5, easier to see than an indicator that changes at a lower pH)
 
 ### 7.6.3 Universal Indicator
+*Syllabus No separate clause: optional extension (supports 7.1.7 Core)*
+
+**Extension / Optional.** The typical formulation and colour-change mechanism of universal indicator are background beyond the syllabus; syllabus 7.1.7 only requires comparing solutions by colour and pH using universal indicator paper.
 
 The universal indicator is not a single compound but a **carefully formulated mixture of several indicators**. Its design principle is based on **cooperative colour change** — each component indicator changes colour successively in a different pH interval, producing an overall continuous colour gradient from red to purple. A typical universal indicator formulation includes methyl orange, methyl red and bromothymol blue, etc.
 
@@ -477,7 +511,7 @@ A complete cognitive framework for acid-base-salt chemistry:
 
 | Level | Core question | Core answer |
 |------|---------|---------|
-| **Acid-base definitions** | What is an acid? What is a base? | Arrhenius: $\text{H}^+$ donor / $\text{OH}^-$ donor; Brønsted-Lowry: proton donor / proton acceptor |
+| **Acid-base definitions** | What is an acid? What is a base? | Arrhenius: produces $\text{H}^+$ (acid) / $\text{OH}^-$ (base) as the only cation/anion in aqueous solution; Brønsted-Lowry: proton donor / proton acceptor |
 | **Strong vs weak** | How do strong and weak acids differ? | Degree of ionisation: complete vs partial; determines $[\text{H}^+]$, conductivity, and reaction rate |
 | **Classification of oxides** | How are oxides classified? | Acidic (non-metals), basic (metals), amphoteric (transition zone), neutral (e.g. CO, NO) |
 | **Preparation of salts** | How do you prepare a target salt? | Depends on solubility: soluble salts use acid + excess solid or titration; insoluble salts use precipitation |
@@ -490,15 +524,16 @@ A complete cognitive framework for acid-base-salt chemistry:
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Products of acid + metal / base / carbonate | Write equations for acid + metal, acid + base and acid + carbonate |
+| Products of acid + metal / base / carbonate | Use a given equation for acid + metal, acid + base or acid + carbonate to state products/observations or do a mole calculation |
 | Indicator colours (litmus, methyl orange, thymolphthalein, universal indicator) | Describe indicator colours in acid and alkali; compare pH using universal indicator |
-| Bases vs alkalis; base + ammonium salt | Base + ammonium salt → NH₃; H⁺ and OH⁻ in solution; H⁺ + OH⁻ → H₂O |
-| Strong vs weak acid | Define by dissociation; HCl (→) vs ethanoic acid (⇌); compare pH, conductivity and rate |
-| Brønsted–Lowry | Define an acid as a proton donor and a base as a proton acceptor |
+| Base + ammonium salt | Bases vs alkalis; base + ammonium salt → NH₃; H⁺ and OH⁻ in solution; H⁺ + OH⁻ → H₂O |
+| Strong vs weak acid | Define by dissociation; HCl (→) vs ethanoic acid (⇌); compare pH at equal concentration |
+| Brønsted–Lowry | Define a base as a proton acceptor |
 | Classify oxides | Acidic (SO₂, CO₂), basic (CuO, CaO) and amphoteric (Al₂O₃, ZnO) with equations |
 | Choose a preparation method; solubility rules | Describe preparing a soluble salt by titration, or with excess metal, base or carbonate |
 | Hydrated vs anhydrous | Define water of crystallisation (CuSO₄·5H₂O, CoCl₂·6H₂O) |
-| Solute, solvent, solution, saturated, residue, filtrate | Define these terms |
+| Titration steps and apparatus; end-point colour | Describe a titration and predict the end-point colour change |
+| — | Find the mean titre from readings, apply the coefficient ratio and calculate concentration or volume |
 | — | Prepare an insoluble salt by precipitation and write the ionic equation |
 
 ---

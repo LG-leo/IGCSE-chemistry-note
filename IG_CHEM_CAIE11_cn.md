@@ -8,13 +8,17 @@
 2. **Core · 预测基本反应结果。** 用溴水现象区分烃，写出乙酸反应的产物，掌握乙醇的两种制法，并用乙烯画出聚乙烯。
 3. **Supplement · 把规则用到陌生结构。** 给碳链编号，用分子式和连接方式核查异构体，从两种原料命名酯，再沿聚合物骨架检查连接键和重复单元之间的接合处。
 
+> **编号说明**：本笔记的小节号（如 `11.8.5`）是内部编号，与考纲条款号不一定一一对应；每节实际覆盖的考纲条款见标题下一行的斜体标注。
+
 ## 11.1 化学式、官能团与术语 (Formulae, Functional Groups and Terminology)
 有机化学是研究**碳化合物**的化学。碳的特殊性在于其**成键能力**：碳原子的最外层有 4 个电子，可通过形成**4 个共价键**达到稳定的八电子构型。碳原子之间还可以形成**稳定的 C—C 单键和 C=C 双键**，并能连接成**直链和支链**。这种**自连 (Catenation)** 能力是有机物种类浩瀚如海的根本原因。
 Organic chemistry is the study of **carbon compounds**. Carbon's uniqueness lies in its **bonding capacity**: the carbon atom has four electrons in its outermost shell and can form **4 covalent bonds** to achieve a stable octet configuration. Carbon atoms can also link to one another with **stable C—C single bonds and C=C double bonds**, forming **straight chains and branched chains**. This **catenation** ability is the fundamental reason for the vast diversity of organic compounds.
 
 ### 11.1.1 同系列与同系列的特征 (The Homologous Series and Its Characteristics)
-**同系列**是有机化学最基本的概念之一。一个同系列是指具有**相同官能团 (Functional Group)** 和**相同通式 (General Formula)** 的一系列化合物。
-A **homologous series** is one of the most fundamental concepts in organic chemistry. A homologous series is a family of compounds that share the **same functional group** and **same general formula**.
+*考纲 11.1.4（Core）+ 11.1.9（Supplement）*
+
+**同系列**是有机化学最基本的概念之一。一个同系列是一类**相似的化合物**：它们具有**相同官能团 (Functional Group)**，因而**化学性质相似**；具有**相同通式 (General Formula)**；相邻成员相差一个 $-\text{CH}_2-$ 单元；物理性质呈现规律性递变。
+A **homologous series** is one of the most fundamental concepts in organic chemistry. A homologous series is a family of **similar compounds** that have the **same functional group** and therefore **similar chemical properties**; they share the **same general formula**, consecutive members differ by a $-\text{CH}_2-$ unit, and their physical properties show a gradual trend.
 
 一个完整的同系列具有以下所有特征，这些特征是从结构到性质的逻辑递进：
 A complete homologous series exhibits all of the following characteristics, which form a logical progression from structure to properties:
@@ -35,13 +39,13 @@ Adjacent members differ in composition by one $\text{CH}_2$ unit. For example, m
 随着分子量（即碳链长度）的增加，分子间的**作用力**逐渐增强，导致物理性质呈现**规律性的渐变**：
 - 沸点逐渐升高
 - 熔点逐渐升高（但可能存在交替模式）
-- 密度逐渐增大（但仍小于水）
+- 密度总体增大（烷烃、烯烃等同系列中通常仍小于水；羧酸等系列不适用此规律）
 - 从气体→液体→固体的状态变化
 - 水溶性逐渐降低（碳链越长，疏水性越强）
 As molecular mass (i.e., carbon chain length) increases, the **intermolecular forces between the molecules** get stronger, leading to **regular, gradual changes** in physical properties:
 - Boiling points gradually increase
 - Melting points gradually increase (though may show alternating patterns)
-- Density gradually increases (but remains lower than water)
+- Density generally increases (in alkane/alkene series it usually remains lower than water; this does not apply to carboxylic acids)
 - State changes from gas → liquid → solid
 - Water solubility gradually decreases (longer carbon chains increase hydrophobicity)
 **（5）相似的化学性质**
@@ -50,6 +54,8 @@ As molecular mass (i.e., carbon chain length) increases, the **intermolecular fo
 Because the **functional group is the same**, the **types and patterns of chemical reactions** are consistent. For example, all alkanes undergo combustion and substitution reactions; all alkenes undergo addition reactions. However, reaction rates may differ depending on chain length and molecular structure.
 
 ### 11.1.2 四大关键同系列的通式与官能团 (General Formulae and Functional Groups of the Four Key Series)
+*考纲 11.1.2 / 11.1.3 / 11.1.5（Core）*
+
 **烷烃 (Alkanes)**：$\text{C}_n\text{H}_{2n+2}$
 **Alkanes**: $\text{C}_n\text{H}_{2n+2}$
 烷烃是**饱和烃**：分子中所有 C—C 键都是**单键**，即烷烃中的成键全部为单共价键。烷烃**没有官能团**，其通性来自全部由 C—C 与 C—H 单键构成的骨架，因此化学反应性较低。
@@ -68,20 +74,23 @@ The functional group of alcohols is the **hydroxyl group ($-\text{OH}$)** . The 
 The functional group of carboxylic acids is the **carboxyl group ($-\text{COOH}$)** , which consists of a carbonyl group ($\text{C}=\text{O}$) and a hydroxyl group ($-\text{OH}$). Due to the electron-withdrawing effect of the carbonyl group, the O—H bond polarity is enhanced, making H more easily dissociable as $\text{H}^+$. Therefore, carboxylic acids exhibit **weak acidity**.
 
 ### 11.1.3 饱和与不饱和化合物 (Saturated and Unsaturated Compounds)
+*考纲 11.1.5 / 11.1.6（Core）*
+
 **饱和化合物**的碳碳键均为单键，例如烷烃。
 **Saturated compounds** have only single bonds between carbon atoms. Alkanes are saturated hydrocarbons.
 **不饱和化合物**至少含有一个碳碳多重键。烯烃可在 C=C 处发生加成反应。
 **Unsaturated compounds** have at least one carbon–carbon multiple bond. In alkenes, addition takes place across C=C.
 
 ### 11.1.4 化学式的类型 (Types of Chemical Formula)
+*考纲 11.1.1（Core）+ 11.1.7（Supplement）*
 
 有机化学中，同一个分子可以用不同层次的化学式来描述，从简到繁：
 In organic chemistry, the same molecule can be described using different levels of chemical formulae, ranging from simple to detailed:
 **分子式 (Molecular Formula)**：仅表示分子中**各元素原子的总数**，如 $\text{C}_4\text{H}_{10}$。分子式无法区分同分异构体。
 **Molecular Formula**: Indicates only the **total number of atoms of each element** in the molecule, e.g., $\text{C}_4\text{H}_{10}$. The molecular formula cannot distinguish between isomers.
-**结构式**明确表示原子如何连接。CH₂=CH₂、CH₃CH₂OH、CH₃COOCH₃ 是分子式各异的三个例子。丁烷与 2-甲基丙烷的分子式同为 C₄H₁₀，连接方式不同，互为结构异构体。
+**结构式**明确表示原子如何连接，能无歧义地描述分子中原子的排列方式；考纲举的三个例子是 CH₂=CH₂、CH₃CH₂OH 和 CH₃COOCH₃。结构式还能区分分子式相同的同分异构体：丁烷与 2-甲基丙烷的分子式同为 C₄H₁₀，但连接方式不同，互为结构异构体；同样，C₂H₆O 既可表示乙醇（CH₃CH₂OH）也可表示甲醚（CH₃OCH₃）。
 
-A **structural formula** specifies how atoms are connected. CH₂=CH₂, CH₃CH₂OH and CH₃COOCH₃ are examples with different molecular formulae. Butane (CH₃CH₂CH₂CH₃) and 2-methylpropane (CH₃CH(CH₃)CH₃) are structural isomers because both have formula C₄H₁₀ but different connectivity.
+A **structural formula** specifies how atoms are connected, giving an unambiguous description of the arrangement of atoms in a molecule; the three examples given in the syllabus are CH₂=CH₂, CH₃CH₂OH and CH₃COOCH₃. Structural formulae also distinguish isomers with the same molecular formula: butane (CH₃CH₂CH₂CH₃) and 2-methylpropane (CH₃CH(CH₃)CH₃) both have formula C₄H₁₀ but different connectivity. Similarly, C₂H₆O can represent ethanol (CH₃CH₂OH) or methoxymethane (dimethyl ether, CH₃OCH₃).
 **显示式 (Displayed Formula)**：画出所有原子和所有键，显示分子中**每一个原子和每一条共价键**的完整图形。
 
 乙烯与溴加成得到左图的 BrCH₂CH₂Br。仅凭 C₂H₄Br₂ 也可画出右图的 CH₃CHBr₂。显示式须画全每个原子和每条键。
@@ -98,6 +107,8 @@ Br-C-C-Br        H-C-C-Br
 **同一组成，不同连接。** C₃H₇OH 可以表示 CH₃CH₂CH₂OH（propan-1-ol）或 CH₃CH(OH)CH₃（propan-2-ol）。要唯一确定是哪一个，就写明 —OH 的位置。若要求显示式，画出每个 C、H、O 和所有键。
 
 ### 11.1.5 结构异构 (Structural Isomerism)
+*考纲 11.1.8（Supplement）*
+
 **结构异构体 (Structural Isomers)**：分子式相同但**结构式不同**的化合物。异构现象的存在是因为碳原子的连接方式有多种可能性。
 **Structural Isomers**: Compounds that have the **same molecular formula but different structural formulae**. Isomerism exists because carbon atoms can be connected in different ways.
 异构现象来源于有机化学的核心特征——碳原子可以以不同的方式连接成链。
@@ -109,7 +120,7 @@ Type 1 — **Straight Chain (Unbranched)** : Four carbon atoms linked in a strai
 $$\text{CH}_3-\text{CH}_2-\text{CH}_2-\text{CH}_3 \quad \text{丁烷 (Butane)}$$
 第二种—**支链 (Branched Chain)**：三个碳原子连成主链，一个碳原子作为支链连在中间碳上：
 Type 2 — **Branched Chain**: Three carbon atoms form the main chain, with one carbon atom as a branch attached to the middle carbon:
-$$\text{CH}_3-\text{CH}(\text{CH}_3)-\text{CH}_3 \quad 2\text{-甲基丙烷 (Methylpropane)}$$
+$$\text{CH}_3-\text{CH}(\text{CH}_3)-\text{CH}_3 \quad 2\text{-甲基丙烷 (2-Methylpropane)}$$
 两种分子式均为 $\text{C}_4\text{H}_{10}$，但沸点等物理性质不同（直链的更高，因为分子间接触面积更大，分子间作用力更强）。
 Both have the molecular formula $\text{C}_4\text{H}_{10}$, but they differ in physical properties such as boiling point (the straight-chain isomer has a higher boiling point because the molecules have a larger contact area and stronger intermolecular forces).
 **烯烃的异构**：对于 $\text{C}_4\text{H}_8$，情况更为复杂，因为**双键位置**的不同也会产生异构：
@@ -120,6 +131,8 @@ $$\text{CH}_3-\text{CH}=\text{CH}-\text{CH}_3 \quad \text{丁-2-烯 (But-2-ene)}
 Different positions of the double bond lead to different molecular structures and differences in physical properties and some chemical properties.
 
 ### 11.1.6 官能团——决定化学性质的核心 (Functional Groups Determine Chemical Properties)
+*考纲 11.1.3（Core）*
+
 官能团的概念是有机化学分类的基础。**官能团是分子中决定其特定化学反应性的原子或原子团**。
 The concept of functional groups is the foundation for classifying organic chemistry. **A functional group is an atom or group of atoms within a molecule that determines its specific chemical reactivity.**
 核心原理：分子中不同部位的原子处于不同的化学环境中。**官能团区域**的键极性最强、电子密度分布最不均匀，因此是化学反应（键断裂和形成）的**活性位点**。分子中除官能团外的碳氢骨架（烃基部分）在多数条件下较为惰性。
@@ -139,7 +152,7 @@ This "functional group determines properties, carbon chain affects physical prop
 | $\text{CH}_3\text{COOH}$ | ethanoic acid（乙酸） | eth- + -oic acid |
 | $-\text{CH}_3$ / $-\text{C}_2\text{H}_5$ | methyl / ethyl（甲基 / 乙基） | meth- / eth- + -yl |
 
-**位置编号**：从使 C=C 双键或 –OH 位次最小的那一端开始编号——$\text{CH}_3\text{CH}_2\text{CH}=\text{CH}_2$ 为 but-1-ene（丁-1-烯；$\text{CH}_3\text{CH}=\text{CH}\text{CH}_3$ 为 but-2-ene），$\text{CH}_3\text{CH}(\text{OH})\text{CH}_3$ 为 propan-2-ol（丙-2-醇）。
+**位置编号**：从使 C=C 双键或 –OH 位次最小的那一端开始编号——$\text{CH}_3\text{CH}_2\text{CH}=\text{CH}_2$ 为 but-1-ene（丁-1-烯），$\text{CH}_3\text{CH}=\text{CH}\text{CH}_3$ 为 but-2-ene（丁-2-烯），$\text{CH}_3\text{CH}(\text{OH})\text{CH}_3$ 为 propan-2-ol（丙-2-醇）。
 
 从靠近 –OH 的一端编号。
 
@@ -156,15 +169,95 @@ H-C-C-C-C-O-H              H-C-C-C-C-H
                                H
 ~~~
 
+**Core 五种化合物的显示式。** 考纲 11.2.1 要求命名并画出 methane、ethane、ethene、ethanol 和 ethanoic acid 的显示式（显示式须画出所有原子和所有键）：
+
+~~~text
+methane
+  H
+  |
+H-C-H
+  |
+  H
+
+ethane
+  H H
+  | |
+H-C-C-H
+  | |
+  H H
+
+ethene
+  H     H
+   \   /
+    C = C
+   /   \
+  H     H
+
+ethanol
+  H H
+  | |
+H-C-C-O-H
+  | |
+  H H
+
+ethanoic acid
+  H O
+  | ║
+H-C-C-O-H
+  |
+  H
+~~~
+
+**≤4C 羧酸系列（Supplement）。** 四种无支链羧酸（每个分子最多四个碳）的系统名、分子式与结构简式：
+
+| 名称 Name | 分子式 Molecular formula | 结构简式 Structural formula |
+|---|---|---|
+| methanoic acid（甲酸） | $\text{CH}_2\text{O}_2$（HCOOH） | HCOOH |
+| ethanoic acid（乙酸） | $\text{C}_2\text{H}_4\text{O}_2$（CH₃COOH） | CH₃COOH |
+| propanoic acid（丙酸） | $\text{C}_3\text{H}_6\text{O}_2$（CH₃CH₂COOH） | CH₃CH₂COOH |
+| butanoic acid（丁酸） | $\text{C}_4\text{H}_8\text{O}_2$（CH₃CH₂CH₂COOH） | CH₃CH₂CH₂COOH |
+
+butanoic acid 的实验式（最简式）为 $\text{C}_2\text{H}_4\text{O}$。四种羧酸的显示式：
+
+~~~text
+methanoic acid
+  O
+  ║
+H-C-O-H
+
+ethanoic acid
+  H O
+  | ║
+H-C-C-O-H
+  |
+  H
+
+propanoic acid
+  H H O
+  | | ║
+H-C-C-C-O-H
+  | |
+  H H
+
+butanoic acid
+  H H H O
+  | | | ║
+H-C-C-C-C-O-H
+  | | |
+  H H H
+~~~
+
 **酯**：先写来自醇的烷基，再写以 -oate 结尾的酸部分——乙醇 + 乙酸 → **ethyl ethanoate**（乙酸乙酯，$\text{CH}_3\text{COOC}_2\text{H}_5$）。
 
 Supplement 要求命名无支链、每个分子最多四个碳的烷烃、烯烃、醇和羧酸。酯的范围按两种原料分别计算，无支链醇和无支链羧酸各可含最多四个碳。
 
-**把命名线索逐项核对（Supplement）。** butan-2-ol 的 but- 要求四个碳，-ol 表示有 –OH，2 表示 –OH 连在第二个碳上。CH₃CH₂CH(OH)CH₃ 从右往左数符合这三个条件。若题目把左右方向颠倒，按靠近 –OH 的一端编号。参照 0620/22 May–June 2025 Q32。给酯命名时，先找 –C(=O)–O–。例如丙醇的三碳部分接在单键氧上，丁酸的四碳部分包含羰基碳，因此生成的 propyl butanoate 有七个碳。
+**把命名线索逐项核对（Supplement）。** butan-2-ol 的 but- 要求四个碳，-ol 表示有 –OH，2 表示 –OH 连在第二个碳上。CH₃CH₂CH(OH)CH₃ 从右往左数符合这三个条件。若题目把左右方向颠倒，按靠近 –OH 的一端编号。参照 0620/22 May–June 2025 Q32。给酯命名时，先找 –C(=O)–O–。例如丙醇的三碳部分接在单键氧上，丁酸 (butanoic acid) 的四碳部分包含羰基碳，因此生成的 propyl butanoate 有七个碳。
 
 ## 11.3 燃料 (Fuels)
 
 ### 11.3.1 化石燃料 (Fossil Fuels)
+*考纲 11.3.1–4（Core）*
+
 **化石燃料 (Fossil Fuels)** 是古代生物遗骸经过数百万年的地质作用转化而成的可燃性物质。三种主要化石燃料为：
 **Fossil fuels** are combustible substances formed from the remains of ancient organisms over millions of years of geological processes. The three main fossil fuels are:
 - **煤 (Coal)**：古代植物在缺氧条件下经碳化形成，主要成分为碳
@@ -177,6 +270,8 @@ Supplement 要求命名无支链、每个分子最多四个碳的烷烃、烯烃
 **Hydrocarbons** are compounds containing **only carbon and hydrogen** atoms. Petroleum is exactly such a complex mixture, containing hundreds of different hydrocarbons.
 
 ### 11.3.2 分馏——利用沸点差异的物理分离 (Fractional Distillation)
+*考纲 11.3.5 / 11.3.6（Core）*
+
 **分馏 (Fractional Distillation)** 是将石油中各组分（称为馏分，Fractions）按照其**沸点差异**进行分离的物理过程。这不是化学反应。
 **Fractional distillation** is a physical process that separates the components of petroleum (called **fractions**) based on their **differences in boiling points**. This is not a chemical reaction.
 **分馏塔的工作原理**：
@@ -209,6 +304,7 @@ Petroleum is first heated to about 400°C, causing most components to vapourise.
 The origin of these trends lies in the **strength of the intermolecular forces**: longer hydrocarbon chains have stronger intermolecular forces, so more thermal energy (a higher temperature) is needed to overcome them and allow the molecules to enter the gas phase. Stronger intermolecular forces also mean that the liquid flows less easily, i.e. its viscosity is higher.
 
 ### 11.3.3 各馏分的用途 (Uses of the Fractions)
+*考纲 11.3.7（Core）*
 
 | 馏分 | 碳链范围 | 主要用途 |
 |------|:--------:|---------|
@@ -235,12 +331,16 @@ The origin of these trends lies in the **strength of the intermolecular forces**
 ## 11.4 烷烃 (Alkanes)
 
 ### 11.4.1 烷烃的结构与稳定性 (Structure and Stability of Alkanes)
+*考纲 11.4.1（Core）*
+
 烷烃是最简单的有机化合物。**烷烃中的成键为单共价键**：每一条 C—C 键和 C—H 键都是单键，每个碳原子形成四条键。因此烷烃是**饱和烃**。
 Alkanes are the simplest organic compounds. **The bonding in alkanes is single covalent**: every C—C and C—H bond is a single bond, and each carbon atom forms four bonds. Alkanes are therefore **saturated hydrocarbons**.
 由于分子中所有 C-C 和 C-H 键都较强且极性很小，烷烃是一种**低反应性 (Generally Unreactive)** 的化合物，俗称"石蜡烃"（石蜡的英文 paraffin 源自拉丁语 parum affinis，意为"反应性小"）。
 Since all bonds are **strong and of very low polarity**, alkanes are **generally unreactive** compounds. The name "paraffin" (from Latin *parum affinis*, meaning "little affinity") reflects this low reactivity.
 
 ### 11.4.2 烷烃的反应 (Reactions of Alkanes)
+*考纲 11.4.2（Core）*
+
 虽然烷烃总体不活泼，但在适当的条件下可发生两种重要的反应：
 Although alkanes are generally unreactive, two important reactions can occur under appropriate conditions:
 **反应 1—燃烧 (Combustion)**
@@ -250,6 +350,8 @@ Alkanes are excellent fuels because the oxidation of C—H and C—C bonds relea
 $$\text{C}_n\text{H}_{2n+2} + \left(\frac{3n+1}{2}\right)\text{O}_2 \rightarrow n\text{CO}_2 + (n+1)\text{H}_2\text{O}$$
 
 ### 11.4.3 与氯气的取代反应 (Substitution with Chlorine)
+*考纲 11.4.2（Core）+ 11.4.3 / 11.4.4（Supplement）*
+
 **反应 2—与氯气的取代反应 (Substitution)**
 **Reaction 2 — Substitution with Chlorine**
 在**紫外光 (UV light)** 照射下，烷烃与卤素（如氯气）发生**取代反应**：
@@ -278,15 +380,19 @@ Cl--C---C---C--H   H--C---C---C--H
 ## 11.5 烯烃 (Alkenes)
 
 ### 11.5.1 烯烃的结构与不饱和性 (Structure and Unsaturation of Alkenes)
+*考纲 11.1.6 / 11.5.1（Core）*
+
 烯烃的特征官能团是**碳碳双键 ($\text{C}=\text{C}$)**，这是理解和烯烃所有化学性质的核心。
 The characteristic functional group of alkenes is the **carbon-carbon double bond ($\text{C}=\text{C}$)** , which is the key to understanding all the chemical properties of alkenes.
 **双键的结构特征**：碳碳双键 ($\text{C}=\text{C}$) 中的两个碳原子共用**两对电子**，形成双键。双键中的第二个键较弱，在化学反应中优先断裂，而单键保持不变。这正是**加成反应 (Addition Reaction)** 能够发生的微观原因。
 **Structure of the double bond**: the two carbon atoms of the C=C group share **two pairs of electrons**, so the bonding includes a double carbon—carbon covalent bond. The second bond of the double bond is weaker, so in chemical reactions it breaks first while the single bond stays intact — this is the microscopic reason why **addition reactions** can occur.
 
-烯烃被称为**不饱和烃 (Unsaturated Hydrocarbons)**，因为其分子中的氢原子数少于对应的烷烃（$\text{C}_n\text{H}_{2n}$ vs $\text{C}_n\text{H}_{2n+2}$），"不饱和"意味着双键可以再加原子"使之饱和"。
-Alkenes are called **unsaturated hydrocarbons** because their molecules contain fewer hydrogen atoms than the corresponding alkanes ($\text{C}_n\text{H}_{2n}$ vs $\text{C}_n\text{H}_{2n+2}$). The term "unsaturated" means that the double bond can accept additional atoms to become "saturated."
+**不饱和的定义**：分子中至少有一个碳–碳键不是单键（例如含 $\text{C}=\text{C}$ 双键或 $\text{C}\equiv\text{C}$ 三键，即不饱和键）。答题时应写「含碳–碳双键（不饱和键）」或「至少一个碳–碳键不是单键」。烯烃被称为**不饱和烃 (Unsaturated Hydrocarbons)**，其氢原子数少于对应的烷烃（$\text{C}_n\text{H}_{2n}$ vs $\text{C}_n\text{H}_{2n+2}$），"不饱和"意味着双键可以再加原子"使之饱和"。
+**Definition of unsaturated**: a molecule contains at least one carbon–carbon bond that is not a single bond (for example a $\text{C}=\text{C}$ double bond or a $\text{C}\equiv\text{C}$ triple bond, an unsaturated bond). In an answer, state that it contains a carbon–carbon double bond (an unsaturated bond) or at least one C–C bond that is not a single bond. Alkenes are called **unsaturated hydrocarbons**; they also contain fewer hydrogen atoms than the corresponding alkanes ($\text{C}_n\text{H}_{2n}$ vs $\text{C}_n\text{H}_{2n+2}$), and "unsaturated" means that the double bond can accept additional atoms to become "saturated."
 
 ### 11.5.2 烯烃的制造——裂化 (Manufacture of Alkenes — Cracking)
+*考纲 11.5.2 / 11.5.3（Core）*
+
 烷烃（尤其是长链烷烃）的**裂化 (Cracking)** 是制造烯烃的主要工业方法。裂化在**高温**和**催化剂**作用下进行（具体温度与催化剂名称不作要求）。
 The **cracking** of alkanes (especially long-chain alkanes) is the main industrial method for producing alkenes. Cracking is carried out **using a high temperature and a catalyst** (the syllabus does not require the exact temperature or the name of the catalyst).
 
@@ -322,6 +428,8 @@ $$\text{C}_n\text{H}_{2n+2} \rightarrow \text{C}_n\text{H}_{2n} + \text{H}_2$$
 **给了产物比例时。** 若 C₁₀H₂₂ 裂化只生成乙烯和一种烷烃，物质的量比为 2:1，先写出 2C₂H₄。扣除 4 个 C 和 8 个 H，余下 C₆H₁₄。配平式为 C₁₀H₂₂ → 2C₂H₄ + C₆H₁₄。
 
 ### 11.5.3 饱和与不饱和的区分——溴水测试 (Distinguishing Saturated from Unsaturated — The Bromine Water Test)
+*考纲 11.5.4（Core）*
+
 这是一个重要且实用的检测方法，其化学原理值得深入了解。
 This is an important and practical test, and the chemical principle behind it is worth understanding in depth.
 **操作**：向待测物质中加入**橙红色/红棕色**的**溴水 (Bromine Water, $\text{Br}_2(aq)$)**。
@@ -337,6 +445,8 @@ $$\text{C}_2\text{H}_4 + \text{Br}_2 \rightarrow \text{C}_2\text{H}_4\text{Br}_2
 The disappearance of colour is because $\text{Br}_2$ molecules (reddish-brown) are consumed and converted into colourless organic bromine compounds. This reaction is rapid and the visual change is distinct, making it the classic method for distinguishing saturated from unsaturated hydrocarbons.
 
 ### 11.5.4 烯烃的加成反应——统一原理 (Addition Reactions of Alkenes)
+*考纲 11.5.5 / 11.5.6（Supplement）*
+
 **加成反应 (Addition Reaction)** 是烯烃的特征反应。所有加成反应遵循统一的模式：
 **Addition reactions** are the characteristic reactions of alkenes. All addition reactions follow a consistent pattern:
 $$\text{C} = \text{C} + \text{A} - \text{B} \rightarrow \text{C} - \text{C} \text{（A 和 B 分别在两个碳上）}$$
@@ -344,11 +454,22 @@ $$\text{C} = \text{C} + \text{A} - \text{B} \rightarrow \text{C} - \text{C} \tex
 That is: **the second bond of the double bond breaks while the single bond remains intact**, and atoms or groups are added to each side of the double bond, **forming only one product**. The unsaturated compound becomes saturated.
 教学大纲要求三种具体的加成反应：
 The syllabus requires three specific addition reactions:
-**（1）与溴/溴水的加成**（用于鉴别，见上文）
-**(1) Addition with Bromine/Bromine Water** (used for identification — see above)
+**（1）与溴/溴水的加成**（用于鉴别，见上文；产物 1,2-二溴乙烷的显示式见 11.1.4 的 BrCH₂CH₂Br）
+**(1) Addition with Bromine/Bromine Water** (used for identification — see above; the displayed formula of the product 1,2-dibromoethane is given in 11.1.4 as BrCH₂CH₂Br)
 **（2）与氢气的加成——加氢 (Hydrogenation)**
 **(2) Addition with Hydrogen — Hydrogenation**
 $$\text{C}_2\text{H}_4 + \text{H}_2 \xrightarrow{\text{Ni 催化剂}} \text{C}_2\text{H}_6 \quad \text{(乙烷)}$$
+产物的结构简式为 CH₃CH₃，显示式为乙烷：
+The product has structural formula CH₃CH₃ and displayed formula:
+
+~~~text
+  H H
+  | |
+H-C-C-H
+  | |
+  H H
+~~~
+
 此反应需要**镍 (Nickel)** 作为催化剂（以及适当加热）。氢气分子 ($\text{H}_2$) 的 H—H 键很强（键能 436 kJ/mol），所以需要催化剂才能使反应以有实用价值的速率进行。
 This reaction requires **nickel** as a catalyst (and appropriate heating). The H—H bond in the hydrogen molecule ($\text{H}_2$) is very strong (bond energy 436 kJ/mol), so the catalyst is needed if the reaction is to take place at a practical rate.
 工业应用：植物油（含不饱和 C=C 双键）的**加氢硬化 (Hydrogenation)**，将液态植物油部分氢化得到人造黄油等半固态脂肪。
@@ -356,6 +477,17 @@ Industrial application: **Hydrogenation** of vegetable oils (which contain unsat
 **（3）与蒸汽的加成——水合 (Hydration)**
 **(3) Addition with Steam — Hydration**
 $$\text{C}_2\text{H}_4 + \text{H}_2\text{O} \xrightarrow{\text{酸催化剂}} \text{C}_2\text{H}_5\text{OH} \quad \text{(乙醇)}$$
+产物的结构简式为 CH₃CH₂OH，显示式为乙醇：
+The product has structural formula CH₃CH₂OH and displayed formula:
+
+~~~text
+  H H
+  | |
+H-C-C-O-H
+  | |
+  H H
+~~~
+
 此反应需要**磷酸或硫酸**作为催化剂，高温（300°C）高压（60 atm / 6000 kPa）条件。这是工业上**制备乙醇**的重要方法之一（与发酵法并列）。
 This reaction requires **phosphoric or sulfuric acid** as a catalyst under conditions of high temperature (300°C) and high pressure (60 atm / 6000 kPa). This is an important industrial method for **producing ethanol** (alongside fermentation).
 
@@ -364,6 +496,8 @@ This reaction requires **phosphoric or sulfuric acid** as a catalyst under condi
 Ethanol ($\text{CH}_3\text{CH}_2\text{OH}$ or $\text{C}_2\text{H}_5\text{OH}$) is one of the most important alcohols, with the hydroxyl ($-\text{OH}$) functional group.
 
 ### 11.6.1 乙醇的制备方法——两种路线的原理对比 (Methods of Producing Ethanol — Comparing the Two Routes)
+*考纲 11.6.1（Core）+ 11.6.4（Supplement）*
+
 **方法一：发酵法 (Fermentation)**
 **Method 1: Fermentation**
 发酵是将**可再生生物资源**（如甘蔗、玉米、谷物）转化为乙醇的传统方法，其化学本质是**酶促反应**。
@@ -432,6 +566,8 @@ $$\text{C}_2\text{H}_4 + \text{H}_2\text{O} \xrightarrow{\text{酸催化剂, 300
 The two routes fundamentally contrast **renewable vs fossil resources**, **biological catalysis vs chemical catalysis**, and **batch vs continuous processing**.
 
 ### 11.6.2 乙醇的燃烧（作为燃料） (Combustion of Ethanol (as a Fuel))
+*考纲 11.6.2 / 11.6.3（Core）*
+
 乙醇是一种液体燃料，燃烧完全、清洁：
 Ethanol is a liquid fuel that burns completely and cleanly:
 $$\text{C}_2\text{H}_5\text{OH} + 3\text{O}_2 \rightarrow 2\text{CO}_2 + 3\text{H}_2\text{O}$$
@@ -445,6 +581,8 @@ Applications of ethanol as a fuel include:
 **按题给产物配平。** 若题目指定乙醇不完全燃烧只生成 CO 和水，先配 C 和 H，再数产物中的 5 个 O；乙醇本身提供 1 个，剩余 4 个由 2O₂ 提供：C₂H₅OH + 2O₂ → 2CO + 3H₂O。
 
 ### 11.6.3 乙醇作为溶剂 (Ethanol as a Solvent)
+*考纲 11.6.3（Core）*
+
 由于乙醇分子既有极性羟基（可与水混溶），又有非极性乙基（可溶解许多有机物），因此乙醇是一种**优良的极性有机溶剂**，广泛用于：
 - 化妆品、香水、个人护理产品
 - 药物制剂（酊剂）
@@ -459,6 +597,8 @@ Because the ethanol molecule contains both a polar hydroxyl group (enabling misc
 ## 11.7 羧酸 (Carboxylic Acids)
 
 ### 11.7.1 羧基与弱酸性 (The Carboxyl Group and the Weak Acidity of Carboxylic Acids)
+*考纲 无独立条款：理解性内容*
+
 羧酸的通式为 $\text{C}_n\text{H}_{2n+1}\text{COOH}$，官能团是**羧基 (Carboxyl Group, $-\text{COOH}$)**。羧基由**羰基 ($\text{C}=\text{O}$)** 和**羟基 ($-\text{OH}$)** 组成。
 The general formula of carboxylic acids is $\text{C}_n\text{H}_{2n+1}\text{COOH}$, with the functional group being the **carboxyl group ($-\text{COOH}$)** . The carboxyl group consists of a **carbonyl group ($\text{C}=\text{O}$)** and a **hydroxyl group ($-\text{OH}$)** .
 羧酸是**弱酸**而非强酸，因为其在水中的电离是**部分可逆**的：
@@ -466,6 +606,8 @@ Carboxylic acids are **weak acids** rather than strong acids, because their diss
 $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\text{COO}^-(aq)$$
 
 ### 11.7.2 羧酸的典型反应 (Typical Reactions of Carboxylic Acids)
+*考纲 11.7.1（Core）*
+
 教学大纲要求三种典型反应，都是羧酸作为**酸**的性质体现：
 The syllabus requires three typical reactions, all reflecting the properties of carboxylic acids as **acids**:
 **（1）与金属反应**
@@ -486,19 +628,24 @@ $$\text{乙酸} + \text{氢氧化钠} \rightarrow \text{乙酸钠} + \text{水}$
 Carboxylic acids react with carbonates to form **carboxylate salts**, **carbon dioxide**, and **water**:
 $$2\text{CH}_3\text{COOH} + \text{Na}_2\text{CO}_3 \rightarrow 2\text{CH}_3\text{COONa} + \text{CO}_2 + \text{H}_2\text{O}$$
 $$2\text{CH}_3\text{COOH} + \text{CaCO}_3 \rightarrow (\text{CH}_3\text{COO})_2\text{Ca} + \text{CO}_2 + \text{H}_2\text{O}$$
+$$\text{乙酸} + \text{碳酸钠} \rightarrow \text{乙酸钠} + \text{二氧化碳} + \text{水}$$
+$$\text{乙酸} + \text{碳酸钙} \rightarrow \text{乙酸钙} + \text{二氧化碳} + \text{水}$$
+生成的盐分别为乙酸钠 (sodium ethanoate) 与乙酸钙 (calcium ethanoate)；答题时盐的名称与化学式都要写出。
 这证明羧酸的酸性**强于碳酸**（乙酸能与碳酸盐反应放出 CO₂）。
 This demonstrates that carboxylic acids are **stronger acids than carbonic acid** (acetic acid reacts with carbonates to release CO₂).
 
 ### 11.7.3 乙酸的生成 (Formation of Ethanoic Acid)
+*考纲 11.7.2（Supplement）*
+
 **乙醇氧化为乙酸**的整体变化是：
 The oxidation of ethanol gives ethanoic acid; the overall change required is:
 $$\text{CH}_3\text{CH}_2\text{OH} + 2[\text{O}] \rightarrow \text{CH}_3\text{COOH} + \text{H}_2\text{O}$$
 $$\text{乙醇} \rightarrow \text{乙酸}$$
 **方法一：化学氧化**
 **Method 1: Chemical Oxidation**
-使用**酸化高锰酸钾 ($\text{KMnO}_4/\text{H}^+$)** 作为氧化剂。该氧化剂中的 $\text{MnO}_4^-$ 离子（紫红色）在反应中被还原为 $\text{Mn}^{2+}$（几乎无色），因此反应过程中**紫红色褪去**可作为反应进程的指示：
-Using **acidified potassium manganate(VII) ($\text{KMnO}_4/\text{H}^+$)** as the oxidising agent. The $\text{MnO}_4^-$ ion (purple) is reduced to $\text{Mn}^{2+}$ (almost colourless) during the reaction, so the **purple colour fading** can serve as an indicator of reaction progress:
-$$\text{CH}_3\text{CH}_2\text{OH} + 2[\text{O}] \xrightarrow{\text{KMnO}_4/\text{H}^+} \text{CH}_3\text{COOH} + \text{H}_2\text{O}$$
+使用**酸化的高锰酸钾水溶液 (acidified aqueous potassium manganate(VII), $\text{KMnO}_4(aq)/\text{H}^+$)** 作为氧化剂。答题时两个条件都要写明：**酸化 (acidified)**（通常用稀硫酸 dilute sulfuric acid 酸化）与**水溶液 (aqueous)**。该氧化剂中的 $\text{MnO}_4^-$ 离子（紫红色）在反应中被还原为 $\text{Mn}^{2+}$（几乎无色），因此反应过程中**紫红色褪去**可作为反应进程的指示：
+Using **acidified aqueous potassium manganate(VII) ($\text{KMnO}_4(aq)/\text{H}^+$)** as the oxidising agent. State both conditions in an answer: **acidified** (commonly with dilute sulfuric acid) and **aqueous**. The $\text{MnO}_4^-$ ion (purple) is reduced to $\text{Mn}^{2+}$ (almost colourless) during the reaction, so the **purple colour fading** can serve as an indicator of reaction progress:
+$$\text{CH}_3\text{CH}_2\text{OH} + 2[\text{O}] \xrightarrow{\text{酸化 KMnO}_4(aq)} \text{CH}_3\text{COOH} + \text{H}_2\text{O}$$
 **方法二：生物氧化（食醋生产）**
 **Method 2: Biological Oxidation (Vinegar Production)**
 在**醋杆菌 (Acetobacter)** 等细菌的作用下，乙醇被氧化为乙酸。这是**食醋酿造**的核心反应：
@@ -508,9 +655,12 @@ $$\text{C}_2\text{H}_5\text{OH} + \text{O}_2 \xrightarrow{\text{醋杆菌}} \tex
 When ethanol (alcoholic beverages) is exposed to air, bacteria use ethanol as an energy source, carrying out oxidation reactions catalysed by enzymes to produce ethanoic acid — this is the chemical essence of how wine turns sour.
 
 ### 11.7.4 酯化反应 (Esterification)
+*考纲 11.7.3（Supplement）*
+
 **酯化反应 (Esterification)** 是**羧酸**与**醇**在**浓硫酸催化剂**作用下发生的**缩合反应 (Condensation Reaction)**：
 **Esterification** is a **condensation reaction** between a **carboxylic acid** and an **alcohol**, catalysed by **concentrated sulfuric acid**:
-$$\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \xrightarrow{\text{H}_2\text{SO}_4} \text{CH}_3\text{COOC}_2\text{H}_5 + \text{H}_2\text{O}$$
+$$\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \overset{\text{H}_2\text{SO}_4}{\rightleftharpoons} \text{CH}_3\text{COOC}_2\text{H}_5 + \text{H}_2\text{O}$$
+（方程用可逆符号 $\rightleftharpoons$ 表示；复习总表与附录 C 采用同一写法。）
 **本质分析**：
 - 这是一个**可逆反应**（因此浓硫酸还起到**吸水剂**的作用，通过吸收生成的水使平衡向右移动，提高产率）
 - 羧酸失去 $-\text{OH}$ 基团，醇失去 $-\text{H}$ 原子（来自羟基），二者结合形成**酯键 ($-\text{COO}-$)** 和**水**
@@ -539,13 +689,19 @@ H---C---C---O---C---C---H
 ## 11.8 聚合物 (Polymers)
 
 ### 11.8.1 聚合的基本概念 (Basic Concepts of Polymerisation)
+*考纲 11.8.1（Core）*
+
 **聚合物 (Polymer)** 是由大量**重复单元 (Repeat Units)** 通过化学键连接而成的**大分子**，其分子量通常在数千至数百万之间。形成聚合物的起始小分子称为**单体 (Monomers)**。
 A **polymer** is a **large molecule** composed of many **repeat units** linked by chemical bonds, with molecular masses typically ranging from thousands to millions. The small starting molecules that form polymers are called **monomers**.
 $$\text{单体数量} \rightarrow \text{聚合物} + \text{可能的小分子副产物}$$
 聚合程度用**聚合度 (Degree of Polymerisation, $n$)** 表示，即聚合物分子中单体单元的数量。
 The extent of polymerisation is expressed by the **degree of polymerisation ($n$)** , i.e., the number of monomer units in the polymer molecule.
+**塑料 (plastics)** 是由聚合物制成的材料。
+**Plastics** are materials made from polymers.
 
 ### 11.8.2 加成聚合 (Addition Polymerisation)
+*考纲 11.8.2（Core）*
+
 **定义与特征**：单体分子中含 C=C 双键，聚合时**双键打开**，单体分子相互连接形成长链，**无小分子副产物生成**。
 **Definition and characteristics**: Monomer molecules contain C=C double bonds. During polymerisation, the **double bond opens**, and monomer molecules link together to form a long chain, **with no small molecule by-products**.
 **聚乙烯的生成**——最经典的例子：
@@ -559,6 +715,8 @@ $$n\ \text{CH}_2=\text{CH}_2 \rightarrow [-\text{CH}_2-\text{CH}_2-]_n$$
 - Polymer: **Poly(ethene) / Polyethylene (PE)**
 
 ### 11.8.3 缩合聚合 (Condensation Polymerisation)
+*考纲 11.8.6 / 11.8.8–10（Supplement）*
+
 **定义与特征**：含有两个或以上反应基团的单体相互连接，每次键合时**脱去一个小分子**（通常是水）。每一步都是**缩合反应 (condensation reaction)**，形成新的共价键。
 **Definition and characteristics**: Monomers with two or more reactive groups link together, and each bond formation is accompanied by the **elimination of a small molecule** (usually water). Each step is a **condensation reaction** forming new covalent bonds.
 教学大纲要求两类缩合聚合物：
@@ -567,30 +725,34 @@ The syllabus requires two types of condensation polymers:
 **(1) Polyamides — Nylon as an Example**
 - **单体**：二羧酸 (Dicarboxylic Acid, 含两个 $-\text{COOH}$ 基团) 和 **二胺 (Diamine, 含两个 $-\text{NH}_2$ 基团)**
 - **反应**：羧基与氨基反应，形成**酰胺键 ($-\text{CO}-\text{NH}-$)**，脱去水分子
-- **重复单元结构**：$[-\text{CO}-(\text{CH}_2)_n-\text{CO}-\text{NH}-(\text{CH}_2)_m-\text{NH}-]$
+- **重复单元结构**：$\left[-\text{CO}-(\text{CH}_2)_x-\text{CO}-\text{NH}-(\text{CH}_2)_y-\text{NH}-\right]_n$
 - **Monomers**: A **dicarboxylic acid** (containing two $-\text{COOH}$ groups) and a **diamine** (containing two $-\text{NH}_2$ groups)
 - **Reaction**: Carboxyl groups react with amino groups to form **amide bonds ($-\text{CO}-\text{NH}-$)** , eliminating water molecules
-- **Repeat unit structure**: $[-\text{CO}-(\text{CH}_2)_n-\text{CO}-\text{NH}-(\text{CH}_2)_m-\text{NH}-]$
+- **Repeat unit structure**: $\left[-\text{CO}-(\text{CH}_2)_x-\text{CO}-\text{NH}-(\text{CH}_2)_y-\text{NH}-\right]_n$
 **尼龙 (Nylon)** 是最早的合成纤维之一，强度高、弹性好，用于衣物、绳索等。
 **Nylon** was one of the first synthetic fibres. It is strong and elastic, used for clothing, ropes, and other applications.
+**具体示例——尼龙-6,6 (Nylon-6,6)。** 由己二酸 (hexanedioic acid, $\text{HOOC}(\text{CH}_2)_4\text{COOH}$) 与己二胺 (hexane-1,6-diamine, $\text{H}_2\text{N}(\text{CH}_2)_6\text{NH}_2$) 缩聚而成，重复单元为 $\left[-\text{CO}-(\text{CH}_2)_4-\text{CO}-\text{NH}-(\text{CH}_2)_6-\text{NH}-\right]_n$。
+**A specific example — nylon-6,6.** Made from hexanedioic acid ($\text{HOOC}(\text{CH}_2)_4\text{COOH}$) and hexane-1,6-diamine ($\text{H}_2\text{N}(\text{CH}_2)_6\text{NH}_2$); the repeat unit is $\left[-\text{CO}-(\text{CH}_2)_4-\text{CO}-\text{NH}-(\text{CH}_2)_6-\text{NH}-\right]_n$.
 **（2）聚酯 (Polyester)——PET 的示例**
 **(2) Polyesters — PET as an Example**
 - **单体**：二羧酸 (Dicarboxylic Acid, 含两个 $-\text{COOH}$ 基团) 和 **二醇 (Diol, 含两个 $-\text{OH}$ 基团)**
 - **反应**：羧基与羟基反应，形成**酯键 ($-\text{CO}-\text{O}-$)**，脱去水分子
-- **重复单元结构**：$[-\text{CO}-\text{C}_6\text{H}_4-\text{CO}-\text{O}-(\text{CH}_2)_2-\text{O}-]$
+- **重复单元结构**：$\left[-\text{CO}-\text{C}_6\text{H}_4-\text{CO}-\text{O}-(\text{CH}_2)_2-\text{O}-\right]_n$
 - **Monomers**: A **dicarboxylic acid** (containing two $-\text{COOH}$ groups) and a **diol** (containing two $-\text{OH}$ groups)
 - **Reaction**: Carboxyl groups react with hydroxyl groups to form **ester bonds ($-\text{CO}-\text{O}-$)** , eliminating water molecules
-- **Repeat unit structure**: $[-\text{CO}-\text{C}_6\text{H}_4-\text{CO}-\text{O}-(\text{CH}_2)_2-\text{O}-]$
+- **Repeat unit structure**: $\left[-\text{CO}-\text{C}_6\text{H}_4-\text{CO}-\text{O}-(\text{CH}_2)_2-\text{O}-\right]_n$
 **PET** 用于塑料瓶（饮料瓶）和聚酯纤维（衣物）。（全名不作要求。）
 **PET** is used for plastic bottles (drinks bottles) and polyester fibres (clothing). (The full name is not required.)
+两条重复单元式外侧方括号的下标 $n$ 为聚合度（与 11.8.1 一致）；括号内的 $x$、$y$ 表示亚甲基数，不要与聚合度混淆。
+In both repeat-unit formulae the subscript $n$ outside the square brackets is the degree of polymerisation (as in 11.8.1); $x$ and $y$ inside the brackets are numbers of methylene groups and must not be confused with $n$.
 **加成聚合 vs 缩合聚合的对比**：
 **Comparison of Addition vs Condensation Polymerisation**:
 
 | 特征 | 加成聚合 | 缩合聚合 |
 |------|:--------:|:--------:|
-| 单体类型 | 含 C=C 双键的不饱和单体 | 两个带不同官能团的单体 |
+| 单体类型 | 含 C=C 双键的不饱和单体 | 含两个或以上反应基团的单体（一种或多种，如二酸+二胺、二酸+二醇，或单一氨基酸） |
 | 副产物 | **无** | **有小分子副产物**（如水） |
-| 产物结构 | 与单体组成相同（分子式通式相同） | 产物组成不等于单体简单叠加 |
+| 产物结构 | 重复单元的分子式与单体相同，但无双键 | 产物组成不等于单体简单叠加 |
 | 链增长方式 | 通过双键打开连接 | 通过官能团之间的缩合连接 |
 | 键类型 | C—C 单键 | 酰胺键或酯键 |
 
@@ -598,13 +760,23 @@ The syllabus requires two types of condensation polymers:
 |---------|:----------------------:|:---------------------------:|
 | Monomer type | Unsaturated monomers with C=C double bonds | Reactive groups on one or more types of monomer |
 | By-product | **None** | **Small molecule by-product** (e.g., water) |
-| Product composition | Same empirical formula as monomer (repeat unit = monomer) | Composition differs from simple sum of monomers |
+| Product composition | Repeat unit has the same molecular formula as the monomer, but no C=C | Composition differs from simple sum of monomers |
 | Chain growth | Through double bond opening | Through condensation between functional groups |
 | Bond type | C—C single bonds | Amide bonds or ester bonds |
 
 ### 11.8.4 塑料的环境问题 (Environmental Challenges of Plastics)
-塑料的化学稳定性既是其优点（耐腐蚀、耐用）也是其缺点（难以在自然环境中降解），由此引发严重的环境挑战：
-The chemical stability of plastics is both an advantage (durability, corrosion resistance) and a disadvantage (difficulty degrading in the natural environment), leading to serious environmental challenges:
+*考纲 11.8.3–5（Core）*
+
+**塑料由聚合物制成 (Plastics are made from polymers)**。塑料的化学稳定性、质轻与耐用等性质，直接决定了它们废弃后的处理方式及影响：
+- **化学稳定性高、难以降解**：聚合物主链键能强，自然界缺少能分解它们的途径，废弃后可在环境中存续数百年 → 填埋占用大量空间，进入海洋后长期累积
+- **质轻、体积大**：密度小，易随风和水迁移 → 大量塑料垃圾最终进入海洋，清理困难
+- **含氯或含碳的塑料燃烧**：PVC 等含氯塑料燃烧产生 $\text{HCl}$，供氧不足时燃烧产生 $\text{CO}$ → 焚烧不当会释放有毒气体
+这些性质既是塑料的优点（耐用、耐腐蚀、轻便），也是废弃处理的难题，由此引发以下环境挑战：
+**Plastics are made from polymers.** The chemical stability, low density and durability of plastics are both an advantage (durability, corrosion resistance) and the cause of disposal problems:
+- **High chemical stability (non-biodegradable)**: strong bonds in the polymer backbone and no natural breakdown route mean plastics can persist for hundreds of years → landfill sites fill up and plastic accumulates in the oceans
+- **Low density and large volume**: plastics are easily carried by wind and water → large amounts end up in the ocean and are difficult to collect
+- **Burning chlorine-containing or carbon-based plastics**: PVC produces $\text{HCl}$ when burned, and burning with a limited supply of oxygen produces $\text{CO}$ → toxic gases are released
+These properties lead to the following environmental challenges:
 **（1）填埋 (Landfill)**
 塑料在垃圾填埋场中可存续**数百年**而不分解，占据大量填埋空间。即使有部分降解，也可能产生微塑料渗入土壤和地下水。
 **(1) Landfill**
@@ -619,10 +791,14 @@ Large quantities of plastic waste eventually reach the oceans. Marine animals (s
 Burning plastics produces **toxic gases**. Chlorine-containing plastics such as PVC (polyvinyl chloride) produce **hydrogen chloride ($\text{HCl}$)** when burned, and plastics burned in a limited supply of oxygen produce **carbon monoxide ($\text{CO}$)**.
 
 ### 11.8.5 将聚合物转化回单体 (Converting a Polymer Back into Monomers)
+*考纲 11.8.11（Supplement）*
+
 **PET 可以转化回其单体，再重新聚合**：在适当条件下聚合物被分解为其单体，这些单体再相互连接，重新生成新的 PET。这样既能减少塑料垃圾，又节省制造新塑料所需的原料。
 **PET can be converted back into monomers and then re-polymerised**: under the right conditions the polymer is broken down into its monomers, and these monomers are then joined together again to make new PET. This reduces plastic waste and saves the raw materials needed to make new plastic.
 
 ### 11.8.6 蛋白质——天然聚酰胺 (Proteins — Natural Polyamides)
+*考纲 11.8.12 / 11.8.13（Supplement）*
+
 **蛋白质 (Proteins)** 是生物体内最重要的大分子之一，其本质是**天然聚酰胺 (Natural Polyamides)**。
 **Proteins** are among the most important macromolecules in living organisms. Their essence is that of **natural polyamides**.
 **氨基酸 (Amino Acids)** 是构成蛋白质的**单体**，其通式为：
@@ -644,6 +820,7 @@ This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found i
 **分开数残基、R 种类和肽键。** H₂N–CH(R₁)–CO–NH–CH(R₂)–CO–NH–CH(R₁)–COOH 是由 3 个氨基酸残基组成的线性短肽，只有 2 种 R。两条新形成的 —C(=O)—NH— 各对应一个水分子，所以形成这条短肽时生成 2 个 H₂O。补画氨基酸时，中心 C 连 H、R、NH₂ 和 C(=O)–OH。
 
 ### 11.8.7 重复单元的推导方法 (Deducing Repeat Units)
+*考纲 11.8.6–8（Supplement）*
 
 **推导重复单元的核心方法**：
 
@@ -656,11 +833,19 @@ This is identical in structure to the amide bond ($\text{CO}-\text{NH}$) found i
 
 $$[-\text{CH}(\text{CH}_3)-\text{CH}_2-]_n$$
 
-对于**缩合聚合物**：
+**由加成聚合物反推单体。** 从方括号中取出一个重复单元，去掉两条“连接”键，把两个碳原子之间的单键还原为 C=C 双键。例如 $[-\text{CH}_2-\text{CH}(\text{Cl})-]_n$ 来自氯乙烯 (chloroethene)，$\text{CH}_2=\text{CHCl}$。
+
+对于**缩合聚合物**（由单体推重复单元）：
 1. 识别两种单体的官能团（$-\text{COOH}$ 和 $-\text{OH}$，或 $-\text{COOH}$ 和 $-\text{NH}_2$）
 2. 从酸中去掉 $\text{OH}$，从胺/醇中去掉 $\text{H}$
 3. 剩余部分连接，形成酯键或酰胺键
 4. 被去掉的 $\text{OH}$ 和 $\text{H}$ 结合为水
+
+**由缩聚物反推单体。**
+1. 找出连接键（$-\text{COO}-$ 酯键或 $-\text{CONH}-$ 酰胺键）
+2. 断开每个连接键：在酸侧补上 $-\text{OH}$，在醇/胺侧补上 $-\text{H}$
+3. 所得两段即为两种单体；补上的 $-\text{OH}$ 与 $-\text{H}$ 结合成脱去的水
+例如 PET 中的酯键断开后得到二羧酸（含两个 $-\text{COOH}$）和二醇（含两个 $-\text{OH}$）。
 
 **画连续两个单元。** 题目要求一段分子时，把单元接成一条链，并画出两端继续延伸的键。以下分别示范有侧基的加成聚合物和聚酯；检查相邻单元边界的键。
 
@@ -687,29 +872,29 @@ R 和 S 代表题目给出的二醇及二羧酸的碳链；每处酯键的 C、�
 |---|---|---|---|---|
 | **取代** Substitution | 烷烃 + 卤素 | 紫外光（UV） | 卤代烷 + 卤化氢 | CH₄ + Cl₂ → CH₃Cl + HCl |
 | **燃烧** Combustion | 有机物 + O₂ | 点燃 | CO₂ + H₂O | CH₄ + 2O₂ → CO₂ + 2H₂O |
-| **加成** Addition | 烯烃 + H₂ | Ni/Pt 催化，加热 | 烷烃 | C₂H₄ + H₂ → C₂H₆ |
+| **加成** Addition | 烯烃 + H₂ | Ni 催化（考纲要求） | 烷烃 | C₂H₄ + H₂ → C₂H₆ |
 | **加成** | 烯烃 + 卤素 | 室温，无需催化剂 | 二卤代烷 | C₂H₄ + Br₂ → C₂H₄Br₂ |
 | **加成**（水合） | 烯烃 + H₂O | H₃PO₄ 催化，加热加压 | 醇 | C₂H₄ + H₂O → C₂H₅OH |
-| **加聚** | 烯烃单体 | 高温高压 + 催化剂 | 加成聚合物 | nC₂H₄ → poly(ethene) |
-| **缩聚** | 双官能团单体 | 酸催化，加热 | 缩聚物 + 小分子（水） | 二元酸 + 二元醇 → 聚酯 |
-| **氧化** | 乙醇 | KMnO₄/酸化 或 细菌氧化 | 羧酸 | C₂H₅OH → CH₃COOH |
-| **酯化** | 羧酸 + 醇 | 浓 H₂SO₄ 催化，加热 | 酯 + 水 | CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O |
-| **裂化** Cracking | 长链烷烃 | 高温 + 沸石催化剂 | 短链烷烃 + 烯烃 | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
-| **加氢** Hydrogenation | 烯烃 + H₂ | Ni 催化 | 烷烃 | 植物油 → 人造黄油 |
+| **加聚** | 烯烃单体 | 条件不作要求（可用催化剂） | 加成聚合物 | nC₂H₄ → poly(ethene) |
+| **缩聚** | 双官能团单体 | —（考纲未规定；酯化步骤需酸催化） | 缩聚物 + 小分子（水） | 二元酸 + 二元醇 → 聚酯 |
+| **氧化** | 乙醇 | 酸化 KMnO₄ 水溶液，或细菌氧化 | 羧酸 | C₂H₅OH → CH₃COOH |
+| **酯化** | 羧酸 + 醇 | 浓 H₂SO₄ 催化，加热 | 酯 + 水 | CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O |
+| **裂化** Cracking | 长链烷烃 | 高温 + 催化剂（名称不要求） | 短链烷烃 + 烯烃 | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
+| **加氢** Hydrogenation | 烯烃 + H₂ | Ni 催化（考纲要求） | 烷烃 | 植物油 → 人造黄油 |
 
 | Reaction type | Reactants | Conditions | Products | Typical example |
 |---|---|---|---|---|
 | **Substitution** | Alkane + halogen | Ultraviolet light (UV) | Haloalkane + hydrogen halide | CH₄ + Cl₂ → CH₃Cl + HCl |
 | **Combustion** | Organic compound + O₂ | Ignition | CO₂ + H₂O | CH₄ + 2O₂ → CO₂ + 2H₂O |
-| **Addition** | Alkene + H₂ | Ni/Pt catalyst, heat | Alkane | C₂H₄ + H₂ → C₂H₆ |
+| **Addition** | Alkene + H₂ | Ni catalyst (syllabus requirement) | Alkane | C₂H₄ + H₂ → C₂H₆ |
 | **Addition** | Alkene + halogen | Room temperature, no catalyst | Dihaloalkane | C₂H₄ + Br₂ → C₂H₄Br₂ |
 | **Addition (hydration)** | Alkene + H₂O | H₃PO₄ catalyst, heat + pressure | Alcohol | C₂H₄ + H₂O → C₂H₅OH |
-| **Addition polymerisation** | Alkene monomers | High temperature/pressure + catalyst | Addition polymer | nC₂H₄ → poly(ethene) |
-| **Condensation polymerisation** | Bifunctional monomers | Acid catalyst, heat | Condensation polymer + small molecule (water) | Dicarboxylic acid + diol → polyester |
-| **Oxidation** | Ethanol | KMnO₄ / acidified, or bacterial oxidation | Carboxylic acid | C₂H₅OH → CH₃COOH |
-| **Esterification** | Carboxylic acid + alcohol | Conc. H₂SO₄ catalyst, heat | Ester + water | CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O |
-| **Cracking** | Long-chain alkane | High temperature + zeolite catalyst | Short-chain alkane + alkene | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
-| **Hydrogenation** | Alkene + H₂ | Ni catalyst | Alkane | Vegetable oil → margarine |
+| **Addition polymerisation** | Alkene monomers | Conditions not required (a catalyst may be used) | Addition polymer | nC₂H₄ → poly(ethene) |
+| **Condensation polymerisation** | Bifunctional monomers | Not specified by syllabus (the esterification step needs an acid catalyst) | Condensation polymer + small molecule (water) | Dicarboxylic acid + diol → polyester |
+| **Oxidation** | Ethanol | Acidified aqueous KMnO₄, or bacterial oxidation | Carboxylic acid | C₂H₅OH → CH₃COOH |
+| **Esterification** | Carboxylic acid + alcohol | Conc. H₂SO₄ catalyst, heat | Ester + water | CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O |
+| **Cracking** | Long-chain alkane | High temperature + catalyst (name not required) | Short-chain alkane + alkene | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
+| **Hydrogenation** | Alkene + H₂ | Ni catalyst (syllabus requirement) | Alkane | Vegetable oil → margarine |
 **判断反应类型的技巧**：盯住**官能团变化**——双键消失 = 加成；H 被卤素替换 = 取代；小分子聚成大分子 = 聚合；大分子拆成小分子 = 裂化；加氧去氢 = 氧化。
 **Tip for identifying reaction types**: watch the **functional group changes** — double bond disappears = addition; H replaced by halogen = substitution; small molecules join into a big molecule = polymerisation; a big molecule splits into small ones = cracking; gain of oxygen/loss of hydrogen = oxidation.
 
@@ -739,17 +924,19 @@ R 和 S 代表题目给出的二醇及二羧酸的碳链；每处酯键的 C、�
 | --- | --- |
 | 识别同系列 | 定义同系列；通式；特征（相差一个 −CH₂−、性质递变、反应相似） |
 | 烷烃与烯烃的命名与结构式 | 命名并书写结构式与显示式（含 but-1-ene、but-2-ene） |
-| 结构异构 | 定义并画出结构异构体（C₄H₁₀、C₄H₈） |
-| 饱和与不饱和；溴水检验 | 区分二者的检验方法及现象 |
-| 分馏；裂化 | 馏分：碳链长度、挥发性、沸点、黏度与用途的递变；裂化的条件、原因与产物 |
+| 结构异构 | 定义并画出结构异构体（C₄H₁₀：真题库未见；C₄H₈：仅见 1 道计数题） |
+| 饱和与不饱和（溴水检验：真题库未见） | 区分饱和与不饱和的检验及现象 —（真题库未见；仅见 1 道 C₄H₈ 计数题涉及溴水褪色） |
+| 分馏：馏分性质递变与用途 | 裂化：条件、原因与产物；分馏与馏分性质/用途 —（真题库未见） |
 | 烷烃的反应 | 燃烧；与 Cl₂ 的一取代（紫外光提供活化能） |
 | 烯烃的反应 | 与 Br₂、H₂（Ni）、水蒸气（酸催化）的加成；画出产物 |
-| 官能团；醇与羧酸的命名与结构 | 定义官能团；命名并画出四个碳以内（含 propan-1-ol、propan-2-ol） |
-| 乙醇的制法与用途 | 发酵（25–35 °C、酵母、无氧）与水合（300 °C、60 atm、酸催化）；优缺点 |
-| 乙酸；乙醇的氧化 | 与金属、碱、碳酸盐反应；酸化 KMnO₄ 氧化与细菌氧化；酸+醇生成酯 |
+| 官能团；醇与羧酸的命名与结构 | 识别官能团（identify/draw）及同系列术语；命名并画出四个碳以内（含 propan-1-ol、propan-2-ol） |
+| 乙醇的制法与用途（含两种制法优缺点） | 发酵（25–35 °C、酵母、无氧）与水合（300 °C、60 atm、酸催化）条件；制法优缺点 —（真题库未见） |
+| 乙酸；乙醇的氧化 —（真题库未见） | 与金属、碱、碳酸盐反应；酸化高锰酸钾水溶液氧化与细菌氧化；酸+醇生成酯 |
 | 聚合物、单体与重复单元 | 乙烯的加聚；由单体推重复单元，并会反向推单体 |
 | 加聚与缩聚 | 描述两者差异；画出聚酰胺（二酸+二胺）与聚酯（二酸+二醇） |
-| 塑料与蛋白质 | 废弃处理（填埋、海洋、焚烧有毒气体）；由氨基酸形成的天然聚酰胺与酰胺键 |
+| 塑料废弃处理（填埋、海洋、焚烧有毒气体） | 蛋白质：由氨基酸形成的天然聚酰胺与酰胺键；塑料废弃处理 —（真题库未见） |
+
+> 注：「真题库未见」指在当前检索的真题文本范围（Paper 2 共 6 套、Paper 4 共 17 套）内未检索到对应题型；「—」表示该栏不列或未见，并非考纲不要求。
 
 ---
 
@@ -759,6 +946,8 @@ R 和 S 代表题目给出的二醇及二羧酸的碳链；每处酯键的 C、�
 ## 附：有机化学关键实验操作指南
 
 ### A. 烷烃与烯烃的鉴别——溴水实验
+
+> **拓展说明（考纲外示例）**：本节用环己烷 ($\text{C}_6\text{H}_{12}$) 和环己烯 ($\text{C}_6\text{H}_{10}$) 作示例，二者分别属于**环烷烃（脂环烃）**和**环烯烃**，通式与开链烷烃/烯烃不同（环烷烃 $\text{C}_n\text{H}_{2n}$，环烯烃 $\text{C}_n\text{H}_{2n-2}$），不在考纲同系列（开链烷烃 $\text{C}_n\text{H}_{2n+2}$、开链烯烃 $\text{C}_n\text{H}_{2n}$）内，属考纲外拓展内容；检验原理相同。
 
 **实验目的**：利用溴水褪色反应区分烷烃和烯烃，理解不饱和键的特征反应。
 
@@ -770,17 +959,19 @@ R 和 S 代表题目给出的二醇及二羧酸的碳链；每处酯键的 C、�
 
 | 步序 | 操作 | 现象 |
 |------|------|------|
-| 1 | 取两支试管，分别加入 2 cm³ 的环己烷（$\text{C}_6\text{H}_{12}$，烷烃）和 2 cm³ 的环己烯（$\text{C}_6\text{H}_{10}$，烯烃） | 两者均为无色液体 |
-| 2 | 分别向两试管中加入 2-3 滴溴水（橙棕色），振荡 | 环己烷：**分层**，上层（有机层）仍为无色或淡橙，下层（水层）橙棕色**不褪** |
+| 1 | 取两支试管，分别加入 2 cm³ 的环己烷（$\text{C}_6\text{H}_{12}$，环烷烃/脂环烃，考纲外拓展示例）和 2 cm³ 的环己烯（$\text{C}_6\text{H}_{10}$，环烯烃，考纲外拓展示例） | 两者均为无色液体 |
+| 2 | 分别向两试管中加入 2-3 滴溴水（橙棕色），振荡 | 环己烷：**分层**，上层（有机层）呈**橙红色**，下层（水层）颜色变浅（溴被萃取进有机层，未发生反应） |
 | 3 | 观察并对比颜色变化 | 环己烯：溴水的橙棕色**立即褪去**，振荡后液体变为无色透明 |
 
 **原理**：
 - 烯烃中的 C=C 双键打开，溴原子加成到双键两端，生成无色的二溴代烷：$\text{C}_6\text{H}_{10} + \text{Br}_2 \rightarrow \text{C}_6\text{H}_{10}\text{Br}_2$
-- 烷烃不与溴水发生加成反应，溴水的颜色保持不变
+- 烷烃不与溴水发生加成反应，溴水不因反应而褪色；但溴更易溶于有机层，振荡后溴被萃取到上层有机层（橙红色），水层变浅。与 11.5.3 的说明一致。
 
-**注意**：如果使用烷烃+溴水的混合物长时间暴露在**紫外光**下会发生取代反应（$\text{C}_6\text{H}_{12} + \text{Br}_2 \xrightarrow{UV} \text{C}_6\text{H}_{11}\text{Br} + \text{HBr}$），溴水也会缓慢褪色。但在常温、避光条件下，此反应极慢，与烯烃的立即反应形成鲜明对比。
+**注意**：如果使用烷烃+溴水的混合物长时间暴露在**紫外光**下会发生取代反应（$\text{C}_6\text{H}_{12} + \text{Br}_2 \xrightarrow{UV} \text{C}_6\text{H}_{11}\text{Br} + \text{HBr}$），溴（溴水）的颜色也会因取代反应而变淡。但在常温、避光条件下，此反应极慢，与烯烃的立即反应形成鲜明对比。
 
-### B. 乙醇的氧化反应——生成乙醛和乙酸
+### B. 乙醇的氧化反应——生成乙醛和乙酸（拓展／选读）
+
+> **拓展／选读 (Extension, optional)。** 本节的铜催化氧化、乙醛 (ethanal) 等内容不属于 2026–2028 考纲 11.7.2 的要求；考纲只要求乙醇被**酸化高锰酸钾水溶液**氧化，以及食醋生产中的**细菌氧化**生成乙酸（见 11.7.3）。
 
 **实验目的**：观察乙醇在铜催化下的氧化反应，验证伯醇可被氧化为醛和酸。
 

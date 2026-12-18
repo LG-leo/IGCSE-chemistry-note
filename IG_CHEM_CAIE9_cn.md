@@ -6,9 +6,15 @@
 2. **Core · 说明材料怎么得到、怎么保护。** 用文字说清高炉各步的作用，区分铁生锈所需的氧气和水与阻隔法所排除的条件。
 3. **Supplement · 用粒子或电子解释。** 用原子大小解释合金硬度，用失电子解释金属置换和牺牲保护，用离子半方程说明铝的电解提取。
 
+> **编号说明：** 本笔记小节号为内部编号，对应考纲条款见每节标题下的斜体标注。
+
 ## 9.1 金属与非金属的性质 (Properties of Metals and Non-Metals)
 
 ### 9.1.1 金属键理论的深度解析 (In-Depth Analysis of Metallic Bonding Theory)
+*考纲 无独立条款：理解性内容*
+
+> **拓展／选读 (Extension, optional)。** 本节为金属键理论的深化内容，超出考纲要求，仅供理解。
+
 金属的独特物理性质根源于**金属键 (Metallic Bonding)** 这一独特的成键模式。
 The unique physical properties of metals originate from **Metallic Bonding**, a distinctive mode of chemical bonding.
 金属键的现代描述是**"正离子晶格浸没在离域电子海洋中"**的模型。具体来说：
@@ -33,16 +39,20 @@ This explains why different metals have vastly different melting points and hard
 - Fe (involves d-electrons, additional covalent-like bonding): mp 1538°C
 
 ### 9.1.2 导热性和导电性的统一解释 (A Unified Explanation of Thermal and Electrical Conductivity)
+*考纲 9.1.1(a)(b)（Core）*
+
 **导电性**：在外加电场作用下，金属中**离域电子**可以定向流动，形成电流。离域电子因此被称为"电子气"或"自由电子气"。
 **Electrical Conductivity**: Under an applied electric field, **delocalized electrons** in the metal can flow directionally, forming an electric current. Delocalized electrons are therefore called an "electron gas" or "free electron gas."
 **导热性**：当金属的一端被加热时，该端的金属离子振动加剧（动能增大）。**离域电子**与振动离子碰撞获得额外动能，快速移动到金属的其他区域，再通过碰撞把能量传给其他离子。
 **Thermal Conductivity**: When one end of a metal is heated, the metal ions at that end vibrate more intensely (their kinetic energy increases). The **delocalized electrons** collide with the vibrating ions, gain extra kinetic energy, travel rapidly to other regions of the metal and transfer that energy to other ions by collision.
 金属是**优良的热导体和电导体**，这正是"电子海"模型的直接证据。
 Metals are **good thermal and electrical conductors** — a direct piece of evidence for the "electron sea" model.
-**非金属**一般是**导电性差**的，因为它们没有离域电子。
-**Non-metals** are generally **poor conductors** of electricity, because they have no delocalized electrons.
+**非金属**（如硫、碘）一般是**电和热的不良导体**：多数非金属结构中缺少可自由移动的电子或离子（分子型非金属如 $\text{S}_8$、$\text{I}_2$，以及金刚石等巨共价非金属）；因此非金属导热性差，常被用作隔热材料。**石墨是例外**：它是巨共价非金属，层内有离域电子，因而能导电、导热。
+**Non-metals** (such as sulfur and iodine) are generally **poor conductors of both heat and electricity**: most non-metal structures lack freely moving electrons or ions (molecular non-metals such as $\text{S}_8$ and $\text{I}_2$, and giant covalent non-metals such as diamond); non-metals therefore have poor thermal conductivity and are often used as thermal insulators. **Graphite is an exception**: it is a giant covalent non-metal, but it has delocalized electrons within its layers, so it conducts both electricity and heat.
 
 ### 9.1.3 延展性与可锻性的原子层面解释 (The Atomic-Level Explanation of Ductility and Malleability)
+*考纲 9.1.1(c)（Core）*
+
 金属的**延展性 (Ductility)**——可拉成细丝，和**可锻性 (Malleability)**——可锤打成薄片，这两种性质是金属区别于离子晶体和共价晶体的重要特征。
 **Ductility**—the ability to be drawn into wires—and **Malleability**—the ability to be hammered into thin sheets—are properties that distinguish metals from ionic and covalent crystals.
 在金属晶体中，原子层可以在外力作用下**滑动**而不破坏金属键，原因如下：
@@ -56,23 +66,29 @@ In a metal crystal, layers of atoms can **slide** under external force without b
 与此形成鲜明对比：
 - **离子晶体**（如 NaCl）：如果层间滑动，同种电荷的离子会彼此靠近，产生强排斥，晶体碎裂
 - **共价晶体**（如金刚石）：共价键有严格的取向性，层间滑动会导致键角改变，键断裂
+- **非金属**（如硫、碘）：通常**脆**，不能锤成薄片或拉成细丝（既不可锻也不可延展）；它们没有金属那样由非方向性金属键连接、可滑动的原子层，受力时容易碎裂
 In sharp contrast:
 - **Ionic crystals** (e.g., NaCl): If layers slide, like charges come close together, producing strong repulsion, and the crystal shatters
 - **Covalent crystals** (e.g., diamond): Covalent bonds have strict directional preferences. Sliding layers changes bond angles and causes bond breakage
+- **Non-metals** (e.g. sulfur, iodine): generally **brittle**—they cannot be hammered into sheets or drawn into wires (neither malleable nor ductile), because they lack layers of atoms held by non-directional metallic bonds that can slide
 
 ### 9.1.4 金属与非金属的熔点、沸点对比 (Comparing Melting and Boiling Points: Metals vs. Non-Metals)
+*考纲 9.1.1(d)（Core）*
+
 **金属**：由于金属键的存在，大多数金属具有中等到高的熔点。但碱金属（金属键弱）的熔点较低，钨（金属键极强）的熔点极高。
 **Metals**: Due to metallic bonding, most metals have moderate to high melting points. However, alkali metals (weak metallic bonding) have low melting points, while tungsten (extremely strong metallic bonding) has an exceptionally high melting point.
 **非金属**：非金属之间的键合模式多样：
 - 分子型非金属（如 $\text{I}_2, \text{S}_8, \text{P}_4$）：分子内共价键很强，但分子间仅靠弱的分子间作用力（不要求具体类型），因此熔点低
 - 大分子/网状非金属（如金刚石 C，石墨 C）：共价键在整个晶体中延伸（巨共价结构），因此熔点极高
 **Non-Metals**: Bonding patterns among non-metals vary:
-- Molecular non-metals (e.g., $\text{I}_2$, $\text{S}_8$, $\text{P}_4$): Strong intramolecular covalent bonds but weak intermolecular van der Waals forces → low melting points
+- Molecular non-metals (e.g., $\text{I}_2$, $\text{S}_8$, $\text{P}_4$): Strong intramolecular covalent bonds but weak intermolecular forces (specific types not required) → low melting points
 - Macromolecular/network non-metals (e.g., diamond C, graphite C): Covalent bonds extend throughout the entire crystal (giant covalent structures) → extremely high melting points
 **沸点**规律相同：金属的沸点一般较高，而分子型非金属的沸点较低。
 **Boiling points** follow the same pattern: metals generally have high boiling points, whereas molecular non-metals have low ones.
 
 ### 9.1.5 金属与稀酸的反应——离子化趋势的体现 (Reactions with Dilute Acids — Manifestation of Ionization Tendency)
+*考纲 9.1.2(a) / 9.4.2(c)（Core）*
+
 金属与稀酸（如稀 HCl、稀 $\text{H}_2\text{SO}_4$）的反应本质上是一个**氧化还原反应**：
 The reaction of metals with dilute acids (e.g., dilute HCl, dilute $\text{H}_2\text{SO}_4$) is fundamentally a **redox reaction**:
 $$\text{M}(s) + 2\text{H}^+(aq) \rightarrow \text{M}^{2+}(aq) + \text{H}_2(g)$$
@@ -92,30 +108,38 @@ The reaction can only proceed if the metal is above hydrogen in the Reactivity S
 **Copper, silver and gold** lie below hydrogen, so they do **not** react with dilute hydrochloric acid.
 
 ### 9.1.6 金属与水及蒸汽的反应 (Reactions with Water and Steam)
+*考纲 9.1.2(b) / 9.4.2(a)(b)（Core）*
+
 金属与水的反应同样是一个氧化还原过程，其本质是金属将水中的 $\text{H}^+$ 还原为 $\text{H}_2$。
 Metal-water reactions are also redox processes, where the metal reduces $\text{H}^+$ from water to $\text{H}_2$ gas.
 **与冷水反应**（活泼金属）：
-- K、Na、Ca 与冷水剧烈反应：
 **With Cold Water** (very reactive metals):
-- K, Na, Ca react vigorously with cold water:
+- K、Na 与冷水剧烈反应：
+- K and Na react vigorously with cold water:
 $$2\text{K}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{KOH}(aq) + \text{H}_2(g)$$
 
 $$2\text{Na}(s) + 2\text{H}_2\text{O}(l) \rightarrow 2\text{NaOH}(aq) + \text{H}_2(g)$$
+- Ca 也能与冷水反应，但不如钠剧烈：反应中**产生气泡**（effervescence）、**固体逐渐溶解**（solid dissolves），用通用指示剂时**溶液变蓝**（solution turns blue，显碱性）：
+- Ca also reacts with cold water, but less vigorously than sodium: **effervescence** occurs, the **solid dissolves**, and the **solution turns blue** with universal indicator (alkaline):
 $$\text{Ca}(s) + 2\text{H}_2\text{O}(l) \rightarrow \text{Ca}(\text{OH})_2(aq) + \text{H}_2(g)$$
-- Mg 与冷水反应极慢（表面有保护性 $\text{MgO}$ 层），但热水可加速反应
-- Mg reacts very slowly with cold water (protective $\text{MgO}$ layer on surface), but hot water accelerates the reaction
-反应的剧烈程度取决于金属的**还原性强度**和**生成氢氧化物的溶解度**。$\text{Ca}(\text{OH})_2$ 微溶于水，会部分覆盖钙表面，因此钙与水的反应不如钠剧烈。
+- Mg 与冷水反应极慢（表面有保护性 $\text{MgO}$ 层），但热水可加速反应（拓展／选读；考纲只要求 Mg 与蒸汽）
+- Mg reacts very slowly with cold water (protective $\text{MgO}$ layer on surface), but hot water accelerates the reaction (Extension, optional; the syllabus requires Mg with steam only)
+反应的剧烈程度取决于金属的**还原性强度**和**生成氢氧化物的溶解度**。$\text{Ca}(\text{OH})_2$ 微溶于水，会部分覆盖钙表面，使反应比钠缓和。
 金属在反应性序列中越靠上，越容易失去电子，与水的反应就越剧烈。
-The vigor of reaction depends on the metal's **reducing strength** and the **solubility of the hydroxide formed**. $\text{Ca}(\text{OH})_2$ is slightly soluble in water and partially covers the calcium surface, making the reaction less violent than with sodium.
+The vigor of reaction depends on the metal's **reducing strength** and the **solubility of the hydroxide formed**. $\text{Ca}(\text{OH})_2$ is slightly soluble in water and partially covers the calcium surface, making the reaction less vigorous than with sodium.
 The further up the reactivity series a metal lies, the more readily it loses electrons, and the more vigorously it reacts with water.
 **与蒸汽反应**（中等活泼金属）：
 **With Steam** (moderately reactive metals):
 $$ \text{Mg}(s) + \text{H}_2\text{O}(g) \rightarrow \text{MgO}(s) + \text{H}_2(g) $$
 $$\text{Zn}(s) + \text{H}_2\text{O}(g) \rightarrow \text{ZnO}(s) + \text{H}_2(g)$$
+（Zn 与蒸汽为拓展／选读；考纲只要求 Mg 与蒸汽。）
+(Reaction of Zn with steam is extension, optional; the syllabus requires only Mg with steam.)
 在高温蒸汽中，能量足以破坏金属表面的氧化物层，使反应得以持续。
 At high temperatures, the energy is sufficient to break through the metal's surface oxide layer, allowing the reaction to continue.
 
 ### 9.1.7 金属与氧气的反应 (Reactions with Oxygen)
+*考纲 9.1.2(c)（Core）*
+
 金属在氧气中燃烧的剧烈程度和产物类型是其反应性的直接体现：
 The vigor and product type of metal combustion in oxygen directly reflect reactivity:
 - **极活泼金属**（K, Na）：剧烈燃烧，生成金属氧化物
@@ -125,17 +149,21 @@ The vigor and product type of metal combustion in oxygen directly reflect reacti
 $$2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$$
 发出耀眼白光，生成白色固体
 Emits brilliant white light, producing a white solid
+钙在氧气中燃烧发出**橙红色火焰**（orange-red）。
+Calcium burns in oxygen with an **orange-red flame**.
 - **中等活泼金属**（Zn, Fe）：在氧气中加热时反应：
 - **Moderately reactive metals** (Zn, Fe): React when heated in oxygen:
 $$3\text{Fe} + 2\text{O}_2 \rightarrow \text{Fe}_3\text{O}_4 \text{（四氧化三铁，铁在氧气中燃烧）}$$
 $$2\text{Zn} + \text{O}_2 \rightarrow 2\text{ZnO}$$
-- **不活泼金属**（Cu, Ag）：仅在高温下缓慢反应：
-- **Unreactive metals** (Cu, Ag): Only react slowly at high temperatures:
+- **不活泼金属**（Cu, Ag）：铜在加热时缓慢与氧气反应生成黑色 $\text{CuO}$；银在通常加热条件下不与氧气直接反应（$\text{Ag}_2\text{O}$ 受热反而分解）：
+- **Unreactive metals** (Cu, Ag): copper reacts slowly with oxygen on heating to form black $\text{CuO}$; silver does not react directly with oxygen under normal heating conditions ($\text{Ag}_2\text{O}$ decomposes on heating):
 $$2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$$
-- **极不活泼金属**（Au, Pt）：即使在高温下也不与氧气反应
-- **Extremely unreactive metals** (Au, Pt): Do not react with oxygen even at high temperatures
+- **极不活泼金属**（Au；Pt 为拓展／选读）：即使在高温下也不与氧气反应
+- **Extremely unreactive metals** (Au; Pt is extension, optional): Do not react with oxygen even at high temperatures
 
 ## 9.2 金属的用途及其物理性质依据 (Uses of Metals in Terms of Their Physical Properties)
+*考纲 9.2.1（Core）*
+
 - **铝——飞机制造**：因为其**密度低**。
 - **铝——架空电缆**：因为其**密度低**且**导电性好**。
 - **铝——食品容器**：因为其**耐腐蚀**。
@@ -148,35 +176,33 @@ $$2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$$
 ## 9.3 合金 (Alloys) 的结构与性质 (Alloys — Structure and Properties)
 
 ### 9.3.1 合金的定义与分类 (Definition and Classification of Alloys)
+*考纲 9.3.1（Core）*
+
 合金是一种**金属与其他元素（可以是金属或非金属）的混合物**，通常通过将各组分熔融后混合、冷却得到。
 An alloy is a **mixture of a metal with other elements (which can be metallic or non-metallic)** , typically produced by melting the components together and cooling.
-合金是**混合物**而非化合物——各组分之间没有固定的化学计量比。从结构上看它是**固溶体 (Solid Solution)**（或含少量金属间化合物相），在考纲层面一律按混合物处理。
-An alloy is not a compound—the components do not form a fixed stoichiometric ratio, nor do they form ionic or covalent bonds. An alloy is a **solid solution** or a mixture of **intermetallic compounds**.
+合金是**混合物**而非化合物——各组分之间没有固定的化学计量比。从结构上看它是**固溶体 (Solid Solution)**（或含少量金属间化合物相），在考纲层面一律按混合物处理。（拓展／选读：固溶体与金属间化合物的结构术语。）
+An alloy is a **mixture**, not a compound: the components do not have a fixed stoichiometric ratio. Structurally it is a **solid solution** (or contains small amounts of intermetallic phases); for syllabus purposes it is treated as a mixture. (Extension, optional: the terms solid solution and intermetallic phase.)
 
 ### 9.3.2 合金为什么更硬更强（syllabus 9.3.5）(Why Alloys Are Harder and Stronger)
+*考纲 9.3.2（Core）+ 9.3.5（Supplement）*
+
 在合金中，加入元素的原子与金属原子的**大小不同**，因此原子层**不能再相互滑过**。合金因此比纯金属**更硬、更强**，也更有用。
 In an alloy the atoms of the added element are of **different sizes** from those of the metal, so the layers of atoms **can no longer slide over each other**. The alloy is therefore **harder and stronger** than the pure metal, and is more useful.
 
 ### 9.3.3 典型合金的微观结构分析 (Microstructural Analysis of Typical Alloys)
+*考纲 9.3.1(a)(b) / 9.3.3（Core）*
+
 **黄铜 (Brass)**——铜与锌的合金；它比纯铜**更坚硬**，同时保持良好的延展性和抗腐蚀性。
 **Brass** — an alloy of copper and zinc; it is **harder** than pure copper while retaining good ductility and corrosion resistance.
-**不锈钢 (Stainless Steel)**——Fe + Cr + Ni + C 的合金：
-- 纯铁暴露在空气中会生锈（形成松散的水合 $\text{Fe}_2\text{O}_3$，不保护内部）
+**不锈钢 (Stainless Steel)**——Fe + Cr + Ni + C 的合金（以下 Cr₂O₃ 膜、10.5% Cr、碳化物等细节为拓展／选读）：
+- 纯铁暴露在空气中会生锈（形成松散、片状的水合 $\text{Fe}_2\text{O}_3\cdot x\text{H}_2\text{O}$，不保护内部）
 - 加入 Cr（至少 10.5%）后，Cr 在表面优先形成一层致密的、自修复的 $\text{Cr}_2\text{O}_3$ 薄膜
 - 这层氧化膜极薄（仅几纳米）、透明、与基底结合牢固，能**有效阻挡 O₂ 和 H₂O** 扩散到内部
 - Ni 的加入进一步增强了抗腐蚀性和可加工性
 - C 的加入增加了硬度（形成碳化物）
 - 因此不锈钢既**坚硬又耐腐蚀**
 - 因为既坚硬又耐锈蚀，不锈钢用于制造**餐具 (cutlery)**
-
-### 9.3.4 如何识读合金结构示意图 (Reading Diagrams of Alloy Structure)
-
-示意图用圆圈表示原子层。区分要点只有两条：
-- **纯金属**：所有圆圈**大小相同**、排列成**规则的行**；原子层可以滑动，因此较软、易延展。
-- **合金**：圆圈**大小不同**（加入元素的原子尺寸不同）；原子层被扭曲，**不能再相互滑过**，因此更硬更强。
-
-因此，当题目给出一组点阵示意图时，**原子大小不止一种、排列被扰乱**的那幅是合金；**只有一种原子、排列整齐**的那幅是纯金属。
-**Stainless Steel** — Alloy of Fe + Cr + Ni + C:
+**Stainless Steel** — Alloy of Fe + Cr + Ni + C (the Cr₂O₃ film, 10.5% Cr and carbide details below are extension, optional):
 - Pure iron rusts when exposed to air (forms loose, flaky $\text{Fe}_2\text{O}_3\cdot x\text{H}_2\text{O}$ that does not protect the interior)
 - Adding Cr (at least 10.5%) causes Cr to preferentially form a dense, self-repairing $\text{Cr}_2\text{O}_3$ film on the surface
 - This oxide film is extremely thin (only a few nanometers), transparent, firmly bonded to the substrate, and effectively **blocks O₂ and H₂O** from diffusing inward
@@ -185,15 +211,34 @@ In an alloy the atoms of the added element are of **different sizes** from those
 - Consequently, stainless steel is both **hard and corrosion-resistant**
 - Because it is hard and resistant to rusting, stainless steel is used in **cutlery**
 
+### 9.3.4 如何识读合金结构示意图 (Reading Diagrams of Alloy Structure)
+*考纲 9.3.4（Core）*
+
+示意图用圆圈表示原子层。区分要点只有两条：
+- **纯金属**：所有圆圈**大小相同**、排列成**规则的行**；原子层可以滑动，因此较软、易延展。
+- **合金**：圆圈**大小不同**（加入元素的原子尺寸不同）；原子层被扭曲，**不能再相互滑过**，因此更硬更强。
+
+因此，当题目给出一组点阵示意图时，**原子大小不止一种、排列被扰乱**的那幅是合金；**只有一种原子、排列整齐**的那幅是纯金属。
+
+A diagram of a metal or alloy shows the atoms as circles packed in layers. Two features are used to tell them apart:
+- **Pure metal**: all the circles are the **same size** and are arranged in **regular rows**; the layers can slide, so the metal is soft and malleable.
+- **Alloy**: the circles are of **different sizes** (the added element is a different atom); the layers are distorted and **can no longer slide over each other**, so the alloy is harder and stronger.
+
+So when a question shows several lattice diagrams, the alloy is the one with **more than one size of atom** (and a disrupted, less regular pattern); the pure metal is the one with a single size of atom in neat layers.
+
 ## 9.4 反应性序列 (Reactivity Series) 的原理及深层解释 (The Reactivity Series — Principles and Deep Explanations)
 
 ### 9.4.1 反应性序列的完整列表 (The Complete Reactivity Series)
+*考纲 9.4.1（Core）*
+
 钾 K > 钠 Na > 钙 Ca > 镁 Mg > 铝 Al > 碳 C > 锌 Zn > 铁 Fe > 氢 H > 铜 Cu > 银 Ag > 金 Au
 $$\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \text{Zn} > \text{Fe} > \text{H} > \text{Cu} > \text{Ag} > \text{Au}$$
 这个序列中值得注意的是**碳 (C) 和氢 (H)** 也被包含在内。碳不作为金属出现，但在金属提取中作为重要的**还原剂**使用；氢则为判断金属能否与酸反应提供参考线。
 It is notable that **carbon (C)** and **hydrogen (H)** are also included. Carbon is not a metal but serves as an important **reducing agent** in metal extraction; hydrogen provides the reference line for determining whether a metal can react with acids.
 
 ### 9.4.2 相对反应性——形成正离子的倾向 (Relative Reactivity — The Tendency to Form Positive Ions)
+*考纲 9.4.3（Core）+ 9.4.4（Supplement）*
+
 金属的相对反应性可以用其**形成正离子的倾向**来描述：金属越容易失去外层电子形成阳离子，反应性就越强。
 The relative reactivity of a metal can be described in terms of its **tendency to form positive ions**: the more readily a metal loses its outer electron(s) to form a cation, the more reactive it is.
 - **碱金属（K、Na 等）**：唯一的价电子离核很远、极易失去，金属键又弱 → **反应性极强**
@@ -204,6 +249,8 @@ The relative reactivity of a metal can be described in terms of its **tendency t
 - **Less reactive metals (Cu, Ag, Au)**: their cations form only with difficulty → **very low reactivity**
 因此，较活泼的金属可以把较不活泼的金属从其盐溶液中**置换**出来（见附录 A）。
 A more reactive metal therefore **displaces** a less reactive metal from a solution of its ions (see the Appendix).
+以 $\text{MgSO}_4$ 溶液为例：位于 Mg 之上的 K、Na、Ca 比 Mg 更活泼（在水溶液中会优先与水反应）；位于 Mg 之下的 Zn、Fe、Cu、Ag 不能把 $\text{Mg}^{2+}$ 置换为 Mg。
+For $\text{MgSO}_4$ solution: K, Na and Ca lie above Mg and are more reactive (in aqueous solution they react with water first); Zn, Fe, Cu and Ag lie below Mg and cannot displace $\text{Mg}^{2+}$ to form Mg.
 
 **由实验结果排反应性。** 表中“有”表示行中的金属能从列中的溶液置换出另一种金属；“—”表示未测。
 
@@ -216,6 +263,8 @@ A more reactive metal therefore **displaces** a less reactive metal from a solut
 X 置换 Y，Y 置换 Z，所以 X > Y > Z。两条证据已足够排序。若各溶液的盐不同，应选都能溶解的盐，并用相同条件比较。
 
 ### 9.4.3 铝的"表观不反应性"及其本质 (Aluminum's "Apparent Unreactivity" and Its Essence)
+*考纲 9.4.5（Supplement）*
+
 铝在反应性序列中位于镁和锌之间，是相当活泼的金属。但我们在日常经验中观察到铝似乎不与水或稀酸发生明显反应，甚至可以用铝锅烧水而不被腐蚀。
 Aluminum sits between magnesium and zinc in the reactivity series, making it a fairly reactive metal. Yet in everyday experience, we observe that aluminum does not appear to react noticeably with water or dilute acids—we can even cook with aluminum pots without them corroding.
 这种**表观不反应性 (Apparent Unreactivity)** 的根源在于**铝表面有一层致密的氧化铝 ($\text{Al}_2\text{O}_3$) 保护膜**。
@@ -236,35 +285,39 @@ When fresh aluminum is exposed to air, a layer of $\text{Al}_2\text{O}_3$ approx
 4. **Self-repairing**—if the surface is scratched, the exposed fresh aluminum immediately forms a new oxide layer
 5. **Protective under ordinary conditions**. Acids or alkalis can dissolve the oxide layer under suitable conditions.
 这层氧化膜使铝在**实际应用**中具有极好的抗腐蚀性，尽管从热力学角度看铝应非常活泼。只有当这层氧化膜被破坏（如与强碱反应）时，铝才会展现出其真实的活泼性质。
-This oxide layer gives aluminum excellent **practical corrosion resistance**, despite being thermodynamically quite reactive. Only when this oxide layer is compromised (e.g., by treating with HgCl₂ to form an aluminum amalgam, or by reaction with strong alkali) does aluminum reveal its true reactive nature.
+This oxide layer gives aluminum excellent **practical corrosion resistance**, despite being thermodynamically quite reactive. Only when this oxide layer is removed (e.g. by reaction with strong alkali) does aluminum reveal its true reactive nature.
 
-**题设变化。** 如果铝片放入锌盐溶液后先无明显变化，氧化铝表层阻碍了溶液与金属铝接触。题目若说明该层后来被去除，裸露的铝可以失去电子，溶液中的 Zn²⁺ 得到电子并析出锌。用活泼性判断能否置换，用表面状态解释为什么开始时观察不到。
+**题设变化。** 如果铝片放入锌盐溶液后先无明显变化，氧化铝表层阻碍了溶液与金属铝接触。题目若说明该层后来被去除，裸露的铝可以失去电子，溶液中的 Zn²⁺ 得到电子并析出锌。用活泼性判断能否置换，用表面状态解释为什么开始时观察不到。例如 0620/43 Oct–Nov 2025 Q3(b)：除去氧化膜后，铝与锌盐溶液中的 $\text{Zn}^{2+}$ 发生置换：$2\text{Al} + 3\text{Zn}^{2+} \rightarrow 2\text{Al}^{3+} + 3\text{Zn}$。
 
 ## 9.5 金属的腐蚀与防护 (Corrosion of Metals and Its Prevention)
+*考纲 9.5.1 / 9.5.2 / 9.5.3（Core）*
 
-**Core。** 铁和钢生锈需要氧气和水，生成水合氧化铁(III)。油漆、油脂和塑料膜通过隔绝氧气或水防锈。
+**Core。** 铁和钢生锈需要同时接触氧气（空气）和水，生成水合氧化铁(III)（$\text{Fe}_2\text{O}_3\cdot x\text{H}_2\text{O}$）。油漆、油脂和塑料膜通过隔绝氧气或水防锈。
 
 ### 9.5.1 选读 · 铁生锈的电化学机理 (The Electrochemical Mechanism of Rusting)
+*考纲 9.5.1（Core）；电化学机理属拓展／选读*
+
 **生锈 (Rusting)** 特指铁和钢的腐蚀过程，与其他金属（如铜生绿锈、铝生氧化膜）的腐蚀有本质区别。铁锈的结构松散、多孔、吸水，因此**不能保护内部金属**，反而会持续吸收水分和氧气，使腐蚀不断向内部扩展。
 **Rusting** specifically refers to the corrosion of iron and steel, which is fundamentally different from corrosion of other metals (such as copper turning green or aluminum forming an oxide layer). Rust has a loose, porous, water-absorbing structure that **cannot protect the underlying metal**; instead, it continuously absorbs moisture and oxygen, allowing corrosion to spread progressively inward.
 生锈是一个**电化学过程**：当铁表面同时存在氧气和水时，铁在阳极区失去电子（$\text{Fe} \rightarrow \text{Fe}^{2+} + 2e^-$），氧气和水在阴极区获得电子（$\text{O}_2 + 2\text{H}_2\text{O} + 4e^- \rightarrow 4\text{OH}^-$）。生成的 $\text{Fe}^{2+}$ 再与 $\text{OH}^-$ 结合为 $\text{Fe}(\text{OH})_2$，并进一步被氧化：
 $$4\text{Fe}(\text{OH})_2(s) + \text{O}_2(g) + 2\text{H}_2\text{O}(l) \rightarrow 4\text{Fe}(\text{OH})_3(s)$$
 
 生成的 $\text{Fe}(\text{OH})_3$ 随后逐渐失水，得到铁锈：
+The $\text{Fe}(\text{OH})_3$ then gradually loses water, giving rust:
 铁锈是**水合氧化铁(III)**，其化学式可写作 $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$，其中 $x$ 的值不定（取决于环境湿度），通常介于 1 到 3 之间。
 Rust is **hydrated iron(III) oxide**, and its formula can be written as $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$, where $x$ is variable (dependent on environmental humidity), typically between 1 and 3.
-生锈需要**同时具备三个条件**：
-1. **铁**（或含铁的合金钢）
-2. **氧气**（空气中的 $\text{O}_2$）
-3. **水**（液态水或高湿度环境中的水蒸气）
-Rusting requires **three conditions simultaneously**:
-1. **Iron** (or iron-containing steel)
-2. **Oxygen** (from air)
-3. **Water** (liquid water or water vapor in high-humidity environments)
+生锈需要**同时满足两个条件**（铁是反应物，不是条件之一）：
+1. **氧气**（空气中的 $\text{O}_2$）
+2. **水**（液态水或高湿度环境中的水蒸气）
+Rusting requires **two conditions to be met simultaneously** (iron is the reactant, not a condition):
+1. **Oxygen** (from air)
+2. **Water** (liquid water or water vapor in high-humidity environments)
 缺一不可。这就是为什么完全干燥的沙漠环境中铁器可以千年不锈，而完全浸没在除氧水中的铁也不会生锈。
 None can be omitted. This explains why iron objects can remain rust-free for millennia in completely dry desert environments, and why iron fully immersed in deoxygenated water does not rust either.
 
 ### 9.5.2 屏障法的原理及局限性 (The Principle and Limitations of Barrier Methods)
+*考纲 9.5.2 / 9.5.3（Core）*
+
 **屏障法 (Barrier Methods)** 通过在铁表面覆盖一层保护层，**物理隔绝氧气和水**，是目前最常用也最经济的防锈方法。
 **Barrier Methods** involve covering the iron surface with a protective layer that **physically excludes oxygen and water**. These are the most common and economical anti-rust methods.
 常见屏障层：
@@ -281,6 +334,7 @@ Common barrier coatings:
 The fundamental limitation of barrier methods: **Once the barrier layer is damaged, protection is immediately lost, and the damaged area may experience accelerated corrosion due to electrochemical effects.**
 
 ### 9.5.3 镀锌与牺牲保护的电化学原理 (The Electrochemical Principle of Galvanizing and Sacrificial Protection)
+*考纲 9.5.4 / 9.5.5（Supplement）*
 
 **Supplement · 先看涂层是否完整。** 完整锌层能隔绝氧气和水。锌层划伤后，只要剩余的锌与铁仍接触，锌比铁活泼而优先失电子，铁得到牺牲保护。题目给的是接在船体上的镁块，写镁比铁活泼、镁优先失电子即可，镁块无需覆盖船体。参照 0620/43 May–June 2024 Q6(c)。
 **镀锌 (Galvanising)** 是在铁表面镀上一层锌的防锈方法，它结合了**屏障法**和**电化学保护**两种机制，是目前最有效的防锈方法之一。
@@ -304,46 +358,58 @@ This is the essence of **Sacrificial Protection**: using a more reactive metal (
 4. Zinc forms a protective basic zinc carbonate layer in air, keeping its corrosion rate manageable
 
 ### 9.5.4 反应性序列在腐蚀防护中的核心地位 (The Central Role of the Reactivity Series in Corrosion Prevention)
+*考纲 9.5.4 / 9.5.5（Supplement）*
+
 所有电化学腐蚀防护方法的理论基础都是**反应性序列**：
 All electrochemical corrosion prevention methods are theoretically based on the **reactivity series**:
 - **锌保护铁**：锌在反应性序列中位于铁之上 → 锌优先被腐蚀 → 铁被保护
-- **镁保护铁**：镁比锌更活泼，在极端环境中（如海水中的船体、地下管道）提供更强的保护
-- **锡不能保护铁**：锡在反应性序列中位于铁之下（锡不如铁活泼），因此当镀锡铁（马口铁）破损时，铁反而会**加速腐蚀**（铁成为阳极，锡成为阴极）
+- **镁保护铁**（拓展／选读）：镁比锌更活泼，在极端环境中（如海水中的船体、地下管道）提供更强的保护
+- **锡不能保护铁**（拓展／选读）：锡在反应性序列中位于铁之下（锡不如铁活泼），因此当镀锡铁（马口铁）破损时，铁反而会**加速腐蚀**（铁成为阳极，锡成为阴极）
 - **Zinc protects iron**: Zn is above Fe in the reactivity series → Zn corrodes preferentially → Fe is protected
-- **Magnesium protects iron**: Mg is even more reactive than Zn, providing stronger protection in extreme environments (e.g., ships' hulls in seawater, underground pipelines)
-- **Tin cannot protect iron**: Sn is below Fe in the reactivity series (Sn is less reactive than Fe), so when tin-plated iron (tinplate) is damaged, the iron **corrodes faster** (Fe becomes the anode, Sn becomes the cathode)
+- **Magnesium protects iron** (Extension, optional): Mg is even more reactive than Zn, providing stronger protection in extreme environments (e.g., ships' hulls in seawater, underground pipelines)
+- **Tin cannot protect iron** (Extension, optional): Sn is below Fe in the reactivity series (Sn is less reactive than Fe), so when tin-plated iron (tinplate) is damaged, the iron **corrodes faster** (Fe becomes the anode, Sn becomes the cathode)
 这揭示了反应性序列在材料科学中的实际应用价值：**选择何种金属作为保护层，取决于被保护金属在序列中的位置**。
 This reveals the practical value of the reactivity series in materials science: **The choice of which metal to use as a protective layer depends on the protected metal's position in the series.**
 
 ## 9.6 金属的提取 (Extraction of Metals)
 
 ### 9.6.1 提取方法与反应性序列的对应关系 (The Correspondence Between Extraction Method and the Reactivity Series)
+*考纲 9.6.1（Core）*
+
 金属在自然界中的存在形式和提取方法，完全由其在反应性序列中的位置决定：
 The form in which a metal occurs naturally and the method by which it is extracted depend entirely on its position in the reactivity series:
 
 | 反应性 | 在自然界中存在形式 | 提取方法 | 例子 |
 |--------|-------------------|---------|------|
-| 极低 (Au, Ag) | 游离态（单质形式） | 物理分离 | 淘金 |
-| 较低 (Cu, Hg) | 化合物形式（硫化物、氧化物） | 加热/煅烧还原 | 铜的冶炼 |
-| 中等 (Zn, Fe, Pb) | 化合物形式（氧化物、碳酸盐） | **碳还原** | 高炉炼铁 |
+| 极低 (Au) | 游离态（单质形式） | 物理分离 | 淘金 |
+| 极低 (Ag) | 化合物形式（主要为硫化物 Ag₂S、氯化物 AgCl） | 化学提取/还原 | 银的提取 |
+| 较低 (Cu, Hg*) | 化合物形式（硫化物、氧化物） | 加热/煅烧还原 | 铜的冶炼 |
+| 中等 (Zn, Fe, Pb*) | 化合物形式（主要为硫化物 ZnS、PbS；铁主要为氧化物 Fe₂O₃） | 焙烧成氧化物后用**碳还原** | 高炉炼铁 |
 | 较高 (Mg, Al) | 化合物形式（氧化物、氯化物） | **电解熔融态** | 电解炼铝 |
 | 极高 (Na, K, Ca) | 化合物形式（氯化物、碳酸盐） | **电解熔融态** | 电解熔融 NaCl 制钠 |
 
+\* Hg、Pb 不在考纲 9.4.1 的活动性序列中，仅为拓展示例。
+
 | Reactivity | Natural Form | Extraction Method | Example |
 |------------|-------------|------------------|---------|
-| Very low (Au, Ag) | Native (elemental form) | Physical separation | Gold panning |
-| Low (Cu, Hg) | Compounds (sulfides, oxides) | Heating/roasting reduction | Copper smelting |
-| Moderate (Zn, Fe, Pb) | Compounds (oxides, carbonates) | **Reduction with carbon** | Blast furnace (iron) |
+| Very low (Au) | Native (elemental form) | Physical separation | Gold panning |
+| Very low (Ag) | Compounds (mainly sulfide Ag₂S, chloride AgCl) | Chemical extraction/reduction | Silver extraction |
+| Low (Cu, Hg*) | Compounds (sulfides, oxides) | Heating/roasting reduction | Copper smelting |
+| Moderate (Zn, Fe, Pb*) | Compounds (mainly sulfides ZnS and PbS; iron mainly as oxide Fe₂O₃) | Roasting to oxide then **reduction with carbon** | Blast furnace (iron) |
 | High (Mg, Al) | Compounds (oxides, chlorides) | **Electrolysis of molten compounds** | Aluminum smelting |
 | Very high (Na, K, Ca) | Compounds (chlorides, carbonates) | **Electrolysis of molten compounds** | Sodium from molten NaCl |
+
+\* Hg and Pb are not in the syllabus 9.4.1 reactivity series and are extension examples only.
+
 这个对应关系的本质是**能量**问题。反应性越强的金属，其化合物越稳定，需要越多的能量才能将其还原为单质。碳还原（化学还原法）的能量来自于碳的燃烧；电解法则使用电能，能提供更大的能量输入。
 The essence of this correspondence is **energy**. The more reactive a metal, the more stable its compounds, and the more energy is required to reduce them to the elemental state. Carbon reduction (chemical reduction) obtains its energy from burning carbon; electrolysis uses electrical energy, which can provide a much greater energy input.
 
 ### 9.6.2 高炉炼铁——Syllabus 要求的五个过程 (Blast Furnace Iron Extraction — The Five Required Processes)
+*考纲 9.6.2（Core）+ 9.6.4（Supplement）*
 
 **Core · 先按作用读图。** 焦炭燃烧供热并生成 CO₂，焦炭再与 CO₂ 反应生成 CO。CO 还原赤铁矿中的氧化铁(III)。除杂是另一条路线，石灰石受热先分解成氧化钙和二氧化碳，氧化钙再与二氧化硅生成炉渣。Supplement 把这五步各写成配平的符号方程式。答“为什么加石灰石”时，从生成氧化钙写到除去二氧化硅。参照 0620/43 May–June 2024 Q6(a)(iv)。
 
-**练习**　举出两种从高炉顶部排出的气体。氮气来自鼓入的热空气，二氧化碳可由一氧化碳还原氧化铁产生。
+**练习**　举出两种从高炉顶部排出的气体。（0620/41 May–June 2024 Q6(a)(v)；评分接受氮气、二氧化碳或氩气中任意两种。）氮气来自鼓入的热空气，二氧化碳可由一氧化碳还原氧化铁产生。
 
 1. **焦炭（碳）燃烧** —— 焦炭在鼓入的热空气中燃烧，**提供热量**并生成二氧化碳：
    $$\text{C}(s) + \text{O}_2(g) \rightarrow \text{CO}_2(g)$$
@@ -359,6 +425,7 @@ The essence of this correspondence is **energy**. The more reactive a metal, the
 
 5. **炉渣的生成** —— 生成的氧化钙把杂质二氧化硅转化为硅酸钙，浮在铁水之上并被排出：
    $$\text{CaO}(s) + \text{SiO}_2(s) \rightarrow \text{CaSiO}_3(l)$$
+   这一步属于**酸碱反应 (acid-base reaction)**：酸性氧化物 $\text{SiO}_2$ 与碱性氧化物 CaO 反应生成盐 $\text{CaSiO}_3$。
 
 还原出来的铁在炉内温度下为液态，从炉底排出；其中含有一定量溶解的碳（**生铁**）。
 
@@ -378,6 +445,7 @@ The essence of this correspondence is **energy**. The more reactive a metal, the
 
 5. **Formation of slag** — the calcium oxide produced removes the silica ($\text{SiO}_2$) impurity as calcium silicate, which floats on the molten iron and is tapped off separately:
    $$\text{CaO}(s) + \text{SiO}_2(s) \rightarrow \text{CaSiO}_3(l)$$
+   This step is an **acid-base reaction**: the acidic oxide $\text{SiO}_2$ reacts with the basic oxide CaO to form the salt $\text{CaSiO}_3$.
 
 The iron produced is molten at the temperature of the furnace and is tapped off from the bottom; it contains some dissolved carbon (**pig iron**).
 
@@ -397,13 +465,17 @@ Uses of slag: although it is a "waste product" of ironmaking, slag can be used i
                 └────────────┘
 ~~~
 
-赤铁矿是矿石，氧化铁(III)是其中被还原的化合物，一氧化碳是气态还原剂。用两条式子解释石灰石除杂时，先写 CaCO₃ → CaO + CO₂，再写 CaO + SiO₂ → CaSiO₃。
+赤铁矿是矿石，氧化铁(III)是其中被还原的化合物，一氧化碳是气态还原剂。用两条式子解释石灰石除杂时，先写 CaCO₃ → CaO + CO₂（热分解），再写 CaO + SiO₂ → CaSiO₃（酸碱反应）。
 
 ### 9.6.3 铝的电解提取——能量与材料的挑战 (Electrolytic Extraction of Aluminum — Energy and Material Challenges)
+*考纲 9.6.3（Core）+ 9.6.5（Supplement）*
 
 **Core → Supplement。** 先答“铝土矿是矿石，铝用电解提取”。再区分冰晶石和碳阳极的作用：冰晶石使混合物可在更低温度下电解；氧化物离子在阳极失电子形成氧，氧与碳反应消耗阳极。若要求半方程，先写离子和产物，再用电子配电荷。参照 0620/22 Oct–Nov 2024 Q26。
-铝是地壳中含量最丰富的金属元素（约 8% 的土壤），但直到 1886 年 Hall-Héroult 法发明之前，铝一直比黄金还贵。核心难点在于：**铝的反应性极强，无法用碳还原其氧化物**。
-Aluminum is the most abundant metallic element in the Earth's crust (about 8% of soil), yet before the Hall-Héroult process was developed in 1886, aluminum was more expensive than gold. The core difficulty is: **aluminum is too reactive to be reduced from its oxide by carbon.**
+
+> **拓展／选读 (Extension, optional)。** 本节中 Hall–Héroult 历史背景及 2072°C、950°C 等具体数值超出考纲要求，仅供理解。
+
+铝是地壳中含量最丰富的金属元素（约占地壳质量的 8%），但直到 1886 年 Hall–Héroult 法发明之前，铝一直比黄金还贵。核心难点在于：**铝的反应性极强，无法用碳还原其氧化物**。
+Aluminum is the most abundant metallic element in the Earth's crust (about 8% of the Earth's crust by mass), yet before the Hall–Héroult process was developed in 1886, aluminum was more expensive than gold. The core difficulty is: **aluminum is too reactive to be reduced from its oxide by carbon.**
 **矿石**：铝的主要矿石是**铝土矿 (Bauxite)**，主要成分为 $\text{Al}_2\text{O}_3 \cdot x\text{H}_2\text{O}$（水合氧化铝）。铝土矿通常混有 $\text{Fe}_2\text{O}_3$ 和 $\text{SiO}_2$ 等杂质。
 **Ore**: The main ore of aluminum is **bauxite**, with the main component being $\text{Al}_2\text{O}_3 \cdot x\text{H}_2\text{O}$ (hydrated aluminum oxide). Bauxite typically contains $\text{Fe}_2\text{O}_3$ and $\text{SiO}_2$ as impurities.
 **冰晶石的作用**：纯净的 $\text{Al}_2\text{O}_3$ 的熔点极高（2072°C），直接熔融电解在能量上不现实。因此将 $\text{Al}_2\text{O}_3$ 溶解在熔融的**冰晶石 ($\text{Na}_3\text{AlF}_6$)** 中，形成熔融混合物。这个混合物：
@@ -456,11 +528,11 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 | 默写活动性序列（含 C 与 H） | 写出活动性序列的顺序 |
 | 由与酸或水的反应结果排活动性 | 描述与冷水、水蒸气、稀盐酸的反应；由序列位置解释 |
 | 能否发生置换反应 | 用生成正离子的倾向解释与金属离子溶液（Mg、Zn、Fe、Cu、Ag）的置换 |
-| — | 用氧化膜解释铝表面看似不活泼 |
+| 铝的氧化膜：解释铝为何看似不活泼（氧化膜的作用） | 用氧化膜解释铝表面看似不活泼 |
 | 由活动性选择冶炼方法 | 描述由矿石获取金属的难易与序列位置的关系 |
 | 高炉：各阶段 | 描述各阶段；写出五个方程式 |
 | 铝：铝土矿与电解 | 冰晶石的作用、碳阳极为何需更换、两极的半反应式 |
-| 由图示识别合金；性质与用途的联系 | 定义合金；解释合金更硬的原因（原子大小不同、层不能滑动） |
+| 由图示识别合金；用原子大小不同、层不能滑动解释合金更硬（结构解释考在 P2）；性质与用途的联系 | 定义合金；说明合金比纯金属更硬、更强、更有用；合金的性质与用途 |
 | 生锈的条件 | 生锈需要空气（氧气）与水；生成水合氧化铁(III) |
 | 隔离法与电化学保护 | 隔离层法；镀锌；牺牲阳极保护（活动性序列与失电子） |
 
@@ -475,7 +547,7 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 
 **实验原理**：在反应性序列中，位于上方的金属可以将位于下方的金属从其盐溶液中**置换**出来。反应进行的程度和速率反映了金属反应性的差异。
 
-**装置**：试管×6、镊子、砂纸、$\text{CuSO}_4$ 溶液、$\text{FeSO}_4$ 溶液、$\text{ZnSO}_4$ 溶液、$\text{AgNO}_3$ 溶液、锌片、铁片、铜片、银片
+**装置**：试管×6、镊子、砂纸、$\text{CuSO}_4$ 溶液、$\text{FeSO}_4$ 溶液、$\text{ZnSO}_4$ 溶液、$\text{MgSO}_4$ 溶液、$\text{AgNO}_3$ 溶液、镁条、锌片、铁片、铜片、银片
 
 **详细步骤与观察记录**：
 
@@ -487,12 +559,15 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 | 4 | 将铜片放入 $\text{AgNO}_3$ 溶液中 | 铜片表面出现**银白色固体**；溶液逐渐变蓝 | Cu > Ag（Cu 置换出 Ag，生成 $\text{Cu}^{2+}$ 使溶液变蓝）|
 | 5 | 将锌片放入 $\text{FeSO}_4$ 溶液中 | 锌片表面出现灰黑色固体 | Zn > Fe（Zn 置换出 Fe）|
 | 6 | 将锌片放入 $\text{AgNO}_3$ 溶液中 | 锌片表面出现大量银白色固体（银树）| Zn > Ag（Zn 置换出 Ag，反应剧烈）|
-| 7 | 将镁条放入 $\text{ZnSO}_4$ 溶液中 | 缓慢出现灰黑色固体；反应明显不如 Zn + $\text{CuSO}_4$ 剧烈 | Mg > Zn（Mg 置换出 Zn）|
+| 7 | 将镁条放入 $\text{ZnSO}_4$ 溶液中 | 迅速出现灰黑色固体（析出锌）；反应较剧烈并放热，比 Zn + $\text{CuSO}_4$ 更剧烈 | Mg > Zn（Mg 置换出 Zn）|
 | 8 | 将镁条放入 $\text{FeSO}_4$ 溶液中 | 出现灰黑色固体，试管发热 | Mg > Fe（Mg 置换出 Fe）|
+| 9 | 将锌片放入 $\text{MgSO}_4$ 溶液中 | **无明显变化**（无固体析出，溶液颜色不变）| Zn < Mg（Zn 不能置换 Mg）|
+
+**关于 Mg²⁺ 的置换：** 位于 Mg 之上的 K、Na、Ca 比 Mg 更活泼（在水溶液中会优先与水反应）；位于 Mg 之下的 Zn、Fe、Cu、Ag 不能把 $\text{Mg}^{2+}$ 置换为 Mg。
 
 **基于实验现象构建的反应性序列**：
 
-$$ \text{Zn} > \text{Fe} > \text{Cu} > \text{Ag} $$
+$$ \text{Mg} > \text{Zn} > \text{Fe} > \text{Cu} > \text{Ag} $$
 
 **离子方程式的写法**（以实验 1 为例）：
 
@@ -517,8 +592,8 @@ $$ \text{Zn} > \text{Fe} > \text{Cu} > \text{Ag} $$
 **实验结论**：
 
 铁生锈需要**同时满足**两个条件：
-1. **水**（$\text{H}_2\text{O}$）的存在
-2. **氧气**（$\text{O}_2$）的存在
+1. **氧气**（$\text{O}_2$）的存在
+2. **水**（$\text{H}_2\text{O}$）的存在
 
 **对照实验的妙用**：
 - 试管 2 中的油层——阻止空气中的氧气溶于水中
@@ -533,7 +608,7 @@ $$ \text{Zn} > \text{Fe} > \text{Cu} > \text{Ag} $$
 **反应通式**：$\text{M}(s) + 2\text{H}^+(aq) \rightarrow \text{M}^{2+}(aq) + \text{H}_2(g)$（二价金属）
 $2\text{M}(s) + 2\text{H}^+(aq) \rightarrow 2\text{M}^+(aq) + \text{H}_2(g)$（一价金属）
 
-**操作**：取四支试管，各加入 5 cm³ 稀 $\text{HCl}$（约 1.0 mol/dm³），分别加入等量（约 1 cm 长）的镁条、锌粒、铁片、铜片，观察气泡产生的速率。
+**操作**：取四支试管，各加入 5 cm³ 稀 $\text{HCl}$（约 1.0 mol/dm³），分别加入等量（约 1 cm 长）的镁条、锌粒、铁片、铜片，观察气泡产生的速率。（注意：镁条、锌粒、铁片、铜片形态不同，“约 1 cm 长”并不等同物质的量或表面积；严格比较时应控制金属的摩尔量与表面积相同。）
 
 **记录**：
 
@@ -555,6 +630,8 @@ $$ \text{Al}_2\text{O}_3 + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2
 $$ 2\text{Al} + 6\text{H}^+ \rightarrow 2\text{Al}^{3+} + 3\text{H}_2 $$
 
 ### D. 碱金属与水的反应演示实验
+
+> **拓展／选读 (Extension, optional)。** 本实验中的 Li 不在考纲 9.4.2 的活动性序列列表中，碱金属递变属 Topic 8 内容；考纲只要求 K、Na、Ca 与冷水反应。
 
 **实验目的**：观察 Li、Na、K 与水反应的剧烈程度，验证反应性向下递增的规律。
 
