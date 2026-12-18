@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 154" width="480" height="154" role="img" aria-labelledby="title">
+  <title id="title">Completed MgF₂ dot-and-cross diagram with two shells per ion</title>
+  <defs>
+    <style>
+      .atom { fill: #172c35; font: 17px sans-serif; text-anchor: middle; }
+      .charge { fill: #172c35; font: 600 17px sans-serif; }
+    </style>
+    <g id="shells" fill="none" stroke="#354b56" stroke-width="1.5">
+      <circle r="48"/>
+      <circle r="19"/>
+      <path d="M -49 -57 H -58 V 57 H -49 M 49 -57 H 58 V 57 H 49"/>
+    </g>
+    <circle id="dot" r="2.6" fill="#172c35"/>
+    <g id="cross">
+      <circle r="4" fill="#fff"/>
+      <path d="M -3 -3 L 3 3 M -3 3 L 3 -3" fill="none" stroke="#172c35" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+    <g id="fluorine">
+      <use href="#shells"/>
+      <text class="atom" y="6">F</text>
+      <text class="charge" x="64" y="-43">−</text>
+      <use href="#dot" x="-19"/>
+      <use href="#dot" x="19"/>
+      <use href="#dot" x="-4.5" y="-47.8"/>
+      <use href="#dot" x="4.5" y="-47.8"/>
+      <use href="#dot" x="-4.5" y="47.8"/>
+      <use href="#dot" x="4.5" y="47.8"/>
+      <use href="#dot" x="-47.8" y="-4.5"/>
+      <use href="#dot" x="47.8" y="-4.5"/>
+    </g>
+  </defs>
+  <rect width="480" height="154" rx="8" fill="#fff"/>
+  <g transform="translate(72 77)" aria-label="F⁻">
+    <use href="#fluorine"/>
+    <use href="#dot" x="-47.8" y="4.5"/>
+    <use href="#cross" x="47.8" y="4.5"/>
+  </g>
+  <g transform="translate(231 77)" aria-label="Mg²⁺">
+    <use href="#shells"/>
+    <text class="atom" y="6">Mg</text>
+    <text class="charge" x="64" y="-43">2+</text>
+    <use href="#cross" x="-19"/>
+    <use href="#cross" x="19"/>
+    <use href="#cross" x="-4.5" y="-47.8"/>
+    <use href="#cross" x="4.5" y="-47.8"/>
+    <use href="#cross" x="-4.5" y="47.8"/>
+    <use href="#cross" x="4.5" y="47.8"/>
+    <use href="#cross" x="-47.8" y="-4.5"/>
+    <use href="#cross" x="-47.8" y="4.5"/>
+    <use href="#cross" x="47.8" y="-4.5"/>
+    <use href="#cross" x="47.8" y="4.5"/>
+  </g>
+  <g transform="translate(390 77)" aria-label="F⁻">
+    <use href="#fluorine"/>
+    <use href="#cross" x="-47.8" y="4.5"/>
+    <use href="#dot" x="47.8" y="4.5"/>
+  </g>
+</svg>
