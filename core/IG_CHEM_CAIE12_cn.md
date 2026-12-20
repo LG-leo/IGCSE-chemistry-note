@@ -4,7 +4,7 @@
 
 ## 学习顺序
 
-> 说明：本笔记的小节号（如 12.1.2）为内部编号，与考纲条款号并不一一对应；各节实际对应的考纲条款见每节标题下的斜体标注。
+> 说明：本笔记的小节号（如 12.1.2）为内部编号，与考纲条款号并不一一对应；各节实际对应的考纲条款见每节标题下的斜体标注。本文件与完整版（`supplement/IG_CHEM_CAIE12_cn.md`）共用同一套内部编号，**跳号不代表内容缺失**——§12.1.8–12.1.9、§12.2.5–12.2.6、§12.3.3、§12.3.5–12.3.6、§12.5.1、§12.5.6 属拓展／选读、背景或 Supplement，只收在完整版。
 
 1. **Core · 从任务倒推仪器和方法。** 先认清要测的量、要回收的物质及能用来分离的性质。过滤后分别指出滤渣和滤液里有什么。
 2. **Core · 把现象和结论分开。** 定性分析每项检验另取一份。分别记录逐滴加入时的沉淀颜色，以及试剂过量后发生的变化。色谱先认起点线，再比较同一张图上的斑点。
@@ -209,6 +209,7 @@ A key operational technique: when approaching the end-point, the titrant should 
 ## 12.3 Chromatography — 色谱法
 
 **先判读色谱图。** 同一张色谱图上，从铅笔起点线向上比较斑点的位置；未知样品若在两个不同高度各有一个斑点，说明至少有两种已分开的成分。参照 0620/21 May–June 2026 Q40。
+**Interpret the chromatogram first.** Compare spot positions measured above the pencil baseline on the same chromatogram. An unknown with spots at two heights contains at least two separated components. See 0620/21 May–June 2026 Q40.
 
 ### 12.3.1 色谱分离的物理化学原理 (Physicochemical Principles of Chromatographic Separation)
 *考纲 12.3.1（Core）；分配平衡等原理属拓展／选读*
@@ -267,6 +268,7 @@ On a chromatogram:
 - **Unknown identification**: If an unknown substance and a known standard give spots at the same height (the same distance travelled) under identical conditions, they can be preliminarily identified as the same substance
 
 **读图练习。** 基线为 0 cm，溶剂前沿在 6.0 cm。参照 A、B 分别在 2.4、4.2 cm，未知样品两处都有斑点。
+**Read a chromatogram.** The baseline is at 0 cm and the solvent front is at 6.0 cm. Standards A and B have spots at 2.4 and 4.2 cm respectively. The unknown has a spot at both heights.
 
 ~~~text
 6.0 cm |---------------------- solvent front
@@ -277,10 +279,12 @@ On a chromatogram:
 ~~~
 
 未知样品与 A、B 在同一条件下对齐，说明含有至少两种组分。
+The unknown matches A and B under these conditions and contains at least two components.
 
 ## 12.4 Separation and Purification — 分离与纯化
 
 **给每个目标安排一个出口。** 若乙醇中混有不溶于乙醇的 NaCl 和 ZnCO₃，先过滤并保留乙醇滤液。向滤渣加水溶解 NaCl，再过滤。第二次的滤渣是 ZnCO₃，洗涤后干燥。第二次的滤液含 NaCl，蒸去水得到固体。每次过滤都写清保留哪一部分。参照 0620/61 May–June 2024 Q4。
+**Account for each desired product.** If ethanol contains solid NaCl and ZnCO₃, both insoluble in ethanol, filter first and keep the ethanol filtrate. Add water to the residue to dissolve NaCl, then filter again. Wash and dry the second residue to obtain ZnCO₃. Evaporate the water from the second filtrate to recover solid NaCl. Name the fraction you keep each time. See 0620/61 May–June 2024 Q4.
 
 ### 12.4.1 分离方法的物理化学基础 (Physicochemical Basis of Separation Methods)
 *考纲 12.4.1 / 12.4.2（Core）；磁力分离属拓展／选读*
@@ -336,6 +340,7 @@ Slow cooling generally gives **larger crystals** because solute molecules have s
 Assessment points (see 0620/43 Oct–Nov 2024 Q4(c), 0620/41 Oct–Nov 2024 Q3(d)(iii)): heat the solution (heat/warm the solution) → to saturation point / crystallisation point + allow to cool → suitable method of drying.
 
 **定量结晶。** 某盐在恒温下的溶解度为每 100 g 水可溶 40 g 盐。某溶液含 24 g 盐。蒸发到剩 60 g 水时达到饱和（24 ÷ 40 × 100）；若最后只剩 30 g 水，最多仍溶解 12 g（40 × 30 ÷ 100），析出 12 g（24 − 12）。先识别题目给的是每份溶剂的溶解度，还是每份溶液的浓度。
+**Calculate crystallisation.** At a fixed temperature, 100 g of water can dissolve 40 g of a salt. A solution contains 24 g of that salt. It reaches saturation when 60 g of water remains (24 ÷ 40 × 100). When just 30 g of water remains, 12 g stays dissolved (40 × 30 ÷ 100) and 12 g crystallises (24 − 12). Check whether the data refer to the amount of solvent or the amount of solution.
 
 ### 12.4.5 简单蒸馏 (Simple Distillation)
 *考纲 12.4.1(d)（Core）*
@@ -392,6 +397,7 @@ At standard atmospheric pressure, pure water boils at $100^\circ\text{C}$. If th
 ## 12.5 Identification of Ions and Gases — 离子与气体的鉴定
 
 **把两个阶段的现象分开记录。** 对已知含 Cr³⁺ 和 Br⁻ 的溶液，第一份逐滴加 NaOH 溶液，观察绿色沉淀；加至过量，沉淀溶解得到绿色溶液。另一份先加稀硝酸，再加硝酸银溶液，观察奶油色（淡黄色）(cream) 沉淀。若题目问现象，写颜色、沉淀和变化；若问离子，再写推断。参照 0620/61 May–June 2024 Q3(a–b)。
+**Record two stages separately.** For a solution known to contain Cr³⁺ and Br⁻, add aqueous NaOH dropwise to the first portion and record a green precipitate. On adding excess, it dissolves to give a green solution. Acidify another portion with dilute nitric acid and add aqueous silver nitrate to get a cream (pale yellow) precipitate. Give the colour and physical change when asked for observations, and name the ion when asked for the inference. See 0620/61 May–June 2024 Q3(a–b).
 
 ### 12.5.2 阴离子鉴定的化学原理 (Chemical Principles of Anion Identification)
 *考纲 12.5.1(a)–(e)（Core）；卤化银氨溶性等属拓展／选读*
@@ -448,8 +454,8 @@ The two purposes of acidifying with dilute $\text{HNO}_3$:
 1. To eliminate interference from $\text{CO}_3^{2-}$, $\text{SO}_3^{2-}$, $\text{PO}_4^{3-}$ and other ions (their precipitates with $\text{Ba}^{2+}$ are acid-soluble)
 2. To provide an acidic environment that prevents the formation of $\text{BaCO}_3$ precipitate
 #### 亚硫酸根 ($\text{SO}_3^{2-}$) 的鉴定
-**原理**：亚硫酸根具有**还原性**；在酸性条件下（**酸化高锰酸钾溶液，acidified aqueous potassium manganate(VII)**，通常用稀硫酸或稀盐酸酸化），能将高锰酸根 ($\text{MnO}_4^-$) 还原为 $\text{Mn}^{2+}$：
-**Principle**: Sulfite ions have **reducing properties**; in acidic conditions (**acidified aqueous potassium manganate(VII)**, usually acidified with dilute sulfuric or hydrochloric acid), they reduce manganate(VII) ions ($\text{MnO}_4^-$) to $\text{Mn}^{2+}$:
+**原理**：亚硫酸根具有**还原性**；在酸性条件下（**酸化高锰酸钾溶液，acidified aqueous potassium manganate(VII)**，通常用稀硫酸酸化；不用盐酸，因 Cl⁻ 也会被高锰酸根氧化而干扰现象），能将高锰酸根 ($\text{MnO}_4^-$) 还原为 $\text{Mn}^{2+}$：
+**Principle**: Sulfite ions have **reducing properties**; in acidic conditions (**acidified aqueous potassium manganate(VII)**, usually acidified with dilute sulfuric acid — not hydrochloric acid, since Cl⁻ is also oxidised by manganate(VII) and would interfere), they reduce manganate(VII) ions ($\text{MnO}_4^-$) to $\text{Mn}^{2+}$:
 $$\text{5SO}_3^{2-}(aq) + 2\text{MnO}_4^-(aq) + 6\text{H}^+(aq) \rightarrow 5\text{SO}_4^{2-}(aq) + 2\text{Mn}^{2+}(aq) + 3\text{H}_2\text{O}(l)$$
 $\text{MnO}_4^-$ 呈深紫色，$\text{Mn}^{2+}$ 几乎无色，因此反应现象为**酸化高锰酸钾溶液由紫色变为无色（purple to colourless）**。这一反应的本质是 **$\text{S(IV)}$ 被氧化为 $\text{S(VI)}$**，同时 **$\text{Mn(VII)}$ 被还原为 $\text{Mn(II)}$**，是一个典型的**氧化还原反应**。
 $\text{MnO}_4^-$ is deep purple in colour, while $\text{Mn}^{2+}$ is nearly colourless. Therefore, the observed phenomenon is **acidified potassium manganate(VII) solution changing from purple to colourless**. The essence of this reaction is that **$\text{S(IV)}$ is oxidised to $\text{S(VI)}$** while **$\text{Mn(VII)}$ is reduced to $\text{Mn(II)}$** — a classic **redox reaction**.
@@ -535,9 +541,10 @@ $\text{Zn}^{2+}$ 与 $\text{Al}^{3+}$ 均可溶于过量 $\text{NaOH}$，但 $\t
 Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but $\text{Zn}^{2+}$ dissolves in excess ammonia while $\text{Al}^{3+}$ does not — this is the key distinction between them.
 
 **比较滴加顺序。** 少量氨水滴入 Zn²⁺ 溶液时形成白色 Zn(OH)₂ 沉淀；继续加氨水至过量，沉淀溶解。反过来把很少量 Zn²⁺ 滴入已有过量氨的溶液，可能看不到沉淀。若问 Cr³⁺ 与氨水的产物，写“灰绿色的氢氧化铬(III)沉淀”，把颜色和化合物名称都写出。
+**Compare the order of addition.** Adding a little aqueous ammonia to Zn²⁺ solution forms a white Zn(OH)₂ precipitate. Adding excess ammonia dissolves it. If a small amount of Zn²⁺ is added to a solution already containing excess ammonia, no precipitate may be visible. For Cr³⁺ with aqueous ammonia, “a grey-green precipitate of chromium(III) hydroxide” gives both the colour and the compound name.
 
 ### 12.5.4 焰色测试 (Flame Tests) — 观察与判断
-*考纲 12.5.4(a)–(f)（Core）*
+*考纲 12.5.4(a)–(e)（Core）*
 
 **操作**：把**铂丝或镍铬丝**蘸取**浓盐酸**后灼烧，直至火焰无色（以此洗净金属丝），再蘸取样品（或其溶液），伸入无色火焰中，记录火焰颜色。
 **Procedure**: dip a **platinum or nichrome wire** in **concentrated hydrochloric acid**, heat it in the flame until the flame is colourless (this cleans the wire), then dip the wire in the sample (or its solution), hold it in the non-luminous flame and record the flame colour.
@@ -549,7 +556,9 @@ Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but
 | K⁺ | **淡紫色 (lilac)** |
 | $\text{Ca}^{2+}$ | **橙红色 (orange-red)** |
 | $\text{Ba}^{2+}$ | **浅绿色 (light green)** |
-| $\text{Cu}^{2+}$ | **蓝绿色 (blue-green)** |
+| $\text{Cu}^{2+}$ | **蓝绿色 (blue-green)** *(拓展／选读)* |
+
+> **Cu²⁺ 的蓝绿色焰色属拓展／选读。** 考纲 12.5.4(a)–(e) 只列 Li⁺、Na⁺、K⁺、Ca²⁺、Ba²⁺ 五种阳离子；Cu²⁺ 的焰色不在要求之内，作同族对照了解即可。
 
 | Metal Ion | Flame Colour |
 |-----------|-------------|
@@ -558,7 +567,10 @@ Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but
 | K⁺ | **Lilac** |
 | $\text{Ca}^{2+}$ | **Orange-red** |
 | $\text{Ba}^{2+}$ | **Light green** |
-| $\text{Cu}^{2+}$ | **Blue-green** |
+| $\text{Cu}^{2+}$ | **Blue-green** *(extension / optional)* |
+
+> **Cu²⁺ blue-green is extension / optional.** Syllabus 12.5.4(a)–(e) lists only Li⁺, Na⁺, K⁺, Ca²⁺ and Ba²⁺; the Cu²⁺ flame colour is not required — know it as a same-group comparison.
+
 **选用**　钠的黄焰干扰观察时，可用钴玻璃辅助观察钾的焰色。
 
 **Optional aid** — Cobalt glass can reduce interference from the yellow sodium flame when observing potassium.
@@ -599,8 +611,8 @@ Oxygen supports **combustion**. When a **glowing splint** is inserted into oxyge
 $$\text{C}(s) + \text{O}_2(g) \rightarrow \text{CO}_2(g)$$
 纯氧中的氧气浓度（100%）远高于空气中的氧气浓度（约21%），因此燃烧速率急剧加快，表现为木条**复燃**（重新产生火焰）。带余烬而非明火的木条能确保不会先烧完余烬，使现象更明显。
 The oxygen concentration in pure oxygen (100%) is far higher than that in air (approximately 21%). Therefore, the rate of combustion increases dramatically, manifested as the splint **relighting** (re-igniting with a flame). Using a glowing rather than a flaming splint ensures that the splint does not burn out prematurely, making the phenomenon more distinct.
-这个反应利用了**浓度效应对反应速率的影响**——根据碰撞理论，氧气浓度增大5倍，$\text{C}$ 与 $\text{O}_2$ 的有效碰撞频率也相应增大，反应速率显著提升。
-This reaction illustrates the **effect of concentration on reaction rate** — according to collision theory, when the oxygen concentration increases five-fold, the effective collision frequency between $\text{C}$ and $\text{O}_2$ also increases correspondingly, significantly enhancing the reaction rate.
+这个反应利用了**浓度效应对反应速率的影响**——根据碰撞理论，纯氧中 $\text{O}_2$ 的浓度约为空气中的 5 倍（100% 对 21%），$\text{C}$ 与 $\text{O}_2$ 的有效碰撞频率也相应增大，反应速率显著提升。
+This reaction illustrates the **effect of concentration on reaction rate** — according to collision theory, when the oxygen concentration is about five times that in air (100% against about 21%), the effective collision frequency between $\text{C}$ and $\text{O}_2$ also increases correspondingly, significantly enhancing the reaction rate.
 #### 二氧化硫 ($\text{SO}_2$)
 二氧化硫具有**还原性**（与亚硫酸根类似）。将其通入**酸化高锰酸钾溶液**中：
 Sulfur dioxide possesses **reducing properties** (similar to sulfite ions). When passed through **acidified potassium manganate(VII) solution**:
@@ -622,7 +634,7 @@ $\text{MnO}_4^-$ (purple) is reduced by $\text{SO}_2$ to nearly colourless $\tex
 | 气体检验（现有 P2 真题库仅见 1 道间接 NH₃ 题；木条/石灰水检验暂无直接题） | NH₃、CO₂、Cl₂、H₂、O₂、SO₂ 的检验 |
 | 阴离子检验 | 硫酸根（Ba(NO₃)₂ 白色沉淀）与 SO₂ 检验（酸化 KMnO₄ 紫→无色）有直接题；碳酸根、Cl⁻/Br⁻/I⁻、硝酸根（铝箔+NaOH）、亚硫酸根按考纲归纳，现有 P4 真题库暂无直接题 |
 | 阳离子检验 | 现有 P4 真题库直接涉及 Cr³⁺、Zn²⁺、Fe²⁺；用 NaOH 与氨水检验 Al³⁺、NH₄⁺、Ca²⁺、Cr³⁺、Cu²⁺、Fe²⁺、Fe³⁺、Zn²⁺ 按考纲归纳，其余离子暂无直接题 |
-| 焰色试验 | 现有 P4 真题库直接涉及 K⁺（lilac）、Na⁺（yellow）；Li⁺、Na⁺、K⁺、Ca²⁺、Ba²⁺、Cu²⁺ 按考纲归纳，Li⁺/Ca²⁺/Ba²⁺/Cu²⁺ 暂无直接题 |
+| 焰色试验 | 现有 P4 真题库直接涉及 K⁺（lilac）、Na⁺（yellow）；Li⁺、Na⁺、K⁺、Ca²⁺、Ba²⁺ 按考纲归纳（考纲 12.5.4(a)–(e)），Li⁺/Ca²⁺/Ba²⁺ 暂无直接题；Cu²⁺（蓝绿色）属拓展／选读 |
 | — | 由滴定体积与浓度做滴定计算 |
 
 > 注：上表“暂无直接题”的标注来自本仓库所收 25 套真题（P2 六套、P4 十七套等）的检索统计，仅代表现有题库的下限，零命中不等于不考；标为“按考纲归纳”的条目仍属考纲要求，应照常掌握。
@@ -643,7 +655,7 @@ $\text{MnO}_4^-$ (purple) is reduced by $\text{SO}_2$ to nearly colourless $\tex
 | 量筒 (Measuring cylinder) | 圆柱形量具 | 量取液体体积 | 不可加热；读数时视线与凹液面最低点平齐 |
 | 滴定管 (Burette) | 细长，有活塞 | 精确量取滴加液体（精度 0.05 cm³） | 使用前润洗；排气泡；读数记至 0.05 cm³ |
 | 移液管 (Pipette) | 细长，中间膨大 | 精确量取固定体积液体 | 用洗耳球吸液；最后残留液不可吹出 |
-| 容量瓶 (Volumetric flask) | 梨形，细颈 | 配制精确浓度溶液 | 定容时视线平齐刻度线；摇匀后再定容 |
+| 容量瓶 (Volumetric flask) | 梨形，细颈 | 配制精确浓度溶液 | 定容时视线平齐刻度线；**定容后**塞紧瓶塞、倒转摇匀 |
 | 漏斗 (Funnel) | 锥形 | 过滤、转移液体 | 过滤时"一贴二低三靠" |
 | 分液漏斗 (Separating funnel) | 梨形，有活塞 | 分离不互溶的两种液体 | 使用前检查活塞；下层液体从下口放出 |
 | 蒸发皿 (Evaporating dish) | 扁平，浅口瓷皿 | 溶液的蒸发浓缩 | 加热时用玻璃棒搅拌防飞溅；近干时停止加热 |

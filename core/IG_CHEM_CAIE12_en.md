@@ -4,7 +4,7 @@
 
 ## Study sequence
 
-> Note: the section numbers in these notes (e.g. 12.1.2) are internal numbering and do not always match the syllabus clause numbers; see the italic syllabus annotation under each heading for the clause actually covered.
+> Note: the section numbers in these notes (e.g. 12.1.2) are internal numbering and do not always match the syllabus clause numbers; see the italic syllabus annotation under each heading for the clause actually covered. This file shares one set of internal numbers with the full edition (`supplement/IG_CHEM_CAIE12_en.md`), so **a gap in the numbering does not mean missing content** — §12.1.8–12.1.9, §12.2.5–12.2.6, §12.3.3, §12.3.5–12.3.6, §12.5.1 and §12.5.6 are extension / optional, background or Supplement and appear only in the full edition.
 
 1. **Core · Choose the apparatus or technique from the task.** Identify the quantity to measure, the intended product, and the property that makes separation possible. After filtering, name which material is in the residue and which is in the filtrate.
 2. **Core · Record what was actually observed.** In qualitative analysis, use a fresh portion for each test. Record precipitate colour when adding reagent dropwise and what happens in excess as separate observations. For chromatography start with the baseline and compare spots on the same run.
@@ -382,7 +382,7 @@ The two purposes of acidifying with dilute $\text{HNO}_3$:
 
 #### Sulfite ($\text{SO}_3^{2-}$)
 
-**Principle**: Sulfite ions have **reducing properties**; in acidic conditions (**acidified aqueous potassium manganate(VII)**, usually acidified with dilute sulfuric or hydrochloric acid), they reduce manganate(VII) ions ($\text{MnO}_4^-$) to $\text{Mn}^{2+}$:
+**Principle**: Sulfite ions have **reducing properties**; in acidic conditions (**acidified aqueous potassium manganate(VII)**, usually acidified with dilute sulfuric acid — not hydrochloric acid, since Cl⁻ is also oxidised by manganate(VII) and would interfere), they reduce manganate(VII) ions ($\text{MnO}_4^-$) to $\text{Mn}^{2+}$:
 
 $$\text{5SO}_3^{2-}(aq) + 2\text{MnO}_4^-(aq) + 6\text{H}^+(aq) \rightarrow 5\text{SO}_4^{2-}(aq) + 2\text{Mn}^{2+}(aq) + 3\text{H}_2\text{O}(l)$$
 
@@ -474,7 +474,7 @@ Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but
 **Compare the order of addition.** Adding a little aqueous ammonia to Zn²⁺ solution forms a white Zn(OH)₂ precipitate. Adding excess ammonia dissolves it. If a small amount of Zn²⁺ is added to a solution already containing excess ammonia, no precipitate may be visible. For Cr³⁺ with aqueous ammonia, “a grey-green precipitate of chromium(III) hydroxide” gives both the colour and the compound name.
 
 ### 12.5.4 Flame Tests — Observations and Interpretation
-*Syllabus 12.5.4(a)–(f) (Core)*
+*Syllabus 12.5.4(a)–(e) (Core)*
 
 **Procedure**: dip a **platinum or nichrome wire** in **concentrated hydrochloric acid**, heat it in the flame until the flame is colourless (this cleans the wire), then dip the wire in the sample (or its solution), hold it in the non-luminous flame and record the flame colour.
 
@@ -487,7 +487,9 @@ The flame colours that must be recognised:
 | K⁺ | **Lilac** |
 | $\text{Ca}^{2+}$ | **Orange-red** |
 | $\text{Ba}^{2+}$ | **Light green** |
-| $\text{Cu}^{2+}$ | **Blue-green** |
+| $\text{Cu}^{2+}$ | **Blue-green** *(extension / optional)* |
+
+> **Cu²⁺ blue-green is extension / optional.** Syllabus 12.5.4(a)–(e) lists only Li⁺, Na⁺, K⁺, Ca²⁺ and Ba²⁺; the Cu²⁺ flame colour is not required — know it as a same-group comparison.
 
 **Optional aid** — Cobalt glass can reduce interference from the yellow sodium flame when observing potassium.
 
@@ -534,7 +536,7 @@ $$\text{C}(s) + \text{O}_2(g) \rightarrow \text{CO}_2(g)$$
 
 The oxygen concentration in pure oxygen (100%) is far higher than that in air (approximately 21%). Therefore, the rate of combustion increases dramatically, manifested as the splint **relighting** (re-igniting with a flame). Using a glowing rather than a flaming splint ensures that the splint does not burn out prematurely, making the phenomenon more distinct.
 
-This reaction illustrates the **effect of concentration on reaction rate** — according to collision theory, when the oxygen concentration increases five-fold, the effective collision frequency between $\text{C}$ and $\text{O}_2$ also increases correspondingly, significantly enhancing the reaction rate.
+This reaction illustrates the **effect of concentration on reaction rate** — according to collision theory, when the oxygen concentration is about five times that in air (100% against about 21%), the effective collision frequency between $\text{C}$ and $\text{O}_2$ also increases correspondingly, significantly enhancing the reaction rate.
 
 #### Sulfur Dioxide ($\text{SO}_2$)
 
@@ -560,7 +562,7 @@ $\text{MnO}_4^-$ (purple) is reduced by $\text{SO}_2$ to nearly colourless $\tex
 | Gas tests (the current P2 bank has only one indirect NH₃ question; no direct splint/limewater test question yet) | Tests for NH₃, CO₂, Cl₂, H₂, O₂ and SO₂ |
 | Anion tests | Direct questions: sulfate (white precipitate with Ba(NO₃)₂) and SO₂ test (acidified KMnO₄ purple → colourless); carbonate, Cl⁻/Br⁻/I⁻, nitrate (Al foil + NaOH) and sulfite are from the syllabus with no direct question yet in the current P4 bank |
 | Cation tests | Direct P4 questions in the current bank involve Cr³⁺, Zn²⁺ and Fe²⁺; tests with NaOH and NH₃(aq) for Al³⁺, NH₄⁺, Ca²⁺, Cr³⁺, Cu²⁺, Fe²⁺, Fe³⁺ and Zn²⁺ are from the syllabus (no direct question yet for the other ions) |
-| Flame tests | Direct P4 questions in the current bank involve K⁺ (lilac) and Na⁺ (yellow); flame tests for Li⁺, Na⁺, K⁺, Ca²⁺, Ba²⁺ and Cu²⁺ are from the syllabus (no direct question yet for Li⁺, Ca²⁺, Ba²⁺ or Cu²⁺) |
+| Flame tests | Direct P4 questions in the current bank involve K⁺ (lilac) and Na⁺ (yellow); flame tests for Li⁺, Na⁺, K⁺, Ca²⁺ and Ba²⁺ are from the syllabus (Syllabus 12.5.4(a)–(e)); no direct question yet for Li⁺, Ca²⁺ or Ba²⁺; Cu²⁺ (blue-green) is extension / optional |
 | — | Titration calculation from titre volumes and concentrations |
 
 > Note: "no direct question yet" is based on a search of the 25 past papers held in this repository (six P2 papers, seventeen P4 papers, etc.) and is only a lower bound — zero hits does not mean a topic is never examined. Items marked "from the syllabus" are still syllabus requirements and must be learned.
