@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 616" width="500" height="616" role="img" aria-labelledby="title">
+  <title id="title">Outer-shell dot-and-cross diagrams for Cl₂, HCl, H₂O, NH₃ and CH₄</title>
+  <defs>
+    <style>
+      .shell { fill: none; stroke: #354b56; stroke-width: 1.5; }
+      .atom { fill: #172c35; font: 600 20px sans-serif; text-anchor: middle; dominant-baseline: central; }
+      .formula { fill: #172c35; font: 600 20px sans-serif; text-anchor: middle; }
+    </style>
+    <circle id="dot" r="2.7" fill="#172c35"/>
+    <path id="cross" d="M -3 -3 L 3 3 M -3 3 L 3 -3" fill="none" stroke="#172c35" stroke-width="1.7" stroke-linecap="round"/>
+  </defs>
+  <rect width="500" height="616" rx="8" fill="#fff"/>
+
+  <g transform="translate(125 70)" aria-label="Cl₂">
+    <circle class="shell" cx="-37" r="51"/>
+    <circle class="shell" cx="37" r="51"/>
+    <text class="atom" x="-37">Cl</text>
+    <text class="atom" x="37">Cl</text>
+    <use href="#dot" x="-5"/>
+    <use href="#cross" x="5"/>
+    <use href="#dot" x="-62" y="-30"/>
+    <use href="#dot" x="-53" y="-30"/>
+    <use href="#dot" x="-76" y="-4.5"/>
+    <use href="#dot" x="-76" y="4.5"/>
+    <use href="#dot" x="-62" y="30"/>
+    <use href="#dot" x="-53" y="30"/>
+    <use href="#cross" x="53" y="-30"/>
+    <use href="#cross" x="62" y="-30"/>
+    <use href="#cross" x="76" y="-4.5"/>
+    <use href="#cross" x="76" y="4.5"/>
+    <use href="#cross" x="53" y="30"/>
+    <use href="#cross" x="62" y="30"/>
+    <text class="formula" y="79">Cl₂</text>
+  </g>
+
+  <g transform="translate(375 70)" aria-label="HCl">
+    <circle class="shell" cx="-37" r="51"/>
+    <circle class="shell" cx="37" r="51"/>
+    <text class="atom" x="-37">H</text>
+    <text class="atom" x="37">Cl</text>
+    <use href="#cross" x="-5"/>
+    <use href="#dot" x="5"/>
+    <use href="#dot" x="53" y="-30"/>
+    <use href="#dot" x="62" y="-30"/>
+    <use href="#dot" x="76" y="-4.5"/>
+    <use href="#dot" x="76" y="4.5"/>
+    <use href="#dot" x="53" y="30"/>
+    <use href="#dot" x="62" y="30"/>
+    <text class="formula" y="79">HCl</text>
+  </g>
+
+  <g transform="translate(125 251)" aria-label="H₂O">
+    <circle class="shell" cy="-16" r="56"/>
+    <circle class="shell" cx="-52" cy="29" r="34"/>
+    <circle class="shell" cx="52" cy="29" r="34"/>
+    <text class="atom" y="-16">O</text>
+    <text class="atom" x="-55" y="30">H</text>
+    <text class="atom" x="55" y="30">H</text>
+    <use href="#dot" x="-29" y="10"/>
+    <use href="#cross" x="-36" y="17"/>
+    <use href="#dot" x="29" y="10"/>
+    <use href="#cross" x="36" y="17"/>
+    <use href="#dot" x="-22" y="-43"/>
+    <use href="#dot" x="-13" y="-43"/>
+    <use href="#dot" x="13" y="-43"/>
+    <use href="#dot" x="22" y="-43"/>
+    <text class="formula" y="108">H₂O</text>
+  </g>
+
+  <g transform="translate(375 251)" aria-label="NH₃">
+    <circle class="shell" cy="-4" r="50"/>
+    <circle class="shell" cx="-70" cy="-4" r="33"/>
+    <circle class="shell" cx="70" cy="-4" r="33"/>
+    <circle class="shell" cy="64" r="34"/>
+    <text class="atom" y="-4">N</text>
+    <text class="atom" x="-72" y="-4">H</text>
+    <text class="atom" x="72" y="-4">H</text>
+    <text class="atom" y="66">H</text>
+    <use href="#dot" x="-43" y="-8.5"/>
+    <use href="#cross" x="-43" y="0.5"/>
+    <use href="#dot" x="43" y="-8.5"/>
+    <use href="#cross" x="43" y="0.5"/>
+    <use href="#dot" x="-4.5" y="37"/>
+    <use href="#cross" x="4.5" y="37"/>
+    <use href="#dot" x="-4.5" y="-35"/>
+    <use href="#dot" x="4.5" y="-35"/>
+    <text class="formula" y="126">NH₃</text>
+  </g>
+
+  <g transform="translate(250 480)" aria-label="CH₄">
+    <circle class="shell" r="49"/>
+    <circle class="shell" cx="-70" r="33"/>
+    <circle class="shell" cx="70" r="33"/>
+    <circle class="shell" cy="-70" r="33"/>
+    <circle class="shell" cy="70" r="33"/>
+    <text class="atom">C</text>
+    <text class="atom" x="-72">H</text>
+    <text class="atom" x="72">H</text>
+    <text class="atom" y="-72">H</text>
+    <text class="atom" y="72">H</text>
+    <use href="#dot" x="-43" y="-4.5"/>
+    <use href="#cross" x="-43" y="4.5"/>
+    <use href="#dot" x="43" y="-4.5"/>
+    <use href="#cross" x="43" y="4.5"/>
+    <use href="#dot" x="-4.5" y="-43"/>
+    <use href="#cross" x="4.5" y="-43"/>
+    <use href="#dot" x="-4.5" y="43"/>
+    <use href="#cross" x="4.5" y="43"/>
+    <text class="formula" y="126">CH₄</text>
+  </g>
+</svg>
