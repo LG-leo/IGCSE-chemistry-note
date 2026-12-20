@@ -1,4 +1,6 @@
-# Topic 4: Electrochemistry — 深度原理扩展（完整版）
+## Cambridge IGCSE Chemistry 0620 — 从零讲起的化学教材（完整版）
+
+# TOPIC 4: Electrochemistry — 电化学（从零讲起 · 完整版）
 
 > **小节号与考纲条款对照：** 本笔记的小节号为内部编号，按内容顺序编排，不一定等于考纲条款号；每节标题下的斜体标注也给出对应条款。Core 与 Supplement 的划分以 0620（2026–2028）考纲为准（Core 4.1.1–4.1.7、4.2.1；Supplement 4.1.8–4.1.11、4.2.2）。
 >
@@ -15,12 +17,70 @@
 
 ---
 
+## 本章导读
+
+**这一章要回答的问题**
+
+1. 两根电极插进液体、接上电池，液体里究竟发生了什么，它凭什么会「分解」？
+2. 同样是氯化钠：熔融的电解得到钠，水溶液的电解却得到氢气和氯气——这个差别从哪里来？
+3. 一个电极上能反应的东西不止一种时，谁先抢到电子？判据是什么？
+4. 电荷到底在哪儿走——导线里，还是液体里？两处各是谁在搬电荷？
+5. 能不能反过来，让氢和氧自己发电？这种电堆跟汽油发动机比，好在哪、难在哪？
+
+**你需要的先修知识**
+
+- 离子化合物由带电的离子构成，熔融或溶于水后能导电（Topic 2 离子键与离子化合物的性质）。
+- 氧化是失去电子，还原是得到电子（Topic 6 氧化还原）。
+- 金属反应性序列，以及哪些金属排在氢的上方（Topic 9）。
+- 会写离子符号与电荷（如 $\text{Cu}^{2+}$、$\text{SO}_4^{2-}$），会核对方程式两边的原子数与总电荷。
+
+**学完这一章，你能做到**
+
+1. 补全电解的定义，并指出电解池中的电源、阳极、阴极与电解质。
+2. 判断给定电解质（熔融／稀溶液／浓溶液）与电极材料下两极的产物，并说出可见现象。
+3. 写出指定电极上的离子半方程，并用「先配原子、再配电荷」两步核对。
+4. 说明电镀池的三个组成部分，并判断待镀物与镀层金属各接哪一极。
+5. 说出氢氧燃料电池的两种反应物、唯一化学产物，以及它与水电解的总反应方向相反。
+
+**学习路线**
+
+1. §4.1.1 先把电解的定义、名称与装置认全——这是后面所有题的术语底线。
+2. §4.1.2 沿装置跑一遍电荷的完整路径，它是理解后面全部规律的地基。
+3. §4.1.3 记产物规律；§4.1.4 看最简单的熔融体系；§4.1.5 看有水参与的水溶液体系。
+4. §4.1.6 四个典型体系逐节练，这里是出题最密集的地方。
+5. §4.1.7 惰性电极与活性电极——只看阳极那一个差别。
+6. §4.1.8 电镀（§4.1.7 的直接应用）；§4.1.9 把电极反应与氧化还原对应起来。
+7. §4.2.1–§4.2.4 燃料电池，把方向倒过来的同一套反应看一遍。
+8. 最后两节（题型对照、实验指南）用来检查「能不能说成考官要的那句话」。
+
+**Questions this chapter answers:** (1) Why does a current decompose a compound that would never split itself? (2) Why does molten NaCl give sodium while its solution gives hydrogen and chlorine? (3) When several species could react, which gets the electrons first? (4) Where does the charge travel, and what carries it in each place? (5) Can hydrogen and oxygen make electricity instead, and how does that compare with the petrol engine?
+
+**Prerequisites:** ionic compounds conduct when molten or dissolved (Topic 2); oxidation is loss of electrons and reduction is their gain (Topic 6); the reactivity series (Topic 9); writing ion symbols and checking total charge.
+
+**After this chapter you can:** complete the definition of electrolysis and name the parts of a cell; predict both products and observations for a given electrolyte and electrode; write and check a half-equation; describe an electroplating cell; state the products and energy output of a fuel cell.
+
+**Route:** §4.1.1 names and apparatus → §4.1.2 the path of charge → §4.1.3–4.1.5 product rules, the melt, then solutions → §4.1.6 the four specified systems → §4.1.7 inert versus active electrodes → §4.1.8 electroplating → §4.1.9 redox → §4.2 fuel cells → the last two sections for exam wording.
+
+---
+
 ## 4.1 电解（Electrolysis）
+
+这一节要带你把一件反常识的事做完整：用电流去拆开一个本来很稳定的化合物，并且提前猜出两极会得到什么。我们先把名字、装置和电荷的走法立住，再一个体系一个体系地练。
+
+This section walks you through something counter-intuitive: using a current to break apart a compound that would never split by itself, and predicting in advance what will appear at each electrode. We fix the names, the apparatus and the path of the charge first, then practise one system at a time.
 
 ---
 
 ### 4.1.1 电解的本质定义与底层原理
 *考纲 4.1.1 / 4.1.2 / 4.1.3 / 4.1.6–7（Core）*
+
+把两根石墨棒插进一杯盐水，再把棒的顶端接到电池的两端。几秒钟后两极开始冒气泡，两边的气泡还不是一个颜色。可把这杯盐水放着不动一整年，它也不会自己拆成钠和氯。**电流到底做了什么盐水本来做不到的事？**
+
+Push two graphite rods into a beaker of salt solution and touch their tops to the two terminals of a battery. Within seconds bubbles appear at both rods, and the two sides do not look alike. Yet the same solution left alone for a year would never split itself into sodium and chlorine. **What does the current do that the solution cannot do on its own?**
+
+先这样想：离子化合物里的阳离子和阴离子互相吸引，牢牢排在晶格里；要让它们分开，必须有人往里送能量。电池就是那个送能量的人——它把电子从一根导线上拉走，又塞进另一根导线，于是两个电极「一正一负」，液体里的离子被这个电场推着定向移动，并在电极表面被拿走或补上电子。类比一句：这有点像把两块吸在一起的磁铁掰开，不使劲就分不开。但类比在哪里失效：磁铁只是「吸住」，而电极不只是拉开离子，它还给每个离子发或没收电子，把带电的离子变成不带电的原子或分子——物质的化学身份因此改变了，磁铁做不到这一步。
+
+Think of it this way: the ions attract each other in a firm lattice, so separating them needs energy from outside — the battery supplies it by making one electrode positive and the other negative. Analogy: pulling apart two sticking magnets. Where the analogy fails: an electrode also gives or takes electrons, so a charged ion becomes a neutral atom or molecule; the chemical identity changes, which a magnet cannot do.
 
 #### 什么是电解？ (What is Electrolysis?)
 **电解 (Electrolysis)** 的定义为：通过**电流**的作用，迫使 ionic compound（离子化合物）在其熔融状态或水溶液中发生**化学分解**的过程。
@@ -68,9 +128,17 @@ Electrolysis is the decomposition of an … compound, when … or …, by the pa
 <p>X 是阳极 (anode)，Y 是阴极 (cathode)，Z 是电解质 (electrolyte)。</p>
 </details>
 
+思路：先看标注指到哪儿——X、Y 的箭头指向两根石墨棒，Z 的箭头指向波纹液面。再按「正端接阳极、负端接阴极」把 X、Y 定下来：正极那一侧是阳极，所以 X 是阳极，Y 是阴极。Z 指着液体本身，那就是电解质。答案：X = anode，Y = cathode，Z = electrolyte。
+
+Reasoning: look at what each label points to. The arrows for X and Y point at the two rods; the arrow for Z points at the shaded liquid. Then apply "positive terminal to the anode, negative terminal to the cathode": the positive side is the anode, so X is the anode and Y is the cathode. Z points at the liquid itself, which is the electrolyte. Answer: X = anode, Y = cathode, Z = electrolyte.
+
 #### 外加电源如何驱动电解 (How an External Power Supply Drives Electrolysis)
 
 外电源提供电能，驱动电极反应。The external supply provides electrical energy to drive the electrode reactions.
+
+这里要抓的是「谁在花力气」：电解质自己不会发生这个反应（否则盐水早就自己拆开了），所以反应不是自发的，必须有外部电源把电能送进来，两个电极上的反应才被迫发生。回想一下，是电源在制造「一正一负」这两个电极，而正负正是后面所有产物判断的出发点。
+
+What matters here is who does the work. The electrolyte does not do this reaction by itself — otherwise the salt solution would already have split — so the reaction is not spontaneous. An external supply has to feed electrical energy in before the electrode reactions are forced to happen. Note that the supply is what creates the positive and negative electrodes, and those signs are the starting point of every product prediction later.
 
 #### 电解池的核心组件剖析 (In-Depth Analysis of the Core Components of an Electrolytic Cell)
 一个完整的电解池由以下**三个必不可少的组成部分**构成：
@@ -116,10 +184,30 @@ Differences between molten state and aqueous state electrolytes:
 
 **Core｜电镀。** 待镀物件作阴极，电解液提供镀层金属的阳离子。采用可溶阳极时，阳极是镀层金属。电镀可改善外观或增强耐腐蚀性，具体接线见 §4.1.8。
 
+**易错：** 把「电解」当成「导电」的同义词。金属导线导电时只有电子在跑，没有任何新物质生成；电解的标志是离子化合物被**化学分解**，出现了新产物。看到「通电」就写「电解」，会漏掉题目要的两个得分词：ionic compound 与 decomposition。
+
+**Common mistake:** treating electrolysis as a synonym for conduction. A wire conducts with no new substance; electrolysis means an ionic compound is chemically decomposed.
+
+**一句话小结：** 电解就是用电流把熔融或水溶液中的离子化合物拆开，装置由电源、两个电极和电解质三件组成，正端接阳极、负端接阴极。
+
+**In one sentence:** electrolysis uses an electric current to break apart an ionic compound that is molten or in solution; the cell has three parts — a supply, two electrodes and the electrolyte — with the positive terminal on the anode and the negative terminal on the cathode.
+
+---
+
 ### 4.1.2 电解过程中电荷传递的完整路径
 *考纲 4.1.8（Supplement）*
 
-这是理解电解的**核心机制**。电解的电荷传递是一个**闭合的完整回路**，可观察到三种同时进行的电荷转移方式：
+上一节我们说「电流驱动电极反应」，可电流看不见。要把它抓住，只能问三件事：电荷在哪里走、走的是谁、方向上有没有断口。这一节就沿着装置走一圈，把这三件事一次说清。
+
+Last section we said the current drives the electrode reactions, but a current is invisible. To catch it, ask three things: where the charge goes, what carries it, and whether the loop has a break. This section walks once round the apparatus and answers all three.
+
+直觉上，你可以把整个装置想成一条闭合的输送带：外电路的两根导线是两段传送带，电解质是中间那段，只是把货物从「电子」换成了「离子」。方向很好记——导线上电子从阳极被抽走、被送进阴极；液体里阳离子追着阴极跑、阴离子追着阳极跑。类比失效之处在于：这不是一条单向流动的单车道，而是**三个环节同时发生**，导线里跑电子的同时，电极面上正在发生得电子／失电子的化学变化，液体里的离子也在移动。断掉任何一环，回路就不闭合，电流立刻停止。
+
+Intuitively, picture the set-up as a closed conveyor belt: the two wires are stretches of belt, the electrolyte the middle stretch, where the goods change from electrons to ions. Electrons are drawn off the anode and pushed into the cathode; in the liquid cations chase the cathode and anions the anode. Where the analogy fails: three stages happen at once — electron flow, electron transfer at the surfaces, ion migration — and breaking any one stops the current.
+
+**正式表述。** 电解的电荷传递是一个**闭合的完整回路（closed, complete circuit）**，由三种同时进行的电荷转移方式组成：**外电路中的电子流动（electron flow in the external circuit）**、**电极界面上的电子得失（electron gain and loss at the electrode interfaces）**、以及 **电解质内部的离子迁移（ion migration within the electrolyte）**。其中只有第二项才是化学变化真正发生的地方。
+
+**The formal statement.** Charge transfer in electrolysis is a **closed, complete circuit** made of three simultaneous processes: **electron flow in the external circuit**, **electron gain and loss at the electrode interfaces**, and **ion migration within the electrolyte**. Only the second of these is where the chemical change actually happens.
 
 #### 外电路中的电子流动（金属导体）
 
@@ -200,12 +288,49 @@ In the exam diagram, 1 → 2 summarises the two external wire directions, with 1
 <p>2. Na⁺ 仍向阴极 X 迁移，水在该处被还原为氢气，Na⁺ 留在溶液中。Na⁺ still moves towards X. Water is reduced to hydrogen there and the Na⁺ remains in solution.</p>
 </details>
 
+三步走的思路。第一步看标注：图中电源左端标 (−)、右端标 (+)，所以接左端的 X 连的是负端，是阴极；Y 连正端，是阳极。第二步定方向：电子永远从负端出发、回到正端，因此电子沿导线从电源负端到 X，以及从 Y 回到电源正端；液体里阳离子（Na⁺）被阴极吸引，阴离子（Cl⁻）被阳极吸引。第三步定反应：阴极上能得电子的物质得电子，熔融 NaCl 里只有 Na⁺ 和 Cl⁻，所以是 Na⁺ + e⁻ → Na；阳极上 Cl⁻ 失电子，2Cl⁻ → Cl₂ + 2e⁻。第 1 问用「氧化在阳极、还原在阴极」直接定：P 处氧化 → P 是阳极（正极），Q 处还原 → Q 是阴极（负极）。第 2 问只换溶剂不换电极：阳离子的迁移方向不变，但阴极上能得电子的是水，产物变成氢气。
+
+Reasoning in three steps. First read the labels: the supply is marked (−) on the left and (+) on the right, so X connects to the negative terminal and is the cathode, while Y is the anode. Second, fix the directions: electrons always leave the negative terminal and return to the positive one, so they run from the negative terminal to X and from Y back to the positive terminal; in the liquid the cations (Na⁺) are drawn to the cathode and the anions (Cl⁻) to the anode. Third, fix the reactions: in molten NaCl only Na⁺ and Cl⁻ are present, so Na⁺ gains electrons (2Na⁺ + 2e⁻ → 2Na) and 2Cl⁻ → Cl₂ + 2e⁻. Question 1 follows from “oxidation at the anode, reduction at the cathode”: P oxidises, so P is the positive anode; Q reduces, so Q is the negative cathode. Question 2 changes only the solvent: the cations migrate the same way, but the species reduced at the cathode is now water, so the product becomes hydrogen.
+
+**易错：** 把「电子在导线里从阳极跑到阴极」说成「电子穿过电解质」。电子不能穿过液体，液体里搬电荷的是离子；外电路里才是电子。写题时把这两句分开说，是把 4.1.8 拿满的关键。
+
+**Common mistake:** saying that electrons travel through the electrolyte. Electrons cannot pass through the liquid; ions carry the charge there, and electrons carry it only in the external circuit. Keep the two sentences separate — that is the key to the full marks for 4.1.8.
+
+**一句话小结：** 电荷沿闭合回路走三站：导线里的电子、电极界面上的电子得失、电解质里的离子迁移，三者同时发生。
+
+**In one sentence:** the charge passes three stations in one closed loop — electrons in the wires, electron gain or loss at the electrode surfaces, and ion migration in the electrolyte — all at the same time.
+
+---
+
 ### 4.1.3 阳极与阴极反应的产物规律与适用条件
 *考纲 4.1.3–5（Core）*
 
-先判断电解质是熔融物还是水溶液，再确认电极材料。在本节指定的惰性电极体系中，阴极生成金属或氢气，阳极生成氢以外的非金属。**二元化合物**只由两种元素组成；MgCl₂ 也只含镁、氯两种元素。「二元」不数离子个数。对本课程纯熔融二元化合物的例子，分别由阳离子和阴离子判断产物。
+考试常给你一个电解质，问「两极各得到什么」。最省事的猜法是按元素一一对应，可这套猜法在溶液里会立刻出错。这一节给你一个能稳定做出判断的固定顺序。
 
-Identify melt or solution, then check the electrodes. In the specified inert-electrode cases, the cathode gives a metal or hydrogen and the anode a non-metal other than hydrogen. A **binary compound** contains two elements; MgCl₂ counts Mg and Cl, not three ions. For the course's pure molten binary examples, predict the products separately from the cation and anion.
+Exams often give you one electrolyte and ask what appears at each electrode. The cheapest guess — pairing the elements one to one — fails at once in solutions. This section gives a fixed order of steps that keeps the prediction reliable.
+
+直觉：把电解看成「两极各自在海选」——阴极只挑**拿到电子**的物种，阳极只挑**交回电子**的物种，谁更容易上手，谁就胜出。所以整个判断的顺序是「先看电解池里有谁 → 再看谁在那儿能得／失电子 → 再比谁更容易」。类比失效之处在于：这里不是投票也不是浓度大就一定赢，胜负由电解质是熔融还是水溶液、电极是惰性还是活性、以及浓度和金属活泼性共同决定。
+
+Intuitively, each electrode holds an audition: the cathode takes species that can gain electrons, the anode those that can hand them back, and whoever finds it easier wins. So list who is present, see who could gain or lose electrons there, then compare. Where the analogy fails: it is not a vote, and being more concentrated does not automatically win.
+
+**正式表述。** 先判断电解质是熔融物还是水溶液，再确认电极材料。在本节指定的惰性电极体系中，阴极生成**金属或氢气**，阳极生成**氢以外的非金属**。
+
+**The formal statement.** Identify melt or solution, then check the electrodes. In the specified inert-electrode cases, the cathode gives a **metal or hydrogen** and the anode a **non-metal other than hydrogen**.
+
+#### 拆开讲：判断的四步
+
+1. 读题：电解质是熔融（molten）还是水溶液（aqueous）？电极是石墨／铂（惰性）还是金属（可能活性）？
+2. 列物种：熔融体系里只有该化合物自己的阳、阴离子；水溶液里还要加进水的 H⁺ 与 OH⁻。
+3. 分别判两极：阴极只问「谁得电子更容易」，阳极只问「谁失电子更容易」；金属相对氢的活泼性、卤离子与水的浓度比较，都只在这一步用。
+4. 写产物与现象：产物写名称或化学式；若要描述现象，写**可见变化**（气泡、颜色、固体沉积），并按题设温度与观测时点核对。
+
+1. Read the question: is the electrolyte molten or aqueous? Are the electrodes graphite or platinum (inert), or a metal (possibly active)?
+2. List the species: a melt has only the cation and anion of the compound itself; a solution also has the H⁺ and OH⁻ of water.
+3. Decide each electrode separately: the cathode asks only who gains electrons more easily, the anode only who loses electrons more easily. Metal reactivity relative to hydrogen, and halide versus water, are used only at this step.
+4. Write the product and the observation: give the name or formula, and when asked to describe, give the **visible change** (bubbles, colour, solid deposit) checked against the stated temperature and the observation time in the question.
+
+**二元化合物（binary compound）** 只由两种元素组成；MgCl₂ 也只含镁、氯两种元素。「二元」不数离子个数。对本课程纯熔融二元化合物的例子，分别由阳离子和阴离子判断产物。
+A **binary compound** contains two elements; MgCl₂ counts Mg and Cl, not three ions. For the course's pure molten binary examples, predict the products separately from the cation and anion.
 
 **Core 自测 / Practice.** 两种电解质均使用惰性电极。填完四个产物格。Fill all four product cells for electrolysis with inert electrodes. [2026 0620/21 Q12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_21.pdf#page=4)
 
@@ -220,10 +345,36 @@ Identify melt or solution, then check the electrodes. In the specified inert-ele
 <p>Both cathodes give hydrogen. Concentrated aqueous NaCl gives chlorine at the anode, and dilute sulfuric acid gives oxygen there. Use the two different anode products to distinguish the options with hydrogen at both cathodes.</p>
 </details>
 
+思路与步骤：两行都是水溶液，所以阴极的候选是金属离子与水——浓 NaCl 里的是 Na⁺ 和 H⁺，Na 比氢活泼，H⁺（来自水）胜；稀硫酸里是 H⁺ 与 H⁺，还是氢胜。于是两行的阴极都是 H₂，这是这题的陷阱位置（选项可能把两行写成一样）。阳极的候选是卤离子与水：浓 NaCl 的 Cl⁻ 浓度高，按课程模型得 Cl₂；稀硫酸里硫酸根是旁观离子，只能由水给出 O₂。答案：浓 NaCl → 阴极 H₂、阳极 Cl₂；稀硫酸 → 阴极 H₂、阳极 O₂。
+
+Reasoning and steps: both rows are solutions, so the cathode candidates are metal ions and water. In concentrated NaCl they are Na⁺ and the H⁺ from water; Na is more reactive than hydrogen, so hydrogen wins. In dilute sulfuric acid the candidate is H⁺ again, so hydrogen wins there too. Both cathodes therefore give H₂, which is where the trap sits. The anode candidates are halide versus water: concentrated NaCl has plenty of Cl⁻, which gives Cl₂ in the course model; in dilute sulfuric acid the sulfate is a spectator, so water provides O₂. Answers: concentrated NaCl gives H₂ at the cathode and Cl₂ at the anode; dilute sulfuric acid gives H₂ at the cathode and O₂ at the anode.
+
 水溶卤化物的产物预测和半方程见 §4.1.5（Supplement 4.1.10–11）。铜电极与 CuSO₄ 溶液的组合见 §4.1.7（Supplement 4.1.9）。
+
+**易错：** 把「阳极一定生成氢气」当成通则。本节指定的惰性电极体系里，阳极生成的是**氢以外**的非金属（Cl₂、Br₂、O₂）；氢只出现在阴极。把氢写去阳极，是这一节最常见的一分损失。
+
+**Common mistake:** assuming the anode can give hydrogen. In the specified inert-electrode systems the anode gives a non-metal **other than hydrogen** (Cl₂, Br₂, O₂); hydrogen appears at the cathode only. Putting hydrogen at the anode is the single most common lost mark in this section.
+
+**一句话小结：** 先定形态与电极，再分别算两极谁能得电子、谁能失电子，惰性电极下阴极给金属或氢、阳极给氢以外的非金属。
+
+**In one sentence:** fix the form and the electrodes first, then ask separately who can gain electrons and who can lose them; with inert electrodes the cathode gives a metal or hydrogen and the anode a non-metal other than hydrogen.
+
+---
 
 ### 4.1.4 熔融态电解——最简情况的理论分析
 *考纲 4.1.3(a) / 4.1.5（Core）+ 4.1.11（Supplement）*
+
+做题时最容易的一类就是熔融盐。为什么它简单？因为「水里还有别的物种」这个麻烦根本不存在。这一节先用熔融 PbBr₂、MgCl₂ 这类例子把最简单的推理走通，再学写半方程。
+
+Molten salts are the easiest case in the exam, because the nuisance of “something else in the water” is simply absent. This section runs the simplest reasoning through molten PbBr₂ and MgCl₂, then teaches you to write half-equations.
+
+直觉：熔融之后，原本被固定在晶格里的离子开始能移动，于是它们既是「导电工」也是「反应物」——而反应物只有两样，一种阳离子一种阴离子，没有第三方来抢。类比：像一条只有两个出口的通道，进去的货物只能从这两个口出来。类比失效之处在于：真实熔体未必这么干净——混合盐可以含好几种离子，熔融的氢氧化物自己就带 OH⁻，所以「熔融＝只有两种离子」这个结论只对本课程指定的纯熔融二元化合物成立。
+
+Intuitively, once the solid melts the ions can move, so they are both the carriers and the reactants: one kind of cation, one kind of anion, and no third party. Analogy: a passage with only two exits. Where the analogy fails: a real melt need not be that clean — mixed salts hold several ions and molten hydroxides bring their own OH⁻.
+
+**正式表述。** 熔融态电解的产物由**该化合物自身的阳离子与阴离子**分别决定：阳离子在阴极得电子被**还原（reduction）**，阴离子在阳极失电子被**氧化（oxidation）**。这条规则的前提是：纯熔融、二元、无外加物种。
+
+**The formal statement.** The products of molten-state electrolysis are fixed by the compound's own cation and anion: the cation gains electrons and is **reduced** at the cathode, the anion loses electrons and is **oxidised** at the anode. The precondition is a pure molten binary compound with no added species.
 
 #### 为什么熔融态最简单？ (Why is the Molten State the Simplest?)
 纯熔融 PbBr₂、MgCl₂ 等例子各有一种阳离子与一种阴离子，没有水带来的竞争。这个结论不适用于所有熔体：混盐可有多种离子，熔融氢氧化物可自带 OH⁻。
@@ -283,11 +434,32 @@ Ions are held in fixed positions in a solid ionic lattice. Melting allows the io
 <p>Al³⁺ + 3e⁻ → Al。每个 Al³⁺ 得到三个电子，两侧净电荷均为零。One Al³⁺ gains three electrons, giving net charge zero on each side.</p>
 </details>
 
+**易错：** 写半方程时先补电子、后配原子。电子数只有在一个电极上**电荷已经配平**时才唯一；先补电子再回头凑原子，几乎一定配错。固定顺序是：反应物与产物 → 原子数 → 电子数（电荷）。
+
+**Common mistake:** adding electrons first and fixing the atoms afterwards. The number of electrons is unique only once the charge on that electrode is balanced, so adding electrons first and then patching the atoms almost always gives a wrong answer. The fixed order is: reactants and products → atoms → electrons (charge).
+
+**一句话小结：** 熔融二元化合物最干净：一种阳离子得电子、一种阴离子失电子；半方程按「原子→电荷」两步配平，电子写在得失的那一侧。
+
+**In one sentence:** a molten binary compound is the cleanest case — one cation gains electrons and one anion loses them; balance half-equations in two steps, atoms then charge, putting the electrons on the side where they are lost or gained.
+
+---
+
 ### 4.1.5 水溶液态电解——竞争反应的深层原理
 *考纲 4.1.3(b)（Core）+ 4.1.10–11（Supplement）*
 
-**作题流程。** 判断熔融或水溶液 → 看电极材料 → 分别列两极可反应的物种 → 按浓度和金属相对氢的活泼性判断 → 检查方程式和现象。金属反应性序列见 Topic 9 §9.4。
+熔融盐只有两位选手，溶液里却多了整队人：水自己会给出极少量 H⁺ 和 OH⁻，而且水本身也能在电极上反应。这一节要回答：当几个人同时想抢同一份电子时，谁先上？
 
+A molten salt has only two candidates; a solution has a whole squad, because water supplies a tiny amount of H⁺ and OH⁻ and can also react at the electrodes. This section answers one question: when several species want the same electrons, who goes first?
+
+直觉：把电极想成只有一个办事窗口，窗口前排队的人里，谁的「价」最低谁先办——阴极窗口看谁最容易接受电子（比氢不活泼的金属离子最容易），阳极窗口看谁最容易交出电子（浓溶液里卤离子的浓度优势会让它压过水）。类比失效之处在于：这个队伍不是只看人数（浓度），还要看化合物的身份；而且同一种盐在熔融、稀溶液、浓溶液三种条件下，排队的名单本身就变了。
+
+Intuitively, each electrode is a single service window: whoever offers the best price is served first. At the cathode the species that accepts electrons most easily wins; at the anode the one that hands them over most easily. Where the analogy fails: the queue depends on the compound’s identity, and for one salt the list changes between melt, dilute and concentrated.
+
+**正式表述。** 在溶液里，**阴极（cathode）** 的候选是金属离子与水；按课程模型，金属比氢不活泼的，其离子在阴极得电子**放电（discharge）** 成金属；金属比氢活泼的，阴极由水给出氢气。**阳极（anode）** 的候选是卤离子与水（或 OH⁻）；按课程模型，浓的卤化物溶液给卤素，稀的给氧气。这里的「放电」指离子在电极上**得到或失去电子**，与「迁移」（离子在电解质中移动）是两件不同的事。
+
+**The formal statement.** In a solution, the **cathode** candidates are metal ions and water: in the course model, ions of metals less reactive than hydrogen are **discharged** to the metal there, while for metals more reactive than hydrogen the cathode gets hydrogen from water. The **anode** candidates are halide ions and water (or OH⁻): in the course model a concentrated halide solution gives the halogen and a dilute one gives oxygen. Note that discharge means an ion **gaining or losing electrons at an electrode** — a different thing from migration, which is the movement of ions through the electrolyte.
+
+**作题流程。** 判断熔融或水溶液 → 看电极材料 → 分别列两极可反应的物种 → 按浓度和金属相对氢的活泼性判断 → 检查方程式和现象。金属反应性序列见 Topic 9 §9.4。
 
 #### 为什么水溶液更复杂？ (Why is Aqueous Electrolysis More Complex?)
 NaCl 等盐溶于水时释放固态晶格中已有的离子。硫酸等酸通过在水中电离来提供离子。水自身也有极少量的电离，可用下式表示。
@@ -321,7 +493,6 @@ For the aqueous systems in this course, use the metal’s position relative to h
 
 For the stated aqueous cases with inert electrodes, a halide may be oxidised to a halogen, or oxygen may form from water or OH⁻. The product depends on the electrolyte and conditions. In the syllabus model concentrated NaCl gives chlorine and dilute NaCl gives oxygen. In the CuSO₄ example, sulfate remains a spectator and oxygen forms at the inert anode.
 
-
 #### 同一种盐的三种条件
 
 三组均用惰性电极。先判断形态，再判断两极产物。
@@ -350,6 +521,10 @@ For the stated aqueous cases with inert electrodes, a halide may be oxidised to 
 <p>Hydrogen forms at all three cathodes; K⁺ remains in solution. The anode products are O₂, Cl₂ and Br₂ respectively. For dilute KCl use 4OH⁻ → 2H₂O + O₂ + 4e⁻.</p>
 </details>
 
+思路与步骤：三组都含 K⁺，而 K 在氢之上，所以阴极一律析氢；差别只在阳极。① 只改浓度：稀 KCl 的 OH⁻（来自水）胜出，阳极给 O₂；浓 KCl 的 Cl⁻ 浓度优势胜出，阳极给 Cl₂。② 只改卤化物：浓 KCl → Cl₂，浓 KBr → Br₂。写稀 KCl 的阳极式要按题目指定用 OH⁻：4OH⁻ → 2H₂O + O₂ + 4e⁻，两边各 4 个 O、4 个 H、电荷 −4，原子与电荷都对上。
+
+Reasoning and steps: all three systems contain K⁺, and K stands above hydrogen, so hydrogen forms at every cathode and only the anode differs. (1) Changing only the concentration: in dilute KCl the OH⁻ from water wins and the anode gives O₂; in concentrated KCl the Cl⁻ concentration advantage wins and the anode gives Cl₂. (2) Changing only the halide: concentrated KCl gives Cl₂ and concentrated KBr gives Br₂. For the dilute KCl anode, use the OH⁻ form the question asks for: 4OH⁻ → 2H₂O + O₂ + 4e⁻, with 4 O, 4 H and charge −4 on both sides.
+
 **Supplement 纸面题｜更换阳离子。** 比较 NaCl 和 CuCl₂ 水溶液，用相同的惰性电极材料，保持 Cl⁻ 浓度相同且足够高，使两者均在阳极生成 Cl₂。预测阴极产物，并说明为什么不能用相同的盐浓度来控制 Cl⁻ 浓度。
 **Practice.** Use the same inert electrode material and the same Cl⁻ concentration, high enough to predict chlorine at both anodes. Compare the cathode products and explain the limitation of using equal salt concentrations.
 
@@ -359,8 +534,24 @@ For the stated aqueous cases with inert electrodes, a halide may be oxidised to 
 <p>NaCl gives H₂ at the cathode and CuCl₂ gives Cu. Each CuCl₂ formula unit supplies two chloride ions and each NaCl formula unit supplies one. Equal salt concentrations give different chloride concentrations.</p>
 </details>
 
+思路：阳极条件被题目固定成一样（同为 Cl₂），于是只剩阴极要比；Na 在氢上、Cu 在氢下，因此 NaCl 阴极析氢、CuCl₂ 阴极析铜。第二问考的是「一个式单位里有几个 Cl⁻」：CuCl₂ 给两个、NaCl 给一个，所以「同样的盐浓度」并不等于「同样的 Cl⁻ 浓度」，这不是公平比法。
+
+Reasoning: the anode conditions are already held equal (both give Cl₂), so only the cathode is compared. Na stands above hydrogen and Cu below it, so NaCl gives hydrogen and CuCl₂ gives copper. The second part is about how many chlorides one formula unit supplies: two from CuCl₂, one from NaCl, so equal salt concentration does not mean equal chloride concentration, and the comparison would be unfair.
+
+**易错：** 把「浓度」和「物质的浓度」混为一谈（同一个盐浓度不等于同一个离子浓度，见上题）；或者忽略电极材料：铜电极会自己参与阳极反应，按惰性电极的结论答题必错。看到水溶液题，先圈出「电极是什么材料」，再算。
+
+**Common mistake:** confusing the concentration of the salt with the concentration of the ion (see the question above), or ignoring the electrode material: a copper electrode takes part in the anode reaction itself, so answering with the inert-electrode rule is wrong. In any solution question, circle the electrode material first.
+
+**一句话小结：** 水溶液里两极各有候选，阴极看金属相对氢的活泼性、阳极看卤素与浓度，同一张表里熔融、稀、浓三行答案并不相同。
+
+**In one sentence:** a solution offers candidates at both electrodes — the cathode by metal reactivity relative to hydrogen, the anode by halide and concentration — and the molten, dilute and concentrated rows of the same table do not agree.
+
 ### 4.1.6 典型电解体系的理论深度解析
 *考纲 4.1.3（Core，指定体系的产物与现象）+ 4.1.9（Supplement，CuSO₄）+ 4.1.11（Supplement，以下各半方程）*
+
+这一节把四个必考体系逐个拆开：熔融 PbBr₂、浓 NaCl 溶液、稀 H₂SO₄、CuSO₄ 溶液。每个体系都按同一顺序读：电解质里有谁 → 两极各有哪几位候选 → 谁胜出 → 现象是什么。直觉上，每个体系只是一场两位选手的比赛；但注意，一进到水溶液，选手名单里就多了水本身，所以「按元素一一配对」的直觉会失效。**正式表述**：熔融二元化合物按自身的阴阳离子判断；水溶液还要把水的 H⁺ 与 OH⁻ 算进候选；惰性阳极上硫酸根是旁观离子。
+
+This section takes the four compulsory systems one at a time: molten PbBr₂, concentrated NaCl solution, dilute H₂SO₄ and CuSO₄ solution. Read each in the same order: which species are present → which candidates face each electrode → who wins → what you see. Intuitively each is a two-entrant contest, but in a solution water joins the list, so pairing the elements one to one fails.
 
 读 Core 时先找产物和可见现象。每处半方程是 Supplement 4.1.11，不是识别产物时必须写的答案。For Core, read the product and observation lines in the first three systems. Constructing half-equations is Supplement 4.1.11.
 
@@ -552,8 +743,21 @@ Here $\text{H}_2\text{SO}_4(aq)$ represents the increasingly acidic sulfate solu
 <p>2I⁻ → I₂ + 2e⁻。两边均有两个碘原子，净电荷都是 −2。Both sides contain two iodine atoms and have total charge −2.</p>
 </details>
 
+**易错：** 把 CuSO₄ 的阴极产物背成「铜」却不看电极材料——石墨或铂作阳极时阴极得铜，换成铜阳极则阳极自身溶解，整池的守恒关系随之改变（见 §4.1.7）。另一处是把总式里的硫酸当原料：H₂SO₄ 只表示溶液变酸，硫酸根始终是旁观离子。
+
+**Common mistake:** memorising copper as the cathode product of CuSO₄ without checking the electrode material: with a copper anode the anode itself dissolves and the bookkeeping changes (see §4.1.7).
+
+**一句话小结：** 四个体系用同一把尺子量：先数物种，再问阴极谁得电子、阳极谁失电子，最后写现象与物态。
+
+**In one sentence:** all four systems are measured with the same ruler — count the species, ask who gains electrons at the cathode and who loses them at the anode, then state the observation and the state.
+
 ### 4.1.7 活性电极与惰性电极的核心区别
+
 *考纲 4.1.9（Supplement）*
+
+同一杯 CuSO₄ 溶液，只换一次电极材料，四处答案全都变了。这一节只回答一个问题：电极自己会不会下场参与反应？直觉：惰性电极像一块「不会化的台面」，只提供电子交换的地方；活性电极像「会化的台面」，它自己想溶。**正式表述**：惰性电极在指定体系中不作为主要电极反应的反应物；活性电极本身参与反应。类比失效之处：惰性不等于绝不反应，石墨在真实实验里可以有副反应（见附录 B）。
+
+One beaker of CuSO₄ solution, one change of electrode material, and four answers change. This section answers one question: does the electrode itself join the reaction? Intuitively, an inert electrode is a worktop that does not dissolve; an active electrode dissolves itself. Where the analogy fails: inert is not absolutely unreactive — graphite can take part in side reactions (Appendix B).
 
 | CuSO₄ 水溶液 | 阴极 | 阳极 | 溶液 |
 |---|---|---|---|
@@ -561,7 +765,6 @@ Here $\text{H}_2\text{SO}_4(aq)$ represents the increasingly acidic sulfate solu
 | 两根铜电极 | 铜沉积，质量增加 | 铜溶解，质量减少，理想情况下无气泡 | 溶液体积近似不变时，蓝色基本不变 |
 
 使用铜电极时，每传递 2 mol 电子，阳极溶出 1 mol 铜，阴极沉积 1 mol 铜。
-
 
 #### 惰性电极（Inert Electrodes）
 **惰性**限定在题设体系：电极材料不作为主要电极反应的反应物，提供电子传递界面。In the stated system, an inert electrode provides an interface for electron transfer and is not a reactant in the main reaction.
@@ -616,8 +819,21 @@ The copper anode loses mass as it dissolves, with no visible bubbles in the idea
 <p>0.32 g。每溶解或沉积一个铜原子都转移两个电子，两极通过相同电荷，所以溶解量和沉积量相同。Two electrons are transferred per copper atom at each electrode, so equal charge gives equal masses dissolved and deposited.</p>
 </details>
 
+**易错：** 一看到 CuSO₄ 就把两栏现象混写。要么写清「惰性阳极 → 氧气气泡、溶液变浅」，要么写清「铜阳极 → 阳极减重、无气泡、溶液颜色基本不变」。另一处错误是以为两栏的阴极不同——阴极两栏都是 Cu²⁺ + 2e⁻ → Cu，阴极增重的原因完全一样。
+
+**Common mistake:** mixing the two columns once CuSO₄ appears. Either say "inert anode → oxygen bubbles, solution fades" or "copper anode → anode loses mass, no bubbles, colour stays about the same". A second slip is treating the two cathodes as different: both cathodes are Cu²⁺ + 2e⁻ → Cu, and the mass increase has the same cause.
+
+**一句话小结：** 只有阳极那一个问题在变：电极会不会自己溶；阴极在两栏里都只是同一个铜沉积。
+
+**In one sentence:** only the anode question changes, whether the electrode dissolves itself; the cathode is the same copper deposit in both columns.
+
 ### 4.1.8 电镀（Electroplating）的完整理论
+
 *考纲 4.1.6 / 4.1.7（Core）+ 4.1.11（Supplement）*
+
+电解还有一个近在手边的用途：给一个金属物件穿上薄薄一层别的金属。这一节要回答三件事：目的、接线，以及「镀层为什么能一直有料」。直觉：阳极不停溶解供料、阴极不停沉积用料，理想情况下两处速率相等，溶液里的金属离子浓度基本不动。类比失效之处：形状复杂的物件各处浸入深度与间距不同，镀层厚度会不均。**正式表述**：待镀物作阴极；阳极是镀层金属（可溶阳极）；电解液是含镀层金属阳离子的可溶性盐溶液。
+
+Electrolysis also has a use close at hand: giving a metal object a thin coat of another metal. The section answers the purpose, the wiring, and why the supply of coating never runs out. Intuitively, the anode dissolves to supply ions while the cathode deposits them at the same rate. Where the analogy fails: on a shaped object the thickness varies. Formally: object = cathode, coating metal = anode, electrolyte = a soluble salt of the coating metal.
 
 #### 电镀的目的与原理 (The Purpose and Principle of Electroplating)
 **电镀 (Electroplating)** 是利用电解在一种金属物体表面镀上一层**另一种金属薄层**的工艺。
@@ -695,8 +911,21 @@ The $\text{M}^{n+}$ ions gain electrons and deposit as metal on the exposed cath
 <p>Y is negative, making the spoon the cathode. X is positive and its electrode is silver. Reversed terminals would make the spoon the anode. The two purposes are to improve appearance and to increase resistance to corrosion.</p>
 </details>
 
+**易错：** 把待镀物件接到正端。接反了它就是阳极，会被溶掉而不是被镀上。另一处：题目只问 Core 的装置时不要主动写半方程；但电解液必须写出「含镀层金属阳离子的盐溶液」（如镀银用硝酸银），写「水」或「硫酸」都不给分。
+
+**Common mistake:** connecting the object to the positive terminal; reversed, it becomes the anode and dissolves. Also, when only the Core setup is asked for, do not volunteer half-equations — but the electrolyte must be named as a salt solution of the coating metal.
+
+**一句话小结：** 电镀就是电解里那个可溶阳极的特例：物件接负作阴极，镀层金属接正作阳极，电解液提供镀层金属离子。
+
+**In one sentence:** electroplating is the soluble-anode special case of electrolysis: the object is the negative cathode, the coating metal is the positive anode, and the electrolyte supplies the coating metal ions.
+
 ### 4.1.9 电极反应与氧化还原的深度联系
+
 *考纲 4.1.11（Supplement）；「共轭氧化还原对」与氧化数变化属拓展／选读*
+
+前面所有的产物判断，背后其实都藏着一对词：失电子与得电子。这一节把它们正面摆齐。直觉：阳极是「交回电子那一侧」，阴极是「拿走电子那一侧」，所以氧化总在阳极、还原总在阴极。类比失效之处：氧化与还原不是两件分开的事，它们必须同时发生，而且电子数必须相等；「共轭氧化还原对」（Ox/Red）是拓展内容，0620 只要求你能说清得失电子的方向。
+
+Every product rule above hides the same pair of words: losing and gaining electrons. Intuitively, the anode is the side that hands electrons back and the cathode the side that takes them away, so oxidation sits at the anode and reduction at the cathode. Where the analogy fails: the two are one event, with equal numbers of electrons.
 
 #### 电解中的氧化与还原 (Oxidation and Reduction in Electrolysis)
 电解的每个电极上发生的反应与氧化还原概念精细对应：
@@ -728,10 +957,26 @@ Ox 与 Red 指两种形式的**物种**，不是氧化数。Ox and Red label spe
 
 ## 4.2 氢氧燃料电池 (Hydrogen-Oxygen Fuel Cell)
 
+水电解要花电把水拆开（§4.1.6）；反过来，让氢和氧合成水，也能发电。这一节走的就是这个反向版本。
+
+Water electrolysis spends electricity to split water (§4.1.6); the reverse — hydrogen and oxygen combining to form water — can deliver electricity. This section takes that reversed version.
+
+**易错：** 把「阳极一定是正极」当成处处成立。在**电解池**里阳极是正极；一旦进入**燃料电池**（§4.2.3），阳极是负极。所以「氧化在阳极」永远成立，「阳极是正极」只在电解池成立。
+
+**Common mistake:** assuming the anode is always positive. In an electrolytic cell it is; in a fuel cell (§4.2.3) it is negative.
+
+**一句话小结：** 电解的全部产物都归到两句话：阳极失电子被氧化，阴极得电子被还原，两边电子数必须配平。
+
+**In one sentence:** every product prediction reduces to two sentences: the anode loses electrons and is oxidised, the cathode gains electrons and is reduced, and the electrons must balance.
+
 ---
 
 ### 4.2.1 燃料电池的根本原理——从化学能到电能的直接转化
 *考纲 4.2.1（Core）*
+
+画面先立住：给一辆车加满氢气，车不烧它，而是让氢和氧在一个盒子里相遇，盒子接出电线就能驱动电机，排出只有水。直觉：这只是把电解水的总反应倒过来写，所以产物必然还是水。类比失效之处：绝不是把电解水装置「反着接」就能实现，电堆结构不同，考纲也不要求你记它。**正式表述**：氢氧燃料电池用氢气和氧气发电，水是唯一的化学产物。
+
+Picture this: a car is filled with hydrogen, which is not burnt but meets oxygen in a box whose wires drive the motor, with only water coming out. Intuitively, this is the overall reaction of water electrolysis written backwards, so the product must still be water. Where the analogy fails: you cannot get it by wiring an electrolysis cell backwards; the stack differs, and you need not know its construction. Formally: hydrogen and oxygen generate electricity, and water is the only chemical product.
 
 **Core。** 氢氧燃料电池用氢气和氧气发电，水是唯一的化学产物。**Core.** A hydrogen–oxygen fuel cell uses hydrogen and oxygen to generate electricity. Water is the only chemical product.
 
@@ -756,7 +1001,6 @@ Ox 与 Red 指两种形式的**物种**，不是氧化数。Ox and Red label spe
 
 H⁺ 由阳极穿过质子交换膜到阴极。供给氢气和氧气时，电池可通过接上的负载提供电流。车辆可用空气提供氧气。
 H⁺ moves through the membrane from anode to cathode. The cell supplies current through the connected load while hydrogen and oxygen are supplied. In a vehicle, air can supply the oxygen.
-
 
 #### 氢氧燃料电池的总体反应 (The Overall Reaction of a Hydrogen-Oxygen Fuel Cell)
 
@@ -786,8 +1030,21 @@ $$\text{燃料电池 / Fuel cell: } \text{化学能 / Chemical Energy} \rightarr
 
 $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \text{O}_2(g)$$
 
+**易错：** 把氢气写成产物。氢气是燃料、氧气是氧化剂，唯一的化学产物只有水；题目问「唯一的化学产物」时也不要顺手加上「热」，热是能量输出的形式，不是化学产物。
+
+**Common mistake:** writing hydrogen as a product; it is the fuel, and the only chemical product is water. Do not add “heat” either.
+
+**一句话小结：** 氢氧燃料电池的反应物是氢与氧，唯一化学产物是水，输出是电能，总反应与电解水方向相反。
+
+**In one sentence:** in a hydrogen–oxygen fuel cell the reactants are hydrogen and oxygen, the only chemical product is water, the output is electricity, and the overall reaction runs opposite to water electrolysis.
+
 ### 4.2.2 燃料电池 vs 汽油发动机——多维度深度比较
+
 *考纲 4.2.2（Supplement）*
+
+「燃料电池更环保」这句话在考试里常常只值一半分，因为要看比较的边界。直觉：可以分两层比——使用端只排水；全流程还要算制氢与运氢。类比失效之处：边界一变，结论就能翻（同一份评分细则既接受 more efficient，也接受 less efficient）。
+
+"Fuel cells are greener" often earns half marks because the boundary of the comparison matters. Intuitively, compare on two levels: at the point of use only water is released; over the whole chain add hydrogen production and transport. Where the analogy fails: change the boundary and the conclusion can flip.
 
 **Supplement 自测。** 对比氢氧燃料电池和汽油发动机，各给一项燃料电池的优势和劣势。若氢由化石燃料制得，哪条结论仍成立？Give one advantage and one drawback compared with a petrol engine. Which claim still holds if hydrogen is made from fossil fuel?
 
@@ -819,8 +1076,21 @@ $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \tex
 比较燃料全流程时，要计入生产和运输。天然气制氢可能排放 CO₂，电解制氢的排放取决于电力来源。
 A fuel-chain comparison includes production and transport. Making hydrogen from natural gas can emit CO₂. The emissions from electrolytic hydrogen depend on the electricity supply.
 
+**易错：** 只背「无 CO₂」而不看氢从哪来：若氢由化石燃料制得，制氢过程会排 CO₂，但电堆本身仍只产水——两句要分开说。
+
+**Common mistake:** reciting "no CO₂" without asking where the hydrogen comes from. If the hydrogen is made from fossil fuel, its production emits CO₂, while the stack itself still produces only water. Keep the two statements separate.
+
+**一句话小结：** 比较要在同一条边界上做：使用端比产物与效率，全流程还要加进制氢与运输。
+
+**In one sentence:** compare on one boundary: at the point of use compare products and efficiency, and over the whole chain add hydrogen production and transport.
+
 ### 4.2.3 电解与燃料电池的深层统一视角
+
 *考纲 无独立条款：理解性内容*
+
+把前面几节摊在桌上，你会看到一个漂亮的对照：电解池和燃料电池装的东西几乎一样，可能量方向、电极极性、自发性全反着来。直觉：电解池是「用电换化学能」，燃料电池是「用化学能换电」，极性跟着能量方向翻。类比失效之处：这个对照是理解模型，不是「两台机器能无损互换」的声明。
+
+Lay the earlier sections on the table and a neat contrast appears: an electrolytic cell and a fuel cell hold almost the same parts, yet the energy direction, the electrode polarity and the spontaneity are reversed. Intuitively, the electrolytic cell trades electricity for chemical energy and the fuel cell the other way round. Where the analogy fails: this is a model for understanding, not a claim that the two can be swapped without loss.
 
 #### 电解池与燃料电池的对称性 (The Symmetry Between Electrolytic Cells and Fuel Cells)
 
@@ -833,8 +1103,30 @@ A fuel-chain comparison includes production and transport. Making hydrogen from 
 | **阴极反应** | 水电解中在阴极产生氢气 | 还原氧气 |
 | **外加电源** | 需要 | 不需要（本身就是电源） |
 
+**易错：** 只记「阳极＝正极」。电解池里阳极是正极，燃料电池里阳极是负极，因为后者本身就是电源。
+
+**Common mistake:** remembering only "anode = positive". In an electrolytic cell the anode is positive; in a fuel cell the anode is negative, because the cell is itself the supply.
+
+**一句话小结：** 两张表只差极性一项：电解池电能→化学能、阳极正极；燃料电池化学能→电能、阳极负极。
+
+**In one sentence:** the two tables differ in one item, the polarity: an electrolytic cell converts electrical to chemical energy with a positive anode, and a fuel cell converts chemical to electrical energy with a negative anode.
+
+**自测。** 一台装置不接外部电源却能点亮小灯，它的阳极是正极还是负极？
+
+**Check.** A device lights a lamp without any external supply. Is its anode positive or negative?
+
+<details class="note">
+<summary>参考答案</summary>
+<p>不需要外接电源，说明它自己就是电源，所以是燃料电池。燃料电池的阳极为负极，氧气在正极（阴极）上被还原。</p>
+</details>
+
 ### 4.2.4 电解与电化学的本章速查
+
 *考纲 章末总结，无条款*
+
+到这里的所有结论，收成一张可以默写的清单。直觉：电化学只讲一件事——电子在电极界面上被移交；电解池是被迫移交，燃料电池是自发移交。类比失效之处：清单是复习用的尺子，不能替代例题，每一条都要能配上一句解释。**正式表述**：Core 要电解的定义、装置与指定体系的产物，以及燃料电池的反应物、产物与输出；Supplement 要电荷路径、水溶液竞争、CuSO₄ 对比与半方程。
+
+Everything so far condenses into a list you can write from memory. Intuitively, electrochemistry is about one thing: an electron changing hands at an electrode surface — forced in an electrolytic cell, spontaneous in a fuel cell. Where the analogy fails: the list is a ruler for revision, not a replacement for worked examples. Formally: Core wants the definition, the apparatus and the products of the specified systems, plus the fuel cell; Supplement wants the charge path, the competition, the CuSO₄ comparison and half-equations.
 
 电解和燃料电池是电化学的一体两面，统一于**电子在电极界面转移**这一根本过程：
 
@@ -862,7 +1154,28 @@ $$
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 
-> Paper 2 和 Paper 4 均为 Extended。Core 和 Supplement 标记对应 0620（2026–2028）考纲内容。
+这一节不是知识，是落点：同一个知识点在 Paper 2 会怎么问，在 Paper 4 又会怎么问。读的时候把每一格当成一道题的问法，倒回去找它对应的那一节。
+
+This section is not content but a landing point: how the same idea is asked in Paper 2 and how it is asked in Paper 4. Read each cell as a way of asking a question, then go back to the section it belongs to.
+
+**易错：** 把清单当新知识背，却丢掉条件。每条结论都有前提（惰性电极、指定浓度、熔融或水溶液），丢掉前提就会在真题里答错。
+
+**Common mistake:** memorising the list and dropping the conditions (inert electrodes, a stated concentration, molten or in solution).
+
+**一句话小结：** Core 抓定义、装置、产物现象与燃料电池；Supplement 抓电荷路径、竞争反应与半方程；两者共用电子转移这一个核心。
+
+**In one sentence:** Core covers the definition, the apparatus, the products and observations, and the fuel cell; Supplement covers the charge path, the competing reactions and half-equations; both share the single core of electron transfer.
+
+**综合自测。** 用一句话说明：为什么「电解水」和「氢氧燃料电池」的阳极不是同一种极性？
+
+**Check.** In one sentence: why is the anode of water electrolysis not the same polarity as the anode of a hydrogen–oxygen fuel cell?
+
+<details class="note">
+<summary>参考答案</summary>
+<p>电解水要外加电源，是电解池，阳极为正极；氢氧燃料电池本身就是电源，阳极是负极。同一对电极名称，极性由装置类型决定。</p>
+</details>
+
+> Paper 2 和 Paper 4 均为 Extended。
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
@@ -878,13 +1191,28 @@ $$
 
 ---
 
-
 ---
 
 ## 附：电化学关键实验操作指南
 
+以下三段是实验操作（AO3）延伸：它们教你「能看到什么、怎么证明、怎么读数」，不新增化学条款。
+
+The three sections below extend the practical work (AO3): what you can see, how to prove it and how to read a measurement. They add no new chemical content.
+
+**易错：** 只练书写、不练设问。这里统计的差异（例如本库 P4 未要求写 2H₂ + O₂ → 2H₂O，而 s23/41 有）说明同一知识点在不同年份的访问方式不同；不要据此认为可以不学。
+
+**Common mistake:** drilling the writing but not the asking; the same idea is approached differently in different sessions, which is no reason to skip it.
+
+**一句话小结：** 题型对照表用来定位「哪句话是得分点」，不用来缩小复习范围。
+
+**In one sentence:** the question-type table locates which sentence earns the mark; it does not narrow what you have to learn.
+
 ### A. 电解硫酸铜溶液实验
 *考纲 无独立条款：实验操作拓展（AO3）*
+
+先想清楚一次实验能回答什么问题。直觉：只观察一次，能报告的是「看见了什么」；要鉴定气体，必须另取小样、单独检验——把检验搬到通电装置旁边既危险又不严谨。类比失效之处：一次实验验证不了所有放电规律，换个电极材料就是另一个问题（见 §4.1.7）。
+
+First ask what one experiment can answer. Intuitively, a single run reports what you saw; identifying a gas needs a separate sample, tested away from the live apparatus. Where the analogy fails: one run cannot establish every discharge rule, and a different electrode material is a different question (see §4.1.7).
 
 **AO3｜实验目的与范围。** 用教师批准的烧杯、石墨电极、CuSO₄ 水溶液和直流装置观察这一指定体系；它不能独立验证所有放电规律。若只用这些器材，只记录可见现象。若要鉴定气体，需另备教师批准的独立采样装置（集气口只对准阳极，上方为单独样品容器）。样品检验不在接通电源的主装置旁进行。
 
@@ -896,8 +1224,21 @@ $$
 
 对照 §4.1.7 的铜电极实验：在对照实验中更换阳极，检验的是另一个问题，与只观察单一装置不同。Compare with the copper electrode case in §4.1.7: changing the anode in a comparison tests a different question from observing just one arrangement.
 
+**易错：** 把「有气泡」写成「生成了氧气」。气泡只是观察，氧气的身份要用带火星木条复燃来证明；阴极的粉红固体也要把 pink 和 solid 两个词写全。
+
+**Common mistake:** writing "oxygen is produced" from "bubbles appear". Bubbles are an observation; the identity of oxygen needs a glowing splint relighting. Likewise the pink deposit at the cathode needs both words, pink and solid.
+
+**一句话小结：** 观察、鉴定、解释分开写：气泡是观察，复燃是鉴定，Cu²⁺ 被还原是解释。
+
+**In one sentence:** keep observation, identification and explanation apart: bubbles are the observation, a relit splint is the identification, and the reduction of Cu²⁺ is the explanation.
+
 ### B. 电解水的实验（稀硫酸）
+
 *考纲 无独立条款：实验操作拓展（AO3）*
+
+把三件事分开：看见什么、怎么鉴定、量出多少。直觉：倒扣试管只能给出「哪边多」的定性差别，要读数就得有刻度的收集支路；不要用体积比反推气体身份。类比失效之处：普通试管没有刻度，替代不了量具。
+
+Separate three things: what you see, how you identify it, how much you measure. Intuitively, an inverted tube shows only a qualitative difference, so a reading needs a graduated collector; never work backwards from a volume ratio to identify a gas. Where the analogy fails: a plain tube has no graduations.
 
 **AO3｜三项任务分开。** 依教师批准的水电解装置，先记录两极气泡，再分别鉴别气体；若要测体积比，还需独立、有刻度的量测支路，例如合适的 Hofmann 电解器。普通倒扣试管可作定性观察，不能替代刻度。读体积须使两侧气体温压可比，并比较同一收集时段。不要用气体体积比猜气体身份。
 
@@ -948,11 +1289,23 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 <p>3. 两个体积比都是 2:1，但 20.0 ÷ 24.0 = 10.0 ÷ 12.0 = 5/6。两种气体均少了相同的比例，所以等比例损失也可以得到 2:1。Both volumes are low by the same fraction, preserving the ratio.</p>
 </details>
 
+**易错：** 用实测体积比去「鉴定」气体，或在装置里直接点木条。另一个常见错是用 NaCl 替换稀硫酸：氯化物会改变阳极反应，实验就不再是图里那个实验。
+
+**Common mistake:** using a measured volume ratio to "identify" a gas, or lighting a splint at the apparatus. Another is replacing dilute sulfuric acid with NaCl: chloride changes the anode reaction, so it is no longer the experiment shown.
+
+**一句话小结：** 水电解实验三步：先记两极气泡，再用独立小样分别检验，最后用有刻度的支路在同温同压下比较体积。
+
+**In one sentence:** three steps for the water-electrolysis experiment: record the bubbles at both electrodes, identify the separate samples, then compare volumes in graduated collectors at the same temperature and pressure.
+
 ### C. 电解熔融 $\text{PbBr}_2$ 实验（演示实验）
+
 *考纲 无独立条款：实验操作拓展（AO3）*
 
-**仅供教师演示 / Teacher demonstration only.** 演示涉及含铅化合物、高温熔体和有毒溴蒸气，须在配有通风橱的学校实验室进行。
+这个演示只有两个证据要抓：电流表动了，说明熔体导电；两极有产物，说明发生了分解。直觉：熔化把晶格拆开，离子能移动才能传电，到电极上再交换电子才变成单质。类比失效之处：这是演示，只能看不能碰——含铅化合物、高温熔体和溴蒸气都要在通风橱里由教师处理。
 
+Only two pieces of evidence matter here: the ammeter moves, so the melt conducts; products appear, so decomposition took place. Intuitively, melting breaks up the lattice, moving ions carry the charge, and exchanging electrons at the electrodes gives the elements. Where the analogy fails: this is a demonstration — lead compounds, hot melt and bromine vapour belong to the teacher in a fume cupboard.
+
+**仅供教师演示 / Teacher demonstration only.** 演示涉及含铅化合物、高温熔体和有毒溴蒸气，须在配有通风橱的学校实验室进行。
 
 **实验目的。** 观察熔融溴化铅导电和分解的证据。电路中有电流表明熔体导电，两极产物为分解提供证据。熔融盐模型用可移动的离子解释熔体中的电荷传递。
 **Aim.** Observe evidence of electrical conduction and decomposition. A current and the electrode products provide that evidence. Mobile ions in the molten-salt model explain charge transfer through the liquid.
@@ -970,6 +1323,14 @@ $$ \text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l) \quad \text{(阴极)} $$
 $$ 2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^- \quad \text{(阳极)} $$
 
 **仅供教师演示 / Teacher demonstration only.** 由教师在通风橱内处理含铅化合物和高温器材。
+
+**易错：** 把阴极产物写成「灰色固体」却忘了物态条件：高于铅的熔点时是液态铅，冷却后才是灰色固体；描述物态要按题设温度或观察时点。
+
+**Common mistake:** writing “a grey solid” and forgetting the conditions: above lead’s melting point it is liquid, and grey solid only after cooling.
+
+**一句话小结：** 熔融 PbBr₂ 的证据链是：电流表动（可移动离子）＋ 阴极得铅（冷却后灰色固体）＋ 阳极得红棕色有毒蒸气。
+
+**In one sentence:** the evidence chain for molten PbBr₂ is: the ammeter moves (mobile ions) + lead at the cathode (a grey solid after cooling) + a red-brown toxic vapour at the anode.
 
 ---
 ---

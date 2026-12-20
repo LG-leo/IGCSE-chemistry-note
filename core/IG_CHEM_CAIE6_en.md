@@ -1,4 +1,6 @@
-# TOPIC 6 — Chemical Reactions — Core Essentials
+## Cambridge IGCSE Chemistry 0620 — Chemistry from Scratch (Core Essentials)
+
+# TOPIC 6: Chemical Reactions — From Scratch (Core Essentials)
 
 > **Scope:** This file shares its internal section numbers with the full edition (`supplement/IG_CHEM_CAIE6_en.md`) and includes only the **Core** outcomes of the 0620 (2026–2028) syllabus (6.1.1, 6.2.1–6.2.4, 6.3.1–6.3.2, 6.4.1–6.4.5). The omitted sections — §6.2.1 (collision theory, 6.2.5), §6.2.2 (explaining each factor with collision theory, 6.2.6–6.2.7), §6.3.2 (dynamic equilibrium, 6.3.3), §6.3.3 (Le Chatelier, 6.3.4), §6.3.4–6.3.5 (Haber process, Contact process, industrial catalysts, 6.3.5–6.3.11), §6.4.3 (electron definitions, 6.4.6–6.4.8), §6.4.4 (oxidising and reducing agents, 6.4.11–6.4.13) and §6.4.5 (KMnO₄/KI colour changes, 6.4.10) — are all Supplement. Gaps in numbering do not mean missing content; see the full edition.
 >
@@ -15,13 +17,64 @@
 
 ---
 
+## Chapter Guide
+
+**Questions this chapter answers**
+
+1. Melting ice, a burning candle, marble fizzing in acid — which changes only alter the appearance and which form new substances?
+2. Doubling the acid concentration, crushing the marble or raising the temperature all make a reaction faster — how do you state "faster" precisely?
+3. One reaction can be measured with a balance, a syringe or a stopwatch — what is measured, and how is speed read off a graph?
+4. Why does a blue crystal turn white on heating and blue again when water is added?
+5. In a redox reaction, where does the oxygen go — and what do Roman numerals in a name tell you?
+
+**Prerequisites**
+
+- Describing the three states with the particle model; writing and balancing simple equations (Topics 1 and 3).
+
+**After this chapter you can**
+
+1. Classify a change as physical or chemical, with "a new substance forms" as the criterion.
+2. State how the five factors change the rate, and that a catalyst is unchanged.
+3. State what is measured and with what apparatus, and read "how fast" from the steepness, "how much" from the plateau.
+4. Write the reversible hydration changes of CuSO₄ and CoCl₂ with colours.
+5. Decide whether a reaction is redox from oxygen gain and loss, and read oxidation numbers in names.
+
+
+
+---
+
 ## Study sequence
 
 1. **Core · Identify the change and describe the data.** Look for a new substance, read the graph axes, and compare initial steepness and final readings separately. Use colour observations for the reversible hydration examples and follow oxygen gain or loss in a simple redox reaction.
 
 > The syllabus clauses for each section are given in the map above and in the italic label under each heading; the full explanations are in `supplement/IG_CHEM_CAIE6_en.md`.
 
+**Introduction.** One outcome is often examined in two layers: first "which tube starts faster", then "why". The first asks for facts you read off a graph; the second for the reason at particle level. That is where 0620 separates Core from Supplement.
+
+**Intuition.** Treat Core as "what you can see" — a new substance or not, how fast the bubbles come, how steep the curve, whether the colour changes — and Supplement as "the reason behind it". Where the analogy fails: one sentence often asks you to "describe and explain", and you must split it into its two halves yourself.
+
+**The formal statement.** The chapter moves in three layers: describe the observation and the data in Core language, explain it with the Supplement model, then transfer the model to an unfamiliar reaction. The layers are not a ladder of difficulty; they are a **ladder of answers**.
+
+**Example 1.** A student writes: "After heating the curve is steeper, because there are more collisions." Which part is description and which is explanation?
+
+<details class="note">
+<summary>Answer</summary>
+<p>"The curve is steeper" is read off the graph: description, but with no readings. "More collisions" is the language of the model: explanation. A description should carry data, e.g. "0–20 s gives 24 cm³ of gas".</p>
+</details>
+
+**Common mistake:** offering "the molecules move faster" as an explanation. It only renames "the temperature is higher"; the checkable statement behind it is Supplement.
+
+**In one sentence:** state the visible data, then explain with the model, then carry the model to a new reaction — that is the order of this chapter: §6.1 → §6.2 → §6.3 → §6.4.
+
+
+
 ## 6.1 Physical and Chemical Changes
+
+**Introduction.** Ice melting, a candle burning, marble fizzing in acid — all three are changes. On what evidence do we call one physical and the other chemical?
+
+**Intuition.** Ask first whether a new substance forms: melting ice leaves H₂O, while a burning candle gives CO₂ and water. Analogy: re-stacking bricks leaves the same bricks; swapping the parts gives something else. Where the analogy fails: molecules cannot be seen, so the test is evidence — can a physical method reverse it, can the expected gas be identified, have composition and properties changed?
+
+**The formal statement.** The only criterion is **whether a new substance forms**: a physical change alters only state, shape or subdivision, while a chemical change rearranges bonds and gives new substances.
 
 **Core · Look for a new substance.** When ice melts, the arrangement and movement of the particles change, and the substance is still H₂O. This is a physical change. When calcium carbonate reacts with dilute hydrochloric acid, carbon dioxide and other new substances form. This is a chemical change.
 
@@ -36,9 +89,21 @@ Use observations, including bubbles or a temperature change, to identify what ha
 <p>(a) Physical change; only the state changes, the wax is still wax and no new substance forms. (b) Chemical change; new substances such as CO₂ and H₂O form and it cannot be reversed by a simple physical method. (c) Physical change; only the particle size and surface area change, the solid is still CaCO₃. (d) Chemical change; new substances including CO₂ form and turn limewater milky. (e) Chemical change; white anhydrous CuSO₄ and water form, with a change in composition and properties.</p>
 </details>
 
+**Common mistake:** taking "there are bubbles" or "the temperature changed" as evidence of a chemical change. Bubbles in boiling water are steam, still H₂O, and dissolving that releases heat is also physical. The gas from a carbonate and an acid can be identified with limewater as CO₂.
+
+**In one sentence:** there is one criterion, whether a new substance forms; an observation is a clue, not the criterion.
+
+
+
 ---
 
 ## 6.2 Rate of Reaction
+
+**Introduction.** Two identical magnesium ribbons in acids of different concentration: one fizzes furiously, the other dawdles. The difference is only speed. This section asks what decides how fast a reaction goes, and how we state and measure it.
+
+**Intuition.** Picture particles queuing up to collide: the more often and the harder they meet, the faster the reaction, so a higher concentration, a squeezed gas, a crushed solid or a higher temperature all speed it up. Where the analogy fails: "more collisions" is the **explanation**; Core asks only that you **describe** whether the five factors make a reaction faster or slower.
+
+**The formal statement.** The **rate of reaction** is the amount of reactant used or product formed per unit time; raising the concentration, pressure, surface area or temperature, or adding a catalyst (including an enzyme), increases it, and a catalyst is unchanged at the end.
 
 **Core · Describe the effect first.** All else being equal, increasing concentration, compressing reacting gases, increasing the surface area of a solid, raising the temperature or adding a suitable catalyst (including enzymes) can increase the rate; removing a catalyst slows the rate. Enzymes are biological catalysts. A catalyst is unchanged at the end of the reaction (its mass and chemical properties are unchanged). Compare the steepness of the curves or the time taken to reach the same reading.
 
@@ -49,8 +114,20 @@ Use observations, including bubbles or a temperature change, to identify what ha
 <p>(a) Increases; (b) increases; (c) increases; (d) increases; (e) increases; (f) decreases. A catalyst increases the rate but is unchanged at the end.</p>
 </details>
 
+**Common mistake:** thinking "the catalyst is used up, so it starts fast". A catalyst is unchanged in mass and chemical properties at the end, and removing it only makes the reaction slower, not stopped.
+
+**In one sentence:** the five factors (concentration, pressure, surface area, temperature, catalyst/enzyme) are only asked as "faster or slower"; the catalyst is unchanged, and an enzyme is a biological catalyst.
+
+
+
 ### 6.2.3 Measuring and Reading Rates
 *Syllabus 6.2.3–6.2.4 (Core)*
+
+**Introduction.** The same reaction can be followed with a balance, a syringe or a stopwatch. This section asks which quantity and apparatus are used, and how to read the speed off a graph.
+
+**Intuition.** As the reaction runs, gas leaves the system (mass falls) or enters a collector (volume rises), so any quantity that changes steadily with time can be the scoreboard. Where the analogy fails: "watch the bubbles" is unreliable; choose something you can **measure** and hold the other variables fixed.
+
+**The formal statement.** An **average rate** = volume gained (or mass lost) ÷ time; an **instantaneous rate** = the tangent gradient at that time (the negative of the gradient for mass remaining). Steepness gives the initial rate, the plateau the final reading.
 
 - **Cumulative gas volume** rises with time. Record it with a gas syringe. Collection over water requires a gas that is sparingly soluble in water.
 - **Mass remaining** falls as gas escapes. Record it with a balance. For a light gas such as hydrogen, volume may be easier to measure reliably because the mass loss can be very small.
@@ -66,8 +143,20 @@ Use observations, including bubbles or a temperature change, to identify what ha
 | **Turbidity/colour method** | Precipitate formation or colour change | Sodium thiosulfate + acid (sulfur precipitate); iodine + starch (decolourisation) | Stopwatch + colour comparison |
 | **Disappearing cross method** | Time for precipitate to obscure a cross | Na₂S₂O₃ + HCl (S precipitate) | Paper with cross + stopwatch |
 
+**Common mistake:** reading the plateau as "speed" — the plateau is only the total after the reaction ends, and two curves can share it. Compare initial gradients for speed. Also, collection over water needs a sparingly soluble gas: CO₂ is slightly soluble, so readings come out low.
+
+**In one sentence:** mass loss or gas volume, take your pick; an average rate divides by time, an instantaneous rate uses the tangent; the plateau gives the total, not the speed.
+
+
+
 ### 6.2.4 Worked Example of a Rate Experiment: CaCO₃ + HCl
 *Syllabus 6.2.3–6.2.4 (Core)*
+
+**Introduction.** The apparatus looks simple: a conical flask, a syringe (or a balance) and a stopwatch. But to make the conclusion stand, change one condition at a time.
+
+**Intuition.** Treat each variable as a knob: turn one, hold the rest, and you know which one made the curve steeper. Where the analogy fails: temperature, chip size and acid concentration pull on each other in a real run, so use one batch of marble at one temperature and read at equal intervals.
+
+**The formal statement.** A **fair test** changes one condition only; the final yield is set by the **limiting reactant**, so equal CaCO₃ reacting completely gives equal final volumes at equal temperature and pressure.
 
 #### (1) Hydrochloric acid and marble chips ($\text{CaCO}_3$) — Gas Volume Method
 
@@ -106,10 +195,26 @@ Use observations, including bubbles or a temperature change, to identify what ha
 
 ---
 
+**Common mistake:** treating a different final volume as a different rate — the volume is set by the limiting reactant, the rate by the gradient. If a plateau is low check the limiting reactant, then leaks. And the flask must not be stoppered tight (gas must escape) nor wide open (spray must not).
+
+**In one sentence:** change one variable at a time; both methods judge speed by the gradient and the total by the plateau.
+
+
+
 ## 6.3 Reversible Reactions and Chemical Equilibrium
+
+**Introduction.** Some reactions finish and stop: acid and marble, the bubbles end and it is over. Others seem never to finish: a blue crystal turns white on heating, yet a drop of water turns it blue again. This section asks what kind of reaction can go back, and what symbol records it.
+
+**Intuition.** A reversible reaction is like a door you can push both ways: the forward and reverse directions can both go on under the same conditions, so reactant and product coexist. Where the analogy fails: a door moves only when pushed, whereas a reversible reaction runs **both ways at once** under the same conditions — hence ⇌, not →.
 
 ### 6.3.1 Deep Understanding of Reversibility
 *Syllabus 6.3.1–6.3.2 (Core)*
+
+**Introduction.** One bottle of copper sulfate crystals, heated once and wetted once, swings between blue and white. This section settles both colour changes and their directions.
+
+**Intuition.** Heating drives the water out: the hydrated salt loses its water of crystallisation and becomes anhydrous (blue → white; pink → blue). Adding water invites it back. Analogy: squeezing a sponge and letting it soak again. Where the analogy fails: these are two changes in opposite directions, run under different conditions — which is what "reversible" means.
+
+**The formal statement.** In a **reversible reaction** the forward and reverse directions **can occur simultaneously under the same conditions**, written $\rightleftharpoons$; $\rightarrow$ shows only the direction written.
 
 Not all reactions proceed to completion. **Reversible reactions** are fundamentally characterized by the fact that the forward and reverse directions **can occur simultaneously under the same conditions**; the reaction does not go to "completion" but instead tends toward a **dynamic equilibrium** state.
 
@@ -128,10 +233,26 @@ Answers: (1) $\text{CuSO}_4\cdot5\text{H}_2\text{O}(s) \rightleftharpoons \text{
 
 ---
 
+**Common mistake:** writing ⇌ as →, or the wrong number of waters (5 for copper, 6 for cobalt); or calling "the blue crystal turns white" a physical change — removing water of crystallisation forms a new anhydrous salt, so it is chemical (item (e) of the §6.1.1 check).
+
+**In one sentence:** reversible means both directions at once under the same conditions, written ⇌; copper 5 waters, cobalt 6, blue ↔ white and pink ↔ blue.
+
+
+
 ## 6.4 Redox Reactions — The Universal Language of Electron Transfer
+
+**Introduction.** Iron rusting is iron "gaining oxygen", carbon burning is carbon "gaining oxygen", and iron oxide reduced by carbon monoxide is "losing oxygen". Two stories — but they always happen together.
+
+**Intuition.** Treat oxygen as a parcel handed over: whoever takes it, someone else has given it, so oxidation and reduction come as a pair. Where the analogy fails: "gain or loss of oxygen" is only the first language; for reactions without oxygen you need electron transfer, which is Supplement 6.4.6–6.4.8.
 
 ### 6.4.1 The Triple Definition System of Redox
 *Syllabus 6.4.2–6.4.5 (Core)*
+
+**Introduction.** One reaction can be read from both ends: what did the oxide lose, and what did the other substance gain? This section puts the Core (first-level) definition onto a concrete example.
+
+**Intuition.** Follow the oxygen: the oxygen in $\text{Fe}_2\text{O}_3$ ends up on the CO, so $\text{Fe}_2\text{O}_3$ loses oxygen and is reduced while CO gains oxygen and is oxidised. Where the analogy fails: the transfer cannot be seen, only read from the formulae before and after — so balance the equation first or you will misread it.
+
+**The formal statement.** Oxidation and reduction occur **simultaneously**: the substance that loses oxygen is **reduced** and the one that gains oxygen is **oxidised**, and such a reaction is a **redox reaction**.
 
 **Redox reactions involve simultaneous oxidation and reduction.** One substance is oxidised while another is reduced; the two processes occur together and cannot happen separately.
 
@@ -150,8 +271,20 @@ Answers: (1) $\text{CuSO}_4\cdot5\text{H}_2\text{O}(s) \rightleftharpoons \text{
 <p>(a) H₂; (b) H₂; (c) CuO; (d) CuO; (e) Oxidation is gain of oxygen and reduction is loss of oxygen; they occur together.</p>
 </details>
 
+**Common mistake:** putting oxidation and reduction in a sequence, or treating oxygen itself as "the thing oxidised". The substance that gains oxygen is oxidised, the one that loses it is reduced, both at once. "Oxidising/reducing agent" is Supplement.
+
+**In one sentence:** read the direction with oxygen: gaining oxygen is oxidation, losing it is reduction, and the two happen together.
+
+
+
 ### 6.4.2 Roman Numerals and Oxidation Numbers
 *Syllabus 6.4.1 (Core)*
+
+**Introduction.** Iron forms two common ions, Fe²⁺ and Fe³⁺, so "iron chloride" does not say which one. Chemists add a Roman numeral after the element name.
+
+**Intuition.** The Roman numeral is a shorthand for the oxidation number: iron(II) reads "iron two" and means +2, iron(III) means +3. Analogy: a size label on clothing — one name, two specifications. Where the analogy fails: an oxidation number is a **formal charge** bookkeeping tool, not the real charge on an ion; Core asks only that you **read and use** the Roman numeral in a name, not the four assignment rules (Supplement 6.4.9).
+
+**The formal statement.** The **oxidation number** is the value given by the **Roman numeral** after an element name: iron(II) = $\text{Fe}^{2+}$ (+2), iron(III) = $\text{Fe}^{3+}$ (+3), and Mn in potassium manganate(VII) is +7.
 
 Oxidation Number (Oxidation State) is a **formal charge** assignment tool, not a real charge.
 
@@ -166,7 +299,17 @@ A **Roman numeral** after the element name states its oxidation number, e.g. iro
 <p>(a) Fe²⁺ (+2) and Fe³⁺ (+3). (b) +7. (c) +2; Pb²⁺. (d) Iron has more than one oxidation number (+2 and +3), so the Roman numeral states which one is present and avoids ambiguity (e.g. FeCl₂ vs FeCl₃).</p>
 </details>
 
+**Common mistake:** reading the Roman numeral as the number of ions (FeCl₃ as "three chlorines"), writing Arabic numerals where II, III and VII are wanted, or forgetting the charge (iron(II) → Fe²⁺).
+
+**In one sentence:** the Roman numeral is the oxidation number: iron(II) = Fe²⁺, iron(III) = Fe³⁺, Mn in manganate(VII) is +7.
+
+
+
 ## Paper 2 / Paper 4 Question Types (Core only)
+
+**Introduction.** The same Core idea becomes "choose one" in Paper 2 and "write a sentence and explain" in Paper 4. Read this table as a landing point.
+
+**Intuition.** Take each row as a way of asking a question, then go back to its section. Where the analogy fails: the table is a signpost, not a revision boundary — an empty cell means "not found in the bank", never "not examined".
 
 > This table lists Core question types only (Core 6.1.1, 6.2.1–6.2.4, 6.3.1–6.3.2, 6.4.1–6.4.5). Supplement types (explaining the five factors with collision theory, catalyst lowering Ea, evaluating measuring methods, equilibrium definition, Le Chatelier, Haber and Contact processes, rules for oxidation numbers, oxidising and reducing agents, KMnO₄/KI colour changes) are in the question table of the full edition `supplement/IG_CHEM_CAIE6_en.md`.
 
@@ -185,6 +328,12 @@ A **Roman numeral** after the element name states its oxidation number, e.g. iro
 
 ---
 
+**Common mistake:** reading "not found in the bank" as "will not be examined", or practising the writing but not the asking.
+
+**In one sentence:** the question table locates which sentence earns the mark; it does not narrow what you have to learn.
+
+
+
 ## ★ Topic 6 Summary — Core Essentials
 
 | Dimension | Core question | Core answer |
@@ -196,5 +345,12 @@ A **Roman numeral** after the element name states its oxidation number, e.g. iro
 | **Redox (Core scope)** | Where did the oxygen go? | Oxidation = gain of oxygen; reduction = loss of oxygen; both occur together. In Fe₂O₃ + 3CO → 2Fe + 3CO₂, Fe₂O₃ loses oxygen and is reduced, CO gains oxygen and is oxidised. Roman numerals show oxidation numbers: iron(II) = Fe²⁺, Mn in potassium manganate(VII) = +7 |
 
 > **Boundary with Supplement:** collision theory (6.2.5–6.2.7), evaluating experimental methods (6.2.8), dynamic equilibrium (6.3.3), Le Chatelier (6.3.4), Haber and Contact sources, conditions and reasons (6.3.5–6.3.11), electron definitions and oxidation-number rules (6.4.6–6.4.9), KMnO₄/KI colour changes (6.4.10) and oxidising/reducing agents (6.4.11–6.4.13) are all **Supplement**; see §§6.2–6.4 of the full edition.
+
+**Mixed check.** Answer in Core language: (a) what colour change occurs when blue CuSO₄·5H₂O is heated, and what kind of change is it? (b) In $\text{Fe}_2\text{O}_3 + 3\text{CO} \rightarrow 2\text{Fe} + 3\text{CO}_2$, which substance gains oxygen and which loses it? (c) Give the oxidation number of Fe and the ion symbol in iron(III) oxide.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Blue turns to white anhydrous CuSO₄; it is a chemical change because a new substance forms, and it is reversible. (b) CO gains oxygen and is oxidised; Fe₂O₃ loses oxygen and is reduced; both occur together, so the reaction is redox. (c) iron(III) gives +3 for Fe, so the ion is Fe³⁺.</p>
+</details>
 
 ---

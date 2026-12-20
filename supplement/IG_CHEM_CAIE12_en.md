@@ -1,8 +1,29 @@
-# Topic 12: Experimental Techniques and Chemical Analysis — In-Depth Principles
+## Cambridge IGCSE Chemistry 0620 — Chemistry from Scratch (Complete Edition)
+
+# TOPIC 12: Experimental Techniques and Chemical Analysis — From Scratch (Complete Edition)
+
+---
+
+## Chapter Guide
+
+This chapter answers five questions: how precisely each instrument reads; what to do with a rogue data point; how to prove a substance is pure; how to tell Cl⁻ from Br⁻ and I⁻, and Fe²⁺ from Fe³⁺; and who is behind each flame colour and each precipitate colour.
+
+**Questions this chapter answers:** (1) How precisely does a thermometer, a pipette or a gas syringe read, and why must 25.0 cm³ come from a pipette and not a measuring cylinder? (2) A rogue value appears in a set of results — how should it be treated, and on what grounds? (3) How do you prove a liquid is pure, and how far does each piece of evidence go — melting point, boiling point, chromatogram? (4) How do you tell Cl⁻, Br⁻ and I⁻ apart, and Fe²⁺ from Fe³⁺? (5) Which ion gives yellow, lilac, brick-red and blue-green flames, and why do you also record what happens in excess reagent?
+
+**Prerequisites:** stoichiometry from Topic 3 (amount of substance, $c = n/V$, mole ratios); writing ion symbols and charges ($\text{CO}_3^{2-}$, $\text{SO}_4^{2-}$, $\text{Fe}^{3+}$); acids, alkalis and indicator colours (Topic 7); dissolving, evaporating and boiling, and the fact that a melting point is a fixed value (Topic 1).
+
+**After this chapter you can:** choose the right instrument for a task, quote its range and scale division, and read it to the precision it allows; write a results table with units in the headings, uncorrected data, and a rogue value marked and explained; write out the key points of paper chromatography and calculate $R_f$ from the baseline; identify a named anion, cation or gas using precipitate, gas and flame evidence, keeping observation and conclusion separate; and write a workable route for separating and recovering two named products, saying which property each step uses.
+
 
 ---
 
 ## Study sequence
+
+This chapter asks a different question: not what the rule is, but how you would do it and how you would prove you did it.
+
+Think of a practical question as working backwards from the task: first decide which quantity you must measure or which material you must recover, then look at the instruments and properties available. Analogy: you check the ingredients before choosing the pan.
+
+The chapter has four threads: **what to measure and how** (§12.1, instruments and data), **how much** (§12.2 titration), **what separates them** (§12.3 chromatography, §12.4 separation), and **what identifies them** (§12.5 qualitative analysis).
 
 > Note: the section numbers in these notes (e.g. 12.1.2) are internal numbering and do not always match the syllabus clause numbers; see the italic syllabus annotation under each heading for the clause actually covered.
 
@@ -10,20 +31,77 @@
 2. **Core · Record what was actually observed.** In qualitative analysis, use a fresh portion for each test. Record precipitate colour when adding reagent dropwise and what happens in excess as separate observations. For chromatography start with the baseline and compare spots on the same run.
 3. **Supplement and practical application · Use data to justify conclusions.** Calculate $R_f$ from the baseline, apply Topic 3 stoichiometry to titration data, and practise planning routes that recover every requested substance. In Paper 6 use the supplied qualitative notes to check the reagent and the expected observation.
 
+**Check.** Read this student record and find two faults: "Heating evaporated the solution to a white solid. Ion test: silver nitrate added to the original solution gave a white precipitate, so Cl⁻ is present."
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1) Evaporating to dryness is not crystallisation (heat gently, evaporate partly, then cool to crystallise), and no observation detail is recorded. (2) Each ion test needs a **fresh portion** of the sample, and one reagent does not settle the identity — acidify with dilute nitric acid before adding silver nitrate and confirm the precipitate is insoluble.</p>
+</details>
+
+**Common mistake:** Writing the observation and the conclusion in one sentence.
+
+**In one sentence:** There is only one spine to a practical answer: task → apparatus → observation → conclusion, and every mark needs its evidence.
+
 ## 12.1 Experimental Design
+
+The same volume means something different depending on the instrument: a measuring cylinder reads to the nearest whole unit, a pipette to one decimal place.
+
+Think of an instrument as a ruler: finer marks read more precisely, but each instrument has its own smallest scale division and you can read only to that place. Where the analogy fails: human error (timing, parallax, reaction delay) is often larger than the scale division, so a more expensive instrument does not always give a truer result.
+
+**Measurement** compares a quantity with a **standard unit**; every instrument is described by its **range** and its **scale division**, and a reading is recorded to the place that division allows.
 
 ### 12.1.1 Fundamental Concepts of Experimental Measurements
 *Syllabus 12.1.1 (Core)*
 
+Before any experiment ask three questions: which quantity am I measuring, with what instrument, and how precisely?
+
+Time, temperature, mass and volume are the four basic quantities in chemistry; choosing apparatus is judging whether the range is wide enough and the division fine enough. Where the analogy fails: the right instrument still misreads if the eye is not level or the thermometer is lifted out of the liquid.
+
+**Time** is measured with a stop-watch or data logger; **temperature** with a thermometer; **mass** with a balance; **volume** with a measuring cylinder, pipette, burette or gas syringe.
+
 Chemistry is a **quantitative science**, and every experiment relies on the precise measurement of physical quantities. The essence of measurement is comparing a quantity to be measured against a **standard unit**. In chemical experiments, the most fundamental and core measurable physical quantities include: **time**, **temperature**, **mass**, and **volume**. Each physical quantity corresponds to specifically designed instruments, and the choice of instrument directly determines the **precision** and **accuracy** of the measurement results.
+
+**Check.** To measure the volume of gas given off in a given time, which two instruments are needed, and roughly what is the scale division of each?
+
+<details class="note">
+<summary>Answer</summary>
+<p>A gas syringe (scale division about 1 cm³ or finer) and a stop-watch (division about 0.1 s or finer, with a human timing error of about 0.2–0.3 s).</p>
+</details>
+
+**Common mistake:** Quoting only "measure the gas with a syringe" and forgetting the time.
+
+**In one sentence:** Each of the four quantities has its own apparatus; when reporting, give the quantity, the instrument and its scale division together.
 
 ### 12.1.2 Time Measurement Instruments
 *Syllabus 12.1.1(a) (Core)*
 
+The reaction is over in seconds, and your stop-watch is a step behind — the step is your finger.
+
+The scale division of a stop-watch (0.01 s or 0.1 s) fixes how fine the reading is; human reaction delay (about 0.2–0.3 s) fixes how accurate it is. Analogy: a fine ruler still fails in a shaking hand.
+
+A **stop-watch** is a manual timer; a **data logger** with a sensor records automatically, for fast reactions or continuous readings.
+
 **Stop-watches** are the most essential time-measuring tools in chemical kinetics experiments. The smallest scale division of a stop-watch (typically 0.01 s or 0.1 s) determines the **resolution** of the measurement. However, in practical operation, human reaction delay (typically between 0.2–0.3 s) is the main factor limiting measurement precision. Therefore, when reaction rates are very fast, **data loggers** with sensors should be used for automatic timing to eliminate human error.
+
+**Check.** One run is timed at 1.0 s and a repeat at 1.6 s. What could explain so large a difference?
+
+<details class="note">
+<summary>Answer</summary>
+<p>At 1.0 s the reading is the same order as the 0.2–0.3 s human delay, so two presses of the button are enough to explain the gap. Use a data logger, or slow the reaction down by diluting it.</p>
+</details>
+
+**Common mistake:** Assuming "the division is 0.01 s, so the time is accurate to 0.01 s".
+
+**In one sentence:** The limit in timing is human reaction delay, not the stop-watch scale; fast reactions go to a data logger.
 
 ### 12.1.3 Temperature Measurement Instruments
 *Syllabus 12.1.1(b) (Core)*
+
+A thermometer that is not in the liquid reads the room.
+
+A thermometer works by thermal expansion: the column rises with temperature. Analogy: two people must hold hands until their temperatures match.
+
+A **thermometer** is described by its range and scale division; the course one spans about $-10^{\circ}\text{C}$ to $110^{\circ}\text{C}$ with a division of $1^{\circ}\text{C}$, calibrated on the two fixed points of water at standard pressure.
 
 **Thermometers** operate on the principle of **thermal expansion** of substances. Common **liquid-in-glass thermometers** utilise the expansion of mercury or alcohol — when temperature rises, the liquid volume increases and the column rises along the capillary tube; when temperature falls, the liquid contracts and the column descends. The **range** and **scale division** of a thermometer must match the experimental requirements:
 
@@ -33,8 +111,25 @@ A core principle of temperature measurement is **thermal equilibrium** — the t
 
 **Temperature calibration** is a non-negligible issue. Thermometer scales are based on the **fixed-point calibration method** — using the freezing point ($0^\circ\text{C}$) and boiling point ($100^\circ\text{C}$, under standard atmospheric pressure) of water as two reference points. If the thermometer reading deviates at these two points, all measured values require correction.
 
+**Check.** To record the temperature of boiling water against time, why should the thermometer not be taken out every 5 s?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Once out, the thermometer is affected by the air and its reading no longer matches the water, and lifting it disturbs the equilibrium; leave the thermometer (or the logger probe) in the liquid and read continuously.</p>
+</details>
+
+**Common mistake:** Lifting the thermometer out "to see it better".
+
+**In one sentence:** Read a thermometer in the liquid and at equilibrium; the range must cover the value, the division must be fine enough, and the scale is calibrated on two fixed points.
+
 ### 12.1.4 Mass Measurement Instruments
 *Syllabus 12.1.1(c) (Core)*
+
+Weigh an empty flask, weigh again, and subtract to get the mass of gas lost.
+
+Zero the balance, level it and calibrate it with standard masses. Analogy: taring a scale before weighing.
+
+The course **electronic balance** commonly has a division of $0.01\,\text{g}$ or $0.001\,\text{g}$; in the **method of differences** for gas loss the errors of the two weighings add.
 
 **Balances** have evolved from mechanical to electronic principles. At the IGCSE level, two main types are used:
 
@@ -47,8 +142,25 @@ When using a balance, the following principles must be understood:
 - **Zero Drift**: Electronic components may experience zero drift due to temperature effects, so the balance must be zeroed before each weighing
 - **Error Propagation**: When using the "method of differences" (weighing before and after a reaction, e.g., measuring $\text{CO}_2$ gas release), the errors from two weighings are superimposed
 
+**Check.** Two weighings read 52.00 g and 51.20 g. If the balance division is 0.01 g, what is the largest error in the mass loss by the method of differences?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Each reading can be off by up to ±0.01 g, and the two errors add, so the mass loss carries up to about ±0.02 g.</p>
+</details>
+
+**Common mistake:** Assuming a division of 0.01 g gives a ±0.01 g error in the difference; the two errors add.
+
+**In one sentence:** Calibrate, level and zero the balance; the method of differences adds the two weighing errors.
+
 ### 12.1.5 Volume Measurement Instruments
 *Syllabus 12.1.1(d)(e)(f)(g) (Core)*
+
+For the same 25.0 cm³ a measuring cylinder gives you "about 25" and a pipette gives you 25.0.
+
+Split "measuring a volume" in two: if "roughly how much" is enough, use a measuring cylinder; if you need exactly this much to compute a concentration, use a pipette, burette or volumetric flask. Analogy: a mixing bowl versus a measuring jug.
+
+A **measuring cylinder** reads to about 0.5–1 cm³; a **pipette** delivers one fixed volume, e.g.
 
 Volume measurement is one of the most precise operations in chemical experiments, with different instruments having fundamentally different design principles.
 
@@ -72,8 +184,25 @@ A gas syringe is a specialised instrument for measuring **gas volumes**. Its cor
 
 If the temperature changes during the experiment, even if the amount of substance $n$ remains constant, the volume $V$ will change due to variations in $T$. Therefore, when comparing volume readings at different times, the temperature must be kept constant, or a temperature correction must be applied.
 
+**Check.** To prepare 250 cm³ of 0.100 mol/dm³ NaOH solution, which instrument makes the volume up, and why not a 250 cm³ measuring cylinder?
+
+<details class="note">
+<summary>Answer</summary>
+<p>A 250 cm³ volumetric flask: its graduation is a calibrated single volume, far finer than a cylinder's division. A cylinder gives only an approximate volume, so the concentration you prepare drifts with it.</p>
+</details>
+
+**Common mistake:** Using a burette to "measure out" 25.0 cm³ for a titration: a burette adds and records, a pipette measures out.
+
+**In one sentence:** A cylinder gives a rough volume, a pipette a fixed one, a burette how much was used, a flask how much was made up.
+
 ### 12.1.6 Principles for Evaluating Experimental Methods
 *Syllabus 12.1.2 (Core)*
+
+Two plans for one question — which is better?
+
+Judging a plan means checking four things: does the range fit, are the variables controlled, are there repeats, are the readings fine enough. Analogy: choosing the test that would actually show the problem.
+
+Evaluation words must land on **control of variables**, **repeats**, **range and scale division** and **safety** — each tied to a specific step.
 
 Evaluating the merits of an experimental method requires consideration from multiple dimensions:
 
@@ -99,8 +228,25 @@ Evaluating the merits of an experimental method requires consideration from mult
 
 **Answer example**: when asked "How can the apparatus be changed to give more accurate results?", a suitable answer is "use a burette instead of a measuring cylinder" (see 0620/61 May–June 2024 Q2(f)(iii)). Identify the source of error in the original method first, then give the more precise alternative.
 
+**Check.** A plan uses a 100 cm³ measuring cylinder to take 5 cm³ of solution in a concentration experiment. Give one fault and the fix.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Fault: the range and division are far too large (about 1 cm³ on a 100 cm³ cylinder), so 5 cm³ can carry a 20% error. Fix: use a 10 cm³ cylinder, a pipette or a burette.</p>
+</details>
+
+**Common mistake:** Saying only "not precise enough" without naming the step or the reason.
+
+**In one sentence:** Four checks: the range fits, the variables are controlled, the repeats are enough, the readings are fine enough.
+
 ### 12.1.7 Basic Concepts of Solutions
 *Syllabus 12.1.3(a)–(f) (Core)*
+
+Dissolve 5.85 g NaCl in 500 cm³ of solution — what is the concentration?
+
+Concentration comes in two ways: **g/dm³** and **mol/dm³**, linked by $c = n/V$ with $V$ in dm³. Analogy: the same spoon of sugar in half a cup and in a full cup tastes different — the volume matters.
+
+The **solute** is what dissolves; the **solvent** is what dissolves it (water in an aqueous solution); the **solution** is the uniform mixture.
 
 Understanding the strict definitions of solution-related terminology is a prerequisite for correct experimental operation and data analysis.
 
@@ -122,8 +268,25 @@ $$\text{Solubility} = \frac{\text{mass of solute (g)}}{\text{100 g solvent}} \qu
 
 **Filtrate**: The clear liquid or solution that has **passed through a filter**. The filtrate contains all particles capable of passing through the pores of the filter paper — i.e., the solvent and all soluble solutes.
 
+**Check.** 4.0 g NaOH is dissolved and made up to 200 cm³. Find the concentration in g/dm³.
+
+<details class="note">
+<summary>Answer</summary>
+<p>200 cm³ = 0.200 dm³; concentration = 4.0 g ÷ 0.200 dm³ = 20 g/dm³.</p>
+</details>
+
+**Common mistake:** Putting cm³ straight in as dm³, giving an answer 1000 times too big.
+
+**In one sentence:** Fix the three words first; concentration has two forms (g/dm³, mol/dm³) and the volume is always converted to dm³.
+
 ### 12.1.8 Designing Data Tables and Handling Anomalous Results (extension / optional)
 *Syllabus No separate clause: extension / optional background (data handling)*
+
+Three repeats give 12.0, 12.1 and 9.4 — the third is plainly out of line.
+
+A results table carries the quantity and unit in each heading, with readings at the precision of the instrument. Analogy: a spoiled sample in a medical report — record that it is spoiled, do not rewrite it as normal.
+
+An **anomalous result** is a reading clearly inconsistent with the other repeats; the treatment is to mark it and leave it out, while still recording it in the table.
 
 **Basic rules for data tables** (Paper 5/6 directly asks you to "design a table"):
 - **Column headings must include both the physical quantity and its unit**, with the unit written after a slash: e.g. `Volume of gas / cm³`, `Mass / g`, `Time / s`
@@ -139,8 +302,25 @@ $$\text{Solubility} = \frac{\text{mass of solute (g)}}{\text{100 g solvent}} \qu
 
 **Consistency of significant figures**: values in the same column should have the same number of significant figures (e.g. 24.0, 23.9, 24.1) — never mix 24 with 23.95.
 
+**Check.** A set reads 12.0, 12.1, 9.4, 12.1. Find the mean, treating any anomaly properly.
+
+<details class="note">
+<summary>Answer</summary>
+<p>9.4 differs from the rest by about 2.7, so it is anomalous: keep it in the table, mark it, exclude it. Mean = (12.0 + 12.1 + 12.1) ÷ 3 ≈ 12.1.</p>
+</details>
+
+**Common mistake:** Rubbing the anomalous value out or rewriting it.
+
+**In one sentence:** Headings carry units, readings match the instrument; an anomaly is kept and marked, only excluded from the mean.
+
 ### 12.1.9 Percentage Error and Uncertainty (extension / optional)
 *Syllabus No separate clause: extension / optional background (data handling)*
+
+An error of 2% sounds small and 20% sounds bad: this section computes the error, writes it as a percentage, and explains why it is large.
+
+Percentage error = error ÷ true value × 100%; the error has a sign, which shows the direction. Analogy: it is not just how many rings off, but how big the target is.
+
+The **percentage error** = $\dfrac{|\text{measured} - \text{true}|}{\text{true}} \times 100\%$; when the measured value is below the true one the error is negative.
 
 **Uncertainty**: every measuring instrument has a precision limit; the smallest scale division determines the **maximum possible error** of one reading. Common instrument precisions (frequently examined):
 
@@ -173,10 +353,44 @@ $$\text{Percentage error} = \frac{\text{uncertainty}}{\text{measured value}} \ti
 
 ---
 
+**Check.** A measuring cylinder of range 0–100 cm³ and scale division 1 cm³ gives a reading of 45.0 cm³. What is wrong with it, and how should it be written?
+
+<details class="note">
+<summary>Answer</summary>
+<p>That cylinder reads only to the nearest 1 cm³, so 45.0 pretends to an extra digit. Write 45 cm³; for more precision use a 25 cm³ cylinder reading to 0.5 cm³ or a pipette.</p>
+</details>
+
+**Common mistake:** Writing every reading to two decimal places: precision is not the same as more digits.
+
+**In one sentence:** The instrument sets the digits: check range and scale division first, then write the reading, no more digits.
+
+**Check.** A 25.0 cm³ pipette carries a 0.1 cm³ error. What is the percentage error, and what does it show?
+
+<details class="note">
+<summary>Answer</summary>
+<p>0.1 ÷ 25.0 × 100% = 0.4%, far smaller than taking the same volume in a 10 cm³ cylinder — which is why a pipette suits work where the concentration is calculated.</p>
+</details>
+
+**Common mistake:** Forgetting the modulus, or confusing percentage error with precision.
+
+**In one sentence:** Write errors as percentages to compare them — but the error is measured against a true value, and that is only estimated.
+
 ## 12.2 Acid-Base Titrations
+
+To answer "how much acid is in this vinegar", the reliable way is to add a standard alkali drop by drop until the indicator just changes colour.
+
+Titration cancels: a solution of known concentration cancels an unknown one, and the point where they just cancel is the **end-point**, where the mole ratio matches the equation. Analogy: two people sitting on a see-saw until it balances.
+
+**Titration** uses a solution of known concentration (a **standard solution**) to titrate an unknown amount, taking the volume at the **end-point** from a colour change, and finds the unknown concentration from $c_1V_1 : c_2V_2$.
 
 ### 12.2.1 Fundamental Principles of Titration
 *Syllabus 12.2.1 / 12.2.2 (Core)*
+
+One tube keeps adding liquid, one flask holds the unknown: that is the whole apparatus.
+
+Treat what is in the **burette** as the quantity you control, drop by drop, and what is in the **flask** as the portion the question gave you. Analogy: seasoning a cup by adding a pinch at a time.
+
+The burette records an initial and a final reading; their difference is the **titre**.
 
 Acid-base titration is a **quantitative analytical technique** whose core principle is based on the **neutralisation reaction**:
 
@@ -184,8 +398,25 @@ $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 
 The essence of titration is: a solution of known concentration (the **titrant**) is gradually added from a burette to a known volume of a solution of unknown concentration (the **analyte**). By observing the colour change of an **indicator**, the moment when the reaction is just complete is identified — this is the point the titration is aiming at.
 
+**Check.** A burette reads 0.30 cm³ at the start and 24.60 cm³ at the end. What volume was used, and what precision does that quote?
+
+<details class="note">
+<summary>Answer</summary>
+<p>24.60 − 0.30 = 24.30 cm³; the two reading errors add, so about ±0.10 cm³, which is why the volume is quoted to two decimal places.</p>
+</details>
+
+**Common mistake:** Reading from the top edge or from the far side of the meniscus, or forgetting the initial reading — either way the two numbers subtracted are not on the same footing.
+
+**In one sentence:** The burette gives the volume (final minus initial) and the indicator gives the end-point; read the bottom of the meniscus, to the instrument's digits.
+
 ### 12.2.2 Core Components of the Titration Apparatus
 *Syllabus 12.2.1(a)(b)(c) (Core)*
+
+A pipette delivers a fixed volume, a burette adds, a conical flask is the arena: each of the three is essential.
+
+Why not a cylinder? Analogy: you either hand over a fixed amount exactly, or you keep adding and record how much.
+
+A **pipette** delivers the fixed volume of the unknown (e.g.
 
 **Burette**:
 The design of the burette embodies a combination of geometric precision and fluid dynamics principles. The uniform internal diameter ensures that the volume change per unit height is consistent throughout, effectively converting volume measurements into linear displacement readings. The precision scale allows the operator to control the added liquid with great accuracy, down to approximately $0.05\,\text{cm}^3$ (one drop). When reading, the burette must be **vertically clamped** to a stand, with the eye level with the lowest point of the meniscus to eliminate **parallax error**.
@@ -198,8 +429,25 @@ The conical flask has specific functional design considerations: its narrow neck
 
 **Indicator**: 2–3 drops of a **suitable indicator** are added to the conical flask; it marks the **end-point** by a colour change. A suitable indicator for a titration must give a sharp, single colour change near the end-point; universal indicator is not suitable because it shows a continuous range of colours.
 
+**Check.** The question gives 25.0 cm³ of acid but only a 20 cm³ pipette is available. What do you do?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Use the 25.0 cm³ pipette the lab should supply; failing that, run 25.00 cm³ from a burette — but a 20 cm³ pipette is not a substitute, since the volume would no longer be the one asked for.</p>
+</details>
+
+**Common mistake:** Putting the standard solution in the flask and the unknown in the burette, which loses the exact delivery of one portion.
+
+**In one sentence:** The unknown goes from the pipette into the flask, the standard solution into the burette, and the indicator into the flask.
+
 ### 12.2.3 Principles of Titration Indicators
 *Syllabus 12.2.1(c) / 12.2.2 (Core)*
+
+While the drop you add brings no visible change you have not arrived; the drop that flips the colour says you have.
+
+An indicator is itself a weak acid whose two forms have different colours; its change must fall in the steep part of the titration curve. Analogy: a whistle only sounds at the right breath.
+
+**Phenolphthalein** is pink in alkali and colourless in acid; **methyl orange** is red in acid and yellow in alkali.
 
 Acid-base indicators are themselves **weak organic acids or bases**, whose molecular structures exhibit different colours between their **acid form (HIn)** and **base form (In$^-$)** . A **proton transfer equilibrium** exists between these two forms:
 
@@ -211,8 +459,25 @@ According to Le Chatelier's principle:
 - In an acidic environment (high $[\text{H}^+]$), the equilibrium shifts left, and **Colour A** dominates
 - In an alkaline environment (low $[\text{H}^+]$), the equilibrium shifts right, and **Colour B** dominates
 
+**Check.** HCl is titrated against NaOH. Either phenolphthalein or methyl orange may be used. With phenolphthalein, what is the end-point observation?
+
+<details class="note">
+<summary>Answer</summary>
+<p>The final drop of acid turns the pink solution just colourless, and the colour does not return within half a minute.</p>
+</details>
+
+**Common mistake:** Writing the change as "becomes transparent", or leaving out "and does not return within half a minute": the end-point is a colour that stays.
+
+**In one sentence:** Phenolphthalein pink↔colourless, methyl orange red↔yellow; pick the one whose change lies in the steep part at the end-point.
+
 ### 12.2.4 Determining the End-Point
 *Syllabus 12.2.2 (Core)*
+
+Stop as soon as the colour changes?
+
+The end-point needs three things at once: the colour appears or goes, it stays, and it appears while drops are still being added. Analogy: water just coming to the boil — drop the heat and it falls back.
+
+The **end-point** is where the indicator **just changes colour and stays**; it differs slightly from the **stoichiometric point** (the mole ratio of the equation), so the indicator's range must lie close to that point.
 
 The **end-point** is the moment when the indicator changes colour — the experimentally observed sign that the reaction is just complete. The method of determining the end-point varies depending on the type of indicator:
 
@@ -223,8 +488,25 @@ The **end-point** is the moment when the indicator changes colour — the experi
 
 A key operational technique: when approaching the end-point, the titrant should be added **"half-drop by half-drop"** — first open the stopcock to let half a drop hang at the tip of the burette, touch this half-drop to the inner wall of the conical flask, then rinse the wall with deionised water and swirl. This operation significantly improves the precision of locating the end-point.
 
+**Check.** At drop 24 the colour flashes and fades; at drop 25 the pink stays for half a minute. Which volume is recorded, and why?
+
+<details class="note">
+<summary>Answer</summary>
+<p>The volume at drop 25. Drop 24 is a local excess that diffuses back; the end-point requires the colour to stay.</p>
+</details>
+
+**Common mistake:** Taking the flash as the end-point.
+
+**In one sentence:** The end-point is a colour that appears and stays (half a minute); it sits just off the stoichiometric point, hence the choice of indicator.
+
 ### 12.2.5 Physicochemical Sources of Titration Errors
 *Syllabus No separate clause: background understanding*
+
+The same person on the same acid gets answers 0.3 cm³ apart.
+
+Errors come in two kinds: **systematic** (always the same direction — a bubble at the tip, an uncalibrated scale) and **random** (different each time). Analogy: a scale that is not zeroed, versus standing differently each time.
+
+Common sources: **parallax**, not reading the bottom of the meniscus, an **air bubble** at the tip, an unwashed tube, too much indicator, judging the end-point early or late.
 
 Understanding the diverse sources of error in titration is a prerequisite for improving experimental quality:
 
@@ -244,8 +526,25 @@ Understanding the diverse sources of error in titration is a prerequisite for im
 - Different operators perceive colours differently
 - The indicator itself is a weak acid or base and consumes a very small amount of titrant (called the **indicator blank**)
 
+**Check.** Before the run a 0.2 cm³ air bubble sits at the tip and it is gone at the end. How does this affect the calculated concentration?
+
+<details class="note">
+<summary>Answer</summary>
+<p>The volume the bubble leaves behind is counted in the titre, so the reading is about 0.2 cm³ too large and the unknown concentration comes out **too high**. It is systematic; expel the bubble before starting.</p>
+</details>
+
+**Common mistake:** Believing repeats cure systematic error.
+
+**In one sentence:** Errors are systematic or random; bubbles, parallax and reading position are removable systematic items, temperature and $CO_2$ absorption are environment items.
+
 ### 12.2.6 Core Quantitative Relationships in Titration Analysis
 *Syllabus No separate clause: background understanding linked to Topic 3 stoichiometry*
+
+You have the mean volume; now the arithmetic: how do $c_1V_1$ and $c_2V_2$ pair up, and where does the mole ratio go?
+
+Titration calculation is one chain: volume → amount → mole ratio → amount of the other → concentration. Analogy: changing money through a common currency (mol).
+
+Find the known side from $n = cV$, take the other side through the equation's coefficients, then get the concentration from $c = n/V$.
 
 The quantitative basis of titration analysis is **stoichiometric relationships**. For the reaction:
 
@@ -268,12 +567,46 @@ Where $c$ is concentration (mol/dm³) and $V$ is volume (dm³). This relationshi
 
 ---
 
+**Check.** Why repeat a titration until two titres agree within 0.10 cm³ before averaging?
+
+<details class="note">
+<summary>Answer</summary>
+<p>A titration measures a volume; one run carries both reading and end-point judgement error. Two **concordant** results show the judgement is stable, and their mean reduces random error further.</p>
+</details>
+
+**Common mistake:** Averaging every titre, including the obviously large one.
+
+**In one sentence:** Titration cancels an unknown against a known, reads the end-point by colour, and averages two concordant titres.
+
+**Check.** 25.0 cm³ of HCl is just neutralised by 20.0 cm³ of 0.100 mol/dm³ NaOH. Find the concentration of the HCl.
+
+<details class="note">
+<summary>Answer</summary>
+<p>$n(\text{NaOH}) = 0.100 \times 0.0200 = 2.00 \times 10^{-3}$ mol; the reaction is 1:1, so $n(\text{HCl})$ is the same; $c = 2.00\times10^{-3} \div 0.0250 = 0.0800$ mol/dm³.</p>
+</details>
+
+**Common mistake:** Feeding cm³ into $cV$ without converting, or reading 1:1 as 1:2.
+
+**In one sentence:** The chain is fixed: $cV$ → mol → coefficient ratio → mol → concentration, with units converted first.
+
 ## 12.3 Chromatography
+
+Dot a blob of ink on filter paper and let the solvent creep up; several spots appear, and the blob turns out to be several colours in one.
+
+Chromatography separates by one difference: components travel up with the solvent at different speeds. Analogy: a race with the fast runners in front.
+
+**Chromatography** separates the components of a mixture by repeated sharing between a **mobile phase** (the solvent) and a **stationary phase** (water held in the paper).
 
 **Interpret first, then calculate.** Compare spot positions measured above the pencil baseline on the same chromatogram. An unknown with spots at two heights contains at least two separated components. At Supplement, a spot centred 2.4 cm above the baseline with the solvent front 6.0 cm above it gives $R_f=2.4/6.0=0.40$, with no units. A locating agent reveals otherwise invisible spots. On a diagram without a scale, a spot above the midpoint between the baseline and the solvent front has $R_f>0.50$. See 0620/21 May–June 2026 Q40.
 
 ### 12.3.1 Physicochemical Principles of Chromatographic Separation (optional background)
 *Syllabus 12.3.1 (Core); partition equilibrium etc. is extension / optional*
+
+Why do the spots separate?
+
+What dissolves well in the solvent and clings little to the paper travels far; what clings to the paper and dissolves poorly stays near the start. Analogy: people walking down a slippery corridor, some with sticky soles.
+
+The **stationary phase** is the water held in the paper fibres; the **mobile phase** is the solvent climbing the paper; separation depends on how each component **shares** between them.
 
 Chromatography is a class of separation techniques based on **differences in the distribution of components between a stationary phase and a mobile phase**. At the IGCSE level, the focus is on **paper chromatography**, whose core principles involve several layers:
 
@@ -291,8 +624,25 @@ Where $K$ is the **partition coefficient**. Substances with larger $K$ values te
 **Capillary Action**:
 The driving force for the upward movement of the solvent along the filter paper is **capillary action**. When the filter paper is immersed in the solvent, the **adhesive forces** between the solvent molecules and the paper fibres are greater than the **cohesive forces** between the solvent molecules themselves, causing the solvent to be "sucked" into the microscopic gaps between fibres.
 
+**Check.** A substance hardly dissolves in the solvent yet is strongly held by the water in the paper. Is its $R_f$ large or small?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Small — it hardly moves and stays near the baseline. A small $R_f$ means the substance is held by the stationary phase.</p>
+</details>
+
+**Common mistake:** Assuming a large $R_f$ means a large molecule.
+
+**In one sentence:** Far-travelling means at home in the solvent, not on the paper; the opposite stays put.
+
 ### 12.3.2 Operational Principles of Paper Chromatography
 *Syllabus 12.3.1 (Core)*
+
+Filter paper, a pencil, a capillary tube and a lidded jar: that is the kit, but each item matters.
+
+Draw the baseline in **pencil** (ink would run), keep the spot **small and strong**, keep the solvent **below the baseline**, and **cover** the jar so the solvent does not evaporate. Analogy: marking a starting line.
+
+The **baseline** is the pencil start line; the **solvent front** is where the solvent stops; the distance between them is the denominator of $R_f$.
 
 While the operation of paper chromatography may appear simple, each step is based on specific chemical principles:
 
@@ -309,8 +659,25 @@ The filter paper is placed in a sealed chromatography tank, with the solvent lev
 2. **Molecular size**: Smaller molecules dissolve more readily in the mobile phase and migrate with it
 3. **Hydrogen bonding ability**: Functional groups capable of hydrogen bonding with the stationary phase (e.g., $-\text{OH}$) slow down movement
 
+**Check.** Why is the baseline drawn in pencil, and why must the solvent level stay below it?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Pencil graphite does not dissolve and travel; ink would dissolve and add its own spots. With solvent above the baseline the sample would be washed straight into the pool and never travel.</p>
+</details>
+
+**Common mistake:** Loading a large spot and running it wet, or leaving the jar uncovered: the first smears the spots, the second makes the solvent front unreliable.
+
+**In one sentence:** Pencil baseline, a small strong spot, solvent below the baseline, a lid; measure spot centre to baseline and front to baseline.
+
 ### 12.3.3 Physical Meaning of the $R_f$ Value
 *Syllabus 12.3.2 / 12.3.4 (Core / Supplement)*
+
+The same run gives different people different $R_f$ values — because $R_f$ is a **ratio**, not a length.
+
+$R_f$ = distance moved by the spot centre ÷ distance moved by the solvent front, both from the **baseline**, so it always lies between 0 and 1. Analogy: a percentile placing rather than an absolute distance.
+
+$$R_f = \frac{\text{distance from baseline to spot centre}}{\text{distance from baseline to solvent front}}$$  and $0 < R_f < 1$; on one chromatogram the same solvent front must be used for every spot.
 
 The **$R_f$ value (Retention Factor / Retardation Factor)** is a characteristic constant describing the migration behaviour of a substance in a specific chromatographic system:
 
@@ -326,8 +693,25 @@ The $R_f$ value is a **system-dependent parameter** — the same substance will 
 
 **Worked example**: the substance travels 4.2 cm from the baseline and the solvent front travels 6.0 cm, so $R_f = 4.2 \div 6.0 = 0.70$.
 
+**Check.** The solvent front is 8.0 cm from the baseline and the spot centre 5.0 cm. Find $R_f$.
+
+<details class="note">
+<summary>Answer</summary>
+<p>$R_f = 5.0 ÷ 8.0 = 0.63$. Measure from the baseline, use the spot centre, and quote 0.63 to match the readings.</p>
+</details>
+
+**Common mistake:** Measuring from the bottom edge of the paper rather than the baseline, or using the spot edge instead of its centre: both bias the answer systematically.
+
+**In one sentence:** $R_f$ is spot centre ÷ solvent front, both from the baseline, between 0 and 1, and comparable only under the same conditions.
+
 ### 12.3.4 Chromatographic Identification of Pure Substances and Mixtures
 *Syllabus 12.3.2(a)(b) (Core)*
+
+How does a chromatogram tell you "pure" from "mixture"?
+
+A **pure** substance gives one spot in a run; a **mixture** gives several (spots at the same $R_f$ count as one). Analogy: identical pigeons stay in one line, mixed colours scatter into several.
+
+The chromatography test of purity is the **number of spots**: one spot suggests a pure substance, more than one a mixture.
 
 On a chromatogram:
 - **Pure substance**: One spot is consistent with a pure substance under those conditions. Different compounds can overlap.
@@ -346,13 +730,47 @@ On a chromatogram:
 
 The unknown matches A and B under these conditions and contains at least two components. Their $R_f$ values are 0.40 and 0.70.
 
+**Check.** A chromatogram shows 2 spots, one of them the standard. Can you call the sample pure?
+
+<details class="note">
+<summary>Answer</summary>
+<p>No. Two spots mean at least two components; the matching spot only shows the sample contains that substance.</p>
+</details>
+
+**Common mistake:** Judging purity by how dark a spot is.
+
+**In one sentence:** One spot — possibly pure; several — a mixture; compare $R_f$ only within one chromatogram.
+
 ### 12.3.5 Principles for Detecting Colourless Substances
 *Syllabus 12.3.3 (Supplement)*
 
+The run is over and the paper looks blank — many substances have no colour to begin with.
+
+Make them appear: spray or dip a **locating agent** that reacts to form a coloured spot, or view under ultraviolet. Analogy: iodine vapour bringing out invisible handwriting.
+
+A **locating agent** turns a colourless component into a visible spot; amino acids can be shown with **ninhydrin**, and iodine vapour or ultraviolet light are other ways.
+
 For colourless substances, apply a suitable locating agent after the chromatogram has developed to make the spots visible. The syllabus leaves the choice of agent open.
+
+**Check.** Why can you not conclude the sample is pure because the paper shows no spots?
+
+<details class="note">
+<summary>Answer</summary>
+<p>The components may be colourless and unreactive towards the agent (or too little was used); locate them first, then count the spots.</p>
+</details>
+
+**Common mistake:** Counting spots without locating them.
+
+**In one sentence:** Locate colourless components first, then count: an agent or ultraviolet light — invisible is not absent.
 
 ### 12.3.6 Broader Principles of Chromatography (optional background)
 *Syllabus No separate clause: extension / optional (adsorption, column chromatography and TLC)*
+
+Chromatography is not only on paper: it runs on thin plates and in columns, and industry uses it to separate and purify.
+
+All chromatography is "mobile phase through stationary phase, components shared out". Analogy: same principle, different container.
+
+**Thin-layer chromatography** uses a coated plate as stationary phase; **column chromatography** uses a packed column and collects fractions in order of elution.
 
 Paper chromatography is merely an introductory form of chromatography. The broader principles can be extended to:
 
@@ -364,12 +782,46 @@ Paper chromatography is merely an introductory form of chromatography. The broad
 
 ---
 
+**Check.** Paper chromatography of a marker ink gives 3 spots. What does that show? One spot matches the position of a spot from a red ink — what does that add?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Three spots show at least three components (a mixture). The same position means the same distance under **these conditions** (same $R_f$): evidence that it may be the same substance, not proof.</p>
+</details>
+
+**Common mistake:** Treating the same position as proof of identity.
+
+**In one sentence:** Chromatography separates by how fast components travel with the solvent; equal $R_f$ means "possibly the same".
+
+**Check.** Why run the known and unknown samples **on the same plate** rather than on separate plates?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Because $R_f$ depends on temperature, solvent and the plate; on one plate those conditions are identical, so matching positions can be compared.</p>
+</details>
+
+**Common mistake:** Comparing $R_f$ values from two different runs and calling them the same substance.
+
+**In one sentence:** Paper, thin layer and column all use the same sharing principle; $R_f$ is comparable only on one plate under one set of conditions.
+
 ## 12.4 Separation and Purification
+
+A bowl of muddy water, a cup of salt solution, a bottle of water mixed with alcohol: three mixtures, three ways to separate them.
+
+Separation uses one thing only: **a difference in a property** — solubility, boiling point, particle size, attraction to a magnet. Analogy: sorting people into those who swim and those who fly.
+
+**Separation** divides components using a difference in a property; **purification** keeps the one we want afterwards.
 
 **Account for each desired product.** If ethanol contains solid NaCl and ZnCO₃, both insoluble in ethanol, filter first and keep the ethanol filtrate. Add water to the residue to dissolve NaCl, then filter again. Wash and dry the second residue to obtain ZnCO₃. Evaporate the water from the second filtrate to recover solid NaCl. Name the fraction you keep each time. See 0620/61 May–June 2024 Q4.
 
 ### 12.4.1 Physicochemical Basis of Separation Methods
 *Syllabus 12.4.1 / 12.4.2 (Core); magnetic separation is extension / optional*
+
+Four solids and a bottle of liquid: which dissolve, which a magnet picks up, which decompose on heating?
+
+List what each method relies on: **insolubility** (filtration), **solubility changing with temperature** (crystallisation), **boiling point** (distillation), **difference in solubility between two phases** (extraction), **magnetism** (magnetic separation). Analogy: one key per lock.
+
+The five bases in this course: **filtration — insolubility**; **crystallisation — solubility changing with temperature**; **simple distillation — the solvent boils off from its solute**; **fractional distillation — boiling points of miscible liquids**; **extraction — solubility in two immiscible solvents**.
 
 The ultimate goal of separating a mixture is to **purify** the target component from other substances. The essence of all separation methods is to exploit **differences in physical properties** among the components of a mixture by applying some driving force to achieve spatial separation. These physical properties include: **solubility**, **boiling point**, **particle size**, **density**, **polarity**, **volatility**, **magnetism**, and **electrical charge**, among others.
 
@@ -377,22 +829,73 @@ The ultimate goal of separating a mixture is to **purify** the target component 
 
 **Magnetic Separation** (extension / optional; Syllabus 12.4.1 lists only methods (a)–(e)): a method that exploits **differences in magnetism** between components. Iron, nickel, and cobalt (and their alloys) are ferromagnetic and are attracted by a magnet, whereas other common substances (sand, salt, plastic) are not. Typical application: separating iron filings from sand (e.g. the "sand + salt + iron filings" question in AO2 category 1️⃣6️⃣) — first use a **magnet** to remove the iron filings (physical separation), then dissolve the salt in water and **filter** (sand remains as the residue), and finally recover the salt by **evaporation/crystallisation**. Note that magnetic separation is a **physical method** — it does not change chemical properties; if the question asks you to "confirm a substance is iron", you must additionally use a chemical test (e.g. reaction with dilute acid producing hydrogen).
 
+**Check.** Which method separates alcohol from water, and on what property does it rely?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Fractional distillation, because their boiling points differ (ethanol 78 °C, water 100 °C) and they are miscible.</p>
+</details>
+
+**Common mistake:** Filtering two dissolved substances: there is no insoluble solid to separate, so nothing happens.
+
+**In one sentence:** The method follows the property: insoluble → filter; solubility with temperature → crystallise; boiling point → distill; two-phase solubility → extract.
+
 ### 12.4.2 Dissolution and Extraction
 *Syllabus 12.4.1(a) (Core)*
+
+Iodine barely dissolves in water but dissolves well in petrol — a separating funnel can move it across.
+
+**Dissolving** disperses a solute in a solvent; **extraction** uses a second solvent to take the solute away from the first. Analogy: moving a tea bag from one cup to another.
+
+**Extraction** is done in a separating funnel: add the extractant, shake, release the pressure, let the layers settle; the **separating funnel** runs off the lower layer and pours the upper layer out of the top.
 
 **Using a suitable solvent**:
 This is the most fundamental and commonly used separation method. Its principle is based on the **"like dissolves like"** rule — polar solutes dissolve in polar solvents, and non-polar solutes dissolve in non-polar solvents. In a mixture, if only one component is soluble in a particular solvent, it can be selectively extracted from the mixture.
 
+**Check.** After shaking, why release the pressure before letting the layers settle?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Shaking raises the vapour pressure inside, so without venting the stopper may be blown out (and the solvent may be flammable or toxic); only after venting can the layers settle cleanly.</p>
+</details>
+
+**Common mistake:** Treating the funnel like a cylinder and confusing which layer is which: the lower layer leaves through the tap, the upper one out of the top.
+
+**In one sentence:** Extraction needs two immiscible phases and a solubility difference: shake, vent, settle, run the lower off and pour the upper.
+
 ### 12.4.3 Filtration
 *Syllabus 12.4.1(b) (Core)*
+
+A cloudy suspension, a filter paper and a funnel: a minute later the sand is on the paper and the liquid is clear.
+
+**Filtration** separates an insoluble solid from a liquid. Analogy: a sieve.
+
+Apparatus: a **funnel** with **filter paper** pressed to its wall, the liquid level below the paper's edge; what stays is the **residue**, what passes is the **filtrate**.
 
 Filtration is a technique for solid-liquid separation based on **differences in particle size**. Its core principle relies on the **sieving effect of a porous medium** — filter paper (or filter membrane) contains numerous micron-sized pores through which liquid (and solutes dissolved within it) can pass freely, while solid particles are retained because their size exceeds the pore diameter.
 
 **Gravity Filtration**:
 The liquid passes through the filter paper under the influence of gravity alone. The filter paper is folded into a **cone** to increase the filtration area and maintain a consistent three-layer thickness to prevent tearing. During filtration, a glass rod is used to guide the liquid toward the centre of the filter paper, preventing splashing; the filtrate should flow along the inner wall of the container to prevent splashing. The liquid level in the filter paper should be **below** the paper's edge by approximately 0.5 cm; otherwise, solid particles may creep over the edge of the filter paper due to capillary action (the "wicking effect").
 
+**Check.** The filtrate is still cloudy. Give two possible reasons.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1) The paper is torn or not pressed down, or the level went over its edge; (2) the particles are too fine (or the solid slightly soluble) and pass through. Replace and re-seat the paper, lower the level, and repeat if needed.</p>
+</details>
+
+**Common mistake:** Swapping residue and filtrate.
+
+**In one sentence:** Filtration splits an insoluble solid from a liquid; seat the paper, keep the level below its edge, and do not swap residue and filtrate.
+
 ### 12.4.4 Crystallisation
 *Syllabus 12.4.1(c) (Core)*
+
+Getting salt back from salt solution is direct: drive the water off and the salt appears.
+
+**Crystallisation** uses the fact that solubility rises with temperature: hot solution holds more, cold holds less, and the excess grows out as crystals. Analogy: breath condensing on a cold day.
+
+Procedure: heat gently in an **evaporating basin** to concentrate until crystals appear, cool, filter off the crystals, wash with a little cold solvent and dry between **filter papers**.
 
 Crystallisation is a method for purifying solid substances from solution based on **differences in solubility**. Its core principle is that different substances exhibit different degrees of change in solubility with temperature in the same solvent.
 
@@ -408,8 +911,25 @@ Assessment points (see 0620/43 Oct–Nov 2024 Q4(c), 0620/41 Oct–Nov 2024 Q3(d
 
 **Calculate crystallisation.** At a fixed temperature, 100 g of water can dissolve 40 g of a salt. A solution contains 24 g of that salt. It reaches saturation when 60 g of water remains (24 ÷ 40 × 100). When just 30 g of water remains, 12 g stays dissolved (40 × 30 ÷ 100) and 12 g crystallises (24 − 12). Check whether the data refer to the amount of solvent or the amount of solution.
 
+**Check.** Why stop when crystals first appear instead of boiling all the water off?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Boiling on drives off water of crystallisation, spatters and may decompose the salt, and gives a powder rather than crystals; cooling yields larger, purer crystals.</p>
+</details>
+
+**Common mistake:** Calling "evaporate to dryness" crystallisation.
+
+**In one sentence:** Crystallise: concentrate to a film of crystals → cool → filter → rinse with a little cold solvent → dry.
+
 ### 12.4.5 Simple Distillation
 *Syllabus 12.4.1(d) (Core)*
+
+To get pure water back from sugar solution, filtration is no help (the sugar is dissolved); the water must go first.
+
+**Simple distillation** uses the large gap between the solvent's boiling point and the solute's: the water vaporises first and condenses back in the condenser. Analogy: droplets on a pan lid.
+
+Apparatus: a **round-bottomed flask**, a **thermometer** with its bulb at the side arm, a **condenser** and a receiver; the thermometer reading gives the boiling point of the distillate.
 
 Simple distillation is a technique for separating **liquids from non-volatile solids** or **two liquids with very different boiling points** (about $40^\circ\text{C}$ or more — a working rule, not a syllabus figure) based on **boiling point differences**. Its physical principles are as follows:
 
@@ -424,8 +944,25 @@ Simple distillation is a technique for separating **liquids from non-volatile so
 - **Thermometer**: The bulb should be positioned **slightly below** the sidearm of the distillation flask, so that it measures the **temperature of the vapour** rather than the temperature of the liquid. During distillation, the thermometer reading indicates the boiling point of the distillate
 - **Liebig Condenser**: The **bottom-in, top-out** design of the cooling water ensures the condenser jacket is always filled with cold water, maximising heat exchange efficiency. The cooling water enters from the lower end and exits from the upper end, creating a **counter-current flow** opposite to the direction of vapour flow, maximising heat transfer efficiency
 
+**Check.** Can simple distillation turn sea water into drinking water? Can it separate ethanol from water completely?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Yes for sea water: the water distils, the salt stays. No for ethanol and water: they are miscible and boil close together, so simple distillation gives an alcohol-rich fraction; complete separation needs fractional distillation.</p>
+</details>
+
+**Common mistake:** Assuming distillation always gives a pure substance: the distillate is simply whatever boils first, which may itself be a mixture.
+
+**In one sentence:** Simple distillation separates a solute from a solvent with a very different boiling point; the thermometer at the side arm reads the distillate's boiling point.
+
 ### 12.4.6 Fractional Distillation
 *Syllabus 12.4.1(e) (Core)*
+
+Petrol and diesel come not from one distillation but from **fractional** distillation: vapour is repeatedly condensed and re-vaporised inside a column.
+
+**Fractional distillation** uses the different boiling points of miscible liquids, and the column supplies many vaporise-condense cycles to amplify the gap. Analogy: ranking only becomes clear after many laps.
+
+Petroleum fractions are collected by **boiling-point range** — petrol, kerosene, diesel; the lower the collecting temperature, the lower the boiling point, smaller the molecules and easier to ignite the fraction.
 
 Fractional distillation is a technique for separating **mixtures of two or more liquids with similar boiling points**. The key component that elevates it above simple distillation is the **fractionating column**.
 
@@ -435,8 +972,25 @@ The fractionating column is packed with glass beads, glass rings, or stainless s
 **Temperature Gradient**:
 A **temperature gradient** exists from bottom to top of the fractionating column — the bottom is hottest (close to the boiling point of the liquid in the distillation flask), and the top is coolest (close to the condensation temperature of the distillate). This gradient is particularly crucial when the boiling points of the components in the mixture are close together. During fractional distillation, the thermometer reading gradually rises as the lower-boiling component is progressively distilled off.
 
+**Check.** Why does petrol come off the petroleum column before diesel?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Petrol has the lower boiling-point range (smaller molecules, weaker forces between them), so it vaporises and is collected first; diesel boils higher and comes later.</p>
+</details>
+
+**Common mistake:** Confusing fractional distillation with filtration, or assuming a fraction is a pure substance: a petroleum fraction is still a mixture of hydrocarbons.
+
+**In one sentence:** Fractional distillation uses a boiling-point gap plus many cycles; low boilers come first, and a fraction is a mixture.
+
 ### 12.4.7 Determination of Purity
 *Syllabus 12.4.3 (Core)*
+
+How do you know a sample is pure?
+
+A **pure** substance has a fixed melting point and boiling point **matching the literature**; impurities lower and broaden the melting range and shift the boiling point. Analogy: a pure note has one pitch, a mixture smears.
+
+Purity is judged by: a **sharp melting point matching the known value** (impurities lower and broaden it); a **constant boiling point matching the known value**; and **one spot on a chromatogram**.
 
 **Melting Point** and **Boiling Point** are the most fundamental physical constants of a substance and are core indicators for judging purity.
 
@@ -450,12 +1004,46 @@ At standard atmospheric pressure, pure water boils at $100^\circ\text{C}$. If th
 
 ---
 
+**Check.** To separate salt and sand, is adding water and filtering a good route? What is in the residue and in the filtrate?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Yes: salt dissolves, sand does not. The residue on the paper is sand, the filtrate is salt solution, and evaporating to crystallise recovers the salt.</p>
+</details>
+
+**Common mistake:** Treating filtration as universal.
+
+**In one sentence:** Separation looks only for a property difference: solubility, boiling point, particle size, magnetism; filtration handles an insoluble solid with a liquid only.
+
+**Check.** A solid melts gradually between 118 and 124 °C; its literature melting point is 122 °C. Is it pure, and why?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Not pure. The literature value lies inside the range, but the range is 6 °C wide and starts low — the classic sign of an impurity (a pure solid melts over a very narrow range).</p>
+</details>
+
+**Common mistake:** Reading "the literature value lies inside the range" as pure.
+
+**In one sentence:** Three kinds of purity evidence: a sharp melting point matching the literature, a constant boiling point, one chromatographic spot.
+
 ## 12.5 Identification of Ions and Gases
+
+You are given a colourless unknown solution, a few reagents and a flame, and asked which ions it contains.
+
+Qualitative analysis works by **ruling out as much as possible with the fewest tests**: pick a reagent and ask about a precipitate, a gas, a flame colour. Analogy: a case is cracked by the easiest feature first.
+
+Qualitative analysis has two forms of evidence, the **observation** ("white precipitate", "gas turns limewater milky") and the **conclusion** (the ion's name).
 
 **Record two stages separately.** For a solution known to contain Cr³⁺ and Br⁻, add aqueous NaOH dropwise to the first portion and record a green precipitate. On adding excess, it dissolves to give a green solution. Acidify another portion with dilute nitric acid and add aqueous silver nitrate to get a cream (pale yellow) precipitate. Give the colour and physical change when asked for observations, and name the ion when asked for the inference. See 0620/61 May–June 2024 Q3(a–b).
 
 ### 12.5.1 The Chemical Logic of Qualitative Analysis
 *Syllabus No separate clause: background understanding*
+
+Qualitative analysis looks like memorising tables, but it is a chain of logic: narrowing the candidates to one.
+
+Treat each test as a **question**: "does acid give a gas?", "does silver nitrate precipitate?", "does alkali precipitate, and does excess redissolve it?" Each answer halves the candidates. Analogy: twenty questions.
+
+Two rules: **first ask whether (a precipitate or gas forms), then character (colour, smell, solubility in excess)**; two observations must support each other before a conclusion.
 
 The purpose of qualitative analysis is to determine **which** ions or molecules are present in a sample, not their quantities. Its methodological foundation is **characteristic chemical reactions** — each ion (or gas), when reacted with a specific reagent, produces a product with **unique observable features**. These features can be: **the colour of a precipitate**, **the release of a gas**, **a colour change**, or **a flame colour**.
 
@@ -467,8 +1055,25 @@ Paper 6 (Alternative to Practical) **provides qualitative analysis notes** with 
 - But you must be able to **read and apply the table**: questions give "reagent + observation" and ask you to deduce the ion, or give "unknown + observation" and ask you to design the next test
 - The answer format is a fixed three-step structure: **add reagent → observation → conclusion**. Observations must be specific (colour, gas evolved, solubility of precipitate) — never write just "a reaction occurred"
 
+**Check.** A solution fizzes at once with acid. Does that identify the ion? What is still needed?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Not yet: it could be a carbonate (CO₂, turns limewater milky) or a sulfite (SO₂, pungent, decolourises acidified manganate(VII)). Test the gas: limewater milky → carbonate; manganate(VII) decolourised or dichromate(VI) orange to green → sulfite.</p>
+</details>
+
+**Common mistake:** Writing CO₃²⁻ the moment it fizzes.
+
+**In one sentence:** Ask first whether, then what colour, smell and what excess does; one observation is not enough, two must agree.
+
 ### 12.5.2 Chemical Principles of Anion Identification
 *Syllabus 12.5.1(a)–(e) (Core); solubility of silver halides in ammonia etc. is extension / optional*
+
+Same silver nitrate, same tube, and the colour runs white to cream to yellow: three colours for three halide ions.
+
+Anion tests follow one routine: add a reagent, look at the precipitate, then test whether it dissolves. Analogy: sieve the candidates, then examine what remains.
+
+**Carbonate**: dilute acid gives CO₂, turning limewater milky; **halides**: acidified AgNO₃ gives AgCl white, AgBr cream, AgI yellow; **sulfate**: BaCl₂ (or Ba(NO₃)₂) gives a white precipitate insoluble in dilute acid; **nitrate**: NaOH with aluminium foil on warming gives ammonia, turning damp red litmus blue; **sulfite**: acid gives SO₂, decolourising acidified manganate(VII) (dichromate(VI) orange to green).
 
 #### Carbonate ($\text{CO}_3^{2-}$)
 
@@ -533,8 +1138,25 @@ $$\text{5SO}_3^{2-}(aq) + 2\text{MnO}_4^-(aq) + 6\text{H}^+(aq) \rightarrow 5\te
 
 $\text{MnO}_4^-$ is deep purple in colour, while $\text{Mn}^{2+}$ is nearly colourless. Therefore, the observed phenomenon is **acidified potassium manganate(VII) solution changing from purple to colourless**. The essence of this reaction is that **$\text{S(IV)}$ is oxidised to $\text{S(VI)}$** while **$\text{Mn(VII)}$ is reduced to $\text{Mn(II)}$** — a classic **redox reaction**.
 
+**Check.** A solution gives a pale yellow precipitate with acidified silver nitrate. Which ion might it be, and how would you confirm it?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Probably I⁻ (AgI is yellow); confirm with ammonia solution — AgCl dissolves in dilute ammonia, AgBr is only sparingly, AgI not at all — and cross-check with a flame test or a known comparison run alongside.</p>
+</details>
+
+**Common mistake:** Writing Cl⁻ because "silver gives white".
+
+**In one sentence:** Five anion questions: acid → gas (CO₂/SO₂); acidified silver → three halide colours; barium salt → white insoluble (SO₄²⁻); alkali plus aluminium → ammonia (NO₃⁻).
+
 ### 12.5.3 Chemical Principles of Cation Identification
 *Syllabus 12.5.2(a)–(h) (Core)*
+
+Add sodium hydroxide and four colours appear: blue, green, red-brown, white.
+
+Cation tests use **the colour of the precipitate plus whether excess reagent dissolves it**. Analogy: label by colour first, confirm by what stays in excess.
+
+**NaOH dropwise**: Cu²⁺ blue, Fe²⁺ green, Fe³⁺ red-brown; Al³⁺, Ca²⁺, Zn²⁺, Mg²⁺ white.
 
 #### Sodium Hydroxide and Ammonia Precipitation Methods
 
@@ -618,8 +1240,25 @@ Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but
 
 **Compare the order of addition.** Adding a little aqueous ammonia to Zn²⁺ solution forms a white Zn(OH)₂ precipitate. Adding excess ammonia dissolves it. If a small amount of Zn²⁺ is added to a solution already containing excess ammonia, no precipitate may be visible. For Cr³⁺ with aqueous ammonia, “a grey-green precipitate of chromium(III) hydroxide” gives both the colour and the compound name.
 
+**Check.** A solution gives a white precipitate with NaOH that dissolves in excess. Which ion? How would you tell it from Zn²⁺?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Al³⁺ or Zn²⁺. Use aqueous ammonia: Al³⁺'s white precipitate does not dissolve in excess ammonia, while Zn²⁺'s does.</p>
+</details>
+
+**Common mistake:** "The precipitate dissolved in excess" written as "no precipitate formed".
+
+**In one sentence:** Two cation questions: colour dropwise, solubility in excess; split the white group with excess NaOH or ammonia, and find NH₄⁺ by the ammonia given off.
+
 ### 12.5.4 Flame Tests — Observations and Interpretation
 *Syllabus 12.5.4(a)–(e) (Core)*
+
+Dip a platinum wire in the sample and put it in the flame: yellow, lilac, brick-red, blue-green.
+
+The **flame test** relies on a metal ion glowing when heated in a flame: different ions emit different colours. Analogy: the colours metals give in fireworks.
+
+Flame colours: **Li red, Na yellow, K lilac, Ca orange-red/brick-red, Cu blue-green**.
 
 **Procedure**: dip a **platinum or nichrome wire** in **concentrated hydrochloric acid**, heat it in the flame until the flame is colourless (this cleans the wire), then dip the wire in the sample (or its solution), hold it in the non-luminous flame and record the flame colour.
 
@@ -638,8 +1277,25 @@ The flame colours that must be recognised:
 
 **Optional aid** — Cobalt glass can reduce interference from the yellow sodium flame when observing potassium.
 
+**Check.** Why wash the wire in concentrated hydrochloric acid and heat it until colourless before the flame test?
+
+<details class="note">
+<summary>Answer</summary>
+<p>To remove ions left from the last test (especially Na⁺), whose yellow would mask the new colour; the concentrated HCl also converts non-volatile salts into volatile chlorides so the colour shows better.</p>
+</details>
+
+**Common mistake:** Writing the conclusion instead of the observation: "the flame went yellow" is the observation, "Na⁺ is present" the conclusion — and a flame colour alone is not conclusive.
+
+**In one sentence:** Five flame colours: Li red, Na yellow, K lilac, Ca brick-red, Cu blue-green; clean the wire with concentrated HCl first.
+
 ### 12.5.5 Chemical Principles of Gas Identification
 *Syllabus 12.5.3(a)–(f) (Core)*
+
+A bubble, a smell and a piece of indicator paper: three steps name the gas.
+
+Gas tests use **a paper or solution plus an observation**: limewater milky → CO₂; damp red litmus blue → NH₃ (alkaline); squeaky pop with a lighted splint → H₂; relights a glowing splint → O₂; damp litmus bleached → Cl₂; acidified dichromate(VI) orange to green → SO₂. Analogy: recognising someone by how they answer.
+
+**NH₃**: pungent, turns damp red litmus blue; **CO₂**: turns limewater milky; **Cl₂**: yellow-green, bleaches damp litmus; **H₂**: squeaky pop with a lighted splint; **O₂**: relights a glowing splint; **SO₂**: pungent, turns acidified dichromate(VI) orange to green (or decolourises manganate(VII)).
 
 #### Ammonia ($\text{NH}_3$)
 
@@ -693,8 +1349,25 @@ $\text{MnO}_4^-$ (purple) is reduced by $\text{SO}_2$ to nearly colourless $\tex
 
 ---
 
+**Check.** A gas turns damp red litmus blue and smells pungent. What is it, and how would you check?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Ammonia. Confirm by holding a glass rod dipped in concentrated HCl near the mouth — white fumes of ammonium chloride form.</p>
+</details>
+
+**Common mistake:** Sniffing directly.
+
+**In one sentence:** Gas tests are fixed observations: limewater → CO₂, red litmus → NH₃, pop → H₂, relight → O₂, bleach → Cl₂, orange to green → SO₂.
+
 ### 12.5.6 The Systematic Logic of Qualitative Analysis
 *Syllabus No separate clause: background understanding*
+
+Putting the five earlier tests in order: what first, what next, and what to do with a white precipitate.
+
+The spine of the scheme is: **run the tests that do not spoil the sample first** (flame, gas, acid), **then the tests that make precipitates**, and last the ones needing a fresh portion. Analogy: dismantling something by removing the parts you can identify separately.
+
+The rules: **a fresh portion for each test**; **record the observation before the conclusion**; **when a sign is shared (white precipitates), split it with excess reagent, solubility or a flame test**.
 
 Qualitative analysis is not a collection of isolated tests, but an entire system of **logical judgement**. When designing an identification scheme, the following principles must be followed:
 
@@ -712,7 +1385,35 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 
 **Answer from the evidence.** Use a fresh portion for each test. A lilac flame is evidence of K⁺. If added MgCO₃ releases a gas that turns limewater milky, the original solution is acidic; the carbonate came from the reagent. A white precipitate after acidifying with dilute nitric acid and adding Ba(NO₃)₂(aq) supports the presence of SO₄²⁻. The net ionic equation is Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s).
 
+**Check.** Why must each reagent be added to a **fresh portion**, rather than putting them one after another into the same tube?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Because an earlier reagent can react with a later ion (Ba²⁺ with SO₄²⁻, Ag⁺ with Cl⁻ both precipitate) and hide or fake the later observation. A fresh portion keeps each observation tied to one test.</p>
+</details>
+
+**Common mistake:** Adding NaOH, then AgNO₃, then BaCl₂ to the same tube: later precipitates then come from the earlier reagents and every conclusion is wrong.
+
+**In one sentence:** Qualitative analysis is choose a reagent, see the observation, state the conclusion; a fresh portion each time, observation and conclusion kept apart.
+
+**Check.** A solution contains both Na⁺ and Cl⁻. To give a complete record, which two tests are needed, each with one observation and one conclusion?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1) Flame test: yellow flame → Na⁺ present; (2) on a fresh portion, acidified then silver nitrate: white precipitate → Cl⁻ present. Each test uses its own portion.</p>
+</details>
+
+**Common mistake:** Concluding "the solution is NaCl".
+
+**In one sentence:** Do the non-destructive tests first, then the precipitates; a fresh portion each time; name ions, not compounds.
+
 ## Paper 2 / Paper 4 Question Types
+
+This section is not new content but a landing point: the same idea becomes "choose one" in Paper 2, "write and explain" in Paper 4, and "how would you do it" in Paper 6.
+
+Read each row as a way of asking a question and go back to its section; "not found in the bank" only means the bank had no hit. Analogy: a table of contents, not a statement of the exam range.
+
+Three tiers: **Paper 2** recognises apparatus, observations and methods; **Paper 4** writes procedures, observations, conclusions and calculations; **Paper 6** plans a route, records data and evaluates a method.
 
 > Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
 
@@ -736,9 +1437,32 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 
 ---
 
+**Check.** "Write a route that separates and recovers two products." Which tier is that, and what must the answer contain?
+
+<details class="note">
+<summary>Answer</summary>
+<p>A Paper 6 planning question. The answer must give the reagent added, the observation, what is filtered off or recovered, and the property each step relies on.</p>
+</details>
+
+**Common mistake:** Writing "filter to separate two solids" without saying what is added or what stays on the paper.
+
+**In one sentence:** The question-type table locates which sentence earns the mark; it does not narrow what you have to learn.
+
 ## Appendix: Comprehensive Experimental Guide
 
+The appendices are the reference shelf: glassware, safety, significant figures, answer templates, gas collection, chromatography.
+
+Treat the appendices as a toolkit rather than as content: for "why is this method not suitable" the templates and safety notes supply the answer. Analogy: measuring spoons and thermometers in a kitchen — used rarely, found when needed.
+
+Appendices A–F are: **glassware and uses**, **safety**, **significant figures and error**, **answer templates**, **gas preparation and collection**, **chromatography procedure**.
+
 ### A. Common Glassware in School Chemistry and Their Uses
+
+Glassware divides into things that hold, things that measure, and things that only take heat.
+
+Sort by what it does: **measure** (cylinder, pipette, burette, volumetric flask), **hold** (beaker, conical flask, test tube), **heat** (test tube, evaporating basin, round-bottom flask, with tripod or clamp), **separate** (funnel, condenser, separating funnel). Analogy: pots, bowls and jugs in a kitchen.
+
+A **beaker** holds and heats roughly-measured liquid; a **conical flask** holds the portion in a titration; an **evaporating basin** concentrates a solution; a **crucible** takes strong heating; the **cylinder, pipette, burette and volumetric flask** are for quantitative volumes.
 
 | Apparatus | Description | Main uses | Usage points |
 |---------|---------|---------|---------|
@@ -758,7 +1482,24 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 | Drying tube | Tubular, containing desiccant | Drying gases | Desiccant granules should be of suitable size; gas flow should not be too fast |
 | Watch glass | Round, convex glass | Covering vessels, weighing small amounts of solid | Must not be heated |
 
+**Check.** To heat 20 cm³ of solution and evaporate it to the point of crystallisation, which vessel? Why not a measuring cylinder?
+
+<details class="note">
+<summary>Answer</summary>
+<p>An evaporating basin: it takes direct heat, is wide-mouthed and shows the crystals as they appear. A cylinder must never be heated — its scale becomes inaccurate and it may crack.</p>
+</details>
+
+**Common mistake:** Using a beaker to "measure" 25 cm³: beaker marks are a guide, not a measurement.
+
+**In one sentence:** Sort glassware by use: measure, hold, heat, separate; a beaker heats but does not measure; a cylinder reads but does not heat.
+
 ### B. Laboratory Safety Rules (High-Frequency Exam Points)
+
+Safety: goggles, fume cupboard, tube mouth away from people, even heating — four common rules, each with a reason.
+
+Every safety rule traces back to a specific event: goggles stop splashes, a fume cupboard removes toxic gas, a tube mouth kept away stops ejection, even heating stops bumping. Analogy: a seat belt is not for the inspection.
+
+Key points: wear **eye protection**; handle toxic or irritant gases in a **fume cupboard**; point a heated tube away from people, keep it less than one third full, preheat evenly; never sniff directly, waft gently.
 
 | Safety matter | Specific requirement | Chemical principle/reason |
 |---------|---------|-------------|
@@ -772,7 +1513,24 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 | Heavy metal salts | Avoid direct contact; wash hands afterwards | $\text{Pb}^{2+}$, $\text{Hg}^{2+}$, $\text{Cd}^{2+}$ etc. are toxic |
 | Waste liquid disposal | Never pour down the sink; collect for separate disposal | Corrodes pipes, pollutes the environment, may cause dangerous reactions |
 
+**Check.** "Why fill a tube less than one third before heating, and why point it away from people?" Give two reasons.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1) Too much liquid boils straight out; (2) uneven heating causes **bumping**, hot liquid ejected from the mouth, which burns if it points at someone.</p>
+</details>
+
+**Common mistake:** Answering "safety first".
+
+**In one sentence:** A safety answer gives rule plus reason: goggles for splashes, a fume cupboard for toxic gas, the tube away to avoid ejection, even heating to avoid bumping.
+
 ### C. Presenting Experimental Results — Significant Figures and Errors
+
+12 g and 12.0 g mean different things: the second says you know to one decimal place.
+
+**Significant figures** record how far a number is known, and the instrument's division sets that, not your wish. Analogy: you say 1.75 m, not 1.7528 m, because the tape reads to a centimetre.
+
+Record to the digit the division allows; **adding and subtracting** take the fewest decimal places, **multiplying and dividing** the fewest significant figures, and the final answer matches the weakest reading.
 
 **Significant figures**:
 
@@ -799,7 +1557,24 @@ In chemical experimental data, significant figures reflect the **precision** of 
 | **Systematic error** | Uncalibrated apparatus, flawed method | One-directional deviation (always too high or too low) | Calibrate apparatus, improve the method |
 | **Random error** | Operator judgement fluctuations, slight environmental changes | Magnitude and direction unpredictable | Repeat and take the mean |
 
+**Check.** Burette readings 24.60 cm³ and 0.30 cm³, with 0.100 mol/dm³ standard, give a concentration. How many figures should it carry?
+
+<details class="note">
+<summary>Answer</summary>
+<p>The volume 24.30 cm³ has 4 significant figures and 0.100 has 3, so the answer takes 3, e.g. 0.0800 mol/dm³.</p>
+</details>
+
+**Common mistake:** Writing 0.0800 as 0.08 (losing a figure) or 0.0800237 (inventing precision): both hide any judgement of precision.
+
+**In one sentence:** The instrument sets the digits, not you; carry an extra figure, round at the end to the weakest.
+
 ### D. Standard Answer Templates for Common Exam Questions
+
+One student writes "white precipitate"; another "white precipitate, insoluble in excess NaOH".
+
+The skeleton is fixed: **reagent → observation → conclusion → reason**. Analogy: announcing the steps in order.
+
+Four sentence patterns: **describe** "adding X changes the solution from … to …"; **identify** "X gives a … precipitate, insoluble in excess Y, so … is present"; **explain** "because …, therefore …"; **evaluate** "this method is unsuitable because … (one specific reason)".
 
 **Q: Why must a measuring cylinder not be rinsed with the liquid to be measured?**
 A: *The measuring cylinder is designed as "measure-in" — the scale already allows for liquid remaining on the walls. Rinsing makes the liquid adhering to the walls exceed the design amount, so the volume measured is too large.*
@@ -816,7 +1591,24 @@ A: *Once most of the water has evaporated, the residual water can be driven off 
 **Q: Why must a volumetric flask not be heated directly when making up a solution?**
 A: *The volumetric flask is a precision measuring vessel; heating causes the glass to expand and deform, making its volume inaccurate. If the solute needs heating to dissolve, dissolve it first in a beaker, cool to room temperature, then transfer to the volumetric flask.*
 
+**Check.** "How would you show that this solution contains Cl⁻?" Write it with the template.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Take a fresh portion, acidify with dilute nitric acid, then add silver nitrate: a white precipitate shows Cl⁻ (the acid removes interference from carbonate and others).</p>
+</details>
+
+**Common mistake:** Compressing reagent, observation and conclusion into "added silver nitrate, contains Cl⁻", losing the observation and the fresh portion.
+
+**In one sentence:** Four steps: reagent → observation → conclusion → reason; rewrite each with this question's reagents and observations.
+
 ### E. Preparation and Collection of Gases (extension / optional)
+
+Making a gas, collecting a gas, keeping water out: think of all three, or you make it and never collect it.
+
+**Preparation** picks the reactants (they must give the gas, at a workable rate, easily controlled); **collection** follows density and solubility — a gas sparingly soluble may be collected **over water**, a dense one **upward delivery**, a light one **downward delivery**; **drying** picks an agent that does not react with the gas. Analogy: choosing the right envelope.
+
+Common preparations: $	ext{H}_2$ from zinc and dilute sulfuric acid; $	ext{O}_2$ from hydrogen peroxide with a catalyst or heating potassium manganate(VII); $	ext{CO}_2$ from marble chips and dilute hydrochloric acid.
 
 **E.1 Choosing a gas-generation apparatus**
 
@@ -881,7 +1673,24 @@ Suitable for gases **less dense than air**: $\text{H}_2$, $\text{NH}_3$, $\text{
 
 The preparation and collection apparatus above is extension / optional: the Topic 12 syllabus clauses cover the identification tests for gases (Section 12.5.5) but do not list preparation reagents, equations or generation apparatus; use the tests and observations in Section 12.5.5 for identification.
 
+**Check.** Why is CO₂ not collected over water while H₂ is?
+
+<details class="note">
+<summary>Answer</summary>
+<p>CO₂ is slightly soluble, so some dissolves and the collected volume is low; H₂ is almost insoluble and may be collected over water.</p>
+</details>
+
+**Common mistake:** Confusing "denser than air" with "collect over water".
+
+**In one sentence:** Three questions: will it be given off, how is it collected (density sets direction, solubility decides water), and how is it dried (the agent must not react).
+
 ### F. Detailed Procedure for Chromatography
+
+Write out every step of paper chromatography in order: draw, spot, run, take out, mark the front, measure, compute $R_f$.
+
+The order cannot be swapped: pencil baseline → spot small and strong, dry → stand the paper in the jar with solvent below the baseline → cover and run → take out when the front is high enough → **immediately** pencil-mark the front → dry → measure. Analogy: a race needs the start line before the result.
+
+Key steps: **pencil baseline**; a **small strong spot, dried**; **solvent below the baseline**; **a lid** against evaporation; **mark the front at once**; $R_f$ = spot centre distance ÷ solvent front distance.
 
 **F.1 Principles of paper chromatography** (optional background)
 
@@ -945,3 +1754,25 @@ $$R_f = \frac{\text{distance travelled by substance}}{\text{distance travelled b
 **Example**: if the chromatogram of a mixture separates into three spots of different colours with $R_f$ values 0.25, 0.50 and 0.75, the mixture contains at least three different components.
 
 ---
+
+**Check.** Can an answer template from the appendix be copied straight into an answer? Why or why not?
+
+<details class="note">
+<summary>Answer</summary>
+<p>No. A template shows structure and phrasing, but each question changes the substances, observations and conditions; copying it wholesale quotes reagents that were never given. Keep the pattern, replace the content.</p>
+</details>
+
+**Common mistake:** Answering "why not method A" with "inefficient" alone, instead of the specific reason ("this gas dissolves in water, so collection over water fails").
+
+**In one sentence:** The appendices are a toolkit whose items carry conditions; a template keeps the pattern and replaces the content.
+
+**Check.** The run finishes and you forget to mark the solvent front. What follows?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Once the solvent evaporates the front cannot be found, so $R_f$ cannot be calculated (no denominator); the run must be repeated. Marking at once is not optional.</p>
+</details>
+
+**Common mistake:** Measuring the front on the dry paper: the front is where the solvent **stopped**, not whatever mark remains after drying.
+
+**In one sentence:** Seven steps: pencil baseline → spot and dry → solvent below the baseline → cover and run → mark the front at once → dry → measure and compute $R_f$.

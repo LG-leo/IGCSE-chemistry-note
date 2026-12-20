@@ -1,4 +1,6 @@
-# Topic 4: Electrochemistry — Core 精要版
+## Cambridge IGCSE Chemistry 0620 — 从零讲起的化学教材（Core 精要版）
+
+# TOPIC 4: Electrochemistry — 电化学（从零讲起 · Core 精要版）
 
 > **范围说明：** 本文件与完整版（`supplement/IG_CHEM_CAIE4_cn.md`）共用同一套内部小节号，只收录 0620（2026–2028）的 **Core** 条款（4.1.1–4.1.7、4.2.1）。省略的小节——§4.1.2（电荷传递三部分，4.1.8）、§4.1.7（CuSO₄ 的惰性电极与铜电极对比，4.1.9）、§4.1.9（电极反应与氧化还原，4.1.11）、§4.2.2（与汽油发动机比较，4.2.2）和 §4.2.3（统一视角）——全部属于 Supplement 或理解性拓展，编号跳号不代表内容缺失，见完整版。
 >
@@ -19,12 +21,99 @@
 
 ---
 
+## 本章导读
+
+**这一章要回答的问题**
+
+1. 两根电极插进液体、接上电池，液体里究竟发生了什么，它凭什么会「分解」？
+2. 电解池里哪一根是阳极、哪一根是阴极？为什么它们必须这样接电源的正负端？
+3. 同样是氯化钠：熔融的电解得到钠，水溶液的电解却得到氢气和氯气——这个差别从哪里来？
+4. 三个必考体系的产物与现象分别是什么，怎么记才不会互相混？
+5. 能不能反过来，让氢和氧自己发电？那种电堆的反应物和唯一产物是什么？
+
+**你需要的先修知识**
+
+- 离子化合物由带电的离子构成，熔融或溶于水后能导电（Topic 2 离子键与离子化合物的性质）。
+- 氧化是失去电子，还原是得到电子（Topic 6 氧化还原）。
+- 金属反应性序列，以及哪些金属排在氢的上方（Topic 9）。
+- 会写化学式与离子符号（如 $\text{Cu}^{2+}$、$\text{SO}_4^{2-}$），会配平简单的化学方程式。
+
+**学完这一章，你能做到**
+
+1. 补全电解的定义，并指出电解池中的电源、阳极、阴极与电解质。
+2. 说出电解池两极的极性，并按「正极连阳极、负极连阴极」接线。
+3. 预测熔融二元化合物、浓 NaCl 水溶液与稀 H₂SO₄ 在惰性电极下的两极产物，并说出可见现象。
+4. 说明电镀目的，并指出待镀物、镀层金属与电解液各自是什么。
+5. 写出氢氧燃料电池的两种反应物、唯一化学产物与输出，并说明其总反应与水电解方向相反。
+
+**学习路线**
+
+1. §4.1.1 先把定义、名称与装置认全——这是全章的术语底线。
+2. §4.1.3 记产物规律（阴极金属或氢、阳极氢以外的非金属）。
+3. §4.1.4 看最简单的熔融体系；§4.1.5 看有水参与的水溶液体系。
+4. §4.1.6 三个指定体系逐节练，这里是出题最密集的地方。
+5. §4.1.8 电镀：§4.1.3 与 §4.1.5 的直接应用。
+6. §4.2.1 燃料电池，把方向倒过来的同一个反应看一遍。
+7. §4.2.4 与题型对照表用来检查「能不能说成考官要的那句话」。
+8. 附录 A–C 是实验操作（AO3）延伸，其中附录 A 属 Supplement，Core 不要求。
+
+This chapter answers one question: what does an electric current do to a molten or dissolved ionic compound, and what comes out at each electrode? It covers the definition and the names of the parts, the polarity of the two electrodes, the products and observations of the three specified systems, electroplating, and the hydrogen–oxygen fuel cell.
+
+**Questions this chapter answers:** (1) What happens inside the liquid, and why does it decompose? (2) Which electrode is the anode and which the cathode, and how must they be connected to the supply? (3) Why does molten sodium chloride give sodium while its solution gives hydrogen and chlorine? (4) What are the products and observations of the three specified systems? (5) Can hydrogen and oxygen make electricity instead, and what is the only product?
+
+**Prerequisites:** ionic compounds conduct when molten or dissolved (Topic 2); oxidation is loss of electrons and reduction is their gain (Topic 6); the reactivity series (Topic 9); writing formulae and ion symbols and balancing simple equations.
+
+**After this chapter you can:** complete the definition of electrolysis and name the parts of a cell; state the polarity of both electrodes and wire them correctly; predict both products and the visible change for molten PbBr₂, concentrated aqueous NaCl and dilute H₂SO₄ with inert electrodes; describe the purpose of electroplating and the role of the object, the coating metal and the electrolyte; give the reactants, the only product and the output of a hydrogen–oxygen fuel cell.
+
+**Route:** §4.1.1 names and apparatus → §4.1.3 product rules → §4.1.4 the melt → §4.1.5 aqueous systems → §4.1.6 the three specified systems → §4.1.8 electroplating → §4.2.1 the fuel cell → §4.2.4 and the question-type table for exam wording → Appendices A–C for the AO3 practical work (A is Supplement, not required for Core).
+
+**本章关键术语（先看这一行，正文里会反复出现）**
+
+| 中文 | English | 一句话意思 |
+|---|---|---|
+| 电解 | electrolysis | 用电流分解熔融或水溶液中的离子化合物 |
+| 阳极 | anode | 电解池里的正极，氧化在这里发生 |
+| 阴极 | cathode | 电解池里的负极，还原在这里发生 |
+| 惰性电极 | inert electrode | 不参与主要电极反应的电极（石墨、铂） |
+| 电解质 | electrolyte | 传导离子的熔体或溶液 |
+| 电镀 | electroplating | 用同一套装置在物件表面镀一层金属 |
+| 氢氧燃料电池 | hydrogen–oxygen fuel cell | 用氢和氧发电，只生成水 |
+
+**Key terms of this chapter (they recur throughout)**
+
+| Chinese | English | In one phrase |
+|---|---|---|
+| 电解 | electrolysis | using a current to decompose a molten or dissolved ionic compound |
+| 阳极 | anode | the positive electrode of an electrolytic cell; oxidation happens here |
+| 阴极 | cathode | the negative electrode of an electrolytic cell; reduction happens here |
+| 惰性电极 | inert electrode | an electrode that is not a reactant in the main reaction (graphite, platinum) |
+| 电解质 | electrolyte | the melt or solution that conducts through ions |
+| 电镀 | electroplating | plating a metal object in the same kind of cell |
+| 氢氧燃料电池 | hydrogen–oxygen fuel cell | hydrogen and oxygen making electricity, giving only water |
+
+---
+
+---
+
+
+---
+
 ## 4.1 电解（Electrolysis）
 
 ---
 
 ### 4.1.1 电解的本质定义与底层原理
 *考纲 4.1.1 / 4.1.2 / 4.1.3 / 4.1.6–7（Core）*
+
+把两根石墨棒插进一杯盐水，再把棒的顶端接到电池两端：几秒钟后两极开始冒气泡，两边看起来还不一样。可这杯盐水放着不动一整年，也不会自己拆成钠和氯。**电流到底做了什么盐水本来做不到的事？** 直觉上，离子化合物里的阳离子和阴离子互相吸引、牢牢排在晶格里，要把它们分开就必须有人送能量进来，电池就是这个送能量的人。类比一句：像把两块吸在一起的磁铁掰开，不使劲就分不开。类比失效之处：电极不只是把离子拉开，它还发或收电子，把带电的离子变成不带电的原子或分子，物质的化学身份因此改变——磁铁做不到这一步。**正式表述**：**电解（electrolysis）** 是**离子化合物（ionic compound）** 在**熔融（molten）** 或**水溶液（aqueous solution）** 状态下，通过**电流（electric current）** 而发生的**化学分解（chemical decomposition）**——四个加粗词都是得分点。
+
+**拆开讲：认一台装置只要三步**
+
+1. 找电源：接正端的那根电极是**阳极（anode）**，接负端的是**阴极（cathode）**。
+2. 找电解质：浸在液面以下、能传导的那份物质（熔融盐或溶液）。
+3. 对号入座：**正极连阳极、负极连阴极**——记住「正连正、负连负」，不要凭图形左右去猜。
+
+
 
 #### 什么是电解？ (What is Electrolysis?)
 **电解 (Electrolysis)** 的定义为：通过**电流**的作用，迫使 ionic compound（离子化合物）在其熔融状态或水溶液中发生**化学分解**的过程。
@@ -118,8 +207,25 @@ Differences between molten state and aqueous state electrolytes:
 
 **Core｜电镀。** 待镀物件作阴极，电解液提供镀层金属的阳离子。采用可溶阳极时，阳极是镀层金属。电镀可改善外观或增强耐腐蚀性，具体接线见 §4.1.8。
 
+**易错：** 把「电解」当成「导电」的同义词。导线导电时只有电子在跑，不生成任何新物质；电解的标志是离子化合物被**化学分解**。看到「通电」就写「电解」，会漏掉题目要的 ionic compound 与 decomposition 这两个得分词。
+
+**一句话小结：** 电解就是用电流把熔融或水溶液中的离子化合物拆开，装置由电源、两个电极和电解质组成，正端接阳极、负端接阴极。
+
+
+
 ### 4.1.3 阳极与阴极反应的产物规律与适用条件
 *考纲 4.1.3–5（Core）*
+
+考试常给你一个电解质，问「两极各得到什么」。按元素一一配对的猜法一进到溶液就立刻出错。直觉：两极各有一个窗口——阴极只挑**拿得到电子**的物种，阳极只挑**交得出电子**的物种，谁更容易上手谁就胜出；所以先看电解质里有谁。类比失效之处：这不是投票，也不是浓度大就一定赢，胜负还要看电解质是熔融还是水溶液、电极是惰性还是活性。**正式表述**：在本节指定的惰性电极体系中，阴极生成**金属或氢气**，阳极生成**氢以外的非金属**。
+
+**拆开讲：判断的四步**
+
+1. 读题：电解质是熔融（molten）还是水溶液（aqueous）？电极是石墨或铂（惰性）还是金属（可能活性）？
+2. 列物种：熔融体系只有该化合物自己的阳、阴离子；水溶液还要加进水的 H⁺ 与 OH⁻。
+3. 分别判两极：阴极只问「谁得电子更容易」，阳极只问「谁失电子更容易」。
+4. 写产物与现象：产物写名称或化学式；描述现象写**可见变化**（气泡、颜色、固体沉积），并按题设条件核对。
+
+
 
 先判断电解质是熔融物还是水溶液，再确认电极材料。在本节指定的惰性电极体系中，阴极生成金属或氢气，阳极生成氢以外的非金属。**二元化合物**只由两种元素组成；MgCl₂ 也只含镁、氯两种元素。「二元」不数离子个数。对本课程纯熔融二元化合物的例子，分别由阳离子和阴离子判断产物。
 
@@ -138,8 +244,33 @@ Identify melt or solution, then check the electrodes. In the specified inert-ele
 <p>Both cathodes give hydrogen. Concentrated aqueous NaCl gives chlorine at the anode, and dilute sulfuric acid gives oxygen there. Use the two different anode products to distinguish the options with hydrogen at both cathodes.</p>
 </details>
 
+**例题。** 用石墨电极电解熔融 NaCl，两极分别得到什么？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>阴极得到钠，阳极得到氯气。熔融 NaCl 里只有 Na⁺ 与 Cl⁻：Na⁺ 在阴极得电子成钠，Cl⁻ 在阳极失电子成氯气（黄绿色气体）。体系里没有水，所以看不到氢气。</p>
+</details>
+
+
+
+**易错：** 以为阳极一定生成氢气。本节指定的体系里，阳极给的是**氢以外**的非金属（Cl₂、Br₂、O₂）；氢只在阴极出现。把氢写到阳极，是这一节最常见的一分损失。
+
+**一句话小结：** 先定形态与电极，再分别问阴极谁得电子、阳极谁失电子；惰性电极下阴极给金属或氢、阳极给氢以外的非金属。
+
+
+
 ### 4.1.4 熔融态电解——最简情况的理论分析
 *考纲 4.1.3(a)、4.1.5（Core）*
+
+熔融盐是最好做的一类：没有水，就没有第三方来抢电子。直觉：熔化把晶格拆开，离子能移动——它们既是「导电工」也是反应物，一种阳离子、一种阴离子。类比：一条只有两个出口的通道，进去的货物只能从这两个口出来。类比失效之处：「熔融＝只有两种离子」只对本课程指定的纯熔融二元化合物成立：混盐可含多种离子，熔融氢氧化物自带 OH⁻。**正式表述**：熔融二元化合物的产物由它自己的阳离子与阴离子决定——阳离子在阴极被**还原**，阴离子在阳极被**氧化**。
+
+**拆开讲：熔体题的三步**
+
+1. 把化合物拆成两种离子：一种阳离子、一种阴离子。
+2. 阳离子去阴极得电子，阴离子去阳极失电子。
+3. 写产物时补上物态：温度高于某金属的熔点时它是液态，冷却后才写成固体。
+
+
 
 #### 为什么熔融态最简单？ (Why is the Molten State the Simplest?)
 纯熔融 PbBr₂、MgCl₂ 等例子各有一种阳离子与一种阴离子，没有水带来的竞争。这个结论不适用于所有熔体：混盐可有多种离子，熔融氢氧化物可自带 OH⁻。
@@ -172,12 +303,26 @@ Ions are held in fixed positions in a solid ionic lattice. Melting allows the io
 <p>A swaps the correct products. B introduces hydrogen without a source and puts oxygen at the cathode. C correctly places oxygen at the anode and zinc at the cathode. D applies the aqueous hydrogen rule at the cathode.</p>
 </details>
 
+**易错：** 把水溶液的「阴极析氢」规则套到熔体上。熔体里没有水，氢就没有来源——熔融 ZnO 那道题把阴极写成氢气，正是这个错。
+
+**一句话小结：** 熔融二元化合物最干净：一种阳离子得电子、一种阴离子失电子，没有竞争者。
+
+
+
 ### 4.1.5 水溶液态电解——竞争反应的深层原理
 *考纲 4.1.3(b)（Core）*
+
+熔融盐只有两位选手，溶液里却多了一整队：水自己会给出极少量的 H⁺ 和 OH⁻，水还能直接在电极上反应。这一节回答：几个人同时想抢同一份电子时，谁先上？直觉：阴极窗口看谁最容易接电子，阳极窗口看谁最容易交电子。类比失效之处：队列不只看人数（浓度），还要看化合物的身份，而且同一种盐在熔融与浓溶液两行的答案并不相同。**正式表述**（Core 只考指定体系）：按课程模型，浓 NaCl 水溶液的阴极生成氢气、阳极生成氯气。
 
 > **范围提示（Core）：** Core 4.1.3 只要求判断浓 NaCl 水溶液和稀 H₂SO₄（惰性电极）的产物。本节把「比氢活泼／不活泼金属离子」写成通用判断，是为帮助理解 Supplement 4.1.9–4.1.10 的拓展解释，不属 Core 独立考点。
 
 **作题流程。** 判断熔融或水溶液 → 看电极材料 → 分别列两极可反应的物种 → 按浓度和金属相对氢的活泼性判断 → 检查方程式和现象。金属反应性序列见 Topic 9 §9.4。
+
+**拆开讲：两条判据各管一极**
+
+1. 阴极：金属比氢活泼 → 由水给出氢气，金属离子留在溶液里；金属比氢不活泼 → 该金属离子在阴极析出金属。
+2. 阳极：浓的卤化物溶液 → 卤素（如浓 NaCl 给 Cl₂）；稀的或硫酸盐溶液 → 水给出氧气。
+3. 提醒：这只是一套课程模型，判据只在题设给的体系里用，不要推广成所有溶液的普遍定律。
 
 
 #### 为什么水溶液更复杂？ (Why is Aqueous Electrolysis More Complex?)
@@ -219,8 +364,35 @@ For the stated aqueous cases with inert electrodes, a halide may be oxidised to 
 
 **真题锚点 / Exam anchors.** [2026 0620/42 Q3(d)(i)(ii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_m26_qp_42.pdf#page=7) 问惰性非金属、金属电极（MS：graphite、platinum）及熔融、稀、浓 NaCl 的阴极产物（MS：sodium、hydrogen、hydrogen）。
 
+**例题。** 用惰性电极电解浓 NaCl 水溶液，两极各得到什么？哪一步决定了阳极产物？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>阴极得到氢气（钠比氢活泼，所以是水被还原），阳极得到氯气（浓溶液里氯离子在阳极被氧化）。阳极产物由「卤离子与水的比较、以及题设的浓度」这一步决定；阴极产物由金属相对氢的活泼性决定。</p>
+</details>
+
+
+
+**易错：** 忽略电极材料——铜电极会自己参与阳极反应；或者把「同样的盐浓度」当成「同样的离子浓度」，这两件事并不相等。
+
+**一句话小结：** 水溶液里两极各有候选：阴极看金属相对氢的活泼性，阳极看卤素与浓度，熔融行与浓溶液行的答案不相同。
+
+
+
 ### 4.1.6 典型电解体系的理论深度解析
 *考纲 4.1.3（Core）*
+
+这一节把三个必考体系逐个拆开。读法固定：电解质里有谁 → 两极各有哪几位候选 → 谁胜出 → 现象是什么。直觉上，每个体系都只是一场两位选手的比赛；但一进到水溶液，选手名单里就多了水本身，所以「按元素一一配对」的直觉会失效。**正式表述**：三个指定体系都用惰性电极（石墨或铂），产物与现象按上一节的规律预测。
+
+**拆开讲：读一个体系的顺序**
+
+1. 认电解质与状态：熔融、稀水溶液还是浓水溶液。
+2. 认电极材料：惰性还是活性。
+3. 列两极的候选物种。
+4. 按判据定产物。
+5. 写可见现象，并按题设温度或观察时点补上物态。
+
+
 
 #### 熔融 PbBr₂ 电解的理论分析 (Molten PbBr₂ Electrolysis)
 **电解质**：纯熔融 $\text{PbBr}_2$
@@ -301,8 +473,24 @@ Dilute sulfuric acid provides mobile ions. Sulfuric acid is not consumed overall
 <p>Molten PbBr₂: lead at the cathode (liquid, grey solid after cooling), bromine at the anode; red-brown toxic gas at the anode. Concentrated aqueous NaCl: hydrogen at the cathode, chlorine at the anode; bubbles at both, yellow-green gas at the anode bleaches damp litmus paper. Dilute H₂SO₄: hydrogen at the cathode, oxygen at the anode; colourless bubbles at both electrodes.</p>
 </details>
 
+**易错：** 描述现象只说「有气泡」而不说颜色与产物；或者忘了物态条件——高于铅的熔点时是液态铅，冷却后才是灰色固体。
+
+**一句话小结：** 三个体系用同一把尺子量：先数物种，再定两极产物，最后写可见变化。
+
+
+
 ### 4.1.8 电镀（Electroplating）的完整理论
 *考纲 4.1.6、4.1.7（Core）*
+
+电解还有一个近在手边的用途：给金属物件穿上一层别的金属。这一节回答三件事：目的、接线，以及「镀层为什么一直有料」。直觉：阳极不停溶解供料、阴极不停沉积用料，理想情况下两处速率相等。类比失效之处：形状复杂的物件各处浸入深度与间距不同，镀层厚度会不均。**正式表述**：待镀物作**阴极（cathode）**；阳极是**镀层金属（coating metal）**，属可溶阳极；电解液是**含镀层金属阳离子的可溶性盐溶液**。
+
+**拆开讲：电镀池只有三件要背**
+
+1. **阴极**：待镀物件（接电源负端）。
+2. **阳极**：镀层金属（可溶阳极，接正端，一边镀一边补离子）。
+3. **电解液**：含镀层金属阳离子的可溶性盐溶液。
+
+
 
 #### 电镀的目的与原理 (The Purpose and Principle of Electroplating)
 **电镀 (Electroplating)** 是利用电解在一种金属物体表面镀上一层**另一种金属薄层**的工艺。
@@ -355,12 +543,33 @@ The soluble copper anode in this setup is an active electrode. It replenishes Cu
 <p>A. Aqueous silver nitrate supplies Ag⁺, the copper spoon is the cathode and silver is the anode.</p>
 </details>
 
+**例题。** 给一把铁勺镀银，三件东西怎么接？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>铁勺接电源负端作阴极，银片接正端作阳极，电解液用硝酸银水溶液（提供镀层金属离子 Ag⁺）。</p>
+</details>
+
+
+
+**易错：** 把待镀物件接到正端。接反了它就是阳极，会被溶掉而不是被镀上。另一处：电解液不能随便写，必须写「含镀层金属离子的盐溶液」（镀银用硝酸银）。
+
+**一句话小结：** 电镀的三个位置：物件接负作阴极，镀层金属接正作阳极，电解液提供镀层金属离子。
+
+
+
 ## 4.2 氢氧燃料电池 (Hydrogen-Oxygen Fuel Cell)
+
+水电解要花电把水拆开（§4.1.6）；反过来，让氢和氧合成水，也能发电。这一节走的就是这个反向版本。
+
+Water electrolysis spends electricity to split water (§4.1.6); the reverse — hydrogen and oxygen combining to form water — can deliver electricity. This section takes that reversed version.
 
 ---
 
 ### 4.2.1 燃料电池的根本原理——从化学能到电能的直接转化
 *考纲 4.2.1（Core）*
+
+给一辆车加满氢气：车不烧它，而是让氢和氧在一个盒子里相遇，盒子接出电线就能驱动电机，排出的只有水。直觉：这就是把电解水的总反应倒过来写，所以产物必然还是水，只是能量方向反了。类比失效之处：不是把电解水装置「反着接」就能实现，电堆的构造不同，考纲也不需要你记它。**正式表述**：氢氧燃料电池用**氢气和氧气（hydrogen and oxygen）** 发电，**水（water）** 是唯一的化学产物。
 
 **Core。** 氢氧燃料电池用氢气和氧气发电，水是唯一的化学产物。**Core.** A hydrogen–oxygen fuel cell uses hydrogen and oxygen to generate electricity. Water is the only chemical product.
 
@@ -372,6 +581,12 @@ The soluble copper anode in this setup is an active electrode. It replenishes Cu
 </details>
 
 **真题锚点 / Exam anchor.** [2024 0620/41 Q5(a)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w24_qp_41.pdf#page=10) 问与氢在燃料电池中结合的物质的名称（MS：oxygen）。
+
+**拆开讲：三句话记牢**
+
+1. 反应物：氢气与氧气。
+2. 唯一化学产物：水。
+3. 输出：电能；总反应与电解水方向相反。
 
 #### 氢氧燃料电池的总体反应 (The Overall Reaction of a Hydrogen-Oxygen Fuel Cell)
 
@@ -401,8 +616,16 @@ $$\text{燃料电池 / Fuel cell: } \text{化学能 / Chemical Energy} \rightarr
 
 $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \text{O}_2(g)$$
 
+**易错：** 把氢气写成产物——氢气是燃料，唯一化学产物只有水；题目问「唯一的化学产物」时也不要顺手加上「热」，热是能量输出的形式。
+
+**一句话小结：** 氢氧燃料电池：反应物是氢与氧，唯一化学产物是水，输出是电能，总反应与电解水方向相反。
+
+
+
 ### 4.2.4 电解与电化学的本章速查
 *考纲 章末总结，无条款*
+
+到这里的结论，收成一张可以默写的清单。直觉：电化学只讲一件事——电子在电极界面上被移交；电解池是被迫移交。类比失效之处：清单是复习用的尺子，不能替代例题，每条都要能配上一句解释。**正式表述**：Core 要电解的定义、装置与三个指定体系的产物现象，以及燃料电池的反应物、产物与输出。
 
 电解和燃料电池是电化学的一体两面，统一于**电子在电极界面转移**这一根本过程：
 
@@ -425,7 +648,24 @@ $$
 
 电镀是电解的一个应用；电解与燃料电池都涉及电极和反应物种间的电子转移。这个对照是理解模型，不是说它们的装置可无损互换。
 
+**易错：** 把清单当新知识背，却丢掉条件（惰性电极、指定浓度、熔融或水溶液）。
+
+**一句话小结：** Core 只有两条主线：电解的定义—装置—指定体系产物；燃料电池的反应物—产物—输出。
+
+**自测。** 用一句话说明：为什么电解水的阳极与氢氧燃料电池的阳极不是同一种极性？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>电解水要外加电源，是电解池，阳极为正极；氢氧燃料电池本身就是电源，阳极是负极。电极名称相同，极性由装置类型决定。</p>
+</details>
+
+
+
 ## Paper 2 / Paper 4 题型对照（Core 题型）
+
+这一节不是知识，是落点：同一个 Core 知识点在 Paper 2 会怎么问、在 Paper 4 又会怎么问。读的时候把每一格当成一道题的问法，倒回去找它对应的那一节。
+
+This section is not content but a landing point: how the same Core idea is asked in Paper 2 and how it is asked in Paper 4. Read each cell as a way of asking a question, then go back to the section it belongs to.
 
 > 本表只列 Core 题型（Core 4.1.1–4.1.7、4.2.1）。Supplement 题型（电荷传递三部分、CuSO₄ 的惰性电极与铜电极对比、稀/浓卤化物水溶液预测、半方程式、燃料电池与汽油机比较）见完整版 `supplement/IG_CHEM_CAIE4_cn.md` 的题型表。
 
@@ -447,10 +687,22 @@ $$
 
 ---
 
+**易错：** 把「本库未见」读成「不考」——「未见」只表示该库未检出，不代表历年从未考过。
+
+**一句话小结：** 题型对照表用来定位「哪句话是得分点」，不用来缩小复习范围。
+
+
+
 ## 附：电化学关键实验操作指南
+
+以下三段是实验操作（AO3）延伸：它们教你「能看到什么、怎么证明、怎么读数」，不新增化学条款。
+
+The three sections below extend the practical work (AO3): what you can see, how to prove it and how to read a measurement. They add no new chemical content.
 
 ### A. 电解硫酸铜溶液实验（Supplement 拓展）
 *考纲 Supplement 4.1.9 + AO3 实验操作（Core 不要求）*
+
+先想清楚一次实验能回答什么问题。直觉：只观察一次，能报告的是「看见了什么」；要鉴定气体必须另取小样、单独检验——把检验搬到通电装置旁既危险又不严谨。类比失效之处：一次实验验证不了所有放电规律，换个电极材料就是另一个问题。
 
 **Supplement 拓展（Core 不要求）｜实验目的与范围。** 本实验使用 CuSO₄ 水溶液，属 Supplement 4.1.9 的体系；Core 4.1.3 只指定熔融 PbBr₂、浓 NaCl 水溶液和稀 H₂SO₄。完整版对应内容见 `supplement/IG_CHEM_CAIE4_cn.md` 附录 A。用教师批准的烧杯、石墨电极、CuSO₄ 水溶液和直流装置观察这一指定体系；它不能独立验证所有放电规律。若只用这些器材，只记录可见现象。若要鉴定气体，需另备教师批准的独立采样装置（集气口只对准阳极，上方为单独样品容器）。样品检验不在接通电源的主装置旁进行。
 
@@ -460,10 +712,25 @@ $$
 | 阳极 | 可见气泡 | 这是观察，不单凭气泡鉴定气体 |
 | 单独的阳极样品（有批准装置时） | 带火星木条复燃 | 样品含氧气 |
 
-对照完整版 §4.1.7 的铜电极实验：在对照实验中更换阳极，检验的是另一个问题，与只观察单一装置不同。Compare with the copper electrode case in §4.1.7 of the full edition: changing the anode in a comparison tests a different question from observing just one arrangement.
+对照完整版 §4.1.7 的铜电极实验：在对照实验中更换阳极，检验的是另一个问题，与只观察单一装置不同。
+
+**自测。** 只用图里这套装置，能证明阳极气体是氧气吗？还需要什么？
+
+<details class="note">
+<summary>参考答案</summary>
+<p>不能。需要另备教师批准的独立采样装置：只对准阳极取一个小样，再用带火星木条检验是否复燃。</p>
+</details>Compare with the copper electrode case in §4.1.7 of the full edition: changing the anode in a comparison tests a different question from observing just one arrangement.
+
+**易错：** 把「有气泡」写成「生成了氧气」——气泡是观察，氧气的身份要靠带火星木条复燃来证明；阴极的粉红固体也要把 pink 与 solid 两个词写全。
+
+**一句话小结：** 观察、鉴定、解释分开写：气泡是观察，复燃是鉴定，Cu²⁺ 被还原是解释。
+
+
 
 ### B. 电解水的实验（稀硫酸）
 *考纲 无独立条款：实验操作拓展（AO3）*
+
+把三件事分开：看见什么、怎么鉴定、量出多少。直觉：倒扣试管只能给出「哪边多」的定性差别，要读数就得有刻度的收集支路；不要用体积比反推气体身份。类比失效之处：普通试管没有刻度，替代不了量具。
 
 **AO3｜三项任务分开。** 依教师批准的水电解装置，先记录两极气泡，再分别鉴别气体；若要测体积比，还需独立、有刻度的量测支路，例如合适的 Hofmann 电解器。普通倒扣试管可作定性观察，不能替代刻度。读体积须使两侧气体温压可比，并比较同一收集时段。不要用气体体积比猜气体身份。
 
@@ -514,8 +781,16 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 <p>3. 两个体积比都是 2:1，但 20.0 ÷ 24.0 = 10.0 ÷ 12.0 = 5/6。两种气体均少了相同的比例，所以等比例损失也可以得到 2:1。Both volumes are low by the same fraction, preserving the ratio.</p>
 </details>
 
+**易错：** 用实测体积比去「鉴定」气体；或在装置里直接点木条；或用 NaCl 替换稀硫酸——氯化物会改变阳极反应，实验就不再是图里那个实验。
+
+**一句话小结：** 水电解实验三步：记录两极气泡 → 用独立小样分别检验 → 用有刻度的支路在同温同压下比较体积。
+
+
+
 ### C. 电解熔融 $\text{PbBr}_2$ 实验（演示实验）
 *考纲 无独立条款：实验操作拓展（AO3）*
+
+这个演示只有两个证据要抓：电流表动了，说明熔体导电；两极有产物，说明发生了分解。直觉：熔化把晶格拆开，离子能移动才能传电，到电极上再交换电子才变成单质。类比失效之处：这是演示，只能看不能碰——含铅化合物、高温熔体和溴蒸气都要在通风橱里由教师处理。
 
 **仅供教师演示 / Teacher demonstration only.** 演示涉及含铅化合物、高温熔体和有毒溴蒸气，须在配有通风橱的学校实验室进行。
 
@@ -536,6 +811,10 @@ $$ \text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l) \quad \text{(阴极)} $$
 $$ 2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^- \quad \text{(阳极)} $$
 
 **仅供教师演示 / Teacher demonstration only.** 由教师在通风橱内处理含铅化合物和高温器材。
+
+**易错：** 把阴极产物写成「灰色固体」却忘了物态条件：高于铅的熔点时是液态，冷却后才是灰色固体。
+
+**一句话小结：** 熔融 PbBr₂ 的证据链：电流表动（可移动离子）＋ 阴极得铅（冷却后灰色固体）＋ 阳极得红棕色有毒蒸气。
 
 ---
 ---

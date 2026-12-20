@@ -1,8 +1,64 @@
-# Topic 12: Experimental Techniques and Chemical Analysis — 深度原理扩展
+## Cambridge IGCSE Chemistry 0620 — 从零讲起的化学教材（完整版）
+
+# TOPIC 12: Experimental Techniques and Chemical Analysis — 实验技术与化学分析（从零讲起 · 完整版）
+
+---
+
+## 本章导读
+
+**这一章要回答的问题**
+
+1. 一支温度计、一支移液管、一支气体注射器，各自能读到多准？你为什么不能拿量筒去取 25.0 cm³？
+2. 一批数据里混进了一个明显不对的数，你该怎么处理它，凭什么？
+3. 怎么证明「这杯液体是纯的」？熔点和沸点、色谱图，各自能证明到哪一步？
+4. 用一根吸了试样的玻璃管、一点硝酸银，怎么把 Cl⁻、Br⁻、I⁻ 区分开？怎么区别 Fe²⁺ 与 Fe³⁺？
+5. 焰色测试里的黄、紫、砖红、蓝绿，各是谁？为什么同一朵火焰上要看颜色、还要看试剂过量后的变化？
+
+**你需要的先修知识**
+
+- 会用 Topic 3 的化学计量：物质的量、浓度 $c = n/V$、摩尔比换算。
+- 知道离子的电荷与化学式写法（$\text{CO}_3^{2-}$、$\text{SO}_4^{2-}$、$\text{Fe}^{3+}$）。
+- 知道酸性溶液与碱性溶液、指示剂会变色（Topic 7）。
+- 知道溶解、蒸发、沸腾这类变化，以及「熔点是固定值」（Topic 1）。
+
+**学完这一章，你能做到**
+
+1. 给任务挑仪器，并说出该仪器的量程与分度值，读数写到仪器能给的位数。
+2. 记录表格的规范写法：列名带单位、数据不涂改、异常值单独标出并说明处理方式。
+3. 写出纸色谱的完整操作要点，量出溶剂前沿与斑点中心的距离并算出 $R_f$。
+4. 用沉淀、气体、焰色三类证据鉴定指定的阴离子、阳离子与气体，并把现象与结论分开写。
+5. 为一道「分离并回收两种产物」的题写出顺序合理的路线，并说明每一步依据的性质。
+
+**学习路线**
+
+1. §12.1 先把仪器与读数立住——它是后面所有实验题的底子。
+2. §12.1.6–§12.1.9 是评价与数据处理，作题时当成「检查清单」用。
+3. §12.2 滴定：装置 → 指示剂 → 终点 → 误差 → 计算，按这个顺序读。
+4. §12.3 色谱：先认基线，再算 $R_f$，最后看几个斑点。
+5. §12.4 五种分离方法：每一种只问「凭什么分开、谁留下、谁走掉」。
+6. §12.5 定性分析：阴离子、阳离子、气体，三张表加一条「另取一份试样」的铁律。
+7. 末尾的题型对照与附录 A–F 当查表用，考前翻一遍。
+
+This chapter answers five questions: how precisely each instrument reads; what to do with a rogue data point; how to prove a substance is pure; how to tell Cl⁻ from Br⁻ and I⁻, and Fe²⁺ from Fe³⁺; and who is behind each flame colour and each precipitate colour.
+
+**Questions this chapter answers:** (1) How precisely does a thermometer, a pipette or a gas syringe read, and why must 25.0 cm³ come from a pipette and not a measuring cylinder? (2) A rogue value appears in a set of results — how should it be treated, and on what grounds? (3) How do you prove a liquid is pure, and how far does each piece of evidence go — melting point, boiling point, chromatogram? (4) How do you tell Cl⁻, Br⁻ and I⁻ apart, and Fe²⁺ from Fe³⁺? (5) Which ion gives yellow, lilac, brick-red and blue-green flames, and why do you also record what happens in excess reagent?
+
+**Prerequisites:** stoichiometry from Topic 3 (amount of substance, $c = n/V$, mole ratios); writing ion symbols and charges ($\text{CO}_3^{2-}$, $\text{SO}_4^{2-}$, $\text{Fe}^{3+}$); acids, alkalis and indicator colours (Topic 7); dissolving, evaporating and boiling, and the fact that a melting point is a fixed value (Topic 1).
+
+**After this chapter you can:** choose the right instrument for a task, quote its range and scale division, and read it to the precision it allows; write a results table with units in the headings, uncorrected data, and a rogue value marked and explained; write out the key points of paper chromatography and calculate $R_f$ from the baseline; identify a named anion, cation or gas using precipitate, gas and flame evidence, keeping observation and conclusion separate; and write a workable route for separating and recovering two named products, saying which property each step uses.
+
+**Route:** §12.1 first — instruments and readings are the base of every practical question; §12.1.6–§12.1.9 as an evaluation and data-handling checklist; §12.2 titration in the order apparatus → indicator → end-point → errors → calculation; §12.3 chromatography: baseline, then $R_f$, then count the spots; §12.4 the five separation methods, each asking only what property separates them and who stays behind; §12.5 qualitative analysis: three tables plus the rule "use a fresh portion for each test"; and finally the question-type table and Appendices A–F as reference.
+
 
 ---
 
 ## 学习顺序
+
+这一章换一种问法：不再是「这条规律是什么」，而是「你怎么把它做出来、怎么证明你做对了」。
+
+把实验题想成「任务倒推」：先认清要测哪个量、要回收哪种物质，再回头看有什么仪器和什么性质可用。类比一句：像做菜先看原料，再挑锅。类比失效之处：考场上不给「原料」，题目往往只给一句要求——「分离并回收」，你却要自己列出全部需要的性质。
+
+本章按四条主线排：**测什么、怎么测**（§12.1，含仪器与数据）、**量多少**（§12.2 滴定）、**凭什么分开**（§12.3 色谱、§12.4 分离）、**凭什么鉴定**（§12.5 定性分析）。
 
 > 说明：本笔记的小节号（如 12.1.2）为内部编号，与考纲条款号并不一一对应；各节实际对应的考纲条款见每节标题下的斜体标注。
 
@@ -10,22 +66,79 @@
 2. **Core · 把现象和结论分开。** 定性分析每项检验另取一份。分别记录逐滴加入时的沉淀颜色，以及试剂过量后发生的变化。色谱先认起点线，再比较同一张图上的斑点。
 3. **Supplement 与实验应用 · 用数据支持结论。** 从起点线量距离计算 $R_f$，用 Topic 3 的计量方法处理滴定数据，练习设计能回收题目所列全部物质的路线。Paper 6 用附表核对试剂和预期现象。
 
+**自测 / Practice.** 读下面这段学生记录，指出两处毛病：「加热后溶液蒸干得白色固体。离子检验：取原溶液加硝酸银，出现白色沉淀，说明含 Cl⁻。」
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>①「蒸干」不是结晶的正确操作（应缓慢加热、蒸发部分水后冷却结晶），且未记录现象细节；②离子检验要用**另取的一份**试样，且白色沉淀不能只凭一个试剂认定——应先加稀硝酸酸化再加硝酸银，确认沉淀不溶。</p>
+</details>
+
+**易错：** 把「记录」和「结论」写在同一句里。现象是「白色沉淀」，结论才是「含 Cl⁻」；两句要分开写，否则现象记错、结论也随之错。
+
+**一句话小结：** 实验题的主线只有一条：任务 → 仪器 → 现象 → 结论，而且每一分都要有依据。
+
 ## 12.1 Experimental Design — 实验设计
+
+同一句话在不同仪器上读出来差很多：量筒读到整数，移液管读到小数点后一位。这一节先立住「仪器 + 读数」的底层语言。
+
+把仪器想成尺子：刻度越细，读得越准，但每一种仪器都有它自己的「最小分度」，读数只能写到这一位。类比失效之处：仪器虽细，人为误差（读数时间、视差、反应延迟）常常比刻度大，所以「更贵的仪器」未必给出「更准的结果」。
+
+**测量（measurement）** 是把待测量与一个**标准单位（standard unit）** 比较；每种仪器都由**量程（range）** 和**分度值（scale division）** 描述，读数写到分度值所指的那一位。
 
 ### 12.1.1 实验测量的基础概念 (Fundamental Concepts of Experimental Measurements)
 *考纲 12.1.1（Core）*
 
+做实验前先问三个问题：我要测什么量？用什么仪器？读得准到哪一位？这一节回答这三个问题的一般答案。
+
+时间、温度、质量、体积是化学实验的四个基本可测量；选仪器就是在这四个量上做「量程够不够、分度够不够细」的判断。类比失效之处：选对了仪器，但若读数时视线不水平、或把温度计提出液面再看，仍然测不准。
+
+**时间（time）** 用秒表或数据采集器；**温度（temperature）** 用温度计；**质量（mass）** 用天平；**体积（volume）** 用量筒、移液管、滴定管或气体注射器。
+
 化学是一门**定量科学**，任何实验都离不开对物理量的精确测量。测量的本质是将待测物理量与一个**标准单位**进行比较。在化学实验中，最基本、最核心的可测量物理量包括：**时间 (time)**、**温度 (temperature)**、**质量 (mass)** 和 **体积 (volume)**。每个物理量的测量都对应着特定设计的仪器，而仪器的选择直接决定了测量结果的**精度 (precision)** 和**准确度 (accuracy)**。
 Chemistry is a **quantitative science**, and every experiment relies on the precise measurement of physical quantities. The essence of measurement is comparing a quantity to be measured against a **standard unit**. In chemical experiments, the most fundamental and core measurable physical quantities include: **time**, **temperature**, **mass**, and **volume**. Each physical quantity corresponds to specifically designed instruments, and the choice of instrument directly determines the **precision** and **accuracy** of the measurement results.
+
+**自测 / Practice.** 要测「一定时间里放出的气体体积」，至少需要哪两件仪器？它们各自的分度值大致是多少？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>气体注射器（分度值约 1 cm³ 或更细）与秒表（分度值约 0.1 s 或更细，人工计时误差约 0.2–0.3 s）。</p>
+</details>
+
+**易错：** 只写「用注射器测气体」而不给时间项。速率需要「体积」与「时间」两个量，缺一个就得不到速率。
+
+**一句话小结：** 四个基本量各有一套仪器；报数据时把「量、仪器、分度」三件事一起说。
 
 ### 12.1.2 时间测量仪器 (Time Measurement Instruments)
 *考纲 12.1.1(a)（Core）*
 
+反应在几秒钟内结束，你用秒表计时，秒表却先「慢」了一步——那一步是你的手指。这一节说清时间测量真实卡在哪里。
+
+秒表的分度值（0.01 s 或 0.1 s）只决定「能读多细」，人的反应延迟（约 0.2–0.3 s）才决定「能测多准」。类比：尺子再细，手抖就不准。类比失效之处：凡是要靠人「喊开始」的计时都存在同样的延迟，所以更快的反应要靠数据采集器自动记录。
+
+**秒表（stop-watch）** 是人工计时工具；**数据采集器（data logger）** 连传感器自动记时，用于快反应或需要连续读数的场合。
+
 **秒表 (Stop-watch)** 是化学动力学实验中最核心的时间测量工具。秒表的最小分度值（通常为 0.01 s 或 0.1 s）决定了测量的**分辨率 (resolution)**，但在实际操作中，人为反应延迟（通常在 0.2-0.3 s 之间）才是制约测量精度的主要因素。因此，当反应速率极快时，应当采用**数据采集器 (data logger)** 配合传感器进行自动计时，以消除人为误差。
 **Stop-watches** are the most essential time-measuring tools in chemical kinetics experiments. The smallest scale division of a stop-watch (typically 0.01 s or 0.1 s) determines the **resolution** of the measurement. However, in practical operation, human reaction delay (typically between 0.2–0.3 s) is the main factor limiting measurement precision. Therefore, when reaction rates are very fast, **data loggers** with sensors should be used for automatic timing to eliminate human error.
 
+**自测 / Practice.** 某同学用秒表测得反应在 1.0 s 内完成，第二次测得 1.6 s。这两次差得这么多，可能的原因是什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>1.0 s 与 0.2–0.3 s 的人为反应延迟处于同一量级，两次「按表」的时机差就足以造成这么大的差别；对该反应应改用数据采集器计时，或改用更慢的（更稀的）反应。</p>
+</details>
+
+**易错：** 以为「秒表分度是 0.01 s，所以时间就是精确到 0.01 s」。分度值不等于误差；人工计时的误差由反应延迟决定。
+
+**一句话小结：** 时间测量的瓶颈是人的反应延迟，不是秒表的刻度；快反应用数据采集器。
+
 ### 12.1.3 温度测量仪器 (Temperature Measurement Instruments)
 *考纲 12.1.1(b)（Core）*
+
+温度计不碰液体，读数就只是室温。这一节讲温度计怎么测、量程怎么挑、为什么读数必须在液体里读。
+
+温度计靠液体受热膨胀：液柱上升的高度随温度变化。要让读数代表「系统温度」，温度计与系统必须先达到**热平衡**。类比：两个人握手握到体温一致才算「传到」。类比失效之处：热平衡需要时间，你若要记录「温度随时间」，就得用数据采集器，而不是每 5 秒把温度计掏出来看一次。
+
+**温度计（thermometer）** 以量程和分度值描述；课内常用量程约 $-10^{\circ}\text{C}$ 至 $110^{\circ}\text{C}$、分度值 $1^{\circ}\text{C}$；刻度用水在标准大气压下的两个定点（冰点与沸点）校准。
 
 **温度计 (Thermometer)** 的测温原理基于物质的热膨胀性质。常见的**液体玻璃温度计**利用汞或酒精的热胀冷缩——温度升高时，液体体积膨胀，沿毛细管上升；温度降低时，液体体积收缩，液柱下降。温度计的**量程 (range)** 和**分度值 (scale division)** 必须与实验需求匹配：
 **Thermometers** operate on the principle of **thermal expansion** of substances. Common **liquid-in-glass thermometers** utilise the expansion of mercury or alcohol — when temperature rises, the liquid volume increases and the column rises along the capillary tube; when temperature falls, the liquid contracts and the column descends. The **range** and **scale division** of a thermometer must match the experimental requirements:
@@ -36,8 +149,25 @@ A core principle of temperature measurement is **thermal equilibrium** — the t
 **温度校准**是一个不可忽略的问题。温度计的刻度基于**固定点校准法**——以水的冰点（$0^\circ\text{C}$）和沸点（$100^\circ\text{C}$，标准大气压下）作为两个基准点。如果温度计的读数在此两点处存在偏差，则所有测量值都需进行校正。
 **Temperature calibration** is a non-negligible issue. Thermometer scales are based on the **fixed-point calibration method** — using the freezing point ($0^\circ\text{C}$) and boiling point ($100^\circ\text{C}$, under standard atmospheric pressure) of water as two reference points. If the thermometer reading deviates at these two points, all measured values require correction.
 
+**自测 / Practice.** 要给「正在沸腾的水」记温度随时间的曲线，为什么不能每 5 s 把温度计拿出来读一次？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>取出后温度计受空气影响，读数偏离水温，而且每次取出都会让水短暂失去平衡；应把温度计（或数据采集器的传感器）留在液体中连续读数。</p>
+</details>
+
+**易错：** 读数时把温度计拿出液面——「拿出来看得清」。看不清就不必读；这种读法得到的是「空气 + 上一刻」的混合值。
+
+**一句话小结：** 温度计要在液体内读到热平衡；量程要盖住量、分度要够细、刻度要用两个定点校准。
+
 ### 12.1.4 质量测量仪器 (Mass Measurement Instruments)
 *考纲 12.1.1(c)（Core）*
+
+称一个空瓶、再称一次，两次读数相减才能得到「放出的气体质量」。这种「差量法」的误差会叠加——这一节讲天平怎么用。
+
+天平读数前要归零、要水平、要用标准砝码校准。类比：像一把秤前先「去皮」。类比失效之处：电子天平的零点会随温度漂移，所以每次称量前都要归零，而不是一天归零一次。
+
+课内常用**电子天平（electronic balance）**，分度值常为 $0.01\,\text{g}$ 或 $0.001\,\text{g}$；用**差量法（method of differences）** 称气体逸出量时，两次称量的误差相加。
 
 **天平 (Balance)** 的测量原理经历了从机械到电子的演变。在 IGCSE 层面主要使用两种：
 **Balances** have evolved from mechanical to electronic principles. At the IGCSE level, two main types are used:
@@ -56,8 +186,25 @@ When using a balance, the following principles must be understood:
 - **Zero Drift**: Electronic components may experience zero drift due to temperature effects, so the balance must be zeroed before each weighing
 - **Error Propagation**: When using the "method of differences" (weighing before and after a reaction, e.g., measuring $\text{CO}_2$ gas release), the errors from two weighings are superimposed
 
+**自测 / Practice.** 称反应前后各一次，读数分别为 52.00 g 与 51.20 g。若天平分度值为 0.01 g，用差量法算出的失重误差最大是多少？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>每次读数误差最大 ±0.01 g，两次相减误差相加，故失重的最大误差约 ±0.02 g。</p>
+</details>
+
+**易错：** 以为「天平分度 0.01 g，所以差量也是 ±0.01 g」；两次称量的误差要相加，不能只算一次。
+
+**一句话小结：** 天平要校准、水平、归零；差量法把两次称量的误差加起来。
+
 ### 12.1.5 体积测量仪器 (Volume Measurement Instruments)
 *考纲 12.1.1(d)(e)(f)(g)（Core）*
+
+同样要 25.0 cm³：用量筒取，你拿到的是「大约 25」；用移液管取，你拿到的是 25.0。这一节说清四种量液器各自管什么用。
+
+把「量体积」分两类：只要求「大概多少」的，用量筒；要求「正好多少、且要能算浓度」的，用移液管、滴定管或容量瓶。类比：量杯与茶杯的区别。类比失效之处：滴定管能读到 0.05 cm³，但它**不能**用来「量出」25.0 cm³ 的准确体积——它擅长的是一滴一滴地加、并记录用掉多少。
+
+**量筒（measuring cylinder）** 约读到 0.5–1 cm³；**移液管（pipette）** 一定体积，如 25.0 cm³；**滴定管（burette）** 读到 0.05 cm³ 并可连续滴加；**容量瓶（volumetric flask）** 配一定体积的溶液；**气体注射器（gas syringe）** 测气体体积；**量气筒（gas jar）** 集气。
 
 体积测量是化学实验中最精细的操作环节，不同的仪器在设计原理上存在本质差异。
 Volume measurement is one of the most precise operations in chemical experiments, with different instruments having fundamentally different design principles.
@@ -89,8 +236,25 @@ A gas syringe is a specialised instrument for measuring **gas volumes**. Its cor
 使用气体注射器时必须考虑**温度效应**——温度变化会使气体体积改变，即使物质总量 $n$ 不变。因此，在比较不同时间点的体积读数时，必须确保温度恒定，或进行温度校正。
 If the temperature changes during the experiment, even if the amount of substance $n$ remains constant, the volume $V$ will change due to variations in $T$. Therefore, when comparing volume readings at different times, the temperature must be kept constant, or a temperature correction must be applied.
 
+**自测 / Practice.** 要配 250 cm³、0.100 mol/dm³ 的 NaOH 溶液，用哪件仪器定容？为什么不能用 250 cm³ 的量筒？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>用 250 cm³ 容量瓶（volumetric flask）。它的标线是校准过的单一定容体积，比量筒的分度值细得多；量筒只能给出大约体积，配出的浓度会随之偏低或偏高。</p>
+</details>
+
+**易错：** 用滴定管「量出」25.0 cm³ 溶液做滴定——滴定管是「加、记」，移液管才是「量出」。反了会让读数与体积对不上。
+
+**一句话小结：** 量筒给大致体积，移液管给固定体积，滴定管给「用掉多少」，容量瓶给「配到多少」。
+
 ### 12.1.6 实验方案的优劣评价原则 (Principles for Evaluating Experimental Methods)
 *考纲 12.1.2（Core）*
+
+同一道题有两种方案，哪一种更好？说「更好」必须有依据：谁的变量控制得住、谁的读数更可靠、谁的能量到更合适的量级。
+
+评价方案就是查四件事：**量程与量对得上吗、变量控制了吗、重复够吗、读数够细吗**。类比：像体检项目要挑「能查出问题」的。类比失效之处：方案好不好还取决于目的——为了「看趋势」的方案和为了「算精确数值」的方案，标准不同。
+
+评价用语要落在**变量控制（control of variables）**、**重复（repeats）**、**量程与分度（range and scale division）**、**安全（safety）** 四类上，每句都要能指到具体操作。
 
 评价一个实验方法的优劣，需要从多个维度综合考量：
 Evaluating the merits of an experimental method requires consideration from multiple dimensions:
@@ -126,8 +290,25 @@ Evaluating the merits of an experimental method requires consideration from mult
 
 **Answer example**: when asked "How can the apparatus be changed to give more accurate results?", a suitable answer is "use a burette instead of a measuring cylinder" (see 0620/61 May–June 2024 Q2(f)(iii)). Identify the source of error in the original method first, then give the more precise alternative.
 
+**自测 / Practice.** 某方案用 100 cm³ 量筒量 5 cm³ 溶液做浓度实验。指出这一方案的一个问题，并说出改法。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>问题：量程过大、分度值过大（100 cm³ 量筒分度约 1 cm³），5 cm³ 的相对误差可达 20%。改法：改用 10 cm³ 量筒、移液管或滴定管。</p>
+</details>
+
+**易错：** 只写「不够精确」而不说**哪一步**不准、**为什么**。评价题要给「变量/仪器/重复」中的具体一条，泛泛而谈不给分。
+
+**一句话小结：** 评价四查：量程对得上、变量控得住、重复做够、读数够细。
+
 ### 12.1.7 溶液的基本概念 (Basic Concepts of Solutions)
 *考纲 12.1.3(a)–(f)（Core）*
+
+把 5.85 g NaCl 溶解配成 500 cm³，浓度是多少？算之前先弄清三个词：**溶质、溶剂、溶液**。
+
+浓度有两种口子：**g/dm³**（质量浓度）和 **mol/dm³**（物质的量浓度），换算只用 $c = n/V$，而 $V$ 必须以 dm³ 计。类比：一勺糖放进半杯水与一杯水，甜度不同——关键在体积。类比失效之处：溶液体积不是加和——1 cm³ 水加 1 cm³ 乙醇不满 2 cm³，所以配溶液必须用容量瓶定容。
+
+**溶质（solute）** 是被溶解的物质；**溶剂（solvent）** 是溶解它的液体（水溶液里常是水）；**溶液（solution）** 是两者形成的均一混合物。**浓度**记作 g/dm³ 或 mol/dm³，其中 $1\,\text{dm}^3 = 1000\,\text{cm}^3$。
 
 理解溶液相关术语的严格定义，是正确进行实验操作和数据分析的基础。
 Understanding the strict definitions of solution-related terminology is a prerequisite for correct experimental operation and data analysis.
@@ -148,8 +329,25 @@ $$\text{Solubility} = \frac{\text{mass of solute (g)}}{\text{100 g solvent}} \qu
 **滤液 (Filtrate)**：通过过滤器后得到的澄清液体或溶液。滤液中含有所有能通过滤纸微孔的粒子——即溶剂和所有可溶性溶质。
 **Filtrate**: The clear liquid or solution that has **passed through a filter**. The filtrate contains all particles capable of passing through the pores of the filter paper — i.e., the solvent and all soluble solutes.
 
+**自测 / Practice.** 把 4.0 g NaOH 溶于水配成 200 cm³ 溶液。求浓度（g/dm³）。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>体积 200 cm³ = 0.200 dm³；浓度 = 4.0 g ÷ 0.200 dm³ = 20 g/dm³。</p>
+</details>
+
+**易错：** 把 cm³ 直接当 dm³ 代入，结果大 1000 倍。凡是 $c = n/V$ 先换单位。
+
+**一句话小结：** 三个词先分清；浓度只用两个公式口径（g/dm³ 与 mol/dm³），体积一律先换成 dm³。
+
 ### 12.1.8 数据表设计与异常值处理 (Designing Data Tables and Handling Anomalous Results)（拓展／选读）
 *考纲 无独立条款：拓展／选读（实验数据处理）*
+
+同样的反应做了三次，给出 12.0、12.1、9.4——第三个明显不像。这一节讲：表怎么设计、这个数怎么处理。
+
+记录表要「列名 + 单位」，数据写在分度值允许的位数上；出现与其他重复明显不符的**异常值（anomalous result）**，不删也不改，而是标出来并在算平均时**不计入**。类比：像体检抽到的坏样本——报告上要知道它坏了，而不是把它写成正常。类比失效之处：判断异常不能只看「它最远」——若所有数据都分散，就没有异常值，只有精度不足。
+
+**异常值（anomalous result）** 是与其余重复明显不一致的读数；处理方式是标注并排除，仍要把它写在表里；计算平均值时只用其余数据。
 
 **数据表的基本规范**（Paper 5/6 直接考"设计表格"）：
 - **列标题必须包含物理量名称和单位**，单位用斜杠表示：如 `Volume of gas / cm³`、`Mass / g`、`Time / s`
@@ -174,8 +372,25 @@ $$\text{Solubility} = \frac{\text{mass of solute (g)}}{\text{100 g solvent}} \qu
 **有效数字的一致性**：同一列数据的有效数字位数应一致（如 24.0、23.9、24.1），不可混用 24 与 23.95。
 **Consistency of significant figures**: values in the same column should have the same number of significant figures (e.g. 24.0, 23.9, 24.1) — never mix 24 with 23.95.
 
+**自测 / Practice.** 某组数据为 12.0、12.1、9.4、12.1。求平均值（按规范处理异常值）。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>9.4 与其余三次相差约 2.7，判为异常值：表里保留并标注，但不计入。平均 = (12.0 + 12.1 + 12.1) ÷ 3 ≈ 12.1。</p>
+</details>
+
+**易错：** 把异常值直接擦掉或改成正常值。数据不许涂改；正确的做法是「保留 + 标注 + 不参与平均」。
+
+**一句话小结：** 表头带单位，数据按仪器精度写；异常值保留并标注，仅从平均中排除。
+
 ### 12.1.9 百分比误差与不确定度（Percentage Error and Uncertainty）（拓展／选读）
 *考纲 无独立条款：拓展／选读（实验数据处理）*
+
+「误差 2%」听起来很小，「误差 20%」就很糟——这一节教你把误差算出来、写成百分数，并知道它为什么大。
+
+百分比误差 = 误差 ÷ 真值 × 100%；误差可正可负，看方向。类比：打靶不只是「偏离多少环」，还要看「靶有多大」。类比失效之处：真值常常未知，实验里往往用「公认值」代替，所以算出来的误差只是估算。
+
+**百分比误差（percentage error）** = $\dfrac{|\text{测量值} - \text{真值}|}{\text{真值}} \times 100\%$；当测量值小于真值时称**负误差**。
 
 **不确定度（uncertainty）**：任何测量仪器都有精度限制，仪器的最小刻度决定了一次读数的**最大可能误差**。常见仪器的读数精度（IGCSE 常考）：
 **Uncertainty**: every measuring instrument has a precision limit; the smallest scale division determines the **maximum possible error** of one reading. Common instrument precisions (frequently examined):
@@ -222,10 +437,44 @@ $$\text{Percentage error} = \frac{\text{uncertainty}}{\text{measured value}} \ti
 - **Systematic error**: caused by uncalibrated instruments, flawed methods, or impure reagents; the result is **always too high or always too low**; repeating measurements cannot eliminate it
 - **Random error**: caused by reading and small environmental fluctuations; direction is random; **taking the mean reduces it**
 
+**自测 / Practice.** 量程 0–100 cm³、分度值 1 cm³ 的量筒读得 45.0 cm³——这个读数有什么问题？该记成什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>该量筒只能读到最近的 1 cm³，写 45.0 属于「假装多了一位精度」。正确记法：45 cm³（若要更准，换 25 cm³ 量筒至 0.5 cm³ 或移液管）。</p>
+</details>
+
+**易错：** 把所有读数都写成两位小数——「精确」≠「多位」。超出仪器分度值的位数是自造精度，考场上不算对。
+
+**一句话小结：** 仪器决定位数：先看量程与分度，再写读数，别多写一位。
+
+**自测 / Practice.** 一支 25.0 cm³ 移液管存在 0.1 cm³ 的误差，百分比误差是多少？这个数说明什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>0.1 ÷ 25.0 × 100% = 0.4%。说明该仪器的相对误差远小于用 10 cm³ 量筒取同体积时的误差，适合用于需要算浓度的实验。</p>
+</details>
+
+**易错：** 把误差写成「百分比」时忘了取绝对值，或把「百分误差」当成「精密度（precision）」。误差对的是真值，精密度说的是重复之间的一致性。
+
+**一句话小结：** 误差写成百分数才好比较；但它对的是真值，真值未知时只是估算。
+
 ## 12.2 Acid-Base Titrations — 酸碱滴定
+
+要回答「这瓶醋里有多少酸」，最可靠的办法是：量一份已知量的标准碱，一滴一滴加到酸里，直到指示剂刚好变色。
+
+滴定的思路是可逆的「抵消」：用已知浓度的溶液去抵消未知的溶液，恰好抵消的那一点就是**终点**，此时 $n$ 之比等于方程式系数之比。类比：两个人往跷跷板上坐，刚好平衡时才知道对方多重。类比失效之处：「刚好平衡」肉眼看不到，我们只能看指示剂变色——所以选的指示剂要正好在化学计量点附近变色。
+
+**滴定（titration）** 是用已知浓度的溶液（**标准溶液 standard solution**）滴定未知量的溶液，通过**终点（end-point）** 处颜色的变化确定其体积，再由 $c_1V_1 : c_2V_2$ 求未知浓度。
 
 ### 12.2.1 滴定法的基本原理 (Fundamental Principles of Titration)
 *考纲 12.2.1 / 12.2.2（Core）*
+
+一根管子一直在加液，另一个容器装着待测液——滴定的全部装置其实就这么简单。这一节讲清「加什么、装多少、怎么读」。
+
+把**滴定管里的**想成「你自己控制着的量」（每滴都能停），把**锥形瓶里的**想成「题目给定的一份」。类比：给杯子里调味，盐让你一撮一撮地加。类比失效之处：滴定管的读数要「从上往下」看，且要从液面的最低处（弯月面）读，第一次读数与第二次读数必须都是同一种读法。
+
+滴定管记录「开始读数」与「结束读数」，两者相减得**滴下体积（titre）**；每次读数都要读到 0.05 cm³ 分度所给的位数。
 
 酸碱滴定是一种**定量分析技术 (quantitative analytical technique)**，其核心原理基于**中和反应 (neutralisation reaction)**：
 Acid-base titration is a **quantitative analytical technique** whose core principle is based on the **neutralisation reaction**:
@@ -233,8 +482,25 @@ $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 滴定的本质是：将已知浓度的溶液（**滴定剂/titrant**）从滴定管中逐步加入到已知体积的未知浓度溶液中（**分析物/analyte**），通过观察**指示剂 (indicator)** 的颜色变化来确定反应恰好完全的那一刻——这一刻就是滴定所要瞄准的终点。
 The essence of titration is: a solution of known concentration (the **titrant**) is gradually added from a burette to a known volume of a solution of unknown concentration (the **analyte**). By observing the colour change of an **indicator**, the moment when the reaction is just complete is identified — this is the point the titration is aiming at.
 
+**自测 / Practice.** 滴定管开始读数 0.30 cm³，结束读数 24.60 cm³，体积是多少？若两次读数都读到 0.05 cm³，结果的精度如何？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>24.60 − 0.30 = 24.30 cm³；两个读数误差相加，结果约 ±0.10 cm³，因此写 24.30 cm³（小数点后两位是这一仪器的正常位数）。</p>
+</details>
+
+**易错：** 读数从液面上边缘（或背面）读，或把滴定管初始读数忘了记。两种都让「相减」的两项不是同一口径。
+
+**一句话小结：** 滴定管给体积（两次读数相减），终点靠指示剂；读数读弯月面最低处、写仪器允许的位数。
+
 ### 12.2.2 滴定装置的核心组件 (Core Components of the Titration Apparatus)
 *考纲 12.2.1(a)(b)(c)（Core）*
+
+一支移液管一定量、一支滴定管加点、一个锥形瓶当「战场」——三件套各有不可替代的用处。
+
+为什么不用量筒配滴定？因为**待测的那一份必须精确**（否则浓度算不准），而**滴下的那一份只需要记准体积**。类比：做一件事，你要么精确交付一个固定量，要么连续记录「用了多少」。类比失效之处：移液管只能给固定体积，所以题目要求的体积若不是它的规格（如 25.0 cm³），就不能用它。
+
+**移液管（pipette）** 量取待测的固定体积（如 25.0 cm³）放入**锥形瓶（conical flask）**；**滴定管（burette）** 装**标准溶液**；指示剂滴在锥形瓶中。
 
 **滴定管 (Burette)**：
 滴定管的设计体现了几何精度与流体力学原理的结合。管身的均匀内径确保每单位高度对应的体积变化一致，从而将体积读数转化为线性位移进行测量。滴定管的精密刻度使得操作者可以精确控制加入液体的量，最小可达约 $0.05\,\text{cm}^3$（一滴）。读数时，必须将滴定管**垂直固定**在铁架台上，眼睛水平对齐弯月面最低点，以消除**视差 (parallax error)**。
@@ -252,8 +518,25 @@ The conical flask has specific functional design considerations: its narrow neck
 **指示剂 (Indicator)**：向锥形瓶中滴加 2-3 滴**合适的指示剂 (a suitable indicator)**，它通过颜色变化指示**终点 (end-point)**。滴定所用的“合适指示剂”需在终点附近有敏锐、单一的颜色突变，不能用颜色连续渐变的广谱指示剂（universal indicator）。
 **Indicator**: 2–3 drops of a **suitable indicator** are added to the conical flask; it marks the **end-point** by a colour change. A suitable indicator for a titration must give a sharp, single colour change near the end-point; universal indicator is not suitable because it shows a continuous range of colours.
 
+**自测 / Practice.** 题目给 25.0 cm³ 待测酸，只有 20 cm³ 移液管。怎么办？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>改用 25.0 cm³ 移液管（设备应配齐）；若实在没有，可按标定的量取方式用滴定管放出 25.00 cm³——但不能用 20 cm³ 移液管「代替」，那样待测体积就不是题目要求的量。</p>
+</details>
+
+**易错：** 把标准溶液放在锥形瓶、待测液放进滴定管。这样「精确取一份」的一步就丢了。
+
+**一句话小结：** 待测液由移液管进锥形瓶，标准液在滴定管；指示剂进锥形瓶。
+
 ### 12.2.3 滴定指示剂的原理 (Principles of Titration Indicators)
 *考纲 12.2.1(c) / 12.2.2（Core）*
+
+滴进去的碱还看不见变化，说明「还没到」；一滴下去颜色突然翻过去，说明「到了」。谁在提示这一刻？指示剂。
+
+指示剂本身是一种弱酸，它在酸性、碱性形态下颜色不同，**变色点要落在滴定曲线的陡直段中间**。类比：像哨子——只有吹到那口气才响。类比失效之处：不同滴定的陡段位置不同（强酸强碱、弱酸强碱不同），所以指示剂要**挑**，不是随便用。
+
+**酚酞（phenolphthalein）**：碱中呈粉红、酸中无色；**甲基橙（methyl orange）**：酸中红、碱中黄。选指示剂时看它变色是否落在终点附近。
 
 酸碱指示剂本身是**弱有机酸或弱碱**，其分子结构在 **酸式 (HIn)** 与**碱式 (In$^-$)** 之间具有不同的颜色。这两种形式之间存在一个**质子转移平衡**：
 Acid-base indicators are themselves **weak organic acids or bases**, whose molecular structures exhibit different colours between their **acid form (HIn)** and **base form (In$^-$)** . A **proton transfer equilibrium** exists between these two forms:
@@ -266,8 +549,25 @@ According to Le Chatelier's principle:
 - In an acidic environment (high $[\text{H}^+]$), the equilibrium shifts left, and **Colour A** dominates
 - In an alkaline environment (low $[\text{H}^+]$), the equilibrium shifts right, and **Colour B** dominates
 
+**自测 / Practice.** 用 HCl 滴定 NaOH，可选酚酞也可选甲基橙。若用酚酞，终点现象是什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>滴入最后一滴酸时，溶液由粉红色恰好变为无色（或由无色出现瞬间粉红后变为粉红恰好消失为无色，视酸加在滴定管而定），且半分钟内不恢复。</p>
+</details>
+
+**易错：** 把「变色」写成「变成透明」；或忘了说明「半分钟内不恢复」。终点是「不再回去」，不是「一时变了色」。
+
+**一句话小结：** 酚酞粉红↔无色、甲基橙红↔黄；选指示剂看它的变色是否落在终点的陡段。
+
 ### 12.2.4 滴定终点的判定 (Determining the End-Point)
 *考纲 12.2.2（Core）*
+
+滴到颜色变了就停吗？不能——变一下又回去。真正的终点是「变色并保持」。
+
+终点判据是三件事同时成立：**颜色出现/消失、保持不退回、在试剂仍在滴加的状态下出现**。类比：像水刚好烧开——稍一停火又要落回去。类比失效之处：你的判断只在几秒之内，因此要「半分钟内不变色」作为可核验的约定。
+
+**终点（end-point）** 是指示剂**恰好变色并保持**的那一点；它与**化学计量点**（按方程式的摩尔比正好反应）略有差别，故选指示剂的变色范围要贴近化学计量点。
 
 **终点 (end-point)** 是指示剂发生颜色变化的那一刻——即实验上“反应恰好完全”的信号。终点的判定方式因指示剂类型而异：
 The **end-point** is the moment when the indicator changes colour — the experimentally observed sign that the reaction is just complete. The method of determining the end-point varies depending on the type of indicator:
@@ -281,8 +581,25 @@ The **end-point** is the moment when the indicator changes colour — the experi
 操作中的关键技巧：当接近终点时，应当 **"半滴半滴"地加入**滴定剂——先打开活栓让半滴液体挂在滴定管尖端，用锥形瓶内壁接触这半滴液体，再用洗瓶冲洗内壁并摇匀。这种操作大幅提高了终点的精确定位能力。
 A key operational technique: when approaching the end-point, the titrant should be added **"half-drop by half-drop"** — first open the stopcock to let half a drop hang at the tip of the burette, touch this half-drop to the inner wall of the conical flask, then rinse the wall with deionised water and swirl. This operation significantly improves the precision of locating the end-point.
 
+**自测 / Practice.** 滴入第 24 滴时颜色一闪又退回去，滴入第 25 滴时粉红保持半分钟。该记哪个体积？为什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>记第 25 滴时的体积。第 24 滴只是局部过量后又被扩散稀释冲回，属于「(end-)point 之前的闪烁」；终点要求颜色保持。</p>
+</details>
+
+**易错：** 把「闪一下」当终点。这样的体积偏小，会导致算出的浓度系统偏低。
+
+**一句话小结：** 终点＝颜色恰好出现并保持（半分钟）；它离化学计量点只差一点，所以要挑指示剂。
+
 ### 12.2.5 滴定误差的物理化学来源 (Physicochemical Sources of Titration Errors)
 *考纲 无独立条款：理解性内容*
+
+同一个人做同一瓶酸，两次结果差 0.3 cm³。这些差别从哪里来？哪些是操作导致、哪些是溶液本身导致？
+
+误差分两类：**系统误差**（每次都朝同一方向偏，如管尖存气泡、刻度未校准）与**随机误差**（每次方向不定）。类比：像体重秤没归零（系统）与每次站姿不同（随机）。类比失效之处：温度、$CO_2$ 吸收这类「环境项」会让同一瓶碱的浓度悄悄变化，靠重复也消除不了。
+
+常见来源：**视差（parallax）**、读数未到弯月面最低处、管尖存**气泡（air bubble）**、未洗管、指示剂加太多、终点判断偏早/偏晚。前几项可通过「洗管、赶气泡、读数看最低处」消除。
 
 滴定中的误差来源极其多样，理解其原理是提高实验质量的前提：
 Understanding the diverse sources of error in titration is a prerequisite for improving experimental quality:
@@ -313,8 +630,25 @@ Understanding the diverse sources of error in titration is a prerequisite for im
 - Different operators perceive colours differently
 - The indicator itself is a weak acid or base and consumes a very small amount of titrant (called the **indicator blank**)
 
+**自测 / Practice.** 滴定前管尖有一个 0.2 cm³ 的气泡，滴完时气泡消失。这会怎样影响算出的浓度？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>气泡消失所占据的体积也被算进了「滴下体积」，读数偏大约 0.2 cm³，于是算出的待测浓度**偏高**。属系统误差，须先赶气泡再开始。</p>
+</details>
+
+**易错：** 以为重复多次就能消除系统误差。重复只能压小随机误差；每次同方向偏的系统误差，越重复越「一致地错」。
+
+**一句话小结：** 误差分系统与随机；气泡、视差、读数位置属可消除的系统项，温度与吸 $CO_2$ 属环境项。
+
 ### 12.2.6 滴定分析中隐含的核心定量关系 (Core Quantitative Relationships in Titration Analysis)
 *考纲 无独立条款：结合 Topic 3 化学计量的理解性内容*
+
+拿到了平均体积，接下来是算式：$c_1V_1$ 与 $c_2V_2$ 怎么配对，摩尔比怎么放？
+
+滴定计算只有一条链：**体积 → 物质的量 → 摩尔比 → 另一方的物质的量 → 浓度**。类比：像换汇——先换成「通用货币（mol）」，再换回目标货币。类比失效之处：换汇时汇率是固定的，而摩尔比要**从配平方程式里读**，读出 1:2 还是 2:1 错了，后面全错。
+
+由 $n = cV$ 求已知一方；按方程式系数求另一方；再由 $c = n/V$ 求浓度。酸的化学计量数据同样可用 $n = m/M$ 与方程式衔接。
 
 滴定分析的定量基础是**化学计量关系**。对于反应：
 The quantitative basis of titration analysis is **stoichiometric relationships**. For the reaction:
@@ -340,13 +674,47 @@ Where $c$ is concentration (mol/dm³) and $V$ is volume (dm³). This relationshi
 3. $\text{HCl} + \text{NaOH} \rightarrow \text{NaCl} + \text{H}_2\text{O}$, so $n(\text{NaOH}) = 2.415 \times 10^{-3}$ mol
 4. $c(\text{NaOH}) = n \div V = (2.415 \times 10^{-3}) \div 0.0250 = 0.0966$ mol/dm³
 
+**自测 / Practice.** 为什么滴定要重复到「两次读数相差不超过 0.10 cm³」才取平均？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>滴定是「找体积」的实验，单次读数受终点判断和读数误差影响；两次读数接近（**concordant**）说明终点判断稳定，此时取平均可把随机误差进一步压小。</p>
+</details>
+
+**易错：** 把每次的体积都平均，包括那次明显偏大的。应先找最接近的两次（concordant results），只对它们取平均。
+
+**一句话小结：** 滴定＝用已知抵消未知，终点看颜色，体积取两次一致的平均。
+
+**自测 / Practice.** 25.0 cm³ 的 HCl 用去 0.100 mol/dm³ 的 NaOH 20.0 cm³ 恰好中和。求 HCl 的浓度。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>$n(\text{NaOH}) = 0.100 \times 0.0200 = 2.00 \times 10^{-3}$ mol；反应 1:1，故 $n(\text{HCl})$ 相同；$c = 2.00\times10^{-3} \div 0.0250 = 0.0800$ mol/dm³。</p>
+</details>
+
+**易错：** 把 cm³ 直接代入 $cV$ 而不换 dm³，或把 1:1 当成 1:2。每一步都先换单位、先读系数。
+
+**一句话小结：** 计算链固定：$cV$ → mol → 系数比 → mol → 浓度；单位先换成 dm³。
+
 ## 12.3 Chromatography — 色谱法
+
+把一团墨水点在滤纸上，让溶剂往上爬，最后纸上出现几个斑点——原来那一团是几种颜色混在一起的。这就是色谱。
+
+色谱的分离靠一个差别：各组分随溶剂向上跑得快慢不同。跑得快的走得远，跑得慢的留在后面，于是原本混在一起的东西被「展开」成一个个斑点。类比：赛跑时跑得快的人在前面。类比失效之处：赛跑速度固定，而色谱里「快慢」由该物质在两种相之间**分配**的多少决定——所以同一物质在不同溶剂里跑得远近不同，$R_f$ 不是绝对常数。
+
+**色谱法（chromatography）** 是让混合物中各组分在**流动相（mobile phase，展开剂）** 与**固定相（stationary phase，滤纸上的水）** 之间反复分配、最终分开的方法。
 
 **先判读，再计算。** 同一张色谱图上，从铅笔起点线向上比较斑点的位置；未知样品若在两个不同高度各有一个斑点，说明至少有两种已分开的成分。Supplement：斑点中心离起点线 2.4 cm，溶剂前沿离同一起点线 6.0 cm，则 $R_f=2.4/6.0=0.40$，无单位。显色剂用于显示原本看不见的斑点。如果题目只给图，可用起点线到溶剂前沿的中点判断 $R_f$ 是否大于 0.50。参照 0620/21 May–June 2026 Q40。
 **Interpret first, then calculate.** Compare spot positions measured above the pencil baseline on the same chromatogram. An unknown with spots at two heights contains at least two separated components. At Supplement, a spot centred 2.4 cm above the baseline with the solvent front 6.0 cm above it gives $R_f=2.4/6.0=0.40$, with no units. A locating agent reveals otherwise invisible spots. On a diagram without a scale, a spot above the midpoint between the baseline and the solvent front has $R_f>0.50$. See 0620/21 May–June 2026 Q40.
 
 ### 12.3.1 色谱分离的物理化学原理 (Physicochemical Principles of Chromatographic Separation)（选读）
 *考纲 12.3.1（Core）；分配平衡等原理属拓展／选读*
+
+为什么斑点会分开？这一节把「分配」讲清楚：物质在滤纸上的水与在溶剂里，哪边更「待得住」。
+
+能溶于溶剂、不太黏在纸上的，随溶剂走得远；黏在纸上、难溶于溶剂的，走得近。类比：一群人在湿滑的走廊里往出口走，有人鞋底黏地、有人滑得动。类比失效之处：真实过程是**反复分配**（多次、在每一处都要分配），因此即使一次只差一点点，多次累积也会拉开明显距离。
+
+**固定相（stationary phase）** 是滤纸纤维上附着的水；**流动相（mobile phase）** 是沿纸上升的溶剂（展开剂）；分离取决于各组分在两相间**分配**的多少。
 
 色谱法是一类基于**组分在固定相与流动相之间分配差异**的分离技术。在 IGCSE 层面聚焦于**纸色谱 (paper chromatography)**，其核心原理涉及以下几个层面：
 Chromatography is a class of separation techniques based on **differences in the distribution of components between a stationary phase and a mobile phase**. At the IGCSE level, the focus is on **paper chromatography**, whose core principles involve several layers:
@@ -365,8 +733,25 @@ Where $K$ is the **partition coefficient**. Substances with larger $K$ values te
 **Capillary Action**:
 The driving force for the upward movement of the solvent along the filter paper is **capillary action**. When the filter paper is immersed in the solvent, the **adhesive forces** between the solvent molecules and the paper fibres are greater than the **cohesive forces** between the solvent molecules themselves, causing the solvent to be "sucked" into the microscopic gaps between fibres.
 
+**自测 / Practice.** 某物质几乎不溶于展开剂，但很容易被滤纸上的水拉住。它的 $R_f$ 大约大还是小？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>会很小（几乎不动，靠近基线）。$R_f$ 小＝该物在固定相里更「待得住」。</p>
+</details>
+
+**易错：** 以为「$R_f$ 大＝物质分子大」。$R_f$ 只反映在这对相之间的分配，与分子大小没有固定关系。
+
+**一句话小结：** 走远的 = 在溶剂里待得住、在纸上待不住；走不动的相反。
+
 ### 12.3.2 纸色谱的操作原理 (Operational Principles of Paper Chromatography)
 *考纲 12.3.1（Core）*
+
+一张滤纸、一支铅笔、一支毛细管、一个带盖的缸——纸色谱的全部器械就这些，但每一样都有讲究。
+
+基线要用**铅笔**画（墨水会溶、会自己跑），点样要**小而浓**，溶剂液面要**低于基线**，缸要**加盖**防止溶剂挥发。类比：像给队伍划一条起跑线。类比失效之处：起跑线画错了可以重画，点样点得太大或溶剂没过基线，实验就直接作废——所以这几步要在开始时一次做对。
+
+**基线（baseline）** 是用铅笔画的原点线；**溶剂前沿（solvent front）** 是溶剂上升的最远处；两者之间的距离，就是 $R_f$ 的分母。
 
 纸色谱的操作看似简单，实则每一步都基于特定的化学原理：
 While the operation of paper chromatography may appear simple, each step is based on specific chemical principles:
@@ -389,8 +774,25 @@ The filter paper is placed in a sealed chromatography tank, with the solvent lev
 2. **Molecular size**: Smaller molecules dissolve more readily in the mobile phase and migrate with it
 3. **Hydrogen bonding ability**: Functional groups capable of hydrogen bonding with the stationary phase (e.g., $-\text{OH}$) slow down movement
 
+**自测 / Practice.** 为什么基线必须用铅笔画，且溶剂液面要低于基线？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>铅笔的碳不溶于展开剂，不会随溶剂移动；若用墨水，墨自身会溶并产生斑点（就等于自己添了一组样品）。溶剂液面低于基线，样品才不会被直接「洗」进溶剂池里——那样它根本来不及上升。</p>
+</details>
+
+**易错：** 点样点得大、不干就直接放进去；或缸不加盖。前者使斑点拖成一片，后者让溶剂前沿不稳、结果无法比较。
+
+**一句话小结：** 铅笔基线、小而浓的点、溶剂低于基线、加盖；量「斑点中心到基线」与「溶剂前沿到基线」。
+
 ### 12.3.3 $R_f$ 值的物理意义 (Physical Meaning of the $R_f$ Value)
 *考纲 12.3.2 / 12.3.4（Core / Supplement）*
+
+同样的实验，不同的人算出的 $R_f$ 却不一样——因为 $R_f$ 是一个**比值**，不是长度。这一节把它写清楚。
+
+$R_f$ = 斑点中心移动的距离 ÷ 溶剂前沿移动的距离，都从**基线**量起，所以必在 0 与 1 之间。类比：像比赛成绩的「名次百分比」——只比位置，不比绝对距离。类比失效之处：$R_f$ 不是物质的「常数」，它随溶剂组成、温度、滤纸种类和 pH 变化，所以比对 $R_f$ 必须在**同一条件**下。
+
+$$R_f = \frac{\text{斑点中心到基线的距离}}{\text{溶剂前沿到基线的距离}}$$  且 $0 < R_f < 1$；同一张色谱图上，比较时必须用同一次展开的溶剂前沿。
 
 **$R_f$ 值 (Retention Factor / Retardation Factor)** 是描述物质在特定色谱系统中迁移行为的特征常数：
 The **$R_f$ value (Retention Factor / Retardation Factor)** is a characteristic constant describing the migration behaviour of a substance in a specific chromatographic system:
@@ -409,8 +811,25 @@ The $R_f$ value is a **system-dependent parameter** — the same substance will 
 **例题**：物质从基线移动 4.2 cm，溶剂前沿移动 6.0 cm，故 $R_f = 4.2 \div 6.0 = 0.70$。
 **Worked example**: the substance travels 4.2 cm from the baseline and the solvent front travels 6.0 cm, so $R_f = 4.2 \div 6.0 = 0.70$.
 
+**自测 / Practice.** 溶剂前沿距基线 8.0 cm，斑点中心距基线 5.0 cm。求 $R_f$。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>$R_f = 5.0 ÷ 8.0 = 0.63$。注意从基线量起、用斑点中心，且结果写成 0.63（两位有效数字与读数相称）。</p>
+</details>
+
+**易错：** 从滤纸底边（而不是基线）量起；或用斑点边缘而非中心。两个错法都会系统性偏离。
+
+**一句话小结：** $R_f$ 是「斑点中心 ÷ 溶剂前沿」，都从基线量，取值 0–1，且只在同一条件下可比。
+
 ### 12.3.4 纯物质与混合物的色谱鉴别 (Chromatographic Identification of Pure Substances and Mixtures)
 *考纲 12.3.2(a)(b)（Core）*
+
+怎么用一张色谱图判断「这是纯的」还是「这是混合物」？看斑点的个数，而不是斑点的颜色深浅。
+
+**纯物质**在同一次展开里只给出一个斑点；**混合物**给出多个（同一 $R_f$ 处只能算一个）。类比：一群同样的鸽子，起飞后仍排成一条队；鸽子颜色各异，飞起来就散成几条。类比失效之处：一个斑点也可能「藏着两个 $R_f$ 相同的不同物质」，所以「一个斑点」只是「在此条件下不能分开」。
+
+纯度的色谱判据是**斑点数（number of spots）**：一个斑点→可能是纯物质；多于一个→混合物。鉴定则看与已知样品在**同一张图**上的 $R_f$ 是否相同。
 
 在色谱图上：
 - **纯物质**：在该条件下观察到一个斑点，符合纯物质的表现；不同组分也可能重叠，对应唯一的 $R_f$ 值
@@ -435,14 +854,48 @@ On a chromatogram:
 未知样品与 A、B 在同一条件下对齐，说明含有至少两种组分；$R_f$ 分别为 0.40 和 0.70。
 The unknown matches A and B under these conditions and contains at least two components. Their $R_f$ values are 0.40 and 0.70.
 
+**自测 / Practice.** 一张色谱图有 2 个斑点，其中一个是标准品。能否说「样品是纯的」？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>不能。出现 2 个斑点说明样品至少含 2 种组分（混合物）；与标准品相同的那个斑点只说明它含有该物质。</p>
+</details>
+
+**易错：** 用「斑点颜色深」判断纯度高。颜色深浅与浓度有关，与纯度无必然关系；判据是**斑点数**。
+
+**一句话小结：** 一个斑点→可能是纯；多个斑点→混合物；比对 $R_f$ 只在同一张图上做。
+
 ### 12.3.5 无色物质的检测原理 (Principles for Detecting Colourless Substances)
 *考纲 12.3.3（Supplement）*
+
+展开完，纸上却什么都没有——因为不少物质本来就没有颜色。怎么办？
+
+办法是让它们「现形」：喷/浸一种**显色剂（locating agent）** 与它反应生成有色斑点，或在紫外灯下看。类比：给无色笔迹喷碘蒸气，字就显出来。类比失效之处：显色剂与某些物质不反应，所以「看不见」不等于「没有」——这也是为什么不能只看一张图就断定。
+
+**显色剂（locating agent）** 用来把无色的组分变成看得见的斑点；氨基酸可用**茚三酮（ninhydrin）**，另有碘蒸气、紫外灯等做法。
 
 无色物质完成纸色谱分离后，用合适的定位剂让斑点显现。考纲不要求记住具体试剂。
 For colourless substances, apply a suitable locating agent after the chromatogram has developed to make the spots visible. The syllabus leaves the choice of agent open.
 
+**自测 / Practice.** 为什么不能因为「纸上没有斑点」就断定样品是纯的？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>可能是组分无色且显色剂不与其反应（或用量不足）；先做定位显色，再数斑点，才能比较。</p>
+</details>
+
+**易错：** 跳过定位显色直接数斑点。看不到 != 没有；这属于「检验条件不足」，不是结论。
+
+**一句话小结：** 无色组分要先「定位」再数：显色剂或紫外；看不见不等于不存在。
+
 ### 12.3.6 色谱法的更广泛原理 (Broader Principles of Chromatography)（选读）
 *考纲 无独立条款：拓展／选读（吸附、柱色谱与 TLC）*
+
+色谱不只在滤纸上做：还有薄层板、柱子，工业上也用它来分离与提纯。这一节把它放大。
+
+所有色谱都是「流动相穿过固定相，各组分被分配开」。纸换成板就是**薄层色谱（TLC）**，固定相变成一小粒粒吸附层；换成一根管子就是**柱色谱**——流出先后不同，可分瓶接。类比：同一个道理，换容器。类比失效之处：柱色谱里接出来的顺序与纸上的顺序**不一定**相同，因为相的种类往往不同，不能照搬 $R_f$。
+
+**薄层色谱（TLC）** 用涂有吸附层的板作固定相；**柱色谱（column chromatography）** 用填充柱，按流出先后收集。两者的分离依据仍是分配。
 
 纸色谱只是色谱法的一个入门形式。更广义的色谱原理可以推广到：
 Paper chromatography is merely an introductory form of chromatography. The broader principles can be extended to:
@@ -453,13 +906,47 @@ Paper chromatography is merely an introductory form of chromatography. The broad
 **薄层色谱 (Thin Layer Chromatography, TLC)**：将吸附剂涂布在玻璃或铝板上代替滤纸，具有分离速度快、分辨率高、显色方便的优点，且 $R_f$ 值定义与纸色谱一致。
 **Thin Layer Chromatography (TLC)** : The adsorbent is coated onto a glass or aluminium plate instead of filter paper. It offers advantages of faster separation, higher resolution, and easier visualisation, with the $R_f$ value defined identically to paper chromatography.
 
+**自测 / Practice.** 把一支记号笔的墨水做纸色谱，得到 3 个斑点。这说明什么？其中一个斑点与某口红墨水的斑点位置相同，又能说明什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>3 个斑点说明该墨水至少含 3 种组分（混合物）。位置相同只说明在**这次条件**下两者行程相同（$R_f$ 相同），是「可能同一物质」的证据，不能单独证明二者是同一物质。</p>
+</details>
+
+**易错：** 把「位置相同」当成「一定是同一种物质」。色谱只能给「可能相同」；要证实还得用别的检验。
+
+**一句话小结：** 色谱靠「随溶剂跑得快慢不同」把混合物展开成斑点；相同 $R_f$ 只是「可能同一物」。
+
+**自测 / Practice.** 为什么要用「已知样品与未知样品**同板展开**」来对照，而不各做一张板？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>因为 $R_f$ 受温度、溶剂、板种类等条件影响；同一张板上这些条件完全相同，位置相同才有可比性。</p>
+</details>
+
+**易错：** 把两张不同条件下做出来的 $R_f$ 直接相比并判同一物质。条件不同，数字不可比。
+
+**一句话小结：** 纸、薄层、柱子都是同一个「分配」原理；$R_f$ 只在同板同条件下可比。
+
 ## 12.4 Separation and Purification — 分离与纯化
+
+一碗浑水、一杯盐水、一瓶混了水和酒精的液体——三样东西要「分开」的办法完全不同。这一节先把「凭什么分开」这件事定下来。
+
+分离只用一个东西：**两种组分某个性质的差别**——溶解度、沸点、颗粒大小、是否被磁铁吸。类比：按「谁会游、谁会飞」把人分两队。类比失效之处：现实里差别常常很小（比如沸点只差 20 °C），这时普通蒸馏就不够，要换分馏。
+
+**分离（separation）** 就是利用组分性质的差别把它们分开；**纯化（purification）** 是在分离之后留下我们想要的那一种。
 
 **给每个目标安排一个出口。** 若乙醇中混有不溶于乙醇的 NaCl 和 ZnCO₃，先过滤并保留乙醇滤液。向滤渣加水溶解 NaCl，再过滤。第二次的滤渣是 ZnCO₃，洗涤后干燥。第二次的滤液含 NaCl，蒸去水得到固体。每次过滤都写清保留哪一部分。参照 0620/61 May–June 2024 Q4。
 **Account for each desired product.** If ethanol contains solid NaCl and ZnCO₃, both insoluble in ethanol, filter first and keep the ethanol filtrate. Add water to the residue to dissolve NaCl, then filter again. Wash and dry the second residue to obtain ZnCO₃. Evaporate the water from the second filtrate to recover solid NaCl. Name the fraction you keep each time. See 0620/61 May–June 2024 Q4.
 
 ### 12.4.1 分离方法的物理化学基础 (Physicochemical Basis of Separation Methods)
 *考纲 12.4.1 / 12.4.2（Core）；磁力分离属拓展／选读*
+
+四种固体、一瓶液体放在你面前：哪些能溶于水、哪些能被磁铁吸、哪些受热会分解？先分清性质，再谈方法。
+
+把方法的「依据」列成一张单子：**不溶性**（过滤）、**溶解度随温度变化**（结晶）、**沸点**（蒸馏/分馏）、**在两相中的溶解度差**（萃取）、**磁性**（磁力分离）。类比：每把钥匙只开一把锁。类比失效之处：一张单子不保证成功——你若不知道差别有多大（例如两种液体沸点只差 5 °C），选错方法照样分不开。
+
+本课程的五条依据：**过滤—不溶性**；**结晶—溶解度随温度改变**；**简单蒸馏—液体与其溶质的沸点差（溶剂先出）**；**分馏—可混溶液体的沸点差**；**萃取—在两种不互溶液剂中的溶解度差**。
 
 混合物分离的终极目标是将目标组分从其他物质中**纯化**出来。所有分离方法的本质都是利用混合物中各组分**物理性质**的差异，通过施加某种驱动力来实现空间上的分离。这些物理性质包括：**溶解度**、**沸点**、**粒径**、**密度**、**极性**、**挥发性**、**磁性** 和 **带电性** 等。
 The ultimate goal of separating a mixture is to **purify** the target component from other substances. The essence of all separation methods is to exploit **differences in physical properties** among the components of a mixture by applying some driving force to achieve spatial separation. These physical properties include: **solubility**, **boiling point**, **particle size**, **density**, **polarity**, **volatility**, **magnetism**, and **electrical charge**, among others.
@@ -469,16 +956,50 @@ The ultimate goal of separating a mixture is to **purify** the target component 
 **磁力分离（Magnetic Separation）**（拓展／选读 / Extension (optional)；考纲 12.4.1 仅列 (a)–(e) 五种方法）：利用组分的**磁性差异**进行分离的方法。铁、镍、钴（及其合金）具有铁磁性，能被磁铁吸引，而其他常见物质（沙、盐、塑料）不能。典型应用：分离铁屑与沙的混合物（如 AO2 框架第 1️⃣6️⃣ 类的"沙 + 盐 + 铁屑"综合题）——先用**磁铁**吸出铁屑（物理分离），再用水溶解盐并**过滤**（沙为残留物），最后**蒸发结晶**回收盐。注意：磁力分离是**物理方法**，不改变物质化学性质；若题目要求"确认某物质是铁"，还需进一步用化学检验（如与稀酸反应产生氢气）。
 **Magnetic Separation** (extension / optional; Syllabus 12.4.1 lists only methods (a)–(e)): a method that exploits **differences in magnetism** between components. Iron, nickel, and cobalt (and their alloys) are ferromagnetic and are attracted by a magnet, whereas other common substances (sand, salt, plastic) are not. Typical application: separating iron filings from sand (e.g. the "sand + salt + iron filings" question in AO2 category 1️⃣6️⃣) — first use a **magnet** to remove the iron filings (physical separation), then dissolve the salt in water and **filter** (sand remains as the residue), and finally recover the salt by **evaporation/crystallisation**. Note that magnetic separation is a **physical method** — it does not change chemical properties; if the question asks you to "confirm a substance is iron", you must additionally use a chemical test (e.g. reaction with dilute acid producing hydrogen).
 
+**自测 / Practice.** 要从「水 + 酒精」中把酒精分出，用哪种方法？依据什么性质？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>分馏（fractional distillation），依据是两者沸点不同（酒精 78 °C，水 100 °C），且两者可混溶。</p>
+</details>
+
+**易错：** 对「两种都溶于水」的混合物用过滤。过滤没有「不溶物」可分，等于白做。
+
+**一句话小结：** 方法跟着性质走：不溶 → 过滤；溶解度随温度变 → 结晶；沸点差 → 蒸馏/分馏；两相溶解度差 → 萃取。
+
 ### 12.4.2 溶解与萃取 (Dissolution and Extraction)
 *考纲 12.4.1(a)（Core）*
+
+碘在水里几乎不溶，在汽油里却溶得很好——用一根分液漏斗，就能把它「搬」过去。
+
+**溶解**是用溶剂把溶质分散开；**萃取（extraction）** 是用另一种溶剂把溶质从原来的溶剂里「抢」过来。类比：把茶包从一杯水挪到另一杯水。类比失效之处：要真能「抢」得动，两种溶剂必须**互不相溶**且溶质在第二种里溶解得更多——否则会混成一层，反而更难分。
+
+**萃取（extraction）** 在分液漏斗中进行：加萃取剂、振荡、放气、静置分层；**分液漏斗（separating funnel）** 放出下层、从上口倒出上层。
 
 **用合适溶剂溶解 (Using a suitable solvent)**：
 这是最基本、最常用的分离手段。其原理基于 **"相似相溶"** 法则——极性溶质溶于极性溶剂，非极性溶质溶于非极性溶剂。在混合物中，如果只有一种组分能溶于特定溶剂，则可通过选择性溶解将其从混合物中萃取出来。
 **Using a suitable solvent**:
 This is the most fundamental and commonly used separation method. Its principle is based on the **"like dissolves like"** rule — polar solutes dissolve in polar solvents, and non-polar solutes dissolve in non-polar solvents. In a mixture, if only one component is soluble in a particular solvent, it can be selectively extracted from the mixture.
 
+**自测 / Practice.** 萃取后为什么要先「放气」，再静置分层？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>振荡时溶剂蒸气压上升、瓶内压力增大，不放气可能把塞子顶开（且有机溶剂易燃有毒）；放气后再静置，两层才能清清楚楚地分开。</p>
+</details>
+
+**易错：** 把分液漏斗当量筒，从上口加水并从下口放液——上下层的位置会搞错，还把旋塞处的液体混回去。
+
+**一句话小结：** 萃取靠「两相不互溶 + 溶解度差」；操作要振荡、放气、静置分层、下放上倒。
+
 ### 12.4.3 过滤 (Filtration)
 *考纲 12.4.1(b)（Core）*
+
+一杯浑浊的水，一张滤纸，一个漏斗——一分钟后，滤纸上留下了沙，杯里清亮。
+
+**过滤（filtration）** 只分「不溶于液体的固体」与「液体」。类比：筛子。类比失效之处：颗粒太小（胶体）或固体很细的沉淀会穿过去（或堵住纸），所以「滤纸上什么都没有」不等于「没有不溶物」。
+
+装置：**漏斗（funnel）** 加**滤纸（filter paper）**，滤纸紧贴漏斗内壁、液面低于滤纸边缘；留在纸上的是**滤渣（residue）**，通过的是**滤液（filtrate）**。
 
 过滤是利用**粒径差异**进行固液分离的技术。其核心原理基于**多孔介质的筛分效应**——滤纸（或滤膜）上分布着大量微米级的孔道，液体（及其中溶解的溶质）可以自由通过，而固体颗粒因尺寸大于孔道直径而被截留。
 Filtration is a technique for solid-liquid separation based on **differences in particle size**. Its core principle relies on the **sieving effect of a porous medium** — filter paper (or filter membrane) contains numerous micron-sized pores through which liquid (and solutes dissolved within it) can pass freely, while solid particles are retained because their size exceeds the pore diameter.
@@ -487,8 +1008,25 @@ Filtration is a technique for solid-liquid separation based on **differences in 
 **Gravity Filtration**:
 The liquid passes through the filter paper under the influence of gravity alone. The filter paper is folded into a **cone** to increase the filtration area and maintain a consistent three-layer thickness to prevent tearing. During filtration, a glass rod is used to guide the liquid toward the centre of the filter paper, preventing splashing; the filtrate should flow along the inner wall of the container to prevent splashing. The liquid level in the filter paper should be **below** the paper's edge by approximately 0.5 cm; otherwise, solid particles may creep over the edge of the filter paper due to capillary action (the "wicking effect").
 
+**自测 / Practice.** 过滤某浊液后，滤液仍浑浊。说出两种可能原因。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>①滤纸破损或未贴紧、液面高过滤纸边缘；②固体颗粒太细（或该物本来微溶），透过滤纸；此时应换纸、重贴、降低液面，必要时重做或改用其他方法。</p>
+</details>
+
+**易错：** 把滤液与滤渣搞混（写「滤液里有沙子」）。滤渣=不溶的固体，滤液=通过了纸的液体，二者不能互换。
+
+**一句话小结：** 过滤只分「不溶固体 + 液体」；滤纸贴紧、液面低于边缘；滤渣、滤液别写反。
+
 ### 12.4.4 结晶 (Crystallisation)
 *考纲 12.4.1(c)（Core）*
+
+从食盐水里拿回盐，最直接的办法是让水走掉：加热蒸发，盐就析出来。
+
+**结晶（crystallisation）** 依据「溶解度随温度升高而变大」：热时溶得多，冷时溶不下，多余的固体便析出并长成晶体。类比：像冷天呼出的水汽结成水珠。类比失效之处：**加热蒸干**会把晶体烤成无定形粉末（并可能分解），所以正确做法是**蒸发到有晶体析出即停、冷却结晶**。
+
+操作：**蒸发皿（evaporating basin）** 中缓慢加热至溶液浓缩、出现晶膜，冷却、过滤取晶体、用少量冷溶剂洗涤、**滤纸**间吸干。
 
 结晶是利用**溶解度差异**从溶液中纯化固体物质的方法。其核心原理是：不同物质在同一溶剂中的溶解度随温度变化的程度不同。
 Crystallisation is a method for purifying solid substances from solution based on **differences in solubility**. Its core principle is that different substances exhibit different degrees of change in solubility with temperature in the same solvent.
@@ -514,8 +1052,25 @@ Assessment points (see 0620/43 Oct–Nov 2024 Q4(c), 0620/41 Oct–Nov 2024 Q3(d
 **定量结晶。** 某盐在恒温下的溶解度为每 100 g 水可溶 40 g 盐。某溶液含 24 g 盐。蒸发到剩 60 g 水时达到饱和（24 ÷ 40 × 100）；若最后只剩 30 g 水，最多仍溶解 12 g（40 × 30 ÷ 100），析出 12 g（24 − 12）。先识别题目给的是每份溶剂的溶解度，还是每份溶液的浓度。
 **Calculate crystallisation.** At a fixed temperature, 100 g of water can dissolve 40 g of a salt. A solution contains 24 g of that salt. It reaches saturation when 60 g of water remains (24 ÷ 40 × 100). When just 30 g of water remains, 12 g stays dissolved (40 × 30 ÷ 100) and 12 g crystallises (24 − 12). Check whether the data refer to the amount of solvent or the amount of solution.
 
+**自测 / Practice.** 为什么要「蒸发到刚有晶体析出就停」，而不是把水全部蒸干？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>继续蒸干会让晶体失去结晶水、爆溅并分解；而且蒸干得到的常是粉末而非晶体。冷却结晶能得到较纯、颗粒较大的晶体。</p>
+</details>
+
+**易错：** 把「蒸发到干」当作「结晶」。结晶的关键是「冷却」，不是在锅里蒸到干。
+
+**一句话小结：** 结晶＝浓缩到有晶膜 → 冷却 → 过滤 → 少量冷溶剂洗 → 吸干；别蒸干。
+
 ### 12.4.5 简单蒸馏 (Simple Distillation)
 *考纲 12.4.1(d)（Core）*
+
+要从一杯糖水里取回纯水，不能靠过滤（糖溶在水里）；只能让水先「走」。
+
+**简单蒸馏（simple distillation）** 依据「溶剂沸点低、溶质沸点高得多」：水先变成蒸气，进冷凝管变回液体。类比：烧水时锅盖上的水珠。类比失效之处：若两种液体沸点接近（如酒精和水），简单蒸馏只能大致分开，要换**分馏**。
+
+装置：**蒸馏烧瓶（round-bottomed flask）**、**温度计**（水银球在支管口）、**冷凝管（condenser）**、**接收器**；温度计读数记录馏出时的沸点。
 
 简单蒸馏是利用**沸点差异**分离**液体与不挥发性固体**或**沸点相差很大（经验上约 $40^\circ\text{C}$ 以上，为经验规则，非考纲数值）的两种液体**的技术。其物理原理如下：
 Simple distillation is a technique for separating **liquids from non-volatile solids** or **two liquids with very different boiling points** (about $40^\circ\text{C}$ or more — a working rule, not a syllabus figure) based on **boiling point differences**. Its physical principles are as follows:
@@ -536,8 +1091,25 @@ Simple distillation is a technique for separating **liquids from non-volatile so
 - **Thermometer**: The bulb should be positioned **slightly below** the sidearm of the distillation flask, so that it measures the **temperature of the vapour** rather than the temperature of the liquid. During distillation, the thermometer reading indicates the boiling point of the distillate
 - **Liebig Condenser**: The **bottom-in, top-out** design of the cooling water ensures the condenser jacket is always filled with cold water, maximising heat exchange efficiency. The cooling water enters from the lower end and exits from the upper end, creating a **counter-current flow** opposite to the direction of vapour flow, maximising heat transfer efficiency
 
+**自测 / Practice.** 简单蒸馏能把海水变成饮用水吗？能把「酒精 + 水」完全分开吗？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>能——水先蒸出、盐留下，得到的水是干净的；不能完全分开酒精和水：两者互溶且沸点接近，只能得到含较多酒精的馏分，要分馏才能分得较清。</p>
+</details>
+
+**易错：** 认为「蒸馏一定得到纯净物」。蒸馏得到的是「先蒸出的那一种」，若它本身是混合物，馏出物仍是混合物。
+
+**一句话小结：** 简单蒸馏分「沸点差很大」的溶质与溶剂；温度计放在支管口，测的是馏出物的沸点。
+
 ### 12.4.6 分馏 (Fractional Distillation)
 *考纲 12.4.1(e)（Core）*
+
+石油变成汽油、柴油，靠的不是一次蒸馏，而是「一串分馏」：让蒸气在一根柱子里反复冷凝再汽化。
+
+**分馏（fractional distillation）** 依据「可混溶液体沸点不同」，靠分馏柱提供许多次「汽化—冷凝」，把沸点差拉开。类比：像跑很多圈才把名次分清。类比失效之处：沸点完全相同的混合物（如某些共沸物）分馏也分不开；而且柱子越高、效率越好，但时间与设备成本也越高。
+
+石油分馏按**沸点范围**收集馏分为汽油、煤油、柴油等；温度越低，收集到的馏分沸点越低、分子越小、越易点燃。
 
 分馏是分离**沸点相近的两种或多种液体混合物**的技术。其超越简单蒸馏的关键在于一个**分馏柱 (fractionating column)**。
 Fractional distillation is a technique for separating **mixtures of two or more liquids with similar boiling points**. The key component that elevates it above simple distillation is the **fractionating column**.
@@ -550,8 +1122,25 @@ The fractionating column is packed with glass beads, glass rings, or stainless s
 **Temperature Gradient**:
 A **temperature gradient** exists from bottom to top of the fractionating column — the bottom is hottest (close to the boiling point of the liquid in the distillation flask), and the top is coolest (close to the condensation temperature of the distillate). This gradient is particularly crucial when the boiling points of the components in the mixture are close together. During fractional distillation, the thermometer reading gradually rises as the lower-boiling component is progressively distilled off.
 
+**自测 / Practice.** 分馏石油时，为什么汽油比柴油先出来？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>汽油的沸点范围较低（分子较小、分子间作用力较弱），因此先在较低温度汽化并上升而被收集；柴油沸点较高，留在后面。</p>
+</details>
+
+**易错：** 把「分馏」和「过滤」混为一谈；或认为分馏得到的是纯物质。石油馏分仍是多种烃的混合物。
+
+**一句话小结：** 分馏靠「沸点差 + 多次汽化冷凝」；低沸点、小分子先出，馏分是混合物而非纯物。
+
 ### 12.4.7 纯度的判定 (Determination of Purity)
 *考纲 12.4.3（Core）*
+
+你怎么知道「这个样品是纯的」？三条路：熔点、沸点、色谱斑点。每一条能证明到哪一步，都有边界。
+
+**纯物质**的熔点和沸点是**固定值、且与文献一致**；含杂质时熔点降低且区间变宽、沸点也会变。类比：纯的音乐只有一个音高，混了别的就发散。类比失效之处：熔点「一致」也可能是巧合（不同物质偶有相同熔点），所以通常几条证据一起用。
+
+判断纯度：**熔点在很窄的范围内且与已知值一致**（含杂质会降低并变宽）；**沸点恒定且与已知值一致**；**色谱只有一个斑点**。
 
 **熔点 (Melting Point)** 和 **沸点 (Boiling Point)** 是物质最基本的物理常数，也是判断纯度的核心指标。
 **Melting Point** and **Boiling Point** are the most fundamental physical constants of a substance and are core indicators for judging purity.
@@ -566,13 +1155,47 @@ A pure substance has a fixed boiling point at constant pressure. When a **non-vo
 在常压下，水的沸点为 $100^\circ\text{C}$，如果测定值偏离此值，说明水中含有杂质。值得注意的是，杂质如果挥发性高，则可能使混合物沸点低于纯物质；如果杂质不挥发，则使沸点高于纯物质。
 At standard atmospheric pressure, pure water boils at $100^\circ\text{C}$. If the measured value deviates from this, it indicates the presence of impurities. Notably, if the impurity is volatile, the boiling point of the mixture may be lower than that of the pure substance; if the impurity is non-volatile, the boiling point will be higher.
 
+**自测 / Practice.** 要分开「盐 + 沙子」，先加水再过滤行不行？得到的滤渣、滤液分别是什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>可行：盐溶于水、沙子不溶。滤纸上（滤渣）是沙子；滤液是食盐溶液；再把溶液蒸发结晶得到盐。</p>
+</details>
+
+**易错：** 把「过滤」当成万能分离。过滤只能分「不溶固体 + 液体」；两种都溶的物质过滤什么也分不开。
+
+**一句话小结：** 分离只看性质差别：溶解度、沸点、颗粒、磁性；过滤只对「不溶固体 + 液体」有效。
+
+**自测 / Practice.** 某固体在 118–124 °C 之间逐渐熔化，文献熔点 122 °C。该样品纯吗？依据是什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>不纯。文献值落在区间内，但熔程宽（6 °C）且起点低，正是含杂质的典型表现（纯物质的熔程一般很窄）。</p>
+</details>
+
+**易错：** 只看「文献值在区间内」就判纯。判据是「窄 + 与文献一致」，熔程宽就是不纯。
+
+**一句话小结：** 纯度三证据：熔点窄且与文献一致、沸点恒定且一致、色谱单一斑点。
+
 ## 12.5 Identification of Ions and Gases — 离子与气体的鉴定
+
+给你一瓶无色的未知溶液，只给几种试剂和一朵火焰，你要说出里面有哪些离子。这一节给的是「问话的顺序」。
+
+定性分析的思路是「**用最少的证据排除最多的可能**」：选一个试剂，看有没有沉淀、有没有气体、火焰什么颜色。类比：像办案，先查最容易确认的特征。类比失效之处：好几个离子会给同样的现象（白色沉淀一堆），所以必须一步一步把范围缩小，而不是一看到沉淀就下结论。
+
+定性分析的两种「证据形态」是**现象（observation）** 与**结论（conclusion）**：现象是可复述的（「白色沉淀」「气体使石灰水变浑浊」），结论才是离子名称。**每项检验都要另取一份新试样**。
 
 **把两个阶段的现象分开记录。** 对已知含 Cr³⁺ 和 Br⁻ 的溶液，第一份逐滴加 NaOH 溶液，观察绿色沉淀；加至过量，沉淀溶解得到绿色溶液。另一份先加稀硝酸，再加硝酸银溶液，观察奶油色（淡黄色）(cream) 沉淀。若题目问现象，写颜色、沉淀和变化；若问离子，再写推断。参照 0620/61 May–June 2024 Q3(a–b)。
 **Record two stages separately.** For a solution known to contain Cr³⁺ and Br⁻, add aqueous NaOH dropwise to the first portion and record a green precipitate. On adding excess, it dissolves to give a green solution. Acidify another portion with dilute nitric acid and add aqueous silver nitrate to get a cream (pale yellow) precipitate. Give the colour and physical change when asked for observations, and name the ion when asked for the inference. See 0620/61 May–June 2024 Q3(a–b).
 
 ### 12.5.1 定性分析的化学逻辑 (The Chemical Logic of Qualitative Analysis)
 *考纲 无独立条款：理解性内容*
+
+定性分析看起来像「背表」，其实是一条逻辑链：怎么把候选缩小到唯一一个。
+
+把每一个检验想成一个**判断问题**：「加酸会不会冒气？」「加硝酸银会不会沉淀？」「加碱会不会沉淀、过量后又溶不溶？」每个问题的答案把候选集对半切开。类比：二十问猜谜。类比失效之处：「二十问」的问题可以随意问，化学里能被问的问题受试剂限制，而且现象会有观察误差，所以极端情况（白色沉淀+白色沉淀）必须靠**过量**与**溶解性**再分。
+
+判定的两条规矩：**先看有没有（是否生成沉淀或气体），再看性质（颜色、气味、是否溶于过量试剂）**；两个现象要能互相印证，才能下结论。
 
 定性分析的目的是确定样品中**存在哪些**离子或分子，而非它们的含量。其方法学基础是**特征化学反应**——每种离子（或气体）与特定试剂反应时会生成具有**唯一可观测特征**的产物。这些特征可以是：**沉淀的颜色**、**气体的释放**、**颜色的变化**或**火焰的颜色**。
 The purpose of qualitative analysis is to determine **which** ions or molecules are present in a sample, not their quantities. Its methodological foundation is **characteristic chemical reactions** — each ion (or gas), when reacted with a specific reagent, produces a product with **unique observable features**. These features can be: **the colour of a precipitate**, **the release of a gas**, **a colour change**, or **a flame colour**.
@@ -589,8 +1212,25 @@ Paper 6 (Alternative to Practical) **provides qualitative analysis notes** with 
 - But you must be able to **read and apply the table**: questions give "reagent + observation" and ask you to deduce the ion, or give "unknown + observation" and ask you to design the next test
 - The answer format is a fixed three-step structure: **add reagent → observation → conclusion**. Observations must be specific (colour, gas evolved, solubility of precipitate) — never write just "a reaction occurred"
 
+**自测 / Practice.** 某溶液加酸立即冒气泡。能确定含哪种离子吗？还需要做什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>不能确定。可能是碳酸盐（放 CO₂，使石灰水变浑浊）或亚硫酸盐（放 SO₂，有刺激性气味，使酸性高锰酸钾褪色）。需检验气体：石灰水变浑浊→碳酸根；使酸性高锰酸钾褪色或使重铬酸钾由橙变绿→亚硫酸根。</p>
+</details>
+
+**易错：** 一看到气泡就写 CO₃²⁻。冒气也可能来自 SO₃²⁻ 或（若夹带杂质）其他酸反应，必须检验气体本身。
+
+**一句话小结：** 先问「有没有」，再问「什么颜色/气味/过量后怎样」；一个现象不够，两个要互相印证。
+
 ### 12.5.2 阴离子鉴定的化学原理 (Chemical Principles of Anion Identification)
 *考纲 12.5.1(a)–(e)（Core）；卤化银氨溶性等属拓展／选读*
+
+同一支试管，同样加硝酸银，你看到的颜色却从白到淡黄——白、奶油、黄三色各指一个卤离子。
+
+阴离子检验的套路是「加试剂、看沉淀、再验它溶不溶/掉不掉色」。碳酸根先加酸——气体就是证据；卤离子加**酸化**硝酸银——避免 CO₃²⁻、SO₃²⁻ 也给出白色沉淀的干扰。类比：先给候选「过筛」，再看「筛后剩余」。类比失效之处：硝酸根、亚硫酸根容易与碳酸根混，必须验气、验色，不能只凭「冒泡」。
+
+**碳酸根**：加稀酸放出 CO₂，使石灰水变浑浊；**卤离子**：酸化后加 AgNO₃，AgCl 白色、AgBr 奶油色、AgI 黄色；**硫酸根**：加 BaCl₂（或 Ba(NO₃)₂）得白色沉淀，不溶于稀酸；**硝酸根**：加 NaOH 与铝箔加热，放出使湿润红色石蕊变蓝的氨；**亚硫酸根**：加酸放 SO₂，使酸性高锰酸钾褪色（重铬酸钾由橙变绿）。
 
 #### 碳酸根 ($\text{CO}_3^{2-}$) 的鉴定
 **原理**：碳酸盐与强酸（如 $\text{HCl}$）反应生成二氧化碳气体。这个反应的实质是**质子化**——酸中的 $\text{H}^+$ 与碳酸根中的氧原子结合，破坏了 $\text{CO}_3^{2-}$ 的稳定结构：
@@ -650,8 +1290,25 @@ $$\text{5SO}_3^{2-}(aq) + 2\text{MnO}_4^-(aq) + 6\text{H}^+(aq) \rightarrow 5\te
 $\text{MnO}_4^-$ 呈深紫色，$\text{Mn}^{2+}$ 几乎无色，因此反应现象为**酸化高锰酸钾溶液由紫色变为无色（purple to colourless）**。这一反应的本质是 **$\text{S(IV)}$ 被氧化为 $\text{S(VI)}$**，同时 **$\text{Mn(VII)}$ 被还原为 $\text{Mn(II)}$**，是一个典型的**氧化还原反应**。
 $\text{MnO}_4^-$ is deep purple in colour, while $\text{Mn}^{2+}$ is nearly colourless. Therefore, the observed phenomenon is **acidified potassium manganate(VII) solution changing from purple to colourless**. The essence of this reaction is that **$\text{S(IV)}$ is oxidised to $\text{S(VI)}$** while **$\text{Mn(VII)}$ is reduced to $\text{Mn(II)}$** — a classic **redox reaction**.
 
+**自测 / Practice.** 某溶液加酸化 AgNO₃ 得淡黄色沉淀。可能含哪个离子？如何进一步确认？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>可能含 I⁻（AgI 黄色）；进一步可加浓氨水看溶解性——AgCl 溶于稀氨水、AgBr 微溶、AgI 不溶；也可结合焰色或与已知对照同时做。</p>
+</details>
+
+**易错：** 直接写「含 Cl⁻」因为「银离子一定给白色」。颜色区分是得分点：白、奶油、黄必须对上。
+
+**一句话小结：** 阴离子五问：酸 → 冒气(CO₂/SO₂)；酸化银 → 三色卤；钡盐 → 白色不溶于酸(SO₄²⁻)；铝粉+碱 → 氨(NO₃⁻)。
+
 ### 12.5.3 阳离子鉴定的化学原理 (Chemical Principles of Cation Identification)
 *考纲 12.5.2(a)–(h)（Core）*
+
+加氢氧化钠，蓝、绿、红棕、白——四种颜色分别对应四种金属离子。再加上「过量后溶不溶」，还能再分。
+
+阳离子检验靠**沉淀的颜色 + 沉淀对过量试剂的溶解性**。类比：像给每个人贴标签，先看颜色（大致身份），再看「过量后还留不留」（确认）。类比失效之处：好几种离子都给白色沉淀（Al³⁺、Ca²⁺、Zn²⁺、Mg²⁺），所以白色这一组必须靠过量 NaOH 的溶解性再分。
+
+**NaOH** 加滴：Cu²⁺ 蓝、Fe²⁺ 绿、Fe³⁺ 红棕；Al³⁺、Ca²⁺、Zn²⁺、Mg²⁺ 白色。**过量 NaOH**：Al³⁺、Zn²⁺ 溶解，Ca²⁺、Mg²⁺ 不溶。**NH₄⁺**：加 NaOH 加热放出使红色石蕊变蓝的氨。**氨水**：Cu²⁺ 先蓝后溶于过量成深蓝；Zn²⁺ 溶于过量；Al³⁺ 不溶于过量。
 
 #### 氢氧化钠与氨水沉淀法
 使用 $\text{NaOH}$ 或 $\text{NH}_3$ 溶液鉴定阳离子的核心原理是：多数过渡金属阳离子和某些主族阳离子与 $\text{OH}^-$ 反应生成**不溶性氢氧化物沉淀**，这些沉淀具有**特征颜色**。部分两性氢氧化物在过量 $\text{OH}^-$ 中可重新溶解。
@@ -733,8 +1390,25 @@ Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but
 **比较滴加顺序。** 少量氨水滴入 Zn²⁺ 溶液时形成白色 Zn(OH)₂ 沉淀；继续加氨水至过量，沉淀溶解。反过来把很少量 Zn²⁺ 滴入已有过量氨的溶液，可能看不到沉淀。若问 Cr³⁺ 与氨水的产物，写“灰绿色的氢氧化铬(III)沉淀”，把颜色和化合物名称都写出。
 **Compare the order of addition.** Adding a little aqueous ammonia to Zn²⁺ solution forms a white Zn(OH)₂ precipitate. Adding excess ammonia dissolves it. If a small amount of Zn²⁺ is added to a solution already containing excess ammonia, no precipitate may be visible. For Cr³⁺ with aqueous ammonia, “a grey-green precipitate of chromium(III) hydroxide” gives both the colour and the compound name.
 
+**自测 / Practice.** 某溶液加 NaOH 得白色沉淀，加过量后沉淀消失。可能含哪个离子？如何与 Zn²⁺ 区分？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>可能是 Al³⁺ 或 Zn²⁺。用氨水区分：Al³⁺ 的白色沉淀不溶于过量氨水，Zn²⁺ 的白色沉淀溶于过量氨水。</p>
+</details>
+
+**易错：** 把「过量后沉淀消失」写成「沉淀没生成」。这两句现象不同：一句是「先有后无」，一句是「一直没有」。
+
+**一句话小结：** 阳离子两问：滴加看颜色、过量看溶解；白色组靠过量 NaOH/氨水再分，NH₄⁺ 靠放氨气。
+
 ### 12.5.4 焰色测试 (Flame Tests) — 观察与判断
 *考纲 12.5.4(a)–(e)（Core）*
+
+把一根铂丝蘸了样品放进火焰，火焰立刻变色：黄、紫、砖红、蓝绿。谁是谁？
+
+**焰色测试（flame test）** 依据金属离子在火焰中受热时发光：不同金属离子发出的颜色不同。类比：像不同金属在烟花爆竹里给出不同颜色。类比失效之处：黄色极容易掩盖别的颜色（钠的黄色常被杂质带出来），所以看焰色要用**洁净的浓盐酸洗过的铂（或镍铬）丝**，并在暗处观察；钾的淡紫常需隔蓝色钴玻璃才能看清。
+
+焰色：**Li 红色、Na 黄色、K 淡紫（lilac）、Ca 橙红／砖红、Cu 蓝绿**。操作：铂（或镍铬）丝蘸浓 HCl 洗净，蘸样品，置于火焰外（氧化）焰中。
 
 **操作**：把**铂丝或镍铬丝**蘸取**浓盐酸**后灼烧，直至火焰无色（以此洗净金属丝），再蘸取样品（或其溶液），伸入无色火焰中，记录火焰颜色。
 **Procedure**: dip a **platinum or nichrome wire** in **concentrated hydrochloric acid**, heat it in the flame until the flame is colourless (this cleans the wire), then dip the wire in the sample (or its solution), hold it in the non-luminous flame and record the flame colour.
@@ -765,8 +1439,25 @@ Both $\text{Zn}^{2+}$ and $\text{Al}^{3+}$ dissolve in excess $\text{NaOH}$, but
 
 **Optional aid** — Cobalt glass can reduce interference from the yellow sodium flame when observing potassium.
 
+**自测 / Practice.** 做焰色测试前为什么要把铂丝用浓盐酸蘸洗并在火焰上烧到无色？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>为了除去上一次残留的金属离子（尤其 Na⁺），否则强焰色的黄色会掩盖本次颜色；蘸浓 HCl 还能把难挥发的盐转成易挥发的氯化物，让颜色更明显。</p>
+</details>
+
+**易错：** 把「焰色」写成「结论」——「火焰变黄」是现象，「含 Na⁺」才是结论。还有一处：把焰色当成「离子鉴定唯一证据」。
+
+**一句话小结：** 焰色五色：Li 红、Na 黄、K 淡紫、Ca 砖红、Cu 蓝绿；铂丝先用浓 HCl 洗净烧到无色。
+
 ### 12.5.5 气体鉴定的化学原理 (Chemical Principles of Gas Identification)
 *考纲 12.5.3(a)–(f)（Core）*
+
+一个气泡、一股气味、一张试纸——三步就能说出是哪种气体。
+
+气体鉴定用「**试纸/试液 + 现象**」：石灰水变浑浊 → CO₂；湿润红色石蕊变蓝 → NH₃（或碱）；点燃有爆鸣 → H₂；带火星木条复燃 → O₂；湿润石蕊褪色 → Cl₂；使酸性重铬酸钾由橙变绿 → SO₂。类比：看一个人答话的方式「认出」他。类比失效之处：气味只能作辅助（有毒、且「闻的方法」是轻轻扇闻），不能作为唯一依据，也不能把鼻子凑上去。
+
+**NH₃**：刺激性气味，使湿润红色石蕊变蓝；**CO₂**：使石灰水变浑浊；**Cl₂**：黄绿色，使湿润石蕊褪色；**H₂**：点燃有爆鸣；**O₂**：带火星木条复燃；**SO₂**：刺激性气味，使酸性重铬酸钾由橙变绿（或高锰酸钾褪色）。
 
 #### 氨气 ($\text{NH}_3$)
 氨气是**碱性气体**。将其暴露于**湿润的红色石蕊试纸**时，氨气溶解在试纸的水分中形成 $\text{OH}^-$ 离子：
@@ -810,8 +1501,25 @@ $$\text{5SO}_2(g) + 2\text{MnO}_4^-(aq) + 2\text{H}_2\text{O}(l) \rightarrow 5\t
 $\text{MnO}_4^-$（紫色）被 $\text{SO}_2$ 还原为几乎无色的 $\text{Mn}^{2+}$，因此溶液**从紫色变为无色**。这一反应与亚硫酸根的鉴定完全一致，是 $\text{SO}_2$ 还原性的体现。
 $\text{MnO}_4^-$ (purple) is reduced by $\text{SO}_2$ to nearly colourless $\text{Mn}^{2+}$, so the solution **changes from purple to colourless**. This reaction is identical to the identification of sulfite ions, reflecting the reducing nature of $\text{SO}_2$.
 
+**自测 / Practice.** 某气体能使湿润的红色石蕊试纸变蓝，同时有刺激性气味。它是什么？如何验证？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>氨气。可再验：用玻璃棒蘸浓盐酸靠近，产生白烟（NH₄Cl）；并可用湿润红色石蕊试纸在管口检验。</p>
+</details>
+
+**易错：** 用「直接闻」鉴定刺激性气味。应「用手轻轻扇动，使少量气体飘入鼻中」；且气味只能辅助。
+
+**一句话小结：** 气体鉴定＝试纸或试液的固定现象：石灰水→CO₂、红石蕊→NH₃、爆鸣→H₂、复燃→O₂、褪色→Cl₂、橙变绿→SO₂。
+
 ### 12.5.6 定性分析的系统逻辑 (The Systematic Logic of Qualitative Analysis)
 *考纲 无独立条款：理解性内容*
+
+把 12.5 前面五节的检验串起来：先做什么、后做什么，遇到白色沉淀怎么办。
+
+系统流程的骨架是：**先做不至于毁掉试样的检验**（焰色、气体、加酸），**再做会生成沉淀的检验**，最后才做需要另取小样的组合。类比：像拆一件东西，先把能单独确认的拆下来。类比失效之处：真实样品可能同时含多种离子，此时「现象相同」并不等于「只有一种」——所以结论要写「至少含」，或分别写出各项证据。
+
+流程纪律：**每项检验另取一份**；**先记现象再写结论**；**遇到同类现象（白色沉淀）就用过量试剂、溶解性或焰色再分**。
 
 定性分析并非孤立的单个测试，而是一整套**逻辑判断体系**。在设计鉴定方案时，需要遵循以下原则：
 Qualitative analysis is not a collection of isolated tests, but an entire system of **logical judgement**. When designing an identification scheme, the following principles must be followed:
@@ -829,7 +1537,35 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 **综合题按证据作答。** 每项取新样。淡紫色火焰支持存在 K⁺；加 MgCO₃ 放气且该气体使石灰水变浑浊，支持原液呈酸性，因为碳酸根来自所加试剂；稀硝酸酸化后加 Ba(NO₃)₂(aq) 出现白色沉淀，支持存在 SO₄²⁻。沉淀净离子式为 Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)。
 **Answer from the evidence.** Use a fresh portion for each test. A lilac flame is evidence of K⁺. If added MgCO₃ releases a gas that turns limewater milky, the original solution is acidic; the carbonate came from the reagent. A white precipitate after acidifying with dilute nitric acid and adding Ba(NO₃)₂(aq) supports the presence of SO₄²⁻. The net ionic equation is Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s).
 
+**自测 / Practice.** 做离子检验时，为什么每加一种试剂都要「另取一份」，而不能在同一支试管里连续加？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>因为先加的试剂可能与后续离子反应（例如 Ba²⁺ 与 SO₄²⁻、Ag⁺ 与 Cl⁻ 都会沉淀），把后面的现象掩盖或造假；另取一份才能保证每个现象只对应一个检验。</p>
+</details>
+
+**易错：** 在同一支试管里把 NaOH、AgNO₃、BaCl₂ 接着加。这会让后面的沉淀来自前面的试剂，结论全错。
+
+**一句话小结：** 定性分析＝选试剂、看现象、下结论；每项检验另取一份，现象与结论分开写。
+
+**自测 / Practice.** 某溶液同时含 Na⁺ 与 Cl⁻。要给出一份完整的鉴定记录，至少要做哪两项检验，各写出一个现象与一个结论？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>①焰色：火焰呈黄色 → 含 Na⁺；②另取一份，酸化后加 AgNO₃：白色沉淀 → 含 Cl⁻。两项各用自己的那份试样，互不干扰。</p>
+</details>
+
+**易错：** 把结论写成「该溶液是 NaCl」。离子检验能说的只是「含某某离子」，不能凭离子组合推出化合物；且溶液里还可能有其他离子未检出。
+
+**一句话小结：** 先做不破坏试样的检验，再做沉淀类检验；每项另取一份；结论只说离子，不说化合物。
+
 ## Paper 2 / Paper 4 题型对照 (Question Types)
+
+这一节不是新知识，是落点：同一个考点，在 Paper 2 变成「选一个」，在 Paper 4 变成「写并解释」，在 Paper 6 变成「你怎么做」。
+
+读表的方法是把每一行当成一道题的问法，倒回去找它属于哪一节；表里写「未检索到」只是当时的题库没检出。类比：像查目录，不是缩小考试范围。类比失效之处：题库会变，题型表跟着过时，所以它是「问法参考」，不能当「必考清单」。
+
+本章题型分三档：**Paper 2** 认仪器/认现象/认方法；**Paper 4** 写操作、写现象与结论、做数据计算；**Paper 6** 设计路线、记录数据、评价方案。
 
 > 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。
 
@@ -851,9 +1587,32 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 ---
 
 
+**自测 / Practice.** 「请写出一条分离并回收两种产物的路线。」这属于哪种题型？答题要包含什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>属 Paper 6 的路线设计题。答案要含：加入什么试剂、发生什么现象、过滤/回收什么、以及每一步依据的性质（如「加稀酸使沉淀溶解、过滤除去不溶物」）。</p>
+</details>
+
+**易错：** 写「用过滤分离两种固体」而不说加什么、谁在滤纸上。路线题每步都要能执行、能判断。
+
+**一句话小结：** 题型对照表用来定位「哪句话是得分点」，不用来缩小复习范围。
+
 ## 附：实验综合指南
 
+附录是「查表区」：仪器名、安全、有效数字、答法模板、气体收集、色谱步骤。考场上不必背全，但要能翻。
+
+把附录当「工具箱」而不是「知识点」：遇到「说出这条回答为什么不行」的题，模板与安全条目就是答案的来源。类比：像厨房里的量勺与温度计，平时不用，用时就找。类比失效之处：附录里的条目都有**条件**——比如干燥剂不是气体都能干，模板也不是每题都套。
+
+附录 A–F 依次是：**仪器用途**、**安全要点**、**有效数字与误差**、**标准答法模板**、**气体的制备与收集**、**色谱操作步骤**。
+
 ### A. 中学化学常用玻璃仪器与用途
+
+实验室里那些玻璃器：有的用来存、有的用来量、有的只能用来加热。分不清，就会配错装置。
+
+把仪器按「它到底干什么」记：**量**（量筒、移液管、滴定管、容量瓶）、**盛**（烧杯、锥形瓶、试管）、**加热**（试管、蒸发皿、圆底烧瓶，配三脚架或铁架台）、**分离**（漏斗、冷凝管、分液漏斗）。类比：像厨房里锅、碗、量杯各有其位。类比失效之处：有些器皿「既能盛也能加热，但**不能量**（烧杯刻度只供参考）——量的时候必须换仪器。
+
+**烧杯（beaker）** 用于大致体积的溶液与加热；**锥形瓶（conical flask）** 用于滴定中盛待测液；**蒸发皿（evaporating basin）** 用于蒸发浓缩；**坩埚（crucible）** 用于高温灼烧；**量筒/移液管/滴定管/容量瓶**用于定量量取或定容。
 
 | 仪器名称 | 图示/描述 | 主要用途 | 使用要点 |
 |---------|---------|---------|---------|
@@ -873,7 +1632,24 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 | 干燥管 (Drying tube) | 管状，内装干燥剂 | 干燥气体 | 干燥剂颗粒大小适中，气体流速不宜过快 |
 | 表面皿 (Watch glass) | 圆形凸面玻璃 | 覆盖容器、少量固体称量 | 不可加热 |
 
+**自测 / Practice.** 要「加热 20 cm³ 溶液并蒸发到有晶体出现」，用哪件器皿？为什么不用量筒装？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>用蒸发皿（可直接受热、开口大、便于观察晶体出现）。量筒不能加热（刻度受热后不准，且易炸裂）。</p>
+</details>
+
+**易错：** 用烧杯「量」25 cm³ 溶液。烧杯上的刻度仅供参考，它不是量器。
+
+**一句话小结：** 仪器按用途记：量、盛、加热、分离；烧杯能加热但不能量，量筒能读但不能加热。
+
 ### B. 实验安全操作要点（考试高频考点）
+
+实验安全：护目镜、通风橱、试管口不对人、加热均匀——四条常见要求，每条都有理由。
+
+安全的每条规矩都可以追到一件具体的事：**护目镜**防飞溅、**通风橱**排毒气、**试管口不对人**防喷、**均匀加热**防爆沸。类比：像开车系安全带——不是为了应付检查。类比失效之处：安全题的得分点在「**为什么**」（原因），而不是把规则抄一遍。
+
+常用要点：戴**护目镜（eye protection）**；有毒或刺激性气体在**通风橱（fume cupboard）** 内操作；加热试管时管口不朝人、不超过三分之一液量、先均匀预热；不直接闻气体，要**轻轻扇闻**。
 
 | 安全事项 | 具体要求 | 化学原理/原因 |
 |---------|---------|-------------|
@@ -887,7 +1663,24 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 | 重金属盐 | 避免直接接触，用后洗手 | $\text{Pb}^{2+}$、$\text{Hg}^{2+}$、$\text{Cd}^{2+}$ 等有毒 |
 | 废弃液处理 | 不可倒入水槽，应分类回收 | 腐蚀管道、污染环境、可能发生危险反应 |
 
+**自测 / Practice.** 「加热某液体时为什么液体体积不超过容器的三分之一，试管口不能对着人？」请给出两句理由。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>①液体过多时沸腾的液体会直接冲出；②液体突然受热不均会**爆沸（bumping）**，热液从管口喷出，若朝人会造成烫伤。</p>
+</details>
+
+**易错：** 安全题只写「安全第一」「注意安全」。这没有给出任何可核对的理由，也不给分。
+
+**一句话小结：** 安全答案要写「规矩 + 原因」：护目镜防飞溅、通风橱排毒气、管口不朝人防喷、均匀加热防爆沸。
+
 ### C. 实验结果的表示——有效数字与误差
+
+同一个结果写 12 g 与 12.0 g，含义不同：后者告诉人「我知道到小数点后一位」。
+
+**有效数字（significant figures）** 记录的是「这个数精确到哪一位」，由仪器分度值决定，不由「想写几位」决定。类比：报身高说 1.75 m，而不说 1.7528 m，因为尺子只能读到厘米。类比失效之处：中间步骤要多留一位，最后才按最少位「四舍五入」——否则误差会累积。
+
+读数写到仪器分度所允许的位数；**加减**按小数位取最少者，**乘除**按有效数字取最少者；最后结果与最小位数一致。
 
 **有效数字 (Significant Figures)**：
 
@@ -914,7 +1707,24 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 | **系统误差** | 仪器未校准、方法缺陷 | 单向偏差（总是偏大或偏小）| 校准仪器、改进方法 |
 | **随机误差** | 操作者判断波动、环境微变 | 大小方向不定 | 多次测量取平均 |
 
+**自测 / Practice.** 滴定管读数为 24.60 cm³、0.30 cm³，用 0.100 mol/dm³ 标准液算浓度，结果应写几位？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>体积 24.30 cm³（4 位有效数字），浓度 0.100 有 3 位有效数字，故结果取 3 位有效数字，如 0.0800 mol/dm³。</p>
+</details>
+
+**易错：** 把 0.0800 写成 0.08（丢掉有效位）或写成 0.0800237（自造精度）。两者都让阅卷看不出精度判断。
+
+**一句话小结：** 位数由仪器给，不由你给；中间多留一位，最后按最弱的那一位取舍。
+
 ### D. 常见实验考点的标准答法模板
+
+同样一个现象，有人写「白色沉淀」，有人写「出现白色沉淀，不溶于过量 NaOH」——多出的那半句就是得分点。
+
+答法模板的骨架是固定的：**试剂 → 现象 → 结论 → 依据**。类比：像报站名（原因—现象—结论）。类比失效之处：模板只会给「句式」，题目会变；所以每句都要换成眼前这个反应的具体试剂与现象。
+
+四条常用句式：**描述现象**「加 X 后溶液由…变为…」；**鉴定**「加 X 得…沉淀，不溶于过量 Y，故含…」；**解释原因**「因为…所以…」；**评价**「该法不宜，因为…（具体一条）」。
 
 **问：为什么量取液体时不能用待量取的液体润洗量筒？**
 答：*因为量筒的设计是"量入式"——刻度已考虑了内壁残留液体。润洗会使内壁附着的液体多于设计状态，导致量取的液体体积偏大。*
@@ -931,7 +1741,24 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 **问：为什么配制溶液时容量瓶不能直接加热？**
 答：*容量瓶为精密量器，加热会导致玻璃膨胀变形，使容积不准确。配制时若需加热溶解溶质，应先在烧杯中溶解并冷却至室温后再转移至容量瓶。*
 
+**自测 / Practice.** 「怎么证明这瓶溶液含 Cl⁻？」按模板写出答案。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>取另取的一份试样，先加稀硝酸酸化，再加硝酸银：出现白色沉淀，说明含 Cl⁻（酸化是为了排除 CO₃²⁻ 等其他阴离子的干扰）。</p>
+</details>
+
+**易错：** 把试剂、现象、结论写成一句「加了硝酸银，含 Cl⁻」，漏掉现象；或漏掉「另取一份」。
+
+**一句话小结：** 答法四段：试剂 → 现象 → 结论 → 依据；每句都换成本题的试剂与现象。
+
 ### E. 气体的制备与收集方法（拓展／选读）
+
+制一管气体，收一管气体，把水挡在外面——三件事一起考虑，才不会「制出来却收不到」。
+
+**制备**要挑反应物（能放出该气体、速率合适、易控制）；**收集**按密度与溶解性选：难溶于水可用**排水法（over water）**，密度大于空气用**向上排空气法**，小于空气用**向下排空气法**；**干燥**选不与气体反应的干燥剂。类比：像寄信要选对信封。类比失效之处：干燥剂并非通用（浓硫酸不能用于碱性气体，碱石灰不能用于酸性气体），选错等于把气体吃掉。
+
+常用制气：$	ext{H}_2$ 用锌粒+稀硫酸；$	ext{O}_2$ 用过氧化氢+催化剂或加热高锰酸钾；$	ext{CO}_2$ 用大理石+稀盐酸。收集：$	ext{H}_2$、$	ext{O}_2$ 可排水；$	ext{CO}_2$ 用向上排空气；$	ext{NH}_3$ 用向下排空气且极易溶于水。
 
 **E.1 气体发生装置的选择**
 
@@ -996,7 +1823,24 @@ Qualitative analysis is not a collection of isolated tests, but an entire system
 
 以上气体制备与收集装置属于拓展／选读内容：本考纲第 12 章条款只列气体检验（§12.5.5），未列出气体制备试剂、方程式或发生装置；气体的鉴定以 §12.5.5 的检验与现象为准。
 
+**自测 / Practice.** 为什么 CO₂ 不能用排水法收集，而 H₂ 可以？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>CO₂ 略溶于水，会有部分溶掉，导致测得体积偏小、收不全；H₂ 几乎不溶于水，可用排水法收集。</p>
+</details>
+
+**易错：** 「密度大于空气＝用排水法」。密度决定排空气法方向（上/下），溶解性决定能不能排水，两件事别混。
+
+**一句话小结：** 制气三问：能不能放出气、怎么收（密度定方向、溶解性定能否排水）、怎么干（干燥剂不能与气体反应）。
+
 ### F. 色谱法的详细操作步骤
+
+把「纸上色谱」的每一个动作按顺序写清楚：画线、点样、展开、取纸、标前沿、量距离、算 $R_f$。
+
+操作顺序不能颠倒：先画基线（铅笔）→ 点样（小而浓、晾干）→ 放入缸中（溶剂低于基线）→ 加盖展开 → 前沿到达合适高度时取出 → **立刻**用铅笔标出前沿 → 晾干 → 量距离。类比：像赛跑要先画起跑线、后量成绩。类比失效之处：**前沿必须在取纸后立刻标**——溶剂蒸发了，前沿位置就再也看不到，这一刻过去就无法补。
+
+关键操作：**铅笔基线**；**点样小而浓并晾干**；**溶剂液面低于基线**；**加盖防挥发**；**取出立即标前沿**；计算 $R_f$ = 斑点中心到基线 ÷ 溶剂前沿到基线。
 
 **F.1 纸色谱 (Paper Chromatography) 原理**（选读）
 
@@ -1062,3 +1906,25 @@ $$R_f = \frac{\text{色斑中心到基线的距离}}{\text{溶剂前沿到基线
 ---
 
 ---
+
+**自测 / Practice.** 附录里的「标准答法模板」能不能直接抄进答案？为什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>不能照抄。模板是「结构与句式」的示范，但题目会换物质、换现象、换条件；照抄会出现「文中没给的试剂/现象」，反而不给分。要点是保留句式、替换内容。</p>
+</details>
+
+**易错：** 用来解释某实验的「为什么不用 A 法」时，只写「效率低」而不说具体（如「该气体易溶于水，不能用排水法」）。
+
+**一句话小结：** 附录是工具箱，条目带条件；模板保留句式、替换内容。
+
+**自测 / Practice.** 色谱展开结束，取出滤纸后忘了标溶剂前沿。这个失误会造成什么后果？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>溶剂前线一蒸发就无法确定，$R_f$ 算不出（分母缺失）；只能重做。所以「取出即标」是不可省的一步。</p>
+</details>
+
+**易错：** 用「溶剂全部蒸发后的纸」来量前沿位置。前沿是溶剂**停止上升时**的位置，不是干掉以后剩下的痕迹。
+
+**一句话小结：** 色谱七步：铅笔基线 → 点样晾干 → 溶剂低于基线 → 加盖展开 → 取纸即标前沿 → 晾干 → 量距算 $R_f$。

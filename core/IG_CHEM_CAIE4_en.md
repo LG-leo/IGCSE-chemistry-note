@@ -1,4 +1,6 @@
-# Topic 4: Electrochemistry — Core Essentials
+## Cambridge IGCSE Chemistry 0620 — Chemistry from Scratch (Core Essentials)
+
+# TOPIC 4: Electrochemistry — From Scratch (Core Essentials)
 
 > **Scope:** This file shares its internal section numbers with the full edition (`supplement/IG_CHEM_CAIE4_en.md`) and includes only the **Core** outcomes of the 0620 (2026–2028) syllabus (4.1.1–4.1.7, 4.2.1). The omitted sections — §4.1.2 (three-part charge transfer, 4.1.8), §4.1.7 (CuSO₄ with inert vs copper electrodes, 4.1.9), §4.1.9 (electrode reactions and redox, 4.1.11), §4.2.2 (comparison with petrol engines, 4.2.2) and §4.2.3 (unified perspective) — are all Supplement or background understanding. Gaps in numbering do not mean missing content; see the full edition.
 >
@@ -19,12 +21,77 @@
 
 ---
 
+## Chapter Guide
+
+This chapter answers one question: what does an electric current do to a molten or dissolved ionic compound, and what comes out at each electrode? It covers the definition and the names of the parts, the polarity of the two electrodes, the products and observations of the three specified systems, electroplating, and the hydrogen–oxygen fuel cell.
+
+**Questions this chapter answers**
+
+1. What happens inside the liquid when two electrodes are connected to a battery, and why does the liquid decompose?
+2. Which electrode is the anode and which the cathode, and why must they be connected to the supply the way they are?
+3. It is the same sodium chloride: electrolysing the melt gives sodium, but electrolysing the solution gives hydrogen and chlorine. Where does that difference come from?
+4. What are the products and the visible observations of the three specified systems, and how do you keep them apart?
+5. Can it run backwards, with hydrogen and oxygen making electricity themselves? What are the reactants and the only product then?
+
+**Prerequisites**
+
+- Ionic compounds are built from charged ions, and conduct once molten or dissolved (Topic 2, ionic bonding and properties).
+- Oxidation is the loss of electrons; reduction is the gain of electrons (Topic 6, redox).
+- The reactivity series, and which metals stand above hydrogen (Topic 9).
+- Writing formulae and ion symbols (e.g. $\text{Cu}^{2+}$, $\text{SO}_4^{2-}$), and balancing simple equations.
+
+**After this chapter you can**
+
+1. Complete the definition of electrolysis and point out the supply, anode, cathode and electrolyte in a cell.
+2. State the polarity of both electrodes and connect them by "positive to the anode, negative to the cathode".
+3. Predict both products and the visible change for molten binary compounds, concentrated aqueous NaCl and dilute H₂SO₄ with inert electrodes.
+4. Describe the purpose of electroplating and say what the object, the coating metal and the electrolyte each are.
+5. Give the two reactants, the only chemical product and the output of a hydrogen–oxygen fuel cell, and state that its overall reaction runs opposite to water electrolysis.
+
+**Route**
+
+1. §4.1.1 first: the definition, the names and the apparatus — the vocabulary floor for the chapter.
+2. §4.1.3: the product rules (a metal or hydrogen at the cathode, a non-metal other than hydrogen at the anode).
+3. §4.1.4 the simplest melt; §4.1.5 the solutions where water competes.
+4. §4.1.6 the three specified systems one at a time. This is where most questions come from.
+5. §4.1.8 electroplating: a direct application of §4.1.3 and §4.1.5.
+6. §4.2.1 the fuel cell: the same reaction read in the opposite direction.
+7. §4.2.4 and the question-type table check whether you can say it the way the examiner wants it.
+8. Appendices A–C are the AO3 practical work; Appendix A is Supplement and is not required for Core.
+
+**Key terms of this chapter (they recur throughout)**
+
+| Term | In one phrase |
+|---|---|
+| electrolysis | using a current to decompose a molten or dissolved ionic compound |
+| anode | the positive electrode of an electrolytic cell; oxidation happens here |
+| cathode | the negative electrode of an electrolytic cell; reduction happens here |
+| inert electrode | an electrode that is not a reactant in the main reaction (graphite, platinum) |
+| electrolyte | the melt or solution that conducts through ions |
+| electroplating | plating a metal object in the same kind of cell |
+| hydrogen–oxygen fuel cell | hydrogen and oxygen making electricity, giving only water |
+
+---
+
+
+---
+
 ## 4.1 Electrolysis
 
 ---
 
 ### 4.1.1 The Essential Definition and Underlying Principles of Electrolysis
 *Syllabus 4.1.1 / 4.1.2 / 4.1.3 / 4.1.6–7 (Core)*
+
+Push two graphite rods into a beaker of salt solution and touch their tops to the two terminals of a battery: within seconds bubbles appear at both rods, and the two sides do not look alike. Yet the same solution left alone for a year would never split itself into sodium and chlorine. **What does the current do that the solution cannot do on its own?** Intuitively, the ions of an ionic compound attract each other in a firm lattice, so separating them needs energy fed in from outside — the battery feeds it by making one electrode positive and the other negative. Analogy: pulling apart two sticking magnets. Where the analogy fails: an electrode also gives or takes electrons, turning a charged ion into a neutral atom or molecule; the chemical identity changes, which a magnet cannot do. **The formal statement**: **electrolysis** is the decomposition of an **ionic compound**, when **molten** or in **aqueous solution**, by the passage of an **electric current** — all four bold phrases are marks.
+
+**How to read a cell in three steps**
+
+1. Find the supply: the electrode on the positive terminal is the **anode**, the one on the negative terminal the **cathode**.
+2. Find the electrolyte: the substance below the liquid surface that conducts, a molten salt or a solution.
+3. Match them up: **positive connects to the anode, negative connects to the cathode** — remember "positive to positive, negative to negative", and do not guess from left and right on the drawing.
+
+
 
 #### What is Electrolysis?
 
@@ -117,8 +184,25 @@ Differences between molten state and aqueous state electrolytes:
 
 **Core electroplating.** The object being plated is the cathode and the electrolyte supplies ions of the coating metal. In a cell with a soluble anode, that anode is made of the coating metal. Electroplating improves appearance or corrosion resistance. See §4.1.8 for a worked setup.
 
+**Common mistake:** treating electrolysis as a synonym for conduction. A wire conducts with only electrons moving and no new substance; the mark of electrolysis is that an ionic compound is **chemically decomposed**. Writing "electrolysis" whenever you see "current" loses the two words the mark scheme wants: ionic compound and decomposition.
+
+**In one sentence:** electrolysis uses a current to break apart a molten or dissolved ionic compound; the cell is a supply, two electrodes and an electrolyte, with the positive terminal on the anode and the negative terminal on the cathode.
+
+
+
 ### 4.1.3 Product Rules and Their Conditions
 *Syllabus 4.1.3–5 (Core)*
+
+Exams often give you one electrolyte and ask what appears at each electrode. The guess that pairs the elements one to one fails as soon as the electrolyte is a solution. Intuitively, each electrode has its own window: the cathode takes only species that can **gain electrons**, the anode only those that can **hand electrons back**, and whichever finds it easier wins. Where the analogy fails: this is not a vote, and being more concentrated does not automatically win; the melt-versus-solution and inert-versus-active conditions decide. **The formal statement**: in the specified inert-electrode systems the cathode gives a **metal or hydrogen** and the anode a **non-metal other than hydrogen**.
+
+**In four steps**
+
+1. Read the question: is the electrolyte molten or aqueous? Are the electrodes graphite or platinum (inert) or a metal (possibly active)?
+2. List the species: a melt has only the compound's own cation and anion; a solution also has the H⁺ and OH⁻ of water.
+3. Decide each electrode: the cathode asks only who gains electrons more easily, the anode only who loses them more easily.
+4. Write the product and the observation: give the name or formula, and describe the **visible change** (bubbles, colour, solid deposit) against the stated conditions.
+
+
 
 Identify melt or solution, then check the electrodes. In the specified inert-electrode cases the cathode gives a metal or hydrogen and the anode a non-metal other than hydrogen. A **binary compound** contains two elements; MgCl₂ counts Mg and Cl, not three ions. For the course's pure molten binary examples, predict the products separately from the cation and anion.
 
@@ -136,8 +220,31 @@ Identify melt or solution, then check the electrodes. In the specified inert-ele
 
 ---
 
+**Example.** A molten sodium chloride sample is electrolysed with graphite electrodes. What appears at each electrode?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Sodium at the cathode and chlorine at the anode. Molten NaCl contains only Na⁺ and Cl⁻: Na⁺ gains electrons at the cathode to give sodium, and Cl⁻ loses electrons at the anode to give chlorine, a yellow-green gas. There is no water, so no hydrogen is seen.</p>
+</details>
+
+**Common mistake:** assuming the anode can give hydrogen. In the specified systems the anode gives a **non-metal other than hydrogen** (Cl₂, Br₂, O₂); hydrogen appears only at the cathode. Putting hydrogen at the anode is the most common lost mark here.
+
+**In one sentence:** fix the form and the electrodes first, then ask who gains electrons at the cathode and who loses them at the anode.
+
+
+
 ### 4.1.4 Molten State Electrolysis — Analysis of the Simplest Case
 *Syllabus 4.1.3(a), 4.1.5 (Core)*
+
+Molten salts are the easiest case: with no water there is no third party after the electrons. Intuitively, melting breaks up the lattice so the ions can move — they are both the carriers and the reactants, one kind of cation and one kind of anion. Analogy: a passage with only two exits. Where the analogy fails: "a melt has only two ions" holds only for the course's pure molten binary compounds; mixed salts hold several ions and molten hydroxides bring their own OH⁻. **The formal statement**: the products come from the compound's own ions — the cation is **reduced** at the cathode and the anion is **oxidised** at the anode.
+
+**Three steps for a melt**
+
+1. Split the compound into two ions: one cation, one anion.
+2. The cation goes to the cathode and gains electrons; the anion goes to the anode and loses them.
+3. Add the state: above a metal's melting point it is liquid, and a solid only after cooling.
+
+
 
 #### Why is the Molten State the Simplest?
 
@@ -168,12 +275,26 @@ In a solid ionic lattice, the ions occupy fixed positions. When the compound mel
 <p>A swaps the two correct products between the electrodes. B introduces hydrogen without a hydrogen source and places oxygen at the cathode. C is correct. Oxide ions lose electrons to form oxygen at the anode and zinc ions gain electrons to form zinc at the cathode. D puts oxygen at the correct electrode but incorrectly applies the aqueous hydrogen rule at the cathode.</p>
 </details>
 
+**Common mistake:** applying the aqueous rule (hydrogen at the cathode) to a melt. A melt has no water, so hydrogen has no source — writing hydrogen for molten ZnO is exactly this error.
+
+**In one sentence:** a molten binary compound is the cleanest case: one cation gains electrons, one anion loses them, and there is no competitor.
+
+
+
 ### 4.1.5 Aqueous Electrolysis — Deep Principles of Competitive Reactions
 *Syllabus 4.1.3(b) (Core)*
+
+A molten salt has only two candidates; a solution has a whole squad, because water supplies a tiny amount of H⁺ and OH⁻ and can also react at the electrodes. This section answers: who goes first when several species want the same electrons? Intuitively, the cathode window serves whoever accepts electrons most easily, and the anode window whoever hands them over most easily. Where the analogy fails: the queue depends on the compound's identity, and the molten and concentrated rows of one salt do not agree. **The formal statement** (Core asks only for the specified systems): in the course model, concentrated aqueous NaCl gives hydrogen at the cathode and chlorine at the anode.
 
 > **Scope note (Core):** Core 4.1.3 requires only the products for concentrated aqueous NaCl and dilute H₂SO₄ with inert electrodes. The general rule about ions of metals more or less reactive than hydrogen is an extension explanation for Supplement 4.1.9–4.1.10, not a separate Core outcome.
 
 **Prediction sequence.** Identify melt or solution, check electrode materials, list candidate reactions for each electrode, then consider concentration and metal reactivity relative to hydrogen. See Topic 9 for the reactivity series.
+
+**Two rules, one per electrode**
+
+1. Cathode: a metal more reactive than hydrogen → hydrogen comes from water and the metal ion stays in solution; a metal less reactive than hydrogen → that metal ion deposits metal.
+2. Anode: a concentrated halide solution → the halogen (concentrated NaCl gives Cl₂); a dilute or sulfate solution → oxygen from water.
+3. A reminder: this is a course model, used only in the systems the question states — do not turn it into a universal law.
 
 
 #### Why is Aqueous Electrolysis More Complex?
@@ -210,8 +331,33 @@ In the course examples Na, K and Mg are more reactive than hydrogen, while Cu an
 
 **Exam anchors.** [Feb/March 2026 0620/42 Q3(d)(i)(ii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_m26_qp_42.pdf#page=7) asks for an inert non-metal and metal electrode (MS: graphite, platinum) and the cathode product for molten, dilute and concentrated NaCl (MS: sodium, hydrogen, hydrogen).
 
+**Example.** With inert electrodes, what appears at each electrode in concentrated aqueous NaCl, and which step fixes the anode product?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Hydrogen at the cathode (sodium is more reactive than hydrogen, so water is reduced) and chlorine at the anode (chloride is oxidised in the concentrated solution). The anode product is fixed by the step that compares the halide with water at the stated concentration; the cathode product by the metal's position relative to hydrogen.</p>
+</details>
+
+**Common mistake:** ignoring the electrode material — a copper electrode takes part in the anode reaction; or treating "the same salt concentration" as "the same ion concentration", which it is not.
+
+**In one sentence:** a solution offers candidates at both electrodes: the cathode by metal reactivity relative to hydrogen, the anode by halide and concentration, and the molten and concentrated rows differ.
+
+
+
 ### 4.1.6 In-Depth Theoretical Analysis of Typical Electrolysis Systems
 *Syllabus 4.1.3 (Core)*
+
+This section takes the three compulsory systems one at a time. Read each in a fixed order: which species are present → which candidates face each electrode → who wins → what you see. Intuitively each system is a two-entrant contest; but in a solution water joins the list, so pairing the elements one to one fails. **The formal statement**: all three specified systems use inert electrodes (graphite or platinum), and the products follow the rules of the previous section.
+
+**Reading one system**
+
+1. Identify the electrolyte and its state: molten, dilute aqueous or concentrated aqueous.
+2. Identify the electrode material: inert or active.
+3. List the candidates at each electrode.
+4. Apply the rules and fix the products.
+5. Write the visible change, adding the state at the temperature or observation point given.
+
+
 
 #### Molten PbBr₂ Electrolysis
 
@@ -287,8 +433,24 @@ Dilute sulfuric acid provides mobile ions. Sulfuric acid is not consumed overall
 <p>Molten PbBr₂: lead at the cathode (liquid, grey solid after cooling), bromine at the anode; red-brown toxic gas at the anode. Concentrated aqueous NaCl: hydrogen at the cathode, chlorine at the anode; bubbles at both electrodes, and the yellow-green gas at the anode bleaches damp litmus paper. Dilute H₂SO₄: hydrogen at the cathode, oxygen at the anode; colourless bubbles at both electrodes.</p>
 </details>
 
+**Common mistake:** saying only "bubbles" without the colour and the product; or forgetting the state — above lead's melting point it is liquid, and a grey solid only after cooling.
+
+**In one sentence:** all three systems use the same ruler: count the species, fix both products, then state the visible change.
+
+
+
 ### 4.1.8 The Complete Theory of Electroplating
 *Syllabus 4.1.6, 4.1.7 (Core)*
+
+Electrolysis has a use close at hand: giving a metal object a coat of another metal. This section answers the purpose, the wiring, and why the coating never runs out. Intuitively, the anode dissolves to supply ions while the cathode deposits them, at equal rates in the ideal case. Where the analogy fails: on a shaped object the immersion depth and spacing differ, so the coating thickness varies. **The formal statement**: the object is the **cathode**; the anode is the **coating metal**, a soluble anode; the electrolyte is **a soluble salt solution containing the coating metal's ions**.
+
+**Three things to remember about an electroplating cell**
+
+1. **Cathode**: the object to be plated, connected to the negative terminal.
+2. **Anode**: the coating metal, a soluble anode on the positive terminal that supplies ions as it plates.
+3. **Electrolyte**: a soluble salt solution containing the coating metal's ions.
+
+
 
 #### The Purpose and Principle of Electroplating
 
@@ -339,10 +501,27 @@ In this setup the soluble copper anode is an active electrode. It supplies Cu²�
 
 ---
 
+**Example.** To silver-plate an iron spoon, how are the three parts connected?
+
+<details class="note">
+<summary>Answer</summary>
+<p>The iron spoon goes to the negative terminal as the cathode, a silver strip to the positive terminal as the anode, and the electrolyte is aqueous silver nitrate, which supplies the coating metal ions Ag⁺.</p>
+</details>
+
+**Common mistake:** connecting the object to the positive terminal — reversed, it becomes the anode and dissolves. Also, the electrolyte cannot be chosen freely: it must be a salt solution containing the coating metal's ions (silver nitrate for silver plating).
+
+**In one sentence:** the three positions are fixed: the object is the negative cathode, the coating metal the positive anode, and the electrolyte supplies the coating metal's ions.
+
+
+
 ## 4.2 Hydrogen–Oxygen Fuel Cells
+
+Water electrolysis spends electricity to split water (§4.1.6); the reverse — hydrogen and oxygen combining to form water — can deliver electricity. This section takes that reversed version.
 
 ### 4.2.1 The Fundamental Principle of a Fuel Cell — Direct Conversion of Chemical Energy into Electrical Energy
 *Syllabus 4.2.1 (Core)*
+
+Fill a car with hydrogen: it is not burnt but meets oxygen in a box whose wires drive the motor, and only water comes out. Intuitively, this is the overall reaction of water electrolysis written backwards, so the product must still be water with the energy direction reversed. Where the analogy fails: you cannot achieve it by wiring an electrolysis cell back to front; the stack is built differently, and the syllabus does not ask you to know it. **The formal statement**: a hydrogen–oxygen fuel cell uses **hydrogen and oxygen** to generate electricity, and **water** is the only chemical product.
 
 **Core.** A hydrogen–oxygen fuel cell uses hydrogen and oxygen to generate electricity. Water is the only chemical product.
 
@@ -354,6 +533,12 @@ In this setup the soluble copper anode is an active electrode. It supplies Cu²�
 </details>
 
 **Exam anchor.** [Oct/Nov 2024 0620/41 Q5(a)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w24_qp_41.pdf#page=10) asks for the name of the substance that combines with hydrogen in a fuel cell (MS: oxygen).
+
+**Three lines to remember**
+
+1. Reactants: hydrogen and oxygen.
+2. The only chemical product: water.
+3. Output: electricity; the overall reaction runs opposite to water electrolysis.
 
 #### The Overall Reaction of a Hydrogen-Oxygen Fuel Cell
 
@@ -382,8 +567,16 @@ $$2\text{H}_2\text{O}(l) \xrightarrow{\text{electrolysis}} 2\text{H}_2(g) + \tex
 
 ---
 
+**Common mistake:** writing hydrogen as a product — it is the fuel, and the only chemical product is water. When asked for "the only chemical product", do not add "heat" either: heat is a form of energy output.
+
+**In one sentence:** a hydrogen–oxygen fuel cell takes hydrogen and oxygen, gives water as the only chemical product, outputs electricity, and runs opposite to water electrolysis.
+
+
+
 ### 4.2.4 Chapter Summary of Electrolysis and Electrochemistry
 *Syllabus Chapter summary, no clause*
+
+Everything so far condenses into a list you can write from memory. Intuitively, electrochemistry is about one thing: an electron changing hands at an electrode surface, and in an electrolytic cell it is forced to do so. Where the analogy fails: the list is a ruler for revision, not a replacement for worked examples. **The formal statement**: Core wants the definition of electrolysis, the apparatus, the products of the three specified systems, and the reactants, product and output of the fuel cell.
 
 Electrolysis and fuel cells are two sides of the same coin in electrochemistry, unified by the fundamental process of **electron transfer at the electrode interface**:
 
@@ -406,7 +599,22 @@ $$
 
 Electroplating is an application of electrolysis, not a separate general class of cell. Both electrolysis and fuel cells involve electron transfer at electrode interfaces; the comparisons do not imply reversible operation without losses.
 
+**Common mistake:** memorising the list while dropping the conditions (inert electrodes, a stated concentration, molten or in solution).
+
+**In one sentence:** Core has two lines: electrolysis — definition, apparatus, products of the specified systems; the fuel cell — reactants, product, output.
+
+**Check.** In one sentence: why is the anode of water electrolysis not the same polarity as the anode of a hydrogen–oxygen fuel cell?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Water electrolysis needs an external supply, so it is an electrolytic cell and its anode is positive; a hydrogen–oxygen fuel cell is itself the supply, so its anode is negative. The electrode names are the same pair; the polarity is set by the type of cell.</p>
+</details>
+
+
+
 ## Paper 2 / Paper 4 Question Types (Core only)
+
+This section is not content but a landing point: how the same Core idea is asked in Paper 2 and how it is asked in Paper 4. Read each cell as a way of asking a question, then go back to the section it belongs to.
 
 > This table lists Core question types only (Core 4.1.1–4.1.7, 4.2.1). Supplement types (three-part charge transfer, CuSO₄ with inert vs copper electrodes, prediction for dilute/concentrated aqueous halides, half-equations, fuel cells vs petrol engines) are in the question table of the full edition `supplement/IG_CHEM_CAIE4_en.md`.
 
@@ -428,10 +636,20 @@ Electroplating is an application of electrolysis, not a separate general class o
 
 ---
 ---
+**Common mistake:** reading "no item in this bank" as "not examined" — it only means the bank has no hit, not that the topic never appears.
+
+**In one sentence:** the question-type table locates which sentence earns the mark; it does not narrow what you have to learn.
+
+
+
 ## Appendix: Key Experimental Procedures for Electrochemistry
+
+The three sections below extend the practical work (AO3): what you can see, how to prove it and how to read a measurement. They add no new chemical content.
 
 ### A. Electrolysis of Copper(II) Sulfate Solution (Supplement extension)
 *Syllabus Supplement 4.1.9 + AO3 practical (not required for Core)*
+
+First ask what one experiment can answer. Intuitively, a single run reports what you saw; identifying a gas needs a separate sample, tested away from the live apparatus — testing beside the cell is both dangerous and unsound. Where the analogy fails: one run cannot establish every discharge rule, and a different electrode material is a different question.
 
 **Supplement extension (not required for Core) — Aim and scope.** This practical uses aqueous CuSO₄, the Supplement 4.1.9 system; Core 4.1.3 specifies only molten PbBr₂, concentrated aqueous NaCl and dilute H₂SO₄. The corresponding section in the full edition is Appendix A of `supplement/IG_CHEM_CAIE4_en.md`. Observe this specified graphite/CuSO₄ system in a teacher-approved beaker, electrode and DC arrangement. A single run cannot establish every discharge rule. With observation apparatus only, report the visible changes. If gas identification is part of the plan, also provide a school-approved separate sampling arrangement (anode-only collection opening and a separate sample container). Do not test a sample next to the live apparatus.
 
@@ -443,8 +661,23 @@ Electroplating is an application of electrolysis, not a separate general class o
 
 Compare with the copper electrode case in §4.1.7 of the full edition: changing the anode in a comparison tests a different question from observing just one arrangement.
 
+**Check.** With only the apparatus in the diagram, can you prove the anode gas is oxygen? What else is needed?
+
+<details class="note">
+<summary>Answer</summary>
+<p>No. A separately approved sampling arrangement is needed: collect a small sample at the anode only, then test it with a glowing splint.</p>
+</details>
+
+**Common mistake:** writing "oxygen is produced" from "bubbles appear" — bubbles are an observation, and the identity of oxygen needs a glowing splint relighting; the pink deposit at the cathode needs both words, pink and solid.
+
+**In one sentence:** keep observation, identification and explanation apart: bubbles are the observation, a relit splint is the identification, and the reduction of Cu²⁺ is the explanation.
+
+
+
 ### B. Electrolysis of Water (Dilute Sulfuric Acid)
 *Syllabus No separate clause: practical extension (AO3)*
+
+Separate three things: what you see, how you identify it, how much you measure. Intuitively, an inverted tube shows only a qualitative difference, and a reading needs a graduated collector; never work backwards from a volume ratio to identify a gas. Where the analogy fails: a plain tube has no graduations.
 
 **AO3 — Three separate tasks.** Use a teacher-approved water-electrolysis setup. First observe both electrodes, then identify the separate gas samples. For a volume ratio use independently graduated collectors, for example a suitable Hofmann voltameter, at matched temperature and pressure and over the same collection interval. Ungraduated inverted tubes can show a qualitative difference, not an accurate ratio. Do not use that ratio to identify the gases.
 
@@ -495,8 +728,16 @@ $$2\text{H}_2\text{O}(l) \rightarrow 2\text{H}_2(g) + \text{O}_2(g)$$
 <p>3. Both ratios are 2:1, but 20.0 ÷ 24.0 = 10.0 ÷ 12.0 = 5/6. Both volumes are low by the same fraction. A ratio of 2:1 can therefore occur even with equal fractional losses.</p>
 </details>
 
+**Common mistake:** using a measured volume ratio to identify a gas, lighting a splint at the apparatus, or replacing dilute sulfuric acid with NaCl — chloride changes the anode reaction, so it is no longer the experiment shown.
+
+**In one sentence:** three steps: record the bubbles at both electrodes, identify separate samples, then compare volumes at the same temperature and pressure.
+
+
+
 ### C. Electrolysis of Molten Lead(II) Bromide (Demonstration)
 *Syllabus No separate clause: practical extension (AO3)*
+
+Only two pieces of evidence matter here: the ammeter moves, so the melt conducts; products appear, so decomposition took place. Intuitively, melting breaks up the lattice, moving ions carry the charge, and exchanging electrons at the electrodes gives the elements. Where the analogy fails: this is a demonstration — lead compounds, hot melt and bromine vapour belong to the teacher in a fume cupboard.
 
 **Teacher demonstration only.** The demonstration involves lead compounds, hot molten material and toxic bromine vapour. It requires a suitably equipped school laboratory with a fume cupboard.
 
@@ -516,5 +757,9 @@ $$ \text{Pb}^{2+}(l) + 2e^- \rightarrow \text{Pb}(l) \quad \text{(cathode)} $$
 $$ 2\text{Br}^-(l) \rightarrow \text{Br}_2(g) + 2e^- \quad \text{(anode)} $$
 
 **Teacher demonstration only.** The teacher uses a fume cupboard and handles the lead compounds and hot apparatus.
+
+**Common mistake:** writing "a grey solid" and forgetting the conditions — above lead's melting point the product is liquid, and a grey solid only after cooling.
+
+**In one sentence:** the evidence chain for molten PbBr₂ is: the ammeter moves (mobile ions) + lead at the cathode (a grey solid after cooling) + a red-brown toxic vapour at the anode.
 
 ---

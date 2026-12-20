@@ -1,4 +1,42 @@
-# TOPIC 11: Organic Chemistry (In-Depth Expansion)
+## Cambridge IGCSE Chemistry 0620 — Chemistry from Scratch (Core Essentials)
+
+---
+
+# TOPIC 11: Organic Chemistry — From Scratch (Core Essentials)
+
+The Core edition does this: read and draw a molecule, classify it from its name, recognise the four series, write the reactions of alkanes and alkenes, the two routes to ethanol, the three reactions of carboxylic acids, the addition polymer of ethene, and the environmental problems of plastics. Isomerism, condensation polymerisation, proteins and the esterification experiment belong to the Supplement.
+
+## Chapter Guide
+
+**This chapter answers these questions**
+
+1. Why can carbon form tens of millions of compounds, and what groups a set of them into one homologous series?
+2. Why do we need a displayed formula, and how do C₄H₁₀ and CH₃CH₂CH₂CH₃ differ?
+3. Why can petroleum be separated by heating, and what does cracking do?
+4. Both are hydrocarbons, so why do alkanes only undergo substitution while alkenes decolourise bromine water?
+5. Why does poly(ethene) form with no by-product, and why is plastic hard to dispose of?
+
+**Prerequisites**
+
+- Covalent bonds, single and double bonds, intermolecular forces — see Topic 2.
+- Writing formulae (subscripts, brackets) and relative molecular mass — see Topic 3.
+- Combustion and the test for carbon dioxide — see Topic 7.
+
+**After this chapter you can**
+
+1. Draw a displayed formula from a name, or name a displayed structure (but-1-ene, but-2-ene, propan-2-ol).
+2. Place a compound in its series and give the general formula and functional group.
+3. Write combustion and monosubstitution for alkanes, addition of Br₂/H₂/H₂O to alkenes, fermentation and hydration for ethanol, the three carboxylic-acid reactions, and the addition polymerisation of ethene.
+4. Use bromine water to tell saturated from unsaturated and explain "no colour change" versus "decolourised".
+5. State the three environmental problems of plastics and the two toxic gases on burning.
+
+**Study route**
+
+1. §11.1 the language: series, general formulae and functional groups, saturation, types of formula.
+2. §11.2 naming and the five Core displayed formulae (plus the reaction products of 11.4–11.7).
+3. §11.3 fractions; §11.4 alkanes; §11.5 alkenes (cracking, bromine water, addition).
+4. §11.6 alcohols; §11.7 carboxylic acids; §11.8 polymers and plastics.
+5. Check yourself with the reaction-type table, the summary of core ideas and the question-type table.
 
 ---
 
@@ -9,51 +47,102 @@
 
 > **Note on numbering**: the section numbers in these notes (e.g. `11.8.5`) are internal numbers and do not always match the syllabus statement numbers; the syllabus statements covered by each section are given in the italic line under its heading.
 
+**Introduction.** The two steps are a training order from easier to harder, not the reading order: learn to draw a molecule first, then to predict reactions.
+
+**Example 1.** Which sections does each step practise?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Step 1 practises §11.1.2 and §11.2; step 2 covers §11.3–§11.6 and §11.8.2.</p>
+</details>
+
+**Watch out:** mistaking the training order for the reading order and starting with naming; without general formulae and functional groups that becomes rote learning.
+
 ## 11.1 Formulae, Functional Groups and Terminology
 
-Organic chemistry is the study of **carbon compounds**. Carbon's uniqueness lies in its **bonding capacity**: the carbon atom has four electrons in its outermost shell and can form **4 covalent bonds** to achieve a stable octet configuration. Carbon atoms can also link to one another with **stable C—C single bonds and C=C double bonds**, forming **straight chains and branched chains**. This **catenation** ability is the fundamental reason for the vast diversity of organic compounds.
+**Introduction.** Organic chemistry is the study of **carbon compounds**. Carbon has four electrons in its outermost shell, forms **4 covalent bonds**, and can link to other carbons in **stable C—C single bonds and C=C double bonds**, giving **straight and branched chains**; this **catenation** is why organic compounds are so numerous.
+
+**Intuition.** Carbon is a block with four hands. Where the analogy fails: a carbon may have only four bonds, and bond angles fix the shape.
+
+**Example 1.** True or false? (1) Neighbouring members of a series differ by CH₂. (2) Members of a series have identical physical properties.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1) True. (2) False — the properties change gradually (boiling point rises, viscosity increases).</p>
+</details>
+
+**Watch out:** confusing a homologous series with isomers — the two point in opposite directions.
 
 ### 11.1.1 The Homologous Series
 *Syllabus 11.1.4 (Core)*
 
-A **homologous series** is a family of **similar compounds** that have the **same functional group** and therefore **similar chemical properties**.
+**Introduction.** Methane, ethane, propane … each step adds one CH₂ and the boiling point creeps up. What makes them one family?
+
+**Intuition.** Like the size run of one shoe. Where the analogy fails: a longer chain really changes boiling point and viscosity while the chemistry stays with the functional group.
+
+**Formal statement.** A **homologous series** is a family of **similar compounds** that have the **same functional group** and therefore **similar chemical properties**.
+
+**Example 1.** Give the two key points of a homologous series in one sentence.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Same functional group, hence similar chemistry, and one general formula (a regular CH₂ pattern).</p>
+</details>
+
+**Watch out:** answering only "similar properties" and omitting the shared functional group, or calling a series "one substance".
 
 ### 11.1.2 General Formulae and Functional Groups of the Four Key Series
 *Syllabus 11.1.2 / 11.1.3 / 11.1.5 (Core)*
 
-**Alkanes**: $\text{C}_n\text{H}_{2n+2}$
+**Introduction.** Alkanes, alkenes, alcohols, carboxylic acids: their general formulae and functional groups are the identity cards of the chapter.
 
-Alkanes are **saturated hydrocarbons**: all the carbon—carbon bonds in the molecule are **single bonds**, and all of the bonding in alkanes is single covalent. Alkanes have **no functional group**; their general behaviour follows from a skeleton built only from C—C and C—H single bonds, which makes them relatively unreactive.
+**Intuition.** The general formula says how carbons and hydrogens pair up; the functional group says where the reaction happens. Where the analogy fails: one general formula need not mean one series.
 
-**Alkenes**: $\text{C}_n\text{H}_{2n}$
+**Formal statement.** **Alkanes**: $\text{C}_n\text{H}_{2n+2}$ — **saturated**, every carbon—carbon bond a **single bond**; with **no functional group**, they are relatively unreactive.
 
-Alkenes contain a **carbon-carbon double bond ($\text{C}=\text{C}$)** , which is their functional group. Their bonding includes a double carbon—carbon covalent bond, so alkenes are **unsaturated hydrocarbons**. The second bond of the double bond is weaker and breaks in reactions, which makes alkenes **much more reactive** than alkanes, primarily undergoing **addition reactions**.
+**Alkenes**: $\text{C}_n\text{H}_{2n}$, functional group the **carbon-carbon double bond**; the second bond is weaker and breaks first, so alkenes are **unsaturated** and **much more reactive**, mainly undergoing **addition**.
 
-**Alcohols**: $\text{C}_n\text{H}_{2n+1}\text{OH}$
+**Alcohols**: $\text{C}_n\text{H}_{2n+1}\text{OH}$, functional group the **hydroxyl group**; the polar O—H bond gives polarity and hydrogen bonding.
 
-The functional group of alcohols is the **hydroxyl group ($-\text{OH}$)** . The O—H bond in the hydroxyl group is relatively polar, giving alcohols some polarity and hydrogen-bonding capacity. Alcohols can undergo **combustion, oxidation, esterification**, and other reactions.
+**Carboxylic acids**: $\text{C}_n\text{H}_{2n+1}\text{COOH}$, functional group the **carboxyl group** (carbonyl + hydroxyl); the electron-withdrawing carbonyl makes it **weakly acidic**.
 
-**Carboxylic Acids**: $\text{C}_n\text{H}_{2n+1}\text{COOH}$
+**Example 1.** Which series is C₃H₆ in, and what is its functional group? Reasoning: compare the hydrogen count with 2n.
 
-The functional group of carboxylic acids is the **carboxyl group ($-\text{COOH}$)** , which consists of a carbonyl group ($\text{C}=\text{O}$) and a hydroxyl group ($-\text{OH}$). Due to the electron-withdrawing effect of the carbonyl group, the O—H bond polarity is enhanced, making H more easily dissociable as $\text{H}^+$. Therefore, carboxylic acids exhibit **weak acidity**.
+<details class="note">
+<summary>Answer</summary>
+<p>With n = 3, 2n = 6, so it is an alkene (propene) with a C=C bond.</p>
+</details>
+
+**Watch out:** reading "no functional group" as "no character", or writing the alcohol formula as $\text{C}_n\text{H}_{2n+1}\text{O}$, losing the H of the hydroxyl.
 
 ### 11.1.3 Saturated and Unsaturated Compounds
 *Syllabus 11.1.5 / 11.1.6 (Core)*
 
-**Saturated compounds** have only single bonds between carbon atoms. Alkanes are saturated hydrocarbons.
+**Introduction.** "Saturated" here means one thing: whether carbons share a multiple bond.
 
-**Unsaturated compounds** have at least one carbon–carbon multiple bond. In alkenes, addition takes place across C=C.
+**Intuition.** A double bond is a buckle not yet tightened; a single bond is full. Where it fails: it has nothing to do with a saturated solution.
+
+**Formal statement.** **Saturated compounds** have only single bonds between carbon atoms; **unsaturated compounds** have at least one carbon–carbon multiple bond, and alkenes add across C=C.
+
+**Example 1.** Which of C₂H₆ and C₂H₄ is unsaturated, and in which series is it?
+
+<details class="note">
+<summary>Answer</summary>
+<p>C₂H₄ has C=C and is the alkene ethene; C₂H₆ has single bonds only and is the alkane ethane.</p>
+</details>
+
+**Watch out:** answering "it has a double bond" without carbon–carbon, or writing "unstable" for unsaturated.
 
 ### 11.1.4 Types of Chemical Formula
 *Syllabus 11.1.1 (Core)*
 
-In organic chemistry, the same molecule can be described using different levels of chemical formulae, ranging from simple to detailed:
+**Introduction.** One molecule has several levels of formula: C₄H₁₀ does not say which butane, drawing every bond does.
 
-**Molecular Formula**: Indicates only the **total number of atoms of each element** in the molecule, e.g., $\text{C}_4\text{H}_{10}$.
+**Intuition.** Three levels are like an address: a name in a province, then a photo of the doorplate. Where it fails: a displayed formula may omit nothing.
 
-**Displayed Formula**: Shows all atoms and all bonds, displaying **every atom and every covalent bond** in the molecule as a complete diagram.
+**Formal statement.** The **molecular formula** gives only **the total number of atoms of each element** ($\text{C}_4\text{H}_{10}$); a **displayed formula** shows **every atom and every covalent bond**.
 
-Adding bromine to ethene gives BrCH₂CH₂Br (left). The formula C₂H₄Br₂ also allows CH₃CHBr₂ (right). Show every atom and bond in a displayed formula.
+Adding bromine to ethene gives BrCH₂CH₂Br (left); C₂H₄Br₂ also allows CH₃CHBr₂ (right).
 
 ~~~text
    H H             H H
@@ -63,21 +152,43 @@ Br-C-C-Br        H-C-C-Br
    H H             H Br
 ~~~
 
-**One composition, different connectivity.** C₃H₇OH can describe CH₃CH₂CH₂OH (propan-1-ol) or CH₃CH(OH)CH₃ (propan-2-ol). For a displayed formula, draw every C, H and O atom and every bond.
+**One composition, different connectivity.** C₃H₇OH can be propan-1-ol or propan-2-ol; for a displayed formula draw every C, H, O and every bond.
+
+**Example 1.** If a question says "draw the displayed formula of ethane", what will you draw?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Both carbons and all six hydrogens with every C—H and the C—C bond — not C₂H₆.</p>
+</details>
+
+**Watch out:** answering a "draw the displayed formula" question with a molecular formula, or treating C₂H₅OH as a displayed formula.
 
 ### 11.1.6 Functional Groups — The Core That Determines Chemical Properties
 *Syllabus 11.1.3 (Core)*
 
-The concept of functional groups is the foundation for classifying organic chemistry. **A functional group is an atom or group of atoms within a molecule that determines its specific chemical reactivity.**
+**Introduction.** Ethanol and methoxymethane are both C₂H₆O, yet one dissolves and oxidises while the other hardly reacts: the functional group makes the difference.
 
-Core principle: Different parts of a molecule exist in different chemical environments. The **functional group region** has the strongest bond polarity and the most uneven electron density distribution, making it the **active site** for chemical reactions (bond breaking and formation). The hydrocarbon backbone (alkyl part) of the molecule is relatively inert under most conditions.
+**Intuition.** The part that least looks like a hydrocarbon is where the reaction happens: the backbone is a chassis, the functional group the connector.
 
-This "functional group determines properties, carbon chain affects physical properties" division of labour is the cornerstone of the entire theoretical framework of organic chemistry.
+**Formal statement.** **A functional group is an atom or group of atoms within a molecule that determines its specific chemical reactivity**; the **functional group region** is the **active site**, while the hydrocarbon backbone is relatively inert. "The functional group sets the properties, the carbon chain the physical ones" is the cornerstone of the subject.
+
+**Example 1.** Which dissolves better in water, ethanol or ethane? Use "the functional group determines the properties".
+
+<details class="note">
+<summary>Answer</summary>
+<p>Ethanol: the –OH group hydrogen-bonds with water, while ethane has only non-polar bonds.</p>
+</details>
+
+**Watch out:** assuming the functional group alone fixes everything; chain length sets boiling point, viscosity and solubility.
 
 ## 11.2 Naming Organic Compounds
 *Syllabus 11.2.1 / 11.2.2 (Core)*
 
-**Stems** (number of carbon atoms): meth- = 1, eth- = 2, prop- = 3, but- = 4. **Endings** (type of compound): -ane = alkane, -ene = alkene, -ol = alcohol, -oic acid = carboxylic acid, -yl = alkyl group.
+**Introduction.** A name carries the structure: in but-2-ene, but- says four carbons, -ene a double bond, 2 its position.
+
+**Intuition.** Naming is a model code: a count, a type, a locant. Where it fails: the locant must be the lowest possible one.
+
+**Step by step.** Stems: meth- 1, eth- 2, prop- 3, but- 4. Endings: -ane alkane, -ene alkene, -ol alcohol, -oic acid carboxylic acid, -yl alkyl.
 
 | Formula | Name | Stem + ending |
 |---|---|---|
@@ -87,9 +198,9 @@ This "functional group determines properties, carbon chain affects physical prop
 | $\text{CH}_3\text{COOH}$ | ethanoic acid | eth- + -oic acid |
 | $-\text{CH}_3$ / $-\text{C}_2\text{H}_5$ | methyl / ethyl | meth- / eth- + -yl |
 
-**Recognise the type of compound from its name.** A name ending in -ane is an alkane, -ene an alkene, -ol an alcohol and -oic acid a carboxylic acid; the type can also be identified from a molecular or displayed formula.
+**Classifying from a name.** A name ending -ane is an alkane, -ene an alkene, -ol an alcohol, -oic acid a carboxylic acid; the molecular or displayed formula can also be read for the type.
 
-**Core: displayed formulae of five compounds.** Syllabus 11.2.1(a)–(d) requires naming and drawing the displayed formulae of methane, ethane, ethene, ethanol and ethanoic acid (a displayed formula shows every atom and every bond):
+**Core: displayed formulae of five compounds.** Syllabus 11.2.1(a)–(d) requires naming and drawing the displayed formulae of methane, ethane, ethene, ethanol and ethanoic acid (every atom and every bond shown):
 
 ~~~text
 methane
@@ -128,7 +239,7 @@ H-C-C-O-H
   H
 ~~~
 
-**Carboxylic acids with up to four carbon atoms (Supplement).** Names, molecular formulae and structural formulae of the four unbranched carboxylic acids:
+**Carboxylic acids with up to four carbon atoms (Supplement).** Names, molecular formulae and structural formulae:
 
 | Name | Molecular formula | Structural formula |
 |---|---|---|
@@ -167,7 +278,7 @@ H-C-C-C-C-O-H
   H H H
 ~~~
 
-**Core: displayed formulae of the products of the reactions in 11.4–11.7 (Syllabus 11.2.1(e)).** Syllabus 11.2.1(e) also requires naming and drawing the displayed formulae of **the products of the reactions stated in sections 11.4–11.7**. These products are exactly the answers examined in the sections that follow:
+**Core: displayed formulae of the products of the reactions in 11.4–11.7 (Syllabus 11.2.1(e)).** These products are exactly the answers examined in the sections that follow:
 
 ~~~text
 chloromethane — substitution of methane with chlorine (11.4)
@@ -206,35 +317,70 @@ H-C---C---O---Mg--O---C---C-H
   H                       H
 ~~~
 
-**Write both ethanoate salts in full.** The ethanoate ion $\text{CH}_3\text{COO}^-$ carries one negative charge: with $\text{Na}^+$ it gives $\text{CH}_3\text{COONa}$; with $\text{Mg}^{2+}$ or $\text{Ca}^{2+}$ it needs **two** ethanoate ions, written $(\text{CH}_3\text{COO})_2\text{Mg}$ and $(\text{CH}_3\text{COO})_2\text{Ca}$. In an answer, write **both the name and the formula** (Syllabus 11.7.1).
+**Write both ethanoate salts in full.** The ethanoate ion $\text{CH}_3\text{COO}^-$ carries one negative charge: with $\text{Na}^+$ it gives $\text{CH}_3\text{COONa}$; with $\text{Mg}^{2+}$ or $\text{Ca}^{2+}$ it needs **two** ethanoate ions, written $(\text{CH}_3\text{COO})_2\text{Mg}$ and $(\text{CH}_3\text{COO})_2\text{Ca}$. In an answer write **both the name and the formula** (Syllabus 11.7.1).
+
+**Example 1.** Name CH₃CH₂CH₂CH₃ and CH₂=CHCH₂CH₃ and explain each part. Reasoning: settle the ending, then count carbons and set the locant.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Butane: four carbons, single bonds only. But-1-ene: four carbons, a double bond starting at carbon 1.</p>
+</details>
+
+**Watch out:** numbering from the wrong end, and giving a molecular formula where a displayed formula is asked for.
 
 ## 11.3 Fuels
+
+**Introduction.** Petrol, natural gas and bitumen all come from petroleum and coal: materials burnt for energy.
+
+**Intuition.** A fuel is a stored-energy block. Where it fails: not every carbon compound burns — CO₂ already has its oxygen.
+
+**Example 1.** Which is a mixture of hydrocarbons, natural gas or petroleum? Why?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Petroleum holds hundreds of hydrocarbons; natural gas is mainly one compound, methane.</p>
+</details>
+
+**Watch out:** taking natural gas for pure methane, or coal for a hydrocarbon.
 
 ### 11.3.1 Fossil Fuels
 *Syllabus 11.3.1–4 (Core)*
 
-**Fossil fuels** are combustible substances formed from the remains of ancient organisms over millions of years of geological processes. The three main fossil fuels are:
+**Introduction.** Three fossil fuels — coal, natural gas, petroleum — whose origins and composition decide their use.
 
-- **Coal**: Formed from ancient plants through carbonisation under oxygen-free conditions; mainly composed of carbon
-- **Natural gas**: Main component is **methane ($\text{CH}_4$)** 
-- **Petroleum**: A complex **mixture of hydrocarbons** formed from the remains of ancient marine organisms
+**Intuition.** More hydrogen burns cleaner; more carbon leaves more carbon behind.
 
-**Hydrocarbons** are compounds containing **only carbon and hydrogen** atoms. Petroleum is exactly such a complex mixture, containing hundreds of different hydrocarbons.
+**Formal statement.** **Fossil fuels** are combustible substances formed from ancient remains over millions of years:
+
+- **Coal**: carbonised plants, mainly carbon
+- **Natural gas**: mainly **methane ($\text{CH}_4$)**
+- **Petroleum**: a complex **mixture of hydrocarbons** from marine organisms
+
+**Hydrocarbons** contain **only carbon and hydrogen**.
+
+**Example 1.** Write the equation for the complete combustion of methane.
+
+<details class="note">
+<summary>Answer</summary>
+<p>$\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$.</p>
+</details>
+
+**Watch out:** calling coal a mixture of hydrocarbons, or equating natural gas with methane.
 
 ### 11.3.2 Fractional Distillation — Physical Separation Using Boiling Point Differences
 *Syllabus 11.3.5 / 11.3.6 (Core)*
 
-**Fractional distillation** is a physical process that separates the components of petroleum (called **fractions**) based on their **differences in boiling points**. This is not a chemical reaction.
+**Introduction.** Petroleum enters as one mixture and leaves as fractions; no reaction happens, only condensation.
 
-**How the Fractionating Column Works**:
+**Intuition.** The column cools upwards: high boilers condense low down, low boilers high up. Where it fails: the height of condensation depends on both boiling point and the temperature band.
 
-Petroleum is first heated to about 400°C, causing most components to vapourise. The gaseous mixture enters a fractionating column (hottest at the bottom, coolest at the top). As the mixture of gases rises through the column, the temperature gradually decreases.
+**Formal statement.** **Fractional distillation** separates petroleum into **fractions** by **differences in boiling point**: a physical process, not a reaction. Petroleum is heated to about 400 °C and enters the column (hottest at the bottom, coolest at the top):
 
-- **Long-chain hydrocarbons with high boiling points**: Condense in the **lower part** of the column where they encounter cooler temperatures and are collected at the bottom
-- **Short-chain hydrocarbons with lower boiling points**: Continue rising to the **middle or upper parts** of the column before condensing
-- **Hydrocarbons with the lowest boiling points**: Remain gaseous all the way to the **top** of the column
+- Long chains with high boiling points condense in the **lower part** and are collected at the bottom
+- Short chains condense in the **middle or upper parts**
+- The lowest boilers stay gaseous to the **top**
 
-**Trends in Physical Properties from Bottom to Top of the Column**:
+**Trends in physical properties from bottom to top:**
 
 | Property | Bottom (Long Chains) | → | Top (Short Chains) |
 |----------|:-------------------:|:-:|:------------------:|
@@ -243,10 +389,25 @@ Petroleum is first heated to about 400°C, causing most components to vapourise.
 | Volatility | Low (hard to vaporise) | → | High (easily vaporised) |
 | Viscosity | High (thick) | → | Low (thin) |
 
-The origin of these trends lies in the **strength of the intermolecular forces**: longer hydrocarbon chains have stronger intermolecular forces, so more thermal energy (a higher temperature) is needed to overcome them and allow the molecules to enter the gas phase. Stronger intermolecular forces also mean that the liquid flows less easily, i.e. its viscosity is higher.
+The trends come from **intermolecular forces**: longer chains attract more strongly and need more energy to vaporise, and flow less easily.
+
+**Example 1.** A fraction collected at the top: what are its boiling point and viscosity?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Low boiling point and low viscosity: short chains with weak intermolecular forces.</p>
+</details>
+
+**Watch out:** calling it a chemical change, or thinking the hottest bottom holds the lowest boilers — the bottom collects the **highest** boiling fractions.
 
 ### 11.3.3 Uses of the Fractions
 *Syllabus 11.3.7 (Core)*
+
+**Introduction.** Not every fraction can go in a car: some are fuels, some chemical feedstock, some go under roads.
+
+**Intuition.** Short chains burn easily, middle chains serve as feedstock, long chains are viscous.
+
+**Step by step.** Carbon ranges and main uses:
 
 | Fraction | Carbon Range | Main Uses |
 |----------|:------------:|-----------|
@@ -259,27 +420,60 @@ The origin of these trends lies in the **strength of the intermolecular forces**
 | Lubricating Oil | $\text{C}_{35}-\text{C}_{50}$ | Lubricants, waxes, polishes |
 | Bitumen | $\text{C}_{50+}$ | Road surfacing |
 
+**Example 1.** Which fraction is chemical feedstock, and which is used for road surfacing?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Naphtha (C₆–C₁₄) is the feedstock; bitumen (C₅₀ and above) surfaces roads.</p>
+</details>
+
+**Watch out:** filing naphtha under fuels, or misplacing the ranges (naphtha C₆–C₁₄, bitumen C₅₀+).
+
 ## 11.4 Alkanes
+
+**Introduction.** Alkanes are the bulk of petrol and the least reactive family: they react with chlorine only in light.
+
+**Intuition.** All single, nearly non-polar bonds means no vulnerable spot; light must break a C—H first. Where it fails: it burns violently.
+
+**Example 1.** Distinguish combustion from substitution in one sentence.
+
+<details class="note">
+<summary>Answer</summary>
+<p>In combustion the carbon and hydrogen are oxidised to CO₂ and water; in substitution one C—H becomes C—Cl.</p>
+</details>
+
+**Watch out:** calling alkanes completely unreactive, or expecting substitution to give an alkene.
 
 ### 11.4.1 Structure and Stability of Alkanes
 *Syllabus 11.4.1 (Core)*
 
-Alkanes are the simplest organic compounds. **The bonding in alkanes is single covalent**: every C—C and C—H bond is a single bond, and each carbon atom forms four bonds. Alkanes are therefore **saturated hydrocarbons**.
+**Introduction.** C—C and C—H bonds are single, strong and nearly non-polar; those three facts explain alkanes.
 
-Since all bonds are **strong and of very low polarity**, alkanes are **generally unreactive** compounds. The name "paraffin" (from Latin *parum affinis*, meaning "little affinity") reflects this low reactivity.
+**Intuition.** Strong, non-polar bonds mean nothing is after their electrons. Where it fails: low reactivity is not zero.
+
+**Formal statement.** **The bonding in alkanes is single covalent**: every bond is single and each carbon makes four bonds, so alkanes are **saturated hydrocarbons**. Being **strong and of very low polarity**, they are **generally unreactive**; "paraffin" comes from Latin *parum affinis*, "little affinity".
+
+**Example 1.** How many C—H and C—C bonds are in propane, C₃H₈?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Eight C—H and two C—C: each carbon makes four bonds, so $3 \times 4 = 12$ bond ends and the two C—C bonds use four.</p>
+</details>
+
+**Watch out:** reading saturated as non-combustible, or forgetting that a C—C bond uses two bond ends.
 
 ### 11.4.2 Reactions of Alkanes
 *Syllabus 11.4.2 (Core)*
 
-Although alkanes are generally unreactive, two important reactions can occur under appropriate conditions:
+**Introduction.** Two reactions matter: combustion, the fuel route, and substitution, the route to new molecules.
 
-**Reaction 1 — Combustion**
+**Intuition.** Combustion breaks the molecule down; substitution swaps one H. Where it fails: both appear in the same question.
 
-Alkanes are excellent fuels because the oxidation of C—H and C—C bonds releases large amounts of energy. Complete combustion converts all carbon and hydrogen to $\text{CO}_2$ and $\text{H}_2\text{O}$:
+**Formal statement.** Alkanes are excellent fuels; complete combustion converts everything to $\text{CO}_2$ and $\text{H}_2\text{O}$:
 
 $$\text{C}_n\text{H}_{2n+2} + \left(\frac{3n+1}{2}\right)\text{O}_2 \rightarrow n\text{CO}_2 + (n+1)\text{H}_2\text{O}$$
 
-**For a Core answer, write the integer equation for a named alkane.** The general equation above has a fractional coefficient, and Core candidates are not expected to handle $n$. The exam asks for the balanced equation of a specific alkane (past paper: 0620/42 May/June 2025 Q6(c)):
+**For a Core answer, write the integer equation for a named alkane.** The general equation has a fractional coefficient and Core candidates are not expected to handle $n$ (past paper: 0620/42 May/June 2025 Q6(c)):
 
 | Alkane | Complete combustion |
 |---|---|
@@ -289,65 +483,113 @@ $$\text{C}_n\text{H}_{2n+2} + \left(\frac{3n+1}{2}\right)\text{O}_2 \rightarrow 
 
 > **Balancing order**: balance C first, then H, and finally O (count the O atoms on the right, then set the coefficient of $\text{O}_2$).
 
+**Example 1.** Write the balanced equation for the complete combustion of propane.
+
+<details class="note">
+<summary>Answer</summary>
+<p>$\text{C}_3\text{H}_8 + 5\text{O}_2 \rightarrow 3\text{CO}_2 + 4\text{H}_2\text{O}$, balancing C, then H, then O.</p>
+</details>
+
+**Watch out:** leaving a fractional coefficient such as 3.5 O₂, and forgetting to balance oxygen last.
+
 ### 11.4.3 Substitution with Chlorine
 *Syllabus 11.4.2 (Core)*
 
-**Reaction 2 — Substitution with Chlorine**
+**Introduction.** Methane and chlorine do nothing in the dark; in UV light the colour fades.
 
-Under **ultraviolet (UV) light**, alkanes react with chlorine in a substitution reaction:
+**Intuition.** Light supplies the starting energy. Where it fails: the light does not speed things up, it initiates.
+
+**Formal statement.** Under **ultraviolet (UV) light** alkanes react with chlorine by **substitution**:
 
 $$\text{CH}_4 + \text{Cl}_2 \xrightarrow{\text{UV}} \text{CH}_3\text{Cl} + \text{HCl}$$
 
-Products: **Chloromethane** and **hydrogen chloride**.
+Products: **chloromethane** and **hydrogen chloride**. **Substitution** means one atom or group is replaced by another; the syllabus requires **monosubstitution** products only. With excess chlorine further H atoms are replaced in turn.
+
+**Example 1.** How many monochloro products can propane give?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Two: 1-chloropropane and 2-chloropropane; the two end carbons are equivalent.</p>
+</details>
+
+**Watch out:** writing the equation without "UV", or calling substitution addition.
 
 ## 11.5 Alkenes
+
+**Introduction.** Ethene decolourises bromine water at once; ethane does not. One double bond is the whole difference.
+
+**Intuition.** A double bond is a half-open door. Where it fails: only one bond breaks, so the skeleton survives.
+
+**Example 1.** Give one test that distinguishes ethane from ethene.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Bromine water: ethene decolourises it; ethane shows no colour change.</p>
+</details>
+
+**Watch out:** writing "becomes paler" instead of no colour change.
 
 ### 11.5.1 Structure and Unsaturation of Alkenes
 *Syllabus 11.1.6 / 11.5.1 (Core)*
 
-The characteristic functional group of alkenes is the **carbon-carbon double bond ($\text{C}=\text{C}$)** , which is the key to understanding all the chemical properties of alkenes.
+**Introduction.** C=C is two pairs of electrons shared by two carbons; the extra bond is the way in for addition.
 
-**Structure of the double bond**: the two carbon atoms of the C=C group share **two pairs of electrons**, so the bonding includes a double carbon—carbon covalent bond. The second bond of the double bond is weaker, so in chemical reactions it breaks first while the single bond stays intact — this is the microscopic reason why **addition reactions** can occur.
+**Intuition.** The weaker half is spare. Where it fails: the double bond as a whole is still strong.
 
-**Definition of unsaturated**: a molecule contains at least one carbon–carbon bond that is not a single bond (for example a $\text{C}=\text{C}$ double bond or a $\text{C}\equiv\text{C}$ triple bond, an unsaturated bond). In an answer, state that it contains a carbon–carbon double bond (an unsaturated bond) or at least one C–C bond that is not a single bond. Alkenes are called **unsaturated hydrocarbons**; they also contain fewer hydrogen atoms than the corresponding alkanes ($\text{C}_n\text{H}_{2n}$ vs $\text{C}_n\text{H}_{2n+2}$), and "unsaturated" means that the double bond can accept additional atoms to become "saturated."
+**Formal statement.** The functional group is the **carbon-carbon double bond**: two carbons share **two pairs of electrons**; the second bond is weaker and breaks first while the single bond survives, which is why **addition** happens.
+
+**Unsaturated** means at least one carbon–carbon bond is not a single bond (a $\text{C}=\text{C}$ or $\text{C}\equiv\text{C}$); in an answer write "contains a carbon–carbon double bond (an unsaturated bond)". Alkenes are **unsaturated hydrocarbons** with fewer hydrogens than the matching alkane ($\text{C}_n\text{H}_{2n}$ against $\text{C}_n\text{H}_{2n+2}$).
+
+**Example 1.** Why are alkenes more reactive than alkanes? Answer in one sentence.
+
+<details class="note">
+<summary>Answer</summary>
+<p>The second bond of C=C is weaker and breaks first, allowing addition on both carbons.</p>
+</details>
+
+**Watch out:** omitting "carbon–carbon", or treating $\text{C}_n\text{H}_{2n}$ as alkenes only.
 
 ### 11.5.2 Manufacture of Alkenes — Cracking
 *Syllabus 11.5.2 / 11.5.3 (Core)*
 
-The **cracking** of alkanes (especially long-chain alkanes) is the main industrial method for producing alkenes. Cracking is carried out **using a high temperature and a catalyst** (the syllabus does not require the exact temperature or the name of the catalyst).
+**Introduction.** Petroleum holds almost no alkenes, yet plastics and ethanol need them: break long chains at high temperature — cracking.
 
-**Why these conditions**: breaking the alkane's C—C bonds needs energy, so a high temperature is needed, and a catalyst raises the rate of the breaking.
+**Intuition.** Breaking C—C needs heat and a catalyst; one cut gives an alkane and an alkene. Where it fails: a mixture forms.
 
-**The essence of cracking**: at high temperature the long alkane molecules break up into a **shorter-chain alkane and an alkene**:
+**Formal statement.** The **cracking** of long-chain alkanes, at **high temperature with a catalyst**, is the main industrial route to alkenes (the temperature and the catalyst's name are not required): energy breaks the C—C bond and the catalyst raises the rate. One cut gives a **shorter-chain alkane** and an **alkene**:
 
 $$\text{C}_{16}\text{H}_{34} \rightarrow \text{C}_8\text{H}_{18} + \text{C}_8\text{H}_{16}$$
 
-Sometimes hydrogen is also produced:
+Hydrogen is sometimes produced: $\text{C}_n\text{H}_{2n+2} \rightarrow \text{C}_n\text{H}_{2n} + \text{H}_2$.
 
-$$\text{C}_n\text{H}_{2n+2} \rightarrow \text{C}_n\text{H}_{2n} + \text{H}_2$$
+**Two purposes**: high-value short chains (C₅–C₁₀ petrol and alkenes are in demand) and alkenes themselves (scarce in petroleum).
 
-**Two reasons for cracking**:
-
-1. **To produce high-value short-chain products**: long-chain hydrocarbons obtained from fractional distillation are in limited demand, while short-chain hydrocarbons (the petrol fraction $\text{C}_5-\text{C}_{10}$, and alkenes as chemical feedstocks) are in high demand.
-2. **To produce alkenes**: natural petroleum contains very few alkenes, yet alkenes are valuable raw materials for manufacturing plastics (polymers), ethanol and other chemicals. Cracking is the deliberate route for producing alkenes.
-
-**The most important products of cracking are alkenes**, the basic raw materials of the chemical industry:
+**The most important products of cracking are alkenes**:
 
 | Alkene | Main uses |
 |------|---------|
 | Ethene ($\text{C}_2\text{H}_4$) | Manufacture of poly(ethene), ethanol, ethane-1,2-diol, etc. |
 | Propene ($\text{C}_3\text{H}_6$) | Manufacture of poly(propene), propanol, etc. |
 
-**Use a given product ratio.** If C₁₀H₂₂ cracks into ethene and one alkane in a 2:1 mole ratio, put 2C₂H₄ on the product side first. Subtract four C and eight H atoms to give C₆H₁₄. The balanced equation is C₁₀H₂₂ → 2C₂H₄ + C₆H₁₄.
+**When a product ratio is given.** If C₁₀H₂₂ is cracked to ethene and one alkane in the ratio 2:1, write 2C₂H₄ first; four carbons and eight hydrogens are used, leaving C₆H₁₄: C₁₀H₂₂ → 2C₂H₄ + C₆H₁₄.
+
+**Example 1.** C₁₂H₂₆ cracks to ethene and one alkane. Write the equation.
+
+<details class="note">
+<summary>Answer</summary>
+<p>$\text{C}_{12}\text{H}_{26} \rightarrow \text{C}_2\text{H}_4 + \text{C}_{10}\text{H}_{22}$: the carbons sum to 12 and hydrogen is conserved.</p>
+</details>
+
+**Watch out:** writing "ignition" as the condition, or claiming alkenes are the only product.
 
 ### 11.5.3 Distinguishing Saturated from Unsaturated — The Bromine Water Test
 *Syllabus 11.5.4 (Core)*
 
-This is an important and practical test, and the chemical principle behind it is worth understanding in depth.
+**Introduction.** Add a few drops of bromine water and see whether the colour survives.
 
-**Procedure**: Add **orange-red/reddish-brown** **bromine water ($\text{Br}_2(aq)$)** to the substance being tested.
+**Intuition.** The colour is $\text{Br}_2$; an alkene uses it up in addition. Where it fails: extraction of bromine into the organic layer is background, not the answer.
 
-**Exam answer (write it this way)**:
+**Formal statement.** **Procedure**: add **orange-red / reddish-brown** **bromine water ($\text{Br}_2(aq)$)**. **Exam answer (write it this way)**:
 
 | Substance | Observation | Conclusion |
 |---|---|---|
@@ -356,7 +598,7 @@ This is an important and practical test, and the chemical principle behind it is
 
 > **Do not write "the aqueous layer becomes paler".** The mark scheme awards "no colour change / remains orange". Writing "the aqueous layer becomes paler" is marked as an incorrect description.
 
-**Alkane (saturated)**: No reaction occurs, so the orange colour of the bromine water does not fade.
+**Alkane (saturated)**: no reaction, the orange colour does not fade. **Alkene (unsaturated)**: the **reddish-brown colour rapidly disappears**, becoming colourless.
 
 <details>
 <summary>Background (not for the answer): extraction of bromine</summary>
@@ -365,148 +607,243 @@ Bromine is more soluble in the alkane than in water, so after shaking it is **ex
 
 </details>
 
-**Alkene (unsaturated)**: The **reddish-brown colour of bromine water rapidly disappears**, becoming colourless.
-
-**Principle**: The double bond of the alkene undergoes an **addition reaction** with bromine molecules. Each of the two carbon atoms of the double bond adds one bromine atom, producing a colourless **dibromoalkane**:
+**Principle**: the double bond adds bromine, one Br on each carbon, giving a colourless dibromoalkane:
 
 $$\text{C}_2\text{H}_4 + \text{Br}_2 \rightarrow \text{C}_2\text{H}_4\text{Br}_2 \quad \text{1,2-dibromoethane (colourless)}$$
 
-The disappearance of colour is because $\text{Br}_2$ molecules (reddish-brown) are consumed and converted into colourless organic bromine compounds. This reaction is rapid and the visual change is distinct, making it the classic method for distinguishing saturated from unsaturated hydrocarbons.
+The colour goes because $\text{Br}_2$ molecules are consumed and converted into colourless organic bromides.
+
+**Example 1.** A gas leaves bromine water orange-red. What do you conclude, and what could the gas be?
+
+<details class="note">
+<summary>Answer</summary>
+<p>No colour change means saturated, so likely an alkane such as methane or ethane.</p>
+</details>
+
+**Watch out:** writing "the aqueous layer becomes paler" (the mark scheme accepts only no colour change / remains orange), or answering "it fades" with no observation or reason.
 
 ## 11.6 Alcohols
 
-Ethanol ($\text{CH}_3\text{CH}_2\text{OH}$ or $\text{C}_2\text{H}_5\text{OH}$) is one of the most important alcohols, with the hydroxyl ($-\text{OH}$) functional group.
+**Introduction.** Ethanol ($\text{CH}_3\text{CH}_2\text{OH}$ or $\text{C}_2\text{H}_5\text{OH}$) is the best-known alcohol, with a hydroxyl ($-\text{OH}$) group.
+
+**Intuition.** –OH likes water and the ethyl group likes oil. Where it fails: it is far from a universal solvent.
+
+**Example 1.** What is the functional group of ethanol and what does it give?
+
+<details class="note">
+<summary>Answer</summary>
+<p>The hydroxyl –OH: hydrogen bonding with water and the possibility of oxidation.</p>
+</details>
+
+**Watch out:** calling ethanol a hydrocarbon, or writing C₂H₅O and losing the hydroxyl H.
 
 ### 11.6.1 Methods of Producing Ethanol
 *Syllabus 11.6.1 (Core)*
 
-**Method 1: Fermentation**
+**Introduction.** Two routes: fermentation (renewable, slow) and hydration of ethene (industrial, fast).
 
-Fermentation is the traditional method of converting **renewable biological resources** (such as sugar cane, corn, grains) into ethanol. Its chemical essence is an **enzyme-catalysed reaction**.
+**Intuition.** One uses a biological catalyst at room conditions, the other a chemical catalyst at high temperature and pressure. Where it fails: neither is simply better.
 
-Glucose is converted to ethanol and carbon dioxide by **yeast** — the reaction is catalysed by enzymes secreted by the yeast:
+**Formal statement — Method 1: fermentation.** **Renewable biological resources** (sugar cane, corn, grains) are converted to ethanol by an **enzyme-catalysed reaction**: glucose gives ethanol and carbon dioxide under the enzymes of **yeast**:
 
-$$\text{C}_6\text{H}_{12}\text{O}_6 \xrightarrow{\text{yeast}, 25-35^\circ\text{C}, \text{anaerobic}} 2\text{C}_2\text{H}_5\text{OH} + 2\text{CO}_2$$
+$$\text{C}_6\text{H}_{12}\text{O}_6 \xrightarrow{\text{yeast, 25-35 °C, anaerobic}} 2\text{C}_2\text{H}_5\text{OH} + 2\text{CO}_2$$
 
-**Key conditions**:
-- **Temperature 25–35°C**: Enzymes have an optimal temperature range; too high a temperature denatures (deactivates) the enzyme proteins, while too low a temperature slows the reaction rate too much
-- **Anaerobic conditions (absence of oxygen)** : Under oxygen-free conditions, yeast converts sugar into ethanol through **anaerobic respiration** (under aerobic conditions, yeast performs aerobic respiration, producing $\text{CO}_2$ and $\text{H}_2\text{O}$, not ethanol)
-- **Yeast**: Provides the biological catalysts — enzymes
+**Key conditions**: **25–35 °C** (optimum for the enzymes); **anaerobic** conditions (with oxygen yeast gives CO₂ and water, not ethanol); **yeast** supplies the enzymes.
 
-**Method 2: Catalytic Addition of Steam to Ethene**
+**Method 2: hydration.** **Petrochemical feedstock** (ethene) is converted to ethanol by addition:
 
-This is an industrial method for converting **petrochemical feedstock** (ethene) into ethanol, utilising the addition reaction principle of alkenes:
+$$\text{C}_2\text{H}_4 + \text{H}_2\text{O} \xrightarrow{\text{acid catalyst, 300 °C, 60 atm}} \text{C}_2\text{H}_5\text{OH}$$
 
-$$\text{C}_2\text{H}_4 + \text{H}_2\text{O} \xrightarrow{\text{acid catalyst}, 300^\circ\text{C}, 60 \text{ atm}} \text{C}_2\text{H}_5\text{OH}$$
+**Key conditions**: **300 °C** and **6000 kPa / 60 atm**; an **acid catalyst**, typically phosphoric acid ($\text{H}_3\text{PO}_4$).
 
-**Key conditions**:
-- **300°C** and **6000 kPa / 60 atm**: the temperature and pressure needed for the reaction to take place at a useful rate
-- **Acid catalyst**: typically phosphoric acid ($\text{H}_3\text{PO}_4$)
+**Example 1.** A plant wants speed, purity and continuous operation. Which route, and under what conditions?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Hydration: 300 °C, 60 atm, phosphoric acid — purer and continuous, but the feedstock is non-renewable.</p>
+</details>
+
+**Watch out:** writing high temperature for fermentation, or giving 1 mol of ethanol per mole of glucose (it is 2 mol).
 
 ### 11.6.2 Combustion of Ethanol (as a Fuel)
 *Syllabus 11.6.2 / 11.6.3 (Core)*
 
-Ethanol is a liquid fuel that burns completely and cleanly:
+**Introduction.** Ethanol burns almost without smoke, so it is blended into petrol and used directly in some countries.
+
+**Intuition.** The molecule brings its own oxygen, yet still gives CO₂.
+
+**Formal statement.** Ethanol is a liquid fuel that burns completely and cleanly:
 
 $$\text{C}_2\text{H}_5\text{OH} + 3\text{O}_2 \rightarrow 2\text{CO}_2 + 3\text{H}_2\text{O}$$
 
-Applications of ethanol as a fuel include:
-- **Fuel additive**: Blended with petrol (e.g., E10 contains 10% ethanol, E85 contains 85% ethanol) to reduce exhaust emissions
-- **Alternative fuel**: In countries such as Brazil, ethanol is produced on a large scale from sugar cane and widely used as a vehicle fuel
+Applications: **fuel additive** (blended with petrol, E10 with 10% and E85 with 85% ethanol, to reduce emissions) and **alternative fuel** (Brazil, made from sugar cane).
 
-**Balance using the stated products.** If incomplete combustion of ethanol gives only CO and water, balance C and H first. The products contain five O atoms. Ethanol supplies one and 2O₂ supplies the other four: C₂H₅OH + 2O₂ → 2CO + 3H₂O.
+**When the products are given.** If ethanol burns to CO and water only: balance C and H, count the five O atoms in the products, one of which comes from ethanol, so 2O₂ supply the other four: $\text{C}_2\text{H}_5\text{OH} + 2\text{O}_2 \rightarrow 2\text{CO} + 3\text{H}_2\text{O}$.
+
+**Example 1.** Write the balanced equation for incomplete combustion of ethanol to CO and water.
+
+<details class="note">
+<summary>Answer</summary>
+<p>$\text{C}_2\text{H}_5\text{OH} + 2\text{O}_2 \rightarrow 2\text{CO} + 3\text{H}_2\text{O}$: ethanol brings one O, two O₂ supply the other four.</p>
+</details>
+
+**Watch out:** forgetting the 2 in front of O₂, or forgetting the oxygen inside ethanol.
 
 ### 11.6.3 Ethanol as a Solvent
 *Syllabus 11.6.3 (Core)*
 
-Because the ethanol molecule contains both a polar hydroxyl group (enabling miscibility with water) and a non-polar ethyl group (enabling dissolution of many organic substances), ethanol is an **excellent polar organic solvent**, widely used in:
-- Cosmetics, perfumes, and personal care products
-- Pharmaceutical preparations (tinctures)
-- Laboratory solvents
-- Disinfectants (70% ethanol solution has optimal bactericidal effect)
+**Introduction.** Perfume, tinctures and antiseptic swabs all use ethanol as a solvent.
 
----
+**Intuition.** One molecule with a polar –OH and a non-polar ethyl group. Where it fails: ionic solids dissolve poorly.
+
+**Formal statement.** Ethanol is an **excellent polar organic solvent** (a polar hydroxyl that mixes with water plus a non-polar ethyl group that dissolves organic substances), used in cosmetics and perfumes, pharmaceutical tinctures, laboratory solvents and disinfectants (70% works best).
+
+**Example 1.** Why is pure ethanol not used as the medical disinfectant?
+
+<details class="note">
+<summary>Answer</summary>
+<p>About 70% works best: water lets ethanol penetrate before the surface proteins are sealed.</p>
+</details>
+
+**Watch out:** calling ethanol universal; ionic solids such as sodium chloride barely dissolve in it.
 
 ## 11.7 Carboxylic Acids
+
+**Introduction.** Vinegar's sourness is ethanoic acid: far weaker than hydrochloric acid, yet enough to turn litmus red and fizz with carbonates.
+
+**Intuition.** A carboxylic acid is a skeleton plus –COOH; the –OH gives the acidity but the neighbouring C=O pulls on its electrons.
+
+**Example 1.** At the same concentration, which has the higher pH, ethanoic acid or hydrochloric acid?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Ethanoic acid: it ionises only partly, so $[\text{H}^+]$ is lower.</p>
+</details>
+
+**Watch out:** calling a carboxylic acid strong or non-ionising, and writing $\text{C}_2\text{H}_5\text{COOH}$.
 
 ### 11.7.2 Typical Reactions of Carboxylic Acids
 *Syllabus 11.7.1 (Core)*
 
-The syllabus requires three typical reactions, all reflecting the properties of carboxylic acids as **acids**:
+**Introduction.** With a metal, a base, a carbonate: all three are the acid behaving as an acid and all give a carboxylate salt.
 
-**(1) Reaction with Metals**
+**Intuition.** Acids give $\text{H}^+$: a metal releases hydrogen, a base gives water, a carbonate gives CO₂. Where it fails: fizzing shows only that the acid beats carbonic acid.
 
-Carboxylic acids react with reactive metals to form **carboxylate salts** and **hydrogen gas**:
+**Formal statement.** **(1) With metals**: a **carboxylate salt** and **hydrogen**:
 
 $$2\text{CH}_3\text{COOH} + \text{Mg} \rightarrow (\text{CH}_3\text{COO})_2\text{Mg} + \text{H}_2$$
-$$\text{Ethanoic acid} + \text{Magnesium} \rightarrow \text{Magnesium ethanoate} + \text{Hydrogen}$$
 
-**(2) Reaction with Bases**
-
-Carboxylic acids undergo **neutralisation** with bases to form **carboxylate salts** and **water**:
+**(2) With bases**: **neutralisation**, giving a **carboxylate salt** and **water**:
 
 $$\text{CH}_3\text{COOH} + \text{NaOH} \rightarrow \text{CH}_3\text{COONa} + \text{H}_2\text{O}$$
-$$\text{Ethanoic acid} + \text{Sodium hydroxide} \rightarrow \text{Sodium ethanoate} + \text{Water}$$
 
-**(3) Reaction with Carbonates**
-
-Carboxylic acids react with carbonates to form **carboxylate salts**, **carbon dioxide**, and **water**:
+**(3) With carbonates**: a **carboxylate salt**, **carbon dioxide** and **water**:
 
 $$2\text{CH}_3\text{COOH} + \text{Na}_2\text{CO}_3 \rightarrow 2\text{CH}_3\text{COONa} + \text{CO}_2 + \text{H}_2\text{O}$$
+
 $$2\text{CH}_3\text{COOH} + \text{CaCO}_3 \rightarrow (\text{CH}_3\text{COO})_2\text{Ca} + \text{CO}_2 + \text{H}_2\text{O}$$
-$$\text{Ethanoic acid} + \text{Sodium carbonate} \rightarrow \text{Sodium ethanoate} + \text{Carbon dioxide} + \text{Water}$$
-$$\text{Ethanoic acid} + \text{Calcium carbonate} \rightarrow \text{Calcium ethanoate} + \text{Carbon dioxide} + \text{Water}$$
 
-The salts formed are sodium ethanoate and calcium ethanoate; write both the name and the formula of the salt in an answer.
+The salts are sodium ethanoate and calcium ethanoate; write both the name and the formula. Fizzing with carbonates shows the acid is **stronger than carbonic acid**.
 
-This demonstrates that carboxylic acids are **stronger acids than carbonic acid** (acetic acid reacts with carbonates to release CO₂).
+**Example 1.** Write the equation for ethanoic acid with calcium carbonate and name the salt.
+
+<details class="note">
+<summary>Answer</summary>
+<p>$2\text{CH}_3\text{COOH} + \text{CaCO}_3 \rightarrow (\text{CH}_3\text{COO})_2\text{Ca} + \text{CO}_2 + \text{H}_2\text{O}$; the salt is calcium ethanoate.</p>
+</details>
+
+**Watch out:** giving water from a metal (metals give hydrogen), dropping the bracket in $(\text{CH}_3\text{COO})_2\text{Mg}$, and writing only the name or only the formula.
 
 ## 11.8 Polymers
+
+**Introduction.** Cling film, drinks bottles and nylon rope are polymers: many small molecules holding hands.
+
+**Intuition.** Monomers are beads, polymers necklaces. Where it fails: some polymerisations lose a small molecule at every join.
+
+**Example 1.** What is the repeat unit after ethene polymerises?
+
+<details class="note">
+<summary>Answer</summary>
+<p>$-\text{CH}_2-\text{CH}_2-$: the double bond opens into single bonds and nothing is lost.</p>
+</details>
+
+**Watch out:** treating monomer and repeat unit as one word, or reading $n$ as a number of carbons.
 
 ### 11.8.1 Basic Concepts of Polymerisation
 *Syllabus 11.8.1 (Core)*
 
-A **polymer** is a **large molecule** composed of many **repeat units** linked by chemical bonds, with molecular masses typically ranging from thousands to millions. The small starting molecules that form polymers are called **monomers**.
+**Introduction.** What is a polymer? A large molecule built from many repeat units; the starting molecules are monomers.
 
-$$\text{Number of monomers} \rightarrow \text{Polymer} + \text{possible small molecule by-products}$$
+**Intuition.** A chain may hold tens of thousands of units, so it behaves nothing like the monomer. Where it fails: chain lengths vary.
 
-The extent of polymerisation is expressed by the **degree of polymerisation ($n$)** , i.e., the number of monomer units in the polymer molecule.
+**Formal statement.** A **polymer** is a **large molecule** of many **repeat units** linked by chemical bonds; the small starting molecules are **monomers**.
 
-**Plastics** are materials made from polymers.
+$$\text{number of monomers} \rightarrow \text{polymer} + \text{possible small-molecule by-products}$$
+
+The number of units is the **degree of polymerisation ($n$)**; **plastics** are materials made from polymers.
+
+**Example 1.** In $[-\text{CH}_2-\text{CH}_2-]_n$, what are the monomer and $n$?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Monomer ethene; $n$ is the degree of polymerisation.</p>
+</details>
+
+**Watch out:** assuming polymers always (or never) give a by-product.
 
 ### 11.8.2 Addition Polymerisation
 *Syllabus 11.8.2 (Core)*
 
-**Definition and characteristics**: Monomer molecules contain C=C double bonds. During polymerisation, the **double bond opens**, and monomer molecules link together to form a long chain, **with no small molecule by-products**.
+**Introduction.** Ethene becomes white poly(ethene); the only change is double bond to single.
 
-**Formation of poly(ethene)** — the classic example:
+**Intuition.** Each monomer opens one C=C bond and joins a neighbour on each side; nothing is lost. Where it fails: substituents change the behaviour.
+
+**Formal statement.** Monomers contain C=C; the **double bond opens**, the monomers link into a long chain, and there are **no small-molecule by-products**. The classic example:
 
 $$n\ \text{CH}_2=\text{CH}_2 \rightarrow [-\text{CH}_2-\text{CH}_2-]_n$$
 
-- Monomer: **Ethene ($\text{C}_2\text{H}_4$)** 
+- Monomer: **ethene ($\text{C}_2\text{H}_4$)**
 - Repeat unit: $-\text{CH}_2-\text{CH}_2-$
-- Polymer: **Poly(ethene) / Polyethylene (PE)**
+- Polymer: **poly(ethene) / polyethylene (PE)**
+
+**Example 1.** Write the repeat unit for chloroethene, $\text{CH}_2=\text{CHCl}$.
+
+<details class="note">
+<summary>Answer</summary>
+<p>$[-\text{CH}_2-\text{CH}(\text{Cl})-]_n$: Cl hangs as a side group on one carbon (PVC).</p>
+</details>
+
+**Watch out:** keeping the double bond in the repeat unit, or writing $n$ inside the bracket.
 
 ### 11.8.4 Environmental Challenges of Plastics
 *Syllabus 11.8.3–5 (Core)*
 
-**Plastics are made from polymers.** The chemical stability, low density and durability of plastics are both an advantage (durability, corrosion resistance) and the cause of disposal problems:
-- **High chemical stability (non-biodegradable)**: strong bonds in the polymer backbone and no natural breakdown route mean plastics can persist for hundreds of years → landfill sites fill up and plastic accumulates in the oceans
-- **Low density and large volume**: plastics are easily carried by wind and water → large amounts end up in the ocean and are difficult to collect
-- **Burning chlorine-containing or carbon-based plastics**: PVC produces $\text{HCl}$ when burned, and burning with a limited supply of oxygen produces $\text{CO}$ → toxic gases are released
+**Introduction.** Durability is the virtue that makes plastic hard to get rid of: it lasts centuries.
 
-These properties lead to the following environmental challenges:
+**Intuition.** Strong backbone bonds and no natural breakdown route; light and bulky, it travels. Where it fails: not decomposing is enough to be a problem.
 
-**(1) Landfill**
-Plastics can persist in landfill sites for **hundreds of years** without decomposing, occupying valuable landfill space. Even partial degradation may release microplastics into soil and groundwater.
+**Formal statement.** **Plastics are made from polymers**:
 
-**(2) Accumulation in Oceans**
-Large quantities of plastic waste eventually reach the oceans. Marine animals (sea turtles, seabirds, fish) often mistake plastic for food and ingest it, leading to digestive tract blockages, starvation, and even death. In the ocean, plastics break down under sunlight, weathering, and wave action into **microplastics**, which enter the marine food chain.
+- **High chemical stability (non-biodegradable)**: strong backbone bonds, no breakdown route → landfill fills up and plastic accumulates in the oceans
+- **Low density and large volume**: carried by wind and water → ocean accumulation, hard to collect
+- **Burning chlorine-containing or carbon-based plastics**: PVC gives $\text{HCl}$, a limited oxygen supply gives $\text{CO}$ → toxic gases
 
-**(3) Formation of Toxic Gases from Burning**
-Burning plastics produces **toxic gases**. Chlorine-containing plastics such as PVC (polyvinyl chloride) produce **hydrogen chloride ($\text{HCl}$)** when burned, and plastics burned in a limited supply of oxygen produce **carbon monoxide ($\text{CO}$)**.
+**Step by step.** Three challenges: **landfill** (hundreds of years, microplastics entering soil and groundwater); **accumulation in oceans** (turtles, seabirds and fish swallow it, leading to blockages, starvation and death; it breaks into **microplastics** that enter the food chain); **toxic gases on burning** (**hydrogen chloride** from PVC, **carbon monoxide** with a limited oxygen supply).
+
+**Example 1.** Name the two toxic gases from burning plastics and their conditions.
+
+<details class="note">
+<summary>Answer</summary>
+<p>HCl from chlorine-containing plastics such as PVC; CO when oxygen is limited.</p>
+</details>
+
+**Watch out:** describing microplastics as dissolved chemicals (they are fragments), and assuming burning is clean.
 
 ## Organic Reaction Types at a Glance (exam review)
+
+**Introduction.** A dozen reactions so far; revision needs you to name the type of any reaction.
+
+**Intuition.** Watch the functional group: double bond gone = addition; H replaced = substitution; small to big = polymerisation; big to small = cracking; oxygen in = oxidation.
 
 | Reaction type | Reactants | Conditions | Products | Typical example |
 |---|---|---|---|---|
@@ -522,11 +859,22 @@ Burning plastics produces **toxic gases**. Chlorine-containing plastics such as 
 | **Cracking** | Long-chain alkane | High temperature + catalyst (name not required) | Short-chain alkane + alkene | C₁₀H₂₂ → C₈H₁₈ + C₂H₄ |
 | **Hydrogenation** | Alkene + H₂ | Ni catalyst (syllabus requirement) | Alkane | Vegetable oil → margarine |
 
-**Tip for identifying reaction types**: watch the **functional group changes** — double bond disappears = addition; H replaced by halogen = substitution; small molecules join into a big molecule = polymerisation; a big molecule splits into small ones = cracking; gain of oxygen/loss of hydrogen = oxidation.
+**Tip for identifying reaction types**: double bond disappears = addition; H replaced by halogen = substitution; small molecules joining = polymerisation; a big molecule splitting = cracking; gain of oxygen = oxidation.
+
+**Example 1.** Name the type: (1) C₂H₄ + Br₂ → C₂H₄Br₂; (2) C₁₀H₂₂ → C₈H₁₈ + C₂H₄.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1) Addition — the double bond opens and one Br adds at each carbon. (2) Cracking.</p>
+</details>
+
+**Watch out:** confusing esterification with neutralisation, and answering only "addition" without reagent or condition.
 
 ## ★ Topic 11 Summary of Core Ideas
 
-The knowledge system of organic chemistry can be summarised by the following framework:
+**Introduction.** One idea recurs: the functional group sets the chemistry, chain length sets the physical properties.
+
+**Intuition.** A map: bonding, series, reactions, polymers. Where it fails: some arrows run both ways.
 
 | Level | Core concept | Specific content |
 |------|---------|---------|
@@ -542,9 +890,20 @@ The knowledge system of organic chemistry can be summarised by the following fra
 | **Polymers** | Addition polymerisation of ethene | Poly(ethene) from ethene monomers: the C=C opens, no by-product (condensation polymerisation is Supplement) |
 | **Natural polymers** *(Supplement)* | Proteins (natural polyamides) | Built up from amino acid monomers |
 
+**Example 1.** Connect alkane → alkene → alcohol → carboxylic acid in one sentence.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Cracking, hydration, oxidation: each step changes only the functional group and keeps the skeleton.</p>
+</details>
+
+**Watch out:** reading the chain as one compulsory sequence of steps.
+
 ## Paper 2 / Paper 4 Question Types
 
 > Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+
+**Introduction.** The question forms are predictable: name, draw, classify, write the equation, give the observation.
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
@@ -564,22 +923,39 @@ The knowledge system of organic chemistry can be summarised by the following fra
 
 > Note: "not found in the paper bank" means no question of this type was found in the searched text of the current bank (6 Paper 2 papers, 17 Paper 4 papers); "—" means the cell is not listed or not found, not that the syllabus excludes it.
 
----
+**Example 1.** If a question says "state the observation", what would you write for the bromine-water test?
 
+<details class="note">
+<summary>Answer</summary>
+<p>For an alkene the reddish-brown colour rapidly disappears (decolourised); for an alkane, no colour change — never "becomes paler".</p>
+</details>
+
+**Watch out:** giving a conclusion with no observation, or omitting conditions.
 
 ---
 
 ## Appendix: Key Experimental Procedures for Organic Chemistry
 
+**Introduction.** Three experiments: bromine water, the copper-catalysed oxidation of ethanol (extension) and ethyl ethanoate.
+
+**Example 1.** What answer pattern do all three experiments share?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Observation, reason, conditions: the colour change, smell or oily drops; addition, oxidation or condensation; UV, concentrated H₂SO₄ or the tube held above the liquid.</p>
+</details>
+
+**Watch out:** giving the observation with no reason, or writing "faded" for two layers.
+
 ### A. Distinguishing Alkanes from Alkenes — The Bromine Water Test
 
 > **Extension (beyond the syllabus)**: this experiment uses cyclohexane ($\text{C}_6\text{H}_{12}$) and cyclohexene ($\text{C}_6\text{H}_{10}$) as examples. They are a **cycloalkane (alicyclic hydrocarbon)** and a **cycloalkene** respectively; their general formulae differ from those of the open-chain alkanes/alkenes (cycloalkanes $\text{C}_n\text{H}_{2n}$, cycloalkenes $\text{C}_n\text{H}_{2n-2}$) and they are not members of the syllabus homologous series (open-chain alkanes $\text{C}_n\text{H}_{2n+2}$, open-chain alkenes $\text{C}_n\text{H}_{2n}$). This is extension content; the test principle is the same.
 
-**Aim**: use the bromine water decolourisation reaction to distinguish alkanes from alkenes and understand the characteristic reaction of the unsaturated bond.
+**Introduction.** Two tubes, 2 cm³ each, 2–3 drops of bromine water, shake and compare.
 
-**Apparatus**: test tubes ×2, dropping pipette, bromine water
+**Intuition.** The colour is Br₂: an alkene uses it up; an alkane leaves it alone but bromine dissolves into the organic layer. Where it fails: fading is a reaction, two layers is extraction.
 
-**Reaction**: alkenes undergo **addition** with $\text{Br}_2$, decolourising bromine water; alkanes do not react with $\text{Br}_2$ in the absence of light.
+**Purpose**: use decolourisation to tell an alkane from an alkene. **Apparatus**: two test tubes, dropping pipette, bromine water. **Reaction**: the alkene adds $\text{Br}_2$ and decolourises the water; the alkane does not react in the dark.
 
 **Procedure**:
 
@@ -589,44 +965,55 @@ The knowledge system of organic chemistry can be summarised by the following fra
 | 2 | Add 2–3 drops of bromine water (orange-brown) to each tube and shake | Cyclohexane: **two layers**; upper (organic) layer turns **orange-red**, lower (aqueous) layer becomes paler (bromine is extracted into the organic layer; no reaction occurs) |
 | 3 | Observe and compare the colour changes | Cyclohexene: the orange-brown colour of the bromine water **fades immediately**; after shaking the liquid becomes colourless and clear |
 
-**Principle**:
-- The C=C double bond of the alkene opens and bromine atoms add across the double bond, forming a colourless dibromoalkane: $\text{C}_6\text{H}_{10} + \text{Br}_2 \rightarrow \text{C}_6\text{H}_{10}\text{Br}_2$
-- Alkanes do not undergo addition with bromine water, so the orange colour does not fade because of a reaction; however, bromine is more soluble in the organic layer, so after shaking it is extracted into the upper organic layer (orange-red) and the aqueous layer becomes paler. This agrees with 11.5.3.
+**Principle**: the alkene C=C opens and bromine adds at both ends, giving the colourless dibromoalkane ($\text{C}_6\text{H}_{10} + \text{Br}_2 \rightarrow \text{C}_6\text{H}_{10}\text{Br}_2$); an alkane does not add bromine, but bromine dissolves better in the organic layer, so after shaking it is extracted into the upper layer (orange-red) and the water pales — as in §11.5.3.
 
-**Note**: if an alkane + bromine water mixture is exposed to **UV light** for a long time, a substitution reaction occurs ($\text{C}_6\text{H}_{12} + \text{Br}_2 \xrightarrow{UV} \text{C}_6\text{H}_{11}\text{Br} + \text{HBr}$) and the colour of the bromine/bromine water fades as bromine is used up. But at room temperature away from light this reaction is extremely slow, in sharp contrast to the immediate reaction of alkenes.
+**Note**: left in **ultraviolet light** the mixture undergoes substitution ($\text{C}_6\text{H}_{12} + \text{Br}_2 \xrightarrow{UV} \text{C}_6\text{H}_{11}\text{Br} + \text{HBr}$) and the colour also fades; at room temperature in the dark this is very slow.
+
+**Example 1.** Upper layer orange-red, lower layer paler but not colourless. Conclusion?
+
+<details class="note">
+<summary>Answer</summary>
+<p>This is extraction, so the sample is a saturated hydrocarbon; with an alkene the aqueous layer would fade to colourless at once.</p>
+</details>
+
+**Watch out:** treating cyclohexane/cyclohexene as syllabus series members (they are extension examples with different general formulae).
 
 ### B. Oxidation of Ethanol — Formation of Ethanal and Ethanoic Acid (Extension, optional)
 
 > **Extension (optional).** The copper-catalysed oxidation, ethanal and related content in this section are not required by syllabus 11.7.2 (2026–2028); the syllabus requires only oxidation of ethanol by **acidified aqueous potassium manganate(VII)** and **bacterial oxidation** during vinegar production (see 11.7.3).
 
-**Aim**: observe the copper-catalysed oxidation of ethanol and verify that primary alcohols can be oxidised to aldehydes and acids.
+**Introduction.** A red-hot copper wire turns from black to bright and the liquid smells sharp; the copper is not used up.
 
-**Apparatus**: test tube, copper wire, Bunsen burner, ethanol, litmus paper
+**Intuition.** Copper becomes black CuO, oxidises ethanol and returns to copper: it ferries oxygen. Where it fails: as a catalyst, copper is absent from the overall equation.
+
+**Purpose**: observe the copper-catalysed oxidation of ethanol. **Apparatus**: test tube, copper wire, Bunsen burner, ethanol, litmus paper.
 
 **Procedure**:
-1. Coil one end of the copper wire into a spiral and heat it red-hot with a Bunsen burner
-2. Quickly plunge the red-hot wire into a test tube containing about 2 cm³ of ethanol (do not touch the liquid surface)
-3. Observe: the black $\text{CuO}$ on the wire surface turns **bright reddish-purple** in the ethanol vapour
-4. Repeat the heat-and-insert operation several times; smell the liquid in the tube (a pungent smell — ethanal)
-5. Test a small amount of the resulting liquid with damp litmus paper — it turns red (acidic — ethanoic acid has formed)
 
-**Reaction principles**:
+1. Coil one end of the copper wire and heat it to red heat
+2. Plunge the red-hot wire into a tube holding about 2 cm³ of ethanol (without touching the liquid)
+3. Observe: the black $\text{CuO}$ on the wire turns **bright pink-red** in the ethanol vapour
+4. Repeat the heat-and-plunge cycle several times and smell the liquid (a sharp smell — ethanal)
+5. Test a little of the liquid with moist litmus paper: it turns red (acidic — ethanoic acid has formed)
 
-Step 1 (heating): $2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$ (black)
+**Principle**: step 1 (heating) $2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$ (black); step 2 (oxidation) $\text{CH}_3\text{CH}_2\text{OH} + \text{CuO} \rightarrow \text{CH}_3\text{CHO} + \text{Cu} + \text{H}_2\text{O}$; overall $2\text{CH}_3\text{CH}_2\text{OH} + \text{O}_2 \xrightarrow{\text{Cu, }\Delta} 2\text{CH}_3\text{CHO} + 2\text{H}_2\text{O}$; further oxidation $2\text{CH}_3\text{CHO} + \text{O}_2 \rightarrow 2\text{CH}_3\text{COOH}$.
 
-Step 2 (oxidation): $\text{CH}_3\text{CH}_2\text{OH} + \text{CuO} \rightarrow \text{CH}_3\text{CHO} + \text{Cu} + \text{H}_2\text{O}$
+**Example 1.** Which step makes the wire black, and which makes it bright again?
 
-Overall: $2\text{CH}_3\text{CH}_2\text{OH} + \text{O}_2 \xrightarrow{\text{Cu, }\Delta} 2\text{CH}_3\text{CHO} + 2\text{H}_2\text{O}$
+<details class="note">
+<summary>Answer</summary>
+<p>Black: Cu is oxidised to CuO. Bright: CuO is reduced back to Cu while ethanol is oxidised.</p>
+</details>
 
-Further oxidation (by $\text{O}_2$ in air): $2\text{CH}_3\text{CHO} + \text{O}_2 \rightarrow 2\text{CH}_3\text{COOH}$
+**Watch out:** treating it as ethanol reacting with oxygen directly, or confusing ethanal with ethanoic acid.
 
 ### C. Esterification Experiment — Preparation of Ethyl Ethanoate
 
-**Aim**: prepare ethyl ethanoate by the esterification of ethanol with ethanoic acid and observe the fruity smell of the ester.
+**Introduction.** Acid, alcohol and concentrated sulfuric acid, heated; the vapour meets sodium carbonate solution and a fruity oil appears.
 
-**Reaction**: $\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \rightleftharpoons \text{CH}_3\text{COOC}_2\text{H}_5 + \text{H}_2\text{O}$
+**Intuition.** The acid catalyses and absorbs water; the carbonate removes unreacted acid and alcohol. Where it fails: the tube must stay above the liquid.
 
-**Apparatus**: test tube, Bunsen burner, clamp stand, delivery tube, saturated $\text{Na}_2\text{CO}_3$ solution
+**Purpose**: prepare ethyl ethanoate and note the ester smell. **Reaction**: $\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \rightleftharpoons \text{CH}_3\text{COOC}_2\text{H}_5 + \text{H}_2\text{O}$. **Apparatus**: test tubes, Bunsen burner, stand, delivery tube, saturated $\text{Na}_2\text{CO}_3$ solution.
 
 **Detailed procedure**:
 
@@ -638,20 +1025,19 @@ Further oxidation (by $\text{O}_2$ in air): $2\text{CH}_3\text{CHO} + \text{O}_2
 | 4 | Observe the surface of the liquid in the receiving tube | **Oily droplets** appear (ethyl ethanoate is less dense than water and floats on the surface) |
 | 5 | Smell the receiving liquid carefully (never inhale directly from the tube mouth!) | A **fruity smell** (characteristic of ethyl ethanoate) |
 
-**Key points**:
+**Key points — why collect over saturated $\text{Na}_2\text{CO}_3$ solution?** It neutralises unreacted ethanoic acid (so the ester smell can be noticed), dissolves ethanol, increases the density difference so the ester layer separates, and lowers the ester's solubility (salting-out).
 
-**Why use saturated $\text{Na}_2\text{CO}_3$ solution as the receiver?**
-- Neutralises unreacted ethanoic acid (removes the acidic smell so the ester can be smelled)
-- Dissolves ethanol (ethanol is very soluble in water and even more so in sodium carbonate solution)
-- Increases the density difference between ester and water, making the ester layer easier to separate
-- Reduces the solubility of the ester in water (salting-out effect)
+**Why does concentrated $\text{H}_2\text{SO}_4$ act as both catalyst and dehydrating agent?** As catalyst it supplies $\text{H}^+$ to activate the carboxyl group; as dehydrating agent it removes the water formed, shifting the equilibrium towards the ester (Le Chatelier).
 
-**Why does concentrated $\text{H}_2\text{SO}_4$ act as both catalyst and dehydrating agent?**
-- Catalyst: provides $\text{H}^+$ to activate the carboxyl group
-- Dehydrating agent: absorbs the water formed, shifting the equilibrium towards the ester (Le Chatelier's principle)
+**Why heat gently?** Ethanol boils at only 78 °C, so strong heating would drive off much of the ethanol and ethanoic acid; gentle heating keeps the reactants in contact in the liquid phase.
 
-**Why heat gently?**
-- Ethanol has a low boiling point (78°C); strong heating would vaporise large amounts of ethanol and ethanoic acid
-- Gentle heating keeps the reactants in the liquid phase in good contact
+**Example 1.** What if the delivery tube dips below the surface?
+
+<details class="note">
+<summary>Answer</summary>
+<p>On cooling the liquid is sucked back into the hot tube, which may crack it or lose product.</p>
+</details>
+
+**Watch out:** writing dilute acid, or describing the ester as a white precipitate (it is an oily layer on top).
 
 ---

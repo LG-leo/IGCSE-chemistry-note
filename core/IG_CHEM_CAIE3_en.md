@@ -1,6 +1,44 @@
-# Topic 3: Stoichiometry — Core Essentials
+## Cambridge IGCSE Chemistry 0620 — Chemistry from Scratch (Core Essentials)
 
 > **Section numbers and coverage:** Section numbers are internal labels; the italic text under each heading gives the 0620 syllabus clauses covered. The full section-to-clause table is at the start of `supplement/IG_CHEM_CAIE3_en.md`. This Core edition shares the numbering of the full Supplement edition and includes Core clauses only, so these sections are omitted (Supplement content; see the complete edition): **3.1.3 (empirical formula definition, Supp 3.1.5), 3.1.4 (deducing ionic formulae from charges or diagrams, Supp 3.1.6), 3.3.1–3.3.4 (the mole and molar gas volume, Supp 3.3.2–3.3.4) and 3.3.6–3.3.13 (stoichiometric calculations, titration, formula calculations, yield and purity, Supp 3.3.5–3.3.8)**. §3.1.5 keeps only the Core 3.1.4 material, and §3.1.6 only the microscopic meaning of coefficients. Gaps in section numbers are expected. The mole calculations in Appendices A and B are Supplement extension (an application of 3.3.7); Core candidates only need the procedure and the constant-mass test.
+
+---
+
+# TOPIC 3: Stoichiometry — From Scratch (Core Essentials)
+
+The Core edition does six things only: read a formula, turn a word equation into a balanced one with state symbols, use relative atomic and molecular masses, do a simple "coefficient × relative mass" proportion, recognise the two units of concentration, and follow two experiments. It involves no mole, no molar gas volume, no titration, no yield or purity — those belong to the Supplement.
+
+## Chapter Guide
+
+**This chapter answers these questions**
+
+1. What information is stored in a chemical formula, and how can a few letters and subscripts describe the composition of a substance?
+2. Why is hydrogen written H₂ and magnesium oxide written MgO? Where do those subscripts come from?
+3. When you write an equation, why may you change coefficients but never subscripts? And where do the state symbols go?
+4. Atoms are extremely light: what ruler do chemists use to compare their masses? Why do $A_r$ and $M_r$ carry no unit?
+5. Without the mole, can "coefficient × relative mass" alone tell you how much magnesium oxide 2.4 g of magnesium gives?
+
+**Prerequisites**
+
+- Atoms, elements, compounds and ionic charge — see Topic 2. This chapter uses them as an existing language.
+- Scaling a ratio and working with percentages.
+- Substituting two known quantities into one relationship to find a third.
+
+**After this chapter you can**
+
+1. Write a formula from a name, from an ion-count diagram or from a particle diagram, and say whether a formula reads as a molecular formula or a chemical formula.
+2. Turn a word equation step by step into a balanced equation with state symbols.
+3. State the reference of $A_r$ and calculate $M_r$ for a compound; know that $A_r$ and $M_r$ are dimensionless.
+4. Take a mass ratio from "coefficient × relative mass" and scale it by a known mass to find the mass of another substance.
+5. Recognise g/dm³ and mol/dm³ and explain that both are "per 1 dm³ of solution".
+
+**Study route**
+
+1. §3.1.1 and §3.1.2 build the language: formulae, molecular formulae, particle diagrams.
+2. §3.1.5 for balancing and state symbols; §3.1.6 for the microscopic meaning of the coefficients only.
+3. §3.2 relative mass: §3.2.1 why it is needed, §3.2.2 for $A_r$ and §3.2.3 for $M_r$, then §3.2.4 for mass-ratio calculations.
+4. §3.3.5 concentration units: g/dm³ and mol/dm³.
+5. Keep the question-type table and the one-page summary for self-checking; Appendices A and B are for understanding the experiments.
 
 ---
 
@@ -9,7 +47,11 @@
 ### 3.1.1 What a Chemical Formula Tells You
 *Syllabus 3.1.1 / 3.1.3 (Core)*
 
-A chemical formula describes the composition of a substance. It carries the following information:
+**Introduction.** Seeing CO₂ you can guess it means one carbon and two oxygens — but why not one oxygen and two carbons? And does the subscript 2 after O mean the oxygen in this substance is a molecule of oxygen? To answer these two questions properly, you first need to separate the layers of information that a single formula can carry.
+
+**Intuition.** A formula is a compressed file: unpack it and you find composition, counts, and sometimes a hint about connection. From NaCl you read sodium and chlorine but no molecule, because the ions repeat endlessly with no boundary. From C₂H₅OH you can count atoms *and* see an –OH attached to an ethyl group. How finely you write the formula decides how much you can unpack.
+
+**Formal statement.** A chemical formula describes the composition of a substance. It carries the following information:
 
 - **Qualitative information**: Which elements constitute the substance
 - **Quantitative information**: The ratio of the number of atoms of each element
@@ -18,7 +60,15 @@ A chemical formula describes the composition of a substance. It carries the foll
 
 This section introduces **molecular formulae** (Core 3.1.2).
 
+**Step by step.** Read a formula in four steps, each answering exactly one question:
+
+1. **Which elements?** Count the different element symbols; that is the qualitative information.
+2. **How many of each?** Read the subscripts (no subscript means 1); that is the quantitative information.
+3. **Is it a molecule or a continuous structure?** Write a molecular formula for a molecular substance, and the simplest ratio for an ionic lattice or a giant covalent network (NaCl, SiO₂).
+4. **Do the ion charges add to zero?** Multiply each ion's charge by its count and add: the total must be zero. At Core you only have to check this; deducing a formula from ion charges is Supplement 3.1.6.
+
 **Common formulae used in this chapter**:
+
 Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens — $\text{F}_2$, $\text{Cl}_2$, $\text{Br}_2$, $\text{I}_2$.
 
 | Substance | Formula |
@@ -28,7 +78,7 @@ Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens
 | methane | $\text{CH}_4$ |
 | ethanol | C₂H₆O gives the atom counts. C₂H₅OH also shows an –OH group bonded to the ethyl group. [Structural formulae, Supplement 11.1.7](https://www.cambridgeinternational.org/Images/697205-2026-2028-syllabus.pdf#page=31) |
 | ammonia | $\text{NH}_3$ |
-| hydrochloric acid | $\text{HCl}$ ([compare HCl(g) and HCl(aq)](#hcl-state-symbols)) |
+| hydrochloric acid | $\text{HCl}$ (for the difference between HCl(g) and HCl(aq) see §3.1.5) |
 | sulfuric acid | $\text{H}_2\text{SO}_4$ |
 | nitric acid | $\text{HNO}_3$ |
 | sodium hydroxide | $\text{NaOH}$ |
@@ -99,14 +149,7 @@ Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens
 
 **Core 3.1.3 · From a model or diagram.** Identify one molecule before counting. H–O–H has two H atoms and one O atom, giving H₂O. Omit a subscript of 1 and keep the actual counts in a molecular formula.
 
-**Core practice.** Give the element symbol and the formula of the elemental gas for hydrogen, oxygen and chlorine. Convert “hydrogen + chlorine → hydrogen chloride” to a balanced symbol equation.
-
-<details class="note">
-<summary>Answer</summary>
-<p>The symbols are H, O and Cl. The gas formulae are H₂, O₂ and Cl₂. H₂(g) + Cl₂(g) → 2HCl(g).</p>
-</details>
-
-**Core practice.** Each connected cluster is one molecule. In the diagram, @ represents carbon, o represents hydrogen, N represents nitrogen and O represents oxygen. Choose one cluster and deduce its molecular formula.
+**Example 1 (counting a model).** Each connected cluster represents one molecule, with @ for carbon, o for hydrogen, N for nitrogen and O for oxygen. Choose one cluster and deduce its molecular formula. Reasoning: fix the boundary of one molecule first, then count the atoms one by one, and write C before H.
 
 ~~~text
     A          B          C
@@ -119,21 +162,41 @@ o - @ - o  o - N - o  o - O - o
 
 <details class="note">
 <summary>Answer</summary>
-<p>Cluster A contains one carbon atom and four hydrogen atoms, giving CH₄. Cluster B contains one nitrogen atom and three hydrogen atoms, giving NH₃. Cluster C contains one oxygen atom and two hydrogen atoms, giving H₂O. A molecular formula retains the actual atom counts.</p>
+<p>Cluster A contains one carbon and four hydrogen atoms, giving CH₄. Cluster B contains one nitrogen and three hydrogen atoms, giving NH₃. Cluster C contains one oxygen and two hydrogen atoms, giving H₂O. A molecular formula retains the actual atom counts.</p>
 </details>
+
+**Core practice.** Give the symbols and elemental gas formulae for hydrogen, oxygen and chlorine. Convert “hydrogen + chlorine → hydrogen chloride” to a balanced symbol equation.
+
+<details class="note">
+<summary>Answer</summary>
+<p>The symbols are H, O and Cl. The gas formulae are H₂, O₂ and Cl₂. H₂(g) + Cl₂(g) → 2HCl(g).</p>
+</details>
+
+**Watch out:** do not count a bond as a second atom. In a molecule a line only shows which atoms are joined; it does not change the count, and reading CH₄ as "four hydrogens plus four bonds" is the classic slip. Another common error is writing a subscript of 1 (H₂O₁ or H₁O).
 
 ### 3.1.2 Molecular Formula
 *Syllabus 3.1.2 (Core)*
 
-**Definition**: A molecular formula indicates the **actual types and exact numbers of different atoms** in one molecule of a substance.
+**Introduction.** Saying "this gas contains carbon and oxygen" leaves you with carbon dioxide, carbon monoxide, or something else. To be precise you have to give the number of atoms of each kind in one molecule, and that is exactly what a molecular formula does.
+
+**Intuition.** A molecular formula is a receipt for a single unit: it counts what is inside one independent molecule. Its precondition is therefore that the substance really consists of discrete molecules. Glass, table salt and sand are not like that — they are continuous structures, so you cannot pick out "one molecule" and there is no molecular formula to write.
+
+**Formal statement.** **Definition**: A molecular formula indicates the **actual types and exact numbers of different atoms** in one molecule of a substance.
 
 The molecular formula answers the fundamental question: "In a single independent unit of this molecule, how many atoms of each type are present?"
 
 For example, if a molecule has the molecular formula $\text{C}_2\text{H}_6\text{O}$, it tells you:
+
 - The molecule is composed of three elements: C, H, and O
 - One molecule contains 2 carbon atoms, 6 hydrogen atoms, and 1 oxygen atom
 
-The molecular formula **presupposes that the substance exists as discrete molecules**. For covalently bonded substances that exist as molecules (such as water $\text{H}_2\text{O}$, methane $\text{CH}_4$, ethanol $\text{C}_2\text{H}_6\text{O}$), the molecular formula precisely describes the atomic composition of each molecule.
+**Step by step.** To decide whether a formula may be called a molecular formula, use three steps:
+
+1. Is the substance molecular? Covalent molecules (H₂O, CH₄, C₂H₆O) qualify; an ionic lattice such as table salt (NaCl) and a giant covalent structure (SiO₂) do not.
+2. Do the subscripts give the actual counts in one molecule? If yes, it is a molecular formula.
+3. Is there a finer way to write it? When there is (as in C₂H₅OH) it is called a condensed structural formula, because it also shows how the groups are joined.
+
+For a substance made of discrete molecules, the molecular formula gives the number of atoms of each element in one molecule. Ethanol has molecular formula $\text{C}_2\text{H}_6\text{O}$ and condensed structural formula $\text{C}_2\text{H}_5\text{OH}$.
 
 **Core practice.** True or false? Correct each false statement. (1) The molecular formula H₂O shows that one water molecule contains two H atoms and one O atom. (2) The molecular formula of sodium chloride is NaCl. (3) C₂H₅OH is the molecular formula of ethanol.
 
@@ -142,103 +205,161 @@ The molecular formula **presupposes that the substance exists as discrete molecu
 <p>(1) True — a molecular formula gives the actual type and number of atoms in one molecule. (2) False — NaCl is ionic with no discrete molecules; NaCl is its chemical formula, and 58.5 is the relative formula mass of one formula unit. (3) False — C₂H₅OH is a condensed structural formula; the molecular formula of ethanol is C₂H₆O.</p>
 </details>
 
+**Watch out:** do not call C₂H₅OH a molecular formula. It happens to contain the right number of atoms, but its purpose is to show how the groups are joined, so it is a condensed structural formula; where a molecular formula is asked for, write C₂H₆O. The reverse error is insisting that a molecular formula must be simplest: H₂O₂ must not be written HO.
+
 ### 3.1.5 The Information Hierarchy of Chemical Equations
 *Syllabus 3.1.4 (Core)*
 
-<a id="hcl-state-symbols"></a>
+**Introduction.** "Magnesium burns in oxygen to a white powder" is a sentence a child understands, yet it cannot tell you how much oxygen 2.4 g of magnesium needs. To make it calculable you must write 2Mg(s) + O₂(g) → 2MgO(s). The same event written in symbols carries quite different information.
 
-**From words to a balanced equation.** Magnesium + oxygen → magnesium oxide. Write Mg(s) + O₂(g) → MgO(s). Put 2 before MgO to balance oxygen, then put 2 before Mg to balance magnesium. The result is 2Mg(s) + O₂(g) → 2MgO(s), with two Mg and two O atoms on each side. Change the coefficients and keep the subscripts fixed. Use (l) for a liquid or melt and (aq) for a substance dissolved in water. HCl(g) is hydrogen chloride gas and HCl(aq) is hydrochloric acid.
+**Intuition.** An equation is a contract: inputs on the left, outputs on the right, the arrow is the reaction, and the coefficients say how many portions. The contract comes in four levels of detail — names only, formulae, balanced, with states. The higher the level, the more questions it can answer. Note that a "portion" counts particles, not grams; turning it into grams is the job of §3.2.4.
 
+**Formal statement.** **Core — From words to a balanced equation.** Magnesium + oxygen → magnesium oxide. Start with Mg(s) + O₂(g) → MgO(s). Put 2 before MgO and then before Mg. Change coefficients, not subscripts. Use (l) for liquid or molten material and (aq) for a substance dissolved in water; HCl(g) and HCl(aq) are different descriptions.
 
-A chemical equation is a **symbolic language** for representing chemical reactions, conveying information at progressively deeper levels:
+A chemical equation is a **symbolic language** for representing chemical reactions, conveying information at progressively deeper levels.
 
-**Level 1 — Word Equation**:
-Simply lists the names of reactants and products, with an arrow indicating the direction of the reaction. This is the crudest description, providing no quantitative information whatsoever. The format is:
+**Step by step.** Four levels of information, added one at a time:
+
+1. **Level 1 — Word Equation**: simply lists the names of reactants and products with an arrow for the direction. This is the crudest description and gives no quantitative information:
 
 $$\text{Reactant A} + \text{Reactant B} \rightarrow \text{Product C} + \text{Product D}$$
 
-**Level 2 — Symbol Equation (Unbalanced)**:
-Chemical names are replaced by chemical formulae. This provides information about the chemical composition of each substance but has not yet been balanced.
-
-**Level 3 — Balanced Symbol Equation**:
-**Coefficients** are placed before chemical formulae to ensure that **the total number of each type of atom is equal on both sides**. This is a direct mathematical expression of the **Law of Conservation of Mass**:
+2. **Level 2 — Symbol Equation**: chemical names are replaced by chemical formulae. This provides information about the chemical composition of each substance but has not yet been balanced.
+3. **Level 3 — Balanced Symbol Equation**: **coefficients** are placed before chemical formulae to ensure that **the total number of each type of atom is equal on both sides**. This is a direct mathematical expression of the **Law of Conservation of Mass**:
 
 $$\sum (\text{atoms of each element in reactants}) = \sum (\text{atoms of each element in products})$$
 
-**Level 4 — Complete Equation with State Symbols**:
-**State symbols** are added after each chemical formula:
+4. **Level 4 — Complete Equation with State Symbols**: write the state symbols into the equation.
+
+**Level 4 — Complete Equation with State Symbols**: **state symbols** are added after each chemical formula:
+
 - $(s)$ — solid
 - $(l)$ — liquid
 - $(g)$ — gas
 - $(aq)$ — aqueous solution
 
-State symbols are a syllabus skill. Include the correct symbols when the question or its mark scheme requires them; do not assume they are always a separately awarded mark. Follow the guidance for the particular item.
+State symbols are a syllabus skill. Include the correct symbols when the question or its mark scheme requires them; do not assume they are always a separately awarded mark. Follow the instruction and the scheme for the particular item.
 
-**Deducing an equation from given information**:
+**Step by step — deducing an equation from given information**:
+
 1. Write the reactants and products with their formulae
 2. Balance the equation by putting coefficients in front of the formulae
 3. Add the state symbols — $(s)$, $(l)$, $(g)$, $(aq)$ — given in the information
 
-**Example**: Solid calcium carbonate is heated and forms solid calcium oxide and carbon dioxide gas. Write the equation with state symbols.
-Formulae: $\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$ (already balanced: Ca 1, C 1, O 3 on each side).
-$\text{CaCO}_3(s) \rightarrow \text{CaO}(s) + \text{CO}_2(g)$
-
-**Core check.** Hydrogen burns in oxygen to give liquid water. Write the balanced equation with state symbols and count the hydrogen atoms on the right.
+**Example 1.** Heating solid calcium carbonate gives solid calcium oxide and carbon dioxide gas. Write the equation with state symbols. Reasoning: write the formulae, count atoms to balance, then add states from "solid heated, gas formed".
 
 <details class="note">
 <summary>Answer</summary>
-<p>2H₂(g) + O₂(g) → 2H₂O(l). The coefficient 2 multiplies the subscript 2, giving four hydrogen atoms on the right.</p>
+<p>Formulae: $\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$, already balanced with Ca 1, C 1 and O 3 on both sides. Adding states gives $\text{CaCO}_3(s) \rightarrow \text{CaO}(s) + \text{CO}_2(g)$.</p>
 </details>
 
-**Core practice · Equations and state symbols.**
+**Core practice.** Hydrogen burns in oxygen to form liquid water. Write the balanced equation with state symbols and state how many hydrogen atoms are on the right-hand side.
 
-1. Zinc reacts with dilute sulfuric acid to form zinc sulfate solution and hydrogen gas. Write the word equation, then the balanced symbol equation with state symbols.
-2. Dissolved silver nitrate and sodium chloride form a silver chloride precipitate. Sodium nitrate stays dissolved. Fill in the states in AgNO₃(…) + NaCl(…) → AgCl(…) + NaNO₃(…).
-3. Reduce 4Mg + 2O₂ → 4MgO to its smallest whole-number coefficients.
+<details class="note">
+<summary>Answer</summary>
+<p>2H₂(g) + O₂(g) → 2H₂O(l). The coefficient 2 multiplies the subscript 2, giving four hydrogen atoms.</p>
+</details>
+
+**Core practice — equations and state symbols.**
+
+1. Zinc reacts with dilute sulfuric acid to form zinc sulfate solution and hydrogen. Write the word equation and then the balanced symbol equation with states.
+2. Dissolved silver nitrate and sodium chloride form a silver chloride precipitate. Sodium nitrate stays dissolved. Add states to AgNO₃(…) + NaCl(…) → AgCl(…) + NaNO₃(…).
+3. Reduce the coefficients to the smallest whole numbers.
 
 <details class="note">
 <summary>Answers</summary>
 <p>1. Zinc + sulfuric acid → zinc sulfate + hydrogen. Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g).</p>
 <p>2. AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq). The precipitate is a solid.</p>
-<p>3. Divide every coefficient by 2 to give 2Mg + O₂ → 2MgO.</p>
+<p>3. Divide all coefficients by 2 to give 2Mg + O₂ → 2MgO.</p>
 </details>
 
-The May/June 2026 Paper 42 general guidance accepts chemically correct multiples and fractions unless an item specifies otherwise. [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_ms_42.pdf#page=4)
+The general guidance accepts chemically correct multiples or fractions unless the item specifies otherwise. [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_ms_42.pdf#page=4)
+
+**Watch out:** balancing by changing subscripts. Turning O₂ into O to "make it balance" changes the substance itself. The second frequent error is a misplaced or missing state symbol: it goes after the formula, in brackets, in lower case; "(aq)" is not "(AQ)" and not "(l)". The third is confusing (aq) with (l): a copper(II) sulfate solution is (aq), and only a molten substance is (l).
 
 ### 3.1.6 The Dual Meaning of Coefficients in Chemical Equations
 *Syllabus 3.1.4 (Core)*
 
-Coefficients in a chemical equation carry a **microscopic meaning**: The ratio of the number of atoms/molecules/ions involved in the reaction
+**Introduction.** Do the numbers in 2H₂ + O₂ → 2H₂O count molecules or grams? At Core level they count **particles**: two hydrogen molecules react with one oxygen molecule to give two water molecules. Converting to grams needs relative mass (§3.2.4), and the "mole ratio" wording belongs to the Supplement and is not required at Core.
 
----
+**Intuition.** A coefficient behaves like a mixing ratio: one measure of rice to two of water becomes here "two measures of hydrogen to one of oxygen". A ratio speaks about the number of measures, not how heavy each one is. Where the analogy fails: in a reaction the "measure" must apply to every substance at once; you cannot multiply hydrogen by 2 alone.
+
+**Formal statement.** Coefficients in a chemical equation carry a **microscopic meaning**: the ratio of the number of atoms/molecules/ions involved in the reaction.
+
+**Step by step.** Reading a coefficient as a number of portions, in three steps:
+
+1. Check that the equation is balanced (the same number of each atom on both sides).
+2. Read the coefficients and give them as the **smallest whole numbers** (4Mg + 2O₂ → 4MgO should be written 2Mg + O₂ → 2MgO).
+3. Say it as "so many portions to so many": 2Mg + O₂ → 2MgO is two portions of magnesium to one of oxygen to two of magnesium oxide.
+
+**Example 1.** In 2Mg + O₂ → 2MgO, if 4 magnesium atoms react completely, how many oxygen molecules are used and how many magnesium oxide particles form? Reasoning: read the coefficients as counts, then scale up in the same ratio.
+
+<details class="note">
+<summary>Answer</summary>
+<p>The 2:1:2 ratio doubles to give two O₂ molecules and four MgO particles.</p>
+</details>
+
+**Watch out:** reading a coefficient as a mass. The 2 in 2Mg + O₂ → 2MgO is not "2 g". Another error is leaving an unbalanced multiple in place: write the smallest whole-number ratio in your answer unless the question states otherwise.
 
 ## 3.2 Relative Masses of Atoms and Molecules
+
+**Introduction.** A carbon atom is far too light, about 2 × 10⁻²³ g, while the best laboratory balance reads 0.0001 g. Since atoms cannot be weighed one at a time, chemists had to find another way to weigh them: not in grams, but against each other.
+
+**Watch out:** taking a relative mass for grams. $A_r$ and $M_r$ are ratios with no unit; they are never followed by g or by g/mol (g/mol is a molar mass, which belongs to the Supplement).
 
 ### 3.2.1 Why Do We Need "Relative Mass"?
 *Syllabus 3.2.1 (Core)*
 
-Atoms are extraordinarily tiny particles, and their absolute masses are far too small to be used conveniently in chemical calculations. Chemists therefore chose a **reference standard** and built up a **relative scale**.
+**Introduction.** To state the mass of one atom in grams you end up with a string of decimals starting at 10⁻²³. Such numbers are hard to remember and hard to compare. The question chemists really wanted to ask was: how many times heavier is a magnesium atom than a carbon atom?
 
+**Intuition.** Instead of saying "I am 1.7 m and he is 1.6 m", you can say "I am a little taller than him". One shared ruler gives you a usable number. The ruler chemists chose is one twelfth of the mass of a carbon-12 atom. Where the analogy fails: height has a unit, and relative mass deliberately has none, because it is only a ratio.
 
+**Formal statement.** Atoms are extraordinarily tiny particles, and their absolute masses are far too small to be used conveniently in chemical calculations. Chemists therefore chose a **reference standard** and built up a **relative scale**.
+
+**Step by step.** This scale rests on three conventions:
+
+1. **The reference**: one twelfth of the mass of a carbon-12 atom.
+2. **A multiple only**: each relative mass says how many times heavier than the reference it is, so it has no unit.
+3. **One shared reference for everyone**: because the reference is common, two relative masses can be divided or added directly — which is what the rules of §3.2.2 and §3.2.3 rest on.
+
+**Example 1.** One Mg atom has mass 3.99 × 10⁻²³ g and one ¹²C atom has mass 1.99 × 10⁻²³ g. Find $A_r$ for magnesium. Reasoning: $A_r$ compares a mass with one twelfth of a carbon-12 atom, so divide the carbon mass by 12 to get the reference.
+
+<details class="note">
+<summary>Answer</summary>
+<p>The reference is 1.99 × 10⁻²³ ÷ 12 = 1.66 × 10⁻²⁴ g, so $A_r(\text{Mg}) = 3.99 \times 10^{-23} \div 1.66 \times 10^{-24} = 24.0$, with no unit.</p>
+</details>
+
+**Watch out:** treating a relative mass as a measured absolute mass. It is only a ratio, so it compares atoms with each other and never gives grams.
 
 ### 3.2.2 Relative Atomic Mass ($A_r$)
 *Syllabus 3.2.1 (Core)*
 
-**Definition.** The relative atomic mass, $A_r$, of an element is the abundance-weighted average mass of its isotopes compared with one twelfth of the mass of one carbon-12 atom.
+**Introduction.** On the periodic table chlorine has $A_r$ = 35.5. But chlorine atoms come as 35 and 37 only — so why is the value 35.5, a number in between?
+
+**Intuition.** Natural chlorine is not one kind of atom: about 75% is ³⁵Cl and about 25% is ³⁷Cl. The relative atomic mass is that weighted average. Analogy: if 75% of a class is 1.6 m tall and 25% is 1.8 m, the class average is 1.65 m. Where the analogy fails: atoms are not "averaged" physically; the weighted average is a bookkeeping device, and the isotope masses used are relative isotopic masses, not absolute masses.
+
+**Formal statement.** **Definition.** An element's relative atomic mass, $A_r$, is the abundance-weighted average mass of its isotopes compared with one twelfth of the mass of one carbon-12 atom.
 
 $$A_r \text{ of an element} = \frac{\text{the average mass of one atom of the element}}{\frac{1}{12} \times \text{the mass of one atom of }^{12}\text{C}}$$
 
 **Four critical aspects of this definition**:
 
-**(1) Reference.** Use one twelfth of the mass of one carbon-12 atom.
+**(1) Reference.** Use one twelfth of the mass of a carbon-12 atom as the reference.
 
-**(2) Weighted average (calculation: Supplement 2.3.4).** Aᵣ is a weighted average of dimensionless relative isotopic masses $m_i$, not an average with a mass unit. For an abundance of 75% set the percentage number $p_i$ to 75 or the fraction $f_i$ to 0.75. Use mass numbers only as stated approximations.
+**(2) Weighted average (Supplement 2.3.4 calculation).** Aᵣ is a weighted average of dimensionless relative isotopic masses $m_i$. For an abundance of 75% set the percentage number $p_i$ to 75 or the fraction $f_i$ to 0.75. Use a mass number only as a stated approximation.
 
 $$A_r = \frac{\sum_i m_i p_i}{100} = \sum_i m_i f_i$$
 
-**(3) $A_r$ is Dimensionless**: Because it is a ratio of two masses, the units "cancel out." However, **numerically**, the $A_r$ value is equal at this precision to "the mass (in grams) of 1 mole of atoms of that element" — this coincidence is the cornerstone of the mole concept.
+**(3) $A_r$ is dimensionless**: because it is a ratio of two masses, the units "cancel out". However, **numerically**, the $A_r$ value equals at this precision "the mass (in grams) of 1 mole of atoms of that element" — this coincidence is the cornerstone of the mole concept.
 
-**(4) Mass number.** The sum of protons and neutrons may approximate the relative mass of a specified isotope, not the element's weighted Aᵣ.
+**(4) Mass number.** The mass number (protons + neutrons) may approximate the relative mass of a specified isotope, not the element's weighted Aᵣ.
+
+**Step by step.** At Core you must do two things: state the reference, and substitute abundances into the weighted average given above.
+
+1. Write the denominator of the definition: one twelfth of the mass of a carbon-12 atom.
+2. Multiply each isotope's relative isotopic mass (use the mass number when the question gives it as an approximation) by its abundance.
+3. Add the terms; divide by 100 for percentages, or read the answer directly for fractions.
+4. The result has no unit; round as the question asks.
 
 **Core practice.** Fill in the blanks: the Aᵣ of an element is the ______ mass of its isotopes compared with ______ of the mass of one $^{12}\mathrm{C}$ atom. Aᵣ has ______ units. If Aᵣ(Cl) = 35.5, find Mᵣ(Cl₂).
 
@@ -247,34 +368,51 @@ $$A_r = \frac{\sum_i m_i p_i}{100} = \sum_i m_i f_i$$
 <p>Weighted average (average); one twelfth (1/12); no. Mᵣ(Cl₂) = 2 × 35.5 = 71, also unitless.</p>
 </details>
 
+**Watch out:** confusing a mass number with an element's $A_r$. For magnesium the mass number 24 and $A_r$ ≈ 24 happen to agree; chlorine has isotopes of 35 and 37 and neither is 35.5. Another error is mixing fraction and percentage abundances, using 0.75 in one term and 75 in another and dividing them all by 100.
+
 ### 3.2.3 Relative Molecular Mass ($M_r$)
 *Syllabus 3.2.2 (Core)*
 
-For example, Aᵣ(Cl) = 35.5, Mᵣ(Cl₂) = 71 and the relative formula mass of NaCl is 58.5. These numbers are unitless.
+**Introduction.** If $A_r$ tells you how heavy one atom is, where does the relative mass of the H₂O molecule come from? You cannot look it up: there is no "water" row in the periodic table.
 
+**Intuition.** A molecule is a combination of atoms, so its relative mass is the sum of the parts: 2 × 1 + 16 = 18. The addition works because relative masses are multiples of one shared ruler, and multiples can be added. Where the analogy fails: NaCl also adds up as 23 + 35.5 = 58.5, yet it contains no molecules, so the name "relative molecular mass" is not accurate there; the correct name is relative formula mass.
 
-**Definition**:
+**Formal statement.** **Definition**:
 
 $$M_r \text{ of a molecule} = \sum A_r \text{(of all atoms in the molecule)}$$
 
 This is a direct application of the **Additivity Principle**: the total relative mass of a whole equals the sum of the relative masses of its parts.
 
-**Important Conceptual Distinctions**:
+For example, Aᵣ(Cl) = 35.5, Mᵣ(Cl₂) = 71 and the relative formula mass of NaCl is 58.5. These numbers are unitless.
 
-- **Relative Molecular Mass ($M_r$)**: Strictly applies to substances that **exist as discrete molecules** held together by covalent bonds. Examples: $\text{H}_2\text{O}$, $\text{CO}_2$, $\text{CH}_4$.
-- **Relative Formula Mass (also denoted $M_r$)**: Used for substances that **do not exist as discrete molecules**, such as ionic compounds ($\text{NaCl}$, $\text{MgO}$) and giant covalent structures ($\text{SiO}_2$); metals are usually described by $A_r$. The calculation method is identical (summing the $A_r$ of all constituent atoms), but the term "molecular" is avoided because no discrete molecular entities exist in the substance.
+**Important conceptual distinctions**:
 
-**Core practice.** Calculate the relative formula mass of Ca(NO₃)₂ using Ca = 40, N = 14 and O = 16.
+- **Relative Molecular Mass ($M_r$)**: strictly applies to substances that **exist as discrete molecules** held together by covalent bonds, e.g. $\text{H}_2\text{O}$, $\text{CO}_2$, $\text{CH}_4$.
+- **Relative Formula Mass (also denoted $M_r$)**: used for substances that **do not exist as discrete molecules**, such as ionic compounds ($\text{NaCl}$, $\text{MgO}$), metals, and giant covalent structures ($\text{SiO}_2$). The calculation is identical (summing the $A_r$ of all constituent atoms), but the term "molecular" is avoided because no discrete molecular entities exist in the substance.
+
+**Step by step.** Three steps give the relative mass of a formula:
+
+1. Count the atoms of each element in the formula; a subscript after a bracket multiplies the whole group (Ca(OH)₂ holds two OH groups).
+2. Look up $A_r$ for each element (use the values the question gives).
+3. Multiply and add; leave the result without a unit.
+
+**Core practice.** Find the relative formula mass of Ca(NO₃)₂ using Ca = 40, N = 14, O = 16.
 
 <details class="note">
 <summary>Answer</summary>
-<p>Mᵣ = 40 + 2 × (14 + 3 × 16) = 164. The relative formula mass is unitless.</p>
+<p>Mᵣ = 40 + 2 × (14 + 3 × 16) = 164, unitless.</p>
 </details>
+
+**Watch out:** forgetting the bracket. Computing Ca(OH)₂ as 40 + 16 + 1 = 57 loses one OH group. Another frequent error is mixing a coefficient with a subscript: the 2 in 2H₂O is a coefficient and does not change $M_r$, which refers to one formula unit only.
 
 ### 3.2.4 Simple Proportional Calculations of Reacting Masses (Core Level)
 *Syllabus 3.2.3 (Core, no mole concept)*
 
-Without introducing the mole concept, simple proportional calculations can be performed using the **Law of Conservation of Mass** and **relative masses**.
+**Introduction.** You can now work out an $M_r$. Given 2.4 g of magnesium and plenty of oxygen, how much magnesium oxide forms — without using the mole at all?
+
+**Intuition.** Yes. In 2Mg + O₂ → 2MgO the coefficient ratio is 2:2, two portions of Mg to two portions of MgO. One portion of Mg has 24 mass units and one portion of MgO has 40, so the mass ratio is 2 × 24 : 2 × 40 = 48 : 80. Give it 2.4 g and you scale all three terms by 1/20. Analogy: a recipe of three cups of flour to one of water can be halved. Where the analogy fails: the "portion" here must be the coefficient times the relative mass; it cannot be invented.
+
+**Formal statement.** Without introducing the mole concept, simple proportional calculations can be performed using the **Law of Conservation of Mass** and **relative masses**.
 
 The core idea is: the ratio of coefficients in a chemical equation equals the **ratio of the numbers of particles** of each substance. If the mass of one reactant is known, it can be converted into a "number of portions" using $A_r$ or $M_r$, and then the coefficient ratio can be used to calculate the masses of other substances.
 
@@ -282,24 +420,35 @@ The basis of this dimensional analysis is:
 
 $$\text{(relative mass of A)} \times \text{(coefficient of A)} \propto \text{(actual mass of A)}$$
 
-**Example.** The equation $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$ fixes the masses in proportion:
+This proportional relationship originates from **Dalton's Atomic Theory** (Extension, optional; background beyond the syllabus): chemical reactions involve the rearrangement of atoms; atoms themselves are indestructible, and the mass of each type of atom remains unchanged before and after the reaction.
+
+**Step by step.** Three steps:
+
+1. Write the balanced equation and confirm the coefficients.
+2. Compute "coefficient × relative mass" to get the mass ratio of each substance.
+3. Scale the known mass to the substance asked for.
+
+**Example 1.** Find the reacting mass ratio of the three substances in $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$. Reasoning: multiply each coefficient by its relative molecular mass and tabulate the results.
 
 | Mass ratio | H₂ | O₂ | H₂O |
 |---|---:|---:|---:|
 | Coefficient × relative molecular mass | 2 × 2 = 4 | 1 × 32 = 32 | 2 × 18 = 36 |
 
-4.0 g H₂ needs 32 g O₂ and forms 36 g H₂O. With 2.0 g H₂, apply the same scale factor $2.0 \div 4 = 0.50$ to all three terms. The masses are 2.0 g H₂, 16 g O₂ and 18 g H₂O.
+<details class="note">
+<summary>Answer</summary>
+<p>The mass ratio is 4 : 32 : 36. With 4.0 g H₂, 32 g O₂ reacts and 36 g H₂O forms; a factor of 0.50 turns it into 16 g of oxygen and 18 g of water. Total mass is conserved: 4 + 32 = 36.</p>
+</details>
 
-**Core practice.** MgCO₃(s) → MgO(s) + CO₂(g). How much MgCO₃ is needed to make 5.0 g MgO? Use relative formula masses 84 and 40, respectively. [Oct/Nov 2019 0620/23 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w19_qp_23.pdf#page=4)
+**Core practice.** MgCO₃(s) → MgO(s) + CO₂(g). Find the mass of MgCO₃ needed to form 5.0 g MgO. The relative formula masses are 84 and 40. [Oct/Nov 2019 0620/23 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w19_qp_23.pdf#page=4)
 
 <details class="note">
 <summary>Answer</summary>
-<p>The 1:1 coefficients give a mass ratio of 84:40. The required mass of MgCO₃ is 5.0 × 84 ÷ 40 = 10.5 g, the value used in the options.</p>
+<p>1:1 coefficients give a mass ratio of 84:40, so m(MgCO₃) = 5.0 × 84 ÷ 40 = 10.5 g, the option in the original question.</p>
 </details>
 
-**Mass on a balance.** In the Topic 6 flask experiment, CO₂ leaves the flask, so the mass of the flask and its contents on the balance falls. Include the escaped CO₂ when accounting for total mass. [Topic 6, Setup B](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE6_en.md#L120)
+**Mass on a balance.** In the Topic 6 experiment CO₂ leaves the flask, so the balance reading falls. Include the escaped CO₂ in the total mass. [Topic 6, apparatus B](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE6_en.md#L136)
 
----
+**Watch out:** using the ratio of relative molecular masses instead of the ratio of coefficient × relative mass. Where every coefficient is 1, as in MgCO₃ → MgO + CO₂, either ratio works; in 2Mg + O₂ → 2MgO a bare 24:40 would miss the 2 in front of MgO. Another error is reading the balance as the total mass of the reactants: once gas escapes the reading falls, and conservation of mass requires you to count the escaped CO₂ as part of the products.
 
 ## 3.3 The Mole and the Avogadro Constant
 
@@ -308,6 +457,25 @@ $$\text{(relative mass of A)} \times \text{(coefficient of A)} \propto \text{(ac
 ### 3.3.5 Concentration of Solutions: Two Expressions and Their Conversion
 *Syllabus 3.3.1 (Core)*
 
+**Introduction.** Are two cups of sugary water equally sweet? Saying "10 g of sugar was added" is not enough without knowing how much water. Concentration says how much solute sits in a unit volume of solution, and at Core you only have to recognise its two units.
+
+**Intuition.** Concentration is a price per litre: volume in the denominator, solute in the numerator. The same solution can be priced by mass (g/dm³) or by amount (mol/dm³). Where it fails: the denominator is the volume of the *solution*, not of the solvent; "per dm³ of solution" is not "per 100 g of water".
+
+**Formal statement.** Concentration describes how much solute is dissolved in a given volume of solution.
+
+**(1) Mass concentration (g/dm³)**: the unit $\text{g/dm}^3$ gives the solute mass in grams per 1 dm³ of solution.
+
+**(2) Molar concentration (mol/dm³)**: the unit $\text{mol/dm}^3$ gives the amount of solute in moles per 1 dm³ of solution.
+
+**On dm³ and cm³**: $1 \text{ dm}^3 = 1 \text{ L}$ (litre) and $1 \text{ dm}^3 = 1000 \text{ cm}^3$; $\text{mol/L}$ is numerically identical to $\text{mol/dm}^3$.
+
+**Step by step.** Four steps for recognising a unit:
+
+1. Look at what follows the slash: **/dm³** means "per 1 dm³ of solution".
+2. Look at what precedes it: g is a mass, mol is an amount of substance — that is the only difference between the two units.
+3. Rule out other spellings such as kg, cm³ or g/L: at Core only g/dm³ and mol/dm³ count.
+4. Check that the volume is in dm³: if the question gives cm³, divide by 1000 ($250\text{ cm}^3 = 0.250\text{ dm}^3$).
+
 **Core practice.** Which two of g, mol, cm³, g/dm³ and mol/dm³ can be units of concentration?
 
 <details class="note">
@@ -315,14 +483,14 @@ $$\text{(relative mass of A)} \times \text{(coefficient of A)} \propto \text{(ac
 <p>g/dm³ gives the solute mass per unit volume of solution. mol/dm³ gives the moles of solute per unit volume.</p>
 </details>
 
-Concentration describes how much solute is dissolved in a given volume of solution.
-
 **Core practice.** What does “/dm³” mean in each unit?
 
 <details class="note">
 <summary>Answer</summary>
-<p>g/dm³: the mass of solute in grams per 1 dm³ (1 L) of solution. mol/dm³: the amount of solute in moles per 1 dm³ of solution. Both refer to a volume of solution, not a volume of solvent.</p>
+<p>g/dm³: the mass in grams of solute in each 1 dm³ (1 L) of solution. mol/dm³: the amount in moles of solute in each 1 dm³ of solution. Both express the quantity per 1 dm³ of solution, not per dm³ of solvent.</p>
 </details>
+
+**Watch out:** substituting 250 cm³ as 250 into a "per dm³" statement, which is a thousand times too large; and taking the volume of water for the volume of solution ("made up to 250 cm³" is not "250 cm³ of water added"). Also, mol/dm³ is not a unit of amount of substance: it describes a concentration.
 
 ## Paper 2 / Paper 4 Question Types (Core only)
 
@@ -351,6 +519,13 @@ Concentration describes how much solute is dissolved in a given volume of soluti
 - Reacting mass ratio = coefficient × relative mass; Core calculations do not use moles.
 - Concentration units: g/dm³ (mass of solute per dm³ of solution) and mol/dm³ (amount of solute per dm³ of solution); 1 dm³ = 1000 cm³.
 
+**Mixed self-test.** (1) In 2Mg + O₂ → 2MgO, how much magnesium ($A_r$ = 24) is needed to form 0.80 g of MgO ($M_r$ = 40)? (2) Write 250 cm³ as dm³ and say what "/dm³" means in g/dm³.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1) The mass ratio is 2 × 24 : 2 × 40 = 48:80, so m(Mg) = 0.80 × 48 ÷ 80 = 0.48 g. (2) 250 cm³ = 0.250 dm³, and g/dm³ is the solute mass in grams per 1 dm³ of solution.</p>
+</details>
+
 ---
 
 ## Appendix: Key Experimental Procedures for Stoichiometry (Supplement Extension)
@@ -362,7 +537,6 @@ Concentration describes how much solute is dissolved in a given volume of soluti
 ### A. Determining the Empirical Formula — Synthesis of Magnesium Oxide (Supplement 3.3.7 application)
 
 Include the lid consistently in the mass measurements.
-
 
 **Aim.** Estimate oxygen taken up from air by mass change and determine the empirical formula of MgO. The sample gains mass because oxygen enters it. Conservation of mass applies when you include the reacting gas as well as the contents of the crucible.
 
@@ -420,14 +594,13 @@ $$\text{Empirical formula} = \text{MgO}$$
 **Apparatus**: crucible, pipeclay triangle, Bunsen burner, balance, desiccator
 
 **Procedure**:
+
 1. Weigh the empty crucible: $m_1$
 2. Add about 3–5 g of blue $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ crystals and weigh total $m_2$
 3. Heat gently with a small flame (blue crystals → white powder), guarding against splashing
 4. Once completely white, cool in a desiccator to room temperature (prevents anhydrous $\text{CuSO}_4$ absorbing moisture from the air)
 5. Weigh total $m_3$
 6. Heat, cool and reweigh until successive masses agree to the precision of the balance. Use the final constant mass for m₃.
-
-<a id="hydrate-calculation"></a>
 
 **Worked example, from raw masses to x.**
 
@@ -442,12 +615,14 @@ $$\text{Empirical formula} = \text{MgO}$$
 Use the constant mass, 21.730 g. The masses are 3.190 g of anhydrous CuSO₄ and 1.800 g of water. With the 0620 periodic table (Cu = 64, S = 32, O = 16), M(CuSO₄) = 160 g/mol and M(H₂O) = 18 g/mol. Thus x = (1.800 ÷ 18) ÷ (3.190 ÷ 160) ≈ 5.02. With the water-only assumption and ordinary weighing uncertainty, infer x = 5 and CuSO₄·5H₂O. If the question gives other Aᵣ values, use those.
 
 **Calculation**:
+
 - $m_{\text{crystals}} = m_2 - m_1$
 - $m_{\text{anhydrous CuSO}_4} = m_3 - m_1$
 - $m_{\text{H}_2\text{O}} = m_{\text{crystals}} - m_{\text{anhydrous CuSO}_4}$
 - $x = \frac{n_{\text{H}_2\text{O}}}{n_{\text{CuSO}_4}} = \frac{m_{\text{H}_2\text{O}}/18}{m_{\text{anhydrous CuSO}_4}/160}$ (table values for this example; supplied values take priority).
 
 **Common errors**:
+
 - Insufficient heating — water of crystallisation not fully driven off → $m_{\text{anhydrous}}$ too large → $x$ too small
 - Not cooled in a desiccator — anhydrous $\text{CuSO}_4$ absorbs moisture from the air → $m_{\text{anhydrous}}$ too large → $x$ too small
 - Heating too strongly causes $\text{CuSO}_4$ to decompose (forming CuO and $\text{SO}_3$) → $m_{\text{anhydrous}}$ too small → $x$ too large
@@ -470,5 +645,12 @@ Use the constant mass, 21.730 g. The masses are 3.190 g of anhydrous CuSO₄ and
 ### C. Note on the Electrolysis of Water
 
 Gas tests identify hydrogen and oxygen during water electrolysis (Topic 4). At equal temperature and pressure, the ideal 2:1 gas volume ratio gives the mole ratio. Combining it with the molar masses gives a hydrogen-to-oxygen mass ratio of 1:8. Distinguish identifying each gas from measuring an accurate gas volume ratio.
+
+**Mixed self-test — crystallisation water (Core: read the procedure only).** Why should the crucible be cooled in a desiccator rather than in air once it is completely white?
+
+<details class="note">
+<summary>Answer</summary>
+<p>Anhydrous copper(II) sulfate would take up water from the air again, making the measured anhydrous mass too large; a desiccator prevents this.</p>
+</details>
 
 ---
