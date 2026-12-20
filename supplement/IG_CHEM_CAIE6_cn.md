@@ -204,7 +204,7 @@ The **chain for every factor**: a change in concentration, pressure or surface a
 
 <details class="note">
 <summary>参考答案 / Answer</summary>
-<p>(a) 38/40 = 0.95 cm³/s。(b) 0–20 s（24/20 = 1.2 cm³/s）。(c) 盐酸浓度下降（单位体积粒子数减少，碰撞频率降低），大理石表面也逐渐减少；反应物耗尽后速率为 0。(d) 0.25 g ≈ 0.0025 mol \text{CaCO}₃，完全反应生成约 60 cm³ \text{CO}₂（盐酸足量），平台升至 60 cm³。(e) 初始更陡、更早到达平台，最终体积仍为 48 cm³（大理石仍为限量试剂）。(f) 生成气体体积（\text{CO}₂）；气体注射器；不用排水法，因为 \text{CO}₂ 略溶于水，会使测得的体积和最终读数偏小。</p>
+<p>(a) 38/40 = 0.95 cm³/s。(b) 0–20 s（24/20 = 1.2 cm³/s）。(c) 盐酸浓度下降（单位体积粒子数减少，碰撞频率降低），大理石表面也逐渐减少；反应物耗尽后速率为 0。(d) 0.25 g ≈ 0.0025 mol CaCO₃，完全反应生成约 60 cm³ CO₂（盐酸足量），平台升至 60 cm³。(e) 初始更陡、更早到达平台，最终体积仍为 48 cm³（大理石仍为限量试剂）。(f) 生成气体体积（CO₂）；气体注射器；不用排水法，因为 CO₂ 略溶于水，会使测得的体积和最终读数偏小。</p>
 <p>(a) 38/40 = 0.95 cm³/s. (b) 0–20 s (24/20 = 1.2 cm³/s). (c) Acid concentration falls (fewer particles per unit volume and lower collision frequency) and the marble surface is also used up; the rate falls to zero when the limiting reactant is exhausted. (d) 0.25 g ≈ 0.0025 mol CaCO₃ gives about 60 cm³ of CO₂ (acid in excess), so the plateau rises to 60 cm³. (e) A steeper start and an earlier plateau, with the same final 48 cm³ (marble still limiting). (f) Volume of gas (CO₂); gas syringe; collection over water is unsuitable because CO₂ is slightly soluble and the measured volume would be low.</p>
 </details>
 
