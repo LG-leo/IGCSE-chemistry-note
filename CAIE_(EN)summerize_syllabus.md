@@ -412,50 +412,58 @@ Decide by **whether a new substance forms**. A physical change only alters the s
 
 # VIII. The Periodic Table
 
-## 8.1 Structure and Principles of the Periodic Table
+## 8.1 Arrangement of Elements (Core 8.1.1–8.1.5; Supplement 8.1.6)
 
-Elements are arranged in **periods** and **groups** in order of **increasing atomic (proton) number**.
+Elements are arranged in **periods** (rows) and **groups** (columns) in order of **increasing proton number (atomic number)**. **Period number = number of occupied electron shells**; for main groups I–VII, **group number = number of outer-shell electrons**.
 
-**Across a Period (left to right)**: **Metallic character decreases**, **non-metallic character increases**.
+**Across a period (left → right)**: metallic character decreases, non-metallic character increases.
 
-**Down a Group**: Elements in the same group have the **same number of outer shell electrons**, therefore **similar chemical properties**.
+**Down a group (top → bottom)**: elements share the same number of outer-shell electrons → similar chemical properties (explain using electronic configuration); each step adds a shell, so atomic radius increases and shielding increases, making the outer electron easier to lose (more metallic), while non-metals gain electrons less readily.
 
-- For main-group atoms in Groups I–VII, the group number gives the outer-shell electron count. Work out the charge of a common simple ion from electron loss or gain, as in Mg²⁺ and Cl⁻.
-- The number of occupied electron shells = the period number
+**Group number and simple ion charge**: I → +1; II → +2; III → +3; V → −3; VI → −2; VII → −1 (electrons gained or lost to reach a full outer shell).
 
-## 8.2 Group I — The Alkali Metals
+**Predicting from position**: period gives the number of shells and group the number of outer electrons → metal/non-metal, ion charge, oxide acidity/basicity, reaction tendency; give a sensible range for numerical properties.
 
-Li, Na and K are relatively soft metals. Down the group, melting point decreases and reactivity increases. Density generally increases, with K less dense than Na.
+**Supplement 8.1.6**: given a data table or graph for some elements of a group, arrange by atomic number, decide whether the property increases, decreases or shows an anomaly, then extrapolate to the missing member; compare two specific elements using the values given.
 
-Why reactivity increases: Atomic radius increases, the outer electron is further from the nucleus and less tightly held, making it easier to lose.
+## 8.2 Group I — The Alkali Metals (Core 8.2.1–8.2.2)
 
-## 8.3 Group VII — The Halogens
+Li, Na and K are relatively soft metals. Down the group: **melting point decreases, density generally increases, reactivity increases** (K at 0.86 g/cm³ is slightly less dense than Na at 0.97 g/cm³ — an individual anomaly in the given data). With water they form H₂ and the metal hydroxide, becoming more vigorous from Li to K (Na often melts into a moving ball; K is more vigorous and may give a lilac flame).
 
-Trends down the group: **Density increases, reactivity decreases, colour deepens**
+## 8.3 Group VII — The Halogens (Core 8.3.1–8.3.4)
 
-- Fluorine: pale yellow gas
-- Chlorine: pale yellow-green gas
-- Bromine: red-brown liquid
-- Iodine: grey-black solid
+Halogens are **diatomic non-metals** (Cl₂, Br₂, I₂). Down the group: **density increases, reactivity decreases, colour deepens**.
 
-**Displacement reactions**: A more reactive halogen will displace a less reactive halogen from its compound.
+**Appearance at r.t.p. (8.3.2)**:
+- Chlorine Cl₂: pale yellow-green gas
+- Bromine Br₂: red-brown liquid
+- Iodine I₂: grey-black solid
 
-$$\text{Cl}_2 + 2\text{Br}^- \rightarrow 2\text{Cl}^- + \text{Br}_2$$
+(F₂ data and I₂ sublimation are extension.)
 
-Why reactivity decreases: Atomic radius increases, making it harder to gain an additional electron.
+**Displacement reactions (8.3.3)**: a more reactive halogen displaces a less reactive halogen from its halide solution.
 
-## 8.4 Transition Elements
+$$\text{Cl}_2(aq) + 2\text{Br}^-(aq) \rightarrow 2\text{Cl}^-(aq) + \text{Br}_2(aq) \quad \text{(colourless → orange-yellow/brownish-yellow)}$$
 
-**Characteristics**:
+$$\text{Cl}_2 + 2\text{I}^- \rightarrow 2\text{Cl}^- + \text{I}_2 \quad \text{(colourless → brownish-yellow/brown)} \qquad \text{Br}_2 + 2\text{I}^- \rightarrow 2\text{Br}^- + \text{I}_2 \quad \text{(orange-yellow → dark brown)}$$
+
+**Predicting other Group VII elements (8.3.4)**: lower members are solids, darker in colour, denser, and weaker oxidising agents (e.g. At₂, Ts₂).
+
+Why reactivity decreases: atomic radius increases, so the nucleus attracts an additional electron less strongly.
+
+## 8.4 Transition Elements (Core 8.4.1; Supplement 8.4.2)
+
+**Core 8.4.1 — four properties**:
 1. High density
 2. High melting points
-3. **Form coloured compounds**
-4. Often act as **catalysts**
-5. **Variable oxidation states** (e.g., $\text{Fe}^{2+}$ and $\text{Fe}^{3+}$)
+3. Form coloured compounds
+4. Often act as catalysts as elements and in compounds (e.g. Fe in the Haber process, V₂O₅ in the Contact process)
 
-## 8.5 Noble Gases (Group VIII)
+**Supplement 8.4.2**: transition element ions can have **variable oxidation numbers**, including iron(II) and iron(III) (Fe²⁺, Fe³⁺).
 
-**Full outer electron shell** (He: 2; Ne, Ar, Kr, Xe, Rn: 8), therefore **extremely unreactive**, existing as **monatomic gases**.
+## 8.5 Noble Gases (Group VIII) (Core 8.5.1)
+
+**Full outer electron shells** (He: 2; Ne, Ar, Kr, Xe, Rn: 8), so they are **extremely unreactive** and exist as **monatomic gases**. Explain using electronic configuration: with a full outer shell they neither lose nor gain electrons readily, need not share electrons in covalent bonds, and have only weak intermolecular forces between atoms.
 
 ---
 

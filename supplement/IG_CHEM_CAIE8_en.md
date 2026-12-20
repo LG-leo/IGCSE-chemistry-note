@@ -1,10 +1,29 @@
-# TOPIC 8: The Periodic Table — A Deep Dive
+# TOPIC 8: The Periodic Table — A Deep Dive (Full Edition)
+
+> **Section-to-syllabus map:** Section numbers in these notes are internal labels in content order and do not always match the syllabus clause numbers; the italic label under each heading also gives the clauses covered. Core/Supplement status follows the 0620 (2026–2028) syllabus (Core 8.1.1–8.1.5, 8.2.1–8.2.2, 8.3.1–8.3.4, 8.4.1, 8.5.1; Supplement 8.1.6, 8.4.2).
+>
+> | Section | Syllabus clause |
+> |---|---|
+> | 8.1 opening, 8.1.1 | 8.1.1, 8.1.3, 8.1.4 (Core) |
+> | 8.1.2 | 8.1.2 (Core) |
+> | 8.1.3 | 8.1.4 (Core) |
+> | 8.1.4 | 8.1.5 (Core) + 8.1.6 (Supp) |
+> | 8.2 opening | 8.2.1–8.2.2 (Core); identifying group trends is 8.1.6 (Supp) |
+> | 8.2.1–8.2.3 | 8.2.1 (Core); reaction with water at the end of 8.2.3 is additional |
+> | 8.2.4 | No separate clause (extension/optional) |
+> | 8.3.1 | 8.3.1 (Core) |
+> | 8.3.2 | 8.3.2 (Core) + 8.3.1(a) (Core); F₂, sublimation, m.p./b.p. are extension |
+> | 8.3.3 | 8.3.1(b) (Core); the F₂ end-point is extension |
+> | 8.3.4 | 8.3.3–8.3.4 (Core) |
+> | 8.4 opening, 8.4.2, 8.4.4 | 8.4.1 (Core) |
+> | 8.4.1, 8.4.5 | No separate clause (background extension); 8.4.5 deepens 8.4.1(a)(b) |
+> | 8.4.3 | 8.4.2 (Supp) |
+> | 8.5.1–8.5.2 | 8.5.1 (Core) |
+> | 8.5.3 | No separate clause (extension/optional) |
 
 ---
 
 ## Study sequence
-
-> The subsection numbers in these notes (e.g. §8.2.3) are internal numbering and do not always match syllabus clause numbers; the syllabus clause(s) each section covers are given in the italic note immediately below its heading.
 
 1. **Core · Locate an element, then deduce a property.** Use proton number, period and group to find the element. For a common simple ion, work out how many electrons are lost or gained before writing its charge.
 2. **Core · Compare groups and predict a reaction.** Recall the appearances of Cl₂, Br₂ and I₂ at r.t.p. and the general trends in Groups I and VII. For displacement, compare the incoming halogen with the halogen in the halide ion. Learn the characteristic properties of transition elements and the full outer shell of noble gases. Helium’s full shell has two electrons.
@@ -39,12 +58,26 @@ This pattern originates from the tendency of atoms to achieve the **stable noble
 
 - **Transition Elements (Extension, optional)**: Located in the d-block in the middle of Periods 4, 5, and 6. Their valence electrons include not only the outermost s electrons but also the d electrons of the penultimate shell, giving them unique properties (see Section 8.4).
 
+**Core practice — position, period, group and ion charge.** (a) An element has 16 protons. Which period and group is it in? (b) How many electrons does it gain to form a simple ion, and what is the ion charge? (c) What is the common charge of cations formed by Group II elements? (d) Why do elements in the same group have similar chemical properties?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) 16 electrons give 2,8,6: three shells → Period 3, six outer electrons → Group VI. (b) Six outer electrons: it gains two electrons to reach a full outer shell, forming X²⁻ with charge −2. (c) +2 (e.g. Mg²⁺, Ca²⁺). (d) Elements in the same group have the same number of outer-shell electrons, so they gain or lose electrons in the same way and have similar chemical properties.</p>
+</details>
+
 ### 8.1.2 Periodic Trends: The Gradual Shift from Left to Right
 *Syllabus 8.1.2 (Core)*
 
 The change from **metallic to non-metallic character** is the most important horizontal trend in the periodic table: going from left to right across a period, elements become **less metallic and more non-metallic**.
 
 **Extension (optional):** The **boundary** between metals and non-metals roughly follows the diagonal line B–Si–As–Te–At (boron, silicon, arsenic, tellurium, astatine); this is a simplified line, and elements near it such as Ge and Sb are also often classed as metalloids. Elements near the boundary often have **both metallic and non-metallic properties** (metalloids, with intermediate properties and often semiconducting behaviour); their oxides or hydroxides **may** be **amphoteric** (e.g. Al₂O₃ and ZnO react with both acids and alkalis). “Amphoteric” describes oxides/hydroxides, not the elements themselves.
+
+**Core practice — trends across a period.** Consider Na, Mg, Al, Si, P, S and Cl in Period 3. (a) How do metallic and non-metallic character change from Na to Cl? (b) True or false: across a period, elements become more willing to lose electrons. (c) Which side has oxides that tend to be acidic, and which side basic?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Metallic character decreases and non-metallic character increases from left to right. (b) False: the tendency to lose electrons decreases and the tendency to gain electrons increases across a period. (c) Oxides of the non-metals on the right (e.g. S, Cl) tend to be acidic; oxides of the metals on the left (e.g. Na, Mg) tend to be basic.</p>
+</details>
 
 ### 8.1.3 Group Trends: The Core Reason for Top-to-Bottom Changes
 *Syllabus 8.1.4 (Core)*
@@ -62,6 +95,13 @@ Consequently:
 
 Distance and shielding help explain the reactivity trends discussed here.
 
+**Core practice — explaining group similarity with electronic configurations.** (a) Use electronic configurations to explain why Li, Na and K have similar chemical properties. (b) Explain, using atomic radius and shielding, why their reactivity increases down the group. (c) Predict how the ability to gain electrons changes down Group VII.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Li is 2,1; Na is 2,8,1; K is 2,8,8,1. All have one outer electron, which is easily lost to form a +1 ion, so their chemical properties are similar. (b) Each step down adds a shell, so the outer electron is further from the nucleus and shielded by more inner shells; the net attraction weakens, making it easier to lose and the metal more reactive. (c) It decreases.</p>
+</details>
+
 ### 8.1.4 Using an Element's Position to Predict Its Properties
 *Syllabus 8.1.5 (Core) + 8.1.6 (Supplement)*
 
@@ -78,11 +118,34 @@ It is a **metal**, so its oxide $\text{XO}$ is **basic**; it reacts with water, 
 
 **Look up an element from a clue.** Twelve protons give atomic number 12, so the element is Mg. A neutral atom with 17 electrons also has 17 protons, so it is Cl. A diatomic halogen molecule with Mᵣ = 160 has an Aᵣ of approximately 80 per atom. The element is Br and the molecule is Br₂. Write Br if asked for the element symbol.
 
+**Core practice — predicting properties from position.** An element X is in Period 2, Group VI. (a) Write its electronic configuration and the number of outer electrons. (b) What ion does it form? (c) Is it a metal or a non-metal, and is its oxide acidic or basic? (d) Write the formula of its compound with a Group I element (use Na).
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) 2,6; six outer electrons. (b) It gains two electrons to form X²⁻. (c) A non-metal (upper right of the table); its oxide is acidic. (d) Na₂X.</p>
+</details>
+
 **Supplement · 8.1.6 Identifying trends in groups from given information.** When a question gives a table or graph for some elements of a group, arrange the data in order of atomic number (period), decide whether the property increases, decreases or shows an anomaly, then extrapolate to the missing member.
 - Group I melting point graph (2026 0620/21 Q23): melting point decreases down the group from Li, Na, Rb to Cs, so K is about 63.5°C (option C).
 - Noble gas data table (2025 0620/22 Q21): density and boiling point increase down the group, so Kr lies between Ar (1.8 g/dm³, −186°C) and Xe (5.9 g/dm³, −108°C): 3.8 g/dm³ and −153°C (option C).
 - Group I comparison (2025 0620/42 Q5(b)): highest melting point Li, highest density Fr, lowest reactivity Li; further down the group the metal is more reactive and denser.
 Use only the trend the table actually shows; compare two given elements (e.g. Na and K) from their values, and state the overall trend when asked for the group trend.
+
+**Supplement practice — identifying a group trend from data.** The table gives data for some elements of a main group:
+
+| Element | Melting point / °C | Density / (g/cm³) |
+|---|---|---|
+| A | 180 | 0.53 |
+| B | 98 | 0.97 |
+| C | 63 | 0.86 |
+| D | 39 | 1.53 |
+
+(a) Arrange A–D in order of period and state the overall trends in melting point and density. (b) Does the density of C (0.86) being lower than B (0.97) disprove the trend of increasing density down the group? (c) Predict a range for the melting point of the next element E.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) A → B → C → D (Li → Na → K → Rb in Group I); melting point decreases down the group while density generally increases. (b) No; this is an individual anomaly in the data. The overall group trend is still an increase; when comparing two specific elements, use the values given. (c) Below 39 °C (a sensible range such as 20–35 °C).</p>
+</details>
 
 ---
 
@@ -132,6 +195,13 @@ Alkali metal reactivity increases **sharply** downward.
 Each step down the group adds a **new electron shell**, so the outermost electron lies further from the nucleus and is shielded by more inner shells. The increase in distance and shielding outweighs the effect of the extra protons, so the attraction between the nucleus and the outermost electron **weakens**.
 
 This means: **The further down, the more easily the outer electron can be removed, and the stronger the reducing power.**
+
+**Core practice — the three Group I trends.** (a) State the trends in melting point, density and reactivity down Group I (Li, Na, K). (b) Given Na 0.97 and K 0.86 g/cm³, how should the density trend be described? (c) Predict whether Rb reacts more or less vigorously than K with water, and explain. (d) Why is potassium stored in oil?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Melting point decreases; density generally increases; reactivity increases. (b) For the overall trend, write that density increases down the group; comparing Na with K from the data, Na is denser and K is a slight anomaly. (c) More vigorous; the atom is larger and the outer electron is more easily lost. (d) Potassium is very reactive and reacts with oxygen and water vapour in air; the oil layer excludes air and water.</p>
+</details>
 
 ### 8.2.3 Alkali Metals with Chlorine
 *Syllabus 8.2.1 (Core)*
@@ -209,8 +279,15 @@ The trend is entirely consistent with the strengthening of intermolecular forces
 
 Since halogens exist as molecules, molecular mass ($M_r$) grows faster than molecular volume, so density increases.
 
+**Core practice — halogen appearance and trends.** (a) State the colour and state of Cl₂, Br₂ and I₂ at r.t.p. (b) How do density and reactivity change down the group? (c) Why do halogens exist as diatomic molecules? (d) Predict the state and relative colour depth of At₂ at r.t.p.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Cl₂: pale yellow-green gas; Br₂: red-brown liquid; I₂: grey-black solid. (b) Density increases; reactivity decreases. (c) Each halogen atom has seven outer electrons; two atoms share one pair to form a single covalent bond, giving both a full outer shell. (d) A solid with a colour darker than I₂.</p>
+</details>
+
 ### 8.3.3 The Fundamental Reason for Decreasing Reactivity Downward
-*Syllabus 8.3.1 / 8.3.3 (Core)*
+*Syllabus 8.3.1(b) (Core)*
 
 Halogen reactivity (oxidizing power) decreases continuously from F → I, opposite to the trend for alkali metals. The root cause is the **increase in atomic radius** down the group.
 
@@ -224,7 +301,7 @@ Electron acceptance process:
 
 $$\text{X}_2 + 2e^- \rightarrow 2\text{X}^-$$
 
-**Summary**: Reactivity $\text{F}_2 > \text{Cl}_2 > \text{Br}_2 > \text{I}_2$, because as atomic radius increases, the nucleus's attraction for an additional electron weakens progressively.
+**Summary**: Reactivity $\text{F}_2 > \text{Cl}_2 > \text{Br}_2 > \text{I}_2$, because as atomic radius increases, the nucleus's attraction for an additional electron weakens progressively. (Syllabus 8.3.1 names only chlorine, bromine and iodine; the F₂ end-point is extension.)
 
 ### 8.3.4 Halogen Displacement Reactions and Predicting Group VII Properties
 *Syllabus 8.3.3 / 8.3.4 (Core)*
@@ -283,7 +360,17 @@ The order is A > C > B, giving chlorine, bromine and iodine. If a question suppl
 
 **Predicting other Group VII elements (8.3.4).** From the appearances and trends of Cl₂, Br₂ and I₂, you can extrapolate to lower halogens such as astatine (At₂) and tennessine (Ts₂): the state goes gas → liquid → solid, so At₂ and Ts₂ are predicted to be solids; their colour is darker than I₂, their density is greater, and their oxidising power (ability to displace) is weaker than I₂. For example, 2025 0620/22 Q23 asks for the expected state of tennessine, which is below astatine in Group VII: the answer is a solid (option D). If a question gives melting point, boiling point or density data for unfamiliar halogens, rank them by the increasing trend down the group and then predict the missing member. When asked which is most reactive or best at displacing, choose the one highest up the group.
 
+**Core practice — halogen displacement.** (a) Write the equation and observation for chlorine bubbled into KBr solution. (b) Write the equation and observation for bromine water added to KI solution. (c) Which of these occurs: I₂ + KCl, Br₂ + NaCl, Cl₂ + NaI? (d) Predict whether tennessine (below astatine) can displace I₂ from KI solution, and explain.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Cl₂ + 2KBr → 2KCl + Br₂; the colourless solution turns orange-yellow or brownish-yellow. (b) Br₂ + 2KI → 2KBr + I₂; the solution turns dark brown. (c) Only Cl₂ + NaI occurs (Cl₂ + 2NaI → 2NaCl + I₂); I₂ cannot displace Cl⁻ and Br₂ cannot displace Cl⁻ either. (d) No; it is at the bottom of Group VII and is a weaker oxidising agent than I₂, so it cannot displace a halogen above it.</p>
+</details>
+
 ## 8.4 Transition Elements
+*Syllabus 8.4.1 (Core) + 8.4.2 (Supplement, see §8.4.3)*
+
+**Core 8.4.1 — four features.** (a) High density; (b) high melting point; (c) forms coloured compounds; (d) elements and their compounds often act as catalysts.
 
 **Core · Give the direction of the comparison.** Compared with Group I metals, transition metals generally have higher densities and higher melting points. They form coloured compounds, and both the elements and their compounds can act as catalysts. If melting point is already given and the question asks for two other physical differences, phrase your answer in the direction requested. For Group I metals, write that they are usually softer and less dense. At Supplement, use Fe²⁺ and Fe³⁺ to illustrate variable oxidation numbers. See 0620/43 May–June 2025 Q6(d).
 
@@ -318,12 +405,21 @@ Taking iron (Fe) as an example:
 - $\text{Fe}^{2+}$ (loses both 4s electrons): $[\text{Ar}]\,3d^6$
 - $\text{Fe}^{3+}$ (loses both 4s electrons plus one 3d electron): $[\text{Ar}]\,3d^5$
 
+> **Scope note:** Sub-shell notation ($[\text{Ar}]\,3d^6\,4s^2$ etc.) is an extension explanation; syllabus 8.4.2 requires only that transition elements have ions with variable oxidation numbers, including iron(II) and iron(III) — answering that Fe²⁺ and Fe³⁺ have different oxidation numbers is enough.
+
 **From names to formulae.** The (I) in copper(I) gives oxidation number +1 for copper. Two Cu⁺ balance O²⁻, giving Cu₂O. Nickel(II) nitrate needs two NO₃⁻ ions per Ni²⁺, giving Ni(NO₃)₂. Roman numerals belong in the names. Set the formula subscripts by charge balance. See Topic 3 §3.1.4 and Topic 6 §6.4.2.
 
 ### 8.4.4 Catalytic Activity
 *Syllabus 8.4.1(d) (Core)*
 
 Transition elements and their compounds are excellent catalysts, both as elements and in compounds — iron in the Haber process, platinum in the oxidation of ammonia, and $\text{V}_2\text{O}_5$ in the Contact process for sulfuric acid (where $\text{SO}_2$ is oxidised to $\text{SO}_3$).
+
+**Core / Supplement practice — transition elements.** (a) List the four Core properties of transition elements. (b) Give two examples of transition elements or their compounds acting as catalysts. (c) Why do Fe²⁺ and Fe³⁺ show that transition elements have variable oxidation numbers? Is this Core or Supplement? (d) What colours are Cu²⁺(aq) and the Fe(OH)₃ precipitate?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) High density; high melting point; coloured compounds; elements and compounds often act as catalysts. (b) Iron in the Haber process; V₂O₅ in the Contact process (or platinum in the oxidation of ammonia). (c) The same element forms ions with different oxidation numbers (+2 and +3); this is Supplement 8.4.2. (d) Cu²⁺(aq) is blue; Fe(OH)₃ is red-brown.</p>
+</details>
 
 ### 8.4.5 Optional background · The Essential Reasons for High Density and High Melting Points
 *Syllabus No separate clause: background understanding (extension, optional; deeper explanation of 8.4.1(a)(b))*
@@ -350,15 +446,17 @@ For copper compared with Group I metals, accepted similarities from the list are
 ---
 
 ## 8.5 Noble Gases
-
-### 8.5.1 The Essence of Stability
 *Syllabus 8.5.1 (Core)*
 
-Noble gases (He, Ne, Ar, Kr, Xe, Rn) are positioned at the far right of the periodic table, with electron configurations of **completely filled s and p orbitals**:
-- He: $1s^2$ (first shell full, only 2 electrons)
-- Ne: $[\text{He}]\,2s^2\,2p^6$ (octet)
-- Ar: $[\text{Ne}]\,3s^2\,3p^6$ (octet)
-- Kr, Xe, Rn: and so forth
+### 8.5.1 The Essence of Stability
+
+Noble gases (He, Ne, Ar, Kr, Xe, Rn) are positioned at the far right of the periodic table, with electron configurations of **completely filled outer shells**:
+- He: 2 (first shell full, only 2 electrons)
+- Ne: 2,8 (octet)
+- Ar: 2,8,8 (octet)
+- Kr, Xe, Rn: and so forth (8 outer electrons)
+
+> **Extension/optional:** Sub-shell notation (He $1s^2$, Ne $[\text{He}]\,2s^2\,2p^6$, Ar $[\text{Ne}]\,3s^2\,3p^6$, i.e. completely filled s and p sub-shells) goes beyond the 0620 2,8,x electron arrangement and is for understanding only; answer with 2, 2,8, 2,8,8.
 
 This completely filled electron configuration has extremely high **stability** (very low energy), giving noble gases virtually no tendency to lose or gain electrons.
 
@@ -374,6 +472,13 @@ Unlike most gaseous non-metallic elements (e.g., $\text{H}_2$, $\text{O}_2$, $\t
 The reason: Noble gases already have a stable electron configuration, so atoms do not form covalent bonds with each other (since covalent bond formation requires electron sharing to achieve an octet for both atoms—they already have one). Only extremely **weak intermolecular forces** exist between noble gas atoms, so they exist as single atoms and can be liquefied only at very low temperatures.
 
 **Find a noble gas with the same electron arrangement.** Br is in period 4. Its neutral atom has 35 electrons in four occupied shells. Br⁻ gains one electron, giving 36 electrons, the same arrangement as neutral Kr with atomic number 36. Use the atomic numbers in the periodic table.
+
+**Core practice — noble gases.** (a) Write the electron arrangements of He, Ne and Ar, and explain why they are very unreactive. (b) Why do noble gases exist as monatomic gases? (c) True or false: all noble gases have eight outer electrons. (d) Why do noble gases liquefy only at very low temperatures?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) He 2; Ne 2,8; Ar 2,8,8. The outer shell is full (2 electrons for He, 8 for the others), so the atoms neither lose nor gain electrons readily and are very unreactive. (b) They already have a full outer shell, so they do not need to share electrons in covalent bonds; only very weak intermolecular forces act between the atoms, so they exist as monatomic gases. (c) False; He has only 2 outer electrons. (d) Only very weak intermolecular forces act between the atoms, so they liquefy only at very low temperatures.</p>
+</details>
 
 ### 8.5.3 Practical Uses of Noble Gases
 *Syllabus No separate clause: extension (optional)*
@@ -406,6 +511,11 @@ The reason: Noble gases already have a stable electron configuration, so atoms d
 
 ---
 
+> **Related practice and references.** Cross-topic combinations: `IG_CHEM_EXAM_AO2_en.md` (predicting from position, halogen displacement and redox, comparing catalysts); quick reference: `IG_CHEM_EXAM_HANDBOOK_en.md` B.7; Topic 8 has no AO3 practical clause, so `IG_CAIE_CHEMISTRY_P6_MOCK_en.md` has no Topic 8 question; answer wording: `IG_CHEM_EXAM_LANGUAGE_bilingual.md` 11.11; Core edition: `core/IG_CHEM_CAIE8_en.md`.
+
+**Paper 1 / Paper 3 (Core) question guide.** The bank has no Paper 1 and only one Paper 3, so Topic 8 types were not checked against it. Core papers assess only 8.1.1–8.1.5, 8.2.1–8.2.2, 8.3.1–8.3.4, 8.4.1 and 8.5.1: locating period and group; trends across a period; group number and ion charge; explaining group similarity by electronic configuration; predicting properties from position; the three Group I trends and predictions; Group VII appearance, trends, displacement and prediction; the four properties of transition elements; noble gases as unreactive monatomic gases. 8.1.6 (identifying trends from data) and 8.4.2 (variable oxidation numbers) are Supplement.
+
+---
 
 ## ★ Topic 8 Summary of Core Ideas
 
@@ -418,9 +528,9 @@ The deep logic of the Periodic Table can be summarised at the following levels:
 | **Group trends** | Top to bottom: additional electron shell | Atomic radius↑, metallic character↑ (non-metallic character↓) |
 | **Alkali metals (I)** | 1 valence electron, easily lost | Soft metals with low melting points; density and reactivity increase downward |
 | **Halogens (VII)** | 7 valence electrons, easily gained | Strong oxidising agents, displacement reactions, reactivity decreases downward |
-| **Transition elements** | Metals of the central block | High density, high melting points, coloured compounds, catalysts, variable oxidation states (e.g. Fe(II)/Fe(III)) |
+| **Transition elements** | Metals of the central block | High density, high melting points, coloured compounds, catalysts (Core 8.4.1); variable oxidation states (e.g. Fe(II)/Fe(III), Supplement 8.4.2) |
 | **Noble gases (VIII)** | Full electron shells | Unreactive monatomic gases |
-| **Application** | Position → property prediction | Metal/non-metal, valency, bond type, reaction type |
+| **Application** | Position → property prediction | Metal/non-metal, ion charge, oxide acidity/basicity, reaction tendency |
 
 ---
 

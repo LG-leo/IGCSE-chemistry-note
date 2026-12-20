@@ -491,6 +491,14 @@ Taking iron (Fe) as an example:
 过渡元素及其化合物是优良的催化剂，既可以是元素本身，也可以是化合物——如哈伯法中的铁、氨氧化中的铂、接触法制硫酸中的 $\text{V}_2\text{O}_5$（把 $\text{SO}_2$ 氧化为 $\text{SO}_3$）。
 Transition elements and their compounds are excellent catalysts, both as elements and in compounds — iron in the Haber process, platinum in the oxidation of ammonia, and $\text{V}_2\text{O}_5$ in the Contact process for sulfuric acid (where $\text{SO}_2$ is oxidised to $\text{SO}_3$).
 
+**Core / Supplement 自测 / Practice｜过渡元素。** (a) 写出过渡元素四项 Core 性质。(b) 举两个过渡元素或化合物作催化剂的例子。(c) 为什么 Fe²⁺ 与 Fe³⁺ 说明过渡元素有可变氧化数？这属 Core 还是 Supplement？(d) Cu²⁺(aq) 与 Fe(OH)₃ 沉淀各呈什么颜色？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 高密度；高熔点；形成有色化合物；元素及其化合物常作催化剂。(b) 哈伯法中的铁；接触法中的 V₂O₅（或氨氧化中的铂）。(c) 同一种元素形成不同氧化数的离子（+2 与 +3）；属 Supplement 8.4.2。(d) Cu²⁺(aq) 蓝色；Fe(OH)₃ 红褐色。</p>
+<p>(a) High density; high melting point; coloured compounds; elements and compounds often act as catalysts. (b) Iron in the Haber process; V₂O₅ in the Contact process (or platinum in the oxidation of ammonia). (c) The same element forms ions with different oxidation numbers (+2 and +3); this is Supplement 8.4.2. (d) Cu²⁺(aq) is blue; Fe(OH)₃ is red-brown.</p>
+</details>
+
 ### 8.4.5 选读 · 高密度和高熔点的本质原因 (The Essential Reasons for High Density and High Melting Points)
 *考纲 无独立条款：理解性内容（选读／拓展；8.4.1(a)(b) 的深化解释）*
 
@@ -518,7 +526,6 @@ The root cause of high melting points lies in the **extremely strong metallic bo
 *考纲 8.5.1（Core）*
 
 ### 8.5.1 稳定性的本质 (The Essence of Stability)
-*考纲 8.5.1（Core）*
 
 稀有气体（He, Ne, Ar, Kr, Xe, Rn）位于周期表最右端，其电子排布为**全满的最外层壳层**：
 - He：2（第一壳层满，仅 2 个电子）
@@ -527,11 +534,7 @@ The root cause of high melting points lies in the **extremely strong metallic bo
 - Kr、Xe、Rn：依次类推（最外层 8 个电子）
 
 > **拓展／选读：** 亚层记号（He $1s^2$、Ne $[\text{He}]\,2s^2\,2p^6$、Ar $[\text{Ne}]\,3s^2\,3p^6$，即全满的 s、p 亚层）超出 0620 的 2,8,x 电子排布要求，仅作理解；作答写 2、2,8、2,8,8。
-Noble gases (He, Ne, Ar, Kr, Xe, Rn) are positioned at the far right of the periodic table, with electron configurations of **completely filled s and p orbitals**:
-- He: $1s^2$ (first shell full, only 2 electrons)
-- Ne: $[\text{He}]\,2s^2\,2p^6$ (octet)
-- Ar: $[\text{Ne}]\,3s^2\,3p^6$ (octet)
-- Kr, Xe, Rn: and so forth
+
 这种全满的电子构型具有极高的**稳定性**（能量极低），使得稀有气体几乎没有失去或获得电子的倾向。
 This completely filled electron configuration has extremely high **stability** (very low energy), giving noble gases virtually no tendency to lose or gain electrons.
 因此，要从一个全满的稳定壳层中移走一个电子需要极大的能量。
@@ -548,6 +551,14 @@ Unlike most gaseous non-metallic elements (e.g., $\text{H}_2$, $\text{O}_2$, $\t
 The reason: Noble gases already have a stable electron configuration, so atoms do not form covalent bonds with each other (since covalent bond formation requires electron sharing to achieve an octet for both atoms—they already have one). Only extremely **weak intermolecular forces** exist between noble gas atoms, so they exist as single atoms and can be liquefied only at very low temperatures.
 
 **从卤离子查等电子稀有气体。** Br 是第 4 周期元素，中性 Br 原子有 35 个电子，占据 4 层。Br⁻ 多一个电子，有 36 个电子，因此与原子序数 36 的 Kr 有相同的电子排布。利用周期表的原子序数即可解答。
+
+**Core 自测 / Practice｜稀有气体。** (a) 写出 He、Ne、Ar 的电子排布，并解释它们为什么极不活泼。(b) 为什么稀有气体以单原子形式存在？(c) 判断：稀有气体的最外层都是 8 个电子。(d) 为什么稀有气体只能在很低的温度下液化？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) He 2；Ne 2,8；Ar 2,8,8。最外层已满（He 2 个电子，其余 8 个电子），既不易失电子也不易得电子，故极不活泼。(b) 已达满外层，不需通过共价键共享电子；原子间只有极弱的分子间作用力，故以单原子气体存在。(c) 错；He 最外层只有 2 个电子。(d) 原子间只有极弱的分子间作用力，需很低温度才能液化。</p>
+<p>(a) He 2; Ne 2,8; Ar 2,8,8. The outer shell is full (2 electrons for He, 8 for the others), so the atoms neither lose nor gain electrons readily and are very unreactive. (b) They already have a full outer shell, so they do not need to share electrons in covalent bonds; only very weak intermolecular forces act between the atoms, so they exist as monatomic gases. (c) False; He has only 2 outer electrons. (d) Only very weak intermolecular forces act between the atoms, so they liquefy only at very low temperatures.</p>
+</details>
 
 ### 8.5.3 稀有气体的实际用途 (Practical Uses of Noble Gases)
 *考纲 无独立条款：拓展／选读*
@@ -588,6 +599,11 @@ The reason: Noble gases already have a stable electron configuration, so atoms d
 
 ---
 
+> **配套练习与对照。** 跨主题综合见 `IG_CHEM_EXAM_AO2_cn.md`（周期表位置预测、卤素置换与氧化还原、催化剂比较）；速查表见 `IG_CHEM_EXAM_HANDBOOK_cn.md` B.7；Topic 8 无 AO3 实验条款，`IG_CAIE_CHEMISTRY_P6_MOCK_cn.md` 未设 Topic 8 题；答题措辞见 `IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md` 11.11；Core 精简版见 `core/IG_CHEM_CAIE8_cn.md`。
+
+**Paper 1 / Paper 3（Core）题型指引。** 本库未收 Paper 1，Paper 3 仅 1 套，未据此核验 Topic 8 题型。Core 卷只考 8.1.1–8.1.5、8.2.1–8.2.2、8.3.1–8.3.4、8.4.1、8.5.1：定位周期与族、同周期趋势、族号与离子电荷、用电子排布解释同族相似性、由位置预测性质；第 I 族三条趋势与预测；第 VII 族外观、趋势、置换与预测；过渡元素四项性质；稀有气体不活泼与单原子。8.1.6（由数据识别趋势）与 8.4.2（可变氧化数）属 Supplement。
+
+---
 
 ## ★ Topic 8 核心思想总结
 
@@ -600,9 +616,9 @@ The reason: Noble gases already have a stable electron configuration, so atoms d
 | **族趋势** | 从上到下：新增电子壳层 | 原子半径↑，金属性↑（非金属性↓）|
 | **碱金属 (I)** | 1 个价电子，易失去 | 质软、熔点低；密度与反应性向下递增 |
 | **卤素 (VII)** | 7 个价电子，易获得 | 强氧化剂，置换反应，反应性向下递减 |
-| **过渡元素** | 周期表中部的金属 | 高密度、高熔点、有色化合物、催化剂、可变氧化态（如 Fe(II)/Fe(III)）|
+| **过渡元素** | 周期表中部的金属 | 高密度、高熔点、有色化合物、催化剂（Core 8.4.1）；可变氧化态（如 Fe(II)/Fe(III)，Supplement 8.4.2）|
 | **稀有气体 (VIII)** | 满电子壳层 | 不活泼的单原子气体 |
-| **应用** | 位置 → 性质预测 | 金属/非金属、化合价、键型、反应类型 |
+| **应用** | 位置 → 性质预测 | 金属/非金属、离子电荷、氧化物酸碱性、反应倾向 |
 
 ---
 

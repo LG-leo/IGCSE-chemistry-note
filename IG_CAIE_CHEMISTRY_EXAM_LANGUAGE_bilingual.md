@@ -448,7 +448,7 @@ Step 3 说明结果：产率↑/↓、颜色变化、浓度变化
 - **先答熟悉的**：大题内部按小题顺序做，卡住 2 分钟直接跳
 - **复查单位**：最后 2 分钟专查计算题单位和小数点
 
-## C.11 MS 措辞对照（真题给分表实证 · Topic 1–7）
+## C.11 MS 措辞对照（真题给分表实证 · Topic 1–8）
 
 > 下表每行都来自一套已公布 Mark Scheme 的**原始给分表**。凡笔记正文与本表用词冲突，**以本表为准**——因为判卷按这张表给分。
 
@@ -561,6 +561,25 @@ Step 3 说明结果：产率↑/↓、颜色变化、浓度变化
 | 水合/无水与结晶水 | hydrated = `chemically combined with water`；anhydrous = `contains no water`；water of crystallisation in hydrated crystals, e.g. `CuSO₄·5H₂O`, `CoCl₂·6H₂O` | 7.3.3、7.3.5（Core/Supp） |
 | 沉淀法 | two soluble salts → `precipitate`；`filter`, `wash with distilled water`, `dry`；e.g. Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) | 7.3.4（Supp） |
 | 滴定读数与终点 | `burette`, `pipette`, `conical flask`, `add 2–3 drops of indicator`；`record initial and final burette readings`；`persistent colour change`；thymolphthalein: `blue → colourless`（acid into alkali） | 7.3.1(a)（Core 操作） |
+
+### 11.11 元素周期表（8.1–8.5）
+
+> 按考纲表述与常见给分点整理，未逐条标真题出处。
+
+| 设问 | 应写到的表述 | 对应条款 |
+|---|---|---|
+| 周期表的排列与定位 | arranged in `periods and groups` in order of `increasing proton number / atomic number`；period number = number of `occupied shells`；group number = number of `outer-shell electrons` | 8.1.1（Core） |
+| 同周期趋势 | across a period: `metallic character decreases` / `non-metallic character increases` | 8.1.2（Core） |
+| 族号与离子电荷 | Group I → `+1`; Group II → `+2`; Group III → `+3`; Group V → `−3`; Group VI → `−2`; Group VII → `−1`; gain or lose electrons to reach a `full outer shell` | 8.1.3（Core） |
+| 用电子排布解释同族相似性 | `same number of outer-shell electrons` → `same electronic configuration` of the outer shell → `similar chemical properties` / form ions of the same charge | 8.1.4（Core） |
+| 由位置预测性质 | period and group give `number of shells` and `outer-shell electrons` → predict metal/non-metal, ion charge, `acidic/basic oxide`, reaction tendency | 8.1.5（Core） |
+| 由数据识别同族趋势 | `trend shown by the data`；state `increases/decreases down the group`；`anomaly` for an individual point；extrapolate between given values | 8.1.6（Supp） |
+| 第 I 族趋势与预测 | relatively `soft` metals；down the group `melting point decreases`, `density increases`, `reactivity increases`；`more vigorous` down the group；`hydrogen` + `metal hydroxide` with water | 8.2.1–8.2.2（Core） |
+| 第 VII 族外观与趋势 | `diatomic non-metals`；chlorine `pale yellow-green gas`; bromine `red-brown liquid`; iodine `grey-black solid`；down the group `density increases`, `reactivity decreases` | 8.3.1–8.3.2（Core） |
+| 卤素置换 | a more reactive halogen `displaces` a less reactive halide；`Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂`；colourless → `orange-yellow / brownish-yellow`；`Br₂ + 2I⁻ → 2Br⁻ + I₂` → `dark brown`；explain: the more reactive halogen is the `stronger oxidising agent` | 8.3.3（Core） |
+| 预测其他第 VII 族元素 | down the group: `solid`, `darker`, `denser`, `less reactive / weaker oxidising agent` | 8.3.4（Core） |
+| 过渡元素性质 | transition metals: `high density`, `high melting point`, `coloured compounds`, `act as catalysts` (elements and compounds)；variable oxidation numbers e.g. `Fe²⁺ / Fe³⁺`, `iron(II)` and `iron(III)` | 8.4.1（Core）；8.4.2（Supp） |
+| 稀有气体 | Group VIII；`unreactive`, `monatomic gases`；explain: `full outer shell` (He `2` electrons, others `8`), neither lose nor gain electrons readily | 8.5.1（Core） |
 
 ---
 

@@ -248,18 +248,39 @@
 
 ## Topic 8: The Periodic Table — 元素周期表
 
-- [ ] ⓒ 周期表的布局：周期（横行）与族（纵列）—— layout: periods (rows) and groups (columns)
-- [ ] ⓒ 金属与非金属在周期表中的位置 —— position of metals and non-metals
-- [ ] ⓒ 同族自上而下的性质递变（电子层数、金属性）—— trends down a group (electron shells, metallic character)
-- [ ] ⓒ 同周期自左向右的性质递变 —— trends across a period
-- [ ] ⓒ 第 I 族碱金属：外观、硬度、密度、熔沸点 —— Group I alkali metals: appearance, hardness, density, melting points
-- [ ] ⓒ 碱金属活泼性自上而下递增及与水反应 —— increasing reactivity down Group I and reaction with water
-- [ ] ⓒ 第 VII 族卤素：物理状态与颜色 —— Group VII halogens: physical states and colours
-- [ ] ⓒ 卤素活泼性自上而下递减 —— decreasing reactivity down Group VII
-- [ ] ⓒ 卤素的置换反应（Cl₂ 置换 Br⁻、I⁻）—— halogen displacement reactions (Cl₂ displaces Br⁻, I⁻)
-- [ ] ⓒ 稀有气体：稳定、不反应、用途（氦、氩等）—— noble gases: unreactive, uses (helium, argon, etc.)
-- [ ] ⓒ 过渡金属：有色化合物、变价、作催化剂、高密度高熔沸点 —— transition metals: coloured compounds, variable oxidation states, catalysts, high density/melting points
-- [ ] ⓒ 由周期表位置预测元素性质 —— predicting properties from position in the Periodic Table
+> 对应 0620（2026–2028）§8.1–8.5 的 15 条学习目标（Core 13 条：8.1.1–8.1.5、8.2.1–8.2.2、8.3.1–8.3.4、8.4.1、8.5.1；Supplement 2 条：8.1.6、8.4.2）。正文见 `supplement/IG_CHEM_CAIE8`（完整版）与 `core/IG_CHEM_CAIE8`（Core 版）。
+> Covers the 15 learning outcomes of 0620 (2026–2028) §§8.1–8.5 (Core 13; Supplement 2). Text: `supplement/IG_CHEM_CAIE8` (full edition) and `core/IG_CHEM_CAIE8` (Core edition).
+
+### Arrangement of elements — 元素周期表的编排
+
+- [ ] ⓒ 描述周期表是按质子数（原子序数）递增排列、分周期与族的元素表格 —— describe the Periodic Table as an arrangement of elements in periods and groups and in order of increasing proton number / atomic number (8.1.1)
+- [ ] ⓒ 描述同周期从左到右由金属性向非金属性的变化 —— describe the change from metallic to non-metallic character across a period (8.1.2)
+- [ ] ⓒ 描述族号与该族元素所形成离子的电荷之间的关系 —— describe the relationship between group number and the charge of the ions formed from elements in that group (8.1.3)
+- [ ] ⓒ 用电子排布解释同族元素化学性质的相似性 —— explain similarities in the chemical properties of elements in the same group in terms of their electronic configuration (8.1.4)
+- [ ] ⓒ 解释如何用元素在周期表中的位置预测其性质 —— explain how the position of an element in the Periodic Table can be used to predict its properties (8.1.5)
+- [ ] ⓔ 根据所给信息识别同族元素的递变趋势 —— identify trends in groups, given information about the elements (8.1.6)
+
+### Group I properties — 第 I 族性质
+
+- [ ] ⓒ 描述第 I 族碱金属 Li、Na、K 为相对较软的金属，向下趋势限于 (a) 熔点降低 (b) 密度增大 (c) 反应性增强 —— describe the Group I alkali metals, lithium, sodium and potassium, as relatively soft metals with general trends down the group, limited to decreasing melting point, increasing density and increasing reactivity (8.2.1)
+- [ ] ⓒ 根据所给信息预测第 I 族其他元素的性质 —— predict the properties of other elements in Group I, given information about the elements (8.2.2)
+
+### Group VII properties — 第 VII 族性质
+
+- [ ] ⓒ 描述第 VII 族卤素 Cl、Br、I 为双原子非金属，向下趋势限于 (a) 密度增大 (b) 反应性减弱 —— describe the Group VII halogens, chlorine, bromine and iodine, as diatomic non-metals with general trends down the group, limited to increasing density and decreasing reactivity (8.3.1)
+- [ ] ⓒ 写出卤素在室温常压下的外观：(a) 氯为淡黄绿色气体 (b) 溴为红棕色液体 (c) 碘为灰黑色固体 —— state the appearance of the halogens at r.t.p. as chlorine, a pale yellow-green gas; bromine, a red-brown liquid; iodine, a grey-black solid (8.3.2)
+- [ ] ⓒ 描述并解释卤素与其他卤离子的置换反应 —— describe and explain the displacement reactions of halogens with other halide ions (8.3.3)
+- [ ] ⓒ 根据所给信息预测第 VII 族其他元素的性质 —— predict the properties of other elements in Group VII, given information about the elements (8.3.4)
+
+### Transition elements — 过渡元素
+
+- [ ] ⓒ 描述过渡元素为具有以下性质的金属：(a) 高密度 (b) 高熔点 (c) 形成有色化合物 (d) 元素及其化合物常作催化剂 —— describe transition elements as metals that have high densities, have high melting points, form coloured compounds, and often act as catalysts as elements and in compounds (8.4.1)
+- [ ] ⓔ 描述过渡元素可形成具有可变氧化数的离子，包括铁(II)与铁(III) —— describe transition elements as having ions with variable oxidation numbers, including iron(II) and iron(III) (8.4.2)
+
+### Noble gases — 稀有气体
+
+- [ ] ⓒ 描述第 VIII 族稀有气体为不活泼的单原子气体，并用电子排布解释 —— describe the Group VIII noble gases as unreactive, monatomic gases and explain this in terms of electronic configuration (8.5.1)
+- [ ] ⓘ 拓展：F₂ 外观与端点、I₂ 升华、熔沸点数据、s/p/d 亚层电子构型、碱金属化合物用途表、稀有气体用途表（选读，非考纲条款）—— extensions: F₂ appearance and end-point, I₂ sublimation, melting/boiling-point data, s/p/d sub-shell configurations, alkali-metal compound uses, noble-gas uses (optional, not syllabus outcomes)
 
 ---
 

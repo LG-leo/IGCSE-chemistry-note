@@ -245,7 +245,7 @@ A) stays white  B) turns blue  C) turns pink  D) turns black
 A) CuSO₄  B) CuSO₄·5H₂O  C) NaCl  D) CO₂
 **Answer: B** — chemically combined with water of crystallisation. **Trap**: A/C (contain no water, anhydrous); D (a gas, not a hydrated salt).
 
-## Topic 8 — The Periodic Table (Q36–39)
+## Topic 8 — The Periodic Table (Q36–39 + extra Q39A–Q39H)
 
 **Q36** Going down Group I, reactivity:
 A) decreases  B) increases  C) stays the same  D) varies randomly
@@ -256,12 +256,44 @@ A) increases  B) decreases  C) stays the same  D) depends on temperature
 **Answer: B** — atoms get larger, harder to gain an electron. **Trap**: A (Group I trend applied wrongly).
 
 **Q38** Noble gases are unreactive because they:
-A) have no electrons  B) have a full outer shell (stable octet)  C) have no protons  D) are gases
-**Answer: B** — full outer shell = stable. **Trap**: D (being a gas has nothing to do with reactivity).
+A) have no electrons  B) have a full outer shell (2 electrons for He, 8 for the others)  C) have no protons  D) are gases
+**Answer: B** — full outer shell (2 for He, 8 for the others) = stable. **Trap**: D (being a gas has nothing to do with reactivity); A/C (they have protons and electrons).
 
 **Q39** Which property is typical of a transition metal (e.g. iron, copper)?
 A) forms white compounds  B) acts as a catalyst  C) has one oxidation state only  D) reacts violently with water
 **Answer: B** — transition metals are catalysts (Fe in Haber, V₂O₅ in Contact). **Trap**: A/C (they form coloured compounds and have variable oxidation states); D (that is Group I).
+
+**Q39A** An atom has 17 protons. Its position in the Periodic Table is:
+A) Period 2, Group VII  B) Period 3, Group VII  C) Period 3, Group VI  D) Period 7, Group III
+**Answer: B** — 17 electrons give 2,8,7: three shells → Period 3, seven outer electrons → Group VII (Cl). **Trap**: C (miscounting seven outer electrons as six); A/D (mixing up proton number, period and group).
+
+**Q39B** Across a period from left to right:
+A) metallic character increases  B) non-metallic character increases  C) atomic radius increases  D) outer-shell electrons decrease
+**Answer: B** — metallic character decreases and non-metallic character increases across a period. **Trap**: A (opposite direction); C (atomic radius generally decreases); D (outer-shell electrons increase).
+
+**Q39C** A main-group element is in Group VI. The charge on its simple ion is:
+A) +6  B) −6  C) −2  D) +2
+**Answer: C** — six outer electrons: it gains two to reach a full outer shell, forming X²⁻. **Trap**: A (group number taken as the ion charge); D (that is a Group II cation).
+
+**Q39D** At room temperature and pressure, bromine is:
+A) a pale yellow-green gas  B) a red-brown liquid  C) a grey-black solid  D) a colourless liquid
+**Answer: B** — Br₂ is a red-brown liquid. **Trap**: A (Cl₂ is the pale yellow-green gas); C (I₂ is the grey-black solid).
+
+**Q39E** Chlorine gas is bubbled into KBr solution. The observation is:
+A) the solution turns orange-yellow or brownish-yellow  B) the solution turns deep blue  C) a white precipitate forms  D) no visible change
+**Answer: A** — Cl₂ displaces Br⁻: Cl₂ + 2KBr → 2KCl + Br₂, giving an orange-yellow/brownish-yellow solution. **Trap**: D (missing the displacement); B (deep blue is the starch test for I₂, not bromine water).
+
+**Q39F** Which statement about the trends down Group I (Li, Na, K) is correct?
+A) melting point decreases  B) density decreases  C) reactivity decreases  D) none reacts with water
+**Answer: A** — down the group melting point decreases, density generally increases (K slightly below Na is an individual anomaly) and reactivity increases. **Trap**: B (generally increases; K slightly lower is a data anomaly); C (opposite direction); D (alkali metals react vigorously with water).
+
+**Q39G** Tennessine is below astatine in Group VII. Predict its state at room temperature and pressure and its oxidising power:
+A) gas, a stronger oxidising agent than I₂  B) liquid, a stronger oxidising agent than I₂  C) solid, a weaker oxidising agent than I₂  D) solid, a stronger oxidising agent than Cl₂
+**Answer: C** — down the group: gas → liquid → solid, colour deepens and oxidising power decreases; so it is a solid and weaker than I₂. **Trap**: A/B (wrong state and wrong oxidising power); D (oxidising power decreases down the group, so it cannot exceed Cl₂).
+
+**Q39H** Which is NOT a typical property of transition elements?
+A) high density  B) high melting point  C) forming only colourless compounds  D) elements and compounds often acting as catalysts
+**Answer: C** — transition elements often form coloured compounds. **Trap**: A/B/D are all Core 8.4.1 properties; C contradicts "coloured compounds".
 
 ## Topic 9 — Metals (Q40–42)
 
@@ -349,5 +381,11 @@ Extra questions (Topic 7, Q35A–Q35H, 8 questions):
 | Q | Q35A | Q35B | Q35C | Q35D | Q35E | Q35F | Q35G | Q35H |
 |---|---|---|---|---|---|---|---|---|
 | A | B | A | B | D | C | C | B | B |
+
+Extra questions (Topic 8, Q39A–Q39H, 8 questions):
+
+| Q | Q39A | Q39B | Q39C | Q39D | Q39E | Q39F | Q39G | Q39H |
+|---|---|---|---|---|---|---|---|---|
+| A | B | B | C | B | A | A | C | C |
 
 **Note**: The heavy concentration of "B" answers is a quirk of this selection (real papers randomise). In the actual exam, do NOT pattern-match — always eliminate distractors.
