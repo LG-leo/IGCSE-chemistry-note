@@ -797,8 +797,8 @@ For the balanced equation aA + bB → products, at equivalence $n_A/a=n_B/b$. Su
 <p>2. n(H₂SO₄) = 0.100 × 0.0100 = 0.00100 mol。按 1:2 系数比，份样含 0.00200 mol NaOH。The 1:2 ratio gives 0.00200 mol NaOH in the portion. 体积倍数 / Scale factor = 250.0 ÷ 25.0 = 10.0，整瓶约含 0.0200 mol NaOH。</p>
 </details>
 
-实验操作与制盐应用见 Topic 7 §7.4。
-See Topic 7 §7.4 for the practical method and preparation of a salt.
+实验操作与制盐应用见 Topic 7 §§7.3–7.4。
+See Topic 7 §§7.3–7.4 for the practical method and preparation of a salt.
 
 ### 3.3.9 实验式与分子式的推导原理 (Deriving Empirical and Molecular Formulae)
 *考纲 3.3.7（Supplement）*

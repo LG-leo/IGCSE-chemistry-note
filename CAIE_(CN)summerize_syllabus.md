@@ -370,70 +370,43 @@ $$\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 
 # 七、Acids, Bases and Salts — 酸、碱与盐
 
-## 7.1 酸碱理论
+## 7.1 酸与碱的特征性质（Core 7.1.1–7.1.8）
 
-**Arrhenius 定义（Core）**：
-- 酸的水溶液含 $\text{H}^+$ 离子
-- 碱（可溶为**碱液/alkali**）的水溶液含 $\text{OH}^-$ 离子
+**酸碱与溶液离子（7.1.3、7.1.6）。** 酸溶液含 H⁺；碱溶液含 OH⁻。碱是金属的氧化物或氢氧化物；可溶于水的碱叫 alkali（可溶碱）。
 
-**Brønsted-Lowry 质子理论（Supplement）**：
-- **酸**是**质子供体 (proton donor)**
-- **碱**是**质子受体 (proton acceptor)**
+**酸的特征反应（7.1.1）。** 酸 + 氢前活泼金属 → 盐 + H₂；酸 + 碱 → 盐 + 水；酸 + 碳酸盐 → 盐 + 水 + CO₂。
 
-**中和反应**的本质：
+**碱的特征反应（7.1.4）。** 碱 + 酸 → 盐 + 水；碱 + 铵盐（加热）→ 盐 + 水 + NH₃（有刺激性气味，使湿润红色石蕊试纸变蓝）。
 
-$$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
+**中和反应（7.1.8）。** $\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$。
 
-## 7.2 强酸与弱酸
+**指示剂颜色（7.1.2、7.1.5）**
 
-**强酸 (Strong Acid)**：在水中**完全电离**，用 $\rightarrow$ 表示。
+| 指示剂 | 酸性 | 中性 | 碱性 |
+|---|---|---|---|
+| 石蕊 litmus | 红 | 紫 | 蓝 |
+| 甲基橙 methyl orange | 红 | — | 黄 |
+| 百里酚酞 thymolphthalein | 无色 | 无色 | 蓝 |
 
-$$\text{HCl}(aq) \rightarrow \text{H}^+(aq) + \text{Cl}^-(aq)$$
+**用万能指示剂比较溶液（7.1.7）。** 滴在试纸上对照 pH 色卡，同时读颜色与 pH。pH < 7 酸性，= 7 中性，> 7 碱性；pH 越低，$[\text{H}^+]$ 越大。
 
-**弱酸 (Weak Acid)**：在水中**部分电离**，用 $\rightleftharpoons$ 表示。
+**Supplement（7.1.9–7.1.12）。** Brønsted-Lowry：酸 = 质子供体，碱 = 质子受体。强酸在水中完全解离（HCl(aq) → H⁺(aq) + Cl⁻(aq)）；弱酸部分解离（CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq)）。
 
-$$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\text{COO}^-(aq)$$
+## 7.2 氧化物的分类（Core 7.2.1；Supplement 7.2.2–7.2.3）
 
-## 7.3 pH 标度
+- **酸性氧化物（Core）**：多为非金属氧化物，如 SO₂、CO₂；与碱反应生成盐和水。
+- **碱性氧化物（Core）**：多为金属氧化物，如 CuO、CaO；与酸反应生成盐和水。
+- **两性氧化物（Supplement）**：Al₂O₃、ZnO，既能与酸反应又能与碱反应，均生成盐和水。
 
-用万能指示剂试纸对照色卡估读 pH。pH 越低，氢离子浓度越高。
+## 7.3 盐的制备（Core 7.3.1–7.3.3；Supplement 7.3.4–7.3.5）
 
-- pH < 7：酸性
-- pH = 7：中性
-- pH > 7：碱性
+**可溶盐的制备（Core 7.3.1）**：①酸 + 碱溶液：用指示剂滴定确定体积，按相同体积重新混合且不加指示剂；②酸 + 过量金属；③酸 + 过量不溶性碱（如 CuO，加热）；④酸 + 过量不溶性碳酸盐。②–④过滤除去过量固体，保留滤液；蒸发浓缩至晶膜出现、冷却结晶、过滤、冷水洗涤、干燥。
 
-## 7.4 氧化物分类
+**溶解性规则（Core 7.3.2）**：Na/K/NH₄ 盐、硝酸盐可溶；氯化物除 Pb、Ag 外可溶；硫酸盐除 Ba、Ca、Pb 外可溶；碳酸盐仅 Na/K/NH₄ 盐可溶；氢氧化物仅 Na/K/NH₄ 可溶（Ca(OH)₂ 微溶）。
 
-- **酸性氧化物 (Acidic Oxides)**：如 $\text{CO}_2, \text{SO}_2$，与非金属对应，与碱反应生成盐和水
-- **碱性氧化物 (Basic Oxides)**：如 $\text{CuO}, \text{CaO}$，与金属对应，与酸反应生成盐和水
-- **两性氧化物 (Amphoteric Oxides)**：如 $\text{Al}_2\text{O}_3, \text{ZnO}$，既能与酸又能与碱反应生成盐和水
+**水合与无水（Core 7.3.3）**：hydrated = 化学结合了水（如 CuSO₄·5H₂O 蓝色、CoCl₂·6H₂O 粉红色）；anhydrous = 不含水（CuSO₄ 白色、CoCl₂ 蓝色）。
 
-## 7.5 盐的制备
-
-**可溶性盐**制备方法：
-- 酸 + 碱（滴定法）
-- 酸 + 过量金属
-- 酸 + 过量不溶性碱
-- 酸 + 过量不溶性碳酸盐
-
-**不可溶性盐**制备：**沉淀法 (Precipitation)**
-
-**分离顺序。** 可溶盐在首次过滤的滤液中，浓缩后冷却结晶，再过滤并干燥晶体。沉淀法所得不溶盐在滤渣中，用蒸馏水洗后干燥。
-
-### 溶解度通则
-
-- 钠盐、钾盐、铵盐：均溶
-- 硝酸盐：均溶
-- 氯化物：溶（除 $\text{AgCl}, \text{PbCl}_2$）
-- 硫酸盐：溶（除 $\text{BaSO}_4, \text{CaSO}_4, \text{PbSO}_4$）
-- 碳酸盐：不溶（除 $\text{Na}_2\text{CO}_3, \text{K}_2\text{CO}_3, (\text{NH}_4)_2\text{CO}_3$）
-- 氢氧化物：不溶（钠、钾、铵的氢氧化物为例外，氢氧化钙部分可溶）
-
-## 7.6 结晶水
-
-**水合 (Hydrated)**：物质化学结合了一定数量的水分子，如 $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$
-
-**无水 (Anhydrous)**：不含水分子
+**Supplement（7.3.4–7.3.5）**：沉淀法制难溶盐——混合两种可溶盐生成沉淀，过滤、用少量蒸馏水洗涤、干燥。结晶水（water of crystallisation）是水合晶体中的水分子，包括 CuSO₄·5H₂O、CoCl₂·6H₂O。
 
 ---
 

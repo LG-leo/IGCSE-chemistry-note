@@ -81,7 +81,7 @@ Use observations, including bubbles or a temperature change, to identify what ha
 
 **Handling the data**:
 - Draw a tangent at t = 0. For gas volume or cumulative mass lost, use its gradient. For mass remaining, take the negative of the gradient to obtain a positive rate of mass loss.
-- At the same temperature and pressure, equal amounts of CaCO₃ give equal final volumes if enough HCl is present and all gas is collected. At completion, n(CO₂) = min[n(CaCO₃), n(HCl)/2]. With 0.010 mol CaCO₃ at r.t.p. (20 °C, 1 atm), 0.010 mol HCl gives 120 cm³ of CO₂, whereas 0.020 mol HCl gives 240 cm³. Check the limiting reactant before attributing a lower plateau to gas loss.
+- At the same temperature and pressure, equal amounts of CaCO₃ give equal final volumes if enough HCl is present and all gas is collected. At completion, n(CO₂) = min[n(CaCO₃), n(HCl)/2]. With 0.010 mol CaCO₃ at r.t.p. (room temperature and pressure), 0.010 mol HCl gives 120 cm³ of CO₂, whereas 0.020 mol HCl gives 240 cm³. Check the limiting reactant before attributing a lower plateau to gas loss.
 - Powdered $\text{CaCO}_3$ gives the steepest initial gradient and reaches the final volume soonest.
 
 **Sketch a second gas-volume curve.** A and B use the same amount of a limiting reactant. B reacts at a higher temperature. Both gas volumes are measured at the same temperature and pressure. B starts steeper and levels off sooner. Both curves have the same final volume. At a specified time, draw a tangent and use two points on that tangent to find ΔV/Δt.

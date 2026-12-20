@@ -1,7 +1,29 @@
-# TOPIC 8: The Periodic Table — 元素周期表（深度扩展）
-## 学习顺序
+# TOPIC 8: The Periodic Table — 元素周期表（深度扩展 · 完整版）
 
-> 本笔记的小节号（如 §8.2.3）是内部编号，不一定等于考纲条款号；每节对应的考纲条款见标题下一行的斜体标注。
+> **小节号与考纲条款对照：** 本笔记的小节号为内部编号，按内容顺序编排，不一定等于考纲条款号；每节标题下的斜体标注也给出对应条款。Core 与 Supplement 的划分以 0620（2026–2028）考纲为准（Core 8.1.1–8.1.5、8.2.1–8.2.2、8.3.1–8.3.4、8.4.1、8.5.1；Supplement 8.1.6、8.4.2）。
+>
+> | 本节 | 考纲条款 |
+> |---|---|
+> | 8.1 导语、8.1.1 | 8.1.1、8.1.3、8.1.4（Core） |
+> | 8.1.2 | 8.1.2（Core） |
+> | 8.1.3 | 8.1.4（Core） |
+> | 8.1.4 | 8.1.5（Core）+ 8.1.6（Supp） |
+> | 8.2 导语 | 8.2.1–8.2.2（Core）；同族趋势识别属 8.1.6（Supp） |
+> | 8.2.1–8.2.3 | 8.2.1（Core）；8.2.3 末与水的反应为拓展补充 |
+> | 8.2.4 | 无独立条款（拓展／选读） |
+> | 8.3.1 | 8.3.1（Core） |
+> | 8.3.2 | 8.3.2（Core）+ 8.3.1(a)（Core）；F₂、升华、熔沸点属拓展 |
+> | 8.3.3 | 8.3.1(b)（Core）；F₂ 端点属拓展 |
+> | 8.3.4 | 8.3.3–8.3.4（Core） |
+> | 8.4 导语、8.4.2、8.4.4 | 8.4.1（Core） |
+> | 8.4.1、8.4.5 | 无独立条款（理解拓展）；8.4.5 深化 8.4.1(a)(b) |
+> | 8.4.3 | 8.4.2（Supp） |
+> | 8.5.1–8.5.2 | 8.5.1（Core） |
+> | 8.5.3 | 无独立条款（拓展／选读） |
+
+---
+
+## 学习顺序
 
 1. **Core · 先定位元素，再推断性质。** 用质子数、周期和族定位元素。对常见简单离子，先判断失去或得到几个电子，再写电荷。
 2. **Core · 比较各族并预测反应。** 掌握 Cl₂、Br₂、I₂ 在室温常压下的外观及第 I、VII 族的总体趋势。判断置换时，比较加入的卤素与卤离子对应的卤素。掌握过渡元素的特征和稀有气体的满外层。氦的满外层只有 2 个电子。
@@ -46,6 +68,14 @@ This pattern originates from the tendency of atoms to achieve the **stable noble
 - **过渡元素 (Transition Elements)（拓展／选读）**：位于第 4、5、6 周期中间的 d 区元素，它们的价电子不仅包括最外层 s 电子，还包括次外层的 d 电子，这使得它们具有独特的性质（见 8.4）。
 - **Transition Elements (Extension, optional)**: Located in the d-block in the middle of Periods 4, 5, and 6. Their valence electrons include not only the outermost s electrons but also the d electrons of the penultimate shell, giving them unique properties (see Section 8.4).
 
+**Core 自测 / Practice｜位置、周期、族与离子电荷。** (a) 某元素有 16 个质子，它在第几周期、第几族？(b) 该元素形成简单离子时得几个电子？离子电荷是多少？(c) 第 II 族元素形成的常见阳离子电荷是多少？(d) 为什么同族元素化学性质相似？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 16 个电子的排布为 2,8,6，有 3 个电子层 → 第 3 周期；最外层 6 个电子 → 第 VI 族。(b) 最外层 6 个电子，得 2 个电子达到 8 电子满外层，形成 X²⁻，电荷 −2。(c) +2（如 Mg²⁺、Ca²⁺）。(d) 同族元素最外层电子数相同，得失电子的数目和方式相同，化学性质相似。</p>
+<p>(a) 16 electrons give 2,8,6: three shells → Period 3, six outer electrons → Group VI. (b) Six outer electrons: it gains two electrons to reach a full outer shell, forming X²⁻ with charge −2. (c) +2 (e.g. Mg²⁺, Ca²⁺). (d) Elements in the same group have the same number of outer-shell electrons, so they gain or lose electrons in the same way and have similar chemical properties.</p>
+</details>
+
 ### 8.1.2 周期趋势：从左到右的渐变 (Periodic Trends: The Gradual Shift from Left to Right)
 *考纲 8.1.2（Core）*
 
@@ -53,6 +83,14 @@ This pattern originates from the tendency of atoms to achieve the **stable noble
 The change from **metallic to non-metallic character** is the most important horizontal trend in the periodic table: going from left to right across a period, elements become **less metallic and more non-metallic**.
 **拓展／选读**：金属与非金属的**分界线**大致沿着 B–Si–As–Te–At（硼、硅、砷、碲、砹）的对角线（简化示意，边界附近的 Ge、Sb 等也常归为类金属）。分界线附近的元素常**兼具金属与非金属性质**（常称类金属/半金属，性质介于两者之间，有些具有半导体性质）；其氧化物或氢氧化物**可能**表现**两性**（如 Al₂O₃、ZnO 既能与酸反应又能与碱反应）。“两性”描述的是氧化物/氢氧化物，不是元素本身。
 **Extension (optional):** The **boundary** between metals and non-metals roughly follows the diagonal line B–Si–As–Te–At (boron, silicon, arsenic, tellurium, astatine); this is a simplified line, and elements near it such as Ge and Sb are also often classed as metalloids. Elements near the boundary often have **both metallic and non-metallic properties** (metalloids, with intermediate properties and often semiconducting behaviour); their oxides or hydroxides **may** be **amphoteric** (e.g. Al₂O₃ and ZnO react with both acids and alkalis). “Amphoteric” describes oxides/hydroxides, not the elements themselves.
+
+**Core 自测 / Practice｜同周期趋势。** 第三周期元素 Na、Mg、Al、Si、P、S、Cl。(a) 从 Na 到 Cl，金属性、非金属性如何变化？(b) 判断：同周期从左到右元素越来越容易失去电子。(c) 哪一侧元素的氧化物偏向酸性？哪一侧偏向碱性？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 金属性逐渐减弱，非金属性逐渐增强。(b) 错；从左到右失去电子的倾向减弱，获得电子的倾向增强。(c) 右侧非金属（如 S、Cl）的氧化物偏向酸性；左侧金属（如 Na、Mg）的氧化物偏向碱性。</p>
+<p>(a) Metallic character decreases and non-metallic character increases from left to right. (b) False: the tendency to lose electrons decreases and the tendency to gain electrons increases across a period. (c) Oxides of the non-metals on the right (e.g. S, Cl) tend to be acidic; oxides of the metals on the left (e.g. Na, Mg) tend to be basic.</p>
+</details>
 
 ### 8.1.3 族趋势：从上到下的核心原因 (Group Trends: The Core Reason for Top-to-Bottom Changes)
 *考纲 8.1.4（Core）*
@@ -76,6 +114,14 @@ Consequently:
 距离和屏蔽可用来解释本节的活泼性趋势。
 Distance and shielding help explain the reactivity trends discussed here.
 
+**Core 自测 / Practice｜用电子排布解释同族相似性。** (a) 用电子排布解释为什么 Li、Na、K 化学性质相似。(b) 它们向下活泼性增强，用原子半径和屏蔽解释。(c) 预测：第 VII 族向下，得电子能力如何变化？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) Li 为 2,1；Na 为 2,8,1；K 为 2,8,8,1，最外层都只有 1 个电子，易失去 1 个电子形成 +1 离子，所以化学性质相似。(b) 向下每步新增一个电子层，最外层电子离核更远、被更多内层电子屏蔽，核对其吸引减弱，更容易失去，活泼性增强。(c) 减弱。</p>
+<p>(a) Li is 2,1; Na is 2,8,1; K is 2,8,8,1. All have one outer electron, which is easily lost to form a +1 ion, so their chemical properties are similar. (b) Each step down adds a shell, so the outer electron is further from the nucleus and shielded by more inner shells; the net attraction weakens, making it easier to lose and the metal more reactive. (c) It decreases.</p>
+</details>
+
 ### 8.1.4 利用元素位置预测性质 (Using an Element's Position to Predict Its Properties)
 *考纲 8.1.5（Core）+ 8.1.6（Supplement）*
 
@@ -98,6 +144,14 @@ It is a **metal**, so its oxide $\text{XO}$ is **basic**; it reacts with water, 
 
 **从线索查周期表。** 12 个质子的原子用原子序数 12 查得 Mg。中性原子有 17 个电子也有 17 个质子，查得 Cl。某卤素的双原子分子 Mᵣ 为 160，则每个原子的 Aᵣ 约为 80，查得 Br，分子为 Br₂。题目问元素符号时写 Br。
 
+**Core 自测 / Practice｜由位置预测性质。** 某元素 X 位于第 2 周期第 VI 族。(a) 写出它的电子排布和最外层电子数。(b) 它形成什么离子？(c) 判断它是金属还是非金属，并预测其氧化物是酸性还是碱性。(d) 写出它与第 I 族元素形成的化合物的化学式（用 Na 表示）。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 2,6；6 个最外层电子。(b) 得 2 个电子形成 X²⁻。(c) 非金属（位于周期表右上方）；氧化物为酸性氧化物。(d) Na₂X。</p>
+<p>(a) 2,6; six outer electrons. (b) It gains two electrons to form X²⁻. (c) A non-metal (upper right of the table); its oxide is acidic. (d) Na₂X.</p>
+</details>
+
 **Supplement · 8.1.6 根据所给信息识别同族趋势。** 题目给出一族部分元素的数据表或图时，先按原子序数（周期）顺序排列数据，判断该性质是递增、递减还是出现反常，再按趋势外推未知成员。
 - 第 I 族熔点图（2026 0620/21 Q23）：Li、Na、Rb、Cs 的熔点向下降低，由此判断 K 的熔点约 63.5°C（选项 C）。
 - 稀有气体性质表（2025 0620/22 Q21）：密度和沸点向下递增，Kr 应介于 Ar（1.8 g/dm³，−186°C）与 Xe（5.9 g/dm³，−108°C）之间，选 3.8 g/dm³、−153°C（选项 C）。
@@ -109,6 +163,23 @@ It is a **metal**, so its oxide $\text{XO}$ is **basic**; it reacts with water, 
 - Noble gas data table (2025 0620/22 Q21): density and boiling point increase down the group, so Kr lies between Ar (1.8 g/dm³, −186°C) and Xe (5.9 g/dm³, −108°C): 3.8 g/dm³ and −153°C (option C).
 - Group I comparison (2025 0620/42 Q5(b)): highest melting point Li, highest density Fr, lowest reactivity Li; further down the group the metal is more reactive and denser.
 Use only the trend the table actually shows; compare two given elements (e.g. Na and K) from their values, and state the overall trend when asked for the group trend.
+
+**Supplement 自测 / Practice｜由数据识别同族趋势。** 下表给出某主族元素的部分数据：
+
+| 元素 | 熔点 / °C | 密度 / (g/cm³) |
+|---|---|---|
+| A | 180 | 0.53 |
+| B | 98 | 0.97 |
+| C | 63 | 0.86 |
+| D | 39 | 1.53 |
+
+(a) 将 A–D 按周期顺序排列，并判断熔点、密度的总体趋势。(b) C 的密度 0.86 小于 B 的 0.97，是否否定“密度向下增大”的趋势？(c) 预测下一元素 E 的熔点范围。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) A → B → C → D（对应第 I 族 Li→Na→K→Rb）；熔点向下降低，密度总体增大。(b) 不否定；这是数据中的个别反常，整族总体趋势仍为增大；比较具体两元素时按题给数据作答。(c) 低于 39 °C（如 20–35 °C 的合理区间）。</p>
+<p>(a) A → B → C → D (Li → Na → K → Rb in Group I); melting point decreases down the group while density generally increases. (b) No; this is an individual anomaly in the data. The overall group trend is still an increase; when comparing two specific elements, use the values given. (c) Below 39 °C (a sensible range such as 20–35 °C).</p>
+</details>
 
 ## 8.2 第 I 族 — 碱金属 (Alkali Metals) (Group I — The Alkali Metals)
 
@@ -169,6 +240,14 @@ Alkali metal reactivity increases **sharply** downward.
 Each step down the group adds a **new electron shell**, so the outermost electron lies further from the nucleus and is shielded by more inner shells. The increase in distance and shielding outweighs the effect of the extra protons, so the attraction between the nucleus and the outermost electron **weakens**.
 这意味着：**越往下，最外层电子越容易被夺走，还原性越强**。
 This means: **The further down, the more easily the outer electron can be removed, and the stronger the reducing power.**
+
+**Core 自测 / Practice｜第 I 族三条趋势。** (a) 写出 Li、Na、K 向下熔点、密度、反应性的趋势。(b) 已知 Na 为 0.97、K 为 0.86 g/cm³，应如何表述密度趋势？(c) 预测 Rb 与水的反应比 K 剧烈还是缓和，并解释。(d) 为什么钾保存在油中？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 熔点降低；密度总体增大；反应性增强。(b) 整族总体趋势写“密度向下增大”；比较 Na 与 K 时按数据写 Na 更密，K 略低属个别反常。(c) 更剧烈；原子半径更大，最外层电子更易失去。(d) 钾极活泼，会与空气中的氧气和水蒸气反应，油层可隔绝空气和水。</p>
+<p>(a) Melting point decreases; density generally increases; reactivity increases. (b) For the overall trend, write that density increases down the group; comparing Na with K from the data, Na is denser and K is a slight anomaly. (c) More vigorous; the atom is larger and the outer electron is more easily lost. (d) Potassium is very reactive and reacts with oxygen and water vapour in air; the oil layer excludes air and water.</p>
+</details>
 
 ### 8.2.3 碱金属与氯气的反应 (Alkali Metals with Chlorine)
 *考纲 8.2.1（Core）*
@@ -264,8 +343,16 @@ The trend is entirely consistent with the strengthening of intermolecular forces
 以分子形式存在时，分子质量（$M_r$）的增长速度超过分子体积的增长速度，因此密度递增。
 Since halogens exist as molecules, molecular mass ($M_r$) grows faster than molecular volume, so density increases.
 
+**Core 自测 / Practice｜卤素的外观与趋势。** (a) 写出 Cl₂、Br₂、I₂ 在常温常压下的颜色和状态。(b) 向下密度、反应性如何变化？(c) 为什么卤素以双原子分子存在？(d) 预测 At₂ 在常温常压下的状态和颜色深浅。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) Cl₂ 淡黄绿色气体；Br₂ 红棕色液体；I₂ 灰黑色固体。(b) 密度增大；反应性减弱。(c) 每个卤素原子有 7 个最外层电子，两个原子共用一对电子形成单共价键，使双方达到满外层。(d) 固体；颜色比 I₂ 更深。</p>
+<p>(a) Cl₂: pale yellow-green gas; Br₂: red-brown liquid; I₂: grey-black solid. (b) Density increases; reactivity decreases. (c) Each halogen atom has seven outer electrons; two atoms share one pair to form a single covalent bond, giving both a full outer shell. (d) A solid with a colour darker than I₂.</p>
+</details>
+
 ### 8.3.3 反应性向下减弱的本质原因 (The Fundamental Reason for Decreasing Reactivity Downward)
-*考纲 8.3.1 / 8.3.3（Core）*
+*考纲 8.3.1(b)（Core）*
 
 卤素的反应性（氧化能力）从 F → I 持续**减弱**，这与碱金属的趋势正好相反。核心根源是同一族中向下**原子半径增大**。
 Halogen reactivity (oxidizing power) decreases continuously from F → I, opposite to the trend for alkali metals. The root cause is the **increase in atomic radius** down the group.
@@ -277,7 +364,7 @@ For a +2 metal such as Mg, write $\text{M} + \text{X}_2 \rightarrow \text{MX}_2$
 电子接受过程：
 Electron acceptance process:
 $$\text{X}_2 + 2e^- \rightarrow 2\text{X}^-$$
-**总结**：反应性 $\text{F}_2 > \text{Cl}_2 > \text{Br}_2 > \text{I}_2$，这是因为随着原子半径增大，原子核对额外电子的吸引力逐渐减弱。
+**总结**：反应性 $\text{F}_2 > \text{Cl}_2 > \text{Br}_2 > \text{I}_2$，这是因为随着原子半径增大，原子核对额外电子的吸引力逐渐减弱。（考纲 8.3.1 只点名氯、溴、碘；F₂ 的端点属拓展。）
 **Summary**: Reactivity $\text{F}_2 > \text{Cl}_2 > \text{Br}_2 > \text{I}_2$, because as atomic radius increases, the nucleus's attraction for an additional electron weakens progressively.
 
 ### 8.3.4 卤素置换反应与同族性质预测 (Halogen Displacement Reactions and Predicting Group VII Properties)
@@ -336,7 +423,18 @@ Overall: $$\text{X}_2 + 2\text{Y}^- \rightarrow 2\text{X}^- + \text{Y}_2$$
 **预测同族其他元素（8.3.4）。** 已知 Cl₂、Br₂、I₂ 在常温常压下的外观与递变，可外推更靠下的卤素（如砹 At₂、tennessine Ts₂）：状态由气→液→固，预测 At₂、Ts₂ 为固体；颜色比 I₂ 更深；密度更大；氧化性（置换能力）弱于 I₂。例如 2025 0620/22 Q23 给出“tennessine 位于第 VII 族 astatine 下方”，可预期它在常温常压下为固体（选项 D）。若题目给出陌生卤素的熔点、沸点或密度数据，先按同族向下递增的趋势排序，再预测未知成员；问“谁最活泼/最能置换”时，选周期表中位置最高的那个。
 **Predicting other Group VII elements (8.3.4).** From the appearances and trends of Cl₂, Br₂ and I₂, you can extrapolate to lower halogens such as astatine (At₂) and tennessine (Ts₂): the state goes gas → liquid → solid, so At₂ and Ts₂ are predicted to be solids; their colour is darker than I₂, their density is greater, and their oxidising power (ability to displace) is weaker than I₂. For example, 2025 0620/22 Q23 asks for the expected state of tennessine, which is below astatine in Group VII: the answer is a solid (option D). If a question gives melting point, boiling point or density data for unfamiliar halogens, rank them by the increasing trend down the group and then predict the missing member. When asked which is most reactive or best at displacing, choose the one highest up the group.
 
+**Core 自测 / Practice｜卤素置换。** (a) 写出氯气通入 KBr 溶液的方程式和现象。(b) 写出溴水加入 KI 溶液的方程式和现象。(c) 下列哪组能发生置换：I₂ + KCl、Br₂ + NaCl、Cl₂ + NaI？(d) 预测 tennessine（位于 astatine 下方）能否从 KI 溶液中置换出 I₂，并说明理由。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) Cl₂ + 2KBr → 2KCl + Br₂；无色溶液变为橙黄色或棕黄色。(b) Br₂ + 2KI → 2KBr + I₂；溶液变为深棕色。(c) 只有 Cl₂ + NaI 能发生（Cl₂ + 2NaI → 2NaCl + I₂）；I₂ 不能置换 Cl⁻，Br₂ 也不能置换 Cl⁻。(d) 不能；它位于第 VII 族最下方，氧化性弱于 I₂，不能置换上方的卤素。</p>
+<p>(a) Cl₂ + 2KBr → 2KCl + Br₂; the colourless solution turns orange-yellow or brownish-yellow. (b) Br₂ + 2KI → 2KBr + I₂; the solution turns dark brown. (c) Only Cl₂ + NaI occurs (Cl₂ + 2NaI → 2NaCl + I₂); I₂ cannot displace Cl⁻ and Br₂ cannot displace Cl⁻ either. (d) No; it is at the bottom of Group VII and is a weaker oxidising agent than I₂, so it cannot displace a halogen above it.</p>
+</details>
+
 ## 8.4 过渡元素 (Transition Elements)
+*考纲 8.4.1（Core）+ 8.4.2（Supplement，见 §8.4.3）*
+
+**Core 8.4.1｜四项特征。** (a) 高密度；(b) 高熔点；(c) 形成有色化合物；(d) 元素及其化合物常作催化剂。
 
 **Core · 先写比较的方向。** 与第 I 族金属相比，过渡金属通常密度更大、熔点更高。过渡元素会形成有色化合物，元素及其化合物都可作催化剂。若题目已经给了熔点，要求另写两个物理性质，按题目指定的比较方向作答。例如问第 I 族的性质，就写第 I 族金属更软、密度较低。Supplement 再用 Fe²⁺ 和 Fe³⁺ 说明可变氧化数。真题参照 0620/43 May–June 2025 Q6(d)。
 
@@ -383,6 +481,8 @@ Taking iron (Fe) as an example:
 - $\text{Fe}^{2+}$ (loses both 4s electrons): $[\text{Ar}]\,3d^6$
 - $\text{Fe}^{3+}$ (loses both 4s electrons plus one 3d electron): $[\text{Ar}]\,3d^5$
 
+> **范围提示：** 亚层记号（$[\text{Ar}]\,3d^6\,4s^2$ 等）属拓展解释；考纲 8.4.2 只要求说明过渡元素有可变氧化数（包括 iron(II) 与 iron(III)），作答写 Fe²⁺ 与 Fe³⁺ 的氧化数不同即可。
+
 **由名称写化学式。** 铜(I)中的 (I) 表示 Cu 的氧化数为 +1，氧化物中的 O²⁻ 需要两个 Cu⁺，因此写 Cu₂O。镍(II)离子 Ni²⁺ 需要两个硝酸根，所以写 Ni(NO₃)₂。罗马数字用于名称，化学式的下标由电荷配比决定。另见 Topic 3 §3.1.4 和 Topic 6 §6.4.2。
 
 ### 8.4.4 催化活性 (Catalytic Activity)
@@ -415,15 +515,18 @@ The root cause of high melting points lies in the **extremely strong metallic bo
 **用混合线索查元素。** 若题给某离子有 24 个电子、带 +3 电荷时，中性原子有 24 + 3 = 27 个电子，按原子序数 27 查到 Co。若题目给了候选符号表，也可按其他章节的线索筛选，例如 Fe 是哈伯法催化剂，Zn 与 Cu 可形成黄铜。候选项能否重复照题干规定。
 
 ## 8.5 稀有气体 (Noble Gases)
+*考纲 8.5.1（Core）*
 
 ### 8.5.1 稳定性的本质 (The Essence of Stability)
 *考纲 8.5.1（Core）*
 
-稀有气体（He, Ne, Ar, Kr, Xe, Rn）位于周期表最右端，其电子构型为**全满的 s 和 p 轨道**：
-- He：$1s^2$（第一壳层满，仅 2 个电子）
-- Ne：$[\text{He}]\,2s^2\,2p^6$（八隅体）
-- Ar：$[\text{Ne}]\,3s^2\,3p^6$（八隅体）
-- Kr、Xe、Rn：依次类推
+稀有气体（He, Ne, Ar, Kr, Xe, Rn）位于周期表最右端，其电子排布为**全满的最外层壳层**：
+- He：2（第一壳层满，仅 2 个电子）
+- Ne：2,8（八隅体）
+- Ar：2,8,8（八隅体）
+- Kr、Xe、Rn：依次类推（最外层 8 个电子）
+
+> **拓展／选读：** 亚层记号（He $1s^2$、Ne $[\text{He}]\,2s^2\,2p^6$、Ar $[\text{Ne}]\,3s^2\,3p^6$，即全满的 s、p 亚层）超出 0620 的 2,8,x 电子排布要求，仅作理解；作答写 2、2,8、2,8,8。
 Noble gases (He, Ne, Ar, Kr, Xe, Rn) are positioned at the far right of the periodic table, with electron configurations of **completely filled s and p orbitals**:
 - He: $1s^2$ (first shell full, only 2 electrons)
 - Ne: $[\text{He}]\,2s^2\,2p^6$ (octet)

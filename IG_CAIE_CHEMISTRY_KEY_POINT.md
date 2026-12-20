@@ -214,33 +214,35 @@
 
 ## Topic 7: Acids, Bases and Salts — 酸碱盐
 
-### Characteristic Properties — 特征性质
-- [ ] ⓒ 酸的特征性质（与金属、碱、碳酸盐反应；pH < 7）—— characteristic properties of acids
-- [ ] ⓒ 碱的特征性质（pH > 7；与酸中和）—— characteristic properties of bases
-- [ ] ⓒ pH 刻度 0–14 及酸碱性判断 —— the pH scale 0–14 and acidity/alkalinity
-- [ ] ⓒ 指示剂：石蕊、酚酞、甲基橙的颜色 —— colours of litmus, phenolphthalein, methyl orange
-- [ ] ⓒ 万能指示剂 —— universal indicator
-- [ ] ⓒ pH 计测量 pH —— measuring pH with a pH meter
-- [ ] ⓔ 强酸与弱酸：电离程度 —— strong vs weak acids (extent of ionisation)
-- [ ] ⓒ 酸 + 活泼金属 → 盐 + 氢气 —— acid + reactive metal → salt + hydrogen
-- [ ] ⓒ 酸 + 碱 → 盐 + 水（中和）—— acid + base → salt + water (neutralisation)
-- [ ] ⓒ 酸 + 碳酸盐 → 盐 + 水 + 二氧化碳 —— acid + carbonate → salt + water + carbon dioxide
-- [ ] ⓒ 碱 + 铵盐 → 盐 + 水 + 氨气 —— base + ammonium salt → salt + water + ammonia
+> 对应 0620（2026–2028）§7.1–7.3 的 20 条学习目标（Core 12 条：7.1.1–7.1.8、7.2.1、7.3.1–7.3.3；Supplement 8 条：7.1.9–7.1.12、7.2.2–7.2.3、7.3.4–7.3.5）。正文见 `supplement/IG_CHEM_CAIE7`（完整版）与 `core/IG_CHEM_CAIE7`（Core 版）。
+> Covers the 20 learning outcomes of 0620 (2026–2028) §§7.1–7.3 (Core 12; Supplement 8). Text: `supplement/IG_CHEM_CAIE7` (full edition) and `core/IG_CHEM_CAIE7` (Core edition).
 
-### Types of Oxides — 氧化物分类
-- [ ] ⓒ 酸性氧化物（非金属氧化物）—— acidic oxides (non-metal oxides)
-- [ ] ⓒ 碱性氧化物（金属氧化物）—— basic oxides (metal oxides)
-- [ ] ⓒ 两性氧化物：Al₂O₃、ZnO —— amphoteric oxides: Al₂O₃, ZnO
-- [ ] ⓒ 中性氧化物（如 CO、NO）—— neutral oxides (e.g. CO, NO)
+### Acids, bases and indicators — 酸、碱与指示剂
+- [ ] ⓒ 酸的特征性质：与 (a) 金属 (b) 碱 (c) 碳酸盐反应 —— characteristic properties of acids: reactions with metals, bases and carbonates (7.1.1)
+- [ ] ⓒ 酸对 (a) 石蕊 (b) 百里酚酞 (c) 甲基橙的作用 —— describe acids in terms of their effect on litmus, thymolphthalein and methyl orange (7.1.2)
+- [ ] ⓒ 碱是金属的氧化物或氢氧化物；alkali 是可溶性碱 —— state that bases are oxides or hydroxides of metals and that alkalis are soluble bases (7.1.3)
+- [ ] ⓒ 碱的特征性质：与 (a) 酸 (b) 铵盐反应 —— characteristic properties of bases: reactions with acids and ammonium salts (7.1.4)
+- [ ] ⓒ 碱对 (a) 石蕊 (b) 百里酚酞 (c) 甲基橙的作用 —— describe alkalis in terms of their effect on litmus, thymolphthalein and methyl orange (7.1.5)
+- [ ] ⓒ 酸溶液含 H⁺ 离子；碱溶液含 OH⁻ 离子 —— state that aqueous acid solutions contain H⁺ ions and aqueous alkali solutions contain OH⁻ ions (7.1.6)
+- [ ] ⓒ 用万能指示剂试纸的颜色与 pH 比较 [H⁺] 浓度、中性、相对酸性与相对碱性 —— compare hydrogen ion concentration, neutrality, relative acidity and relative alkalinity using the colour and pH of universal indicator paper (7.1.7)
+- [ ] ⓒ 中和反应：酸 + 碱 → 水；H⁺(aq) + OH⁻(aq) → H₂O(l) —— neutralisation: acid + alkali → water; H⁺(aq) + OH⁻(aq) → H₂O(l) (7.1.8)
+- [ ] ⓔ 定义酸为质子供体、碱为质子受体（Brønsted-Lowry）—— define acids as proton donors and bases as proton acceptors (7.1.9)
+- [ ] ⓔ 定义强酸为水溶液中完全解离的酸，弱酸为部分解离的酸 —— define a strong acid as completely dissociated and a weak acid as partially dissociated in aqueous solution (7.1.10)
+- [ ] ⓔ HCl 是强酸：HCl(aq) → H⁺(aq) + Cl⁻(aq) —— state that hydrochloric acid is a strong acid: HCl(aq) → H⁺(aq) + Cl⁻(aq) (7.1.11)
+- [ ] ⓔ CH₃COOH 是弱酸：CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq) —— state that ethanoic acid is a weak acid: CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq) (7.1.12)
 
-### Preparation of Salts — 盐的制备
-- [ ] ⓒ 可溶性盐：过量固体法 + 过滤 + 蒸发结晶 —— soluble salts: excess solid method + filtration + crystallisation
-- [ ] ⓒ 滴定法制盐 —— salt preparation by titration
-- [ ] ⓔ 不可溶性盐：沉淀法 —— insoluble salts: precipitation
-- [ ] ⓒ 溶解度规则（可溶 / 不可溶判断）—— solubility rules (soluble/insoluble)
-- [ ] ⓔ 结晶水与水合盐 —— water of crystallisation and hydrated salts
-- [ ] ⓒ 中和反应的离子方程式 H⁺ + OH⁻ → H₂O —— ionic equation for neutralisation
-- [ ] ⓔ 完整离子方程式（ionic equations）—— writing ionic equations
+### Oxides — 氧化物
+- [ ] ⓒ 将氧化物分类为酸性（如 SO₂、CO₂）或碱性（如 CuO、CaO），并与金属/非金属性质关联 —— classify oxides as acidic (SO₂, CO₂) or basic (CuO, CaO), related to metallic and non-metallic character (7.2.1)
+- [ ] ⓔ 描述两性氧化物：与酸和与碱均反应生成盐和水 —— describe amphoteric oxides as oxides that react with acids and with bases to produce salt and water (7.2.2)
+- [ ] ⓔ 将 Al₂O₃ 和 ZnO 分类为两性氧化物 —— classify Al₂O₃ and ZnO as amphoteric oxides (7.2.3)
+
+### Preparation of salts — 盐的制备
+- [ ] ⓒ 可溶性盐的制备、分离与提纯：酸 + (a) 碱（滴定法）(b) 过量金属 (c) 过量不溶性碱 (d) 过量不溶性碳酸盐 —— describe the preparation, separation and purification of soluble salts by reaction of an acid with an alkali (titration), excess metal, excess insoluble base or excess insoluble carbonate (7.3.1)
+- [ ] ⓒ 溶解性通则 (a)–(f)：Na/K/NH₄ 盐、硝酸盐可溶；氯化物除 Pb、Ag；硫酸盐除 Ba、Ca、Pb；碳酸盐仅 Na/K/NH₄ 可溶；氢氧化物仅 Na/K/NH₄ 可溶（Ca 部分可溶）—— general solubility rules (7.3.2)
+- [ ] ⓒ 定义 hydrated（化学结合了水）与 anhydrous（不含水）—— define hydrated (chemically combined with water) and anhydrous (contains no water) (7.3.3)
+- [ ] ⓔ 描述沉淀法制难溶盐 —— describe the preparation of insoluble salts by precipitation (7.3.4)
+- [ ] ⓔ 定义结晶水（水合晶体中的水分子），包括 CuSO₄·5H₂O 与 CoCl₂·6H₂O —— define water of crystallisation, the water molecules present in hydrated crystals, including CuSO₄·5H₂O and CoCl₂·6H₂O (7.3.5)
+- [ ] ⓘ 拓展：中性氧化物（CO、NO）、pH 计、酚酞、指示剂变色区间与显色原理、强/弱酸的 pH 与导电性比较、滴定浓度计算与误差、定量结晶 —— extensions: neutral oxides, pH meter, phenolphthalein, indicator intervals and colour-change theory, pH/conductivity comparison, titration calculations and errors, quantitative crystallisation
 
 ---
 

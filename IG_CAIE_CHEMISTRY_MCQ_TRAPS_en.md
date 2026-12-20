@@ -11,7 +11,7 @@
 
 **Q1** One mole of any gas occupies 24 dm³ at r.t.p. Which is correct?
 A) 1 mol CO₂ = 22.4 dm³ at r.t.p.  B) 1 mol CO₂ = 24 dm³ at r.t.p.  C) 0.5 mol CO₂ = 24 dm³  D) 2 mol CO₂ = 24 dm³
-**Answer: B** — 24 dm³/mol at r.t.p. (25 °C, 1 atm). **Trap**: 22.4 dm³ is STP (0 °C), which CIE does not use. 0.5 mol = 12 dm³, 2 mol = 48 dm³.
+**Answer: B** — 24 dm³/mol at r.t.p. (room temperature and pressure). **Trap**: 22.4 dm³ is STP (0 °C), which CIE does not use. 0.5 mol = 12 dm³, 2 mol = 48 dm³.
 
 **Q2** Which gas diffuses fastest at the same temperature and pressure?
 A) H₂ (Mr 2)  B) He (Mr 4)  C) N₂ (Mr 28)  D) CO₂ (Mr 44)
@@ -191,7 +191,7 @@ A) raising the temperature  B) lowering the pressure  C) adding an iron catalyst
 A) the forward and reverse rates are equal and the concentrations remain constant  B) both forward and reverse reactions stop  C) all reactants have been used up  D) both forward and reverse rates are zero
 **Answer: A** — dynamic equilibrium: equal, non-zero forward and reverse rates and constant concentrations. **Trap**: B/D (equilibrium is not a stop); C (a reversible reaction does not go to completion).
 
-## Topic 7 — Acids, Bases & Salts (Q31–35)
+## Topic 7 — Acids, Bases & Salts (Q31–35 + extra Q35A–Q35H)
 
 **Q31** A solution with pH 7 is:
 A) acidic  B) alkaline  C) neutral  D) strongly basic
@@ -209,9 +209,41 @@ A) CaCl₂ + H₂O  B) CaCl₂ + H₂O + CO₂  C) CaCl₂ + H₂  D) CaO + CO�
 A) add equal amounts of both  B) add CuO in excess, then filter  C) add acid in excess, then filter  D) evaporate everything
 **Answer: B** — excess insoluble base is filtered off, leaving pure salt solution. **Trap**: A (can't tell when reaction is complete); C (excess acid contaminates the salt).
 
-**Q35** Phenolphthalein is colourless in acid and:
-A) colourless in alkali  B) pink in alkali  C) red in alkali  D) blue in alkali
-**Answer: B** — pink in alkali. **Trap**: D (that is litmus); C (methyl orange is red in acid).
+**Q35** Thymolphthalein is colourless in acidic solution and in alkaline solution is:
+A) colourless  B) blue  C) pink  D) red
+**Answer: B** — thymolphthalein: colourless in acid/neutral and blue in alkali. **Trap**: C (phenolphthalein is pink in alkali, but the 0620 syllabus names only litmus, thymolphthalein and methyl orange); D (red is litmus/methyl orange in acid); A (colourless in acid).
+
+**Q35A** Which reaction produces hydrogen gas?
+A) marble with dilute hydrochloric acid  B) zinc with dilute sulfuric acid  C) NaOH with dilute hydrochloric acid  D) limewater with CO₂
+**Answer: B** — acid + metal above hydrogen → salt + H₂. **Trap**: A (acid + carbonate gives CO₂); C (neutralisation gives water); D (gives a CaCO₃ precipitate).
+
+**Q35B** NH₄Cl solution is warmed with NaOH solution. The gas produced turns damp red litmus paper:
+A) blue  B) red  C) bleached  D) unchanged
+**Answer: A** — base + ammonium salt on heating gives NH₃, which turns damp red litmus paper blue. **Trap**: B (acidic gases turn blue litmus red); C (chlorine bleaches); D (misses the reaction).
+
+**Q35C** Which statement about bases and alkalis is correct?
+A) all bases are soluble  B) CuO is a base but is insoluble, so it is not an alkali  C) NaOH is a base but not an alkali  D) an alkali may be insoluble
+**Answer: B** — an alkali is a soluble base; a base is a metal oxide or hydroxide. **Trap**: A/D (opposite to the definition); C (NaOH is soluble, so it is an alkali).
+
+**Q35D** Universal indicator paper gives pH = 10 for a solution. The solution is:
+A) vinegar  B) lemon juice  C) distilled water  D) NaOH solution
+**Answer: D** — pH 10 > 7, alkaline. **Trap**: A/B (acidic, pH < 7); C (neutral, pH 7).
+
+**Q35E** Which oxide is a basic oxide?
+A) SO₂  B) CO₂  C) CuO  D) Al₂O₃
+**Answer: C** — CuO is a metal oxide that reacts with acids to form salt and water. **Trap**: A/B (acidic oxides, react with alkalis); D (amphoteric oxide, Supplement).
+
+**Q35F** Which salt is insoluble in water?
+A) Na₂SO₄  B) KNO₃  C) BaSO₄  D) (NH₄)₂CO₃
+**Answer: C** — sulfates are soluble except Ba, Ca and Pb. **Trap**: A (Na salt and sulfate, soluble); B (nitrate and K salt, soluble); D (ammonium salt, soluble).
+
+**Q35G** Blue CuSO₄·5H₂O is heated and leaves a white solid. When water is added to the white solid, it:
+A) stays white  B) turns blue  C) turns pink  D) turns black
+**Answer: B** — anhydrous CuSO₄ takes up water and forms blue CuSO₄·5H₂O. **Trap**: C (CoCl₂ changes blue ↔ pink); A (the white solid turns blue with water).
+
+**Q35H** Which substance is hydrated?
+A) CuSO₄  B) CuSO₄·5H₂O  C) NaCl  D) CO₂
+**Answer: B** — chemically combined with water of crystallisation. **Trap**: A/C (contain no water, anhydrous); D (a gas, not a hydrated salt).
 
 ## Topic 8 — The Periodic Table (Q36–39)
 
@@ -311,5 +343,11 @@ Extra questions (Topic 6, Q30A–Q30G, 7 questions):
 | Q | Q30A | Q30B | Q30C | Q30D | Q30E | Q30F | Q30G |
 |---|---|---|---|---|---|---|---|
 | A | C | B | C | D | A | D | A |
+
+Extra questions (Topic 7, Q35A–Q35H, 8 questions):
+
+| Q | Q35A | Q35B | Q35C | Q35D | Q35E | Q35F | Q35G | Q35H |
+|---|---|---|---|---|---|---|---|---|
+| A | B | A | B | D | C | C | B | B |
 
 **Note**: The heavy concentration of "B" answers is a quirk of this selection (real papers randomise). In the actual exam, do NOT pattern-match — always eliminate distractors.

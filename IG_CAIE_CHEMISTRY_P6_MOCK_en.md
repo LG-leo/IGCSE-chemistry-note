@@ -217,3 +217,23 @@ A student electrolyses dilute sulfuric acid with inert electrodes and measures t
 - (d) NaCl solution contains Cl⁻, so chlorine (a yellow-green gas) forms at the anode instead of oxygen; the products change, so it cannot demonstrate the electrolysis of water (1).
 
 **Marking note:** In (c), "experimental error" alone scores nothing; a specific cause that makes the ratio higher is required.
+
+
+## Additional practice — Preparation and crystallisation of a salt (outside the 40 marks)
+
+A student prepares copper(II) sulfate crystals from **excess copper(II) oxide** and dilute sulfuric acid.
+
+(a) Write the equation for the reaction of copper(II) oxide with dilute sulfuric acid. [1]
+(b) Why is copper(II) oxide added in excess rather than leaving sulfuric acid in excess? [1]
+(c) After filtration the student obtains a blue filtrate. Describe the subsequent steps to obtain blue crystals from the filtrate (at least three steps). [3]
+(d) What is the black solid left on the filter paper? Why are the crystals washed with a little cold water? [2]
+(e) Suggest one reason why the final mass of crystals is lower than expected. [1]
+
+**Answers and marks**
+- (a) $\text{CuO}(s) + \text{H}_2\text{SO}_4(aq) \rightarrow \text{CuSO}_4(aq) + \text{H}_2\text{O}(l)$ (1).
+- (b) Excess CuO is insoluble and can be filtered off (1); if the acid is in excess it remains in the filtrate and cannot be removed by filtration, so the product is impure.
+- (c) Heat the filtrate to evaporate until a crystalline film appears on the surface (1); stop heating and allow to cool so that CuSO₄·5H₂O crystallises (1); filter off the crystals, wash with a little cold water and dry on filter paper (1).
+- (d) Excess copper(II) oxide (black solid) (1); washing with cold water removes soluble impurities such as residual acid from the crystal surfaces (1).
+- (e) Any one: crystals lost during transfer or filtration; spitting during evaporation; crystals not fully formed or still wet when weighed; etc. (1).
+
+**Marking note:** In (c), "evaporate to dryness" scores nothing — it removes water of crystallisation and leaves impurities; credit the crystalline film/point, cooling to crystallise, filtering, washing and drying steps.

@@ -1,4 +1,29 @@
-# TOPIC 7 — Acids, Bases and Salts (Deep Expansion)
+# TOPIC 7 — Acids, Bases and Salts (Deep Expansion — Full Edition)
+
+> **Section-to-syllabus map:** Section numbers in these notes are internal labels in content order and do not always match the syllabus clause numbers; the italic label under each heading also gives the clauses covered. Core/Supplement status follows the 0620 (2026–2028) syllabus (Core: 7.1.1–7.1.8, 7.2.1, 7.3.1–7.3.3; Supplement: 7.1.9–7.1.12, 7.2.2–7.2.3, 7.3.4–7.3.5).
+>
+> | Section | Syllabus clause |
+> |---|---|
+> | 7.1 opening | 7.1.1–7.1.4 (Core) |
+> | 7.1.1 | 7.1.1 / 7.1.2 / 7.1.5 / 7.1.6 / 7.1.8 (Core) |
+> | 7.1.2 | 7.1.2 / 7.1.5 / 7.1.7 (Core); colour-change mechanism and pH intervals are optional background |
+> | 7.1.3 | 7.1.3 / 7.1.4 (Core) |
+> | 7.1.4 | 7.1.9 (Supp) |
+> | 7.1.5 | 7.1.10–7.1.12 (Supp) |
+> | 7.2.1–7.2.2 | 7.2.1 (Core) |
+> | 7.2.3 | 7.2.2–7.2.3 (Supp); bonding explanation is extension |
+> | 7.3.1 | 7.3.2(a)–(f) (Core) |
+> | 7.3.2 | 7.3.1(a)–(d) (Core); quantitative crystallisation is extension |
+> | 7.3.3 | 7.3.4 (Supp) |
+> | 7.3.4 | 7.3.3 (Core) + 7.3.5 (Supp) |
+> | 7.3.5, 7.5.1 | 7.1.8 (Core) |
+> | 7.4.1–7.4.4 | No separate clause: experimental/calculation extension (supports 7.3.1(a) Core) |
+> | 7.5.1–7.5.5 | 7.1.8 / 7.1.1(b)/(c)/(a) / 7.1.4(b) (Core) |
+> | 7.6.1–7.6.3 | No separate clause: optional background (supports 7.1.2 / 7.1.5 / 7.1.7 Core) |
+> | Appendix A | 7.3.1(c) (Core) + AO3 |
+> | Appendix B | 7.3.4 (Supp) + AO3 |
+> | Appendix C | 7.3.1 separation and purification (Core) + AO3 |
+> | Appendix D | 7.3.1(a) (Core) titration procedure + 3.3.5–3.3.6 (Supp) calculation |
 
 ---
 
@@ -8,7 +33,7 @@
 2. **Core · Prepare and isolate a soluble salt.** Choose the route from the starting materials. Use titration with an alkali, or a suitable excess solid followed by filtration. Concentrate the salt solution, cool, filter and dry the crystals.
 3. **Supplement · Explain and combine.** Describe proton transfer and acid dissociation, classify amphoteric oxides, and prepare an insoluble salt by precipitation. Apply Topic 3 mole ratios when a titration or hydrate question supplies numerical data.
 
-> Note: the section numbers in these notes (e.g. 7.3.1, 7.3.2) are internal numbering and do not match the syllabus clause numbers one-to-one; the syllabus clauses for each section are given in the italic syllabus label under its heading.
+> The syllabus clauses for each section are given in the map above and in the italic label under each heading.
 
 ## 7.1 Properties of Acids and Bases and Their Theoretical Framework
 
@@ -41,12 +66,32 @@ $$\text{CO}_3^{2-} + 2\text{H}^+ \rightarrow \text{H}_2\text{CO}_3 \rightarrow \
 
 The evolution of bubbles ($\text{CO}_2$) is the characteristic sign of this reaction.
 
+**Core practice — acid reactions and observations.** State the product and the observation for: (a) Mg with dilute hydrochloric acid; (b) CaCO₃ with dilute hydrochloric acid; (c) CuO with dilute H₂SO₄; (d) NaOH solution with dilute nitric acid. State how the gas in (a) and the solution in (c) are tested or observed.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Mg + 2HCl → MgCl₂ + H₂; magnesium dissolves, bubbles form, a lighted splint gives a squeaky pop. (b) CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂; solid dissolves, bubbles form, limewater turns milky. (c) CuO + H₂SO₄ → CuSO₄ + H₂O; black solid dissolves and the solution turns blue. (d) NaOH + HNO₃ → NaNO₃ + H₂O; exothermic, no obvious change (use an indicator or thermometer).</p>
+</details>
+
 **Core · Read the indicator colours first.** Litmus is red in acid and blue in alkali. Methyl orange is red in acid and yellow in alkali. Thymolphthalein is colourless in acid and blue in sufficiently alkaline solution. When titrating an alkaline solution with acid using thymolphthalein, the end-point change is blue to colourless. Check which solution is in the burette. See 0620/43 Oct–Nov 2024 Q4(a).
 
-### 7.1.2 Optional background · The Principle of Indicator Color Change
-*Syllabus 7.1.2 / 7.1.5 / 7.1.7 (Core); the colour mechanism is optional background*
+### 7.1.2 Colours of Indicators and the Principle of Colour Change
+*Syllabus 7.1.2 / 7.1.5 / 7.1.7 (Core); the colour mechanism and pH intervals are optional background*
 
-Acid-base indicators are **weak organic acids or bases** whose **molecular form ($\text{HIn}$)** and **ionic form ($\text{In}^-$)** have different colors.
+> **Scope note:** The colours of indicators in acid and alkali and the comparison of solutions with universal indicator paper are **Core** (7.1.2, 7.1.5, 7.1.7); the mechanism and pH intervals in this section are **optional background**.
+
+**Core · Learn the colours first (7.1.2, 7.1.5).**
+
+| Indicator | Acidic solution | Neutral | Alkaline solution |
+|---|---|---|---|
+| Litmus | red | purple | blue |
+| Methyl orange | red | orange transition | yellow |
+| Thymolphthalein | colourless | colourless (even in weakly alkaline) | blue |
+| Universal indicator | red/orange (varies with pH) | green | blue/purple (varies with pH) |
+
+**Core · Comparing solutions with universal indicator paper (7.1.7).** Put a drop of the solution on the paper and compare the colour with the pH colour chart — the paper gives both a **colour** and a **pH**, from which **neutrality (pH 7)**, **relative acidity** (lower pH, higher $[\text{H}^+]$) and **relative alkalinity** (higher pH, lower $[\text{H}^+]$) are compared.
+
+**Optional background · Colour-change mechanism.** Acid-base indicators are **weak organic acids or bases** whose **molecular form ($\text{HIn}$)** and **ionic form ($\text{In}^-$)** have different colours.
 
 In acidic solutions, the $\text{H}^+$ concentration is high, the equilibrium shifts to the left, and the molecular form ($\text{HIn}$) dominates, displaying Color A:
 
@@ -55,14 +100,21 @@ $$\text{Color A (acid form)} \quad \text{Color B (base form)}$$
 
 In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shifts to the right, and the ionic form ($\text{In}^-$) dominates, displaying Color B.
 
-**Color change ranges of various indicators**:
+**Optional background · Colour-change intervals and suitable titrations**:
 
 - **Litmus**: A natural indicator derived from lichens. **Red** in acid, **blue** in alkali, **purple** when neutral. Color change range approximately pH 5–8.
 - **Methyl orange**: **Red** in acid (pH < 3.1), **yellow** in alkali (pH > 4.4). The endpoint is at pH ~3.7, suitable for strong acid-weak base titrations.
 - **Thymolphthalein**: **Colourless** in acid, **blue** in alkali (pH > 10). Suitable for weak acid-strong base titrations.
 - **Universal Indicator**: A **mixture** of several indicators. It shows a gradual range of colors at different pH values and can be compared with a pH color chart for semi-quantitative measurement.
 
-**Comparing solutions with universal indicator paper**: put a drop of the solution on the paper and compare the colour with the pH colour chart — the paper gives both a **colour** and a **pH**, from which **neutrality (pH 7)**, **relative acidity** (lower pH, higher $[\text{H}^+]$) and **relative alkalinity** (higher pH, lower $[\text{H}^+]$) are compared.
+(The universal indicator paper comparison is given in the Core part of this section; state both the colour and the pH.)
+
+**Core practice — indicators and pH.** (a) What colour is litmus in acidic, alkaline and neutral solutions? (b) What are the colours of methyl orange and thymolphthalein in acid and in alkali? (c) A solution gives a green colour on universal indicator paper. What is its approximate pH? (d) Two solutions give pH 6 and pH 9 on universal indicator paper. Which is more acidic, and which has the higher H⁺ concentration?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Litmus: red / blue / purple. (b) Methyl orange: red in acid, yellow in alkali; thymolphthalein: colourless in acid, blue in alkali. (c) pH about 7 (neutral). (d) pH 6 is more acidic and has the higher H⁺ concentration; pH 9 is more alkaline and has the lower H⁺ concentration.</p>
+</details>
 
 ### 7.1.3 Conceptual Differentiation: Base, Basic Oxide, and Alkali
 *Syllabus 7.1.3 / 7.1.4 (Core)*
@@ -78,6 +130,13 @@ In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shif
   $$\text{Base} + \text{NH}_4^+ \rightarrow \text{Salt} + \text{H}_2\text{O} + \text{NH}_3\uparrow$$
 
 The reaction with ammonium salts is a **characteristic identification test** for bases — the base provides $\text{OH}^-$, which reacts with $\text{NH}_4^+$ to produce $\text{NH}_3$ gas (pungent odor, turns damp red litmus paper blue).
+
+**Core practice — bases and ammonium salts.** (a) Which of the following are bases and which are alkalies (soluble bases): CuO, NaOH, CaO, KOH, Cu(OH)₂, NH₃? (b) NaOH solution is added to NH₄Cl solution and heated. Which gas is produced and how is it tested? (c) Write the ionic equation and the chemical equation.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Bases: CuO, NaOH, CaO, KOH, Cu(OH)₂ (NH₃ is not a metal oxide or hydroxide). Alkalies (soluble bases): NaOH, KOH. (b) Ammonia, NH₃: pungent gas that turns damp red litmus paper blue. (c) Ionic equation: NH₄⁺ + OH⁻ → NH₃ + H₂O. Chemical equation: NH₄Cl + NaOH → NaCl + H₂O + NH₃.</p>
+</details>
 
 ### 7.1.4 Brønsted-Lowry Proton Theory of Acids and Bases (Deep Dive)
 *Syllabus 7.1.9 (Supplement)*
@@ -128,6 +187,13 @@ Equal volumes of equimolar HCl and ethanoic acid each neutralise the same amount
 | Ethanoic acid, CH₃COOH (partial dissociation) | CH₃COO⁻ | ethanoate |
 
 Calcium reacts with ethanoic acid to form calcium ethanoate. Two CH₃COO⁻ ions balance Ca²⁺, giving Ca(CH₃COO)₂.
+
+**Supplement practice — Brønsted-Lowry and strong/weak acids.** (a) In the Brønsted-Lowry theory, what is an acid and what is a base? (b) Write the symbol equations for the dissociation of HCl and CH₃COOH in water and label each as strong or weak. (c) At equal concentration, which solution has the lower pH and the higher conductivity, HCl or ethanoic acid? Do equal volumes of equal concentration need the same amount of NaOH? (d) True or false: diluting concentrated hydrochloric acid turns it into a weak acid.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) An acid is a proton donor and a base is a proton acceptor. (b) HCl(aq) → H⁺(aq) + Cl⁻(aq) (strong acid, complete dissociation); CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq) (weak acid, partial dissociation). (c) At equal concentration HCl has the lower pH and higher conductivity; both are monoprotic, so equal volumes of equal concentration need the same amount of NaOH. (d) False; strength depends only on the extent of dissociation, not on concentration, and dilute HCl is still a strong acid.</p>
+</details>
 
 ## 7.2 Classification of Oxides — A Manifestation of Elemental Properties
 
@@ -189,6 +255,13 @@ ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
 
 The coefficient 2 accounts for both nitrate groups in the salt and both hydrogen atoms in water. Use the complex ion formula supplied in the question.
 
+**Supplement practice — classifying oxides and their reactions.** Classify each oxide as acidic, basic, amphoteric or neutral: SO₂, CO₂, CaO, CuO, Al₂O₃, ZnO, CO. Then write the ionic equations for the reaction of Al₂O₃ with hydrochloric acid and with NaOH solution.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Acidic: SO₂, CO₂; basic: CaO, CuO; amphoteric: Al₂O₃, ZnO; neutral (extension): CO. Al₂O₃ + 6H⁺ → 2Al³⁺ + 3H₂O; Al₂O₃ + 2OH⁻ → 2AlO₂⁻ + H₂O.</p>
+</details>
+
 ---
 
 ## 7.3 Preparation of Salts — Solubility and Reaction Pathways
@@ -216,6 +289,13 @@ For BaSO₄, mix BaCl₂(aq) and Na₂SO₄(aq). BaSO₄ is in the residue and N
 | hydroxides | insoluble, except sodium, potassium, ammonium and calcium (partially) |
 
 **Optional background · Dissolving ionic solids.** Separating the ions in a lattice requires energy. Hydrating the ions releases energy. Other factors also affect solubility, so use the empirical rules above for course questions.
+
+**Core practice — solubility rules.** Classify each salt as soluble (S) or insoluble (I): (a) AgCl; (b) BaSO₄; (c) KNO₃; (d) CaCO₃; (e) (NH₄)₂CO₃; (f) PbSO₄; (g) Ca(OH)₂ (slightly soluble); (h) Na₂CO₃. Name two soluble salts that can be mixed to prepare BaSO₄ and write the net ionic equation.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) I (chlorides, except Ag); (b) I (sulfates, except Ba); (c) S (nitrate, K salt); (d) I (carbonates, except Na/K/NH₄); (e) S (ammonium salt); (f) I (sulfates, except Pb); (g) slightly soluble (hydroxides: Ca partially); (h) S (Na salt). Reagents: BaCl₂(aq) and Na₂SO₄(aq), or Ba(NO₃)₂ and Na₂SO₄(aq); Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s).</p>
+</details>
 
 ### 7.3.2 Principles of Preparing Soluble Salts
 *Syllabus 7.3.1(a)–(d) (Core)*
@@ -253,12 +333,19 @@ For BaSO₄, mix BaCl₂(aq) and Na₂SO₄(aq). BaSO₄ is in the residue and N
 - Observing the endpoint: when $\text{CO}_2$ bubbles are no longer produced, the reaction is complete
 - Excess carbonate is removed by filtration
 
-**Quantitative crystallisation.** At constant temperature, a salt dissolves up to 40 g per 100 cm³ of water. Initially, 24 g is dissolved in 100 cm³ of water. Assume no salt is lost during evaporation.
+**Extension (optional) · Quantitative crystallisation.** At constant temperature, a salt dissolves up to 40 g per 100 cm³ of water. Initially, 24 g is dissolved in 100 cm³ of water. Assume no salt is lost during evaporation.
 1. Saturation is first reached when 24 ÷ 40 × 100 = 60 cm³ of water remains. Further evaporation starts crystallisation.
 2. When 35 cm³ of water remains, 40 × 35 ÷ 100 = 14 g of salt remains dissolved.
 3. The mass crystallised from the original solution is 24 − 14 = 10 g.
 
 This solubility is stated per volume of **water**. If the question gives a limit per volume of **solution**, use the solution volume on that basis.
+
+**Core practice — choosing a method to prepare a soluble salt.** Choose the most suitable method (titration / excess metal / excess insoluble base / excess insoluble carbonate) and explain the separation and purification of the crystals: (a) CuSO₄ (CuO + H₂SO₄); (b) NaCl (NaOH + HCl); (c) ZnCl₂ (Zn + HCl); (d) KNO₃ (K₂CO₃ + HNO₃). State what is kept after the first filtration in each case.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Excess insoluble base (CuO): add excess CuO, warm, filter and keep the filtrate; evaporate to the crystallisation point, cool, filter, wash with a little cold water and dry. (b) Titration: find the equal volumes with indicator, mix the same volumes without indicator, then concentrate by evaporation, cool, filter and dry. (c) Excess metal (Zn, above hydrogen): filter off the excess Zn, keep the filtrate and crystallise as above. (d) Excess insoluble carbonate (K₂CO₃): add excess K₂CO₃ until fizzing stops, filter off the excess carbonate, keep the filtrate and crystallise.</p>
+</details>
 
 ### 7.3.3 Preparation of Insoluble Salts — The Precipitation Method
 *Syllabus 7.3.4 (Supplement)*
@@ -280,6 +367,13 @@ The complete operational procedure of precipitation:
 **Choose starting salts from the target precipitate.** In a written question about BaSO₄, choose a soluble source of Ba²⁺ and a soluble source of SO₄²⁻, such as Ba(NO₃)₂ and Na₂SO₄. Barium carbonate is insoluble, so it cannot act as the soluble barium salt in this question. The net ionic equation is Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s). To obtain the pure solid from the mixture, filter, wash the residue with a little distilled water to remove soluble impurities, then dry.
 
 **Extension (optional) · Related application: a few drops of ammonia versus excess ammonia.** This paragraph on the precipitation and dissolution of Zn²⁺ and Cr³⁺ with aqueous ammonia is extension material from the ion tests in Topic 12 and lies beyond the scope of 7.3.4 (precipitation). A few drops of aqueous ammonia can give white Zn(OH)₂ with Zn²⁺. The precipitate redissolves in excess ammonia. Adding a little Zn²⁺ solution directly to excess ammonia may leave no lasting precipitate. Cr³⁺ gives grey-green Cr(OH)₃ with a few drops of aqueous ammonia. See the ion-test table in Topic 12.
+
+**Supplement practice — preparing an insoluble salt by precipitation.** To prepare BaSO₄ from two soluble salts: (a) name the reagents; (b) write the net ionic equation; (c) describe the complete procedure to obtain dry pure solid from the mixture; (d) why wash with small portions of distilled water several times rather than one large volume?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) BaCl₂(aq) and Na₂SO₄(aq) (or Ba(NO₃)₂ and Na₂SO₄). (b) Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s). (c) Mix, filter to collect the precipitate, wash 2–3 times with a little distilled water to remove soluble impurities (NaCl), then dry. (d) Several small washes remove soluble impurities more efficiently and reduce loss of the precipitate than one large wash.</p>
+</details>
 
 ### 7.3.4 Deep Analysis of Water of Crystallisation and Hydrated Salts
 *Syllabus 7.3.3 (Core) + 7.3.5 (Supplement)*
@@ -318,8 +412,17 @@ The **•** here does not represent a multiplication sign for a chemical bond, b
 
 A blue anhydrous chloride that turns pink with water points to CoCl₂, so the metal is cobalt. If asked for the formula of the hydrated crystals, give CoCl₂·6H₂O. This colour change is a test for the presence of water. See Topic 10 for water testing.
 
+**Core / Supplement practice — hydrated, anhydrous and water of crystallisation.** (a) Define hydrated and anhydrous. (b) Write the equation for heating blue CuSO₄·5H₂O to the white solid. What is seen when water is added to the white solid? (c) State the colours of anhydrous CoCl₂ and CoCl₂·6H₂O. (d) 2.50 g of CuSO₄·xH₂O leaves 1.60 g of anhydrous solid after heating to constant mass. Find x ($M_r$: CuSO₄ = 159.5, H₂O = 18.0).
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Hydrated: a substance chemically combined with water; anhydrous: contains no water. (b) CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(l) on heating (blue → white); adding water to the white solid turns it blue again. (c) Anhydrous CoCl₂ is blue; CoCl₂·6H₂O is pink. (d) n(CuSO₄) = 1.60/159.5 ≈ 0.0100 mol; n(H₂O) = (2.50 − 1.60)/18.0 = 0.050 mol; x = 0.050/0.010 = 5, so CuSO₄·5H₂O.</p>
+</details>
+
 ### 7.3.5 The Ionic Equation for Neutralisation
 *Syllabus 7.1.8 (Core)*
+
+> **Relation to §7.5.1:** The same equation H⁺ + OH⁻ → H₂O appears again in the overview in §7.5.1; the two are equivalent and only need to be learned once.
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 
@@ -372,8 +475,17 @@ This is the **underlying formula** of all titration calculations. Volumes must b
 
 $$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
 
+**Supplement practice — titration calculation.** 25.0 cm³ of NaOH solution of unknown concentration is titrated with 0.100 mol/dm³ HCl; 20.0 cm³ of HCl is used to reach the end-point. (a) Write the equation. (b) Calculate c(NaOH). (c) If the burette was not rinsed with the acid so that V(HCl) is too large, is the calculated c(NaOH) too high or too low? (d) If thymolphthalein is used, what colour change marks the end-point?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) HCl + NaOH → NaCl + H₂O. (b) n(HCl) = 0.100 × 0.0200 = 0.00200 mol; NaOH reacts 1:1 with HCl, so n(NaOH) = 0.00200 mol and c(NaOH) = 0.00200/0.0250 = 0.0800 mol/dm³. (c) Too high: c(NaOH) is proportional to V(HCl), so an inflated volume gives an inflated result. (d) Blue → colourless.</p>
+</details>
+
 ### 7.4.4 The Complete Procedure of an Acid-Base Titration
 *Syllabus No separate clause: experimental extension (supports 7.3.1(a) Core, preparing soluble salts by titration)*
+
+> **Relation to Appendix D:** This section gives the general procedure; Appendix D gives the full experimental version (standardising NaOH, with the error table) following the same steps, and is the better version for practical questions.
 
 **Preparation stage**:
 1. **Rinsing**: rinse the burette with tap water, then with deionised water 2–3 times, and finally with the solution to be used 2–3 times (to ensure no residual water dilutes the solution)
@@ -534,10 +646,14 @@ A complete cognitive framework for acid-base-salt chemistry:
 | Hydrated vs anhydrous | Define water of crystallisation (CuSO₄·5H₂O, CoCl₂·6H₂O) |
 | Titration steps and apparatus; end-point colour | Describe a titration and predict the end-point colour change |
 | — | Find the mean titre from readings, apply the coefficient ratio and calculate concentration or volume |
-| — | Prepare an insoluble salt by precipitation and write the ionic equation |
+| — | Prepare an insoluble salt by precipitation: choose two soluble reagents, write the net ionic equation, filter, wash and dry (Supplement 7.3.4) |
+| solute, solvent, solution, saturated, residue, filtrate (Core 12.1; see Topic 12 §12.1) | Define solute, solvent, solution, saturated, residue and filtrate (Core 12.1; see Topic 12) |
+
+> Verifiable paper references: 0620/43 Oct–Nov 2024 Q4(a) (thymolphthalein end-point colour), 0620/43 May–June 2024 Q5(a) (filtering and washing a precipitate), 0620/42 Oct–Nov 2025 Q3(f) (BaSO₄ precipitate); the other rows share their source with T11–T12 of `IGCSE_Chemistry_0620_P2_P4_question_types.md`, which does not give paper codes.
+
+> **Related practice and references.** Practical questions: the additional practice "Preparation and crystallisation of a salt" in `IG_CAIE_CHEMISTRY_P6_MOCK_en.md`; cross-topic combinations: `IG_CHEM_EXAM_AO2_en.md` (titration + purity, methods of salt preparation and indicator choice, crystallisation); quick reference: `IG_CHEM_EXAM_HANDBOOK_en.md` A.4, C.1, F, K; answer wording: `IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md` 11.10; Chinese edition: `supplement/IG_CHEM_CAIE7_cn.md`.
 
 ---
-
 
 ---
 

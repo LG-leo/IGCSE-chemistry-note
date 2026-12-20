@@ -1,4 +1,29 @@
-# TOPIC 7 — Acids, Bases and Salts（酸、碱与盐）深度扩展
+# TOPIC 7 — Acids, Bases and Salts（酸、碱与盐）深度扩展（完整版）
+
+> **小节号与考纲条款对照：** 本笔记的小节号为内部编号，按内容顺序编排，不一定等于考纲条款号；每节标题下的斜体标注也给出对应条款。Core 与 Supplement 的划分以 0620（2026–2028）考纲为准（Core：7.1.1–7.1.8、7.2.1、7.3.1–7.3.3；Supplement：7.1.9–7.1.12、7.2.2–7.2.3、7.3.4–7.3.5）。
+>
+> | 本节 | 考纲条款 |
+> |---|---|
+> | 7.1 导语 | 7.1.1–7.1.4（Core） |
+> | 7.1.1 | 7.1.1 / 7.1.2 / 7.1.5 / 7.1.6 / 7.1.8（Core） |
+> | 7.1.2 | 7.1.2 / 7.1.5 / 7.1.7（Core）；显色原理与变色区间属选读拓展 |
+> | 7.1.3 | 7.1.3 / 7.1.4（Core） |
+> | 7.1.4 | 7.1.9（Supp） |
+> | 7.1.5 | 7.1.10–7.1.12（Supp） |
+> | 7.2.1–7.2.2 | 7.2.1（Core） |
+> | 7.2.3 | 7.2.2–7.2.3（Supp）；键合本质属拓展 |
+> | 7.3.1 | 7.3.2(a)–(f)（Core） |
+> | 7.3.2 | 7.3.1(a)–(d)（Core）；定量结晶属拓展 |
+> | 7.3.3 | 7.3.4（Supp） |
+> | 7.3.4 | 7.3.3（Core）+ 7.3.5（Supp） |
+> | 7.3.5、7.5.1 | 7.1.8（Core） |
+> | 7.4.1–7.4.4 | 无独立条款：实验/计算拓展（支持 7.3.1(a) Core） |
+> | 7.5.1–7.5.5 | 7.1.8 / 7.1.1(b)/(c)/(a) / 7.1.4(b)（Core） |
+> | 7.6.1–7.6.3 | 无独立条款：选读拓展（配合 7.1.2 / 7.1.5 / 7.1.7 Core） |
+> | 附录 A | 7.3.1(c)（Core）+ AO3 |
+> | 附录 B | 7.3.4（Supp）+ AO3 |
+> | 附录 C | 7.3.1 分离与提纯（Core）+ AO3 |
+> | 附录 D | 7.3.1(a)（Core）滴定操作 + 3.3.5–3.3.6（Supp）计算 |
 
 ---
 
@@ -8,7 +33,7 @@
 2. **Core · 选择制法并分离可溶盐。** 根据起始物选实验路线。酸与碱溶液用滴定，酸与合适的固体反应时加过量固体再过滤。浓缩盐溶液、冷却、过滤并干燥晶体。
 3. **Supplement · 解释并跨章应用。** 用质子转移和解离程度解释酸碱性质，判断两性氧化物，用沉淀法制不溶盐。滴定或水合物题给出数值时，再用 Topic 3 的摩尔比。
 
-> 说明：本笔记的小节号（如 7.3.1、7.3.2）为内部编号，与考纲条款号并不一一对应；对应考纲条款见每节标题下的斜体考纲标注。
+> 各小节对应的考纲条款见开头对照表与每节标题下的斜体标注。
 
 ## 7.1 酸碱的特性与理论体系 (Properties of Acids and Bases and Their Theoretical Framework)
 
@@ -40,12 +65,33 @@ $$\text{CO}_3^{2-} + 2\text{H}^+ \rightarrow \text{H}_2\text{CO}_3 \rightarrow \
 气泡（$\text{CO}_2$）的放出是该反应的显著特征。
 The evolution of bubbles ($\text{CO}_2$) is the characteristic sign of this reaction.
 
+**Core 自测 / Practice｜酸的反应与现象。** 判断下列反应的现象并写出产物：(a) Mg 与稀盐酸；(b) CaCO₃ 与稀盐酸；(c) CuO 与稀 H₂SO₄；(d) NaOH 溶液与稀硝酸。并说明 (a) 中气体与 (c) 中溶液如何检验或观察。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) Mg + 2HCl → MgCl₂ + H₂；镁条溶解、产生气泡，点燃木条听见爆鸣声。(b) CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂；固体溶解、冒泡，气体使石灰水变浑浊。(c) CuO + H₂SO₄ → CuSO₄ + H₂O；黑色固体溶解，溶液变蓝色。(d) NaOH + HNO₃ → NaNO₃ + H₂O；放热，无明显现象（可用指示剂或温度计辅助判断）。</p>
+<p>(a) Mg + 2HCl → MgCl₂ + H₂; magnesium dissolves, bubbles form, a lighted splint gives a squeaky pop. (b) CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂; solid dissolves, bubbles form, limewater turns milky. (c) CuO + H₂SO₄ → CuSO₄ + H₂O; black solid dissolves and the solution turns blue. (d) NaOH + HNO₃ → NaNO₃ + H₂O; exothermic, no obvious change (use an indicator or thermometer).</p>
+</details>
+
 **Core · 先会读指示剂颜色。** 石蕊遇酸呈红色、遇碱呈蓝色。甲基橙遇酸呈红色、遇碱呈黄色。百里酚酞（thymolphthalein）遇酸呈无色、在足够强的碱性条件下呈蓝色。若从碱溶液开始加酸，用百里酚酞时终点颜色变化为蓝色 → 无色。作答前先看题目把哪一种溶液装进滴定管。真题参照 0620/43 Oct–Nov 2024 Q4(a)。
 
-### 7.1.2 选读 · 指示剂的显色原理 (The Principle of Indicator Color Change)
-*考纲 7.1.2 / 7.1.5 / 7.1.7（Core）；显色原理属选读拓展*
+### 7.1.2 指示剂的颜色与显色原理 (Colours of Indicators and the Principle of Colour Change)
+*考纲 7.1.2 / 7.1.5 / 7.1.7（Core）；显色原理与变色区间属选读拓展*
 
-酸碱指示剂是**弱有机酸或弱碱**，其**分子形式（$\text{HIn}$）**与**离子形式（$\text{In}^-$）**具有不同的颜色。
+> **范围提示：** 指示剂在酸、碱中的颜色及用万能指示剂试纸比较溶液属 **Core**（7.1.2、7.1.5、7.1.7）；本小节的机理解释与 pH 变色区间属**选读拓展**。
+
+**Core · 先记颜色（7.1.2、7.1.5）。**
+
+| 指示剂 | 酸性溶液 | 中性 | 碱性溶液 |
+|---|---|---|---|
+| 石蕊 litmus | 红 | 紫 | 蓝 |
+| 甲基橙 methyl orange | 红 | 橙黄过渡 | 黄 |
+| 百里酚酞 thymolphthalein | 无色 | 无色（弱碱性仍无色） | 蓝 |
+| 万能指示剂 universal indicator | 红/橙（依 pH） | 绿 | 蓝/紫（依 pH） |
+
+**Core · 用万能指示剂试纸比较溶液（7.1.7）。** 将一滴待测液滴在试纸上，与 pH 色卡对照——试纸同时给出**颜色**和 **pH**，据此比较**中性 (pH 7)**、**相对酸性**（pH 越低，$[\text{H}^+]$ 越大）与**相对碱性**（pH 越高，$[\text{H}^+]$ 越小）。
+
+**选读 · 显色原理（Extension）。** 酸碱指示剂是**弱有机酸或弱碱**，其**分子形式（$\text{HIn}$）**与**离子形式（$\text{In}^-$）**具有不同的颜色。
 Acid-base indicators are **weak organic acids or bases** whose **molecular form ($\text{HIn}$)** and **ionic form ($\text{In}^-$)** have different colors.
 在酸性溶液中，$\text{H}^+$ 浓度高，平衡向左移动，以分子形式（$\text{HIn}$）为主，显示颜色 A：
 In acidic solutions, the $\text{H}^+$ concentration is high, the equilibrium shifts to the left, and the molecular form ($\text{HIn}$) dominates, displaying Color A:
@@ -53,8 +99,8 @@ $$\text{HIn} \rightleftharpoons \text{H}^+ + \text{In}^-$$
 $$\text{Color A (acid form)} \quad \text{Color B (base form)}$$
 在碱性溶液中，$\text{OH}^-$ 消耗 $\text{H}^+$，平衡向右移动，以离子形式（$\text{In}^-$）为主，显示颜色 B。
 In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shifts to the right, and the ionic form ($\text{In}^-$) dominates, displaying Color B.
-**各指示剂的变色范围**：
-**Color change ranges of various indicators**:
+**选读 · 各指示剂的变色区间（Extension）。**
+**Colour-change intervals and suitable titrations (extension)**:
 - **石蕊 (Litmus)**：来源于地衣的天然指示剂。在酸中呈**红色**，碱中呈**蓝色**，中性为**紫色**。变色范围约 pH 5-8。
 - **甲基橙 (Methyl orange)**：酸中**红色**（pH < 3.1），碱中**黄色**（pH > 4.4）。变色点在 pH ~3.7，适用于强酸-弱碱滴定。
 - **百里酚酞 (Thymolphthalein)**：酸中**无色**，碱中**蓝色**（pH > 10）。适用于弱酸-强碱滴定。
@@ -64,8 +110,15 @@ In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shif
 - **Thymolphthalein**: **Colourless** in acid, **blue** in alkali (pH > 10). Suitable for weak acid-strong base titrations.
 - **Universal Indicator**: A **mixture** of several indicators. It shows a gradual range of colors at different pH values and can be compared with a pH color chart for semi-quantitative measurement.
 
-**用万能指示剂试纸比较溶液**：将一滴待测液滴在试纸上，与 pH 色卡对照——试纸同时给出**颜色**和 **pH**，据此比较**中性 (pH 7)**、**相对酸性**（pH 越低，$[\text{H}^+]$ 越大）与**相对碱性**（pH 越高，$[\text{H}^+]$ 越小）。
-**Comparing solutions with universal indicator paper**: put a drop of the solution on the paper and compare the colour with the pH colour chart — the paper gives both a **colour** and a **pH**, from which **neutrality (pH 7)**, **relative acidity** (lower pH, higher $[\text{H}^+]$) and **relative alkalinity** (higher pH, lower $[\text{H}^+]$) are compared.
+（万能指示剂试纸比较法已见本节 Core 部分，答题时写颜色 + pH 两项。）
+
+**Core 自测 / Practice｜指示剂与 pH。** (a) 石蕊在酸、碱、中性溶液中分别呈什么颜色？(b) 甲基橙、百里酚酞在酸和碱中分别呈什么颜色？(c) 某溶液滴在万能指示剂试纸上呈绿色，pH 约为多少？(d) 两份溶液用万能指示剂测得 pH 6 和 pH 9，哪份酸性较强？哪份 H⁺ 浓度较大？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 石蕊：红 / 蓝 / 紫。(b) 甲基橙：酸红碱黄；百里酚酞：酸无色碱蓝。(c) pH 约 7（中性）。(d) pH 6 的溶液酸性较强，H⁺ 浓度较大；pH 9 的溶液碱性较强，H⁺ 浓度较小。</p>
+<p>(a) Litmus: red / blue / purple. (b) Methyl orange: red in acid, yellow in alkali; thymolphthalein: colourless in acid, blue in alkali. (c) pH about 7 (neutral). (d) pH 6 is more acidic and has the higher H⁺ concentration; pH 9 is more alkaline and has the lower H⁺ concentration.</p>
+</details>
 
 ### 7.1.3 碱、碱性氧化物与可溶性碱 (alkali) 的概念辨析 (Conceptual Differentiation: Base, Basic Oxide, and Alkali)
 *考纲 7.1.3 / 7.1.4（Core）*
@@ -86,6 +139,14 @@ In alkaline solutions, $\text{OH}^-$ consumes $\text{H}^+$, the equilibrium shif
   $$\text{Base} + \text{NH}_4^+ \rightarrow \text{Salt} + \text{H}_2\text{O} + \text{NH}_3\uparrow$$
 与铵盐的反应是碱的**特征鉴别反应**——碱提供 $\text{OH}^-$，与 $\text{NH}_4^+$ 反应生成 $\text{NH}_3$ 气体（有刺激性气味，使湿润红色石蕊试纸变蓝）。
 The reaction with ammonium salts is a **characteristic identification test** for bases — the base provides $\text{OH}^-$, which reacts with $\text{NH}_4^+$ to produce $\text{NH}_3$ gas (pungent odor, turns damp red litmus paper blue).
+
+**Core 自测 / Practice｜碱与铵盐。** (a) 下列物质哪些属于碱，哪些属于可溶碱（alkali）：CuO、NaOH、CaO、KOH、Cu(OH)₂、NH₃？(b) 向 NH₄Cl 溶液中加入 NaOH 溶液并加热，产生什么气体？如何检验？(c) 写出该反应的离子方程式和化学方程式。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 碱：CuO、NaOH、CaO、KOH、Cu(OH)₂（NH₃ 不是金属氧化物或氢氧化物）；可溶碱（alkali）：NaOH、KOH。(b) 氨气 NH₃，有刺激性气味，能使湿润的红色石蕊试纸变蓝。(c) 离子方程式：NH₄⁺ + OH⁻ → NH₃ + H₂O；化学方程式：NH₄Cl + NaOH → NaCl + H₂O + NH₃。</p>
+<p>(a) Bases: CuO, NaOH, CaO, KOH, Cu(OH)₂ (NH₃ is not a metal oxide or hydroxide). Alkalies (soluble bases): NaOH, KOH. (b) Ammonia, NH₃: pungent gas that turns damp red litmus paper blue. (c) Ionic equation: NH₄⁺ + OH⁻ → NH₃ + H₂O. Chemical equation: NH₄Cl + NaOH → NaCl + H₂O + NH₃.</p>
+</details>
 
 ### 7.1.4 Brønsted-Lowry 酸碱质子理论（深度） (Brønsted-Lowry Proton Theory of Acids and Bases (Deep Dive))
 *考纲 7.1.9（Supplement）*
@@ -145,6 +206,14 @@ $$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\tex
 
 例如钙与乙酸反应时，Ca²⁺ 与两个 CH₃COO⁻ 配成 Ca(CH₃COO)₂，名称为乙酸钙（calcium ethanoate）。
 
+**Supplement 自测 / Practice｜Brønsted-Lowry 与强/弱酸。** (a) 按 Brønsted-Lowry 理论，酸和碱分别是什么？(b) 写出 HCl 和 CH₃COOH 在水中解离的符号方程式，并标出强/弱酸。(c) 同浓度的盐酸和乙酸，哪一份 pH 较低、导电性较强？中和等体积等浓度所需 NaOH 相同吗？(d) 判断：稀释浓盐酸会使其变成弱酸。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 酸是质子供体；碱是质子受体。(b) HCl(aq) → H⁺(aq) + Cl⁻(aq)（强酸，完全解离）；CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq)（弱酸，部分解离）。(c) 同浓度盐酸 pH 较低、导电性较强；两者均为一元酸，中和同体积同浓度所需 NaOH 相同。(d) 错；强弱只由解离程度决定，与浓度无关，稀盐酸仍是强酸。</p>
+<p>(a) An acid is a proton donor and a base is a proton acceptor. (b) HCl(aq) → H⁺(aq) + Cl⁻(aq) (strong acid, complete dissociation); CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq) (weak acid, partial dissociation). (c) At equal concentration HCl has the lower pH and higher conductivity; both are monoprotic, so equal volumes of equal concentration need the same amount of NaOH. (d) False; strength depends only on the extent of dissociation, not on concentration, and dilute HCl is still a strong acid.</p>
+</details>
+
 ## 7.2 氧化物的分类——元素性质的体现 (Classification of Oxides — A Manifestation of Elemental Properties)
 氧化物的酸碱性是元素**金属性/非金属性**的直接体现。
 The acidity/basicity of oxides is a direct reflection of an element's **metallic/non-metallic character**.
@@ -202,6 +271,14 @@ ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
 
 检查式中的 2 同时满足硝酸根数目与水中的两个氢原子。若题目给定一种复合阴离子，按题给符号配比。
 
+**Supplement 自测 / Practice｜氧化物分类与反应。** 将下列氧化物分类（酸性 / 碱性 / 两性 / 中性），并写出 Al₂O₃ 与盐酸、NaOH 溶液反应的离子方程式：SO₂、CO₂、CaO、CuO、Al₂O₃、ZnO、CO。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>酸性氧化物：SO₂、CO₂；碱性氧化物：CaO、CuO；两性氧化物：Al₂O₃、ZnO；中性氧化物（拓展）：CO。Al₂O₃ + 6H⁺ → 2Al³⁺ + 3H₂O；Al₂O₃ + 2OH⁻ → 2AlO₂⁻ + H₂O。</p>
+<p>Acidic: SO₂, CO₂; basic: CaO, CuO; amphoteric: Al₂O₃, ZnO; neutral (extension): CO. Al₂O₃ + 6H⁺ → 2Al³⁺ + 3H₂O; Al₂O₃ + 2OH⁻ → 2AlO₂⁻ + H₂O.</p>
+</details>
+
 ## 7.3 盐的制备——溶解性与反应路径 (Preparation of Salts — Solubility and Reaction Pathways)
 
 **先查目标盐溶不溶，再决定过滤保留什么。**
@@ -236,6 +313,14 @@ ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
 | hydroxides | insoluble, except sodium, potassium, ammonium and calcium (partially) |
 
 **选读 · 离子固体溶解。** 分开晶格中的离子需要能量，水合时释放能量。溶解性还受到其他因素影响，课程题目使用上表的经验规则。
+
+**Core 自测 / Practice｜溶解度规则。** 判断下列盐在水中可溶（S）或难溶（I）：(a) AgCl；(b) BaSO₄；(c) KNO₃；(d) CaCO₃；(e) (NH₄)₂CO₃；(f) PbSO₄；(g) Ca(OH)₂（微溶）；(h) Na₂CO₃。并写出用两种可溶盐制 BaSO₄ 的试剂与净离子方程式。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) I（氯化物，Ag 例外）；(b) I（硫酸盐，Ba 例外）；(c) S（硝酸盐、K 盐）；(d) I（碳酸盐，Na/K/NH₄ 除外）；(e) S（NH₄ 盐）；(f) I（硫酸盐，Pb 例外）；(g) 微溶（氢氧化物，Ca 部分可溶）；(h) S（Na 盐）。试剂：BaCl₂(aq) 与 Na₂SO₄(aq)；Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)。</p>
+<p>(a) I (chlorides, except Ag); (b) I (sulfates, except Ba); (c) S (nitrate, K salt); (d) I (carbonates, except Na/K/NH₄); (e) S (ammonium salt); (f) I (sulfates, except Pb); (g) slightly soluble (hydroxides: Ca partially); (h) S (Na salt). Reagents: BaCl₂(aq) and Na₂SO₄(aq); Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s).</p>
+</details>
 
 ### 7.3.2 可溶性盐的制备原理 (Principles of Preparing Soluble Salts)
 *考纲 7.3.1(a)–(d)（Core）*
@@ -299,12 +384,20 @@ ZnO(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l)
 - Observing the endpoint: when $\text{CO}_2$ bubbles are no longer produced, the reaction is complete
 - Excess carbonate is removed by filtration
 
-**定量结晶。** 某盐在固定温度的溶解度为每 100 cm³ 水可溶解 40 g。起初 24 g 盐完全溶解在 100 cm³ 水中。设蒸发时盐没有流失，始终在同一温度下比较溶解上限：
+**拓展／选读 · 定量结晶（Extension）。** 某盐在固定温度的溶解度为每 100 cm³ 水可溶解 40 g。起初 24 g 盐完全溶解在 100 cm³ 水中。设蒸发时盐没有流失，始终在同一温度下比较溶解上限：
 1. 剩余水量降到 24 ÷ 40 × 100 = 60 cm³ 时，溶液刚达到饱和，继续蒸发便开始析晶。
 2. 若剩余水量降到 35 cm³，余液中可溶的盐为 40 × 35 ÷ 100 = 14 g。
 3. 由初始溶液析出的晶体为 24 − 14 = 10 g。
 
 这道题的单位按**水的体积**给出。如果题目用每 100 cm³ 溶液，直接按**溶液体积**代入对应数据。
+
+**Core 自测 / Practice｜选盐的制法。** 从括号中的起始物选择最合适的可溶盐制备方法（滴定法 / 过量金属 / 过量不溶性碱 / 过量不溶性碳酸盐），并说明如何分离、提纯晶体：(a) CuSO₄（CuO + H₂SO₄）；(b) NaCl（NaOH + HCl）；(c) ZnCl₂（Zn + HCl）；(d) KNO₃（K₂CO₃ + HNO₃）。分别说明首次过滤后保留什么。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 过量不溶性碱（CuO）：加过量 CuO、加热、过滤，保留滤液；蒸发至晶膜出现、冷却结晶、过滤、冷水洗涤、干燥。(b) 酸碱滴定法：指示剂滴定确定等量体积，按等体积重新混合且不加指示剂，再蒸发浓缩、冷却结晶、过滤、干燥。(c) 过量金属（Zn，位于氢前）：过量 Zn 过滤除去，保留滤液，后同上处理。(d) 过量不溶性碳酸盐（K₂CO₃）：加过量 K₂CO₃ 至不再冒泡，过滤（滤渣为过量 K₂CO₃），保留滤液后结晶。</p>
+<p>(a) Excess insoluble base (CuO): add excess CuO, warm, filter and keep the filtrate; evaporate to the crystallisation point, cool, filter, wash with a little cold water, dry. (b) Titration: find the equal volumes with indicator, mix the same volumes without indicator, then evaporate/concentrate, cool, filter, dry. (c) Excess metal (Zn, above hydrogen): filter off excess Zn, keep the filtrate, then crystallise as above. (d) Excess insoluble carbonate (K₂CO₃): add excess K₂CO₃ until fizzing stops, filter off excess carbonate, keep the filtrate and crystallise.</p>
+</details>
 
 ### 7.3.3 不可溶性盐的制备——沉淀法 (Preparation of Insoluble Salts — The Precipitation Method)
 *考纲 7.3.4（Supplement）*
@@ -332,6 +425,14 @@ The complete operational procedure of precipitation:
 **从目标沉淀选择原料。** 纸笔题若要求生成 BaSO₄，先分别找含 Ba²⁺ 和 SO₄²⁻ 的可溶盐，例如 Ba(NO₃)₂ 和 Na₂SO₄。BaCO₃ 本身难溶，不能作为这道题的可溶钡盐。净离子式为 Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)。若问从混合物得到纯固体，可按“过滤收集→用少量蒸馏水洗涤以除去可溶杂质→干燥”写。
 
 **拓展／选读（Extension / Optional）· 跨章应用：少量氨水与过量氨水。** 本段涉及 Zn²⁺、Cr³⁺ 与氨水的沉淀与溶解，属 Topic 12 离子检验的拓展内容，超出 7.3.4 沉淀法范围。题给 Zn²⁺ 时，少量氨水可出现白色 Zn(OH)₂ 沉淀，过量氨水使它重新溶解。把少量 Zn²⁺ 溶液直接滴入过量氨水时，可能看不到持久的沉淀。Cr³⁺ 与少量氨水形成灰绿色 Cr(OH)₃。检验表见 Topic 12。
+
+**Supplement 自测 / Practice｜沉淀法制难溶盐。** 用两种可溶盐制备 BaSO₄：(a) 写出所选试剂；(b) 写出净离子方程式；(c) 写出混合后从沉淀得到干燥纯净固体的完整操作；(d) 为什么洗涤用少量蒸馏水多次而不是大量水一次？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) BaCl₂(aq) 与 Na₂SO₄(aq)（或 Ba(NO₃)₂ 与 Na₂SO₄）。(b) Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)。(c) 混合 → 过滤收集沉淀 → 用少量蒸馏水洗涤 2–3 次除去可溶杂质（NaCl）→ 干燥。(d) 少量多次洗涤效率更高，既能除去可溶杂质，又减少沉淀损失。</p>
+<p>(a) BaCl₂(aq) and Na₂SO₄(aq) (or Ba(NO₃)₂ and Na₂SO₄). (b) Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s). (c) Mix, filter to collect the precipitate, wash 2–3 times with a little distilled water to remove soluble impurities (NaCl), then dry. (d) Several small washes remove soluble impurities more efficiently and reduce loss of the precipitate than one large wash.</p>
+</details>
 
 ### 7.3.4 结晶水与含水盐的深度分析 (Deep Analysis of Water of Crystallisation and Hydrated Salts)
 *考纲 7.3.3（Core）+ 7.3.5（Supplement）*
@@ -384,8 +485,18 @@ The **•** here does not represent a multiplication sign for a chemical bond, b
 
 若给出“蓝色无水氯化物遇水变粉红”，线索指向 CoCl₂，所含金属是钴。若题问水合晶体的式子，写 CoCl₂·6H₂O。颜色变化可作为检验水存在的证据，水的其他检验见 Topic 10。
 
+**Core / Supplement 自测 / Practice｜水合、无水与结晶水。** (a) 写出 hydrated 和 anhydrous 的定义。(b) 加热蓝色 CuSO₄·5H₂O 得到白色固体，写出方程式；向白色固体加水观察到什么？(c) 无水 CoCl₂ 与六水合 CoCl₂·6H₂O 的颜色分别是什么？(d) 2.50 g CuSO₄·xH₂O 加热至恒重后余 1.60 g，求 x（$M_r$：CuSO₄ = 159.5，H₂O = 18.0）。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) hydrated：化学结合了水的物质；anhydrous：不含水的物质。(b) CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(l)（加热，蓝色 → 白色）；向白色固体加水变蓝色（生成 CuSO₄·5H₂O）。(c) 无水 CoCl₂ 蓝色；CoCl₂·6H₂O 粉红色。(d) n(CuSO₄) = 1.60/159.5 ≈ 0.0100 mol；n(H₂O) = (2.50−1.60)/18.0 = 0.050 mol；x = 0.050/0.010 = 5，故 CuSO₄·5H₂O。</p>
+<p>(a) Hydrated: a substance chemically combined with water; anhydrous: contains no water. (b) CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(l) on heating (blue → white); adding water to the white solid turns it blue. (c) Anhydrous CoCl₂ is blue; CoCl₂·6H₂O is pink. (d) n(CuSO₄) = 1.60/159.5 ≈ 0.0100 mol; n(H₂O) = 0.90/18.0 = 0.050 mol; x = 5, so CuSO₄·5H₂O.</p>
+</details>
+
 ### 7.3.5 中和反应的离子方程式 (The Ionic Equation for Neutralisation)
 *考纲 7.1.8（Core）*
+
+> **与 §7.5.1 的关系：** 同一方程 H⁺ + OH⁻ → H₂O 在 §7.5.1 离子方程式总览中再次出现；两处本质相同，掌握一次即可。
 
 $$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
 当酸提供的 H⁺ 与碱溶液提供的 OH⁻ 直接生成水时，用这条净离子方程式。把未发生变化的旁观离子约去。
@@ -444,8 +555,18 @@ $$\frac{c_{\text{acid}} V_{\text{acid}}}{a} = \frac{c_{\text{base}} V_{\text{bas
 This is the **underlying formula** of all titration calculations. Volumes must be in $\text{dm}^3$:
 $$V_{\text{dm}^3} = \frac{V_{\text{cm}^3}}{1000}$$
 
+**Supplement 自测 / Practice｜滴定计算。** 25.0 cm³ 未知浓度 NaOH 溶液用 0.100 mol/dm³ HCl 滴定，终点时消耗 HCl 20.0 cm³。(a) 写出反应方程式；(b) 求 NaOH 浓度；(c) 若滴定管未用盐酸润洗导致 V(HCl) 偏大，计算出的 NaOH 浓度偏高还是偏低？(d) 若用百里酚酞作指示剂，终点颜色如何变化？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) HCl + NaOH → NaCl + H₂O。(b) n(HCl) = 0.100 × 0.0200 = 0.00200 mol；NaOH 与 HCl 1:1，n(NaOH) = 0.00200 mol；c(NaOH) = 0.00200 / 0.0250 = 0.0800 mol/dm³。(c) 偏高：c(NaOH) ∝ V(HCl)，V 偏大使计算值偏大。(d) 蓝色 → 无色（锥形瓶中 NaOH 加百里酚酞呈蓝色，滴入酸至蓝色刚好消失）。</p>
+<p>(a) HCl + NaOH → NaCl + H₂O. (b) n(HCl) = 0.100 × 0.0200 = 0.00200 mol; NaOH reacts 1:1 with HCl, so n(NaOH) = 0.00200 mol and c(NaOH) = 0.00200/0.0250 = 0.0800 mol/dm³. (c) Too high: c(NaOH) is proportional to V(HCl), so an inflated volume gives an inflated result. (d) Blue → colourless.</p>
+</details>
+
 ### 7.4.4 酸碱滴定的完整操作流程 (The Complete Procedure of an Acid-Base Titration)
 *考纲 无独立条款：实验操作拓展（配合 7.3.1(a) Core 滴定法制盐）*
+
+> **与附录 D 的关系：** 本节是通用滴定流程，附录 D 是以“ NaOH 溶液标定”为例的完整实验版（步骤一致）；做实验题时可优先用附录 D 的带误差分析版本。
 
 **准备阶段**：
 1. **洗涤**：滴定管先用自来水冲洗，再用去离子水润洗 2-3 次，最后用待装溶液润洗 2-3 次（确保管内无残留水稀释溶液）
@@ -635,10 +756,14 @@ The advantage of the universal indicator is that it provides **semi-quantitative
 | 水合与无水 | 定义结晶水（CuSO₄·5H₂O、CoCl₂·6H₂O） |
 | 滴定步骤与装置；终点颜色 | 描述滴定并预测终点颜色变化 |
 | — | 由滴定读数求平均体积，按系数比计算浓度或体积 |
-| — | 用沉淀法制备难溶盐，并写出离子方程式 |
+| — | 用沉淀法制备难溶盐：选择两种可溶试剂、写净离子方程式，过滤、洗涤、干燥（Supplement 7.3.4） |
+| 溶质、溶剂、溶液、饱和、滤渣、滤液等词汇（Core 12.1；见 Topic 12 §12.1） | 定义 solute、solvent、solution、saturated、residue、filtrate（Core 12.1；见 Topic 12） |
+
+> 可核验的真题卷号：0620/43 Oct–Nov 2024 Q4(a)（百里酚酞终点颜色）、0620/43 May–June 2024 Q5(a)（沉淀的过滤与洗涤）、0620/42 Oct–Nov 2025 Q3(f)（BaSO₄ 沉淀）；其余各行与 `IGCSE_Chemistry_0620_P2_P4_question_types.md` 的 T11–T12 同源，该总表未附年份题号。
+
+> **配套练习与对照。** 实验题见 `IG_CAIE_CHEMISTRY_P6_MOCK_cn.md` 的附加练习「盐的制备与结晶」；跨主题综合见 `IG_CHEM_EXAM_AO2_cn.md`（滴定 + 纯度、盐制备方法与指示剂选择、结晶方法）；速查表见 `IG_CHEM_EXAM_HANDBOOK_cn.md` A.4、C.1、F、K；答题措辞见 `IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md` 11.10；英文版见 `supplement/IG_CHEM_CAIE7_en.md`。
 
 ---
-
 
 ---
 

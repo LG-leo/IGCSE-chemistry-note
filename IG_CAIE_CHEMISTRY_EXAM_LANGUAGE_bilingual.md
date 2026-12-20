@@ -448,7 +448,7 @@ Step 3 说明结果：产率↑/↓、颜色变化、浓度变化
 - **先答熟悉的**：大题内部按小题顺序做，卡住 2 分钟直接跳
 - **复查单位**：最后 2 分钟专查计算题单位和小数点
 
-## C.11 MS 措辞对照（真题给分表实证 · Topic 1–6）
+## C.11 MS 措辞对照（真题给分表实证 · Topic 1–7）
 
 > 下表每行都来自一套已公布 Mark Scheme 的**原始给分表**。凡笔记正文与本表用词冲突，**以本表为准**——因为判卷按这张表给分。
 
@@ -540,6 +540,27 @@ Step 3 说明结果：产率↑/↓、颜色变化、浓度变化
 | 氧化还原定义与氧化数 | oxidation = `gain of oxygen` / `loss of electrons` / `increase in oxidation number`；reduction = `loss of oxygen` / `gain of electrons` / `decrease in oxidation number`；`sum of oxidation numbers = 0` | 6.4.1–6.4.9（Core/Supp） |
 | 氧化剂与还原剂 | oxidising agent: `oxidises another substance` and `is itself reduced`；reducing agent: `reduces another substance` and `is itself oxidised` | 6.4.11–6.4.13（Supp） |
 | 酸化 KMnO₄ / KI 现象 | acidified KMnO₄: `purple → colourless`；KI: `colourless → yellow-brown` / `brown solution`（I₂） | 6.4.10（Supp） |
+
+### 11.10 酸、碱与盐（7.1–7.3）
+
+> 按考纲表述与常见给分点整理，未逐条标真题出处。
+
+| 设问 | 应写到的表述 | 对应条款 |
+|---|---|---|
+| 酸与金属/碱/碳酸盐的产物 | acid + metal → `salt + hydrogen`；acid + carbonate → `salt + water + carbon dioxide`；acid + base → `salt + water`（neutralisation） | 7.1.1（Core） |
+| 指示剂颜色 | litmus: `red in acid, blue in alkali`；methyl orange: `red in acid, yellow in alkali`；thymolphthalein: `colourless in acid, blue in alkali` | 7.1.2、7.1.5（Core） |
+| 碱/alkali 定义 | bases are `oxides or hydroxides of metals`；alkalis are `soluble bases`；acid solution contains `H⁺ ions`；alkali solution contains `OH⁻ ions` | 7.1.3、7.1.6（Core） |
+| 碱 + 铵盐 | heating gives `ammonia` (NH₃), `pungent`, `turns damp red litmus paper blue`；NH₄⁺ + OH⁻ → NH₃ + H₂O | 7.1.4（Core） |
+| 中和反应 | H⁺(aq) + OH⁻(aq) → H₂O(l) | 7.1.8（Core） |
+| 万能指示剂比较 pH | `compare colour with pH colour chart`；pH < 7 acid, 7 neutral, > 7 alkaline；lower pH → `higher H⁺ concentration` | 7.1.7（Core） |
+| Brønsted-Lowry | acid = `proton donor`；base = `proton acceptor` | 7.1.9（Supp） |
+| 强/弱酸 | strong = `completely dissociated` (HCl(aq) → H⁺ + Cl⁻)；weak = `partially dissociated` (CH₃COOH ⇌ H⁺ + CH₃COO⁻)；at equal concentration stronger acid has `lower pH`, higher conductivity, faster reaction | 7.1.10–7.1.12（Supp） |
+| 氧化物分类 | acidic: SO₂, CO₂ (non-metal oxides)；basic: CuO, CaO (metal oxides)；amphoteric: Al₂O₃, ZnO react with both acids and bases forming `salt + water` | 7.2.1–7.2.3（Core/Supp） |
+| 可溶盐的制备 | titration: `mix the same volumes without indicator`；excess solid route: add excess `metal / insoluble base / insoluble carbonate`, `filter off the excess solid`；`evaporate to crystallisation point`, `cool to crystallise`, `filter`, `wash with cold water`, `dry` | 7.3.1（Core） |
+| 溶解度规则 | Na/K/NH₄ salts and nitrates `soluble`；chlorides except `lead and silver`；sulfates except `barium, calcium and lead`；carbonates `insoluble`, except Na/K/NH₄；hydroxides `insoluble`, except Na/K/NH₄ (Ca slightly soluble) | 7.3.2（Core） |
+| 水合/无水与结晶水 | hydrated = `chemically combined with water`；anhydrous = `contains no water`；water of crystallisation in hydrated crystals, e.g. `CuSO₄·5H₂O`, `CoCl₂·6H₂O` | 7.3.3、7.3.5（Core/Supp） |
+| 沉淀法 | two soluble salts → `precipitate`；`filter`, `wash with distilled water`, `dry`；e.g. Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) | 7.3.4（Supp） |
+| 滴定读数与终点 | `burette`, `pipette`, `conical flask`, `add 2–3 drops of indicator`；`record initial and final burette readings`；`persistent colour change`；thymolphthalein: `blue → colourless`（acid into alkali） | 7.3.1(a)（Core 操作） |
 
 ---
 

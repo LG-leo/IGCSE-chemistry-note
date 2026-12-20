@@ -722,7 +722,7 @@ For the balanced equation aA + bB → products, at equivalence $n_A/a=n_B/b$. Su
 <p>2. The acid titre contains 0.100 × 0.0100 = 0.00100 mol H₂SO₄. The 1:2 ratio gives 0.00200 mol NaOH in the portion. The flask-to-portion volume ratio is 250.0 ÷ 25.0 = 10.0, so the whole flask contains 0.0200 mol NaOH.</p>
 </details>
 
-See Topic 7 §7.4 for the practical method and preparation of a salt.
+See Topic 7 §§7.3–7.4 for the practical method and preparation of a salt.
 
 ### 3.3.9 Deriving Empirical and Molecular Formulae
 *Syllabus 3.3.7 (Supplement)*

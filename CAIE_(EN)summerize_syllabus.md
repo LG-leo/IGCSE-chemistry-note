@@ -370,70 +370,43 @@ Decide by **whether a new substance forms**. A physical change only alters the s
 
 # VII. Acids, Bases and Salts
 
-## 7.1 Acid-Base Theory
+## 7.1 Characteristic Properties of Acids and Bases (Core 7.1.1–7.1.8)
 
-**Arrhenius Definition (Core)**:
-- Aqueous solutions of acids contain $\text{H}^+$ ions
-- Aqueous solutions of alkalis (soluble bases) contain $\text{OH}^-$ ions
+**Acids, bases and ions in solution (7.1.3, 7.1.6).** Acid solutions contain H⁺ ions; alkali solutions contain OH⁻ ions. Bases are metal oxides or hydroxides; a soluble base is called an alkali.
 
-**Brønsted-Lowry Proton Theory (Supplement)**:
-- An **acid** is a **proton donor**
-- A **base** is a **proton acceptor**
+**Characteristic reactions of acids (7.1.1).** Acid + reactive metal above hydrogen → salt + H₂; acid + base → salt + water; acid + carbonate → salt + water + CO₂.
 
-**The essence of neutralisation**:
+**Characteristic reactions of bases (7.1.4).** Base + acid → salt + water; base + ammonium salt (heated) → salt + water + NH₃ (pungent gas that turns damp red litmus paper blue).
 
-$$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
+**Neutralisation (7.1.8).** $\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$.
 
-## 7.2 Strong and Weak Acids
+**Colours of indicators (7.1.2, 7.1.5)**
 
-**Strong Acid**: **Completely dissociated** in aqueous solution, indicated by $\rightarrow$.
+| Indicator | Acidic | Neutral | Alkaline |
+|---|---|---|---|
+| Litmus | red | purple | blue |
+| Methyl orange | red | — | yellow |
+| Thymolphthalein | colourless | colourless | blue |
 
-$$\text{HCl}(aq) \rightarrow \text{H}^+(aq) + \text{Cl}^-(aq)$$
+**Comparing solutions with universal indicator (7.1.7).** Put a drop on the paper and compare with the pH colour chart; read both the colour and the pH. pH < 7 acidic, = 7 neutral, > 7 alkaline; lower pH means higher $[\text{H}^+]$.
 
-**Weak Acid**: **Partially dissociated** in aqueous solution, indicated by $\rightleftharpoons$.
+**Supplement (7.1.9–7.1.12).** Brønsted-Lowry: acid = proton donor, base = proton acceptor. A strong acid is completely dissociated in water (HCl(aq) → H⁺(aq) + Cl⁻(aq)); a weak acid is partially dissociated (CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq)).
 
-$$\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{H}^+(aq) + \text{CH}_3\text{COO}^-(aq)$$
+## 7.2 Classification of Oxides (Core 7.2.1; Supplement 7.2.2–7.2.3)
 
-## 7.3 The pH Scale
+- **Acidic oxides (Core)**: mostly non-metal oxides, e.g. SO₂, CO₂; react with alkalis to form salt and water.
+- **Basic oxides (Core)**: mostly metal oxides, e.g. CuO, CaO; react with acids to form salt and water.
+- **Amphoteric oxides (Supplement)**: Al₂O₃, ZnO; react with both acids and alkalis to form salt and water.
 
-Compare universal indicator paper with a colour chart to estimate pH. A lower pH indicates a higher hydrogen-ion concentration.
+## 7.3 Preparation of Salts (Core 7.3.1–7.3.3; Supplement 7.3.4–7.3.5)
 
-- pH < 7: Acidic
-- pH = 7: Neutral
-- pH > 7: Alkaline
+**Preparing soluble salts (Core 7.3.1)**: ① acid + alkali solution: find the volumes by titration with indicator, then mix the same volumes without indicator; ② acid + excess metal; ③ acid + excess insoluble base (e.g. CuO, warm); ④ acid + excess insoluble carbonate. In ②–④ filter off the excess solid and keep the filtrate; evaporate to a crystalline film, cool to crystallise, filter, wash with cold water, dry.
 
-## 7.4 Classification of Oxides
+**Solubility rules (Core 7.3.2)**: Na/K/NH₄ salts and nitrates are soluble; chlorides are soluble except Pb and Ag; sulfates except Ba, Ca and Pb; carbonates only Na/K/NH₄; hydroxides only Na/K/NH₄ (Ca(OH)₂ slightly soluble).
 
-- **Acidic Oxides**: e.g., $\text{CO}_2, \text{SO}_2$, correspond to non-metals, react with bases to form salt and water
-- **Basic Oxides**: e.g., $\text{CuO}, \text{CaO}$, correspond to metals, react with acids to form salt and water
-- **Amphoteric Oxides**: e.g., $\text{Al}_2\text{O}_3, \text{ZnO}$, react with both acids and bases to form salt and water
+**Hydrated and anhydrous (Core 7.3.3)**: hydrated = chemically combined with water (e.g. CuSO₄·5H₂O blue, CoCl₂·6H₂O pink); anhydrous = contains no water (CuSO₄ white, CoCl₂ blue).
 
-## 7.5 Preparation of Salts
-
-**Soluble salts** preparation methods:
-- Acid + alkali (by titration)
-- Acid + excess metal
-- Acid + excess insoluble base
-- Acid + excess insoluble carbonate
-
-**Insoluble salts** preparation: **Precipitation**
-
-**Isolation.** Keep the filtrate after removing excess solid when preparing a soluble salt. Concentrate it, cool it, then filter and dry the crystals. In precipitation, keep the solid residue, wash it with distilled water and dry it.
-
-### General Solubility Rules
-
-- Sodium, potassium, and ammonium salts: all soluble
-- Nitrates: all soluble
-- Chlorides: soluble (except $\text{AgCl}, \text{PbCl}_2$)
-- Sulfates: soluble (except $\text{BaSO}_4, \text{CaSO}_4, \text{PbSO}_4$)
-- Carbonates: insoluble (except $\text{Na}_2\text{CO}_3, \text{K}_2\text{CO}_3, (\text{NH}_4)_2\text{CO}_3$)
-- Hydroxides: insoluble (except sodium, potassium and ammonium hydroxides, and partially soluble calcium hydroxide)
-
-## 7.6 Water of Crystallisation
-
-**Hydrated**: A substance that is chemically combined with water molecules, e.g., $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$
-
-**Anhydrous**: A substance containing no water
+**Supplement (7.3.4–7.3.5)**: insoluble salts by precipitation — mix two soluble salts to form a precipitate, filter, wash with a little distilled water, dry. Water of crystallisation is the water molecules in hydrated crystals, including CuSO₄·5H₂O and CoCl₂·6H₂O.
 
 ---
 
