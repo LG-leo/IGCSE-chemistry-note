@@ -200,11 +200,11 @@ The **chain for every factor**: a change in concentration, pressure or surface a
 
 **算一次速率。** 剩余质量在 20 s 内由 52.0 g 降至 51.2 g，平均失重速率是 $(52.0-51.2)/20 = 0.040$ g/s。若 20 s 处切线每 10 s 下降 0.30 g，该时刻的失重速率是 0.030 g/s。考碰撞解释时，可对照 0620/42 Oct–Nov 2024 Q3(e)(iii) 的碰撞频率／能量表。
 
-**Core 自测 / Practice｜测速与读图。** 0.20 g 大理石（约 0.0020 mol $	ext{CaCO}_3$）与 25 cm³ 0.50 mol/dm³ 盐酸反应，每 20 s 记录气体注射器读数（cm³）：0 s: 0；20 s: 24；40 s: 38；60 s: 44；80 s: 47；100 s: 48；120 s: 48。(a) 求前 40 s 的平均速率。(b) 哪一时段速率最大？(c) 解释速率随时间变小的原因。(d) 若改用 0.25 g 同种大理石，最终体积变为多少？(e) 若改用粉末状大理石，曲线形状如何变化？(f) 本实验测的是哪个量？用什么仪器？为什么不用排水法？
+**Core 自测 / Practice｜测速与读图。** 0.20 g 大理石（约 0.0020 mol $\text{CaCO}_3$）与 25 cm³ 0.50 mol/dm³ 盐酸反应，每 20 s 记录气体注射器读数（cm³）：0 s: 0；20 s: 24；40 s: 38；60 s: 44；80 s: 47；100 s: 48；120 s: 48。(a) 求前 40 s 的平均速率。(b) 哪一时段速率最大？(c) 解释速率随时间变小的原因。(d) 若改用 0.25 g 同种大理石，最终体积变为多少？(e) 若改用粉末状大理石，曲线形状如何变化？(f) 本实验测的是哪个量？用什么仪器？为什么不用排水法？
 
 <details class="note">
 <summary>参考答案 / Answer</summary>
-<p>(a) 38/40 = 0.95 cm³/s。(b) 0–20 s（24/20 = 1.2 cm³/s）。(c) 盐酸浓度下降（单位体积粒子数减少，碰撞频率降低），大理石表面也逐渐减少；反应物耗尽后速率为 0。(d) 0.25 g ≈ 0.0025 mol 	ext{CaCO}₃，完全反应生成约 60 cm³ 	ext{CO}₂（盐酸足量），平台升至 60 cm³。(e) 初始更陡、更早到达平台，最终体积仍为 48 cm³（大理石仍为限量试剂）。(f) 生成气体体积（	ext{CO}₂）；气体注射器；不用排水法，因为 	ext{CO}₂ 略溶于水，会使测得的体积和最终读数偏小。</p>
+<p>(a) 38/40 = 0.95 cm³/s。(b) 0–20 s（24/20 = 1.2 cm³/s）。(c) 盐酸浓度下降（单位体积粒子数减少，碰撞频率降低），大理石表面也逐渐减少；反应物耗尽后速率为 0。(d) 0.25 g ≈ 0.0025 mol \text{CaCO}₃，完全反应生成约 60 cm³ \text{CO}₂（盐酸足量），平台升至 60 cm³。(e) 初始更陡、更早到达平台，最终体积仍为 48 cm³（大理石仍为限量试剂）。(f) 生成气体体积（\text{CO}₂）；气体注射器；不用排水法，因为 \text{CO}₂ 略溶于水，会使测得的体积和最终读数偏小。</p>
 <p>(a) 38/40 = 0.95 cm³/s. (b) 0–20 s (24/20 = 1.2 cm³/s). (c) Acid concentration falls (fewer particles per unit volume and lower collision frequency) and the marble surface is also used up; the rate falls to zero when the limiting reactant is exhausted. (d) 0.25 g ≈ 0.0025 mol CaCO₃ gives about 60 cm³ of CO₂ (acid in excess), so the plateau rises to 60 cm³. (e) A steeper start and an earlier plateau, with the same final 48 cm³ (marble still limiting). (f) Volume of gas (CO₂); gas syringe; collection over water is unsuitable because CO₂ is slightly soluble and the measured volume would be low.</p>
 </details>
 
