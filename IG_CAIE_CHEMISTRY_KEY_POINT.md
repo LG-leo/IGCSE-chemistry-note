@@ -36,39 +36,52 @@
 
 ## Topic 2: Atoms, Elements and Compounds — 原子、元素与化合物
 
-### Atomic Structure — 原子结构
-- [ ] ⓒ 质子、中子、电子的相对质量与相对电荷 —— relative masses and charges of protons, neutrons and electrons
-- [ ] ⓒ 原子序数 = 质子数 = 电子数 —— atomic number = number of protons = number of electrons
-- [ ] ⓒ 质量数 = 质子数 + 中子数 —— mass number = protons + neutrons
-- [ ] ⓒ 元素的定义 —— definition of an element
-- [ ] ⓒ 化合物的定义 —— definition of a compound
-- [ ] ⓒ 电子排布（2.8.8 壳层规则）—— electron arrangement in shells (2.8.8 rule)
-- [ ] ⓒ 由电子排布判断得失电子倾向 —— predict electron loss/gain from electron arrangement
-- [ ] ⓒ 由电子排布判断元素在周期表中的位置 —— relate electron arrangement to position in the Periodic Table
+> 对应 0620（2026–2028）§2.1–2.7 的学习目标（Core 2.1.1、2.2.1–2.2.6、2.3.1–2.3.2、2.4.1–2.4.4、2.5.1–2.5.3、2.6.1–2.6.2；Supplement 2.3.3–2.3.4、2.4.5–2.4.7、2.5.4–2.5.5、2.6.3–2.6.4、2.7.1–2.7.2）。正文见 `supplement/IG_CHEM_CAIE2`（完整版）与 `core/IG_CHEM_CAIE2`（Core 版）。
+> Covers the learning outcomes of 0620 (2026–2028) §§2.1–2.7. Text: `supplement/IG_CHEM_CAIE2` (full edition) and `core/IG_CHEM_CAIE2` (Core edition).
+
+### Elements, compounds and mixtures — 元素、化合物与混合物
+- [ ] ⓒ 元素、化合物与混合物的区别（定义、固定/可变比例、分离方式）—— differences between elements, compounds and mixtures (2.1.1)
+
+### Atomic structure and the Periodic Table — 原子结构与元素周期表
+- [ ] ⓒ 原子结构：中心原子核（质子 + 中子）与核外壳层中的电子 —— structure of the atom: central nucleus containing protons and neutrons surrounded by electrons in shells (2.2.1)
+- [ ] ⓒ 质子、中子、电子的相对电荷与相对质量 —— relative charges and relative masses of a proton, a neutron and an electron (2.2.2)
+- [ ] ⓒ 原子序数 / 质子数定义 —— define proton number / atomic number (2.2.3)
+- [ ] ⓒ 质量数 / 核子数定义 —— define mass number / nucleon number (2.2.4)
+- [ ] ⓒ 质子数 1–20 的原子及其离子的电子排布 —— electronic configuration of elements and their ions with proton number 1 to 20 (2.2.5)
+- [ ] ⓒ 稀有气体满外层；主族最外层电子数 = 族序数；占据壳层数 = 周期数 —— full outer shell in Group VIII; outer-shell electrons = group number in Groups I–VII; occupied shells = period number (2.2.6)
 
 ### Isotopes — 同位素
-- [ ] ⓒ 同位素的定义 —— definition of isotopes
-- [ ] ⓔ 由同位素丰度计算相对原子质量 —— calculate relative atomic mass from isotopic abundances
-- [ ] ⓒ 同位素的简单应用（如放射性同位素）—— simple uses of isotopes (e.g. radioactive isotopes)
+- [ ] ⓒ 同位素定义：同种元素、质子数相同、中子数不同 —— define isotopes: same element, same number of protons, different numbers of neutrons (2.3.1)
+- [ ] ⓒ 解释并使用原子与离子的符号（如 $^{12}_{6}\mathrm{C}$、$^{35}_{17}\mathrm{Cl}^{-}$）—— interpret and use symbols for atoms and ions (2.3.2)
+- [ ] ⓔ 同位素化学性质相同：电子数相同，因此电子排布相同 —— isotopes have the same chemical properties because they have the same number of electrons and the same electronic configuration (2.3.3)
+- [ ] ⓔ 由相对同位素质量与丰度计算相对原子质量 —— calculate relative atomic mass from relative isotopic masses and abundances (2.3.4)
+- [ ] ⓘ 同位素的简单应用（放射性同位素、示踪、测年等；背景知识，不在考纲条款）—— simple uses of isotopes (radioactive isotopes, tracers, dating; background, not a syllabus outcome)
 
-### Covalent Bonding — 共价键
-- [ ] ⓒ 共价键定义：共享电子对 —— definition of a covalent bond (shared pair of electrons)
-- [ ] ⓒ 画简单分子的 dot-and-cross 图（H₂、Cl₂、H₂O、CH₄、HCl、NH₃、O₂、N₂、CO₂、C₂H₄）—— draw dot-and-cross diagrams for simple molecules (H₂, Cl₂, H₂O, CH₄, HCl, NH₃, O₂, N₂, CO₂, C₂H₄)
-- [ ] ⓒ 简单分子结构：低熔沸点、不导电 —— simple molecular structure: low melting/boiling points, no electrical conductivity
-- [ ] ⓒ 巨大共价结构：金刚石、石墨、二氧化硅 —— giant covalent structures: diamond, graphite, silicon(IV) oxide
-- [ ] ⓒ 金刚石 / 石墨 / 二氧化硅的结构与性质对应 —— relate structure to properties of diamond, graphite and SiO₂
-- [ ] ⓒ 石墨导电但金刚石不导电的原因 —— why graphite conducts but diamond does not
+### Ions and ionic bonds — 离子与离子键
+- [ ] ⓒ 阳离子（失电子）与阴离子（得电子）的形成 —— formation of positive ions (cations) and negative ions (anions) (2.4.1)
+- [ ] ⓒ 离子键定义：带相反电荷离子之间的强静电吸引 —— ionic bond is a strong electrostatic attraction between oppositely charged ions (2.4.2)
+- [ ] ⓒ 第 I 族与第 VII 族元素之间离子键的形成，包括点叉图（NaCl、LiF 等）—— formation of ionic bonds between Group I and Group VII elements, including dot-and-cross diagrams (2.4.3)
+- [ ] ⓒ 离子化合物的性质：高熔沸点；固态导电性差，熔融或水溶液导电 —— properties of ionic compounds: high melting/boiling points; good conductivity when molten or aqueous, poor when solid (2.4.4)
+- [ ] ⓔ 巨型离子晶格：规则（regular）且交替（alternating）排列的正、负离子 —— giant ionic lattice as a regular arrangement of alternating positive and negative ions (2.4.5)
+- [ ] ⓔ 金属与非金属元素之间的离子键及点叉图（MgO、MgCl₂、MgF₂、Al₂O₃ 等）—— ionic bonds between metal and non-metal ions, including dot-and-cross diagrams (2.4.6)
+- [ ] ⓔ 用结构与键合解释离子化合物的性质（强离子键；固态离子固定、熔融/水溶液离子可移动）—— explain ionic compound properties in terms of structure and bonding (2.4.7)
 
-### Ionic Bonding — 离子键
-- [ ] ⓒ 离子的形成：金属失电子成阳离子，非金属得电子成阴离子 —— ion formation: metals lose electrons (cations), non-metals gain electrons (anions)
-- [ ] ⓒ 离子键定义：阴阳离子间的静电吸引 —— definition of an ionic bond (electrostatic attraction between oppositely charged ions)
-- [ ] ⓒ 画离子化合物的 dot-and-cross 图（NaCl、MgO、CaCl₂、Na₂O、MgCl₂、Al₂O₃）—— draw dot-and-cross diagrams for ionic compounds (NaCl, MgO, CaCl₂, Na₂O, MgCl₂, Al₂O₃)
-- [ ] ⓒ 离子晶格结构 —— ionic lattice structure
-- [ ] ⓒ 离子化合物的性质：高熔沸点、固态不导电、熔融或溶液导电 —— properties: high melting/boiling points, no conductivity when solid, conduct when molten or in solution
+### Simple molecules and covalent bonds — 简单分子与共价键
+- [ ] ⓒ 共价键定义：两个原子共用一对电子，使双方达到稀有气体电子构型 —— covalent bond: a pair of electrons shared between two atoms leading to noble gas configurations (2.5.1)
+- [ ] ⓒ 简单分子共价键与点叉图：H₂、Cl₂、H₂O、CH₄、NH₃、HCl —— dot-and-cross diagrams for H₂, Cl₂, H₂O, CH₄, NH₃ and HCl (2.5.2)
+- [ ] ⓒ 简单分子化合物的性质：低熔沸点、不导电 —— properties of simple molecular compounds: low melting/boiling points, poor electrical conductivity (2.5.3)
+- [ ] ⓔ 更多分子共价键与点叉图：CH₃OH、C₂H₄、O₂、CO₂、N₂ —— dot-and-cross diagrams for CH₃OH, C₂H₄, O₂, CO₂ and N₂ (2.5.4)
+- [ ] ⓔ 用弱分子间作用力解释低熔沸点（不要求具体作用力类型）与不导电 —— explain low melting/boiling points (weak intermolecular forces; specific types not required) and poor conductivity (2.5.5)
 
-### Metallic Bonding — 金属键
-- [ ] ⓒ 金属键模型：阳离子 + 自由电子海 —— metallic bonding model (positive ions in a sea of delocalised electrons)
-- [ ] ⓒ 用金属键解释导电、导热、延展性 —— explain conductivity, thermal conduction and malleability using metallic bonding
+### Giant covalent structures — 巨型共价结构
+- [ ] ⓒ 金刚石、石墨的巨型共价结构 —— giant covalent structures of diamond and graphite (2.6.1)
+- [ ] ⓒ 结构与用途：石墨作润滑剂和电极；金刚石作切割工具 —— relate structure and bonding to uses: graphite as lubricant and electrode; diamond in cutting tools (2.6.2)
+- [ ] ⓔ 二氧化硅（SiO₂）的巨型共价结构 —— giant covalent structure of silicon(IV) oxide, SiO₂ (2.6.3)
+- [ ] ⓔ 金刚石与 SiO₂ 性质的相似性及其结构原因 —— similarity in properties between diamond and SiO₂, related to their structures (2.6.4)
+
+### Metallic bonding — 金属键（全部为 Supplement，无 Core）
+- [ ] ⓔ 金属键：巨型金属晶格中的正离子与离域电子「海」之间的静电吸引 —— metallic bonding as the electrostatic attraction between positive ions in a giant metallic lattice and a sea of delocalised electrons (2.7.1)
+- [ ] ⓔ 用结构与键合解释金属性质：良好导电性；可锻性与延展性 —— explain metallic properties in terms of structure and bonding: good electrical conductivity; malleability and ductility (2.7.2)
 
 ---
 
