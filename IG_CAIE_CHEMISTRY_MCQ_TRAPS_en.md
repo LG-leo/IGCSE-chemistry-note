@@ -295,7 +295,7 @@ A) gas, a stronger oxidising agent than I₂  B) liquid, a stronger oxidising ag
 A) high density  B) high melting point  C) forming only colourless compounds  D) elements and compounds often acting as catalysts
 **Answer: C** — transition elements often form coloured compounds. **Trap**: A/B/D are all Core 8.4.1 properties; C contradicts "coloured compounds".
 
-## Topic 9 — Metals (Q40–42)
+## Topic 9 — Metals (Q40–42 + extra Q42A–Q42H)
 
 **Q40** Which metal does NOT react with dilute hydrochloric acid?
 A) Zn  B) Fe  C) Mg  D) Cu
@@ -307,9 +307,41 @@ A) oxygen only  B) water only  C) both water and oxygen  D) carbon dioxide only
 
 **Q42** Aluminium is extracted by:
 A) reduction with carbon  B) electrolysis of molten Al₂O₃ (with cryolite)  C) displacement with a more reactive metal  D) heating the ore in air
-**Answer: B** — Al is above carbon in the reactivity series, so electrolysis is needed; cryolite lowers the melting point. **Trap**: A (works for Fe/Zn, not Al); D (just makes Al₂O₃).
+**Answer: B** — Al is above carbon in the reactivity series, so electrolysis is needed; cryolite lowers the melting point (cryolite is Supplement 9.6.5; Core 9.6.3 requires only bauxite and electrolysis). **Trap**: A (works for Fe/Zn, not Al); D (just makes Al₂O₃).
 
-## Topic 10 — Chemistry of the Environment (Q43–44)
+**Q42A** Which statement about the general properties of metals and non-metals is correct?
+A) metals are poor thermal and electrical conductors  B) non-metals all have high melting points  C) metals are malleable and ductile  D) non-metals can all be drawn into wires
+**Answer: C** — metals are malleable (hammered into sheets) and ductile (drawn into wires). **Trap**: A (metals are good conductors); B (molecular non-metals such as I₂ and S₈ have low melting points); D (non-metals are usually brittle).
+
+**Q42B** Aluminium is used to make aircraft mainly because of its:
+A) low density  B) high melting point  C) good electrical conductivity  D) attractive colour
+**Answer: A** — low density reduces the mass of the airframe. **Trap**: C (conductivity is the reason for overhead cables); B/D (not the main reason).
+
+**Q42C** Copper is used for electrical wiring mainly because copper has:
+A) low density and resistance to corrosion  B) good electrical conductivity and ductility  C) high melting point and hardness  D) resistance to corrosion and low density
+**Answer: B** — wiring needs good conductivity (low energy loss) and ductility (easy to draw into wires). **Trap**: A/D (low density is the reason for aluminium cables); C (not relevant to wiring).
+
+**Q42D** In the reactivity series, the metal between carbon and iron is:
+A) sodium  B) zinc  C) hydrogen  D) copper
+**Answer: B** — K > Na > Ca > Mg > Al > C > Zn > Fe > H > Cu > Ag > Au. **Trap**: A (above carbon); C (after iron); D (below hydrogen).
+
+**Q42E** A magnesium ribbon is placed in CuSO₄ solution. The observation is:
+A) a red solid deposits on the magnesium and the blue colour fades  B) no visible change  C) lots of bubbles  D) a white precipitate forms
+**Answer: A** — Mg is more reactive than Cu and displaces it: Mg + Cu²⁺ → Mg²⁺ + Cu. **Trap**: B (missing the displacement); C (H₂ needs an acid); D (not a precipitation reaction).
+
+**Q42F** Which statement about alloys is correct?
+A) an alloy is a compound with a fixed composition ratio  B) an alloy is always softer than the pure metal  C) brass is an alloy of copper and zinc  D) stainless steel contains only iron
+**Answer: C** — brass = Cu + Zn. **Trap**: A (an alloy is a mixture); B (alloys are usually harder and stronger); D (stainless steel also contains chromium, nickel and carbon).
+
+**Q42G** Which rust-prevention method is sacrificial protection?
+A) painting  B) greasing  C) galvanising (zinc coating still protects iron when scratched)  D) plastic coating
+**Answer: C** — zinc is more reactive than iron and loses electrons preferentially, protecting the iron. **Trap**: A/B/D are all barrier methods that only exclude oxygen and water.
+
+**Q42H** In the blast furnace, the main role of limestone is to:
+A) burn and provide heat  B) produce carbon monoxide  C) decompose on heating to CaO, which removes the SiO₂ impurity  D) reduce iron oxide directly
+**Answer: C** — CaCO₃ → CaO + CO₂; CaO + SiO₂ → CaSiO₃ (slag). **Trap**: A (coke provides heat); B (coke reacts with CO₂ to form CO); D (CO reduces iron oxide).
+
+## Topic 10 — Chemistry of the Environment (Q43–44 + extra Q44A–Q44H)
 
 **Q43** Acid rain is mainly caused by:
 A) CO₂  B) SO₂ and oxides of nitrogen  C) O₂  D) water vapour
@@ -318,6 +350,38 @@ A) CO₂  B) SO₂ and oxides of nitrogen  C) O₂  D) water vapour
 **Q44** Which gas is a greenhouse gas?
 A) O₂  B) N₂  C) CO₂  D) H₂
 **Answer: C** — CO₂ (also CH₄, water vapour) traps heat. **Trap**: A/B (main air components, not greenhouse gases).
+
+**Q44A** Which substance can be used to test whether a sample contains water?
+A) anhydrous copper(II) sulfate  B) sodium chloride  C) barium sulfate  D) calcium carbonate
+**Answer: A** — anhydrous copper(II) sulfate (white) turns blue with water (CuSO₄·5H₂O); anhydrous cobalt(II) chloride (blue → pink) also works. **Trap**: B/C/D show no colour change with water.
+
+**Q44B** A colourless liquid boils at 103 °C at standard atmospheric pressure. This shows that:
+A) it is pure water  B) it contains water but has dissolved non-volatile impurities  C) it contains no water  D) it is distilled water
+**Answer: B** — pure water boils at 100 °C at standard atmospheric pressure; a higher boiling point indicates dissolved impurities (anhydrous copper(II) sulfate turning blue shows only that water is present). **Trap**: A/D (treating "contains water" as "pure").
+
+**Q44C** In the treatment of the domestic water supply, tastes and odours are removed by:
+A) sedimentation  B) filtration  C) carbon (activated carbon)  D) chlorination
+**Answer: C** — carbon removes tastes and odours by physical adsorption. **Trap**: A/B remove suspended solids; D kills microbes.
+
+**Q44D** Excess nitrates and phosphates in natural water lead to:
+A) acid rain  B) photochemical smog  C) the greenhouse effect  D) deoxygenation of water and damage to aquatic life
+**Answer: D** — the syllabus requires only "deoxygenation of water and damage to aquatic life"; details of eutrophication are not required. **Trap**: A (SO₂, NOₓ); B (NOₓ); C (CO₂, CH₄).
+
+**Q44E** The percentage by volume of oxygen in clean, dry air is approximately:
+A) 78%  B) 21%  C) 0.04%  D) 1%
+**Answer: B** — N₂ ≈78%, O₂ ≈21%, the remainder noble gases and CO₂. **Trap**: A (nitrogen); C (CO₂); D (noble gases + CO₂ together).
+
+**Q44F** Which pollutants come from the **incomplete** combustion of carbon-containing fuels?
+A) CO and particulates  B) CO₂  C) SO₂  D) CH₄
+**Answer: A** — with insufficient oxygen, CO and carbon particles (soot) are formed. **Trap**: B (complete combustion); C (sulfur-containing fuels); D (decomposition of vegetation and digestion in animals).
+
+**Q44G** Which measure directly reduces SO₂ emissions and therefore acid rain?
+A) planting trees  B) reducing livestock farming  C) using low-sulfur fuels and flue gas desulfurisation with CaO  D) increasing the use of hydrogen
+**Answer: C** — low-sulfur fuels cut SO₂ at source; CaO absorbs SO₂ in the flue gas (CaO + SO₂ → CaSO₃). **Trap**: A/B/D address climate change (CO₂, CH₄).
+
+**Q44H** Photosynthesis requires:
+A) high temperature and pressure  B) light energy and chlorophyll  C) oxygen  D) a catalyst
+**Answer: B** — carbon dioxide + water → glucose + oxygen, in the presence of chlorophyll and using energy from light. **Trap**: A (industrial conditions, not photosynthesis); C (oxygen is a product); D (chlorophyll is not a catalyst — "catalyst" scores nothing).
 
 ## Topic 11 — Organic Chemistry (Q45–48)
 
@@ -387,5 +451,17 @@ Extra questions (Topic 8, Q39A–Q39H, 8 questions):
 | Q | Q39A | Q39B | Q39C | Q39D | Q39E | Q39F | Q39G | Q39H |
 |---|---|---|---|---|---|---|---|---|
 | A | B | B | C | B | A | A | C | C |
+
+Extra questions (Topic 9, Q42A–Q42H, 8 questions):
+
+| Q | Q42A | Q42B | Q42C | Q42D | Q42E | Q42F | Q42G | Q42H |
+|---|---|---|---|---|---|---|---|---|
+| A | C | A | B | B | A | C | C | C |
+
+Extra questions (Topic 10, Q44A–Q44H, 8 questions):
+
+| Q | Q44A | Q44B | Q44C | Q44D | Q44E | Q44F | Q44G | Q44H |
+|---|---|---|---|---|---|---|---|---|
+| A | A | B | C | D | B | A | C | B |
 
 **Note**: The heavy concentration of "B" answers is a quirk of this selection (real papers randomise). In the actual exam, do NOT pattern-match — always eliminate distractors.

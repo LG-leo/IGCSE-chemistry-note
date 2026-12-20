@@ -469,111 +469,118 @@ Why reactivity decreases: atomic radius increases, so the nucleus attracts an ad
 
 # IX. Metals
 
-## 9.1 Metallic Bonding
+## 9.1 Properties of Metals (Core 9.1.1–9.1.2)
 
-Metallic bonding is the **electrostatic attraction** between **positive metal ions** and a **"sea" of delocalised electrons**.
+**General physical properties (9.1.1)**: metals are good conductors of heat and electricity, are malleable and ductile, and generally have high melting and boiling points; non-metals are usually poor conductors and brittle, with low melting/boiling points for molecular non-metals and high ones for giant covalent non-metals (diamond); graphite is an exception because delocalised electrons within its layers conduct heat and electricity.
 
-Explanation of metal properties:
-- **Electrical conductivity**: Delocalised electrons can move freely
-- **Malleability and ductility**: Layers of metal ions can slide over each other without breaking the metallic bond (the delocalised electrons continue to hold the structure together)
+**Chemical properties (9.1.2)**:
+- With dilute acids (e.g. dilute HCl, dilute H₂SO₄): reactive metal → salt + H₂
+- With cold water: K, Na, Ca → metal hydroxide + H₂ (K and Na vigorous, Ca gentler)
+- With steam: Mg + H₂O(g) → MgO + H₂
+- With oxygen: K, Na, Mg, Ca, Zn, Fe etc. form metal oxides on heating or burning; Cu turns black forming CuO; Ag and Au do not react with oxygen
 
-## 9.2 Reactivity Series
+## 9.2 Uses of Metals in Terms of Physical Properties (Core 9.2.1)
 
-In order of decreasing reactivity:
+- **Aluminium — aircraft**: low density
+- **Aluminium — overhead electrical cables**: low density and good electrical conductivity
+- **Aluminium — food containers**: resistance to corrosion
+- **Copper — electrical wiring**: good electrical conductivity and ductility
+
+## 9.3 Alloys (Core 9.3.1–9.3.4; Supplement 9.3.5)
+
+An alloy is a **mixture** of a metal with other elements: **brass** = copper + zinc; **stainless steel** = iron + chromium, nickel, carbon and other elements. Alloys can be **harder, stronger and more useful** than pure metals; stainless steel is used in **cutlery** because it is hard and resists rusting.
+
+Identifying from diagrams: a **pure metal** has atoms of the same size in regular layers; an **alloy** has atoms of different sizes with a disrupted arrangement.
+
+**Supplement 9.3.5**: different-sized atoms mean the layers can no longer slide over each other, so the alloy is harder and stronger.
+
+## 9.4 Reactivity Series (Core 9.4.1–9.4.3; Supplement 9.4.4–9.4.5)
 
 $$\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \text{Zn} > \text{Fe} > \text{H} > \text{Cu} > \text{Ag} > \text{Au}$$
 
-Reactivity reflects the **tendency to form positive ions**. More reactive metals lose electrons more readily to form cations.
+**Reactions (9.4.2)**: K, Na and Ca react with cold water; Mg reacts with steam; Mg, Zn and Fe react with dilute hydrochloric acid to give H₂; Cu, Ag and Au lie below hydrogen and do not react with dilute HCl. The vigour is explained by position in the series.
 
-## 9.3 Alloys
+**Ordering from experimental results (9.4.3)**: if A displaces B and B displaces C, then A > B > C; a blank (“—”) does not mean "no reaction".
 
-Alloys are **mixtures** of a metal with other elements. Because the different-sized atoms disrupt the regular arrangement of metal layers, **the layers can no longer slide over each other easily**, making alloys **harder and stronger** than pure metals.
+**Supplement 9.4.4–9.4.5**: the more reactive a metal, the greater its tendency to form positive ions, so it displaces a less reactive metal from solutions of its salts (Mg, Zn, Fe, Cu, Ag); aluminium appears unreactive because of its dense surface Al₂O₃ layer, and displaces Zn²⁺ once the layer is removed.
 
-## 9.4 Corrosion of Metals
+## 9.5 Corrosion of Metals and Its Prevention (Core 9.5.1–9.5.3; Supplement 9.5.4–9.5.5)
 
-**Rusting** of iron requires both **oxygen** and **water**.
+**Rusting (9.5.1)**: iron and steel rust only when **oxygen (air) and water** are both present; the product is **hydrated iron(III) oxide**, $\text{Fe}_2\text{O}_3\cdot x\text{H}_2\text{O}$.
 
-$$\text{Rust} = \text{hydrated iron(III) oxide} \quad \text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$$
+**Barrier methods (9.5.2–9.5.3)**: painting, greasing and plastic coatings prevent rusting by **excluding oxygen or water**.
 
-**Prevention methods**:
-- **Barrier methods** (painting, greasing, coating with plastic): Exclude oxygen and water
-- **Galvanising** (zinc coating): Acts as both a barrier and provides **sacrificial protection**
-- Principle of sacrificial protection: Zinc is more reactive than iron, so it preferentially loses electrons (is oxidised), protecting the iron
+**Supplement 9.5.4–9.5.5**: **galvanising** (zinc coating) is both a barrier and **sacrificial protection**; zinc is more reactive than iron and loses electrons preferentially (Zn → Zn²⁺ + 2e⁻), protecting the iron. A magnesium block on a steel hull works in the same way.
 
-## 9.5 Extraction of Metals
+## 9.6 Extraction of Metals (Core 9.6.1–9.6.3; Supplement 9.6.4–9.6.5)
 
-The extraction method depends on the metal's position in the reactivity series:
-- Less reactive metals are generally easier to obtain. Gold, for example, can occur naturally as the free element.
-- Medium reactivity metals (e.g., $\text{Zn, Fe}$): **reduction with carbon** (e.g., blast furnace for iron)
-- High reactivity metals (e.g., $\text{Al}$): **electrolysis**
+**Ease of extraction and position (9.6.1)**: the less reactive a metal, the easier it is to obtain from its ore; very reactive metals (e.g. aluminium) need electrolysis.
 
-### Blast Furnace (Extraction of Iron)
+**Blast furnace (9.6.2)**: ① coke burns to provide heat and CO₂; ② CO₂ is reduced by hot coke to CO; ③ CO reduces iron(III) oxide; ④ limestone (CaCO₃) decomposes to CaO and CO₂; ⑤ CaO reacts with SiO₂ to form slag CaSiO₃. Core requires the five roles in words only, not the equations.
 
-**Core.** Burning coke provides heat and makes carbon dioxide. Coke reacts with carbon dioxide to form carbon monoxide, which reduces iron(III) oxide. Limestone decomposes to calcium oxide, which reacts with silicon dioxide to form slag.
+**Supplement 9.6.4 — the five equations**:
 
-**Supplement.** Write balanced equations for all five stages. The reduction step is:
+$$\text{C} + \text{O}_2 \rightarrow \text{CO}_2 \qquad \text{C} + \text{CO}_2 \rightarrow 2\text{CO} \qquad \text{Fe}_2\text{O}_3 + 3\text{CO} \rightarrow 2\text{Fe} + 3\text{CO}_2$$
 
-$$\text{Fe}_2\text{O}_3 + 3\text{CO} \rightarrow 2\text{Fe} + 3\text{CO}_2$$
+$$\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2 \qquad \text{CaO} + \text{SiO}_2 \rightarrow \text{CaSiO}_3$$
 
-Slag formation (removal of $\text{SiO}_2$ impurity):
+**Aluminium extraction (9.6.3)**: the main ore is **bauxite**, and aluminium is extracted by **electrolysis**.
 
-$$\text{CaO} + \text{SiO}_2 \rightarrow \text{CaSiO}_3$$
-
-### Extraction of Aluminium (Electrolysis)
-
-Bauxite is the ore. Purified aluminium oxide is dissolved in molten cryolite to lower the operating temperature.
-
-Cathode reaction:
-
-$$\text{Al}^{3+} + 3e^- \rightarrow \text{Al}(l)$$
-
-Anode reaction:
-
-$$2\text{O}^{2-} \rightarrow \text{O}_2 + 4e^-$$
-
-The carbon anodes react with the oxygen produced, forming $\text{CO}_2$, so they must be **regularly replaced**.
+**Supplement 9.6.5**: purified aluminium oxide is dissolved in molten **cryolite** to lower the operating temperature; cathode Al³⁺ + 3e⁻ → Al, anode 2O²⁻ → O₂ + 4e⁻; the O₂ produced reacts with the carbon anodes to form CO₂, so the carbon anodes must be replaced regularly.
 
 ---
 
 # X. Chemistry of the Environment
 
-## 10.1 Testing for Water and Purity
+## 10.1 Water (Core 10.1.1–10.1.7)
 
-**Tests for water**:
+**Tests for water (10.1.1)**: both are hydration reactions shown by a colour change.
 - Anhydrous copper(II) sulfate (white) turns blue with water: $\text{CuSO}_4 + 5\text{H}_2\text{O} \rightarrow \text{CuSO}_4 \cdot 5\text{H}_2\text{O}$
 - Anhydrous cobalt(II) chloride (blue) turns pink with water: $\text{CoCl}_2 + 6\text{H}_2\text{O} \rightarrow \text{CoCl}_2 \cdot 6\text{H}_2\text{O}$
 
-**Purity test.** Compare the melting or boiling point with 0 °C or 100 °C at standard atmospheric pressure. The colour changes of the anhydrous salts show water is present.
+**Purity (10.1.2)**: measure the melting point (0 °C) and/or boiling point (100 °C) at standard atmospheric pressure and compare with pure water. A colour change of an anhydrous salt only shows that water is **present**, not that the sample is pure.
 
-Sedimentation and filtration remove suspended solids, carbon removes tastes and odours, and chlorination kills microbes. Distilled water contains fewer chemical impurities. Ammonium salts and nitrates are fertilisers. NPK fertilisers supply nitrogen, phosphorus and potassium.
+**Distilled water (10.1.3)**: distilled water is used in practical chemistry rather than tap water because it contains **fewer chemical impurities**.
 
-## 10.2 Composition of Air and Air Pollutants
+**Substances in natural water (10.1.4)**: (a) dissolved oxygen (b) metal compounds (c) plastics (d) sewage (e) harmful microbes (f) nitrates from fertilisers (g) phosphates from fertilisers and detergents.
 
-**Composition of clean, dry air**:
-- Nitrogen ($\text{N}_2$): ~78%
-- Oxygen ($\text{O}_2$): ~21%
-- Noble gases + carbon dioxide: ~1%
+**Beneficial (10.1.5)**: (a) dissolved oxygen for aquatic life; (b) some metal compounds provide essential minerals for life.
 
-**Major air pollutants and their sources**:
+**Potentially harmful (10.1.6)**: (a) some metal compounds are toxic; (b) some plastics harm aquatic life; (c) sewage contains harmful microbes which cause disease; (d) nitrates and phosphates lead to deoxygenation of water and damage to aquatic life. **Details of the eutrophication process are not required.**
 
-- $\text{CO}_2$: Complete combustion of carbon-containing fuels → **global warming**
-- $\text{CO}$: Incomplete combustion of carbon-containing fuels → **toxic gas**
-- Particulates: Incomplete combustion → **respiratory problems**
-- $\text{CH}_4$: Decomposition of vegetation, animal digestion → **global warming**
-- $\text{NO}_x$: Car engines (high temperature) → **acid rain, photochemical smog and respiratory problems**
-- $\text{SO}_2$: Combustion of fossil fuels containing sulfur compounds → **acid rain**
+**Treatment of the domestic water supply (10.1.7)**: (a) sedimentation and filtration to remove solids; (b) use of carbon to remove tastes and odours; (c) chlorination to kill microbes.
 
-**Connect the pollutant to the treatment.** At Supplement use $2\text{CO}+2\text{NO}\rightarrow2\text{CO}_2+\text{N}_2$ for the catalytic converter. Low-sulfur fuels and flue-gas treatment with CaO address sulfur dioxide emissions.
+## 10.2 Fertilisers (Core 10.2.1–10.2.2)
 
-## 10.3 The Greenhouse Effect
+- **10.2.1**: ammonium salts and nitrates are used as fertilisers.
+- **10.2.2**: NPK fertilisers provide the elements **nitrogen, phosphorus and potassium** for improved plant growth.
 
-CO₂ and CH₄ absorb infrared radiation emitted by the Earth and re-emit it in all directions. Some returns towards the surface, reducing energy loss to space.
+## 10.3 Air Quality and Climate (Core 10.3.1–10.3.6; Supplement 10.3.7–10.3.9)
 
-## 10.4 Photosynthesis
+**Composition of clean, dry air (10.3.1)**: approximately 78% nitrogen, $\text{N}_2$, 21% oxygen, $\text{O}_2$, and the remainder a mixture of noble gases and carbon dioxide, $\text{CO}_2$.
 
-**Core word equation.** Carbon dioxide + water → glucose + oxygen, using light energy in the presence of chlorophyll. Supplement adds the symbol equation.
+**Sources (10.3.2) and adverse effects (10.3.3)**:
 
-$$\text{6CO}_2 + 6\text{H}_2\text{O} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2 \quad (\text{chlorophyll, light energy})$$
+| Pollutant | Source | Adverse effect |
+|---|---|---|
+| $\text{CO}_2$ | **Complete** combustion of carbon-containing fuels | Higher levels → increased global warming → climate change |
+| $\text{CO}$ | **Incomplete** combustion of carbon-containing fuels | Toxic gas |
+| Particulates | **Incomplete** combustion of carbon-containing fuels | Increased risk of respiratory problems and cancer |
+| $\text{CH}_4$ | Decomposition of vegetation; waste gases from digestion in animals | Higher levels → increased global warming → climate change |
+| Oxides of nitrogen, $\text{NO}_x$ | Car engines | Acid rain, photochemical smog and respiratory problems |
+| $\text{SO}_2$ | Combustion of fossil fuels which contain sulfur compounds | Acid rain |
+
+**Strategies (10.3.4)**:
+- **Climate change**: planting trees, reduction in livestock farming, decreasing use of fossil fuels, increasing use of hydrogen and renewable energy (e.g. wind, solar).
+- **Acid rain**: use of catalytic converters in vehicles; reducing emissions of sulfur dioxide by using low-sulfur fuels and flue gas desulfurisation with calcium oxide.
+
+**Photosynthesis (10.3.5–10.3.6)**: the reaction between carbon dioxide and water to produce glucose and oxygen in the presence of **chlorophyll** and using **energy from light**.
+**Core word equation**: carbon dioxide + water → glucose + oxygen.
+**Supplement 10.3.9 symbol equation**: $6\text{CO}_2 + 6\text{H}_2\text{O} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2$ (chlorophyll, light).
+
+**Supplement 10.3.7 greenhouse effect**: CO₂ and CH₄ absorb thermal energy (infrared) emitted by the Earth, then emit and reflect it in all directions, some of it back towards the surface, so **less thermal energy is lost to space** → global warming.
+
+**Supplement 10.3.8 oxides of nitrogen**: the high temperature in a car engine makes N₂ and O₂ from the air combine to form NO; in a catalytic converter, $2\text{CO} + 2\text{NO} \rightarrow 2\text{CO}_2 + \text{N}_2$ (CO is oxidised, NO is reduced).
 
 ---
 

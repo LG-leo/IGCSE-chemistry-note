@@ -286,50 +286,85 @@
 
 ## Topic 9: Metals — 金属
 
-- [ ] ⓒ 金属与非金属：比较导热、导电、可锻性、延展性、熔点和沸点 —— compare thermal and electrical conductivity, malleability, ductility, melting and boiling points
-- [ ] ⓒ 金属用途与性质的对应 —— matching metal uses to properties
-- [ ] ⓒ 合金为金属与其他元素的混合物；黄铜（铜、锌）、不锈钢（铁与铬、镍、碳等）；识别合金示意图并解释不锈钢餐具的选材 —— define alloys, identify brass/stainless steel and alloy diagrams, relate stainless steel to cutlery
-- [ ] ⓔ 不同大小的原子使金属层较难滑动，解释合金的硬度和强度 —— explain alloy hardness and strength from the disruption of layers
-- [ ] ⓒ 反应活性序：K Na Ca Mg Al C Zn Fe H Cu Ag Au —— the reactivity series (including carbon and hydrogen)
-- [ ] ⓒ 金属与冷水、水蒸气、稀盐酸、氧气的反应；由实验数据推断活泼性 —— metal reactions and ordering from experimental results
-- [ ] ⓔ 水溶液中的金属置换与形成阳离子的倾向；氧化膜导致铝表现不活泼 —— explain displacement by cation formation and aluminium passivation
-- [ ] ⓒ 铁生锈的条件：水 + 氧气，缺一不可 —— rusting requires both water and oxygen
-- [ ] ⓒ 涂漆、涂油、包塑，隔绝氧气或水 —— barrier methods: painting, greasing and plastic coating
-- [ ] ⓔ 镀锌作屏障及牺牲保护；结合反应性与电子得失解释 —— galvanising, sacrificial protection and electron loss
-- [ ] ⓒ 金属提取原则：活性序在碳之上用电解，在碳之下用碳还原 —— extraction: above carbon → electrolysis; below carbon → reduction with carbon
-- [ ] ⓒ 高炉炼铁：原料（铁矿石、焦炭、石灰石、热空气）及各自作用 —— blast furnace: raw materials and their roles
-- [ ] ⓒ 铝土矿是铝的主要矿石；铝用电解法提取 —— bauxite is the main ore; aluminium is extracted by electrolysis
-- [ ] ⓔ 冰晶石的作用、两极半方程、碳阳极消耗；高炉五步的化学方程式 —— cryolite, half-equations, carbon-anode consumption and the five blast-furnace equations
-- [ ] ⓒ 贵金属（金、银）天然存在 —— unreactive metals (gold, silver) found native
-- [ ] ⓒ 金属回收的环境意义 —— environmental benefits of recycling metals
+> 对应 0620（2026–2028）§9.1–9.6 的 23 条学习目标（Core 16 条：9.1.1–9.1.2、9.2.1、9.3.1–9.3.4、9.4.1–9.4.3、9.5.1–9.5.3、9.6.1–9.6.3；Supplement 7 条：9.3.5、9.4.4–9.4.5、9.5.4–9.5.5、9.6.4–9.6.5）。正文见 `supplement/IG_CHEM_CAIE9`（完整版）与 `core/IG_CHEM_CAIE9`（Core 版）。
+> Covers the 23 learning outcomes of 0620 (2026–2028) §§9.1–9.6 (Core 16; Supplement 7). Text: `supplement/IG_CHEM_CAIE9` (full edition) and `core/IG_CHEM_CAIE9` (Core edition).
+
+### Properties of metals — 金属的性质
+
+- [ ] ⓒ 比较金属与非金属的通性，包括 (a) 导热性 (b) 导电性 (c) 可锻性与延展性 (d) 熔点和沸点 —— compare the general physical properties of metals and non-metals, including thermal conductivity, electrical conductivity, malleability and ductility, melting points and boiling points (9.1.1)
+- [ ] ⓒ 描述金属的一般化学性质，限于与 (a) 稀酸 (b) 冷水和水蒸气 (c) 氧气的反应 —— describe the general chemical properties of metals, limited to reactions with dilute acids, cold water and steam, and oxygen (9.1.2)
+
+### Uses of metals — 金属的用途
+
+- [ ] ⓒ 用物理性质描述金属用途：(a) 铝制飞机（低密度）(b) 铝制架空电缆（低密度、良导电）(c) 铝制食品容器（耐腐蚀）(d) 铜制电线（良导电、延展）—— describe the uses of metals in terms of physical properties: aluminium in aircraft (low density), overhead electrical cables (low density and good conductivity), food containers (resistance to corrosion); copper in electrical wiring (good conductivity and ductility) (9.2.1)
+
+### Alloys — 合金
+
+- [ ] ⓒ 描述合金为金属与其他元素的混合物，包括 (a) 黄铜（铜与锌）(b) 不锈钢（铁与铬、镍、碳等）—— describe an alloy as a mixture of a metal with other elements, including brass (copper and zinc) and stainless steel (iron with chromium, nickel, carbon and other elements) (9.3.1)
+- [ ] ⓒ 说明合金可以比纯金属更硬、更强，因而更有用 —— state that alloys can be harder and stronger than pure metals and are more useful (9.3.2)
+- [ ] ⓒ 用物理性质描述合金用途，包括不锈钢因坚硬且耐锈用于餐具 —— describe the uses of alloys in terms of physical properties, including stainless steel in cutlery because of its hardness and resistance to rusting (9.3.3)
+- [ ] ⓒ 由结构示意图识别合金 —— identify representations of alloys from diagrams of structure (9.3.4)
+- [ ] ⓔ 用结构解释合金更硬更强：不同大小的原子使层不能相互滑过 —— explain in terms of structure how alloys can be harder and stronger than pure metals because the different-sized atoms mean the layers can no longer slide over each other (9.3.5)
+
+### Reactivity series — 反应性序列
+
+- [ ] ⓒ 写出反应性序列：钾、钠、钙、镁、铝、碳、锌、铁、氢、铜、银、金 —— state the order of the reactivity series: potassium, sodium, calcium, magnesium, aluminium, carbon, zinc, iron, hydrogen, copper, silver, gold (9.4.1)
+- [ ] ⓒ 描述并解释：(a) K、Na、Ca 与冷水 (b) Mg 与水蒸气 (c) Mg、Zn、Fe、Cu、Ag、Au 与稀盐酸的反应（若无反应也说明），并用序列位置解释 —— describe the reactions, if any, of K/Na/Ca with cold water, Mg with steam, and Mg/Zn/Fe/Cu/Ag/Au with dilute hydrochloric acid, and explain them in terms of position in the reactivity series (9.4.2)
+- [ ] ⓒ 由给定实验结果推断反应性顺序 —— deduce an order of reactivity from a given set of experimental results (9.4.3)
+- [ ] ⓔ 用形成正离子的倾向及与 Mg、Zn、Fe、Cu、Ag 水溶液离子的置换描述相对反应性 —— describe the relative reactivities of metals in terms of their tendency to form positive ions, by displacement reactions with aqueous ions of magnesium, zinc, iron, copper and silver (9.4.4)
+- [ ] ⓔ 用氧化铝层解释铝的表观不活泼性 —— explain the apparent unreactivity of aluminium in terms of its oxide layer (9.4.5)
+
+### Corrosion of metals — 金属的腐蚀
+
+- [ ] ⓒ 说明铁和钢生锈的条件（同时有氧气和水）及产物水合氧化铁(III) —— state the conditions required for the rusting of iron and steel (oxygen and water) and the product, hydrated iron(III) oxide (9.5.1)
+- [ ] ⓒ 说出常见屏障法：油漆、油脂、塑料涂层 —— state some common barrier methods, including painting, greasing and coating with plastic (9.5.2)
+- [ ] ⓒ 描述屏障法如何通过隔绝氧气或水防锈 —— describe how barrier methods prevent rusting by excluding oxygen or water (9.5.3)
+- [ ] ⓔ 描述锌在镀锌中同时作为屏障法和牺牲保护 —— describe the use of zinc in galvanising as an example of a barrier method and sacrificial protection (9.5.4)
+- [ ] ⓔ 从反应性序列和失电子角度解释牺牲保护 —— explain sacrificial protection in terms of the reactivity series and in terms of electron loss (9.5.5)
+
+### Extraction of metals — 金属的提取
+
+- [ ] ⓒ 描述由矿石获取金属的难易与金属在反应性序列中位置的关系 —— describe the ease in obtaining metals from their ores, related to the position of the metal in the reactivity series (9.6.1)
+- [ ] ⓒ 描述由赤铁矿高炉炼铁，限于：(a) 焦炭燃烧供热并生成 CO₂ (b) CO₂ 还原为 CO (c) CO 还原氧化铁(III) (d) 碳酸钙热分解生成 CaO (e) 炉渣生成；不要求符号方程式 —— describe the extraction of iron from hematite in the blast furnace, limited to the burning of carbon (coke), reduction of CO₂ to CO, reduction of iron(III) oxide by CO, thermal decomposition of calcium carbonate and formation of slag; symbol equations not required (9.6.2)
+- [ ] ⓒ 说明铝的主要矿石是铝土矿，铝用电解提取 —— state that the main ore of aluminium is bauxite and aluminium is extracted by electrolysis (9.6.3)
+- [ ] ⓔ 写出高炉炼铁的五个符号方程式：C + O₂ → CO₂；C + CO₂ → 2CO；Fe₂O₃ + 3CO → 2Fe + 3CO₂；CaCO₃ → CaO + CO₂；CaO + SiO₂ → CaSiO₃ —— state the five symbol equations for iron extraction (9.6.4)
+- [ ] ⓔ 描述由纯化铝土矿/氧化铝电解提取铝：(a) 冰晶石的作用 (b) 碳阳极需定期更换的原因 (c) 电极反应与离子半方程式 —— describe the extraction of aluminium from purified bauxite/aluminium oxide, including the role of cryolite, why the carbon anodes need regular replacement, and the electrode reactions including ionic half-equations (9.6.5)
+- [ ] ⓘ 拓展：金属回收（2026–2028 考纲未列）、贵金属天然存在、Hg/Pb 示例、铝土矿提纯细节（不要求）—— extension: metal recycling (not in the 2026–2028 syllabus), native noble metals, Hg/Pb examples, bauxite purification details (not required)
 
 ---
 
 ## Topic 10: Chemistry of the Environment — 环境化学
 
+> 对应 0620（2026–2028）§10.1–10.3 的 18 条学习目标（Core 15 条：10.1.1–10.1.7、10.2.1–10.2.2、10.3.1–10.3.6；Supplement 3 条：10.3.7–10.3.9）。正文见 `supplement/IG_CHEM_CAIE10`（完整版）与 `core/IG_CHEM_CAIE10`（Core 版）。
+> Covers the 18 learning outcomes of 0620 (2026–2028) §§10.1–10.3 (Core 15; Supplement 3). Text: `supplement/IG_CHEM_CAIE10` (full edition) and `core/IG_CHEM_CAIE10` (Core edition).
+
 ### Water — 水
-- [ ] ⓒ 水处理：沉降和过滤除固体，碳除异味，氯化杀死微生物 —— sedimentation, filtration, carbon treatment and chlorination
-- [ ] ⓒ 天然水可含溶解氧、金属化合物、塑料、污水、有害微生物、硝酸盐、磷酸盐；区分益处与危害 —— constituents of natural water, their benefits and hazards
-- [ ] ⓒ 蒸馏水含较少化学杂质，适合做实验 —— distilled water contains fewer chemical impurities than tap water
-- [ ] ⓒ 有水：无水 CoCl₂ 蓝→粉红，或无水 CuSO₄ 白→蓝。纯度：比较熔点和沸点 —— chemical tests for water and physical tests for its purity
 
-### Fertilisers — 化肥
-- [ ] ⓒ 氮、磷、钾（NPK）肥的作用 —— roles of nitrogen, phosphorus and potassium (NPK) fertilisers
-- [ ] ⓒ 铵盐与硝酸盐作为氮肥 —— ammonium salts and nitrates as nitrogen fertilisers
-- [ ] ⓒ 氨的用途（制造化肥）—— uses of ammonia (fertiliser manufacture)
+- [ ] ⓒ 描述用无水氯化钴和无水硫酸铜检验水的存在 —— describe chemical tests for the presence of water using anhydrous cobalt(II) chloride and anhydrous copper(II) sulfate (10.1.1)
+- [ ] ⓒ 描述用熔点和沸点检验水的纯度 —— describe how to test for the purity of water using melting point and boiling point (10.1.2)
+- [ ] ⓒ 解释实用化学中用蒸馏水而不用自来水，因为蒸馏水含较少的化学杂质 —— explain that distilled water is used in practical chemistry rather than tap water because it contains fewer chemical impurities (10.1.3)
+- [ ] ⓒ 说明天然水源的水可能含有：(a) 溶解氧 (b) 金属化合物 (c) 塑料 (d) 污水 (e) 有害微生物 (f) 来自化肥的硝酸盐 (g) 来自化肥和洗涤剂的磷酸盐 —— state that water from natural sources may contain substances, including dissolved oxygen, metal compounds, plastics, sewage, harmful microbes, nitrates from fertilisers and phosphates from fertilisers and detergents (10.1.4)
+- [ ] ⓒ 说明其中一些物质是有益的：(a) 溶解氧供水生生物 (b) 某些金属化合物提供生命必需的矿物质 —— state that some of these substances are beneficial, including dissolved oxygen for aquatic life and some metal compounds that provide essential minerals for life (10.1.5)
+- [ ] ⓒ 说明其中一些物质有潜在危害：(a) 某些金属化合物有毒 (b) 某些塑料危害水生生物 (c) 污水含有致病的有害微生物 (d) 硝酸盐和磷酸盐导致水体缺氧并危害水生生物；不要求富营养化的细节 —— state that some of these substances are potentially harmful, including toxic metal compounds, plastics that harm aquatic life, sewage that contains harmful microbes which cause disease, and nitrates and phosphates that lead to deoxygenation of water and damage to aquatic life; details of the eutrophication process are not required (10.1.6)
+- [ ] ⓒ 描述自来水处理：(a) 沉降和过滤除去固体 (b) 用碳除去味道和气味 (c) 氯化杀死微生物 —— describe the treatment of the domestic water supply in terms of sedimentation and filtration to remove solids, use of carbon to remove tastes and odours, and chlorination to kill microbes (10.1.7)
 
-### Air Quality and Climate — 空气质量与气候
-- [ ] ⓒ 空气的主要成分及比例（氮 ~78%、氧 ~21%、稀有气体、CO₂）—— composition of air (N₂ ~78%, O₂ ~21%, noble gases, CO₂)
-- [ ] ⓒ 大气污染物：CO、NOₓ、SO₂、颗粒物（碳）—— air pollutants: CO, NOₓ, SO₂, particulate carbon
-- [ ] ⓒ 污染物的来源（不完全燃烧、汽车尾气、工业排放）—— sources of pollutants
-- [ ] ⓒ 污染物对健康的危害 —— health effects of pollutants
-- [ ] ⓒ 酸雨：成因（SO₂、NOₓ）与危害 —— acid rain: causes (SO₂, NOₓ) and effects
-- [ ] ⓒ 减少污染：催化转化器、洗气装置 —— reducing pollution: catalytic converters, scrubbing
-- [ ] ⓒ CO₂ 和 CH₄ 的来源、气候影响和减排策略 —— sources of CO₂/CH₄, climate effects and mitigation
-- [ ] ⓔ 温室效应：吸收和再发射热辐射，减少热量向太空散失；解释 NOₓ 的形成与催化去除 —— greenhouse mechanism; formation and catalytic removal of nitrogen oxides
-- [ ] ⓒ 光合作用的文字方程式、叶绿素与光能 —— photosynthesis word equation, chlorophyll and light
-- [ ] ⓔ 光合作用的符号方程式 —— photosynthesis symbol equation
-- [ ] ⓒ 完全燃烧与不完全燃烧 —— complete vs incomplete combustion
+### Fertilisers — 肥料
+
+- [ ] ⓒ 说明铵盐和硝酸盐用作肥料 —— state that ammonium salts and nitrates are used as fertilisers (10.2.1)
+- [ ] ⓒ 描述 NPK 肥料提供氮、磷、钾三种元素以促进植物生长 —— describe the use of NPK fertilisers to provide the elements nitrogen, phosphorus and potassium for improved plant growth (10.2.2)
+
+### Air quality and climate — 空气质量与气候
+
+- [ ] ⓒ 说明洁净干燥空气的组成：约 78% 氮气 N₂、21% 氧气 O₂，其余为稀有气体和二氧化碳 CO₂ 的混合物 —— state the composition of clean, dry air as approximately 78% nitrogen, N₂, 21% oxygen, O₂, and the remainder as a mixture of noble gases and carbon dioxide, CO₂ (10.3.1)
+- [ ] ⓒ 说明下列空气污染物的来源：(a) 含碳燃料完全燃烧产生 CO₂ (b) 含碳燃料不完全燃烧产生 CO 和颗粒物 (c) 植被分解和动物消化产生的废气产生 CH₄ (d) 汽车发动机产生氮氧化物 (e) 含硫化合物的化石燃料燃烧产生 SO₂ —— state the source of each of these air pollutants: carbon dioxide from the complete combustion of carbon-containing fuels; carbon monoxide and particulates from the incomplete combustion of carbon-containing fuels; methane from the decomposition of vegetation and waste gases from digestion in animals; oxides of nitrogen from car engines; sulfur dioxide from the combustion of fossil fuels which contain sulfur compounds (10.3.2)
+- [ ] ⓒ 说明这些空气污染物的不利影响：(a) CO₂ 浓度升高导致全球变暖加剧，进而导致气候变化 (b) CO 是有毒气体 (c) 颗粒物增加呼吸系统疾病和癌症风险 (d) CH₄ 浓度升高导致全球变暖加剧，进而导致气候变化 (e) 氮氧化物导致酸雨、光化学烟雾和呼吸系统问题 (f) SO₂ 导致酸雨 —— state the adverse effect of these air pollutants: carbon dioxide — higher levels leading to increased global warming, which leads to climate change; carbon monoxide — toxic gas; particulates — increased risk of respiratory problems and cancer; methane — higher levels leading to increased global warming, which leads to climate change; oxides of nitrogen — acid rain, photochemical smog and respiratory problems; sulfur dioxide — acid rain (10.3.3)
+- [ ] ⓒ 说明并解释减少这些环境问题影响的策略：(a) 气候变化——植树造林、减少畜牧业、减少化石燃料使用、增加氢能和可再生能源（如风能、太阳能）(b) 酸雨——车辆安装催化转化器、使用低硫燃料、用氧化钙进行烟气脱硫 —— state and explain strategies to reduce the effects of these environmental issues: climate change — planting trees, reduction in livestock farming, decreasing use of fossil fuels, increasing use of hydrogen and renewable energy, e.g. wind, solar; acid rain — use of catalytic converters in vehicles, reducing emissions of sulfur dioxide by using low-sulfur fuels and flue gas desulfurisation with calcium oxide (10.3.4)
+- [ ] ⓒ 描述光合作用为二氧化碳与水在叶绿素存在下、利用光能生成葡萄糖和氧气的反应 —— describe photosynthesis as the reaction between carbon dioxide and water to produce glucose and oxygen in the presence of chlorophyll and using energy from light (10.3.5)
+- [ ] ⓒ 写出光合作用的文字方程式：二氧化碳 + 水 → 葡萄糖 + 氧气 —— state the word equation for photosynthesis, carbon dioxide + water → glucose + oxygen (10.3.6)
+- [ ] ⓔ 描述温室气体 CO₂ 和 CH₄ 如何导致全球变暖，限于：(a) 热能的吸收、反射和发射 (b) 减少热能向太空散失 —— describe how the greenhouse gases carbon dioxide and methane cause global warming, limited to the absorption, reflection and emission of thermal energy, and reducing thermal energy loss to space (10.3.7)
+- [ ] ⓔ 解释氮氧化物如何在汽车发动机中形成，并描述其被催化转化器除去，例如 2CO + 2NO → 2CO₂ + N₂ —— explain how oxides of nitrogen form in car engines and describe their removal by catalytic converters, e.g. 2CO + 2NO → 2CO₂ + N₂ (10.3.8)
+- [ ] ⓔ 写出光合作用的符号方程式：6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ —— state the symbol equation for photosynthesis, 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (10.3.9)
+- [ ] ⓘ 拓展：水的分子结构与极性、微塑料与水媒疾病名称、溶解氧数值、重金属离子示例、NO₂→HNO₃ 与 SO₂→SO₃→H₂SO₄ 的酸雨方程式、催化转化器贵金属与工作温度、碳汇、加氢脱硫、氢能方程式、碳循环（选读，非考纲条款）；氨与哈伯法属 Topic 6.3，不在 Topic 10 —— extensions: molecular structure and polarity of water, microplastics and named waterborne diseases, dissolved-oxygen values, heavy-metal ion examples, acid-rain equations, catalyst metals and operating temperature, carbon sinks, hydrodesulfurisation, hydrogen equation and the carbon cycle (optional, not syllabus outcomes); ammonia and the Haber process belong to Topic 6.3, not Topic 10
 
 ---
 

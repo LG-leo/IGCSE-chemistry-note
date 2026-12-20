@@ -1,4 +1,25 @@
-# TOPIC 10：Chemistry of the Environment — 环境化学（深度扩展）
+# TOPIC 10：Chemistry of the Environment — 环境化学（深度扩展 · 完整版）
+
+> **小节号与考纲条款对照：** 本笔记的小节号为内部编号，按内容顺序编排，与考纲条款号**并不一致**（例如内部 §10.1.2 对应考纲 10.1.1）；每节标题下的斜体标注也给出对应条款。Core 与 Supplement 的划分以 0620（2026–2028）考纲为准（Core 15 条、Supplement 3 条，共 18 条）。
+>
+> | 本节 | 考纲条款 |
+> |---|---|
+> | 10.1.1 | 无独立条款（水的分子结构理解拓展） |
+> | 10.1.2 | 10.1.1（Core） |
+> | 10.1.3 | 10.1.2（Core） |
+> | 10.1.4 | 10.1.3（Core） |
+> | 10.1.5 | 10.1.4 / 10.1.5 / 10.1.6（Core） |
+> | 10.1.6 | 10.1.7(a)–(c)（Core） |
+> | 10.2.1 | 10.2.2（Core，背景知识） |
+> | 10.2.2 | 10.2.1（Core） |
+> | 10.2.3 | 10.2.2（Core） |
+> | 10.2.4 | 10.1.6(d)（Core，交叉引用） |
+> | 10.3.1 | 10.3.1（Core） |
+> | 10.3.2 | 10.3.2–10.3.3（Core）+ 10.3.7–10.3.8（Supplement） |
+> | 10.3.3 | 10.3.7（Supplement） |
+> | 10.3.4 | 10.3.4(a)(b)（Core） |
+> | 10.3.5 | 10.3.8（Supplement） |
+> | 10.3.6 | 10.3.5–10.3.6（Core）+ 10.3.9（Supplement） |
 
 ---
 
@@ -7,8 +28,6 @@
 1. **Core · 判断每条证据能说明什么。** 用颜色变化检验是否含水，用熔点（0 °C）和/或沸点（100 °C）判断纯度。每种净水步骤对应它要处理的对象。
 2. **Core · 串起来源、影响和措施。** 写出污染物、来源及相关影响，再说明措施如何减少该污染物或其影响。这个阶段掌握光合作用的文字方程式。
 3. **Supplement · 解释过程并写方程式。** 追踪温室气体对热能的吸收、反射和发射，说明发动机中 NO 的形成和去除，并配平光合作用的符号方程式。
-
-> **编号说明：** 本笔记小节号为内部编号，对应考纲条款见每节标题下的斜体标注。
 
 ## 10.1 水（Water）
 
@@ -42,10 +61,26 @@ $$\text{CoCl}_2 \cdot 6\text{H}_2\text{O}(s) \xrightarrow{\Delta} \text{CoCl}_2(
 因此这两种物质既是水的指示剂，也可用于检测水合/无水状态。
 Thus, both substances serve as indicators for water and can also be used to detect hydrated/anhydrous states.
 
+**Core 自测 / Practice｜检验水。** (a) 用无水硫酸铜检验水时的颜色变化是什么？写出化学式。(b) 用无水氯化钴检验水时的颜色变化是什么？(c) 某无色液体使无水硫酸铜变蓝。能否据此判断它是纯水？为什么？(d) 把粉红色的 CoCl₂·6H₂O 加热，有什么现象？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 白色粉末变蓝；CuSO₄ (+ 5H₂O) → CuSO₄·5H₂O。(b) 蓝色固体（或蓝色试纸）变粉红；CoCl₂ (+ 6H₂O) → CoCl₂·6H₂O。(c) 不能；变蓝只说明样品含水，不能说明它不含其他杂质（如溶解的盐），纯度要靠熔点/沸点判断。(d) 颜色由粉红变回蓝色，水蒸气被赶出，重新生成无水 CoCl₂。</p>
+<p>(a) White powder turns blue; CuSO₄ (+ 5H₂O) → CuSO₄·5H₂O. (b) Blue solid (or blue test paper) turns pink; CoCl₂ (+ 6H₂O) → CoCl₂·6H₂O. (c) No — the colour change only shows that water is present, not that the sample contains no other dissolved impurities; purity must be judged from the melting/boiling point. (d) It turns from pink back to blue as water vapour is driven off and anhydrous CoCl₂ is regenerated.</p>
+</details>
+
 ### 10.1.3 检验水的纯度 (Testing the Purity of Water)
 *考纲 10.1.2（Core）*
 
 **Core · 先区分含水与纯水。** 一份样品使无水氯化钴由蓝变粉红，也能使无水硫酸铜由白变蓝。这两条证据都说明样品含水。要判断纯度，在标准大气压下测熔点（0 °C）和/或沸点（100 °C），再与纯水的数值对照。若同样气压下样品在 103 °C 沸腾，即使无水硫酸铜变蓝，也有证据表明它并非纯水。参照 0620/21 May–June 2026 Q28。
+
+**Core 自测 / Practice｜纯度检验。** (a) 某液体在标准大气压下 103 °C 沸腾，能否说明它是纯水？(b) 纯水在标准大气压下的熔点和沸点各是多少？(c) 某液体使无水硫酸铜变蓝，且在 100 °C 沸腾。可以得出什么结论？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 不能。纯水在标准大气压下的沸点是 100 °C；沸点偏高说明溶有非挥发性杂质。(b) 熔点 0 °C，沸点 100 °C。(c) 它是含水（或就是水）的样品，且在标准大气压下沸点符合纯水，未显示可检出杂质；但“含水 + 沸点 100 °C”仍只是纯度证据，严格说还需测熔点或进一步检验。</p>
+<p>(a) No. Pure water boils at 100 °C at standard atmospheric pressure; a boiling point above 100 °C indicates dissolved non-volatile impurities. (b) Melting point 0 °C; boiling point 100 °C. (c) The sample contains water and boils at the value expected for pure water at that pressure, so no impurity is detected by this test; strictly, an impure sample could still boil near 100 °C, so the melting point is also checked.</p>
+</details>
 
 ### 10.1.4 蒸馏水 vs 自来水 (Distilled Water vs Tap Water)
 *考纲 10.1.3（Core）*
@@ -60,6 +95,14 @@ The reasons distilled water is preferable to tap water in chemical experiments i
 1. **Avoiding interference with reactions**: Ions in tap water such as $\text{Ca}^{2+}$, $\text{Mg}^{2+}$, $\text{Cl}^-$, and $\text{HCO}_3^-$ may cause unintended side reactions with reagents
 2. **Ensuring reproducibility of results**: The composition of tap water can vary by location and time of collection; using distilled water eliminates this variable
 3. **Titration accuracy**: Tap water may contain impurities that react with the titrant
+
+**Core 自测 / Practice｜蒸馏水与自来水。** (a) 为什么化学实验用蒸馏水而不用自来水？(b) 蒸馏法除去水中杂质的原理是什么？(c) 蒸馏水中是否绝对不含任何物质？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 自来水中含有溶解的化学杂质（如 Ca²⁺、Mg²⁺、Cl⁻、HCO₃⁻ 等离子、矿物质和微生物），可能干扰反应、影响结果重现性或消耗滴定剂；蒸馏水含较少的化学杂质。(b) 利用沸点差异：水受热汽化，非挥发性杂质留在蒸馏烧瓶中，水蒸气冷凝后收集为纯净的水。(c) 不是绝对；蒸馏水只含极少量杂质（“几乎不含”/fewer chemical impurities），可溶性气体等仍可能微量存在。</p>
+<p>(a) Tap water contains dissolved chemical impurities (e.g. Ca²⁺, Mg²⁺, Cl⁻, HCO₃⁻ ions, minerals and microbes) that may interfere with reactions, affect reproducibility or react with the titrant; distilled water contains fewer chemical impurities. (b) It uses the difference in boiling points: water vaporises, non-volatile impurities stay in the flask, and the vapour is condensed and collected as pure water. (c) Not absolutely; distilled water has very few impurities (“virtually none” / fewer chemical impurities), but trace dissolved gases may remain.</p>
+</details>
 
 ### 10.1.5 天然水源中的物质——来源与影响 (Substances in Natural Water — Sources and Impacts)
 *考纲 10.1.4 / 10.1.5 / 10.1.6（Core）*
@@ -78,8 +121,8 @@ Oxygen molecules dissolved in water mainly come from:
 Dissolved oxygen is **essential** for aquatic ecosystems: aquatic animals (fish, crustaceans, etc.) use dissolved oxygen for respiration through their gills. When dissolved oxygen levels fall below $2 \text{ mg/L}$ (extension, optional), most fish cannot survive, leading to **fish kills**.
 **（二）金属化合物 (Metal Compounds)**
 **(2) Metal Compounds**
-金属化合物来源于岩石的风化、矿物溶解以及工业排放。某些金属离子（如 $\text{Fe}^{2+}, \text{Zn}^{2+}, \text{Mg}^{2+}$）是水生生物体内多种酶的**必需微量元素**，是维持生命活动的**有益**成分。然而，**重金属离子**（如 $\text{Pb}^{2+}, \text{Hg}^{2+}, \text{Cd}^{2+}$；具体离子示例属拓展／选读）即使浓度极低也具有**高毒性**，对水生生物和通过饮水或食物链接触的人类造成严重危害。
-Metal compounds originate from rock weathering, mineral dissolution, and industrial discharges. Certain metal ions (such as $\text{Fe}^{2+}, \text{Zn}^{2+}, \text{Mg}^{2+}$) are **essential trace elements** for enzymes in aquatic organisms and are **beneficial** for sustaining life. However, **heavy metal ions** (such as $\text{Pb}^{2+}, \text{Hg}^{2+}, \text{Cd}^{2+}$; specific ion examples are extension, optional) are **highly toxic** even at very low concentrations, posing serious risks to aquatic life and to humans through drinking water or the food chain.
+金属化合物来源于岩石的风化、矿物溶解以及工业排放。某些金属化合物溶于水后提供生命活动**必需的矿物质**（如 $\text{Ca}^{2+}, \text{Mg}^{2+}, \text{Fe}^{2+}, \text{Zn}^{2+}$），是**有益**成分（“必需微量元素”的精确分类属拓展／选读）。然而，**有些金属化合物有毒**：**重金属离子**（如 $\text{Pb}^{2+}, \text{Hg}^{2+}, \text{Cd}^{2+}$；具体离子示例属拓展／选读）即使浓度极低也具有**高毒性**，对水生生物和通过饮水或食物链接触的人类造成严重危害。
+Metal compounds originate from rock weathering, mineral dissolution, and industrial discharges. Some metal compounds dissolve to provide **essential minerals** for life (e.g. $\text{Ca}^{2+}, \text{Mg}^{2+}, \text{Fe}^{2+}, \text{Zn}^{2+}$) and are **beneficial** (the precise classification as “trace elements” is extension, optional). However, **some metal compounds are toxic**: **heavy-metal ions** (such as $\text{Pb}^{2+}, \text{Hg}^{2+}, \text{Cd}^{2+}$; specific ion examples are extension, optional) are **highly toxic** even at very low concentrations, posing serious risks to aquatic life and to humans through drinking water or the food chain.
 **（三）塑料 (Plastics)**
 **(3) Plastics**
 塑料是人工合成的高分子聚合物，进入水体后会分解为**微塑料 (Microplastics)**——直径小于 5 mm 的小颗粒（拓展／选读）。微塑料可被水生生物误食，在消化道中聚集，造成物理性损伤。
@@ -95,6 +138,37 @@ Nitrates ($\text{NO}_3^-$) mainly come from agricultural **fertilisers**, while 
 按考纲，这些物质中**有益**的只有溶解氧（供水生生物呼吸）和某些提供必需矿物质的金属化合物；**有害**的包括有毒的金属化合物、塑料、污水中的有害微生物，以及过量的硝酸盐和磷酸盐（导致水体缺氧、危害水生生物）。
 According to the syllabus, only dissolved oxygen (for aquatic life) and some metal compounds (providing essential minerals for life) are **beneficial**; the **harmful** substances include toxic metal compounds, plastics, harmful microbes in sewage, and excess nitrates and phosphates (which lead to deoxygenation of water and damage to aquatic life).
 
+**天然水中的 7 类物质一览（考纲 10.1.4(a)–(g)）**
+**The seven substances in natural water (syllabus 10.1.4(a)–(g))**
+
+| 物质 | 主要来源 | 有益（10.1.5） | 潜在有害（10.1.6） |
+|---|---|---|---|
+| 溶解氧 (a) | 空气溶解、水生植物光合作用 | 供水生动物呼吸 | — |
+| 金属化合物 (b) | 岩石风化、矿物溶解、工业排放 | 某些提供必需矿物质 | 有些有毒（如重金属） |
+| 塑料 (c) | 废弃塑料 | — | 危害水生生物 |
+| 污水 (d) | 生活污水 | — | 含致病微生物 |
+| 有害微生物 (e) | 污水 | — | 引起人类疾病 |
+| 硝酸盐 (f) | 化肥 | — | 使水体缺氧、危害水生生物 |
+| 磷酸盐 (g) | 化肥、洗涤剂 | — | 使水体缺氧、危害水生生物 |
+
+| Substance | Main source | Beneficial (10.1.5) | Potentially harmful (10.1.6) |
+|---|---|---|---|
+| Dissolved oxygen (a) | Dissolves from air; photosynthesis of aquatic plants | Needed by aquatic animals for respiration | — |
+| Metal compounds (b) | Rock weathering, mineral dissolution, industrial discharge | Some provide essential minerals | Some are toxic (e.g. heavy metals) |
+| Plastics (c) | Discarded plastics | — | Harm aquatic life |
+| Sewage (d) | Domestic sewage | — | Contains disease-causing microbes |
+| Harmful microbes (e) | Sewage | — | Cause disease |
+| Nitrates (f) | Fertilisers | — | Deoxygenation of water; damage to aquatic life |
+| Phosphates (g) | Fertilisers and detergents | — | Deoxygenation of water; damage to aquatic life |
+
+**Core 自测 / Practice｜天然水中的物质。** (a) 天然水中的溶解氧来自哪里？为什么说它有益？(b) 哪两类物质过量会导致水体缺氧？分别从哪来？(c) 污水中哪类成分会致病？(d) 判断正误：天然水中的硝酸盐和磷酸盐全部有害，没有营养价值。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 来自空气（水面溶解）和水生植物的光合作用；溶解氧供鱼类等水生动物呼吸，是水生生态系统必需的。(b) 硝酸盐（来自农业化肥）和磷酸盐（来自化肥和洗涤剂）。(c) 污水中的有害微生物（细菌、病毒、寄生虫等）会引发水媒疾病。(d) 错。植物可吸收硝酸盐、磷酸盐作营养素，但过量进入水体属于潜在有害（导致缺氧、危害水生生物）；考纲将它们归入潜在有害物质，但不要求富营养化的详细过程。</p>
+<p>(a) From the air (dissolving across the water surface) and from photosynthesis by aquatic plants; aquatic animals use dissolved oxygen for respiration, so it is essential for aquatic ecosystems. (b) Nitrates (from agricultural fertilisers) and phosphates (from fertilisers and detergents). (c) Harmful microbes in sewage (bacteria, viruses, parasites) cause waterborne diseases. (d) False. Plants can take up nitrates and phosphates as nutrients, but excess amounts in water are potentially harmful (deoxygenation and damage to aquatic life); the syllabus treats them as potentially harmful but does not require the details of eutrophication.</p>
+</details>
+
 ### 10.1.6 自来水处理——多步纯化工艺 (Domestic Water Treatment — A Multi-Step Purification Process)
 *考纲 10.1.7(a)–(c)（Core）*
 
@@ -108,10 +182,10 @@ Water from natural sources must undergo a series of physical and chemical treatm
 Water is directed into settling tanks where the flow velocity is reduced, allowing larger suspended particles (sediment, debris, etc.) to settle to the bottom by gravity. The water then passes through **sand filters** (layers of sand and gravel with different particle sizes) which trap finer suspended particles. This is a **physical separation** process.
 **第二步：活性炭处理 (Carbon treatment)**
 **Step 2: Carbon Treatment**
-目的：**去除异味和异色**
+目的：**去除味道与气味（tastes and odours）**
 **Purpose**: **Removal of tastes and odours**
 水通过活性炭（Activated Carbon）层。活性炭具有极大的**比表面积**，其表面大量的微孔结构通过**物理吸附 (Physical Adsorption)** 作用吸附水中的有机分子和产生异味的化合物（表面吸附）。余氯也会在这一步被除去，但它是与碳发生**化学反应**，不是吸附。
-Water passes through a bed of **Activated Carbon**. Activated carbon has an extremely large **specific surface area**, and its extensive network of micropores adsorbs organic molecules, residual chlorine, and odour-causing compounds through **physical adsorption** — a surface phenomenon, not a chemical reaction.
+Water passes through a bed of **Activated Carbon**. Activated carbon has an extremely large **specific surface area**, and its extensive network of micropores adsorbs organic molecules and odour-causing compounds through **physical adsorption** — a surface phenomenon. Residual chlorine is also removed at this stage, but by **reaction** with the carbon rather than by adsorption.
 **第三步：氯化消毒 (Chlorination)**
 **Step 3: Chlorination**
 目的：**杀灭有害微生物**
@@ -123,6 +197,14 @@ $$\text{Cl}_2(aq) + \text{H}_2\text{O}(l) \rightleftharpoons \text{HCl}(aq) + \t
 The chlorine species formed in the water, mainly hypochlorous acid ($\text{HOCl}$), kills bacteria, viruses and other pathogens, so chlorination is the step that makes the drinking water microbiologically safe.
 
 **由现象选处理步骤。** 悬浮物用沉降和过滤除去，味道和气味用活性炭去除，有害微生物用氯化处理。如果需要判断某液体是否是纯水，可测它在标准大气压下的熔点（0 °C）和/或沸点（100 °C）。无水硫酸铜变蓝只说明样品含水。
+
+**Core 自测 / Practice｜自来水处理。** 将下列问题与处理步骤配对：(1) 泥沙等悬浮固体；(2) 水有异味；(3) 致病微生物。可选步骤：A 沉降与过滤；B 活性炭；C 氯化。并回答：(4) 活性炭为什么能除去异味？(5) 氯化消毒后水中的有效杀菌成分是什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(1)—A；(2)—B；(3)—C。(4) 活性炭有极大的比表面积和大量微孔，通过物理吸附把产生气味的分子吸附在表面。(5) 次氯酸（HOCl，氯气或次氯酸钠与水反应生成）。</p>
+<p>(1)—A; (2)—B; (3)—C. (4) Activated carbon has an extremely large specific surface area and many micropores, so it adsorbs odour-causing molecules onto its surface by physical adsorption. (5) Hypochlorous acid (HOCl), formed when chlorine or sodium hypochlorite reacts with water.</p>
+</details>
 
 ## 10.2 肥料（Fertilisers）
 
@@ -150,6 +232,14 @@ Nitrates (e.g., $\text{NaNO}_3, \text{NH}_4\text{NO}_3$) supply $\text{NO}_3^-$ 
 **硝酸铵 ($\text{NH}_4\text{NO}_3$)** 是最理想的氮肥之一，因为它同时提供了两种形式的氮——铵态氮 ($\text{NH}_4^+$) 和硝态氮 ($\text{NO}_3^-$)，含氮量高达 35%（35% 属拓展／选读）。
 **Ammonium nitrate ($\text{NH}_4\text{NO}_3$)** is one of the most ideal nitrogen fertilisers because it simultaneously provides two forms of nitrogen — ammonium nitrogen ($\text{NH}_4^+$) and nitrate nitrogen ($\text{NO}_3^-$) — with a nitrogen content as high as 35% (35% is extension, optional).
 
+**Core 自测 / Practice｜氮肥。** (a) 考纲列出的两类常用氮肥是什么？(b) 铵盐和硝酸盐分别提供哪种离子？(c) 为什么硝酸铵被称为“双料”氮肥？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 铵盐和硝酸盐。(b) 铵盐提供 NH₄⁺，硝酸盐提供 NO₃⁻。(c) 硝酸铵 NH₄NO₃ 同时含 NH₄⁺ 和 NO₃⁻ 两种可被植物吸收的氮，含氮量高。</p>
+<p>(a) Ammonium salts and nitrates. (b) Ammonium salts supply NH₄⁺; nitrates supply NO₃⁻. (c) Ammonium nitrate, NH₄NO₃, contains both NH₄⁺ and NO₃⁻ — two absorbable forms of nitrogen — with a high nitrogen content.</p>
+</details>
+
 ### 10.2.3 NPK 肥料 (NPK Fertilisers)
 *考纲 10.2.2（Core）*
 
@@ -163,6 +253,14 @@ Nitrates (e.g., $\text{NaNO}_3, \text{NH}_4\text{NO}_3$) supply $\text{NO}_3^-$ 
 - **K** sources: potassium salts (e.g., potassium chloride $\text{KCl}$, potassium sulfate $\text{K}_2\text{SO}_4$)
 NPK 肥料包装上通常标有三位数字（如 **15-15-15**），表示 N、P、K 的相对含量（包装上 P₂O₅/K₂O 的折算方式不作要求）。
 NPK fertiliser packaging is often labelled with three numbers (e.g. **15-15-15**) giving the relative amounts of N, P and K. (The P₂O₅ / K₂O convention used on the label is not required.)
+
+**Core 自测 / Practice｜NPK 肥料。** (a) NPK 中的 N、P、K 分别代表哪种元素？(b) 为什么 NPK 肥料能让植物“长得好”？用一句话概括三种元素各自的作用。(c) 复合肥 15-15-15 标签的含义是什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) N 氮、P 磷、K 钾。(b) 三种元素都是植物生长必需的大量元素：N 构成蛋白质、叶绿素和核酸；P 参与 ATP、核酸和细胞膜；K 参与酶的活化、水分调节等（有助于生长与产量）。(c) 表示 N、P、K 的相对含量（不是确切百分比；P₂O₅/K₂O 的折算不作要求）。</p>
+<p>(a) N = nitrogen, P = phosphorus, K = potassium. (b) All three are essential macronutrients for plant growth: N for proteins, chlorophyll and nucleic acids; P for ATP, nucleic acids and cell membranes; K for enzyme action and water regulation — together they improve growth. (c) It gives the relative amounts of N, P and K (not exact percentages; the P₂O₅/K₂O convention is not required).</p>
+</details>
 
 ### 10.2.4 肥料的环境问题 (Environmental Issues with Fertilisers)
 *考纲 10.1.6(d)（Core，交叉引用）*
@@ -193,13 +291,21 @@ The atmosphere is a mixture of many gases. The composition of **clean, dry air**
 | Argon | $\approx 0.9\%$ | Ar |
 | Carbon dioxide | $\approx 0.04\%$ | $\text{CO}_2$ |
 | Other noble gases | Trace | Ne, He, Kr, Xe |
-其中二氧化碳约占 0.04%（并会随时代略有变化），其余主要为稀有气体。
+其中二氧化碳约占 0.04%（并会随时间略有变化），其余主要为稀有气体。
 The carbon dioxide content is approximately 0.04% by volume (and varies slightly over time); the remainder is mainly noble gases.
 其中氧气 ($\text{O}_2$) 是最关键的活性成分，支持燃烧和有氧呼吸。
 Among these, oxygen ($\text{O}_2$) is the most crucial reactive component, supporting combustion and aerobic respiration.
 
+**Core 自测 / Practice｜洁净干燥空气的组成。** (a) 洁净干燥空气中 N₂ 和 O₂ 的体积百分比各约多少？(b) 剩余约 1% 主要是什么？(c) 为什么说“洁净、干燥”的空气？空气中通常还含哪两种变量成分？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) N₂ 约 78%，O₂ 约 21%。(b) 稀有气体（主要为 Ar，约 0.9%）和 CO₂（约 0.04%）。(c) “洁净、干燥”排除了污染物和水蒸气；实际空气中还含水蒸气（含量随地点/天气变化）和污染物。</p>
+<p>(a) N₂ ≈ 78% and O₂ ≈ 21% by volume. (b) Noble gases (mainly Ar, ≈0.9%) and CO₂ (≈0.04%). (c) “Clean, dry” excludes pollutants and water vapour; real air also contains water vapour (variable with place/weather) and pollutants.</p>
+</details>
+
 ### 10.3.2 空气污染物——来源与化学机制 (Air Pollutants — Sources and Chemical Mechanisms)
-*考纲 10.3.2 / 10.3.3（Core）+ 10.3.7(a) / 10.3.8（Supplement）*
+*考纲 10.3.2–10.3.3（Core）+ 10.3.7–10.3.8（Supplement）*
 
 **先写清题目问的是来源还是影响。** 如果题目已给“氮氧化物导致酸雨”，另两项影响可写光化学烟雾和呼吸系统问题。遇到尾气净化题，再找反应物和生成物：不完全燃烧产生的一氧化碳与 NO 反应，生成二氧化碳和氮气。参照 0620/42 Oct–Nov 2025 Q1(d–e)。
 教学大纲要求掌握六种主要空气污染物。每种污染物的**形成机制**和**环境效应**分述如下：
@@ -280,6 +386,35 @@ Nitric acid falls with rain as a component of **acid rain**. Acid rain can have 
 **治理**：使用低硫燃料，以及用氧化钙进行烟气脱硫（见 10.3.4）。
 **Strategies**: using low-sulfur fuels and flue gas desulfurisation with calcium oxide (see 10.3.4).
 
+**六种空气污染物速查（考纲 10.3.2–10.3.3）**
+**Six air pollutants at a glance (syllabus 10.3.2–10.3.3)**
+
+| 污染物 | 来源 | 不利影响 |
+|---|---|---|
+| CO₂ | 含碳燃料的**完全**燃烧 | 温室气体 → 全球变暖 → 气候变化 |
+| CO | 含碳燃料的**不完全**燃烧 | 有毒气体 |
+| 颗粒物 (particulates) | 含碳燃料的**不完全**燃烧 | 呼吸系统疾病风险增加、癌症风险增加 |
+| CH₄ | 植物/有机物分解、动物消化产生的废气 | 温室气体 → 全球变暖 → 气候变化 |
+| 氮氧化物 (NOₓ) | 汽车发动机（高温） | 酸雨、光化学烟雾、呼吸系统问题 |
+| SO₂ | 含硫化石燃料的燃烧 | 酸雨 |
+
+| Pollutant | Source | Adverse effect |
+|---|---|---|
+| CO₂ | **Complete** combustion of carbon-containing fuels | Greenhouse gas → global warming → climate change |
+| CO | **Incomplete** combustion of carbon-containing fuels | Toxic gas |
+| Particulates | **Incomplete** combustion of carbon-containing fuels | Increased risk of respiratory problems and cancer |
+| CH₄ | Decomposition of vegetation; waste gases from digestion in animals | Greenhouse gas → global warming → climate change |
+| Oxides of nitrogen (NOₓ) | Car engines (high temperature) | Acid rain, photochemical smog, respiratory problems |
+| SO₂ | Combustion of fossil fuels containing sulfur compounds | Acid rain |
+
+**Core 自测 / Practice｜污染物的来源与影响。** 把来源与污染物配对：(1) 含碳燃料不完全燃烧；(2) 汽车发动机高温；(3) 含硫化石燃料燃烧；(4) 垃圾填埋场中有机废物分解。污染物：A 氮氧化物；B 一氧化碳和颗粒物；C 二氧化硫；D 甲烷。并写出：(5) 二氧化硫和氮氧化物共同导致的环境问题；(6) 氮氧化物除酸雨外的两种影响；(7) 一氧化碳为什么有毒？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(1)—B；(2)—A；(3)—C；(4)—D。(5) 酸雨。(6) 光化学烟雾、呼吸系统问题。(7) 它与血红蛋白结合，降低血液的携氧能力（属拓展解释；考纲只要求写“有毒气体”）。</p>
+<p>(1)—B; (2)—A; (3)—C; (4)—D. (5) Acid rain. (6) Photochemical smog and respiratory problems. (7) It binds to haemoglobin and reduces the oxygen-carrying capacity of blood (extension explanation; the syllabus only requires “toxic gas”).</p>
+</details>
+
 ### 10.3.3 温室效应的详细机制 (Detailed Mechanism of the Greenhouse Effect)
 *考纲 10.3.7（Supplement）*
 
@@ -305,6 +440,14 @@ The molecular structures of greenhouse gases ($\text{CO}_2, \text{CH}_4$, etc.) 
 (Extension, optional) Expressed as an energy balance: at equilibrium the energy absorbed by the Earth equals the energy it radiates to space, and this balance fixes the surface temperature. Increasing greenhouse gas concentrations **reduce the net heat radiation to space**, so the balance is restored only at a **higher surface temperature**.
 $\text{CO}_2$ 是**直线形 (linear)** 三原子分子；单个 $\text{CH}_4$ 分子吸收红外辐射的能力更强，但其大气浓度远低于 $\text{CO}_2$。
 $\text{CO}_2$ is a **linear** triatomic molecule; a $\text{CH}_4$ molecule absorbs infrared radiation even more strongly, although its atmospheric concentration is much lower than that of $\text{CO}_2$.
+
+**Supplement 自测 / Practice｜温室效应的机制。** 用考纲限定的两点描述 CO₂ 和 CH₄ 如何导致全球变暖：(a) 热能的吸收、反射和发射；(b) 减少向太空的热能散失。并说明为什么“温室气体对短波辐射透明、对长波辐射不透明”。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>太阳的短波辐射穿过大气到达地表，地表吸收后升温，并以长波红外辐射的形式向外发射。CO₂ 和 CH₄ 分子吸收这些红外辐射（热能），随后向各个方向再发射/反射，其中一部分返回地表。这样地球向太空散失的热能减少，平均气温上升，导致全球变暖。短波辐射能量高、不被这些分子有效吸收；长波红外辐射的波长与分子振动能级匹配，被强烈吸收。</p>
+<p>Short-wave radiation from the Sun passes through the atmosphere to the surface; the surface absorbs it, warms up and emits long-wave infrared radiation. CO₂ and CH₄ molecules absorb this infrared radiation (thermal energy) and re-emit/reflect it in all directions, some of it back towards the surface. Less thermal energy is therefore lost to space, so the average temperature rises — global warming. Short-wave radiation is not effectively absorbed by these molecules, whereas long-wave infrared matches their vibrational energy levels and is strongly absorbed.</p>
+</details>
 
 ### 10.3.4 解决环境问题的策略 (Strategies for Addressing Environmental Issues)
 *考纲 10.3.4(a)(b)（Core）*
@@ -361,6 +504,14 @@ $$\text{CaO}(s) + \text{SO}_2(g) \rightarrow \text{CaSO}_3(s)$$
 生成的**亚硫酸钙 ($\text{CaSO}_3$)** 进一步被氧化为**硫酸钙 ($\text{CaSO}_4$)**，即**石膏 (Gypsum)**——可用于生产建筑用石膏板，实现了废弃物的资源化利用（进一步氧化与石膏利用属拓展／选读）。
 The resulting **calcium sulfite ($\text{CaSO}_3$)** is further oxidised to **calcium sulfate ($\text{CaSO}_4$)**, i.e., **gypsum** — which can be used to produce plasterboard for construction, achieving resource utilisation of waste material (further oxidation and gypsum use are extension, optional).
 
+**Core 自测 / Practice｜减少污染的策略。** 将策略归类：针对气候变化（减缓全球变暖）还是针对酸雨？(1) 植树造林；(2) 减少畜牧业；(3) 减少化石燃料使用；(4) 使用氢能和风能、太阳能；(5) 汽车安装催化转化器；(6) 使用低硫燃料；(7) 燃煤电厂用 CaO 进行烟气脱硫。并写出 (7) 的化学方程式，(8) 说明 CaO 的作用。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(1)–(4) 针对气候变化；(5)–(7) 针对酸雨。(7) CaO(s) + SO₂(g) → CaSO₃(s)（进一步氧化为 CaSO₄）。(8) CaO（碱性氧化物）与 SO₂ 反应，把硫固定在固体亚硫酸钙/硫酸钙中，从而减少 SO₂ 排放（“吸收 SO₂ / 固硫”）。</p>
+<p>(1)–(4) address climate change; (5)–(7) address acid rain. (7) CaO(s) + SO₂(g) → CaSO₃(s) (further oxidised to CaSO₄). (8) CaO (a basic oxide) reacts with SO₂ and fixes the sulfur as solid calcium sulfite/sulfate, reducing SO₂ emissions.</p>
+</details>
+
 ### 10.3.5 氮氧化物的形成与催化转化器详细机制 (Detailed Mechanism of Nitrogen Oxide Formation and Catalytic Converter Reactions)
 *考纲 10.3.8（Supplement）*
 
@@ -382,6 +533,14 @@ In this reaction:
 
 **由来源写到产物。** 烃燃料不完全燃烧产生有毒的 CO；发动机内高温使空气中的 N₂ 和 O₂ 反应生成 NO。催化转化器中 CO 与 NO 反应生成 CO₂ 和 N₂。若题目已经给了酸雨，NOₓ 的另外两个影响是光化学烟雾和呼吸系统问题。
 
+**Supplement 自测 / Practice｜NOₓ 与催化转化器。** (a) 解释汽车发动机中 NO 是怎样生成的。(b) 写出催化转化器中 CO 与 NO 反应的配平方程式，并指出被氧化和被还原的物质。(c) 催化转化器还能除去尾气中的哪两类物质？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 发动机内燃烧温度很高，空气中的 N₂ 与 O₂ 直接化合生成 NO：N₂(g) + O₂(g) → 2NO(g)；NO 在空气中还可被氧化为 NO₂。(b) 2CO + 2NO → 2CO₂ + N₂；CO 被氧化为 CO₂，NO 被还原为 N₂。(c) 未燃烧的碳氢化合物（氧化为 CO₂ 和 H₂O）和 CO（氧化为 CO₂）。</p>
+<p>(a) The very high temperature in the engine makes N₂ and O₂ from the air combine directly: N₂(g) + O₂(g) → 2NO(g); NO is further oxidised to NO₂ in air. (b) 2CO + 2NO → 2CO₂ + N₂; CO is oxidised to CO₂ and NO is reduced to N₂. (c) Unburnt hydrocarbons (oxidised to CO₂ and H₂O) and CO (oxidised to CO₂).</p>
+</details>
+
 ### 10.3.6 光合作用——碳循环的关键环节 (Photosynthesis — The Key Link in the Carbon Cycle)
 *考纲 10.3.5 / 10.3.6（Core）+ 10.3.9（Supplement）*
 
@@ -399,6 +558,14 @@ $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{\text{叶绿素, 光能}} \tex
 In photosynthesis, plants use light energy absorbed by chlorophyll to convert carbon dioxide and water into glucose and oxygen.
 这是一个**高度吸能**的反应（拓展／选读），能量来自太阳光。
 This is a **highly endothermic** reaction (extension, optional), with energy supplied by sunlight.
+
+**自测 / Practice｜光合作用（Core 文字方程式，Supplement 符号方程式）。** (a) 写出光合作用的文字方程式，并写出反应所需的两个条件。(b) 写出配平的符号方程式。(c) 说明如何检查方程式是否配平。(d) 光合作用释放到空气中的产物是什么？它对碳循环有什么意义？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 二氧化碳 + 水 → 葡萄糖 + 氧气；反应需要叶绿素和光能。(b) 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂。(c) 数两边原子：两边都是 6 个 C、12 个 H、18 个 O（6CO₂ 提供 6C、12O；6H₂O 提供 12H、6O；葡萄糖用去 6C、12H、6O，剩下的 12O 构成 6O₂）。(d) 释放的是氧气；光合作用把 CO₂ 从大气中移走并把碳固定在葡萄糖中，因此是除去大气中二氧化碳的主要过程。</p>
+<p>(a) carbon dioxide + water → glucose + oxygen; the reaction needs chlorophyll and light energy. (b) 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. (c) Count atoms on both sides: 6 C, 12 H and 18 O on each side. (d) Oxygen is released; photosynthesis removes CO₂ from the atmosphere and locks the carbon into glucose, so it is the main process that removes carbon dioxide from the air.</p>
+</details>
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 

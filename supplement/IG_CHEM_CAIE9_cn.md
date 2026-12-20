@@ -1,4 +1,29 @@
-# TOPIC 9: Metals — 金属（深度扩展）
+# TOPIC 9: Metals — 金属（深度扩展 · 完整版）
+
+> **小节号与考纲条款对照：** 本笔记的小节号为内部编号，按内容顺序编排，不一定等于考纲条款号；每节标题下的斜体标注也给出对应条款。Core 与 Supplement 的划分以 0620（2026–2028）考纲为准（Core 16 条、Supplement 7 条）。
+>
+> | 本节 | 考纲条款 |
+> |---|---|
+> | 9.1.1 | 无独立条款（金属键理解拓展；见 Topic 2 §2.7 Supp） |
+> | 9.1.2–9.1.4 | 9.1.1(a)–(d)（Core） |
+> | 9.1.5–9.1.7 | 9.1.2(a)–(c)（Core）+ 9.4.2(a)–(c)（Core） |
+> | 9.2 | 9.2.1(a)–(d)（Core） |
+> | 9.3.1 | 9.3.1(a)(b)（Core） |
+> | 9.3.2 | 9.3.2（Core）+ 9.3.5（Supp） |
+> | 9.3.3 | 9.3.1(a)(b) / 9.3.3（Core） |
+> | 9.3.4 | 9.3.4（Core） |
+> | 9.4.1 | 9.4.1（Core） |
+> | 9.4.2 | 9.4.3（Core）+ 9.4.4（Supp） |
+> | 9.4.3 | 9.4.5（Supp） |
+> | 9.5.1 | 9.5.1（Core）；电化学机理属拓展 |
+> | 9.5.2 | 9.5.2–9.5.3（Core） |
+> | 9.5.3–9.5.4 | 9.5.4–9.5.5（Supp） |
+> | 9.6.1 | 9.6.1（Core） |
+> | 9.6.2 | 9.6.2(a)–(e)（Core）+ 9.6.4（Supp） |
+> | 9.6.3 | 9.6.3（Core）+ 9.6.5（Supp） |
+> | 附录 A–D | AO3 实验；A 对应 Supp 9.4.4，B/C 对应 Core，D 为拓展 |
+
+---
 
 ## 学习顺序
 
@@ -6,14 +31,12 @@
 2. **Core · 说明材料怎么得到、怎么保护。** 用文字说清高炉各步的作用，区分铁生锈所需的氧气和水与阻隔法所排除的条件。
 3. **Supplement · 用粒子或电子解释。** 用原子大小解释合金硬度，用失电子解释金属置换和牺牲保护，用离子半方程说明铝的电解提取。
 
-> **编号说明：** 本笔记小节号为内部编号，对应考纲条款见每节标题下的斜体标注。
-
 ## 9.1 金属与非金属的性质 (Properties of Metals and Non-Metals)
 
 ### 9.1.1 金属键理论的深度解析 (In-Depth Analysis of Metallic Bonding Theory)
 *考纲 无独立条款：理解性内容*
 
-> **拓展／选读 (Extension, optional)。** 本节为金属键理论的深化内容，超出考纲要求，仅供理解。
+> **拓展／选读 (Extension, optional)。** 本节为金属键理论的深化内容，超出考纲要求，仅供理解。金属键模型同时见 Topic 2 §2.7（Supplement）。
 
 金属的独特物理性质根源于**金属键 (Metallic Bonding)** 这一独特的成键模式。
 The unique physical properties of metals originate from **Metallic Bonding**, a distinctive mode of chemical bonding.
@@ -86,7 +109,15 @@ In sharp contrast:
 **沸点**规律相同：金属的沸点一般较高，而分子型非金属的沸点较低。
 **Boiling points** follow the same pattern: metals generally have high boiling points, whereas molecular non-metals have low ones.
 
-### 9.1.5 金属与稀酸的反应——离子化趋势的体现 (Reactions with Dilute Acids — Manifestation of Ionization Tendency)
+**Core 自测 / Practice｜金属与非金属的通性对比。** (a) 从导热性、导电性、延展性/可锻性和熔沸点四方面比较金属与非金属。(b) 为什么金属能拉成细丝而硫（S₈）一敲就碎？(c) 石墨属于“非金属不导电”的例外吗？为什么？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 金属是热和电的良导体，有延展性和可锻性，熔沸点一般较高；非金属通常是热和电的不良导体，脆（既不可锻也不可延展），分子型非金属（如 I₂、S₈）熔沸点低，巨共价非金属（如金刚石）熔沸点很高。(b) 金属键无方向性，原子层受力滑动后正离子仍被离域电子包围，吸引力维持；硫是分子晶体，分子间只有弱作用力，受力即碎。(c) 是例外；石墨层内有离域电子，能导电和导热。</p>
+<p>(a) Metals are good thermal and electrical conductors, malleable and ductile, generally with high melting/boiling points; non-metals are usually poor conductors and brittle, with low melting/boiling points for molecular non-metals (e.g. I₂, S₈) and very high ones for giant covalent non-metals (e.g. diamond). (b) Metallic bonds are non-directional: after layers slide the positive ions are still surrounded by delocalised electrons. Molecular sulfur has only weak forces between molecules, so it shatters. (c) Yes — graphite has delocalised electrons within its layers and conducts both heat and electricity.</p>
+</details>
+
+### 9.1.5 金属与稀酸的反应——离子化趋势的体现 (Reactions with Dilute Acids — Manifestation of Ionisation Tendency)
 *考纲 9.1.2(a) / 9.4.2(c)（Core）*
 
 金属与稀酸（如稀 HCl、稀 $\text{H}_2\text{SO}_4$）的反应本质上是一个**氧化还原反应**：
@@ -95,11 +126,11 @@ $$\text{M}(s) + 2\text{H}^+(aq) \rightarrow \text{M}^{2+}(aq) + \text{H}_2(g)$$
 （对于+1价金属：$2\text{M} + 2\text{H}^+ \rightarrow 2\text{M}^+ + \text{H}_2$）
 (For +1 metals: $2\text{M} + 2\text{H}^+ \rightarrow 2\text{M}^+ + \text{H}_2$)
 这个反应能否发生以及反应的剧烈程度，完全取决于金属**失去电子变成阳离子的倾向**（即在反应性序列中的位置）。
-Whether this reaction can occur depends entirely on the metal's position in the Reactivity Series
+Whether this reaction occurs, and how vigorously it proceeds, depends entirely on the metal's position in the Reactivity Series
 从热力学角度，反应的驱动力来自两个半反应的组合：
 From a thermodynamic perspective, the driving force comes from the combination of two half-reactions:
 **氧化半反应**（金属被氧化）：$$\text{M}(s) \rightarrow \text{M}^{n+}(aq) + ne^-$$
-**Oxidation half-reaction** (metal is oxidized): $$\text{M}(s) \rightarrow \text{M}^{n+}(aq) + ne^-$$
+**Oxidation half-reaction** (metal is oxidised): $$\text{M}(s) \rightarrow \text{M}^{n+}(aq) + ne^-$$
 **还原半反应**（$\text{H}^+$ 被还原）：$$2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
 **Reduction half-reaction** ($\text{H}^+$ is reduced): $$2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
 只有金属的还原性强于氢，反应才能发生。
@@ -161,6 +192,14 @@ $$2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$$
 - **极不活泼金属**（Au；Pt 为拓展／选读）：即使在高温下也不与氧气反应
 - **Extremely unreactive metals** (Au; Pt is extension, optional): Do not react with oxygen even at high temperatures
 
+**Core 自测 / Practice｜金属的化学反应。** (a) 写出 K、Na、Ca 与冷水反应的通式，并比较剧烈程度。(b) Mg 与蒸汽反应的产物是什么？(c) Mg、Zn、Fe、Cu、Ag、Au 中，哪些不与稀盐酸反应？(d) 铜在氧气中加热的现象与产物；金呢？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 2M + 2H₂O → 2MOH + H₂；K、Na 剧烈（浮、熔、游、响），Ca 较缓和（冒泡、固体溶解、溶液显碱性）。(b) MgO 与 H₂。(c) Cu、Ag、Au（在反应性序列中位于氢之下）。(d) 铜表面变黑，生成 CuO；金即使高温也不与氧气反应。</p>
+<p>(a) 2M + 2H₂O → 2MOH + H₂; K and Na are vigorous, Ca is gentler (bubbles, solid dissolves, alkaline solution). (b) MgO and H₂. (c) Cu, Ag and Au (below hydrogen). (d) Copper turns black, forming CuO; gold does not react with oxygen even at high temperature.</p>
+</details>
+
 ## 9.2 金属的用途及其物理性质依据 (Uses of Metals in Terms of Their Physical Properties)
 *考纲 9.2.1（Core）*
 
@@ -173,6 +212,14 @@ $$2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$$
 - **Aluminium — food containers**: because of its **resistance to corrosion**.
 - **Copper — electrical wiring**: because of its **good electrical conductivity** and **ductility**.
 
+**Core 自测 / Practice｜用途与性质配对。** 将下列用途与主要性质配对：(1) 飞机；(2) 架空电缆；(3) 食品容器；(4) 铜电线。性质：A 低密度；B 低密度且导电性好；C 耐腐蚀；D 导电性好且延展性好。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(1)—A；(2)—B；(3)—C；(4)—D。铝耐腐蚀是因为表面氧化膜保护金属。</p>
+<p>(1)—A; (2)—B; (3)—C; (4)—D. Aluminium resists corrosion because its surface oxide layer protects the metal.</p>
+</details>
+
 ## 9.3 合金 (Alloys) 的结构与性质 (Alloys — Structure and Properties)
 
 ### 9.3.1 合金的定义与分类 (Definition and Classification of Alloys)
@@ -183,7 +230,7 @@ An alloy is a **mixture of a metal with other elements (which can be metallic or
 合金是**混合物**而非化合物——各组分之间没有固定的化学计量比。从结构上看它是**固溶体 (Solid Solution)**（或含少量金属间化合物相），在考纲层面一律按混合物处理。（拓展／选读：固溶体与金属间化合物的结构术语。）
 An alloy is a **mixture**, not a compound: the components do not have a fixed stoichiometric ratio. Structurally it is a **solid solution** (or contains small amounts of intermetallic phases); for syllabus purposes it is treated as a mixture. (Extension, optional: the terms solid solution and intermetallic phase.)
 
-### 9.3.2 合金为什么更硬更强（syllabus 9.3.5）(Why Alloys Are Harder and Stronger)
+### 9.3.2 合金为什么更硬更强 (Why Alloys Are Harder and Stronger)
 *考纲 9.3.2（Core）+ 9.3.5（Supplement）*
 
 在合金中，加入元素的原子与金属原子的**大小不同**，因此原子层**不能再相互滑过**。合金因此比纯金属**更硬、更强**，也更有用。
@@ -226,6 +273,14 @@ A diagram of a metal or alloy shows the atoms as circles packed in layers. Two f
 
 So when a question shows several lattice diagrams, the alloy is the one with **more than one size of atom** (and a disrupted, less regular pattern); the pure metal is the one with a single size of atom in neat layers.
 
+**Core / Supplement 自测 / Practice｜合金。** (a) 黄铜和不锈钢分别由哪些元素组成？(b) 不锈钢为什么适合制造餐具？(c) 用原子大小和层滑动解释合金为什么比纯金属更硬、更强。(d) 图中原子大小不同、排列不规则，是纯金属还是合金？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 黄铜 = 铜 + 锌；不锈钢 = 铁 + 铬、镍、碳等。(b) 坚硬且耐腐蚀（不易生锈）。(c) 加入的原子大小不同，破坏金属层的规则排列，层不能相互滑过，所以更硬、更强。(d) 合金。</p>
+<p>(a) Brass = copper + zinc; stainless steel = iron with chromium, nickel, carbon and other elements. (b) It is hard and resistant to rusting. (c) Different-sized atoms disrupt the regular arrangement of the layers, so the layers cannot slide over each other and the alloy is harder and stronger. (d) An alloy.</p>
+</details>
+
 ## 9.4 反应性序列 (Reactivity Series) 的原理及深层解释 (The Reactivity Series — Principles and Deep Explanations)
 
 ### 9.4.1 反应性序列的完整列表 (The Complete Reactivity Series)
@@ -235,6 +290,14 @@ So when a question shows several lattice diagrams, the alloy is the one with **m
 $$\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \text{Zn} > \text{Fe} > \text{H} > \text{Cu} > \text{Ag} > \text{Au}$$
 这个序列中值得注意的是**碳 (C) 和氢 (H)** 也被包含在内。碳不作为金属出现，但在金属提取中作为重要的**还原剂**使用；氢则为判断金属能否与酸反应提供参考线。
 It is notable that **carbon (C)** and **hydrogen (H)** are also included. Carbon is not a metal but serves as an important **reducing agent** in metal extraction; hydrogen provides the reference line for determining whether a metal can react with acids.
+
+**Core 自测 / Practice｜反应性序列。** (a) 写出包含碳和氢的反应性序列（由强到弱）。(b) 判断能否反应：Cu 与稀盐酸；Zn 与 CuSO₄ 溶液；Mg 与 ZnSO₄ 溶液。(c) C 和 H 在序列中分别起什么参照作用？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) K > Na > Ca > Mg > Al > C > Zn > Fe > H > Cu > Ag > Au。(b) Cu 不与稀盐酸反应；Zn 能从 CuSO₄ 溶液置换 Cu；Mg 能从 ZnSO₄ 溶液置换 Zn。(c) C 是金属提取的参照：在 C 之上的金属需电解，C 以下的氧化物可用碳还原；H 是金属能否与酸反应释放氢气的参照。</p>
+<p>(a) K > Na > Ca > Mg > Al > C > Zn > Fe > H > Cu > Ag > Au. (b) Cu does not react with dilute hydrochloric acid; Zn displaces Cu from CuSO₄ solution; Mg displaces Zn from ZnSO₄ solution. (c) Carbon marks the extraction boundary: metals above C need electrolysis, oxides of metals below C can be reduced by carbon. Hydrogen marks whether a metal reacts with acids to release hydrogen.</p>
+</details>
 
 ### 9.4.2 相对反应性——形成正离子的倾向 (Relative Reactivity — The Tendency to Form Positive Ions)
 *考纲 9.4.3（Core）+ 9.4.4（Supplement）*
@@ -262,13 +325,21 @@ For $\text{MgSO}_4$ solution: K, Na and Ca lie above Mg and are more reactive (i
 
 X 置换 Y，Y 置换 Z，所以 X > Y > Z。两条证据已足够排序。若各溶液的盐不同，应选都能溶解的盐，并用相同条件比较。
 
-### 9.4.3 铝的"表观不反应性"及其本质 (Aluminum's "Apparent Unreactivity" and Its Essence)
+**Core / Supplement 自测 / Practice｜由实验排反应性。** 记录：A 能置换 B 的盐溶液；B 能置换 C 的盐溶液；C 不能置换 A 的盐溶液。(a) 排出 A、B、C 的反应性顺序并说明理由。(b) 写出 Zn 与 CuSO₄ 溶液反应的离子方程式，指出哪种物质被氧化。(c) 用“形成正离子的倾向”解释 Mg 能从 ZnSO₄ 溶液置换 Zn，而 Zn 不能从 MgSO₄ 溶液置换 Mg。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) A > B > C；A 置换 B 说明 A 比 B 活泼，B 置换 C 说明 B 比 C 活泼。(b) Zn + Cu²⁺ → Zn²⁺ + Cu；Zn 失电子被氧化。(c) Mg 比 Zn 更活泼，失电子形成 Mg²⁺ 的倾向更大，所以能置换成 Zn；反向时 Zn 的失电子倾向较小，不能置换 Mg²⁺。</p>
+<p>(a) A > B > C: A displaces B, so A is more reactive than B; B displaces C, so B is more reactive than C. (b) Zn + Cu²⁺ → Zn²⁺ + Cu; Zn is oxidised (loses electrons). (c) Mg is more reactive than Zn and has a greater tendency to form Mg²⁺ by losing electrons, so it displaces Zn; in the reverse direction Zn is less able to lose electrons and cannot displace Mg²⁺.</p>
+</details>
+
+### 9.4.3 铝的"表观不反应性"及其本质 (Aluminium's "Apparent Unreactivity" and Its Essence)
 *考纲 9.4.5（Supplement）*
 
 铝在反应性序列中位于镁和锌之间，是相当活泼的金属。但我们在日常经验中观察到铝似乎不与水或稀酸发生明显反应，甚至可以用铝锅烧水而不被腐蚀。
-Aluminum sits between magnesium and zinc in the reactivity series, making it a fairly reactive metal. Yet in everyday experience, we observe that aluminum does not appear to react noticeably with water or dilute acids—we can even cook with aluminum pots without them corroding.
+Aluminium sits between magnesium and zinc in the reactivity series, making it a fairly reactive metal. Yet in everyday experience, we observe that aluminium does not appear to react noticeably with water or dilute acids—we can even cook with aluminium pots without them corroding.
 这种**表观不反应性 (Apparent Unreactivity)** 的根源在于**铝表面有一层致密的氧化铝 ($\text{Al}_2\text{O}_3$) 保护膜**。
-This **apparent unreactivity** originates from the **dense protective aluminum oxide ($\text{Al}_2\text{O}_3$) layer** on the aluminum surface.
+This **apparent unreactivity** originates from the **dense protective aluminium oxide ($\text{Al}_2\text{O}_3$) layer** on the aluminium surface.
 这层氧化膜的形成机理：
 The mechanism of formation:
 $$4\text{Al}(s) + 3\text{O}_2(g) \rightarrow 2\text{Al}_2\text{O}_3(s)$$
@@ -278,42 +349,44 @@ $$4\text{Al}(s) + 3\text{O}_2(g) \rightarrow 2\text{Al}_2\text{O}_3(s)$$
 3. **与基底结合极强**——不会剥落
 4. **自修复**——如果表面被刮伤，暴露的新铝会立即形成新的氧化膜
 5. **通常有保护作用**：在适当条件下，酸或碱可使氧化层溶解。
-When fresh aluminum is exposed to air, a layer of $\text{Al}_2\text{O}_3$ approximately 4 nm thick forms **instantly**. This layer has the following critical characteristics:
-1. **Extremely thin**—visible light can pass through, so aluminum still appears to have a metallic luster
+When fresh aluminium is exposed to air, a layer of $\text{Al}_2\text{O}_3$ approximately 4 nm thick forms **instantly**. This layer has the following critical characteristics:
+1. **Extremely thin**—visible light can pass through, so aluminium still appears to have a metallic luster
 2. **Dense and non-porous**—O₂ and H₂O molecules cannot diffuse through
 3. **Strongly adherent to the substrate**—does not flake off
-4. **Self-repairing**—if the surface is scratched, the exposed fresh aluminum immediately forms a new oxide layer
+4. **Self-repairing**—if the surface is scratched, the exposed fresh aluminium immediately forms a new oxide layer
 5. **Protective under ordinary conditions**. Acids or alkalis can dissolve the oxide layer under suitable conditions.
 这层氧化膜使铝在**实际应用**中具有极好的抗腐蚀性，尽管从热力学角度看铝应非常活泼。只有当这层氧化膜被破坏（如与强碱反应）时，铝才会展现出其真实的活泼性质。
-This oxide layer gives aluminum excellent **practical corrosion resistance**, despite being thermodynamically quite reactive. Only when this oxide layer is removed (e.g. by reaction with strong alkali) does aluminum reveal its true reactive nature.
+This oxide layer gives aluminium excellent **practical corrosion resistance**, despite being thermodynamically quite reactive. Only when this oxide layer is removed (e.g. by reaction with strong alkali) does aluminium reveal its true reactive nature.
 
-**题设变化。** 如果铝片放入锌盐溶液后先无明显变化，氧化铝表层阻碍了溶液与金属铝接触。题目若说明该层后来被去除，裸露的铝可以失去电子，溶液中的 Zn²⁺ 得到电子并析出锌。用活泼性判断能否置换，用表面状态解释为什么开始时观察不到。例如 0620/43 Oct–Nov 2025 Q3(b)：除去氧化膜后，铝与锌盐溶液中的 $\text{Zn}^{2+}$ 发生置换：$2\text{Al} + 3\text{Zn}^{2+} \rightarrow 2\text{Al}^{3+} + 3\text{Zn}$。
+**题设变化。** 如果铝片放入锌盐溶液后先无明显变化，氧化铝表层阻碍了溶液与金属铝接触。题目若说明该层后来被去除，裸露的铝可以失去电子，溶液中的 Zn²⁺ 得到电子并析出锌。用活泼性判断能否置换，用表面状态解释为什么开始时观察不到。例如 0620/43 Oct–Nov 2025 Q3(b)：除去氧化膜后，铝与锌盐溶液中的 Zn²⁺ 发生置换：2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn。
+
+**Supplement 自测 / Practice｜铝的氧化膜。** (a) 铝在空气和水中为什么通常表现不活泼？(b) 用砂纸打磨后放入稀盐酸会观察到什么？(c) 铝片放入 ZnSO₄ 溶液先无明显变化，若氧化膜被除去后呢？写出离子方程式。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 铝表面迅速形成一层致密的 Al₂O₃ 氧化膜，隔绝内部铝与空气、水接触。(b) 打磨除去氧化膜后，铝与稀盐酸反应产生气泡（H₂），氧化膜先溶解：Al₂O₃ + 6H⁺ → 2Al³⁺ + 3H₂O，随后 2Al + 6H⁺ → 2Al³⁺ + 3H₂。(c) 除去氧化膜后铝置换 Zn²⁺：2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn，表面析出锌。</p>
+<p>(a) A dense Al₂O₃ layer forms rapidly on aluminium and prevents the metal beneath from contacting air and water. (b) After the oxide layer is sanded off, aluminium reacts with dilute HCl giving bubbles of H₂: Al₂O₃ + 6H⁺ → 2Al³⁺ + 3H₂O first, then 2Al + 6H⁺ → 2Al³⁺ + 3H₂. (c) Once the oxide layer is removed, aluminium displaces Zn²⁺: 2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn, and zinc deposits on the surface.</p>
+</details>
 
 ## 9.5 金属的腐蚀与防护 (Corrosion of Metals and Its Prevention)
 *考纲 9.5.1 / 9.5.2 / 9.5.3（Core）*
 
 **Core。** 铁和钢生锈需要同时接触氧气（空气）和水，生成水合氧化铁(III)（$\text{Fe}_2\text{O}_3\cdot x\text{H}_2\text{O}$）。油漆、油脂和塑料膜通过隔绝氧气或水防锈。
 
-### 9.5.1 选读 · 铁生锈的电化学机理 (The Electrochemical Mechanism of Rusting)
+### 9.5.1 铁生锈的条件与产物 (The Conditions for Rusting and Its Product)
 *考纲 9.5.1（Core）；电化学机理属拓展／选读*
 
-**生锈 (Rusting)** 特指铁和钢的腐蚀过程，与其他金属（如铜生绿锈、铝生氧化膜）的腐蚀有本质区别。铁锈的结构松散、多孔、吸水，因此**不能保护内部金属**，反而会持续吸收水分和氧气，使腐蚀不断向内部扩展。
-**Rusting** specifically refers to the corrosion of iron and steel, which is fundamentally different from corrosion of other metals (such as copper turning green or aluminum forming an oxide layer). Rust has a loose, porous, water-absorbing structure that **cannot protect the underlying metal**; instead, it continuously absorbs moisture and oxygen, allowing corrosion to spread progressively inward.
-生锈是一个**电化学过程**：当铁表面同时存在氧气和水时，铁在阳极区失去电子（$\text{Fe} \rightarrow \text{Fe}^{2+} + 2e^-$），氧气和水在阴极区获得电子（$\text{O}_2 + 2\text{H}_2\text{O} + 4e^- \rightarrow 4\text{OH}^-$）。生成的 $\text{Fe}^{2+}$ 再与 $\text{OH}^-$ 结合为 $\text{Fe}(\text{OH})_2$，并进一步被氧化：
+**Core 9.5.1｜生锈的条件与产物。** 铁和钢生锈需要**同时**接触**氧气**（空气）和**水**，生成**水合氧化铁(III)**（铁锈），化学式可写作 $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$（$x$ 随环境湿度变化）。铁锈松散、多孔、吸水，不能保护内部金属。
+**Core 9.5.1 — conditions and product.** Iron and steel rust only when **oxygen** (from air) and **water** are both present, forming **hydrated iron(III) oxide** (rust), $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$ ($x$ varies with humidity). Rust is loose, porous and absorbs water, so it does not protect the metal beneath.
+**两个条件缺一不可。** 完全干燥的沙漠中铁器难锈；完全浸没在除氧水中的铁也不生锈。
+**Both conditions are required.** Iron objects stay rust-free in a completely dry desert, and iron fully immersed in deoxygenated water does not rust either.
+
+**选读 · 铁生锈的电化学机理（Extension）。** 生锈是**电化学过程**：当铁表面同时存在氧气和水时，铁在阳极区失去电子（$\text{Fe} \rightarrow \text{Fe}^{2+} + 2e^-$），氧气和水在阴极区获得电子（$\text{O}_2 + 2\text{H}_2\text{O} + 4e^- \rightarrow 4\text{OH}^-$）。生成的 $\text{Fe}^{2+}$ 与 $\text{OH}^-$ 结合为 $\text{Fe}(\text{OH})_2$，并进一步被氧化：
+**Extension · electrochemical mechanism.** Rusting is an **electrochemical process**: where oxygen and water are both present on an iron surface, iron loses electrons at an anodic site ($\text{Fe} \rightarrow \text{Fe}^{2+} + 2e^-$) while oxygen and water gain them at a cathodic site ($\text{O}_2 + 2\text{H}_2\text{O} + 4e^- \rightarrow 4\text{OH}^-$). The $\text{Fe}^{2+}$ combines with $\text{OH}^-$ to give $\text{Fe}(\text{OH})_2$, which is oxidised further:
 $$4\text{Fe}(\text{OH})_2(s) + \text{O}_2(g) + 2\text{H}_2\text{O}(l) \rightarrow 4\text{Fe}(\text{OH})_3(s)$$
 
-生成的 $\text{Fe}(\text{OH})_3$ 随后逐渐失水，得到铁锈：
-The $\text{Fe}(\text{OH})_3$ then gradually loses water, giving rust:
-铁锈是**水合氧化铁(III)**，其化学式可写作 $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$，其中 $x$ 的值不定（取决于环境湿度），通常介于 1 到 3 之间。
-Rust is **hydrated iron(III) oxide**, and its formula can be written as $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$, where $x$ is variable (dependent on environmental humidity), typically between 1 and 3.
-生锈需要**同时满足两个条件**（铁是反应物，不是条件之一）：
-1. **氧气**（空气中的 $\text{O}_2$）
-2. **水**（液态水或高湿度环境中的水蒸气）
-Rusting requires **two conditions to be met simultaneously** (iron is the reactant, not a condition):
-1. **Oxygen** (from air)
-2. **Water** (liquid water or water vapor in high-humidity environments)
-缺一不可。这就是为什么完全干燥的沙漠环境中铁器可以千年不锈，而完全浸没在除氧水中的铁也不会生锈。
-None can be omitted. This explains why iron objects can remain rust-free for millennia in completely dry desert environments, and why iron fully immersed in deoxygenated water does not rust either.
+生成的 $\text{Fe}(\text{OH})_3$ 逐渐失水，得到铁锈。
+The $\text{Fe}(\text{OH})_3$ then gradually loses water, giving rust.
 
 ### 9.5.2 屏障法的原理及局限性 (The Principle and Limitations of Barrier Methods)
 *考纲 9.5.2 / 9.5.3（Core）*
@@ -324,14 +397,22 @@ None can be omitted. This explains why iron objects can remain rust-free for mil
 - **油漆**隔绝氧气和水。漆层破损后，露出的铁接触水和氧气便可能生锈。
 - **油脂/润滑油**：常用于机械活动部件，但会沾灰
 - **塑料涂层**：如手柄上的 PVC 涂层，耐久性好
-- **镀其他金属**（如镀锡"马口铁"）：只要镀层完整，非常有效；但一旦破损，铁会暴露并腐蚀
+- **镀其他金属**（如镀锡"马口铁"，拓展）：只要镀层完整，非常有效；但一旦破损，铁会暴露并腐蚀
 Common barrier coatings:
 - **Paint** excludes oxygen and water. A scratch exposes iron, which can then rust.
 - **Grease/Oil**: Commonly used for moving mechanical parts, but attracts dust
 - **Plastic Coating**: e.g., PVC coating on handles—good durability
-- **Plating with other metals** (e.g., tin-plating/"tinplate"): Very effective as long as the coating is intact; but once damaged, the exposed iron will corrode
+- **Plating with other metals** (e.g., tin-plating/"tinplate", extension): Very effective as long as the coating is intact; but once damaged, the exposed iron will corrode
 屏障法的根本局限在于：**一旦屏障层破损，保护作用立刻丧失，且破损处可能因电化学效应发生加速腐蚀**。
 The fundamental limitation of barrier methods: **Once the barrier layer is damaged, protection is immediately lost, and the damaged area may experience accelerated corrosion due to electrochemical effects.**
+
+**Core 自测 / Practice｜生锈与屏障法。** (a) 铁生锈需要哪两个条件？产物名称与化学式是什么？(b) 三支试管：① 铁钉一半浸入水中（接触空气）；② 铁钉浸入煮沸后加油的水；③ 铁钉置于无水 CaCl₂ 的干燥空气中。预测哪支生锈并解释。(c) 油漆为什么能防锈？漆层划破后会怎样？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 氧气和水同时存在；产物为水合氧化铁(III)，Fe₂O₃·xH₂O。(b) ① 生锈（水面与空气交界处最严重，氧气和水都充足）；② 几乎不生锈（油层隔绝空气，水中氧气被煮沸除去）；③ 不生锈（无水 CaCl₂ 吸收水蒸气，无水）。(c) 油漆隔绝氧气和水；漆层破损处铁暴露在空气和水中，会从破损处开始生锈。</p>
+<p>(a) Oxygen and water must both be present; the product is hydrated iron(III) oxide, Fe₂O₃·xH₂O. (b) ① rusts (worst at the water–air boundary, where both are plentiful); ② hardly rusts (the oil layer excludes air and boiling removes dissolved oxygen); ③ does not rust (anhydrous CaCl₂ absorbs water vapour, so no water). (c) Paint excludes oxygen and water; where the paint is scratched the iron is exposed and rusting starts at the damaged area.</p>
+</details>
 
 ### 9.5.3 镀锌与牺牲保护的电化学原理 (The Electrochemical Principle of Galvanizing and Sacrificial Protection)
 *考纲 9.5.4 / 9.5.5（Supplement）*
@@ -371,6 +452,14 @@ All electrochemical corrosion prevention methods are theoretically based on the 
 这揭示了反应性序列在材料科学中的实际应用价值：**选择何种金属作为保护层，取决于被保护金属在序列中的位置**。
 This reveals the practical value of the reactivity series in materials science: **The choice of which metal to use as a protective layer depends on the protected metal's position in the series.**
 
+**Supplement 自测 / Practice｜镀锌与牺牲保护。** (a) 镀锌层完整时和划破后分别如何保护铁？(b) 用反应性序列和电子得失解释牺牲保护。(c) 船体水下接镁块为什么能保护铁？(d) 为什么镀锡铁皮划破后铁反而腐蚀更快？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 完整时锌层隔绝氧气和水（屏障法）；划破后锌比铁活泼，优先失电子被氧化，继续保护铁（牺牲保护）。(b) 锌在反应性序列中位于铁之上，锌优先失去电子：Zn → Zn²⁺ + 2e⁻，电子流向铁，使铁不易失电子；锌作为牺牲阳极被消耗，铁被保护。(c) 镁比铁更活泼，优先失电子被氧化，电子流向铁，铁被保护。(d) 锡在反应性序列中位于铁之下，镀层破损后铁比锡更活泼，铁优先失电子被氧化，腐蚀更快。</p>
+<p>(a) When intact, zinc excludes oxygen and water (barrier); when scratched, zinc is more reactive than iron and loses electrons preferentially, protecting the iron (sacrificial protection). (b) Zinc lies above iron in the reactivity series and loses electrons preferentially: Zn → Zn²⁺ + 2e⁻; the electrons flow to the iron, so iron is less readily oxidised. Zinc is consumed as the sacrificial anode. (c) Magnesium is more reactive than iron, loses electrons preferentially and protects the iron. (d) Tin lies below iron, so when tinplate is damaged iron is the more reactive metal and corrodes faster.</p>
+</details>
+
 ## 9.6 金属的提取 (Extraction of Metals)
 
 ### 9.6.1 提取方法与反应性序列的对应关系 (The Correspondence Between Extraction Method and the Reactivity Series)
@@ -388,7 +477,7 @@ The form in which a metal occurs naturally and the method by which it is extract
 | 较高 (Mg, Al) | 化合物形式（氧化物、氯化物） | **电解熔融态** | 电解炼铝 |
 | 极高 (Na, K, Ca) | 化合物形式（氯化物、碳酸盐） | **电解熔融态** | 电解熔融 NaCl 制钠 |
 
-\* Hg、Pb 不在考纲 9.4.1 的活动性序列中，仅为拓展示例。
+\* Hg、Pb 不在考纲 9.4.1 的活动性序列中，仅为拓展示例；银也多以单质形式存在，表中 Ag 仅作示例。
 
 | Reactivity | Natural Form | Extraction Method | Example |
 |------------|-------------|------------------|---------|
@@ -396,10 +485,10 @@ The form in which a metal occurs naturally and the method by which it is extract
 | Very low (Ag) | Compounds (mainly sulfide Ag₂S, chloride AgCl) | Chemical extraction/reduction | Silver extraction |
 | Low (Cu, Hg*) | Compounds (sulfides, oxides) | Heating/roasting reduction | Copper smelting |
 | Moderate (Zn, Fe, Pb*) | Compounds (mainly sulfides ZnS and PbS; iron mainly as oxide Fe₂O₃) | Roasting to oxide then **reduction with carbon** | Blast furnace (iron) |
-| High (Mg, Al) | Compounds (oxides, chlorides) | **Electrolysis of molten compounds** | Aluminum smelting |
+| High (Mg, Al) | Compounds (oxides, chlorides) | **Electrolysis of molten compounds** | Aluminium smelting |
 | Very high (Na, K, Ca) | Compounds (chlorides, carbonates) | **Electrolysis of molten compounds** | Sodium from molten NaCl |
 
-\* Hg and Pb are not in the syllabus 9.4.1 reactivity series and are extension examples only.
+\* Hg and Pb are not in the syllabus 9.4.1 reactivity series and are extension examples only; silver also often occurs natively, so Ag in the table is illustrative only.
 
 这个对应关系的本质是**能量**问题。反应性越强的金属，其化合物越稳定，需要越多的能量才能将其还原为单质。碳还原（化学还原法）的能量来自于碳的燃烧；电解法则使用电能，能提供更大的能量输入。
 The essence of this correspondence is **energy**. The more reactive a metal, the more stable its compounds, and the more energy is required to reduce them to the elemental state. Carbon reduction (chemical reduction) obtains its energy from burning carbon; electrolysis uses electrical energy, which can provide a much greater energy input.
@@ -467,7 +556,15 @@ Uses of slag: although it is a "waste product" of ironmaking, slag can be used i
 
 赤铁矿是矿石，氧化铁(III)是其中被还原的化合物，一氧化碳是气态还原剂。用两条式子解释石灰石除杂时，先写 CaCO₃ → CaO + CO₂（热分解），再写 CaO + SiO₂ → CaSiO₃（酸碱反应）。
 
-### 9.6.3 铝的电解提取——能量与材料的挑战 (Electrolytic Extraction of Aluminum — Energy and Material Challenges)
+**Core / Supplement 自测 / Practice｜高炉炼铁。** (a) 为什么铁可以用碳还原，而铝不能？(b) 按顺序说出高炉五个过程的作用。(c) 写出五步的符号方程式（Supplement）。(d) 焦炭、石灰石和鼓入的热空气各起什么作用？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 铁在反应性序列中位于碳之下，氧化铁可被碳/一氧化碳还原；铝位于碳之上，太活泼，不能用碳还原，只能电解。(b) ① 焦炭燃烧供热并生成 CO₂；② CO₂ 被炽热焦炭还原为 CO；③ CO 还原氧化铁(III)为铁；④ 石灰石受热分解为 CaO 和 CO₂；⑤ CaO 与 SiO₂ 生成炉渣 CaSiO₃。(c) C + O₂ → CO₂；C + CO₂ → 2CO；Fe₂O₃ + 3CO → 2Fe + 3CO₂；CaCO₃ → CaO + CO₂；CaO + SiO₂ → CaSiO₃。(d) 焦炭提供热量并生成还原剂 CO；石灰石分解生成 CaO 除去 SiO₂ 杂质；热空气提供氧气助燃。</p>
+<p>(a) Iron lies below carbon in the reactivity series, so its oxide can be reduced by carbon/carbon monoxide; aluminium lies above carbon and is too reactive, so electrolysis is needed. (b) ① coke burns to provide heat and CO₂; ② CO₂ is reduced by hot coke to CO; ③ CO reduces iron(III) oxide to iron; ④ limestone decomposes to CaO and CO₂; ⑤ CaO reacts with SiO₂ to form slag CaSiO₃. (c) C + O₂ → CO₂; C + CO₂ → 2CO; Fe₂O₃ + 3CO → 2Fe + 3CO₂; CaCO₃ → CaO + CO₂; CaO + SiO₂ → CaSiO₃. (d) Coke is the fuel and source of the reducing agent CO; limestone decomposes to CaO, which removes the SiO₂ impurity; hot air supplies oxygen.</p>
+</details>
+
+### 9.6.3 铝的电解提取——能量与材料的挑战 (Electrolytic Extraction of Aluminium — Energy and Material Challenges)
 *考纲 9.6.3（Core）+ 9.6.5（Supplement）*
 
 **Core → Supplement。** 先答“铝土矿是矿石，铝用电解提取”。再区分冰晶石和碳阳极的作用：冰晶石使混合物可在更低温度下电解；氧化物离子在阳极失电子形成氧，氧与碳反应消耗阳极。若要求半方程，先写离子和产物，再用电子配电荷。参照 0620/22 Oct–Nov 2024 Q26。
@@ -475,9 +572,9 @@ Uses of slag: although it is a "waste product" of ironmaking, slag can be used i
 > **拓展／选读 (Extension, optional)。** 本节中 Hall–Héroult 历史背景及 2072°C、950°C 等具体数值超出考纲要求，仅供理解。
 
 铝是地壳中含量最丰富的金属元素（约占地壳质量的 8%），但直到 1886 年 Hall–Héroult 法发明之前，铝一直比黄金还贵。核心难点在于：**铝的反应性极强，无法用碳还原其氧化物**。
-Aluminum is the most abundant metallic element in the Earth's crust (about 8% of the Earth's crust by mass), yet before the Hall–Héroult process was developed in 1886, aluminum was more expensive than gold. The core difficulty is: **aluminum is too reactive to be reduced from its oxide by carbon.**
+Aluminium is the most abundant metallic element in the Earth's crust (about 8% of the Earth's crust by mass), yet before the Hall–Héroult process was developed in 1886, aluminium was more expensive than gold. The core difficulty is: **aluminium is too reactive to be reduced from its oxide by carbon.**
 **矿石**：铝的主要矿石是**铝土矿 (Bauxite)**，主要成分为 $\text{Al}_2\text{O}_3 \cdot x\text{H}_2\text{O}$（水合氧化铝）。铝土矿通常混有 $\text{Fe}_2\text{O}_3$ 和 $\text{SiO}_2$ 等杂质。
-**Ore**: The main ore of aluminum is **bauxite**, with the main component being $\text{Al}_2\text{O}_3 \cdot x\text{H}_2\text{O}$ (hydrated aluminum oxide). Bauxite typically contains $\text{Fe}_2\text{O}_3$ and $\text{SiO}_2$ as impurities.
+**Ore**: The main ore of aluminium is **bauxite**, with the main component being $\text{Al}_2\text{O}_3 \cdot x\text{H}_2\text{O}$ (hydrated aluminium oxide). Bauxite typically contains $\text{Fe}_2\text{O}_3$ and $\text{SiO}_2$ as impurities.
 **冰晶石的作用**：纯净的 $\text{Al}_2\text{O}_3$ 的熔点极高（2072°C），直接熔融电解在能量上不现实。因此将 $\text{Al}_2\text{O}_3$ 溶解在熔融的**冰晶石 ($\text{Na}_3\text{AlF}_6$)** 中，形成熔融混合物。这个混合物：
 1. 熔点大幅降低（约 950°C 即可操作）
 2. 具有良好的导电性
@@ -487,14 +584,14 @@ Aluminum is the most abundant metallic element in the Earth's crust (about 8% of
 1. Has a greatly reduced melting point (operational at about 950°C)
 2. Has good electrical conductivity
 3. Has good dissolving power for $\text{Al}_2\text{O}_3$
-4. Does not undergo side reactions with aluminum or the electrolysis products
+4. Does not undergo side reactions with aluminium or the electrolysis products
 **电极反应**：
 **Electrode Reactions**:
 阴极（负极，钢壳内衬碳块）：
 Cathode (negative, steel shell lined with carbon blocks):
 $$\text{Al}^{3+}(l) + 3e^- \rightarrow \text{Al}(l)$$
 熔融铝密度大于电解质，沉积在电解池底部，定期排出。
-Molten aluminum, being denser than the electrolyte, collects at the bottom of the electrolysis cell and is removed periodically.
+Molten aluminium, being denser than the electrolyte, collects at the bottom of the electrolysis cell and is removed periodically.
 阳极（正极，碳棒）：
 Anode (positive, carbon rods):
 $$2\text{O}^{2-}(l) \rightarrow \text{O}_2(g) + 4e^-$$
@@ -502,7 +599,7 @@ $$2\text{O}^{2-}(l) \rightarrow \text{O}_2(g) + 4e^-$$
 **Consumption of Anode Carbon Rods**: The $\text{O}_2$ produced reacts with the carbon anodes at high temperature:
 $$\text{C}(s) + \text{O}_2(g) \rightarrow \text{CO}_2(g)$$
 因此阳极碳棒被**持续消耗**，需要定期更换。这是电解炼铝的一个主要成本来源。
-Therefore, the carbon anodes are **continuously consumed** and must be replaced regularly. This is a major cost factor in aluminum smelting.
+Therefore, the carbon anodes are **continuously consumed** and must be replaced regularly. This is a major cost factor in aluminium smelting.
 **能量消耗**：电解法炼铝消耗的电能非常大，因此铝冶炼厂通常建在有丰富且廉价电力供应的地方（如水电站附近）。
 **Energy Consumption**: Electrolytic extraction of aluminium consumes a very large amount of electrical energy, so aluminium smelters are typically located near sources of abundant, cheap electricity (such as hydroelectric power stations).
 
@@ -516,6 +613,14 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 > ---
 
 **原料与作用。** 铝土矿是矿石，纯化所得氧化铝是要电解的化合物。冰晶石溶解氧化铝，使混合物能在比纯氧化铝熔点更低的温度下电解。答“为什么换碳阳极”时，写明生成的氧与碳反应生成二氧化碳，碳随之消耗。
+
+**Supplement 自测 / Practice｜铝的电解提取。** (a) 冰晶石在电解中起什么作用？(b) 写出阴极和阳极的离子半方程式（以 Al₂O₃ 熔融态计）。(c) 为什么碳阳极需要定期更换？(d) 为什么铝不用碳还原法提取？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 冰晶石溶解氧化铝并降低混合物熔点，使电解可在较低温度下进行，节省能量。(b) 阴极：Al³⁺ + 3e⁻ → Al；阳极：2O²⁻ → O₂ + 4e⁻。(c) 阳极产生的氧气在高温下与碳阳极反应生成 CO₂，碳不断消耗，所以需定期更换。(d) 铝比碳更活泼，位于反应性序列中碳的上方，碳不能还原氧化铝，只能用电解。</p>
+<p>(a) Cryolite dissolves the aluminium oxide and lowers the melting point of the mixture, so electrolysis can run at a lower temperature and save energy. (b) Cathode: Al³⁺ + 3e⁻ → Al; anode: 2O²⁻ → O₂ + 4e⁻. (c) The oxygen produced at the anode reacts with the carbon anode at high temperature to form CO₂, so the carbon is consumed and must be replaced. (d) Aluminium is above carbon in the reactivity series and too reactive to be reduced by carbon; electrolysis is required.</p>
+</details>
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 
@@ -532,12 +637,20 @@ Therefore, the carbon anodes are **continuously consumed** and must be replaced 
 | 由活动性选择冶炼方法 | 描述由矿石获取金属的难易与序列位置的关系 |
 | 高炉：各阶段 | 描述各阶段；写出五个方程式 |
 | 铝：铝土矿与电解 | 冰晶石的作用、碳阳极为何需更换、两极的半反应式 |
+| 标出高炉或电解铝装置，说出铁矿石、焦炭、石灰石、空气（或冰晶石、氧化铝）的作用 | 标出高炉或电解池装置；说明焦炭、石灰石、空气（Core 9.6.2）及冰晶石、碳阳极（Supp 9.6.5）的作用；写出所需方程式（Supp 9.6.4） |
 | 由图示识别合金；用原子大小不同、层不能滑动解释合金更硬（结构解释考在 P2）；性质与用途的联系 | 定义合金；说明合金比纯金属更硬、更强、更有用；合金的性质与用途 |
 | 生锈的条件 | 生锈需要空气（氧气）与水；生成水合氧化铁(III) |
 | 隔离法与电化学保护 | 隔离层法；镀锌；牺牲阳极保护（活动性序列与失电子） |
 
----
+> 表中未逐行标 Core/Supplement；各题型对应条款见正文标注（金属通性/反应/用途/合金/生锈/屏障法为 Core；合金结构解释 9.3.5、置换与铝氧化膜 9.4.4–9.4.5、镀锌与牺牲保护 9.5.4–9.5.5、高炉五方程式 9.6.4、冰晶石/碳阳极/半反应 9.6.5 为 Supplement）。
+>
+> 真题落点：正文可核验的卷号题号有 0620/43 Oct–Nov 2025 Q3(b)（铝去除氧化膜后置换锌）、0620/43 May–June 2024 Q6(c)（镁块保护船体）、0620/43 May–June 2024 Q6(a)(iv)（加石灰石的作用）、0620/41 May–June 2024 Q6(a)(v)（高炉顶部气体）、0620/22 Oct–Nov 2024 Q26（铝电解）。其余行与 `IGCSE_Chemistry_0620_P2_P4_question_types.md` 的 T14–T15 同源，该总表未附年份题号。
 
+> **配套练习与对照。** 实验题见 `IG_CAIE_CHEMISTRY_P6_MOCK_cn.md` 的附加练习「铁生锈的条件与防护」；跨主题综合见 `IG_CHEM_EXAM_AO2_cn.md`（金属置换+氧化还原、腐蚀+氧化还原、合金结构、防锈方法对比、置换矩阵）；速查表见 `IG_CHEM_EXAM_HANDBOOK_cn.md` B.8 与 E；答题措辞见 `IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md` 11.12；Core 精简版见 `core/IG_CHEM_CAIE9_cn.md`。
+
+**Paper 1 / Paper 3（Core）题型指引。** 本库未收 Paper 1，Paper 3 仅 1 套，未据此核验 Topic 9 题型。Core 卷只考 9.1.1–9.1.2、9.2.1、9.3.1–9.3.4、9.4.1–9.4.3、9.5.1–9.5.3、9.6.1–9.6.3：比较金属与非金属通性；金属与酸/水/氧气反应；Al、Cu 用途与性质；合金定义/黄铜/不锈钢/图示/用途；反应性序列及实验排序；生锈条件与屏障法；提取方法与高炉五过程（文字）；铝土矿与电解。9.3.5、9.4.4–9.4.5、9.5.4–9.5.5、9.6.4–9.6.5 属 Supplement。
+
+---
 
 ## 附：金属与电化学关键实验操作指南
 

@@ -237,3 +237,46 @@ A student prepares copper(II) sulfate crystals from **excess copper(II) oxide** 
 - (e) Any one: crystals lost during transfer or filtration; spitting during evaporation; crystals not fully formed or still wet when weighed; etc. (1).
 
 **Marking note:** In (c), "evaporate to dryness" scores nothing — it removes water of crystallisation and leaves impurities; credit the crystalline film/point, cooling to crystallise, filtering, washing and drying steps.
+
+## Additional practice — Conditions for rusting and rust prevention (outside the 40 marks)
+
+A student uses three test tubes to investigate the conditions for rusting, each containing a clean iron nail:
+
+- Tube 1: the nail is half immersed in water and the tube is open to the air.
+- Tube 2: the nail is fully immersed in boiled water with a layer of oil on top.
+- Tube 3: the nail is in dry air with anhydrous calcium chloride in the sealed tube.
+
+(a) State the two conditions that must both be present for iron to rust. [1]
+(b) Give the name and formula of rust. [1]
+(c) Predict which nail rusts and explain why the other two do not. [2]
+(d) State the roles of the oil in tube 2 and the anhydrous calcium chloride in tube 3. [2]
+(e) Give one barrier method that prevents iron rusting and explain how it works. [1]
+
+**Answers and marks**
+- (a) Oxygen (air) and water must both be present (1; both required).
+- (b) Hydrated iron(III) oxide, Fe₂O₃·xH₂O (1).
+- (c) Tube 1 (1); in tube 1 oxygen and water are both present, whereas in tube 2 the oil layer excludes air (no oxygen) and in tube 3 anhydrous CaCl₂ absorbs water vapour (no water) (1).
+- (d) The oil layer prevents oxygen from air dissolving in the water (1); anhydrous CaCl₂ absorbs water vapour and keeps the air dry (1).
+- (e) Paint (or grease, or a plastic coating) (1); the barrier layer excludes oxygen and water so the iron cannot contact both, and rusting cannot occur (credit "excludes oxygen or water").
+
+**Marking note:** In (a), "air" alone is acceptable (air supplies oxygen); only "water" or only "oxygen" scores nothing. In (c), "tube 1 rusts most at the water–air boundary" is an acceptable part of the explanation. In (e), naming "galvanising" or "a magnesium block" alone scores nothing — that is sacrificial protection and requires zinc/magnesium to be more reactive than iron; the question asks for a barrier method.
+
+
+## Additional practice — Testing a water sample and water treatment (outside the 40 marks)
+
+A student tests a sample of water taken from a lake and looks up how a water treatment works.
+
+(a) The student adds anhydrous copper(II) sulfate powder to a small amount of the sample. State the observation and what it shows. [2]
+(b) The student also tests the sample with anhydrous cobalt(II) chloride paper. State the colour change. [1]
+(c) What else must be measured to decide whether the sample is pure water? Give the two values for pure water at standard atmospheric pressure. [2]
+(d) In water treatment, what is removed by sedimentation and filtration, by carbon, and by chlorination? [3]
+(e) Write the word equation for photosynthesis and state the two conditions needed. [2]
+
+**Answers and marks**
+- (a) The white powder turns blue (1); this shows that water is present in the sample (1). ("It is pure water" scores nothing.)
+- (b) Blue changes to pink (1).
+- (c) Measure the melting point and/or the boiling point (1); pure water melts at 0 °C and boils at 100 °C at standard atmospheric pressure (1; both values required).
+- (d) Sedimentation and filtration remove suspended solids (1); carbon removes tastes and odours (1); chlorination kills harmful microbes (1).
+- (e) carbon dioxide + water → glucose + oxygen (1); chlorophyll and light energy (1).
+
+**Marking note:** In (a), the colour change shows only that water is present, not that the sample is pure. In (c), "at standard atmospheric pressure" is required for the values to be valid. In (d), "carbon absorbs impurities" scores nothing — the answer must be tastes and odours.

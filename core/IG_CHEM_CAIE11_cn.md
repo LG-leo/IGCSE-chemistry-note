@@ -95,7 +95,8 @@ This "functional group determines properties, carbon chain affects physical prop
 
 **根据名称判断化合物类型。** 名称以 -ane 结尾的是烷烃，-ene 是烯烃，-ol 是醇，-oic acid 是羧酸；从分子式或显示式也能判断化合物类型。
 
-**Core 五种化合物的显示式。** 考纲 11.2.1 要求命名并画出 methane、ethane、ethene、ethanol 和 ethanoic acid 的显示式（显示式须画出所有原子和所有键）：
+**Core 五种化合物的显示式。** 考纲 11.2.1(a)–(d) 要求命名并画出 methane、ethane、ethene、ethanol 和 ethanoic acid 的显示式（显示式须画出所有原子和所有键）：
+**Core: displayed formulae of five compounds.** Syllabus 11.2.1(a)–(d) requires naming and drawing the displayed formulae of methane, ethane, ethene, ethanol and ethanoic acid (a displayed formula shows every atom and every bond):
 
 ~~~text
 methane
@@ -133,6 +134,90 @@ H-C-C-O-H
   |
   H
 ~~~
+
+**最多四个碳的羧酸（Supplement）。** 四种非支链羧酸的名称、分子式和结构式：
+**Carboxylic acids with up to four carbon atoms (Supplement).** Names, molecular formulae and structural formulae of the four unbranched carboxylic acids:
+
+| 名称 Name | 分子式 Molecular formula | 结构式 Structural formula |
+|---|---|---|
+| methanoic acid（甲酸） | $\text{CH}_2\text{O}_2$ (HCOOH) | HCOOH |
+| ethanoic acid（乙酸） | $\text{C}_2\text{H}_4\text{O}_2$ (CH₃COOH) | CH₃COOH |
+| propanoic acid（丙酸） | $\text{C}_3\text{H}_6\text{O}_2$ (CH₃CH₂COOH) | CH₃CH₂COOH |
+| butanoic acid（丁酸） | $\text{C}_4\text{H}_8\text{O}_2$ (CH₃CH₂CH₂COOH) | CH₃CH₂CH₂COOH |
+
+丁酸的经验式为 $\text{C}_2\text{H}_4\text{O}$。四种羧酸的显示式：
+The empirical formula of butanoic acid is $\text{C}_2\text{H}_4\text{O}$. Displayed formulae of the four acids:
+
+~~~text
+methanoic acid
+  O
+  ║
+H-C-O-H
+
+ethanoic acid
+  H O
+  | ║
+H-C-C-O-H
+  |
+  H
+
+propanoic acid
+  H H O
+  | | ║
+H-C-C-C-O-H
+  | |
+  H H
+
+butanoic acid
+  H H H O
+  | | | ║
+H-C-C-C-C-O-H
+  | | |
+  H H H
+~~~
+
+**Core：11.4–11.7 反应产物的显示式（考纲 11.2.1(e)）。** 考纲 11.2.1(e) 还要求命名并画出 **11.4–11.7 各反应的产物**的显示式。这些产物就是下面各节要考的答案，务必会画会写：
+**Core: displayed formulae of the products of the reactions in 11.4–11.7 (Syllabus 11.2.1(e)).** Syllabus 11.2.1(e) also requires naming and drawing the displayed formulae of **the products of the reactions stated in sections 11.4–11.7**. These products are exactly the answers examined in the sections that follow:
+
+~~~text
+chloromethane (氯甲烷) —— 甲烷与氯气取代（11.4）
+  H
+  |
+H-C-Cl
+  |
+  H
+
+hydrogen chloride (氯化氢) —— 甲烷与氯气取代（11.4）
+H-Cl
+
+carbon dioxide (二氧化碳) —— 烷烃、乙醇完全燃烧（11.4 / 11.6）
+O=C=O
+
+water (水) —— 烷烃、乙醇完全燃烧（11.4 / 11.6）
+  H
+  |
+H-O-H
+
+hydrogen (氢气) —— 乙酸与金属反应（11.7）
+H-H
+
+sodium ethanoate (乙酸钠) —— 乙酸与 NaOH / Na₂CO₃ 反应（11.7）
+  H O
+  | ║
+H-C-C-O-Na
+  |
+  H
+
+magnesium ethanoate (乙酸镁) —— 乙酸与 Mg 反应（11.7）
+  H   O               O   H
+  |   ║               ║   |
+H-C---C---O---Mg--O---C---C-H
+  |                       |
+  H                       H
+~~~
+
+**两种乙酸盐要写全。** 乙酸根 $\text{CH}_3\text{COO}^-$ 带一个负电荷：与 $\text{Na}^+$ 结合得 $\text{CH}_3\text{COONa}$；与 $\text{Mg}^{2+}$、$\text{Ca}^{2+}$ 结合需要**两个**乙酸根，写作 $(\text{CH}_3\text{COO})_2\text{Mg}$ 和 $(\text{CH}_3\text{COO})_2\text{Ca}$。答题时**名称和化学式都要写**（考纲 11.7.1）。
+**Write both ethanoate salts in full.** The ethanoate ion $\text{CH}_3\text{COO}^-$ carries one negative charge: with $\text{Na}^+$ it gives $\text{CH}_3\text{COONa}$; with $\text{Mg}^{2+}$ or $\text{Ca}^{2+}$ it needs **two** ethanoate ions, written $(\text{CH}_3\text{COO})_2\text{Mg}$ and $(\text{CH}_3\text{COO})_2\text{Ca}$. In an answer, write **both the name and the formula** (Syllabus 11.7.1).
 
 ## 11.3 燃料 (Fuels)
 
@@ -230,6 +315,18 @@ Although alkanes are generally unreactive, two important reactions can occur und
 Alkanes are excellent fuels because the oxidation of C—H and C—C bonds releases large amounts of energy. Complete combustion converts all carbon and hydrogen to $\text{CO}_2$ and $\text{H}_2\text{O}$:
 $$\text{C}_n\text{H}_{2n+2} + \left(\frac{3n+1}{2}\right)\text{O}_2 \rightarrow n\text{CO}_2 + (n+1)\text{H}_2\text{O}$$
 
+**Core 答题请写具体烷烃的整数方程式。** 上面的通式含分数系数，Core 考生不需要处理 $n$。考试要求写出具体烷烃的配平方程式（真题：0620/42 2025 年 5/6 月 Q6(c)）：
+**For a Core answer, write the integer equation for a named alkane.** The general equation above has a fractional coefficient, and Core candidates are not expected to handle $n$. The exam asks for the balanced equation of a specific alkane (past paper: 0620/42 May/June 2025 Q6(c)):
+
+| 烷烃 Alkane | 完全燃烧方程式 Complete combustion |
+|---|---|
+| methane 甲烷 | $\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$ |
+| ethane 乙烷 | $2\text{C}_2\text{H}_6 + 7\text{O}_2 \rightarrow 4\text{CO}_2 + 6\text{H}_2\text{O}$ |
+| propane 丙烷 | $\text{C}_3\text{H}_8 + 5\text{O}_2 \rightarrow 3\text{CO}_2 + 4\text{H}_2\text{O}$ |
+
+> **配平步骤**：先配 C，再配 H，最后配 O（数右边的 O 原子总数，再决定 $\text{O}_2$ 的系数）。
+> **Balancing order**: balance C first, then H, and finally O (count the O atoms on the right, then set the coefficient of $\text{O}_2$).
+
 ### 11.4.3 与氯气的取代反应 (Substitution with Chlorine)
 *考纲 11.4.2（Core）*
 
@@ -298,8 +395,35 @@ $$\text{C}_n\text{H}_{2n+2} \rightarrow \text{C}_n\text{H}_{2n} + \text{H}_2$$
 This is an important and practical test, and the chemical principle behind it is worth understanding in depth.
 **操作**：向待测物质中加入**橙红色/红棕色**的**溴水 (Bromine Water, $\text{Br}_2(aq)$)**。
 **Procedure**: Add **orange-red/reddish-brown** **bromine water ($\text{Br}_2(aq)$)** to the substance being tested.
-**烷烃（饱和）**：不发生反应，溴水的橙色不褪。但溴在烷烃中的溶解度大于在水中，会被**萃取**进有机层，使有机层呈橙红色、水层颜色变浅。
-**Alkane (saturated)**: No reaction occurs, so the orange colour of the bromine water does not fade. Bromine is, however, more soluble in the alkane than in water, so it is **extracted** into the organic layer, which turns orange-red while the aqueous layer becomes paler.
+
+**考试标准答案（照此写）**：
+**Exam answer (write it this way)**:
+
+| 待测物 | 现象 | 结论 |
+|---|---|---|
+| 烷烃（饱和） | **无颜色变化**，溴水保持橙红色 | 饱和 |
+| 烯烃（不饱和） | **红棕色迅速褪去，变为无色** | 不饱和 |
+
+| Substance | Observation | Conclusion |
+|---|---|---|
+| Alkane (saturated) | **No colour change**; the bromine water stays orange-red | Saturated |
+| Alkene (unsaturated) | The **reddish-brown colour rapidly disappears**, becoming colourless | Unsaturated |
+
+> **不要写"水层变浅"。** 阅卷给分点是 "no colour change / remains orange"。写"水层颜色变浅"会被判为错误描述。
+> **Do not write "the aqueous layer becomes paler".** The mark scheme awards "no colour change / remains orange". Writing "the aqueous layer becomes paler" is marked as an incorrect description.
+
+**烷烃（饱和）**：不发生反应，溴水的橙色不褪。
+**Alkane (saturated)**: No reaction occurs, so the orange colour of the bromine water does not fade.
+
+<details>
+<summary>补充说明（不必写进答案）：溴的萃取 / Background (not for the answer): extraction of bromine</summary>
+
+溴在烷烃中的溶解度大于在水中，因此震荡后会被**萃取**进有机层，使有机层呈橙红色、水层颜色变浅。这是物理溶解，不发生化学反应，所以不属于"颜色变化"的判据。
+
+Bromine is more soluble in the alkane than in water, so after shaking it is **extracted** into the organic layer, which turns orange-red while the aqueous layer becomes paler. This is physical dissolution, not a chemical reaction, so it is not the observation the question is testing.
+
+</details>
+
 **烯烃（不饱和）**：溴水的**红棕色迅速褪去**，变为无色。
 **Alkene (unsaturated)**: The **reddish-brown colour of bromine water rapidly disappears**, becoming colourless.
 **原理**：烯烃的双键与溴分子发生**加成反应**，双键的两个碳原子各加一个溴原子，生成无色的**二溴代烷**：
@@ -497,15 +621,15 @@ Burning plastics produces **toxic gases**. Chlorine-containing plastics such as 
 |------|---------|---------|
 | **基础** | 碳的成键特性 | 4 个共价键、自连能力 → 种类无限多 |
 | **分类** | 同系列 | 烷烃→烯烃→醇→羧酸，每系列通式不同、官能团不同 |
-| **结构** | 同分异构体 | 分子式相同，连接方式不同 → 性质不同 |
+| **结构** | 同分异构体 *(Supplement)* | 分子式相同，连接方式不同 → 性质不同 |
 | **石油化学** | 分馏 + 裂化 | 利用沸点差异分离 → 用热/催化剂将长链变短链 + 烯烃 |
 | **烷烃** | 饱和，取代反应 | 取代反应（UV 光照），主要用途是燃料 |
 | **烯烃** | 不饱和，加成反应 | C=C 双键打开加成，生产醇/聚合物等 |
-| **醇** | 含 -OH 基团 | 发酵制乙醇、氧化为羧酸、酯化反应 |
-| **羧酸** | 含 -COOH 基团 | 弱酸性、酯化反应生成酯 |
-| **酯** | 水果香味 | 酯化反应（缩合反应）的产物 |
-| **聚合物** | 加成聚合 vs 缩合聚合 | 聚乙烯（加成，无副产物）vs 尼龙/聚酯（缩合，有水副产物）|
-| **天然聚合物** | 蛋白质（天然聚酰胺） | 由氨基酸单体缩合而成 |
+| **醇** | 含 -OH 基团 | 发酵制乙醇、燃烧作燃料、作溶剂。氧化为羧酸与酯化反应属 *Supplement* |
+| **羧酸** | 含 -COOH 基团 | 与金属、碱、碳酸盐反应。酯化反应生成酯属 *Supplement* |
+| **酯** *(Supplement)* | 水果香味 | 酯化反应（缩合反应）的产物 |
+| **聚合物** | 乙烯的加成聚合 | 乙烯单体聚合成聚乙烯：C=C 打开，无副产物（缩合聚合属 Supplement）|
+| **天然聚合物** *(Supplement)* | 蛋白质（天然聚酰胺） | 由氨基酸单体缩合而成 |
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 

@@ -1,4 +1,25 @@
-# TOPIC 10: Chemistry of the Environment (In-Depth Expansion)
+# TOPIC 10: Chemistry of the Environment — A Deep Dive (Full Edition)
+
+> **Section-to-syllabus map:** Section numbers in these notes are internal labels in content order and do not always match the syllabus clause numbers (e.g. internal §10.1.2 corresponds to syllabus 10.1.1); the italic label under each heading also gives the clauses covered. Core/Supplement status follows the 0620 (2026–2028) syllabus (15 Core outcomes, 3 Supplement outcomes, 18 in total).
+>
+> | Section | Syllabus clause |
+> |---|---|
+> | 10.1.1 | No separate clause (background on the molecular structure of water) |
+> | 10.1.2 | 10.1.1 (Core) |
+> | 10.1.3 | 10.1.2 (Core) |
+> | 10.1.4 | 10.1.3 (Core) |
+> | 10.1.5 | 10.1.4 / 10.1.5 / 10.1.6 (Core) |
+> | 10.1.6 | 10.1.7(a)–(c) (Core) |
+> | 10.2.1 | 10.2.2 (Core, background) |
+> | 10.2.2 | 10.2.1 (Core) |
+> | 10.2.3 | 10.2.2 (Core) |
+> | 10.2.4 | 10.1.6(d) (Core, cross-reference) |
+> | 10.3.1 | 10.3.1 (Core) |
+> | 10.3.2 | 10.3.2–10.3.3 (Core) + 10.3.7–10.3.8 (Supplement) |
+> | 10.3.3 | 10.3.7 (Supplement) |
+> | 10.3.4 | 10.3.4(a)(b) (Core) |
+> | 10.3.5 | 10.3.8 (Supplement) |
+> | 10.3.6 | 10.3.5–10.3.6 (Core) + 10.3.9 (Supplement) |
 
 ---
 
@@ -7,8 +28,6 @@
 1. **Core · Know what each piece of evidence shows.** Use colour changes to detect water and the melting point (0 °C) and/or boiling point (100 °C) to assess purity. Match each water-treatment step to what it removes.
 2. **Core · Link source, effect and response.** Name the pollutant, state its source and one relevant effect, then explain how the chosen strategy reduces that emission or effect. Learn the word equation for photosynthesis here.
 3. **Supplement · Explain the process and write the equation.** Trace the absorption, reflection and emission of thermal energy by greenhouse gases, explain how NO forms in engines and is removed, and balance the symbol equation for photosynthesis.
-
-> **Note on numbering:** Section numbers in these notes are internal numbering; the corresponding syllabus clauses are given in the italic note under each section heading.
 
 ## 10.1 Water
 
@@ -42,10 +61,24 @@ $$\text{CoCl}_2 \cdot 6\text{H}_2\text{O}(s) \xrightarrow{\Delta} \text{CoCl}_2(
 
 Thus, both substances serve as indicators for water and can also be used to detect hydrated/anhydrous states.
 
+**Core practice — testing for water.** (a) What colour change is seen when water is tested with anhydrous copper(II) sulfate? Write the formulae. (b) What colour change is seen with anhydrous cobalt(II) chloride? (c) A colourless liquid turns anhydrous copper(II) sulfate blue. Does this show that it is pure water? Why? (d) What is observed when pink CoCl₂·6H₂O is heated?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) The white powder turns blue; CuSO₄ (+ 5H₂O) → CuSO₄·5H₂O. (b) The blue solid (or blue test paper) turns pink; CoCl₂ (+ 6H₂O) → CoCl₂·6H₂O. (c) No — the colour change only shows that water is present, not that the sample contains no other dissolved impurities; purity must be judged from the melting/boiling point. (d) It turns from pink back to blue as water vapour is driven off and anhydrous CoCl₂ is regenerated.</p>
+</details>
+
 ### 10.1.3 Testing the Purity of Water
 *Syllabus 10.1.2 (Core)*
 
 **Core · Choose evidence for purity.** A sample can turn anhydrous cobalt(II) chloride from blue to pink and anhydrous copper(II) sulfate from white to blue. Both changes show that water is present. To assess purity, measure the melting point (0 °C) and/or boiling point (100 °C) at standard atmospheric pressure and compare with pure water. If a sample boils at 103 °C at that pressure, the boiling-point result gives evidence of impurity even if copper(II) sulfate turns blue. See 0620/21 May–June 2026 Q28.
+
+**Core practice — testing purity.** (a) A liquid boils at 103 °C at standard atmospheric pressure. Does this show that it is pure water? (b) What are the melting point and boiling point of pure water at standard atmospheric pressure? (c) A liquid turns anhydrous copper(II) sulfate blue and boils at 100 °C. What can be concluded?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) No. Pure water boils at 100 °C at standard atmospheric pressure; a higher boiling point indicates dissolved non-volatile impurities. (b) Melting point 0 °C; boiling point 100 °C. (c) The sample contains water and boils at the value expected for pure water at that pressure, so no impurity is detected by this test; strictly, the melting point is also checked.</p>
+</details>
 
 ### 10.1.4 Distilled Water vs Tap Water
 *Syllabus 10.1.3 (Core)*
@@ -56,6 +89,13 @@ The reasons distilled water is preferable to tap water in chemical experiments i
 1. **Avoiding interference with reactions**: Ions in tap water such as $\text{Ca}^{2+}$, $\text{Mg}^{2+}$, $\text{Cl}^-$, and $\text{HCO}_3^-$ may cause unintended side reactions with reagents
 2. **Ensuring reproducibility of results**: The composition of tap water can vary by location and time of collection; using distilled water eliminates this variable
 3. **Titration accuracy**: Tap water may contain impurities that react with the titrant
+
+**Core practice — distilled water vs tap water.** (a) Why is distilled water used in practical chemistry rather than tap water? (b) What principle does distillation use to remove impurities? (c) Does distilled water contain absolutely no other substances?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Tap water contains dissolved chemical impurities (e.g. Ca²⁺, Mg²⁺, Cl⁻, HCO₃⁻ ions, minerals and microbes) that may interfere with reactions, affect reproducibility or react with the titrant; distilled water contains fewer chemical impurities. (b) It uses the difference in boiling points: water vaporises, non-volatile impurities stay in the flask, and the vapour is condensed and collected. (c) Not absolutely; distilled water has very few impurities, but trace dissolved gases may remain.</p>
+</details>
 
 ### 10.1.5 Substances in Natural Water — Sources and Impacts
 *Syllabus 10.1.4 / 10.1.5 / 10.1.6 (Core)*
@@ -72,7 +112,7 @@ Dissolved oxygen is **essential** for aquatic ecosystems: aquatic animals (fish,
 
 **(2) Metal Compounds**
 
-Metal compounds originate from rock weathering, mineral dissolution, and industrial discharges. Certain metal ions (such as $\text{Fe}^{2+}, \text{Zn}^{2+}, \text{Mg}^{2+}$) are **essential trace elements** for enzymes in aquatic organisms and are **beneficial** for sustaining life. However, **heavy metal ions** (such as $\text{Pb}^{2+}, \text{Hg}^{2+}, \text{Cd}^{2+}$; specific ion examples are extension, optional) are **highly toxic** even at very low concentrations, posing serious risks to aquatic life and to humans through drinking water or the food chain.
+Metal compounds originate from rock weathering, mineral dissolution, and industrial discharges. Some metal compounds dissolve to provide **essential minerals** for life (e.g. $\text{Ca}^{2+}, \text{Mg}^{2+}, \text{Fe}^{2+}, \text{Zn}^{2+}$) and are **beneficial** (the precise classification as "trace elements" is extension, optional). However, **some metal compounds are toxic**: **heavy-metal ions** (such as $\text{Pb}^{2+}, \text{Hg}^{2+}, \text{Cd}^{2+}$; specific ion examples are extension, optional) are **highly toxic** even at very low concentrations, posing serious risks to aquatic life and to humans through drinking water or the food chain.
 
 **(3) Plastics**
 
@@ -87,6 +127,25 @@ Domestic sewage contains organic matter, microorganisms, and other substances. W
 Nitrates ($\text{NO}_3^-$) mainly come from agricultural **fertilisers**, while phosphates ($\text{PO}_4^{3-}$) come from fertilisers and **detergents**. Both enter rivers and lakes via surface runoff during rainfall. Plants can use them as nutrients, but the syllabus classifies them as **potentially harmful**: excessive input into water bodies triggers a serious ecological problem — **eutrophication** — leading to **deoxygenation of the water and damage to aquatic life**. However, the syllabus explicitly states that **details of the eutrophication process are not required**.
 
 According to the syllabus, only dissolved oxygen (for aquatic life) and some metal compounds (providing essential minerals for life) are **beneficial**; the **harmful** substances include toxic metal compounds, plastics, harmful microbes in sewage, and excess nitrates and phosphates (which lead to deoxygenation of water and damage to aquatic life).
+
+**The seven substances in natural water (syllabus 10.1.4(a)–(g))**
+
+| Substance | Main source | Beneficial (10.1.5) | Potentially harmful (10.1.6) |
+|---|---|---|---|
+| Dissolved oxygen (a) | Dissolves from air; photosynthesis of aquatic plants | Needed by aquatic animals for respiration | — |
+| Metal compounds (b) | Rock weathering, mineral dissolution, industrial discharge | Some provide essential minerals | Some are toxic (e.g. heavy metals) |
+| Plastics (c) | Discarded plastics | — | Harm aquatic life |
+| Sewage (d) | Domestic sewage | — | Contains disease-causing microbes |
+| Harmful microbes (e) | Sewage | — | Cause disease |
+| Nitrates (f) | Fertilisers | — | Deoxygenation of water; damage to aquatic life |
+| Phosphates (g) | Fertilisers and detergents | — | Deoxygenation of water; damage to aquatic life |
+
+**Core practice — substances in natural water.** (a) Where does dissolved oxygen in natural water come from, and why is it beneficial? (b) Which two substances cause deoxygenation when present in excess, and where does each come from? (c) Which component of sewage causes disease? (d) True or false: nitrates and phosphates in natural water are entirely harmful and have no nutritional value.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) From the air (dissolving across the water surface) and from photosynthesis by aquatic plants; aquatic animals use dissolved oxygen for respiration, so it is essential for aquatic ecosystems. (b) Nitrates (from agricultural fertilisers) and phosphates (from fertilisers and detergents). (c) Harmful microbes in sewage (bacteria, viruses, parasites) cause waterborne diseases. (d) False. Plants can take up nitrates and phosphates as nutrients, but excess amounts in water are potentially harmful (deoxygenation and damage to aquatic life); the syllabus treats them as potentially harmful but does not require the details of eutrophication.</p>
+</details>
 
 ### 10.1.6 Domestic Water Treatment — A Multi-Step Purification Process
 *Syllabus 10.1.7(a)–(c) (Core)*
@@ -103,7 +162,7 @@ Water is directed into settling tanks where the flow velocity is reduced, allowi
 
 **Purpose**: **Removal of tastes and odours**
 
-Water passes through a bed of **Activated Carbon**. Activated carbon has an extremely large **specific surface area**, and its extensive network of micropores **adsorbs** organic molecules and odour-causing compounds (a surface phenomenon). Residual chlorine is also removed at this stage, but by **reaction** with the carbon rather than by adsorption.
+Water passes through a bed of **Activated Carbon**. Activated carbon has an extremely large **specific surface area**, and its extensive network of micropores adsorbs organic molecules and odour-causing compounds through **physical adsorption** — a surface phenomenon. Residual chlorine is also removed at this stage, but by **reaction** with the carbon rather than by adsorption.
 
 **Step 3: Chlorination**
 
@@ -116,6 +175,13 @@ $$\text{Cl}_2(aq) + \text{H}_2\text{O}(l) \rightleftharpoons \text{HCl}(aq) + \t
 The chlorine species formed in the water, mainly hypochlorous acid ($\text{HOCl}$), kills bacteria, viruses and other pathogens, so chlorination is the step that makes the drinking water microbiologically safe.
 
 **Choose a treatment from the problem.** Use sedimentation and filtration for suspended solids, activated carbon for tastes and odours, and chlorination to kill harmful microbes. To assess whether a liquid is pure water, compare its melting point (0 °C) and/or boiling point (100 °C) with pure water at standard atmospheric pressure. Anhydrous copper(II) sulfate turning blue shows that water is present.
+
+**Core practice — domestic water treatment.** Match each problem to a treatment step: (1) suspended solids such as sand; (2) unpleasant taste and odour; (3) disease-causing microbes. Steps: A sedimentation and filtration; B activated carbon; C chlorination. Then answer: (4) Why can activated carbon remove odours? (5) What is the effective disinfecting species formed in chlorinated water?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1)—A; (2)—B; (3)—C. (4) Activated carbon has an extremely large specific surface area and many micropores, so it adsorbs odour-causing molecules onto its surface by physical adsorption. (5) Hypochlorous acid (HOCl), formed when chlorine or sodium hypochlorite reacts with water.</p>
+</details>
 
 ---
 
@@ -140,6 +206,13 @@ Nitrates (e.g., $\text{NaNO}_3, \text{NH}_4\text{NO}_3$) supply $\text{NO}_3^-$ 
 
 **Ammonium nitrate ($\text{NH}_4\text{NO}_3$)** is one of the most ideal nitrogen fertilisers because it simultaneously provides two forms of nitrogen — ammonium nitrogen ($\text{NH}_4^+$) and nitrate nitrogen ($\text{NO}_3^-$) — with a nitrogen content as high as 35% (35% is extension, optional).
 
+**Core practice — nitrogen fertilisers.** (a) Which two types of fertiliser does the syllabus name? (b) Which ions do ammonium salts and nitrates supply? (c) Why is ammonium nitrate described as a "double" nitrogen fertiliser?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Ammonium salts and nitrates. (b) Ammonium salts supply NH₄⁺; nitrates supply NO₃⁻. (c) Ammonium nitrate, NH₄NO₃, contains both NH₄⁺ and NO₃⁻ — two absorbable forms of nitrogen — with a high nitrogen content.</p>
+</details>
+
 ### 10.2.3 NPK Fertilisers
 *Syllabus 10.2.2 (Core)*
 
@@ -150,6 +223,13 @@ Nitrates (e.g., $\text{NaNO}_3, \text{NH}_4\text{NO}_3$) supply $\text{NO}_3^-$ 
 - **K** sources: potassium salts (e.g., potassium chloride $\text{KCl}$, potassium sulfate $\text{K}_2\text{SO}_4$)
 
 NPK fertiliser packaging is often labelled with three numbers (e.g. **15-15-15**) giving the relative amounts of N, P and K. (The P₂O₅ / K₂O convention used on the label is not required.)
+
+**Core practice — NPK fertilisers.** (a) Which elements do N, P and K stand for? (b) Why do NPK fertilisers improve plant growth? Summarise the role of each element in one line. (c) What does a 15-15-15 label mean?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) N = nitrogen, P = phosphorus, K = potassium. (b) All three are essential macronutrients for plant growth: N for proteins, chlorophyll and nucleic acids; P for ATP, nucleic acids and cell membranes; K for enzyme action and water regulation — together they improve growth. (c) It gives the relative amounts of N, P and K (not exact percentages; the P₂O₅/K₂O convention is not required).</p>
+</details>
 
 ### 10.2.4 Environmental Issues with Fertilisers
 *Syllabus 10.1.6(d) (Core, cross-reference)*
@@ -176,6 +256,13 @@ The atmosphere is a mixture of many gases. The composition of **clean, dry air**
 Carbon dioxide accounts for approximately 0.04% by volume (and varies slightly over time); the remainder is mainly noble gases.
 
 Among these, oxygen ($\text{O}_2$) is the most crucial reactive component, supporting combustion and aerobic respiration.
+
+**Core practice — composition of clean, dry air.** (a) What are the approximate percentages by volume of N₂ and O₂ in clean, dry air? (b) What makes up most of the remaining 1%? (c) Why is the air described as "clean, dry"? Which two variable components does real air also contain?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) N₂ ≈ 78% and O₂ ≈ 21% by volume. (b) Noble gases (mainly Ar, ≈0.9%) and CO₂ (≈0.04%). (c) "Clean, dry" excludes pollutants and water vapour; real air also contains water vapour (variable with place and weather) and pollutants.</p>
+</details>
 
 ### 10.3.2 Air Pollutants — Sources and Chemical Mechanisms
 *Syllabus 10.3.2 / 10.3.3 (Core) + 10.3.7(a) / 10.3.8 (Supplement)*
@@ -273,6 +360,24 @@ Nitric acid falls with rain as a component of **acid rain**. Acid rain can have 
 
 **Strategies**: using low-sulfur fuels and flue gas desulfurisation with calcium oxide (see 10.3.4).
 
+**Six air pollutants at a glance (syllabus 10.3.2–10.3.3)**
+
+| Pollutant | Source | Adverse effect |
+|---|---|---|
+| CO₂ | **Complete** combustion of carbon-containing fuels | Greenhouse gas → global warming → climate change |
+| CO | **Incomplete** combustion of carbon-containing fuels | Toxic gas |
+| Particulates | **Incomplete** combustion of carbon-containing fuels | Increased risk of respiratory problems and cancer |
+| CH₄ | Decomposition of vegetation; waste gases from digestion in animals | Greenhouse gas → global warming → climate change |
+| Oxides of nitrogen (NOₓ) | Car engines (high temperature) | Acid rain, photochemical smog, respiratory problems |
+| SO₂ | Combustion of fossil fuels containing sulfur compounds | Acid rain |
+
+**Core practice — sources and effects of pollutants.** Match each source to its pollutant(s): (1) incomplete combustion of carbon-containing fuels; (2) high temperature in car engines; (3) combustion of sulfur-containing fossil fuels; (4) decomposition of organic waste in landfill. Pollutants: A oxides of nitrogen; B carbon monoxide and particulates; C sulfur dioxide; D methane. Then state: (5) the environmental problem caused by both sulfur dioxide and oxides of nitrogen; (6) two effects of oxides of nitrogen other than acid rain; (7) why carbon monoxide is toxic.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1)—B; (2)—A; (3)—C; (4)—D. (5) Acid rain. (6) Photochemical smog and respiratory problems. (7) It binds to haemoglobin and reduces the oxygen-carrying capacity of blood (extension explanation; the syllabus only requires "toxic gas").</p>
+</details>
+
 ---
 
 ### 10.3.3 Detailed Mechanism of the Greenhouse Effect
@@ -299,6 +404,13 @@ The molecular structures of greenhouse gases ($\text{CO}_2, \text{CH}_4$, etc.) 
 (Extension, optional) Expressed as an energy balance: at equilibrium the energy absorbed by the Earth equals the energy it radiates to space, and this balance fixes the surface temperature. Increasing greenhouse gas concentrations **reduce the net heat radiation to space**, so the balance is restored only at a **higher surface temperature** — the Earth warms until the outgoing radiation again matches the incoming energy.
 
 $\text{CO}_2$ is a **linear triatomic molecule**; a $\text{CH}_4$ molecule absorbs infrared radiation even more strongly, although its atmospheric concentration is much lower than that of $\text{CO}_2$.
+
+**Supplement practice — mechanism of the greenhouse effect.** Using the two points limited by the syllabus, describe how CO₂ and CH₄ cause global warming: (a) the absorption, reflection and emission of thermal energy; (b) reducing thermal energy loss to space. Also explain why greenhouse gases are transparent to short-wave radiation but not to long-wave radiation.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Short-wave radiation from the Sun passes through the atmosphere to the surface; the surface absorbs it, warms up and emits long-wave infrared radiation. CO₂ and CH₄ molecules absorb this infrared radiation (thermal energy) and re-emit/reflect it in all directions, some of it back towards the surface. Less thermal energy is therefore lost to space, so the average temperature rises — global warming. Short-wave radiation is not effectively absorbed by these molecules, whereas long-wave infrared matches their vibrational energy levels and is strongly absorbed.</p>
+</details>
 
 ### 10.3.4 Strategies for Addressing Environmental Issues
 *Syllabus 10.3.4(a)(b) (Core)*
@@ -356,6 +468,13 @@ $$\text{CaO}(s) + \text{SO}_2(g) \rightarrow \text{CaSO}_3(s)$$
 
 The resulting **calcium sulfite ($\text{CaSO}_3$)** is further oxidised to **calcium sulfate ($\text{CaSO}_4$)**, i.e., **gypsum** — which can be used to produce plasterboard for construction, achieving resource utilisation of waste material (further oxidation and gypsum use are extension, optional).
 
+**Core practice — strategies to reduce pollution.** Classify each strategy as addressing climate change (slowing global warming) or acid rain: (1) planting trees; (2) reduction in livestock farming; (3) decreasing use of fossil fuels; (4) using hydrogen, wind and solar energy; (5) catalytic converters in vehicles; (6) low-sulfur fuels; (7) flue gas desulfurisation with CaO in coal-fired power stations. Then write (8) the equation for (7) and (9) the role of CaO.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1)–(4) address climate change; (5)–(7) address acid rain. (8) CaO(s) + SO₂(g) → CaSO₃(s) (further oxidised to CaSO₄). (9) CaO (a basic oxide) reacts with SO₂ and fixes the sulfur as solid calcium sulfite/sulfate, reducing SO₂ emissions.</p>
+</details>
+
 ### 10.3.5 Detailed Mechanism of Nitrogen Oxide Formation and Catalytic Converter Reactions
 *Syllabus 10.3.8 (Supplement)*
 
@@ -374,6 +493,13 @@ In this reaction:
 
 **Link the source to the converter products.** Incomplete combustion of hydrocarbons produces toxic CO. In a hot engine, nitrogen and oxygen in the air react to form NO. In the catalytic converter, CO reacts with NO to form CO₂ and N₂. Two effects of nitrogen oxides besides acid rain are photochemical smog and respiratory problems.
 
+**Supplement practice — NOₓ and catalytic converters.** (a) Explain how NO forms in a car engine. (b) Write the balanced equation for the reaction between CO and NO in a catalytic converter, and state which substance is oxidised and which is reduced. (c) Which two other types of exhaust substance does a catalytic converter remove?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) The very high temperature in the engine makes N₂ and O₂ from the air combine directly: N₂(g) + O₂(g) → 2NO(g); NO is further oxidised to NO₂ in air. (b) 2CO + 2NO → 2CO₂ + N₂; CO is oxidised to CO₂ and NO is reduced to N₂. (c) Unburnt hydrocarbons (oxidised to CO₂ and H₂O) and CO (oxidised to CO₂).</p>
+</details>
+
 ### 10.3.6 Photosynthesis — The Key Link in the Carbon Cycle
 *Syllabus 10.3.5 / 10.3.6 (Core) + 10.3.9 (Supplement)*
 
@@ -390,6 +516,13 @@ $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{\text{chlorophyll, light energ
 In photosynthesis, plants use light energy absorbed by chlorophyll to convert carbon dioxide and water into glucose and oxygen.
 
 This is a **highly endothermic** reaction (extension, optional), with energy supplied by sunlight.
+
+**Practice — photosynthesis (Core word equation, Supplement symbol equation).** (a) Write the word equation for photosynthesis and name the two conditions needed. (b) Write the balanced symbol equation. (c) Explain how you would check that the equation is balanced. (d) Which product of photosynthesis is released into the air, and why does this matter for the carbon cycle?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) carbon dioxide + water → glucose + oxygen; the reaction needs chlorophyll and light energy. (b) 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. (c) Count atoms on both sides: 6 C, 12 H and 18 O on each side (6CO₂ gives 6 C and 12 O; 6H₂O gives 12 H and 6 O; glucose uses 6 C, 12 H and 6 O, and 6O₂ uses the remaining 12 O). (d) Oxygen is released; photosynthesis removes CO₂ from the atmosphere and locks the carbon into glucose, so it is the main process that removes carbon dioxide from the air.</p>
+</details>
 
 ## Paper 2 / Paper 4 Question Types
 

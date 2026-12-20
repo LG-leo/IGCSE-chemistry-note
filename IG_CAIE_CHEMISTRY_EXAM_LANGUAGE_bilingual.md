@@ -448,7 +448,7 @@ Step 3 说明结果：产率↑/↓、颜色变化、浓度变化
 - **先答熟悉的**：大题内部按小题顺序做，卡住 2 分钟直接跳
 - **复查单位**：最后 2 分钟专查计算题单位和小数点
 
-## C.11 MS 措辞对照（真题给分表实证 · Topic 1–8）
+## C.11 MS 措辞对照（真题给分表实证 · Topic 1–10）
 
 > 下表每行都来自一套已公布 Mark Scheme 的**原始给分表**。凡笔记正文与本表用词冲突，**以本表为准**——因为判卷按这张表给分。
 
@@ -580,6 +580,56 @@ Step 3 说明结果：产率↑/↓、颜色变化、浓度变化
 | 预测其他第 VII 族元素 | down the group: `solid`, `darker`, `denser`, `less reactive / weaker oxidising agent` | 8.3.4（Core） |
 | 过渡元素性质 | transition metals: `high density`, `high melting point`, `coloured compounds`, `act as catalysts` (elements and compounds)；variable oxidation numbers e.g. `Fe²⁺ / Fe³⁺`, `iron(II)` and `iron(III)` | 8.4.1（Core）；8.4.2（Supp） |
 | 稀有气体 | Group VIII；`unreactive`, `monatomic gases`；explain: `full outer shell` (He `2` electrons, others `8`), neither lose nor gain electrons readily | 8.5.1（Core） |
+
+### 11.12 金属（9.1–9.6）
+
+> 按考纲表述与常见给分点整理，未逐条标真题出处。
+
+| 设问 | 应写到的表述 | 对应条款 |
+|---|---|---|
+| 金属与非金属通性对比 | metals: `good conductors of heat and electricity`, `malleable and ductile`, `high melting and boiling points`；non-metals: `poor conductors`, `brittle`, low melting points for molecular non-metals | 9.1.1（Core） |
+| 金属与稀酸 | `acid + metal → salt + hydrogen`；`bubbles` / `effervescence`；Mg, Zn, Fe react; Cu, Ag, Au `below hydrogen` do not react | 9.1.2(a)、9.4.2(c)（Core） |
+| 金属与冷水/蒸汽 | K, Na, Ca + cold water → `metal hydroxide + hydrogen`；K/Na `vigorous`, Ca `less vigorous`；Mg + steam → `magnesium oxide + hydrogen` | 9.1.2(b)、9.4.2(a)(b)（Core） |
+| 金属与氧气 | metal + oxygen → `metal oxide`；copper `turns black` forming `CuO`；gold does not react | 9.1.2(c)（Core） |
+| 金属用途与性质 | aluminium in aircraft — `low density`；overhead cables — `low density and good electrical conductivity`；food containers — `resistance to corrosion`；copper wiring — `good electrical conductivity and ductility` | 9.2.1（Core） |
+| 合金定义与成分 | alloy = `mixture of a metal with other elements`；brass = `copper and zinc`；stainless steel = `iron with chromium, nickel, carbon` | 9.3.1（Core） |
+| 合金性质与用途 | alloys `harder and stronger`, `more useful`；stainless steel in cutlery — `hard` and `resistant to rusting`；identified from diagram by `different-sized atoms` | 9.3.2–9.3.4（Core） |
+| 合金更硬的原因 | different-sized atoms `disrupt the layers` so layers `cannot slide over each other` | 9.3.5（Supp） |
+| 反应性序列与排序 | `K > Na > Ca > Mg > Al > C > Zn > Fe > H > Cu > Ag > Au`；if A displaces B → A is `more reactive`；blank = `not tested` | 9.4.1、9.4.3（Core） |
+| 置换与相对反应性 | more reactive metal `displaces` less reactive metal from its salt solution；`tendency to form positive ions`；Mg > Zn > Fe > Cu > Ag | 9.4.4（Supp） |
+| 铝的表观不活泼 | `dense layer of aluminium oxide`；`prevents contact` with air and water；after removing the layer aluminium reacts / displaces Zn²⁺ | 9.4.5（Supp） |
+| 生锈条件与产物 | requires `both oxygen and water`；product `hydrated iron(III) oxide`, `Fe₂O₃·xH₂O` | 9.5.1（Core） |
+| 屏障法 | `painting`, `greasing`, `coating with plastic`；`excludes oxygen or water` | 9.5.2–9.5.3（Core） |
+| 镀锌与牺牲保护 | zinc is `more reactive than iron`；`loses electrons preferentially`；`sacrificial protection`；`Zn → Zn²⁺ + 2e⁻`；electrons flow to iron | 9.5.4–9.5.5（Supp） |
+| 高炉炼铁 | coke `burns to provide heat` and `CO₂`；`C + CO₂ → 2CO`；`Fe₂O₃ + 3CO → 2Fe + 3CO₂`；limestone `thermal decomposition` to CaO；`CaO + SiO₂ → CaSiO₃` slag；Core: `symbol equations not required` | 9.6.2、9.6.4（Core/Supp） |
+| 铝的电解提取 | ore `bauxite`；extracted by `electrolysis`；`cryolite lowers the melting point`；cathode `Al³⁺ + 3e⁻ → Al`；anode `2O²⁻ → O₂ + 4e⁻`；carbon anodes `replaced` because O₂ reacts with carbon to form CO₂ | 9.6.3、9.6.5（Core/Supp） |
+
+---
+
+---
+
+### 11.13 环境化学（10.1–10.3）
+
+> 按考纲表述与常见给分点整理，未逐条标真题出处。
+
+| 设问 | 应写到的表述 | 对应条款 |
+|---|---|---|
+| 检验水 | anhydrous copper(II) sulfate `white → blue`；anhydrous cobalt(II) chloride `blue → pink`；both are `hydration` colour changes | 10.1.1（Core） |
+| 检验水的纯度 | `melting point 0 °C` and/or `boiling point 100 °C` at standard atmospheric pressure；a colour change only shows `water is present`, not purity | 10.1.2（Core） |
+| 蒸馏水 vs 自来水 | distilled water `contains fewer chemical impurities`；so it does not interfere with reactions | 10.1.3（Core） |
+| 天然水中的物质 | `dissolved oxygen`, `metal compounds`, `plastics`, `sewage`, `harmful microbes`, `nitrates from fertilisers`, `phosphates from fertilisers and detergents` | 10.1.4（Core） |
+| 有益物质 | dissolved oxygen `for aquatic life`；some metal compounds `provide essential minerals for life` | 10.1.5（Core） |
+| 有害物质 | some metal compounds are `toxic`；plastics `harm aquatic life`；sewage contains `harmful microbes which cause disease`；nitrates and phosphates `lead to deoxygenation of water and damage to aquatic life`；`details of eutrophication are not required` | 10.1.6（Core） |
+| 自来水处理 | `sedimentation and filtration` remove solids；`carbon` removes tastes and odours；`chlorination` kills microbes | 10.1.7（Core） |
+| 肥料 | `ammonium salts and nitrates` are used as fertilisers；NPK supplies `nitrogen, phosphorus and potassium` for `improved plant growth` | 10.2.1–10.2.2（Core） |
+| 洁净干燥空气 | approximately `78% nitrogen`, `21% oxygen`, remainder `noble gases and carbon dioxide` | 10.3.1（Core） |
+| 污染物来源 | CO₂ from `complete combustion`；CO and particulates from `incomplete combustion`；CH₄ from `decomposition of vegetation` and `waste gases from digestion in animals`；NOₓ from `car engines`；SO₂ from `combustion of fossil fuels containing sulfur compounds` | 10.3.2（Core） |
+| 污染物影响 | CO₂ and CH₄ → `increased global warming` → `climate change`；CO is a `toxic gas`；particulates → `increased risk of respiratory problems and cancer`；NOₓ → `acid rain, photochemical smog and respiratory problems`；SO₂ → `acid rain` | 10.3.3（Core） |
+| 应对策略 | climate change: `planting trees`, `reduction in livestock farming`, `decreasing use of fossil fuels`, `increasing use of hydrogen and renewable energy`；acid rain: `catalytic converters`, `low-sulfur fuels`, `flue gas desulfurisation with calcium oxide` | 10.3.4（Core） |
+| 光合作用（文字） | `carbon dioxide + water → glucose + oxygen`；`in the presence of chlorophyll` and `using energy from light` | 10.3.5–10.3.6（Core） |
+| 温室效应机制 | CO₂ and CH₄ `absorb, reflect and emit thermal energy`；`less thermal energy is lost to space` | 10.3.7（Supp） |
+| 氮氧化物与催化转化器 | N₂ + O₂ → 2NO at `high temperature` in the engine；`2CO + 2NO → 2CO₂ + N₂`；CO is `oxidised`, NO is `reduced` | 10.3.8（Supp） |
+| 光合作用（符号） | `6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂` | 10.3.9（Supp） |
 
 ---
 

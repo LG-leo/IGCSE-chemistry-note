@@ -1,4 +1,26 @@
-# TOPIC 9: Metals — A Deep Dive
+# TOPIC 9: Metals — Core Essentials
+
+> **Scope:** This file shares its internal section numbers with the full edition (`supplement/IG_CHEM_CAIE9_en.md`) and includes only the **Core** outcomes of the 0620 (2026–2028) syllabus (9.1.1–9.1.2, 9.2.1, 9.3.1–9.3.4, 9.4.1–9.4.3, 9.5.1–9.5.3, 9.6.1–9.6.3 — 16 outcomes). The omitted sections — §9.1.1 (metallic-bonding background), the different-sized-atom explanation in §9.3.2 (Supp 9.3.5), displacement relative reactivity in §9.4.2 (Supp 9.4.4), §9.4.3 (aluminium oxide layer, Supp 9.4.5), §9.5.3–9.5.4 (galvanising and sacrificial protection, Supp 9.5.4–9.5.5), the five equations in §9.6.2 (Supp 9.6.4) and cryolite/carbon anodes/half-equations in §9.6.3 (Supp 9.6.5) — are all Supplement or extension. Gaps in numbering do not mean missing content; see the full edition.
+>
+> **Section-to-syllabus map:**
+>
+> | Section | Syllabus clause |
+> |---|---|
+> | 9.1.2–9.1.4 | 9.1.1(a)–(d) (Core) |
+> | 9.1.5–9.1.7 | 9.1.2(a)–(c) (Core) + 9.4.2(a)–(c) (Core) |
+> | 9.2 | 9.2.1(a)–(d) (Core) |
+> | 9.3.1 | 9.3.1(a)(b) (Core) |
+> | 9.3.2 | 9.3.2 (Core) |
+> | 9.3.3 | 9.3.1(a)(b) / 9.3.3 (Core) |
+> | 9.3.4 | 9.3.4 (Core) |
+> | 9.4.1 | 9.4.1 (Core) |
+> | 9.4.2 | 9.4.3 (Core) |
+> | 9.5.1 | 9.5.1 (Core) |
+> | 9.5.2 | 9.5.2–9.5.3 (Core) |
+> | 9.6.1 | 9.6.1 (Core) |
+> | 9.6.2 | 9.6.2(a)–(e) (Core) |
+> | 9.6.3 | 9.6.3 (Core) |
+> | Appendices A–D | AO3 practicals; B and C are Core; A and D are extension |
 
 ---
 
@@ -7,12 +29,12 @@
 1. **Core · Start with properties and observations.** Link each use to the relevant property. Learn the reactivity series with carbon and hydrogen as reference points. Compare reactions only under comparable conditions.
 2. **Core · Explain where materials come from and how they are protected.** Describe what each blast furnace stage does, and distinguish the oxygen-and-water conditions for rusting from barrier methods.
 
-> **Note on numbering:** Section numbers in these notes are internal numbering; the corresponding syllabus clauses are given in the italic note under each section heading.
-
 ## 9.1 Properties of Metals and Non-Metals
 
 ### 9.1.2 A Unified Explanation of Thermal and Electrical Conductivity
 *Syllabus 9.1.1(a)(b) (Core)*
+
+> **Scope note (Core):** The metallic-bonding (delocalised-electron) model is Supplement (full edition §9.1.1, Topic 2 §2.7). Core 9.1.1 requires only a **comparison** of thermal conductivity, electrical conductivity, malleability/ductility and melting/boiling points of metals and non-metals; the electron explanation here is for understanding and its detail is not needed in answers.
 
 **Electrical Conductivity**: Under an applied electric field, **delocalized electrons** in the metal can flow directionally, forming an electric current. Delocalized electrons are therefore called an "electron gas" or "free electron gas."
 
@@ -48,8 +70,17 @@ In sharp contrast:
 
 **Boiling points** follow the same pattern: metals generally have high boiling points, whereas molecular non-metals have low ones.
 
-### 9.1.5 Reactions with Dilute Acids — Manifestation of Ionization Tendency
+**Core practice — general physical properties of metals and non-metals.** (a) Compare metals and non-metals in terms of thermal conductivity, electrical conductivity, malleability/ductility and melting/boiling points. (b) Why can a metal be drawn into a wire while sulfur (S₈) shatters when hit? (c) Is graphite an exception to "non-metals do not conduct"?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Metals are good thermal and electrical conductors, malleable and ductile, generally with high melting/boiling points; non-metals are usually poor conductors and brittle, with low melting/boiling points for molecular non-metals (e.g. I₂, S₈) and very high ones for giant covalent non-metals (e.g. diamond). (b) Metal layers slide without breaking the metallic bond, so the metal deforms; molecular sulfur has only weak forces between molecules, so it shatters. (c) Yes — graphite has delocalised electrons within its layers and conducts both heat and electricity.</p>
+</details>
+
+### 9.1.5 Reactions with Dilute Acids — Manifestation of Ionisation Tendency
 *Syllabus 9.1.2(a) / 9.4.2(c) (Core)*
+
+> **Scope note (Core):** Half-equations and the redox explanation are extension (Topic 4 Supplement); Core only requires describing the observations and products of metals with dilute acids and explaining them using the reactivity series.
 
 The reaction of metals with dilute acids (e.g., dilute HCl, dilute $\text{H}_2\text{SO}_4$) is fundamentally a **redox reaction**:
 
@@ -61,7 +92,7 @@ Whether this reaction can occur depends entirely on the metal's position in the 
 
 From a thermodynamic perspective, the driving force comes from the combination of two half-reactions:
 
-**Oxidation half-reaction** (metal is oxidized): $$\text{M}(s) \rightarrow \text{M}^{n+}(aq) + ne^-$$
+**Oxidation half-reaction** (metal is oxidised): $$\text{M}(s) \rightarrow \text{M}^{n+}(aq) + ne^-$$
 
 **Reduction half-reaction** ($\text{H}^+$ is reduced): $$2\text{H}^+(aq) + 2e^- \rightarrow \text{H}_2(g)$$
 
@@ -127,6 +158,13 @@ $$2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$$
 
 - **Extremely unreactive metals** (Au; Pt is extension, optional): Do not react with oxygen even at high temperatures
 
+**Core practice — chemical reactions of metals.** (a) Write the general equation for K, Na and Ca with cold water and compare their vigour. (b) What are the products when magnesium reacts with steam? (c) Which of Mg, Zn, Fe, Cu, Ag and Au do not react with dilute hydrochloric acid? (d) What is seen when copper is heated in oxygen, and what is formed? What about gold?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) 2M + 2H₂O → 2MOH + H₂; K and Na are vigorous, Ca is gentler (bubbles, solid dissolves, alkaline solution). (b) MgO and H₂. (c) Cu, Ag and Au (below hydrogen). (d) Copper turns black, forming CuO; gold does not react with oxygen even at high temperature.</p>
+</details>
+
 ---
 
 ## 9.2 Uses of Metals in Terms of Their Physical Properties
@@ -136,6 +174,13 @@ $$2\text{Cu} + \text{O}_2 \xrightarrow{\Delta} 2\text{CuO}$$
 - **Aluminium — overhead electrical cables**: because of its **low density** and **good electrical conductivity**.
 - **Aluminium — food containers**: because of its **resistance to corrosion**.
 - **Copper — electrical wiring**: because of its **good electrical conductivity** and **ductility**.
+
+**Core practice — matching uses to properties.** Match each use to its main property: (1) aircraft; (2) overhead electrical cables; (3) food containers; (4) copper electrical wiring. Properties: A low density; B low density and good electrical conductivity; C resistance to corrosion; D good electrical conductivity and ductility.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1)—A; (2)—B; (3)—C; (4)—D. Aluminium resists corrosion because its surface oxide layer protects the metal.</p>
+</details>
 
 ---
 
@@ -176,6 +221,13 @@ A diagram of a metal or alloy shows the atoms as circles packed in layers. Two f
 
 So when a question shows several lattice diagrams, the alloy is the one with **more than one size of atom** (and a disrupted, less regular pattern); the pure metal is the one with a single size of atom in neat layers.
 
+**Core practice — alloys.** (a) Which elements make up brass and stainless steel? (b) Why is stainless steel suitable for cutlery? (c) In a diagram the atoms are of different sizes and irregularly arranged. Is it a pure metal or an alloy? (d) True or false: an alloy is a compound with a fixed composition ratio.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Brass = copper + zinc; stainless steel = iron with chromium, nickel, carbon and other elements. (b) It is hard and resistant to rusting. (c) An alloy. (d) False; an alloy is a mixture and does not have a fixed stoichiometric ratio.</p>
+</details>
+
 ---
 
 ## 9.4 The Reactivity Series — Principles and Deep Explanations
@@ -186,6 +238,13 @@ So when a question shows several lattice diagrams, the alloy is the one with **m
 $$\text{K} > \text{Na} > \text{Ca} > \text{Mg} > \text{Al} > \text{C} > \text{Zn} > \text{Fe} > \text{H} > \text{Cu} > \text{Ag} > \text{Au}$$
 
 It is notable that **carbon (C)** and **hydrogen (H)** are also included. Carbon is not a metal but serves as an important **reducing agent** in metal extraction; hydrogen provides the reference line for determining whether a metal can react with acids.
+
+**Core practice — the reactivity series.** (a) Write the reactivity series from most to least reactive, including carbon and hydrogen. (b) Predict whether each reaction occurs: Cu with dilute HCl; Zn with CuSO₄ solution; Mg with ZnSO₄ solution. (c) What reference roles do C and H play in the series?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) K > Na > Ca > Mg > Al > C > Zn > Fe > H > Cu > Ag > Au. (b) Cu does not react with dilute hydrochloric acid; Zn displaces Cu from CuSO₄ solution; Mg displaces Zn from ZnSO₄ solution. (c) Carbon marks the extraction boundary: metals above C need electrolysis, oxides of metals below C can be reduced by carbon. Hydrogen marks whether a metal reacts with acids to release hydrogen.</p>
+</details>
 
 ### 9.4.2 Deducing Reactivity from Experimental Results
 *Syllabus 9.4.3 (Core)*
@@ -200,29 +259,26 @@ It is notable that **carbon (C)** and **hydrogen (H)** are also included. Carbon
 
 X displaces Y and Y displaces Z, so X > Y > Z. These two results suffice even though X was never tested with Z. Use soluble salts and comparable conditions.
 
+**Core practice — deducing reactivity from results.** Results: A displaces B from a solution of B's salt; B displaces C from a solution of C's salt; C does not displace A from a solution of A's salt. (a) Place A, B and C in order of reactivity and explain. (b) Can a blank (“—”) in the results table be taken as "no reaction"? (c) Why use soluble salts and comparable conditions?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) A > B > C: A displaces B, so A is more reactive than B; B displaces C, so B is more reactive than C. (b) No; a blank or “—” means the experiment was not done, not that no reaction occurs. (c) Soluble salts ensure contact between the metal and the metal ions, and comparable conditions (temperature, concentration, surface area) make the comparison fair.</p>
+</details>
+
 ## 9.5 Corrosion of Metals and Its Prevention
 *Syllabus 9.5.1 / 9.5.2 / 9.5.3 (Core)*
 
 **Core.** Iron and steel need both oxygen and water to rust, forming hydrated iron(III) oxide ($\text{Fe}_2\text{O}_3\cdot x\text{H}_2\text{O}$). Paint, grease and plastic coatings act as barriers to oxygen or water.
 
-### 9.5.1 Optional background · The Electrochemical Mechanism of Rusting
-*Syllabus 9.5.1 (Core); electrochemical mechanism is extension, optional*
+### 9.5.1 The Conditions for Rusting and Its Product
+*Syllabus 9.5.1 (Core)*
 
-**Rusting** specifically refers to the corrosion of iron and steel, which is fundamentally different from corrosion of other metals (such as copper turning green or aluminum forming an oxide layer). Rust has a loose, porous, water-absorbing structure that **cannot protect the underlying metal**; instead, it continuously absorbs moisture and oxygen, allowing corrosion to spread progressively inward.
+Iron and steel rust only when **oxygen** (from air) and **water** are both present, forming **hydrated iron(III) oxide** (rust), $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$ ($x$ varies with humidity). Rust is loose, porous and absorbs water, so it does not protect the metal beneath; corrosion continues.
 
-Rusting is an **electrochemical process**: where oxygen and water are both present on an iron surface, iron loses electrons at an anodic site ($\text{Fe} \rightarrow \text{Fe}^{2+} + 2e^-$) while oxygen and water gain them at a cathodic site ($\text{O}_2 + 2\text{H}_2\text{O} + 4e^- \rightarrow 4\text{OH}^-$). The $\text{Fe}^{2+}$ then gives $\text{Fe}(\text{OH})_2$, which is oxidised further:
+**Both conditions are required.** Iron objects stay rust-free in a completely dry desert, and iron fully immersed in deoxygenated water does not rust either; corrosion is most severe where water and air meet.
 
-$$4\text{Fe}(\text{OH})_2(s) + \text{O}_2(g) + 2\text{H}_2\text{O}(l) \rightarrow 4\text{Fe}(\text{OH})_3(s)$$
-
-The $\text{Fe}(\text{OH})_3$ then gradually loses water, giving rust:
-
-Rust is **hydrated iron(III) oxide**, and its formula can be written as $\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$, where $x$ is variable (dependent on environmental humidity), typically between 1 and 3.
-
-Rusting requires **two conditions to be met simultaneously** (iron is the reactant, not a condition):
-1. **Oxygen** (from air)
-2. **Water** (liquid water or water vapor in high-humidity environments)
-
-None can be omitted. This explains why iron objects can remain rust-free for millennia in completely dry desert environments, and why iron fully immersed in deoxygenated water does not rust either.
+> **Extension/optional:** The electrochemical mechanism of rusting (electron loss at the anode, oxygen gain at the cathode) is in §9.5.1 of the full edition; not required for Core.
 
 ### 9.5.2 The Principle and Limitations of Barrier Methods
 *Syllabus 9.5.2 / 9.5.3 (Core)*
@@ -237,6 +293,13 @@ Common barrier coatings:
 
 The fundamental limitation of barrier methods: **Once the barrier layer is damaged, protection is immediately lost, and the damaged area may experience accelerated corrosion due to electrochemical effects.**
 
+**Core practice — rusting and barrier methods.** (a) Which two conditions are needed for rusting? Give the name and formula of the product. (b) Three test tubes: ① a nail half in water (in contact with air); ② a nail in boiled water covered with oil; ③ a nail in dry air with anhydrous CaCl₂. Predict which rusts and explain. (c) Why does paint prevent rusting? What happens where the paint is scratched?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Oxygen and water must both be present; the product is hydrated iron(III) oxide, Fe₂O₃·xH₂O. (b) ① rusts (worst at the water–air boundary); ② hardly rusts (oil excludes air and boiling removes dissolved oxygen); ③ does not rust (anhydrous CaCl₂ absorbs water vapour). (c) Paint excludes oxygen and water; where the paint is scratched the iron is exposed and rusting starts at the damaged area.</p>
+</details>
+
 ## 9.6 Extraction of Metals
 
 ### 9.6.1 The Correspondence Between Extraction Method and the Reactivity Series
@@ -250,7 +313,7 @@ The form in which a metal occurs naturally and the method by which it is extract
 | Very low (Ag) | Compounds (mainly sulfide Ag₂S, chloride AgCl) | Chemical extraction/reduction | Silver extraction |
 | Low (Cu, Hg*) | Compounds (sulfides, oxides) | Heating/roasting reduction | Copper smelting |
 | Moderate (Zn, Fe, Pb*) | Compounds (mainly sulfides ZnS and PbS; iron mainly as oxide Fe₂O₃) | Roasting to oxide then **reduction with carbon** | Blast furnace (iron) |
-| High (Mg, Al) | Compounds (oxides, chlorides) | **Electrolysis of molten compounds** | Aluminum smelting |
+| High (Mg, Al) | Compounds (oxides, chlorides) | **Electrolysis of molten compounds** | Aluminium smelting |
 | Very high (Na, K, Ca) | Compounds (chlorides, carbonates) | **Electrolysis of molten compounds** | Sodium from molten NaCl |
 
 \* Hg and Pb are not in the syllabus 9.4.1 reactivity series and are extension examples only.
@@ -290,39 +353,59 @@ Uses of slag: although it is a "waste product" of ironmaking, slag can be used i
 
 Hematite is the ore, iron(III) oxide is the compound reduced, and carbon monoxide is the gaseous reducing agent. For the two steps showing how limestone removes silica, start with CaCO₃ → CaO + CO₂ (thermal decomposition) and then CaO + SiO₂ → CaSiO₃ (acid-base reaction).
 
-### 9.6.3 Electrolytic Extraction of Aluminum
+**Core practice — the blast furnace.** (a) Describe the purpose of each of the five stages in order (in words). (b) What roles do coke, limestone and the hot air blast play? (c) Why is limestone added to the blast furnace? (d) Name any two gases leaving the top of the furnace.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) ① coke burns to provide heat and CO₂; ② CO₂ is reduced by hot coke to CO; ③ CO reduces iron(III) oxide to iron; ④ limestone decomposes to CaO and CO₂; ⑤ CaO reacts with SiO₂ to form slag CaSiO₃. (b) Coke is the fuel and source of the reducing agent CO; limestone decomposes to CaO, which removes the SiO₂ impurity; hot air supplies oxygen. (c) CaO from limestone reacts with the SiO₂ impurity to form slag. (d) N₂ and CO₂ (or CO, Ar).</p>
+</details>
+
+### 9.6.3 Electrolytic Extraction of Aluminium
 *Syllabus 9.6.3 (Core)*
 
 The main ore of aluminium is **bauxite**, and aluminium is extracted by **electrolysis**.
 
+**Core practice — extraction of aluminium.** (a) What is the main ore of aluminium? (b) Is aluminium extracted by electrolysis or by reduction with carbon? Why? (c) True or false: aluminium metal is obtained directly from bauxite. (d) Explain how the different extraction methods for iron and aluminium relate to their positions in the reactivity series.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Bauxite. (b) Electrolysis; aluminium lies above carbon in the reactivity series and is too reactive to be reduced by carbon. (c) False; bauxite is purified to aluminium oxide and aluminium is obtained by electrolysis of the oxide. (d) Iron lies below carbon and can be reduced by carbon/CO; aluminium lies above carbon and is too reactive, so electrolysis is required.</p>
+</details>
+
 > **Conclusion**: The central thread running through Topic 8 and Topic 9 is that **electrons (especially the behavior of valence electrons) govern everything**. An element's position in the periodic table is determined by its electron configuration; its chemical properties are determined by the ease with which it loses or gains electrons; the essence of metallic bonding is electron delocalization; the reactivity series reflects a metal's tendency to lose electrons; corrosion is the flow of electrons; and extraction is about applying external energy to reclaim electrons. Mastering this thread transforms the periodic table and metal chemistry from scattered pieces of knowledge into a logically self-consistent framework.
 >
 
-## Paper 2 / Paper 4 Question Types
+## Paper 2 / Paper 4 Question Types (Core only)
 
-> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+> This table lists Core question types only (Core 9.1.1–9.1.2, 9.2.1, 9.3.1–9.3.4, 9.4.1–9.4.3, 9.5.1–9.5.3, 9.6.1–9.6.3). Supplement types (structure explanation for harder alloys 9.3.5, displacement and the aluminium oxide layer 9.4.4–9.4.5, galvanising and sacrificial protection 9.5.4–9.5.5, the five blast-furnace equations 9.6.4, cryolite/carbon anodes/half-equations in aluminium extraction 9.6.5) are in the question table of the full edition `supplement/IG_CHEM_CAIE9_en.md`.
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Metals vs non-metals: properties | Describe general properties and reactions (dilute acid, cold water or steam, oxygen) |
-| Uses of metals from their properties (Al, Cu) | Explain the uses of Al and Cu from their properties |
-| Recall the reactivity series (with C and H) | State the order of the reactivity series |
-| Reactivity order from acid or water results | Describe reactions with cold water, steam and dilute HCl; explain from position in the series |
-| Will a displacement reaction occur? | Explain displacement with aqueous ions (Mg, Zn, Fe, Cu, Ag) in terms of tendency to form positive ions |
-| Aluminium oxide layer: explain why aluminium appears unreactive (role of the oxide layer) | Explain the apparent unreactivity of aluminium in terms of its oxide layer |
-| Match the extraction method to reactivity | Describe the ease of obtaining a metal from its ore, related to position in the series |
-| Blast furnace: the stages | Describe each stage; write the five symbol equations |
-| Aluminium: bauxite and electrolysis | Role of cryolite, why the carbon anodes are replaced, half-equations at each electrode |
-| Identify an alloy from a diagram; explain why alloys are harder (different-sized atoms, layers cannot slide) — structure explanation is examined in P2; link properties to use | Define an alloy; state that alloys are harder and stronger than pure metals and more useful; properties and uses of alloys |
-| Conditions for rusting | Rusting needs air (oxygen) and water; forms hydrated iron(III) oxide |
-| Barrier methods | Barrier methods; galvanising; sacrificial protection (reactivity series and electron loss) |
+| Compare thermal conductivity, electrical conductivity, malleability/ductility and melting/boiling points of metals and non-metals (Core 9.1.1(a)–(d)) | Compare and describe general physical properties of metals and non-metals (Core 9.1.1) |
+| Reactions of metals with dilute acids, cold water or steam, and oxygen (Core 9.1.2(a)–(c), 9.4.2) | Describe K/Na/Ca with cold water, Mg with steam, Mg/Zn/Fe/Cu/Ag/Au with dilute HCl, and metals with oxygen; explain by position in the series (Core 9.1.2, 9.4.2(a)–(c)) |
+| Uses of metals from their properties (Al, Cu) (Core 9.2.1) | Explain the uses of aluminium and copper from their properties: aircraft, overhead cables, food containers, wiring (Core 9.2.1(a)–(d)) |
+| Identify an alloy from a diagram; alloys are harder, stronger and more useful than pure metals (Core 9.3.1–9.3.2, 9.3.4) | Define an alloy; state the compositions of brass and stainless steel, the use of stainless steel in cutlery and alloy diagram identification (Core 9.3.1–9.3.4); the different-sized-atom explanation is Supplement 9.3.5 |
+| Recall the reactivity series (with C and H) (Core 9.4.1) | State the order of the reactivity series and the reference roles of C and H (Core 9.4.1) |
+| Order reactivity from acid or water results (Core 9.4.3) | Deduce reactivity from given experimental results and explain (Core 9.4.3); displacement with aqueous ions and the aluminium oxide layer are Supplement 9.4.4–9.4.5 |
+| Match the extraction method to reactivity (Core 9.6.1) | Describe the ease of obtaining a metal from its ore, related to position in the series (Core 9.6.1) |
+| Blast furnace: the role of each stage (Core 9.6.2) | Describe the five processes in words (Core 9.6.2(a)–(e)); the five symbol equations are Supplement 9.6.4 |
+| Aluminium: bauxite and electrolysis (Core 9.6.3) | State that bauxite is the main ore and aluminium is extracted by electrolysis (Core 9.6.3); cryolite, carbon anodes and half-equations are Supplement 9.6.5 |
+| Conditions for rusting (Core 9.5.1) | Rusting needs air (oxygen) and water, forming hydrated iron(III) oxide (Core 9.5.1) |
+| Barrier methods: painting, greasing, plastic coating (Core 9.5.2–9.5.3) | Explain how barrier methods prevent rusting by excluding oxygen or water (Core 9.5.2–9.5.3); galvanising and sacrificial protection are Supplement 9.5.4–9.5.5 |
+
+> "The bank" means the past-paper range at the time of writing (6 P2, 1 P3, 17 P4, 1 P6); "direct question 0" only means no direct question was detected in this bank, not that the item never appeared or will not appear.
+
+**Paper 1 / Paper 3 (Core) question guide.** The bank has no Paper 1 and only one Paper 3, so Topic 9 types were not checked against it. Core papers assess only the 16 Core outcomes above: comparing physical properties of metals and non-metals; reactions with acid, cold water/steam and oxygen; uses of Al and Cu; alloy definition, brass, stainless steel, diagrams and uses; the reactivity series and ordering from results; rusting conditions and barrier methods; extraction methods and the five blast-furnace stages (in words); bauxite and electrolysis of aluminium. The structure explanation of alloys, displacement with aqueous ions and the aluminium oxide layer, galvanising and sacrificial protection, the five blast-furnace equations and cryolite/carbon anodes/half-equations are all Supplement.
+
+**Related practice and references.** Practical question: the additional practice "Conditions for rusting and rust prevention" in `IG_CAIE_CHEMISTRY_P6_MOCK_en.md`; cross-topic combinations: `IG_CHEM_EXAM_AO2_en.md`; quick reference: `IG_CHEM_EXAM_HANDBOOK_en.md` B.8 and E; answer wording: `IG_CHEM_EXAM_LANGUAGE_bilingual.md` 11.12; full edition: `supplement/IG_CHEM_CAIE9_en.md`.
 
 ---
 
-
 ## Appendix: Key Experimental Procedures for Metals and Electrochemistry
 
-### A. Comparing Metal Activity — Displacement Reactions Between Metals
+### A. Comparing Metal Activity — Displacement Reactions Between Metals (Extension · Supp 9.4.4)
+
+> **Scope note:** This practical is based on Supplement 9.4.4 (displacement with aqueous Mg, Zn, Fe, Cu and Ag ions); Core 9.4.3 only requires deducing an order from given experimental results. The appendix is extension or P6 technique reference.
 
 **Aim**: establish an experimental basis for the metal activity order through displacement reactions between metals and salt solutions.
 

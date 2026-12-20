@@ -89,7 +89,7 @@ This "functional group determines properties, carbon chain affects physical prop
 
 **Recognise the type of compound from its name.** A name ending in -ane is an alkane, -ene an alkene, -ol an alcohol and -oic acid a carboxylic acid; the type can also be identified from a molecular or displayed formula.
 
-**Core: displayed formulae of five compounds.** Syllabus 11.2.1 requires naming and drawing the displayed formulae of methane, ethane, ethene, ethanol and ethanoic acid (a displayed formula shows every atom and every bond):
+**Core: displayed formulae of five compounds.** Syllabus 11.2.1(a)–(d) requires naming and drawing the displayed formulae of methane, ethane, ethene, ethanol and ethanoic acid (a displayed formula shows every atom and every bond):
 
 ~~~text
 methane
@@ -167,6 +167,47 @@ H-C-C-C-C-O-H
   H H H
 ~~~
 
+**Core: displayed formulae of the products of the reactions in 11.4–11.7 (Syllabus 11.2.1(e)).** Syllabus 11.2.1(e) also requires naming and drawing the displayed formulae of **the products of the reactions stated in sections 11.4–11.7**. These products are exactly the answers examined in the sections that follow:
+
+~~~text
+chloromethane — substitution of methane with chlorine (11.4)
+  H
+  |
+H-C-Cl
+  |
+  H
+
+hydrogen chloride — substitution of methane with chlorine (11.4)
+H-Cl
+
+carbon dioxide — complete combustion of alkanes and ethanol (11.4 / 11.6)
+O=C=O
+
+water — complete combustion of alkanes and ethanol (11.4 / 11.6)
+  H
+  |
+H-O-H
+
+hydrogen — ethanoic acid with a metal (11.7)
+H-H
+
+sodium ethanoate — ethanoic acid with NaOH / Na₂CO₃ (11.7)
+  H O
+  | ║
+H-C-C-O-Na
+  |
+  H
+
+magnesium ethanoate — ethanoic acid with Mg (11.7)
+  H   O               O   H
+  |   ║               ║   |
+H-C---C---O---Mg--O---C---C-H
+  |                       |
+  H                       H
+~~~
+
+**Write both ethanoate salts in full.** The ethanoate ion $\text{CH}_3\text{COO}^-$ carries one negative charge: with $\text{Na}^+$ it gives $\text{CH}_3\text{COONa}$; with $\text{Mg}^{2+}$ or $\text{Ca}^{2+}$ it needs **two** ethanoate ions, written $(\text{CH}_3\text{COO})_2\text{Mg}$ and $(\text{CH}_3\text{COO})_2\text{Ca}$. In an answer, write **both the name and the formula** (Syllabus 11.7.1).
+
 ## 11.3 Fuels
 
 ### 11.3.1 Fossil Fuels
@@ -238,6 +279,16 @@ Alkanes are excellent fuels because the oxidation of C—H and C—C bonds relea
 
 $$\text{C}_n\text{H}_{2n+2} + \left(\frac{3n+1}{2}\right)\text{O}_2 \rightarrow n\text{CO}_2 + (n+1)\text{H}_2\text{O}$$
 
+**For a Core answer, write the integer equation for a named alkane.** The general equation above has a fractional coefficient, and Core candidates are not expected to handle $n$. The exam asks for the balanced equation of a specific alkane (past paper: 0620/42 May/June 2025 Q6(c)):
+
+| Alkane | Complete combustion |
+|---|---|
+| methane | $\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$ |
+| ethane | $2\text{C}_2\text{H}_6 + 7\text{O}_2 \rightarrow 4\text{CO}_2 + 6\text{H}_2\text{O}$ |
+| propane | $\text{C}_3\text{H}_8 + 5\text{O}_2 \rightarrow 3\text{CO}_2 + 4\text{H}_2\text{O}$ |
+
+> **Balancing order**: balance C first, then H, and finally O (count the O atoms on the right, then set the coefficient of $\text{O}_2$).
+
 ### 11.4.3 Substitution with Chlorine
 *Syllabus 11.4.2 (Core)*
 
@@ -296,7 +347,23 @@ This is an important and practical test, and the chemical principle behind it is
 
 **Procedure**: Add **orange-red/reddish-brown** **bromine water ($\text{Br}_2(aq)$)** to the substance being tested.
 
-**Alkane (saturated)**: No reaction occurs, so the orange colour of the bromine water does not fade. Bromine is, however, more soluble in the alkane than in water, so it is **extracted** into the organic layer, which turns orange-red while the aqueous layer becomes paler.
+**Exam answer (write it this way)**:
+
+| Substance | Observation | Conclusion |
+|---|---|---|
+| Alkane (saturated) | **No colour change**; the bromine water stays orange-red | Saturated |
+| Alkene (unsaturated) | The **reddish-brown colour rapidly disappears**, becoming colourless | Unsaturated |
+
+> **Do not write "the aqueous layer becomes paler".** The mark scheme awards "no colour change / remains orange". Writing "the aqueous layer becomes paler" is marked as an incorrect description.
+
+**Alkane (saturated)**: No reaction occurs, so the orange colour of the bromine water does not fade.
+
+<details>
+<summary>Background (not for the answer): extraction of bromine</summary>
+
+Bromine is more soluble in the alkane than in water, so after shaking it is **extracted** into the organic layer, which turns orange-red while the aqueous layer becomes paler. This is physical dissolution, not a chemical reaction, so it is not the observation the question is testing.
+
+</details>
 
 **Alkene (unsaturated)**: The **reddish-brown colour of bromine water rapidly disappears**, becoming colourless.
 
@@ -465,15 +532,15 @@ The knowledge system of organic chemistry can be summarised by the following fra
 |------|---------|---------|
 | **Foundation** | Carbon's bonding characteristics | 4 covalent bonds, self-linkage ability → virtually unlimited variety |
 | **Classification** | Homologous series | Alkanes → alkenes → alcohols → carboxylic acids; each series has a different general formula and functional group |
-| **Structure** | Structural isomerism | Same molecular formula, different connectivity → different properties |
+| **Structure** | Structural isomerism *(Supplement)* | Same molecular formula, different connectivity → different properties |
 | **Petrochemistry** | Fractional distillation + cracking | Separation by boiling point differences → thermal/catalytic breaking of long chains into short chains + alkenes |
 | **Alkanes** | Saturated, substitution | Substitution (UV light); main use as fuels |
 | **Alkenes** | Unsaturated, addition | C=C double bond opens for addition; produces alcohols/polymers etc. |
-| **Alcohols** | Contain –OH group | Fermentation to ethanol, oxidation to carboxylic acids, esterification |
-| **Carboxylic acids** | Contain –COOH group | Weak acidity, esterification to form esters |
-| **Esters** | Fruity smell | Products of esterification (a condensation reaction) |
-| **Polymers** | Addition vs condensation polymerisation | Polyethene (addition, no by-product) vs nylon/polyester (condensation, water by-product) |
-| **Natural polymers** | Proteins (natural polyamides) | Built up from amino acid monomers |
+| **Alcohols** | Contain –OH group | Fermentation to ethanol; combustion as a fuel; solvent uses. Oxidation to carboxylic acids and esterification are *Supplement* |
+| **Carboxylic acids** | Contain –COOH group | Reactions with metals, bases and carbonates. Esterification to form esters is *Supplement* |
+| **Esters** *(Supplement)* | Fruity smell | Products of esterification (a condensation reaction) |
+| **Polymers** | Addition polymerisation of ethene | Poly(ethene) from ethene monomers: the C=C opens, no by-product (condensation polymerisation is Supplement) |
+| **Natural polymers** *(Supplement)* | Proteins (natural polyamides) | Built up from amino acid monomers |
 
 ## Paper 2 / Paper 4 Question Types
 
