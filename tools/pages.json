@@ -30,14 +30,14 @@
    "nav": [
     {
      "group": "cn-core",
-     "label": "主题笔记（Core 核心版）"
+     "label": "Core 主题笔记"
     },
     {
      "group": "cn-extra",
-     "label": "跨主题框架与速查手册"
+     "label": "框架与速查"
     },
     {
-     "label": "备考专项 / Exam Skills",
+     "label": "备考专项",
      "children": [
       {
        "group": "syllabus",
@@ -50,27 +50,6 @@
       {
        "group": "language",
        "label": "答题语言"
-      }
-     ]
-    },
-    {
-     "label": "切换版本 / Editions",
-     "links": [
-      {
-       "edition": "core-chinese",
-       "label": "Core 中文版（当前）"
-      },
-      {
-       "edition": "supplement-chinese",
-       "label": "Supplement 中文版"
-      },
-      {
-       "edition": "core-english",
-       "label": "Core English"
-      },
-      {
-       "edition": "supplement-english",
-       "label": "Supplement English"
       }
      ]
     }
@@ -97,14 +76,14 @@
    "nav": [
     {
      "group": "cn-supplement",
-     "label": "主题笔记（Supplement 完整版）"
+     "label": "Supplement 主题笔记"
     },
     {
      "group": "cn-extra",
-     "label": "跨主题框架与速查手册"
+     "label": "框架与速查"
     },
     {
-     "label": "备考专项 / Exam Skills",
+     "label": "备考专项",
      "children": [
       {
        "group": "syllabus",
@@ -117,27 +96,6 @@
       {
        "group": "language",
        "label": "答题语言"
-      }
-     ]
-    },
-    {
-     "label": "切换版本 / Editions",
-     "links": [
-      {
-       "edition": "core-chinese",
-       "label": "Core 中文版"
-      },
-      {
-       "edition": "supplement-chinese",
-       "label": "Supplement 中文版（当前）"
-      },
-      {
-       "edition": "core-english",
-       "label": "Core English"
-      },
-      {
-       "edition": "supplement-english",
-       "label": "Supplement English"
       }
      ]
     }
@@ -163,11 +121,11 @@
    "nav": [
     {
      "group": "en-core",
-     "label": "Topics (Core Edition)"
+     "label": "Core topics"
     },
     {
      "group": "en-extra",
-     "label": "AO2 framework & handbook"
+     "label": "AO2 & handbook"
     },
     {
      "label": "Exam Skills",
@@ -183,27 +141,6 @@
       {
        "group": "language",
        "label": "Exam language"
-      }
-     ]
-    },
-    {
-     "label": "Editions",
-     "links": [
-      {
-       "edition": "core-chinese",
-       "label": "Core 中文版"
-      },
-      {
-       "edition": "supplement-chinese",
-       "label": "Supplement 中文版"
-      },
-      {
-       "edition": "core-english",
-       "label": "Core English (current)"
-      },
-      {
-       "edition": "supplement-english",
-       "label": "Supplement English"
       }
      ]
     }
@@ -229,11 +166,11 @@
    "nav": [
     {
      "group": "en-supplement",
-     "label": "Topics (Supplement Complete Edition)"
+     "label": "Supplement topics"
     },
     {
      "group": "en-extra",
-     "label": "AO2 framework & handbook"
+     "label": "AO2 & handbook"
     },
     {
      "label": "Exam Skills",
@@ -249,27 +186,6 @@
       {
        "group": "language",
        "label": "Exam language"
-      }
-     ]
-    },
-    {
-     "label": "Editions",
-     "links": [
-      {
-       "edition": "core-chinese",
-       "label": "Core 中文版"
-      },
-      {
-       "edition": "supplement-chinese",
-       "label": "Supplement 中文版"
-      },
-      {
-       "edition": "core-english",
-       "label": "Core English"
-      },
-      {
-       "edition": "supplement-english",
-       "label": "Supplement English (current)"
       }
      ]
     }
@@ -931,7 +847,7 @@
    "group": "drills",
    "src": "IG_CAIE_CHEMISTRY_MCQ_TRAPS_cn.md",
    "dest": "extras/mcq-traps-cn.md",
-   "nav": "选择题陷阱 50 题（中文）",
+   "nav": "选择题陷阱 56 题（中文）",
    "editions": [
     "core-chinese",
     "supplement-chinese"
@@ -941,7 +857,7 @@
    "group": "drills",
    "src": "IG_CAIE_CHEMISTRY_MCQ_TRAPS_en.md",
    "dest": "extras/mcq-traps-en.md",
-   "nav": "50 MCQ traps (English)",
+   "nav": "56 MCQ traps (English)",
    "editions": [
     "core-english",
     "supplement-english"

@@ -45,34 +45,141 @@ def dir_size(path: Path) -> int:
 
 
 def portal_html(manifest: dict) -> str:
-    editions = manifest["editions"]
-    base_name = manifest["site"]["name"]
-    repo = manifest["site"]["repo"]
-    cards = []
-    for ed in editions:
-        cards.append(
-            '      <a class="card" href="{id}/">\n'
-            '        <span class="badge">{lang}</span>\n'
-            '        <h2>{title}</h2>\n'
-            '        <p>{desc}</p>\n'
-            '        <span class="go">进入 / Open →</span>\n'
-            '      </a>'.format(
-                id=html.escape(ed["id"]),
-                lang=html.escape(ed["docs_lang"] == "cn" and "中文" or "English"),
-                title=html.escape(ed["card_title"]),
-                desc=html.escape(ed["card_desc"]),
+    """Clean landing page: Core/Supplement × 中文/English table + 考纲和资料."""
+    editions = {ed["id"]: ed for ed in manifest["editions"]}
+    pages_by_dest = {}
+    for page in manifest["pages"]:
+        pages_by_dest.setdefault(page["dest"], []).append(page)
+    artifact_editions = {a["dest"]: set(a.get("editions", []))
+                         for a in manifest.get("artifacts", [])}
+
+    def page_exists(eid: str, dest: str) -> bool:
+        if dest in artifact_editions:
+            return eid in artifact_editions[dest]
+        return any(eid in p.get("editions", []) for p in pages_by_dest.get(dest, []))
+
+    def page_href(eid: str, dest: str) -> str:
+        if dest.endswith(".html"):
+            return "%s/%s" % (eid, dest)
+        return "%s/%s/" % (eid, dest[:-3])
+
+    def enter_cell(eid: str, main: str, go: str) -> str:
+        ed = editions[eid]
+        return (
+            '<a class="enter" href="%s/">'
+            '<span class="enter-main">%s</span>'
+            '<span class="enter-sub">%s</span>'
+            '<span class="enter-go">%s</span>'
+            '</a>'
+            % (html.escape(eid), html.escape(main),
+               html.escape(ed["card_desc"]), html.escape(go))
+        )
+
+    edition_rows = [
+        (
+            "Core", "Core 核心版", "只含考纲 Core 条款 · 12 个主题",
+            "core-chinese", "中文版", "进入 →",
+            "core-english", "English", "Enter →",
+        ),
+        (
+            "Supplement", "Supplement 完整版", "Core + Supplement 完整版 · 12 个主题",
+            "supplement-chinese", "中文版", "进入 →",
+            "supplement-english", "English", "Enter →",
+        ),
+    ]
+    edition_html = []
+    for tag, name, note, cn_id, cn_main, cn_go, en_id, en_main, en_go in edition_rows:
+        edition_html.append(
+            '        <tr>\n'
+            '          <th scope="row" class="edition-name">\n'
+            '            <span class="ed-tag ed-tag--%s">%s</span>\n'
+            '            <span class="ed-title">%s</span>\n'
+            '            <span class="ed-note">%s</span>\n'
+            '          </th>\n'
+            '          <td>%s</td>\n'
+            '          <td>%s</td>\n'
+            '        </tr>' % (
+                tag.lower(), html.escape(tag), html.escape(name), html.escape(note),
+                enter_cell(cn_id, cn_main, cn_go), enter_cell(en_id, en_main, en_go),
             )
         )
-    return """<!doctype html>
+
+    resource_rows = [
+        (
+            "考纲与总览", "Syllabus & overview",
+            [("extras/overview-cn.md", "考纲总览"),
+             ("extras/condensed-cn.md", "考纲浓缩版"),
+             ("extras/p2-p4-question-types.md", "Paper 2/4 题型地图")],
+            [("extras/overview-en.md", "Syllabus overview"),
+             ("extras/condensed-en.md", "Condensed syllabus")],
+        ),
+        (
+            "框架与速查", "Framework & reference",
+            [("ao2.md", "AO2 跨主题框架"),
+             ("extras/ao2-exam-cn.md", "AO2 综合题框架"),
+             ("handbook.md", "考试速查手册"),
+             ("extras/key-points.md", "考点总清单")],
+            [("ao2.md", "AO2 framework"),
+             ("extras/ao2-exam-en.md", "AO2 question frameworks"),
+             ("handbook.md", "Quick-reference handbook"),
+             ("extras/key-points.md", "Key points checklist")],
+        ),
+        (
+            "元素周期表", "Periodic table",
+            [("extras/periodic-table.md", "元素周期表（考点版）"),
+             ("extras/periodic-table-standalone.html", "交互式元素周期表")],
+            [("extras/periodic-table.md", "Periodic table (exam)"),
+             ("extras/periodic-table-standalone.html", "Interactive periodic table")],
+        ),
+        (
+            "专项训练", "Skills drills",
+            [("extras/mcq-traps-cn.md", "选择题陷阱 56 题"),
+             ("extras/organic-deduction-cn.md", "有机推断专项"),
+             ("extras/p6-mock-cn.md", "Paper 6 模拟卷")],
+            [("extras/mcq-traps-en.md", "56 MCQ traps"),
+             ("extras/organic-deduction-en.md", "Organic deduction"),
+             ("extras/p6-mock-en.md", "Paper 6 mock exam")],
+        ),
+        (
+            "答题语言", "Exam language",
+            [("extras/exam-language.md", "答题语言（命令词与模板）")],
+            [("extras/exam-language-en.md", "Exam language")],
+        ),
+    ]
+
+    def chips(eid: str, items: list) -> str:
+        out = []
+        for dest, label in items:
+            if page_exists(eid, dest):
+                out.append('<a class="chip" href="%s">%s</a>' % (
+                    html.escape(page_href(eid, dest)), html.escape(label)))
+        return "".join(out) or '<span class="none">—</span>'
+
+    resource_html = []
+    for zh_cat, en_cat, cn_items, en_items in resource_rows:
+        resource_html.append(
+            '        <tr>\n'
+            '          <th scope="row"><span lang="zh-CN">%s</span>'
+            '<span class="res-cat-en" lang="en">%s</span></th>\n'
+            '          <td>%s</td>\n'
+            '          <td>%s</td>\n'
+            '        </tr>' % (
+                html.escape(zh_cat), html.escape(en_cat),
+                chips("core-chinese", cn_items), chips("core-english", en_items),
+            )
+        )
+
+    repo = html.escape(manifest["site"]["repo"])
+    template = """<!doctype html>
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{site_name} · Core / Supplement · 中文 / English</title>
-  <meta name="description" content="Cambridge IGCSE Chemistry 0620 (2026–2028) 笔记：Core 核心版与 Supplement 完整版，中文与 English 各一个独立站点。">
+  <title>IGCSE Chemistry 0620 笔记 · Core / Supplement · 中文 / English</title>
+  <meta name="description" content="Cambridge IGCSE Chemistry 0620 (2026–2028) 笔记：选择 Core / Supplement 与 中文 / English，并查看考纲和资料。">
   <link rel="icon" type="image/svg+xml" href="core-chinese/assets/images/favicon.svg">
   <style>
-    :root {{
+    :root {
       color-scheme: light dark;
       --bg: #f4f7f7;
       --fg: #17252a;
@@ -81,10 +188,12 @@ def portal_html(manifest: dict) -> str:
       --line: #dbe5e5;
       --accent: #00897b;
       --accent-soft: #e0f2f1;
+      --supp: #4f5bd5;
+      --supp-soft: #eceefe;
       --shadow: 0 10px 30px rgba(0, 60, 55, .10);
-    }}
-    @media (prefers-color-scheme: dark) {{
-      :root {{
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
         --bg: #0f1719;
         --fg: #e6f0ef;
         --muted: #9fb3b1;
@@ -92,11 +201,13 @@ def portal_html(manifest: dict) -> str:
         --line: #2a3a3d;
         --accent: #4dd0c4;
         --accent-soft: #16302e;
+        --supp: #9aa4ff;
+        --supp-soft: #232743;
         --shadow: 0 10px 30px rgba(0, 0, 0, .35);
-      }}
-    }}
-    * {{ box-sizing: border-box; }}
-    body {{
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
       margin: 0;
       min-height: 100vh;
       background: var(--bg);
@@ -106,63 +217,133 @@ def portal_html(manifest: dict) -> str:
       line-height: 1.6;
       display: flex;
       flex-direction: column;
-    }}
-    main {{ width: min(1080px, 100%); margin: 0 auto; padding: 64px 24px 40px; flex: 1; }}
-    header {{ text-align: center; margin-bottom: 40px; }}
-    header .flask {{ width: 56px; height: 56px; color: var(--accent); }}
-    h1 {{ font-size: clamp(1.7rem, 4vw, 2.5rem); margin: 12px 0 8px; letter-spacing: -.01em; }}
-    header p {{ color: var(--muted); margin: 0; font-size: 1.02rem; }}
-    .grid {{
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
-      margin: 36px 0 28px;
-    }}
-    @media (max-width: 720px) {{ .grid {{ grid-template-columns: 1fr; }} main {{ padding-top: 40px; }} }}
-    .card {{
+    }
+    main { width: min(1020px, 100%); margin: 0 auto; padding: 48px 20px 32px; flex: 1; }
+    header { text-align: center; margin-bottom: 34px; }
+    header .flask { width: 46px; height: 46px; color: var(--accent); }
+    h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 8px 0 6px; letter-spacing: -.01em; }
+    header p { color: var(--muted); margin: 0; font-size: .98rem; }
+    .section-head {
       display: flex;
-      flex-direction: column;
-      gap: 8px;
-      padding: 26px 26px 22px;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin: 30px 0 12px;
+    }
+    .section-head h2 { font-size: 1.18rem; margin: 0; }
+    .section-head span { color: var(--muted); font-size: .86rem; }
+    .panel {
       background: var(--card);
       border: 1px solid var(--line);
       border-radius: 16px;
       box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: 16px 18px; vertical-align: top; }
+    thead th {
+      font-size: .8rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: rgba(127, 127, 127, .08);
+      border-bottom: 1px solid var(--line);
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+    tbody tr + tr > * { border-top: 1px solid var(--line); }
+    tbody tr:hover { background: rgba(127, 127, 127, .05); }
+    .edition-table thead th:first-child,
+    .edition-table tbody th { width: 34%; }
+    .edition-name { font-weight: 400; }
+    .ed-tag {
+      display: inline-block;
+      padding: 1px 9px;
+      border-radius: 999px;
+      font-size: .74rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      margin-right: 8px;
+    }
+    .ed-tag--core { background: var(--accent-soft); color: var(--accent); }
+    .ed-tag--supplement { background: var(--supp-soft); color: var(--supp); }
+    .ed-title { font-weight: 700; font-size: 1.05rem; }
+    .ed-note { display: block; color: var(--muted); font-size: .86rem; margin-top: 4px; }
+    .enter {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      height: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
       color: inherit;
       text-decoration: none;
-      transition: transform .15s ease, border-color .15s ease;
-    }}
-    .card:hover, .card:focus-visible {{ transform: translateY(-3px); border-color: var(--accent); outline: none; }}
-    .badge {{
-      align-self: flex-start;
-      padding: 2px 10px;
+      background: var(--card);
+      transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+    }
+    .enter:hover, .enter:focus-visible {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0, 60, 55, .10);
+      outline: none;
+    }
+    .enter-main { font-weight: 700; font-size: 1rem; }
+    .enter-sub { color: var(--muted); font-size: .82rem; }
+    .enter-go { color: var(--accent); font-weight: 600; font-size: .88rem; margin-top: 4px; }
+    .resource-table { font-size: .9rem; min-width: 640px; }
+    .resource-table thead th:first-child,
+    .resource-table tbody th { width: 20%; white-space: nowrap; }
+    .res-cat-en { display: block; color: var(--muted); font-size: .78rem; font-weight: 500; }
+    .chip {
+      display: inline-block;
+      margin: 0 6px 6px 0;
+      padding: 3px 10px;
       border-radius: 999px;
-      background: var(--accent-soft);
+      border: 1px solid var(--line);
+      color: inherit;
+      text-decoration: none;
+      font-size: .84rem;
+      background: var(--bg);
+      transition: border-color .15s ease, color .15s ease, background-color .15s ease;
+    }
+    .chip:hover, .chip:focus-visible {
+      border-color: var(--accent);
       color: var(--accent);
-      font-size: .78rem;
-      font-weight: 600;
-      letter-spacing: .04em;
-    }}
-    .card h2 {{ margin: 4px 0 0; font-size: 1.35rem; }}
-    .card p {{ margin: 0; color: var(--muted); flex: 1; }}
-    .go {{ color: var(--accent); font-weight: 600; margin-top: 10px; }}
-    .note {{
+      background: var(--accent-soft);
+      outline: none;
+    }
+    .none { color: var(--muted); }
+    .note {
       text-align: center;
       color: var(--muted);
-      font-size: .92rem;
-      margin: 8px auto 0;
+      font-size: .88rem;
+      margin: 22px auto 0;
       max-width: 720px;
-    }}
-    footer {{
+    }
+    footer {
       text-align: center;
       color: var(--muted);
       font-size: .84rem;
-      padding: 24px 16px 36px;
+      padding: 22px 16px 34px;
       border-top: 1px solid var(--line);
-      margin-top: 32px;
-    }}
-    footer a {{ color: var(--accent); text-decoration: none; }}
-    footer a:hover {{ text-decoration: underline; }}
+      margin-top: 28px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 640px) {
+      main { padding: 32px 16px 24px; }
+      th, td { padding: 12px; }
+      .edition-table thead { display: none; }
+      .edition-table, .edition-table tbody, .edition-table tr,
+      .edition-table th, .edition-table td { display: block; width: 100%; }
+      .edition-table tbody tr + tr { border-top: 1px solid var(--line); }
+      .edition-table tbody th { padding-bottom: 4px; border: none; }
+      .edition-table tbody td { padding: 5px 12px 12px; border: none; }
+      .edition-table tbody tr:hover { background: transparent; }
+    }
   </style>
 </head>
 <body>
@@ -174,21 +355,58 @@ def portal_html(manifest: dict) -> str:
         <path d="M7.5 15h9"/>
       </svg>
       <h1>IGCSE Chemistry 0620 笔记</h1>
-      <p>Core 核心版 · Supplement 完整版 · 中文 / English · 四个独立站点</p>
+      <p>Cambridge IGCSE Chemistry 0620 (2026–2028) · Core &amp; Supplement · 中文 / English</p>
     </header>
-    <section class="grid" aria-label="选择版本 / Choose an edition">
-{cards}
+
+    <section aria-labelledby="editions-title">
+      <div class="section-head">
+        <h2 id="editions-title">选择版本 / Choose an edition</h2>
+        <span>四个独立站点，各有独立首页、导航与搜索</span>
+      </div>
+      <div class="panel">
+        <table class="edition-table">
+          <thead>
+            <tr><th scope="col">版本 / Edition</th><th scope="col">中文</th><th scope="col">English</th></tr>
+          </thead>
+          <tbody>
+__EDITION_ROWS__
+          </tbody>
+        </table>
+      </div>
     </section>
-    <p class="note">每个版本都有独立首页、独立侧栏导航与独立搜索索引，只包含该版本（Core 或 Supplement、中文或 English）的内容。<br>
-      Each edition is a self-contained site with its own home page, navigation and search index.</p>
+
+    <section aria-labelledby="resources-title">
+      <div class="section-head">
+        <h2 id="resources-title">考纲和资料 / Syllabus &amp; resources</h2>
+        <span>跨版本通用的考纲整理、速查手册与专项练习</span>
+      </div>
+      <div class="panel">
+        <div class="table-scroll">
+          <table class="resource-table">
+            <thead>
+              <tr><th scope="col">分类 / Category</th><th scope="col">中文资料</th><th scope="col">English</th></tr>
+            </thead>
+            <tbody>
+__RESOURCE_ROWS__
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <p class="note">每个版本只包含该版本（Core 或 Supplement、中文或 English）的主题笔记，页面顶部可随时切换版本。</p>
   </main>
   <footer>
     Cambridge IGCSE Chemistry 0620 (2026–2028) · 开源笔记 ·
-    <a href="{repo}">GitHub 仓库</a> · © 2026 Leo Yang · CC BY-NC-SA 4.0
+    <a href="__REPO__">GitHub 仓库</a> · © 2026 Leo Yang · CC BY-NC-SA 4.0
   </footer>
 </body>
 </html>
-""".format(cards="\n".join(cards), repo=html.escape(repo), site_name=html.escape(base_name))
+"""
+    return (template
+            .replace("__EDITION_ROWS__", "\n".join(edition_html))
+            .replace("__RESOURCE_ROWS__", "\n".join(resource_html))
+            .replace("__REPO__", repo))
 
 
 def not_found_html(manifest: dict) -> str:

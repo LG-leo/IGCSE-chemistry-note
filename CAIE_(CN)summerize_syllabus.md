@@ -121,7 +121,7 @@ $$A_r = \frac{\sum (m_i \times a_i)}{\sum a_i}$$
 
 **Core｜先读式、后配平。** 由分子图数出实际原子数。写方程式时改系数、核对各元素的原子数，再标 (s)、(l)、(g)、(aq)。简单反应质量题可直接用系数乘相对质量得到质量比。**Supplement｜** 离子化合物写最简离子比，离子方程式还要核对净电荷。
 
-## 3.1 相对原子质量与相对分子质量
+## 3.1 相对原子质量与相对分子质量（Core）
 
 **相对原子质量 ($A_r$)**：某元素一个原子的平均质量与 $^{12}\text{C}$ 原子质量的 $\frac{1}{12}$ 之比。无量纲。
 
@@ -131,9 +131,9 @@ $$A_r = \frac{\text{average mass of one atom of the element}}{\frac{1}{12} \time
 
 $$M_r = \sum A_r(\text{each atom in the molecule})$$
 
-## 3.2 摩尔与阿伏伽德罗常数
+## 3.2 摩尔与阿伏伽德罗常数（Supplement）
 
-**摩尔 (mole, mol)** 是物质的量的 SI 单位，定义：1 mol 任何物质约含 $6.02 \times 10^{23}$ 个基本粒子（原子、分子、离子等），此为**阿伏伽德罗常数 (Avogadro constant, $L$ 或 $N_A$)**。
+**摩尔 (mole, mol)** 是物质的量的单位（mol）。定义：1 mol 任何物质约含 $6.02 \times 10^{23}$ 个基本粒子（原子、分子、离子等），此为**阿伏伽德罗常数 (Avogadro constant, $L$ 或 $N_A$)**。
 
 $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
 
@@ -150,13 +150,13 @@ $$n = \frac{m}{M}$$
 
 $$N = n \times N_A$$
 
-## 3.3 气体摩尔体积
+## 3.3 气体摩尔体积（Supplement）
 
 在**室温常压 (r.t.p.)** 下，1 mol 任何气体所占体积均为 $24 \text{ dm}^3$。
 
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 
-## 3.4 溶液浓度
+## 3.4 溶液浓度（Core 只要求识别单位；计算属 Supplement）
 
 浓度表达方式：
 
@@ -173,7 +173,7 @@ $$c = \frac{n}{V}$$
 
 $$\text{Concentration (g/dm}^3\text{)} = \text{Concentration (mol/dm}^3\text{)} \times \text{Molar Mass (g/mol)}$$
 
-## 3.5 滴定计算
+## 3.5 滴定计算（Supplement）
 
 对于反应：$aA + bB \rightarrow \text{products}$
 
@@ -185,7 +185,7 @@ $$\frac{n_A}{a} = \frac{n_B}{b}$$
 
 $$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
 
-## 3.6 实验式（Empirical Formula）与分子式（Molecular Formula）
+## 3.6 实验式（Empirical Formula）与分子式（Molecular Formula）（Supplement）
 
 **实验式**是化合物中各类原子或离子的最简整数比。
 
@@ -193,7 +193,11 @@ $$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
 
 $$n = \frac{M_r(\text{molecular formula})}{M_r(\text{empirical formula})}$$
 
-## 3.7 产率与纯度
+## 3.7 限量试剂（Supplement）
+
+按配平方程式的系数比较各反应物的起始量：把每种反应物的物质的量 $n$ 除以它在方程式中的系数，商最小者先耗尽，是**限量试剂**；其他反应物过量，理论产量按限量试剂计算。
+
+## 3.8 产率与纯度（Supplement）
 
 **理论产量**：根据化学方程式计算出的最大产物量。
 
@@ -210,6 +214,12 @@ $$\text{Percentage Purity} = \frac{\text{mass of pure substance}}{\text{total ma
 **百分比质量组成 (Percentage Composition by Mass)**：
 
 $$\% \text{ of element} = \frac{\text{total } A_r \text{ of element in formula}}{M_r \text{ of compound}} \times 100\%$$
+
+## 3.9 结晶水与恒重（Supplement）
+
+**恒重**：加热、在干燥器中冷却、称量，重复至连续两次质量相同，即确认水已完全失去。由失去水的质量与无水盐的质量求结晶水数目 $x$（概念见 7.3.4）：
+
+$$x = \frac{m(\text{H}_2\text{O})/18}{m(\text{无水盐})/M_r}$$
 
 ---
 

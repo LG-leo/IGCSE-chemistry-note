@@ -9,4 +9,106 @@
   <meta property="og:description" content="{% if page and page.meta and page.meta.description %}{{ page.meta.description }}{% else %}{{ config.site_description }}{% endif %}">
   <meta property="og:url" content="{{ page.canonical_url | default(config.site_url, true) }}">
   <meta name="twitter:card" content="summary">
+  <style>
+    /* 顶部版本切换条：Core / Supplement × 中文 / English
+       始终位于页头之上，窄屏自动换行，不会像横向 tab 那样被截断。 */
+    .md-banner .edition-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: .35rem .5rem;
+      font-size: .7rem;
+      line-height: 1.25;
+      text-align: center;
+    }
+    .md-banner .edition-bar__label {
+      opacity: .72;
+      letter-spacing: .02em;
+      white-space: nowrap;
+    }
+    .md-banner .edition-bar__group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .3rem;
+    }
+    .md-banner .edition-bar__item {
+      display: inline-flex;
+      align-items: center;
+      padding: .18rem .62rem;
+      border: 1px solid currentColor;
+      border-radius: 999px;
+      color: inherit;
+      text-decoration: none;
+      white-space: nowrap;
+      opacity: .92;
+      transition: background-color .15s, color .15s, border-color .15s, opacity .15s;
+    }
+    .md-banner .edition-bar__item:hover,
+    .md-banner .edition-bar__item:focus-visible {
+      background: rgba(255, 255, 255, .16);
+      opacity: 1;
+    }
+    .md-banner .edition-bar__item--current {
+      background: var(--md-footer-fg-color);
+      border-color: transparent;
+      color: var(--md-footer-bg-color);
+      font-weight: 600;
+      opacity: 1;
+    }
+    @media screen and (max-width: 480px) {
+      .md-banner .edition-bar__label { display: none; }
+      .md-banner .edition-bar { font-size: .66rem; gap: .25rem; }
+      .md-banner .edition-bar__item { padding: .16rem .5rem; }
+    }
+
+    /* 版本首页：12 个主题的紧凑入口网格（替代又高又长的大卡片） */
+    .md-typeset .topic-grid ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+      gap: .55rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .md-typeset .topic-grid li { margin: 0; }
+    .md-typeset .topic-grid a {
+      display: flex;
+      align-items: center;
+      height: 100%;
+      padding: .7rem .85rem;
+      border: 1px solid var(--md-default-fg-color--lightest);
+      border-radius: .55rem;
+      background: var(--md-default-bg-color);
+      color: var(--md-default-fg-color);
+      font-weight: 600;
+      line-height: 1.4;
+      text-decoration: none;
+      transition: border-color .15s, color .15s, box-shadow .15s, transform .15s;
+    }
+    .md-typeset .topic-grid a:hover,
+    .md-typeset .topic-grid a:focus-visible {
+      border-color: var(--md-primary-fg-color);
+      color: var(--md-primary-fg-color);
+      box-shadow: 0 .15rem .5rem rgba(0, 0, 0, .08);
+      transform: translateY(-1px);
+    }
+  </style>
+{% endblock %}
+
+{% block announce %}
+  {% set edition_links = page.meta.edition_links if page and page.meta and page.meta.edition_links else {} %}
+  <nav class="edition-bar" aria-label="版本切换 / Switch edition">
+    <span class="edition-bar__label">版本 / Edition</span>
+    <span class="edition-bar__group">
+      {% for ed in config.extra.edition_bar %}
+        {% if ed.id == config.extra.edition_id %}
+          <span class="edition-bar__item edition-bar__item--current" aria-current="true">{{ ed.label }}</span>
+        {% else %}
+          <a class="edition-bar__item" href="{{ edition_links.get(ed.id, '../' ~ ed.id ~ '/') }}">{{ ed.label }}</a>
+        {% endif %}
+      {% endfor %}
+    </span>
+  </nav>
 {% endblock %}

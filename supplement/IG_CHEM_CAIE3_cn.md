@@ -1,5 +1,22 @@
 # Topic 3：Stoichiometry — 化学计量学（深度完整版）
 
+> **小节号与考纲条款对照：** 本笔记的小节号为内部编号，按内容顺序编排，不一定等于考纲条款号；每节标题下的斜体标注也给出对应条款。其他主题引用的 Topic 3 内部小节号（如 §3.1.4、§3.2）均按本表理解。Core 3.3.1 只要求识别浓度单位，落在 §3.3 开头与 §3.3.5；§3.3.5 的浓度计算属 Supplement 3.3.5。
+>
+> | 本节 | 考纲条款 | 本节 | 考纲条款 |
+> |---|---|---|---|
+> | 3.1.1 | 3.1.1 + 3.1.3 | 3.1.2 | 3.1.2 |
+> | 3.1.3 | 3.1.5 | 3.1.4 | 3.1.6 |
+> | 3.1.5 | 3.1.4 + 3.1.7 + 3.1.8 | 3.1.6 | 3.1.4 |
+> | 3.2.1 | 3.2.1（引入） | 3.2.2 | 3.2.1 |
+> | 3.2.3 | 3.2.2 | 3.2.4 | 3.2.3 |
+> | 3.3.1 | 3.3.2（背景） | 3.3.2 | 3.3.2 |
+> | 3.3.3 | 3.3.3 | 3.3.4 | 3.3.4 |
+> | 3.3.5 | 3.3.1 + 3.3.5 | 3.3.6 | 3.3.5 |
+> | 3.3.7 | 3.3.5 | 3.3.8 | 3.3.6 |
+> | 3.3.9 | 3.3.7 | 3.3.10 | 3.3.8 |
+> | 3.3.11 | 3.3.8 | 3.3.12 | 3.3.8 |
+> | 3.3.13 | 3.3.5 / 3.3.8 | 附录 A、B | 3.3.7（+ 7.3.4 概念） |
+
 ---
 
 ## 3.1 Formulae — 化学式
@@ -68,8 +85,8 @@ Diatomic elements include H₂, O₂, N₂, F₂, Cl₂, Br₂ and I₂.
 
 | 名称（考纲原文） | 化学式 | 出处专题 |
 |---|---|---|
-| aluminium oxide | $\text{Al}_2\text{O}_3$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_cn.md#723-两性氧化物酸碱的双重人格-amphoteric-oxides--the-dual-personality-of-acid-base-behavior) / 9.6 |
-| calcium oxide | $\text{CaO}$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_cn.md#72-氧化物的分类元素性质的体现-classification-of-oxides--a-manifestation-of-elemental-properties) / 9.6 / 10.3 |
+| aluminium oxide | $\text{Al}_2\text{O}_3$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_cn.md#723-两性氧化物酸碱的双重人格-amphoteric-oxides--the-dual-personality-of-acid-base-behavior) / 9.6 |
+| calcium oxide | $\text{CaO}$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_cn.md#72-氧化物的分类元素性质的体现-classification-of-oxides--a-manifestation-of-elemental-properties) / 9.6 / 10.3 |
 | calcium carbonate | $\text{CaCO}_3$ | 9.6 |
 | carbon dioxide | $\text{CO}_2$ | 7.2 / 10.3 |
 | carbon monoxide | $\text{CO}$ | 10.3 |
@@ -87,10 +104,10 @@ Diatomic elements include H₂, O₂, N₂, F₂, Cl₂, Br₂ and I₂.
 | lead(II) bromide | $\text{PbBr}_2$ | 4.1 |
 | silicon(IV) oxide | $\text{SiO}_2$ | 2.6 |
 | copper(II) sulfate | CuSO₄ | 4.1 / 6.3 / 10.1 |
-| 五水合硫酸铜 copper(II) sulfate pentahydrate | CuSO₄·5H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_cn.md#734-结晶水与含水盐的深度分析-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
+| 五水合硫酸铜 copper(II) sulfate pentahydrate | CuSO₄·5H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_cn.md#734-结晶水与含水盐的深度分析-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
 | cobalt(II) chloride | CoCl₂ | 6.3 / 10.1 |
-| 六水合氯化钴 cobalt(II) chloride hexahydrate | CoCl₂·6H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_cn.md#734-结晶水与含水盐的深度分析-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
-| 葡萄糖 glucose | C₆H₁₂O₆ | [10.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE10_cn.md#1036-光合作用碳循环的关键环节-photosynthesis--the-key-link-in-the-carbon-cycle) |
+| 六水合氯化钴 cobalt(II) chloride hexahydrate | CoCl₂·6H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_cn.md#734-结晶水与含水盐的深度分析-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
+| 葡萄糖 glucose | C₆H₁₂O₆ | [10.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE10_cn.md#1036-光合作用碳循环的关键环节-photosynthesis--the-key-link-in-the-carbon-cycle) |
 | ethane；ethene；but-1-ene | C₂H₆；C₂H₄；C₄H₈ | 11.2 / 11.4–5 |
 | ethanoic acid | 分子式 C₂H₄O₂；缩写结构式 CH₃COOH | 7.1 / 11.2 / 11.7 |
 | ammonia | $\text{NH}_3$ | 6.3.4 / 7.1 / 10.2 |
@@ -133,7 +150,7 @@ o - @ - o  o - N - o  o - O - o
 
 **Supplement 2.6.3｜巨型网络。** 二氧化硅中每个 Si 连接四个 O，每个 O 由两个 Si 共享。按每个相连的 O 计半个，得到 Si:O = 1:(4 ÷ 2) = 1:2，故式为 SiO₂。可用这一规则解释 Topic 2 中截取的网络图。
 
-**Supplement 2.6.3 · Extended network.** Each Si is bonded to four O neighbours, and each O is shared by two Si atoms. Count half of each shared O per Si to get Si:O = 1:(4 ÷ 2) = 1:2 and the formula SiO₂. Apply the rule to the cropped network diagram. [Topic 2 巨型共价结构 / Giant covalent structures](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE2_cn.md#26-巨型共价结构giant-covalent-structures)
+**Supplement 2.6.3 · Extended network.** Each Si is bonded to four O neighbours, and each O is shared by two Si atoms. Count half of each shared O per Si to get Si:O = 1:(4 ÷ 2) = 1:2 and the formula SiO₂. Apply the rule to the cropped network diagram. [Topic 2 巨型共价结构 / Giant covalent structures](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE2_cn.md#26-巨型共价结构giant-covalent-structures)
 
 ### 3.1.2 分子式 (Molecular Formula)
 *考纲 3.1.2（Core）*
@@ -444,7 +461,7 @@ With 4.0 g H₂, 32 g O₂ reacts and 36 g H₂O forms. With 2.0 g H₂, the sam
 <p>系数比 1:1，质量比 84:40。1:1 coefficients give a mass ratio of 84:40. m(MgCO₃) = 5.0 × 84 ÷ 40 = 10.5 g，为原题选项值。</p>
 </details>
 
-**天平读数 / Mass on a balance.** Topic 6 的实验中，CO₂ 逸出锥形瓶，天平所称的烧瓶及其内容物的质量减小。核算总质量时要计入逸出的 CO₂。The balance reading falls as CO₂ leaves the flask. Include the escaped CO₂ in the total mass. [Topic 6 装置 B](https://github.com/LG-leo/IGCSE-chemistry-note/blob/5265220d5d2a08de07f6a4824cf80a333c7ea652/IG_CHEM_CAIE6_cn.md#L125-L128)
+**天平读数 / Mass on a balance.** Topic 6 的实验中，CO₂ 逸出锥形瓶，天平所称的烧瓶及其内容物的质量减小。核算总质量时要计入逸出的 CO₂。The balance reading falls as CO₂ leaves the flask. Include the escaped CO₂ in the total mass. [Topic 6 装置 B](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE6_cn.md#L136)
 
 ## 3.3 The Mole and the Avogadro Constant — 摩尔与阿伏伽德罗常数
 
@@ -823,7 +840,7 @@ $$n = \frac{M_r(\text{molecular formula})}{M_r(\text{empirical formula})}$$
 | O | 53.3 ÷ 16 = 3.33125 | 3.33125 ÷ 3.33125 = 1.00 |
 
 比值接近 1:2:1，实验式为 CH₂O，式量为 30。倍数为 $180 \div 30 = 6$，分子式为 C₆H₁₂O₆。葡萄糖和果糖都具有这一分子式。
-The ratio is close to 1:2:1, giving CH₂O with relative formula mass 30. The multiplier is 6, giving C₆H₁₂O₆. Glucose and fructose both have this formula. [Topic 10 光合作用中的葡萄糖 / Glucose in photosynthesis](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE10_cn.md#1036-光合作用碳循环的关键环节-photosynthesis--the-key-link-in-the-carbon-cycle)
+The ratio is close to 1:2:1, giving CH₂O with relative formula mass 30. The multiplier is 6, giving C₆H₁₂O₆. Glucose and fructose both have this formula. [Topic 10 光合作用中的葡萄糖 / Glucose in photosynthesis](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE10_cn.md#1036-光合作用碳循环的关键环节-photosynthesis--the-key-link-in-the-carbon-cycle)
 
 **关于实验式的进一步哲学思考**：
 **Further Philosophical Reflection on the Empirical Formula**:
@@ -1005,9 +1022,10 @@ $\text{百分比纯度} = 92\%$（题目数据 2 位 → 答 2 位；中途值�
 | 比较各反应物的起始 n ÷ 系数，判定谁限制理论产量（Supplement 3.3.5） | 比较按系数折算的起始量，判定限量试剂（本库如 Oct/Nov 2024 0620/43 Q4(f)(i)）；求理论产量、并列最小无唯一限量试剂、实际量需题给信息（Supplement 3.3.5，按考纲保留，本库 P4 未见） |
 | 百分比产率＝实际产量 ÷ 理论产量 × 100%（同一产物、同一单位；Supplement 3.3.8；本库如 May/June 2024 0620/21 Q10、Feb/March 2026 0620/22 Q8） | 计算元素的质量百分比（本库如 Oct/Nov 2024 0620/43 Q3(a)）；百分比产率与纯度按考纲 3.3.8 保留，本库 17 套 P4 未见（Supplement 3.3.8） |
 | 滴定计算主考 P4；本库 P2 仅见滴定装置/指示剂题（如 May/June 2026 0620/22 Q21），无计算题，按考纲保留预备（Supplement 3.3.6） | 从题给数据确定滴定体积，先求已知溶液中溶质的物质的量，再用系数比求待测浓度。若问 g/dm³，把求出的 mol/dm³ 乘以摩尔质量（Supplement 3.3.6）。 |
+| 本库 P2 未见直接题；按考纲 3.3.7 + 7.3.4 保留 | 解释如何达到恒重（反复加热、冷却、称量，直到连续两次读数在天平精度内一致），用失去的水和无水盐的质量求结晶水数目 $x$（Supplement 3.3.7 + 7.3.4；题型总表列出的真题实例：May/June 2024 0620/41 Q5(d)、Oct/Nov 2025 0620/41 Q2(e)，不在本库 17 套 P4 内；完整示例见附录 B，配套练习见 `IG_CAIE_CHEMISTRY_P6_MOCK_cn.md` 第 2 题） |
 | 写考纲点名元素与化合物的化学式（Core 3.1.1） | 写考纲点名元素与化合物的化学式（Core 3.1.1） |
 
-> 表中「本库」指库内 25 套真题（6 套 P2、1 套 P3、17 套 P4、1 套 P6）；「未见」仅表示该库未检出，不代表历年从未考过或今后不考。
+> 表中「本库」指库内 25 套真题（6 套 P2、1 套 P3、17 套 P4、1 套 P6）；「未见」仅表示该库未检出，不代表历年从未考过或今后不考。跨主题综合计算（与电解、滴定与纯度、产率与平衡、气体体积组合）见 `IG_CHEM_EXAM_AO2_cn.md`。
 
 Paper 4 的滴定计算实例见 May/Jun 2023 0620/42 Q4(g)。
 

@@ -1,5 +1,22 @@
 # Topic 3: Stoichiometry — In-Depth Principles (Complete English Version)
 
+> **Section numbers and syllabus clauses:** Section numbers in these notes are internal labels in teaching order and do not always equal the syllabus clause numbers; the italic label under each heading also gives the clauses covered. References to Topic 3 section numbers from other topics (e.g. §3.1.4, §3.2) follow this table. Core 3.3.1 only requires recognising concentration units, covered at the start of §3.3 and in §3.3.5; the concentration calculations in §3.3.5 belong to Supplement 3.3.5.
+>
+> | Section | Syllabus clause | Section | Syllabus clause |
+> |---|---|---|---|
+> | 3.1.1 | 3.1.1 + 3.1.3 | 3.1.2 | 3.1.2 |
+> | 3.1.3 | 3.1.5 | 3.1.4 | 3.1.6 |
+> | 3.1.5 | 3.1.4 + 3.1.7 + 3.1.8 | 3.1.6 | 3.1.4 |
+> | 3.2.1 | 3.2.1 (introduction) | 3.2.2 | 3.2.1 |
+> | 3.2.3 | 3.2.2 | 3.2.4 | 3.2.3 |
+> | 3.3.1 | 3.3.2 (background) | 3.3.2 | 3.3.2 |
+> | 3.3.3 | 3.3.3 | 3.3.4 | 3.3.4 |
+> | 3.3.5 | 3.3.1 + 3.3.5 | 3.3.6 | 3.3.5 |
+> | 3.3.7 | 3.3.5 | 3.3.8 | 3.3.6 |
+> | 3.3.9 | 3.3.7 | 3.3.10 | 3.3.8 |
+> | 3.3.11 | 3.3.8 | 3.3.12 | 3.3.8 |
+> | 3.3.13 | 3.3.5 / 3.3.8 | Appendices A, B | 3.3.7 (+ 7.3.4 concept) |
+
 ---
 
 ## 3.1 Formulae
@@ -62,8 +79,8 @@ Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens
 
 | Name (syllabus wording) | Formula | Topic |
 |---|---|---|
-| aluminium oxide | $\text{Al}_2\text{O}_3$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_en.md#723-amphoteric-oxides--the-dual-personality-of-acid-base-behavior) / 9.6 |
-| calcium oxide | $\text{CaO}$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_en.md#72-classification-of-oxides--a-manifestation-of-elemental-properties) / 9.6 / 10.3 |
+| aluminium oxide | $\text{Al}_2\text{O}_3$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_en.md#723-amphoteric-oxides--the-dual-personality-of-acid-base-behavior) / 9.6 |
+| calcium oxide | $\text{CaO}$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_en.md#72-classification-of-oxides--a-manifestation-of-elemental-properties) / 9.6 / 10.3 |
 | calcium carbonate | $\text{CaCO}_3$ | 9.6 |
 | carbon dioxide | $\text{CO}_2$ | 7.2 / 10.3 |
 | carbon monoxide | $\text{CO}$ | 10.3 |
@@ -81,10 +98,10 @@ Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens
 | lead(II) bromide | $\text{PbBr}_2$ | 4.1 |
 | silicon(IV) oxide | $\text{SiO}_2$ | 2.6 |
 | copper(II) sulfate | CuSO₄ | 4.1 / 6.3 / 10.1 |
-| copper(II) sulfate pentahydrate | CuSO₄·5H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_en.md#734-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
+| copper(II) sulfate pentahydrate | CuSO₄·5H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_en.md#734-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
 | cobalt(II) chloride | CoCl₂ | 6.3 / 10.1 |
-| cobalt(II) chloride hexahydrate | CoCl₂·6H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_en.md#734-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
-| glucose | C₆H₁₂O₆ | [10.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE10_en.md#1036-photosynthesis--the-key-link-in-the-carbon-cycle) |
+| cobalt(II) chloride hexahydrate | CoCl₂·6H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_en.md#734-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
+| glucose | C₆H₁₂O₆ | [10.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE10_en.md#1036-photosynthesis--the-key-link-in-the-carbon-cycle) |
 | ethane; ethene; but-1-ene | C₂H₆; C₂H₄; C₄H₈ | 11.2 / 11.4–5 |
 | ethanoic acid | C₂H₄O₂ (molecular); CH₃COOH (condensed structural) | 7.1 / 11.2 / 11.7 |
 | ammonia | $\text{NH}_3$ | 6.3.4 / 7.1 / 10.2 |
@@ -120,7 +137,7 @@ o - @ - o  o - N - o  o - O - o
 <p>Cluster A contains one carbon atom and four hydrogen atoms, giving CH₄. Cluster B contains one nitrogen atom and three hydrogen atoms, giving NH₃. Cluster C contains one oxygen atom and two hydrogen atoms, giving H₂O. A molecular formula retains the actual atom counts.</p>
 </details>
 
-**Supplement 2.6.3 · Extended network.** In silicon(IV) oxide each Si is bonded to four O neighbours, and each O is shared by two Si atoms. Count half of each shared O per Si to get Si:O = 1:(4 ÷ 2) = 1:2. The formula is SiO₂. Apply the sharing rule to the cropped network diagram in Topic 2. [Topic 2, giant covalent structures](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE2_en.md#26-giant-covalent-structures)
+**Supplement 2.6.3 · Extended network.** In silicon(IV) oxide each Si is bonded to four O neighbours, and each O is shared by two Si atoms. Count half of each shared O per Si to get Si:O = 1:(4 ÷ 2) = 1:2. The formula is SiO₂. Apply the sharing rule to the cropped network diagram in Topic 2. [Topic 2, giant covalent structures](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE2_en.md#26-giant-covalent-structures)
 
 ### 3.1.2 Molecular Formula
 *Syllabus 3.1.2 (Core)*
@@ -396,7 +413,7 @@ This proportional relationship originates from **Dalton's Atomic Theory** (Exten
 <p>The 1:1 coefficients give a mass ratio of 84:40. The required mass of MgCO₃ is 5.0 × 84 ÷ 40 = 10.5 g, the value used in the options.</p>
 </details>
 
-**Mass on a balance.** In the Topic 6 flask experiment, CO₂ leaves the flask, so the mass of the flask and its contents on the balance falls. Include the escaped CO₂ when accounting for total mass. [Topic 6, Setup B](https://github.com/LG-leo/IGCSE-chemistry-note/blob/5265220d5d2a08de07f6a4824cf80a333c7ea652/IG_CHEM_CAIE6_en.md#L108-L116)
+**Mass on a balance.** In the Topic 6 flask experiment, CO₂ leaves the flask, so the mass of the flask and its contents on the balance falls. Include the escaped CO₂ when accounting for total mass. [Topic 6, Setup B](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE6_en.md#L120)
 
 ---
 
@@ -745,7 +762,7 @@ In a 100 g sample, oxygen has the smallest amount, 53.3 ÷ 16 = 3.33125 mol. Use
 | H | 6.7 ÷ 1 = 6.7 | 6.7 ÷ 3.33125 ≈ 2.01 |
 | O | 53.3 ÷ 16 = 3.33125 | 3.33125 ÷ 3.33125 = 1.00 |
 
-The ratio is close to 1:2:1, so the empirical formula is CH₂O with relative formula mass 30. The multiplier is $180 \div 30 = 6$, giving C₆H₁₂O₆. Glucose and fructose both have this molecular formula. [Topic 10, glucose in photosynthesis](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE10_en.md#1036-photosynthesis--the-key-link-in-the-carbon-cycle)
+The ratio is close to 1:2:1, so the empirical formula is CH₂O with relative formula mass 30. The multiplier is $180 \div 30 = 6$, giving C₆H₁₂O₆. Glucose and fructose both have this molecular formula. [Topic 10, glucose in photosynthesis](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE10_en.md#1036-photosynthesis--the-key-link-in-the-carbon-cycle)
 
 **Further Philosophical Reflection on the Empirical Formula**:
 
@@ -917,9 +934,10 @@ Use the table for conversions within one substance. To calculate an amount for a
 | Compare initial n divided by coefficient to identify what limits the theoretical yield (Supplement 3.3.5) | Use normalised initial amounts to identify the limiting reactant (e.g. Oct/Nov 2024 0620/43 Q4(f)(i)); find the theoretical yield, handle a tie for the minimum (no unique limiting reactant) and note that an actual amount needs more information (Supplement 3.3.5; kept per syllabus, not seen in this library's P4 papers) |
 | Percentage yield = actual yield ÷ theoretical yield × 100% (same product and units; Supplement 3.3.8; e.g. May/June 2024 0620/21 Q10, Feb/March 2026 0620/22 Q8) | Calculate percentage composition by mass (e.g. Oct/Nov 2024 0620/43 Q3(a)); percentage yield and purity kept per Supplement 3.3.8, not seen in the 17 P4 papers in this library |
 | Titration calculations are mainly P4; this library's P2 papers only have titration apparatus/indicator items (e.g. May/June 2026 0620/22 Q21), no calculation item; kept as a syllabus-based preparatory type (Supplement 3.3.6) | Determine the titre from the data, calculate moles of the known solute and use the ratio of coefficients to find the unknown concentration. For g/dm³, multiply the concentration in mol/dm³ by the molar mass (Supplement 3.3.6). |
+| Not seen directly in the Paper 2 papers here; kept per syllabus 3.3.7 + 7.3.4 | Explain how to reach constant mass (heat, cool and weigh repeatedly until two successive readings agree within the balance precision), then use the mass of water lost and of anhydrous salt to find the water-of-crystallisation number $x$ (Supplement 3.3.7 + 7.3.4; past-paper examples listed in the question-types table: May/June 2024 0620/41 Q5(d), Oct/Nov 2025 0620/41 Q2(e), not among the 17 Paper 4 papers in this library; full worked example in Appendix B; practice in `IG_CAIE_CHEMISTRY_P6_MOCK_en.md` Q2) |
 | Write the formulae of elements and compounds named in the syllabus (Core 3.1.1) | Write the formulae of elements and compounds named in the syllabus (Core 3.1.1) |
 
-> In the table, "this library" means the 25 past-paper sets available here (6 P2, 1 P3, 17 P4, 1 P6); "not seen" means not detected in this library, not that the item never appeared or will not appear.
+> In the table, "this library" means the 25 past-paper sets available here (6 P2, 1 P3, 17 P4, 1 P6); "not seen" means not detected in this library, not that the item never appeared or will not appear. Cross-topic calculation combinations (with electrolysis, titration and purity, yield and equilibrium, gas volumes) are in `IG_CHEM_EXAM_AO2_en.md`.
 
 For a Paper 4 titration calculation, see May/June 2023 0620/42 Q4(g).
 

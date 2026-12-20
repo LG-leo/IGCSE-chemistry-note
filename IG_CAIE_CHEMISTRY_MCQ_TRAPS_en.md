@@ -1,4 +1,4 @@
-# IGCSE Chemistry — 50 MCQ Trap Questions (Paper 1/2 Training)
+# IGCSE Chemistry — 56 MCQ Trap Questions (Paper 1/2 Training)
 
 **Format**: Paper 1 (Core) / Paper 2 (Extended) — 40 questions, 45 minutes, 30% of total marks.
 **Purpose**: Each question below targets a *common CIE trap* — the kind of wrong answer a well-prepared student still picks. Answer, then read the trap explanation. If you fell for the trap, mark the question and re-test yourself in 3 days.
@@ -47,7 +47,7 @@ A) gaining 2 electrons → Mg²⁻  B) losing 2 electrons → Mg²⁺  C) gainin
 A) transferred from H to Cl  B) shared between H and Cl  C) free to move  D) removed from both atoms
 **Answer: B** — covalent = shared pair. **Trap**: A (that is ionic); C (that is metallic/delocalised).
 
-## Topic 3 — Stoichiometry (Q10–17)
+## Topic 3 — Stoichiometry (Q10–17 + Extra Q17A–Q17F)
 
 **Q10** One mole of any substance contains:
 A) 6.02 × 10²³ atoms  B) 6.02 × 10²³ particles  C) 6.02 × 10²² particles  D) 6.02 × 10²³ molecules
@@ -80,6 +80,30 @@ A) 125%  B) 80%  C) 1.25%  D) 20%
 **Q17** 2H₂ + O₂ → 2H₂O. 2 mol H₂ reacts with 2 mol O₂. The limiting reactant is:
 A) O₂  B) H₂  C) neither  D) H₂O
 **Answer: B** — 2 mol H₂ needs only 1 mol O₂; the extra O₂ is in excess. **Trap**: A (students see "2 mol O₂ is more" and pick O₂; the *stoichiometric* need is 1 mol).
+
+**Q17A** Which of the following is a unit of concentration?
+A) g  B) mol  C) cm³  D) g/dm³
+**Answer: D** — concentration is the amount of solute per unit volume of solution, so g/dm³ fits. **Trap**: A (unit of mass); B (unit of amount of substance); C (unit of volume); all of them lack the "per dm³" part.
+
+**Q17B** On heating, solid calcium carbonate forms calcium oxide and carbon dioxide. Which state symbols are correct?
+A) CaCO₃(s) → CaO(s) + CO₂(g)  B) CaCO₃(aq) → CaO(aq) + CO₂(l)  C) CaCO₃(l) → CaO(s) + CO₂(g)  D) CaCO₃(s) → CaO(l) + CO₂(s)
+**Answer: A** — limestone and calcium oxide are solids; carbon dioxide is a gas. **Trap**: B ((aq) means aqueous solution); C (CaCO₃ is a solid, not a liquid); D (CaO is not a liquid and CO₂ is not a solid).
+
+**Q17C** What is the net ionic equation for AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)?
+A) Ag⁺(aq) + Cl⁻(aq) → AgCl(s)  B) Ag⁺(aq) + NO₃⁻(aq) + Na⁺(aq) + Cl⁻(aq) → AgCl(s) + Na⁺(aq) + NO₃⁻(aq)  C) Ag⁺(aq) + Cl⁻(aq) → AgCl(aq)  D) AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)
+**Answer: A** — cancel the spectator Na⁺ and NO₃⁻ ions that appear unchanged on both sides; AgCl is a precipitate. **Trap**: B (spectator ions not cancelled — not a net ionic equation); C (wrong state for AgCl); D (that is the molecular equation).
+
+**Q17D** Which statement about relative atomic mass (Ar) and relative molecular mass (Mr) is correct?
+A) For Cl, Ar = 35.5, and for Cl₂, Mr = 71; both have no units  B) Mr is the product of the Ar values of the atoms  C) Ar is measured in grams  D) The molecular formula of NaCl is NaCl
+**Answer: A** — Ar is a ratio, so it has no units; Mr is the sum of the Ar values of the atoms. **Trap**: B (it is a sum, not a product); C (Ar has no units); D (NaCl is ionic — there are no molecules, only a formula unit and relative formula mass).
+
+**Q17E** A 2.00 g impure sample contains 1.60 g of pure CaCO₃. The percentage purity of the sample is:
+A) 80.0%  B) 62.5%  C) 125%  D) 20.0%
+**Answer: A** — 1.60 ÷ 2.00 × 100% = 80.0%. **Trap**: C (inverted: 2.00/1.60); D (that is the percentage of impurity, 0.40/2.00); B (used 1.60 as the denominator).
+
+**Q17F** When heating CuSO₄·xH₂O to find its water of crystallisation, which procedure correctly shows that heating is complete?
+A) Stop heating and weigh as soon as the crystals turn white  B) Cool in a desiccator, weigh, then repeat heating, cooling and weighing until two successive masses agree  C) Heat for a fixed 5 min, then weigh  D) Wet the sample with a little water before reheating
+**Answer: B** — constant mass shows that all the water of crystallisation has been lost. **Trap**: A (turning white does not prove all the water has gone; constant mass is needed); C (a fixed time cannot guarantee completeness); D (adding water puts water back in).
 
 ## Topic 4 — Electrochemistry (Q18–22)
 
@@ -247,5 +271,11 @@ A) simple distillation  B) fractional distillation  C) evaporation  D) filtratio
 | 8 | B | 18 | A | 28 | B | 38 | B | 48 | A |
 | 9 | B | 19 | B | 29 | B | 39 | B | 49 | B |
 | 10 | B | 20 | B | 30 | B | 40 | D | 50 | B |
+
+Extra questions (Topic 3, Q17A–Q17F, 6 questions):
+
+| Q | Q17A | Q17B | Q17C | Q17D | Q17E | Q17F |
+|---|---|---|---|---|---|---|
+| A | D | A | A | A | A | B |
 
 **Note**: The heavy concentration of "B" answers is a quirk of this selection (real papers randomise). In the actual exam, do NOT pattern-match — always eliminate distractors.

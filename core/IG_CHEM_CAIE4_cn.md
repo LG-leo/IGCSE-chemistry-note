@@ -1,4 +1,21 @@
-# Topic 4: Electrochemistry — 深度原理扩展
+# Topic 4: Electrochemistry — Core 精要版
+
+> **范围说明：** 本文件与完整版（`supplement/IG_CHEM_CAIE4_cn.md`）共用同一套内部小节号，只收录 0620（2026–2028）的 **Core** 条款（4.1.1–4.1.7、4.2.1）。省略的小节——§4.1.2（电荷传递三部分，4.1.8）、§4.1.7（CuSO₄ 的惰性电极与铜电极对比，4.1.9）、§4.1.9（电极反应与氧化还原，4.1.11）、§4.2.2（与汽油发动机比较，4.2.2）和 §4.2.3（统一视角）——全部属于 Supplement 或理解性拓展，编号跳号不代表内容缺失，见完整版。
+>
+> **小节号与考纲条款对照：**
+>
+> | 本节 | 考纲条款 |
+> |---|---|
+> | 4.1.1 | 4.1.1–4.1.3、4.1.6–4.1.7（Core） |
+> | 4.1.3 | 4.1.3–4.1.5（Core） |
+> | 4.1.4 | 4.1.3(a)、4.1.5（Core） |
+> | 4.1.5 | 4.1.3(b)（Core；通用放电顺序为拓展解释） |
+> | 4.1.6 | 4.1.3（Core） |
+> | 4.1.8 | 4.1.6–4.1.7（Core） |
+> | 4.2.1 | 4.2.1（Core） |
+> | 4.2.4 | 章末总结，无条款 |
+> | 附录 A | Supplement 4.1.9 拓展实验（Core 不要求） |
+> | 附录 B、C | Core 4.1.3／4.1.5 的 AO3 实验操作 |
 
 ---
 
@@ -138,7 +155,7 @@ Pure melts such as PbBr₂ and MgCl₂ have one kind of cation and one kind of a
 
 #### 熔融态电解的深层原理 (Deep Principles of Molten Electrolysis)
 固态离子晶格中的离子占据固定位置。熔化后晶格瓦解，离子可在液体中移动并传递电荷。熔融 PbCl₂ 导电题的得分点是「可移动的离子」。
-Ions are held in fixed positions in a solid ionic lattice. Melting allows the ions to move and carry charge. “Mobile ions” is the marking point for molten PbCl₂. [Topic 2 离子化合物的导电性 / Ionic conductivity](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE2_cn.md#245-离子化合物性质的物理化学解释-physicochemical-explanation-of-ionic-compound-properties) · [2023 0620/42 Q4(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
+Ions are held in fixed positions in a solid ionic lattice. Melting allows the ions to move and carry charge. “Mobile ions” is the marking point for molten PbCl₂. [Topic 2 离子化合物的导电性 / Ionic conductivity](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE2_cn.md#245-离子化合物性质的物理化学解释-physicochemical-explanation-of-ionic-compound-properties) · [2023 0620/42 Q4(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
 
 **Core 自测｜熔融 ZnO。** 用惰性电极，选出两极产物。先读阳极一列。Use inert electrodes and choose the products, reading the anode column first. [2025 0620/22 Q10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s25_qp_22.pdf#page=4)
 
@@ -157,6 +174,8 @@ Ions are held in fixed positions in a solid ionic lattice. Melting allows the io
 
 ### 4.1.5 水溶液态电解——竞争反应的深层原理
 *考纲 4.1.3(b)（Core）*
+
+> **范围提示（Core）：** Core 4.1.3 只要求判断浓 NaCl 水溶液和稀 H₂SO₄（惰性电极）的产物。本节把「比氢活泼／不活泼金属离子」写成通用判断，是为帮助理解 Supplement 4.1.9–4.1.10 的拓展解释，不属 Core 独立考点。
 
 **作题流程。** 判断熔融或水溶液 → 看电极材料 → 分别列两极可反应的物种 → 按浓度和金属相对氢的活泼性判断 → 检查方程式和现象。金属反应性序列见 Topic 9 §9.4。
 
@@ -239,7 +258,7 @@ According to the reactivity series, Na is far above H, so water is reduced to hy
 在题设的浓盐水和惰性电极条件下，氯离子在阳极氧化。
 In the course model for concentrated brine with inert electrodes, chloride is oxidised at the anode.
 **现象与检验。** 阳极产生黄绿色的氯气。考纲检验为 damp litmus paper（湿润石蕊试纸）；评分观察写 bleached / goes white（被漂白 / 变白）。2023 年熔融 PbCl₂ 题分别给石蕊试纸和漂白现象各一分。
-**Observation and test.** Chlorine is a yellow-green gas. The syllabus test is damp litmus paper; the mark-scheme observation is bleached / goes white. The 2023 molten PbCl₂ item has separate marks for litmus paper and bleaching. [Topic 12 气体检验 / Gas tests](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE12_cn.md#1255-气体鉴定的化学原理-chemical-principles-of-gas-identification) · [2023 0620/42 Q4(b)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
+**Observation and test.** Chlorine is a yellow-green gas. The syllabus test is damp litmus paper; the mark-scheme observation is bleached / goes white. The 2023 molten PbCl₂ item has separate marks for litmus paper and bleaching. [Topic 12 气体检验 / Gas tests](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE12_cn.md#1255-气体鉴定的化学原理-chemical-principles-of-gas-identification) · [2023 0620/42 Q4(b)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
 
 **剩余溶液。** 阴极还原水时生成 OH⁻，Na⁺ 留在溶液中。保持两极产物分隔，可收集氢氧化钠溶液。
 **Remaining solution.** Water reduction produces OH⁻ at the cathode and Na⁺ stays dissolved. With the products kept separate, sodium hydroxide solution can be collected.
@@ -392,21 +411,22 @@ $$
 
 电镀是电解的一个应用；电解与燃料电池都涉及电极和反应物种间的电子转移。这个对照是理解模型，不是说它们的装置可无损互换。
 
-## Paper 2 / Paper 4 题型对照 (Question Types)
+## Paper 2 / Paper 4 题型对照（Core 题型）
 
-> Paper 2 和 Paper 4 均为 Extended。Core 和 Supplement 标记对应 0620（2026–2028）考纲内容。
+> 本表只列 Core 题型（Core 4.1.1–4.1.7、4.2.1）。Supplement 题型（电荷传递三部分、CuSO₄ 的惰性电极与铜电极对比、稀/浓卤化物水溶液预测、半方程式、燃料电池与汽油机比较）见完整版 `supplement/IG_CHEM_CAIE4_cn.md` 的题型表。
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
-| 识别电解定义和电解池各部分（Core 4.1.1–2）：本库 P2 仅 s24/21 Q14 概念判断（MS C「离子化合物被分解」），无完整定义/标电极题；从图中分别追踪外电路电子和电解质中的离子（Supplement 4.1.8）：m26/22 Q10（MS A）、s26/21 Q13（MS A） | 补全电解定义（Core 4.1.1）：s25/42 Q3(a)、w24/43 Q2(a)、s24/41 与 s24/43 Q3(c)(i)。电荷传递三要素（Supplement 4.1.8）本库 P4 无整题，仅分散考点：s26/41 Q5(a)(v) 导线电荷粒子 electron(s)、5(a)(iv) 涉及 OH⁻ 移向阳极，w24/42 Q2(d)(ii) 阳极失电子 |
-| 预测熔融二元化合物的产物（Core 4.1.5）：s25/22 Q10 熔融 ZnO（MS C）、w24/22 Q13 熔融 NaCl（MS D）。离子移动方向：s26/21 Q13、m26/22 Q10；本库 P2 未见「得/失电子」设问（Supplement 4.1.8） | PbCl₂ 变体（w23/42 Q4(b)）：题干已给阳极 Cl₂，问阳极半方程、氯气检验和阴极现象（MS「(shiny) grey AND solid」）；熔融 PbBr₂ 的产物/现象/铅物态本库 P4 无直接题（仅 s24/43 Q1(b) 问熔融 PbBr₂ 制铅的 process 名，MS：electrolysis）。按题设温度或观察时点描述铅的物态（Core 4.1.3） |
-| 比较惰性电极下浓 NaCl 和稀 H₂SO₄ 的两极产物（Core 4.1.3）。[2026 0620/21 Q12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_21.pdf#page=4)（MS B）。预测给定稀或浓的卤化物水溶液的产物（Supplement 4.1.10）：本库 P2 仅浓 NaCl（同题 Q12）与稀 NaCl 阴极半方程（s25/22 Q11，MS A），无稀 vs 浓预测题 | 逐极写出浓 NaCl 和稀 H₂SO₄ 用惰性电极电解的产物（Core 4.1.3）：浓 NaCl 见 s26/41 Q5(a)(vi)（MS：阳极 Cl₂、阴极 H₂）、m26/42 Q3(d)(ii)（熔融 Na / 稀 H₂ / 浓 H₂）；稀 H₂SO₄ 见 w25/42 Q4(a)(vi)（MS：H₂ 与 O₂，未分电极）。两体系本库 P4 均只问产物、无现象题；4.1.10 的 P4 另有 s26/41 Q5(a)（稀 NaCl）、w24/43 Q2(b)(i)（浓 KI） |
-| 给定电极材料后，判断 CuSO₄ 溶液体系的两极产物（Supplement 4.1.9）：w24/22 Q12（石墨，MS A）、s26/22 Q13（铜电极，MS D）、s24/21 Q13（镀铜，MS D） | 比较惰性电极和铜电极电解 CuSO₄ 溶液时的现象，说明溶液蓝色是否变浅及阳极是否补充 Cu²⁺（Supplement 4.1.9）：s25/42 Q3(b)(ii)(iv)、3(c)(ii)；w24/41 Q3(e)(iii)–(vi)；w24/43 Q2(b)(i)、2(c)(i)–(iii) |
-| 选出电镀目的、镀层金属和待镀物的电极位置（Core 4.1.6–7）：电镀目的本库 P2 未见；电极位置有 s26/22 Q11（MS A：硝酸银水溶液 / 铜勺 / 银）与 s24/21 Q13（金属物件镀铜，MS D） | 本库 P4 电镀题零命中（17 套检索 electroplating / plating / spoon 无命中）；电镀装置真题在 P2（见左栏），库外旧卷 s22/43 Q5(b) ◻ 仅供参考。知识要求：镀层金属作阳极、待镀物作阴极、含镀层金属离子的电解液（Core 4.1.7） |
-| 识别氢氧燃料电池的反应物、产物和能量输出（Core 4.2.1）：s25/22 Q12（MS C）、s26/21 Q14（MS A）。补充：m26/22 Q11 考燃料电池与汽油车的优势比较（Supplement 4.2.2，MS C） | 本库 P4 未要求写氢气和氧气生成水的总反应（Core 4.2.1、3.1.4；写方程仅见库外 s23/41 Q5(c)(i) ◻）；w24/41 Q5(a)(i)(ii) 问与氢结合的 substance（MS：oxygen）和一项优势/一项劣势（MS：只产水 / 无 CO₂ / more efficient；高压储存 / 难储存 / 重罐 / 加氢站少 / less efficient），兼及使用端排放与储存、供给（Supplement 4.2.2） |
-| 选出原子数和总电荷守恒、电子位置正确的半方程（Supplement 4.1.11） | 根据题给物种写出并配平半方程，阳极失电子，阴极得电子（Supplement 4.1.11） |
+| 识别电解定义、阳极/阴极与电解质（Core 4.1.1–4.1.2）：本库 P2 仅 s24/21 Q14 概念判断（MS C「离子化合物被分解」），无完整定义/标电极题 | 补全电解定义（ionic compound、molten 或 aqueous、decomposition）（Core 4.1.1）：s25/42 Q3(a)、w24/43 Q2(a)、s24/41 与 s24/43 Q3(c)(i) |
+| 预测熔融二元化合物的两极产物（Core 4.1.5）：s25/22 Q10 熔融 ZnO（MS C）、w24/22 Q13 熔融 NaCl（MS D） | 写出熔融 PbBr₂ 等熔融二元化合物的产物，并按题设温度或观察时点描述铅的物态（Core 4.1.3、4.1.5）：本库 P4 相近 s24/43 Q1(b) 问熔融 PbBr₂ 制铅的 process 名（MS：electrolysis）；w23/42 Q4(b) 为 PbCl₂ 变体，阴极现象 MS「(shiny) grey AND solid」，其阳极半方程属 Supplement 4.1.11 |
+| 比较惰性电极下浓 NaCl 水溶液和稀 H₂SO₄ 的两极产物（Core 4.1.3）。[2026 0620/21 Q12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_21.pdf#page=4)（MS B） | 逐极写出浓 NaCl 水溶液和稀 H₂SO₄ 用惰性电极电解的产物（Core 4.1.3）：浓 NaCl 见 s26/41 Q5(a)(vi)（MS：阳极 Cl₂、阴极 H₂）、m26/42 Q3(d)(ii)；稀 H₂SO₄ 见 w25/42 Q4(a)(vi)（MS：H₂ 与 O₂，未分电极）。本库 P4 只问产物、无现象题 |
+| 判断两极产物类别：阴极生成金属或氢气，阳极生成氢以外的非金属（Core 4.1.4）：本库 P2 未见单独概念题，相关判断散见熔融 NaCl／ZnO、浓 NaCl、稀 H₂SO₄ 题；选择惰性电极材料（石墨、铂）本库 P2 未见直接题 | 识别惰性电极材料与两极产物类别（Core 4.1.2–4.1.4）：m26/42 Q3(d)(i) 要求写惰性非金属和金属电极（MS：graphite、platinum） |
+| 选出电镀目的、镀层金属和待镀物的电极位置（Core 4.1.6–4.1.7）：电镀目的本库 P2 未见；电极位置有 s26/22 Q11（MS A：硝酸银水溶液 / 铜勺 / 银）与 s24/21 Q13（金属物件镀铜，MS D） | 写出电镀装置：待镀物作阴极、镀层金属作阳极、电解液含镀层金属离子（Core 4.1.7）。本库 17 套 P4 电镀题零命中；库外 2022 0620/43 Q5(b) ◻ 仅供参考 |
+| 识别氢氧燃料电池的反应物（H₂、O₂）、唯一化学产物（水）和能量输出（电能）（Core 4.2.1）：s25/22 Q12（MS C）、s26/21 Q14（MS A） | 写出氢气和氧气生成水的总反应，并说明唯一化学产物是水（Core 4.2.1，配合 3.1.4）：本库 P4 未要求写该总反应（库外 2023 0620/41 Q5(c)(i) ◻）；w24/41 Q5(a)(i) 问与氢结合的 substance（MS：oxygen） |
 
-半方程练习可对照 May/Jun 2025 0620/22 Q11（选择）和 May/Jun 2024 0620/43 Q3(c)(ii)（书写）。
+> 表中「本库」指库内 25 套真题（6 套 P2、1 套 P3、17 套 P4、1 套 P6）；「未见」仅表示该库未检出，不代表历年从未考过或今后不考。
+
+**Paper 1 / Paper 3（Core）题型指引。** 本库未收 Paper 1，Paper 3 仅 1 套，未据此核验 Topic 4 题型。Core 卷只考 4.1.1–4.1.7 与 4.2.1：电解定义与电极判断；熔融 PbBr₂ 和熔融二元化合物的产物；浓 NaCl 水溶液与稀 H₂SO₄ 的产物；阴极生成金属或氢气、阳极生成氢以外非金属的规律；电镀目的与装置；氢氧燃料电池的反应物、产物与能量输出。电荷传递三部分、CuSO₄ 体系、稀/浓卤化物对比、半方程式、燃料电池与汽油机比较均属 Supplement。
 
 ---
 
@@ -415,10 +435,10 @@ $$
 
 ## 附：电化学关键实验操作指南
 
-### A. 电解硫酸铜溶液实验
-*考纲 无独立条款：实验操作拓展（AO3）*
+### A. 电解硫酸铜溶液实验（Supplement 拓展）
+*考纲 Supplement 4.1.9 + AO3 实验操作（Core 不要求）*
 
-**AO3｜实验目的与范围。** 用教师批准的烧杯、石墨电极、CuSO₄ 水溶液和直流装置观察这一指定体系；它不能独立验证所有放电规律。若只用这些器材，只记录可见现象。若要鉴定气体，需另备教师批准的独立采样装置（集气口只对准阳极，上方为单独样品容器）。样品检验不在接通电源的主装置旁进行。
+**Supplement 拓展（Core 不要求）｜实验目的与范围。** 本实验使用 CuSO₄ 水溶液，属 Supplement 4.1.9 的体系；Core 4.1.3 只指定熔融 PbBr₂、浓 NaCl 水溶液和稀 H₂SO₄。完整版对应内容见 `supplement/IG_CHEM_CAIE4_cn.md` 附录 A。用教师批准的烧杯、石墨电极、CuSO₄ 水溶液和直流装置观察这一指定体系；它不能独立验证所有放电规律。若只用这些器材，只记录可见现象。若要鉴定气体，需另备教师批准的独立采样装置（集气口只对准阳极，上方为单独样品容器）。样品检验不在接通电源的主装置旁进行。
 
 | 记录项目 | 可写的现象 | 解释或判别 |
 |---|---|---|
@@ -426,7 +446,7 @@ $$
 | 阳极 | 可见气泡 | 这是观察，不单凭气泡鉴定气体 |
 | 单独的阳极样品（有批准装置时） | 带火星木条复燃 | 样品含氧气 |
 
-对照 §4.1.7 的铜电极实验：在对照实验中更换阳极，检验的是另一个问题，与只观察单一装置不同。Compare with the copper electrode case in §4.1.7: changing the anode in a comparison tests a different question from observing just one arrangement.
+对照完整版 §4.1.7 的铜电极实验：在对照实验中更换阳极，检验的是另一个问题，与只观察单一装置不同。Compare with the copper electrode case in §4.1.7 of the full edition: changing the anode in a comparison tests a different question from observing just one arrangement.
 
 ### B. 电解水的实验（稀硫酸）
 *考纲 无独立条款：实验操作拓展（AO3）*

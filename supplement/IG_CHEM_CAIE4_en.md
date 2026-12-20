@@ -1,4 +1,17 @@
-# Topic 4: Electrochemistry — Deep Principles Expansion
+# Topic 4: Electrochemistry — Deep Principles Expansion (Full Edition)
+
+> **Section-to-syllabus map:** Section numbers in these notes are internal labels in content order and do not always match the syllabus clause numbers; the italic label under each heading also gives the clauses covered. Core/Supplement status follows the 0620 (2026–2028) syllabus (Core 4.1.1–4.1.7, 4.2.1; Supplement 4.1.8–4.1.11, 4.2.2).
+>
+> | Section | Syllabus clause | Section | Syllabus clause |
+> |---|---|---|---|
+> | 4.1.1 | 4.1.1–4.1.3, 4.1.6–4.1.7 (Core) | 4.1.2 | 4.1.8 (Supp) |
+> | 4.1.3 | 4.1.3–4.1.5 (Core) | 4.1.4 | 4.1.3(a), 4.1.5 (Core) + 4.1.11 (Supp) |
+> | 4.1.5 | 4.1.3(b) (Core) + 4.1.10–4.1.11 (Supp) | 4.1.6 | 4.1.3 (Core) + 4.1.9, 4.1.11 (Supp) |
+> | 4.1.7 | 4.1.9 (Supp) | 4.1.8 | 4.1.6–4.1.7 (Core) + 4.1.11 (Supp) |
+> | 4.1.9 | 4.1.11 (Supp) | 4.2.1 | 4.2.1 (Core) |
+> | 4.2.2 | 4.2.2 (Supp) | 4.2.3 | No separate clause (background understanding) |
+> | 4.2.4 | Chapter summary, no clause | Appendix A | 4.1.9 (Supp) + AO3 practical |
+> | Appendix B | 4.1.3 (Core) + AO3 practical | Appendix C | 4.1.3/4.1.5 (Core) + AO3 practical |
 
 ---
 
@@ -228,7 +241,7 @@ Pure melts such as PbBr₂ and MgCl₂ have one kind of cation and one kind of a
 
 #### Deep Principles of Molten Electrolysis
 
-In a solid ionic lattice, the ions occupy fixed positions. When the compound melts, the lattice breaks down and the ions can move through the liquid and carry charge. “Mobile ions” is the marking point for conduction in molten PbCl₂. [Topic 2, ionic conductivity](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE2_en.md#245-physicochemical-explanation-of-ionic-compound-properties) · [Oct/Nov 2023 0620/42 Q4(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
+In a solid ionic lattice, the ions occupy fixed positions. When the compound melts, the lattice breaks down and the ions can move through the liquid and carry charge. “Mobile ions” is the marking point for conduction in molten PbCl₂. [Topic 2, ionic conductivity](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE2_en.md#245-physicochemical-explanation-of-ionic-compound-properties) · [Oct/Nov 2023 0620/42 Q4(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
 
 #### The Nature of Electrode Reactions — Ionic Half-Equations
 
@@ -390,7 +403,7 @@ In the course model for concentrated brine with inert electrodes, chloride is ox
 
 $$2\text{Cl}^-(aq) \rightarrow \text{Cl}_2(g) + 2e^-$$
 
-**Observation and test.** Yellow-green chlorine gas forms at the anode. The syllabus test is damp litmus paper; the mark-scheme observation is bleached / goes white. The 2023 molten PbCl₂ item gives separate marks for litmus paper and bleaching. [Topic 12, gas tests](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE12_en.md#1255-chemical-principles-of-gas-identification) · [Oct/Nov 2023 0620/42 Q4(b)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
+**Observation and test.** Yellow-green chlorine gas forms at the anode. The syllabus test is damp litmus paper; the mark-scheme observation is bleached / goes white. The 2023 molten PbCl₂ item gives separate marks for litmus paper and bleaching. [Topic 12, gas tests](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE12_en.md#1255-chemical-principles-of-gas-identification) · [Oct/Nov 2023 0620/42 Q4(b)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
 
 **Remaining solution.** Water reduction produces OH⁻ at the cathode, and Na⁺ remains in solution. With the anode and cathode products kept separate, sodium hydroxide solution can be collected. Adding the half-equations and cancelling electrons gives the net ionic equation:
 

@@ -74,7 +74,7 @@ AO2 = *Handling information and problem-solving*。`IG_CHEM_EXAM_AO2_*` 按"桥�
 | 用途 | 文件 |
 |---|---|
 | 考点总清单（双语 Key Points checklist，356 行） | `IG_CAIE_CHEMISTRY_KEY_POINT.md` |
-| 选择题陷阱 50 题（Paper 1/2） | `IG_CAIE_CHEMISTRY_MCQ_TRAPS_cn.md` / `IG_CAIE_CHEMISTRY_MCQ_TRAPS_en.md` |
+| 选择题陷阱 56 题（Paper 1/2） | `IG_CAIE_CHEMISTRY_MCQ_TRAPS_cn.md` / `IG_CAIE_CHEMISTRY_MCQ_TRAPS_en.md` |
 | 有机推断专项（未知化合物策略 + 练习） | `IG_CAIE_CHEMISTRY_ORGANIC_DEDUCTION_cn.md` / `IG_CAIE_CHEMISTRY_ORGANIC_DEDUCTION_en.md` |
 | Paper 6 模拟卷（完整试卷 + Mark Scheme） | `IG_CAIE_CHEMISTRY_P6_MOCK_cn.md` / `IG_CAIE_CHEMISTRY_P6_MOCK_en.md` |
 | 答题语言（命令词 · 答题模板 · Mark Scheme 措辞） | `IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md` / `IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_en.md` |
@@ -150,7 +150,9 @@ https://lg-leo.github.io/IGCSE-chemistry-note/                  # 根入口页�
 ## 怎么用 / How to use
 
 - **先看网页版**：Core 与 Supplement、中文与 English 已经拆成**四个独立站点**，从入口页选一版进入：
-  `core-chinese/`、`supplement-chinese/`、`core-english/`、`supplement-english/`。每版侧栏为「主题笔记 / 跨主题框架与速查手册 / 备考专项 / 切换版本」；
+  `core-chinese/`、`supplement-chinese/`、`core-english/`、`supplement-english/`。每版页头最上方是版本切换条
+  （Core 中文 / Supplement 中文 / Core English / Supplement English，点击直达另一版本的同名页面，窄屏自动换行）；
+  顶部标签只有「首页 / Core 主题笔记 / 框架与速查 / 备考专项」（英文版为 Home / Core topics / AO2 & handbook / Exam Skills）；
   同号 Topic 的中英对应页互相声明 `hreflang`（如 `core-chinese/topic1/` ↔ `core-english/topic1/`）；搜索只索引当前版本自己的页面，中文用 jieba 分词。
 - **考前一周**：`IG_CAIE_CHEMISTRY_KEY_POINT.md` 过一遍清单，配合 `IG_CHEM_EXAM_HANDBOOK_*` 速查手册。
 - **背元素**：各版网页 `/<edition>/extras/periodic-table/` 是按 0620 考点裁过的双语周期表（60 个元素，可打印）；要看单个元素的常用性质就开 `/<edition>/extras/periodic-table-standalone.html`（鼠标悬停在元素格上出 tooltip，触屏设备体验有限）。

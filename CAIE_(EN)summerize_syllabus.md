@@ -121,7 +121,7 @@ Where $m_i$ is the isotopic mass and $a_i$ is the percentage abundance.
 
 **Core route.** Count the atoms shown in a molecule. Balance a symbol equation by adjusting coefficients, then add (s), (l), (g) and (aq). In simple reacting-mass questions, multiply the equation coefficients by the relative masses to obtain the mass ratio. **Supplement.** Use the simplest ion ratio for ionic formulae and check net charge in an ionic equation.
 
-## 3.1 Relative Atomic Mass and Relative Molecular Mass
+## 3.1 Relative Atomic Mass and Relative Molecular Mass (Core)
 
 **Relative Atomic Mass ($A_r$)**: The average mass of one atom of an element divided by $\frac{1}{12}$ of the mass of one atom of $^{12}\text{C}$. Dimensionless.
 
@@ -131,9 +131,9 @@ $$A_r = \frac{\text{average mass of one atom of the element}}{\frac{1}{12} \time
 
 $$M_r = \sum A_r(\text{each atom in the molecule})$$
 
-## 3.2 The Mole and Avogadro Constant
+## 3.2 The Mole and Avogadro Constant (Supplement)
 
-The **mole (mol)** is the SI unit for amount of substance. Definition: 1 mol of any substance contains approximately $6.02 \times 10^{23}$ elementary entities (atoms, ions, molecules, etc.). This number is the **Avogadro Constant ($L$ or $N_A$)**.
+The **mole (mol)** is the unit of amount of substance. Definition: 1 mol of any substance contains approximately $6.02 \times 10^{23}$ elementary entities (atoms, ions, molecules, etc.). This number is the **Avogadro Constant ($L$ or $N_A$)**.
 
 $$N_A = 6.02 \times 10^{23} \text{ mol}^{-1}$$
 
@@ -150,13 +150,13 @@ Calculation of number of particles:
 
 $$N = n \times N_A$$
 
-## 3.3 Molar Gas Volume
+## 3.3 Molar Gas Volume (Supplement)
 
 At **room temperature and pressure (r.t.p.)**, 1 mol of any gas occupies a volume of $24 \text{ dm}^3$.
 
 $$V = n \times 24 \text{ dm}^3\text{mol}^{-1} \quad (\text{at r.t.p.})$$
 
-## 3.4 Solution Concentration
+## 3.4 Solution Concentration (Core: recognise units only; calculations are Supplement)
 
 Expression of concentration:
 
@@ -173,11 +173,11 @@ Can also be expressed in g/dm³:
 
 $$\text{Concentration (g/dm}^3\text{)} = \text{Concentration (mol/dm}^3\text{)} \times \text{Molar Mass (g/mol)}$$
 
-## 3.5 Titration Calculations
+## 3.5 Titration Calculations (Supplement)
 
 For the reaction: $aA + bB \rightarrow \text{products}$
 
-At the endpoint:
+At the equivalence point:
 
 $$\frac{n_A}{a} = \frac{n_B}{b}$$
 
@@ -185,7 +185,7 @@ That is:
 
 $$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
 
-## 3.6 Empirical Formula and Molecular Formula
+## 3.6 Empirical Formula and Molecular Formula (Supplement)
 
 **Empirical Formula**: The simplest whole-number ratio of the different atoms or ions in a compound.
 
@@ -193,7 +193,11 @@ $$\frac{c_A V_A}{a} = \frac{c_B V_B}{b}$$
 
 $$n = \frac{M_r(\text{molecular formula})}{M_r(\text{empirical formula})}$$
 
-## 3.7 Yield and Purity
+## 3.7 Limiting Reactant (Supplement)
+
+Compare the starting amounts using the balanced equation: divide the amount $n$ of each reactant by its coefficient. The smallest quotient is the **limiting reactant**, used up first; the other reactants are in excess, and the theoretical yield is calculated from the limiting reactant.
+
+## 3.8 Yield and Purity (Supplement)
 
 **Theoretical Yield**: The maximum amount of product predicted by the chemical equation.
 
@@ -210,6 +214,12 @@ $$\text{Percentage Purity} = \frac{\text{mass of pure substance}}{\text{total ma
 **Percentage Composition by Mass**:
 
 $$\% \text{ of element} = \frac{\text{total } A_r \text{ of element in formula}}{M_r \text{ of compound}} \times 100\%$$
+
+## 3.9 Water of Crystallisation and Constant Mass (Supplement)
+
+**Constant mass**: heat, cool in a desiccator and weigh; repeat until two successive masses agree, confirming that all water has been lost. Find the number of water molecules $x$ from the mass of water lost and the mass of anhydrous salt (concept in 7.3.4):
+
+$$x = \frac{m(\text{H}_2\text{O})/18}{m(\text{anhydrous salt})/M_r}$$
 
 ---
 

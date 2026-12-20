@@ -24,7 +24,7 @@
 | 路径 | 作用 |
 |---|---|
 | `mkdocs.yml` | **基础配置模板**（不再是可直接构建的整站配置）：Material 主题（teal 主色、明暗双 palette）、搜索、`pymdownx.arithmatex`、本地 MathJax、`exclude_docs`；无 `nav`。各版子配置通过 `INHERIT: ../../../mkdocs.yml` 继承它 |
-| `tools/pages.json` | 发布清单 v2：`site`（`base_url`、仓库地址等）、`editions`（四版的 id、标题、描述、`nav` 结构、版本切换链接）、`pages`（每个源文件 → 目标页、nav 标签、所属 `editions`、hreflang 配对）、`artifacts`、`excluded` |
+| `tools/pages.json` | 发布清单 v2：`site`（`base_url`、仓库地址等）、`editions`（四版的 id、标题、描述、`nav` 结构）、`pages`（每个源文件 → 目标页、nav 标签、所属 `editions`、hreflang 配对）、`artifacts`、`excluded` |
 | `tools/build_docs.py` | **唯一暂存生成入口**：读清单 → 剔署名行 → 拆主题 1 的考纲总览 → 修 setext / 公式块 / 列表隐患 → 首个 H1 变标题、其余 H1 降 H2 → 解包内嵌 HTML 周期表 → 为每个版本生成 `build/editions/<id>/docs/`（含该版 `index.md` 首页）与 `build/editions/<id>/mkdocs.yml` 子配置 → 复制 `assets/`。`--check` 只校验不写文件 |
 | `tools/build_site.py` | **一键构建与组装入口**：先调用 `build_docs.py`，再对四个版本分别执行 `mkdocs build --strict -f build/editions/<id>/mkdocs.yml`，把结果复制到 `site/<id>/`，最后写根入口页 `site/index.html`、`site/404.html`、`.nojekyll` 和 74 个旧 URL 跳转页 |
 | `core/` | **Core 核心版**源文件：`IG_CHEM_CAIE1..12_{cn,en}.md`，只含考纲 Core 条款 → 进入 `core-chinese/`、`core-english/` |
@@ -60,7 +60,7 @@ mkdocs serve -f build/editions/core-chinese/mkdocs.yml            # 本地预览
 ```
 
 依赖见 `requirements.txt`（mkdocs 1.6+、mkdocs-material 9.6+、pymdown-extensions 10.7+、jieba）；
-CI 用 Python 3.12，本机 3.9 也能跑。`mkdocs serve` 一次只能预览一个版本（版本切换链接与根入口页
+CI 用 Python 3.12，本机 3.9 也能跑。`mkdocs serve` 一次只能预览一个版本（顶部版本切换条与根入口页
 只在 `build_site.py` 组装出的 `site/` 里完整生效）。
 
 ## 站点页面清单 / Pages
@@ -96,7 +96,7 @@ GitHub Pages 同一个仓库只能发布**一个**站点根目录，所以四个
 3. push 到 `main`，等 workflow 跑完：checkout → setup-python 3.12 → `pip install -r requirements.txt`
    → `python tools/build_docs.py --check` → `python tools/build_site.py`
    → `peaceiris/actions-gh-pages@v4` 把整个 **`site/`** 推到 **`gh-pages`**（`force_orphan: true`，不污染主分支历史）。
-4. 打开根入口页，抽查四版：侧栏导航、同号 Topic 的中英 `hreflang`、一页公式、一次搜索、`切换版本` 链接；
+4. 打开根入口页，抽查四版：页头版本切换条、顶部标签、同号 Topic 的中英 `hreflang`、一页公式、一次搜索；
    再抽查一条旧地址（如 `/cn/topic1/`）是否跳到新版对应页。
 
 `gh-pages` 分支由 CI 覆写，**不要手工改它**；要改内容请改 `core/`、`supplement/` 或根目录源文件后 push 到 `main`。
@@ -148,7 +148,7 @@ GitHub Pages 同一个仓库只能发布**一个**站点根目录，所以四个
   换来的是每个版本都能独立打开、独立搜索、互不影响；GitHub Pages 对仓库站点有 1 GB 软上限，目前远未触及。
 - **搜索是按版本隔离的**：每版只索引本版页面，搜索索引分别为约 1.5 MB / 2.2 MB / 0.65 MB / 0.9 MB
   （旧单站约 4.4 MB）；在 Core 中文版里搜不到 Supplement 专属小节，想查完整内容请进 Supplement 版或对应专项页。
-- **跨版本跳转靠版本切换链接**：每版首页有 `../<其他版本>/` 按钮，侧栏顶部「切换版本 / Editions」用生产绝对地址打开兄弟版本；
+- **跨版本跳转靠页头最上方的版本切换条**：每页 front matter 带 `edition_links`（由 `build_docs.py` 生成相对链接），`overrides/main.html` 的 `announce` 块渲染「Core 中文 / Supplement 中文 / Core English / Supplement English」四个胶囊；目标版本存在同名页面就直达，不存在则退回该版首页。`tools/pages.json` 的 `editions[].nav` 不再包含「切换版本」标签，顶部标签因此缩短为 4 个；窄屏时切换条自动换行。
   本地 `mkdocs serve` 预览单个版本时，兄弟版本链接不会在本地解析。
 - **旧地址跳转是 meta refresh，不是 HTTP 301**：GitHub Pages 静态托管无法给子路径配置自定义 301 响应头；
   跳转页带 `rel=canonical` 与 JS `location.replace`，搜索引擎与浏览器都能跟随，但不是服务端口径的永久重定向。

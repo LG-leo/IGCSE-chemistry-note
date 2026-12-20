@@ -87,49 +87,61 @@
 
 ## Topic 3: Stoichiometry — 化学计量学
 
-### Formulae and Relative Masses — 化学式与相对质量
-- [ ] ⓒ 书写化学式 —— writing chemical formulae
-- [ ] ⓒ 由名称写化学式、由化学式写名称（-ide / -ate 规则）—— formula from name and name from formula (-ide / -ate rules)
-- [ ] ⓒ 相对原子质量 Ar —— relative atomic mass (Aᵣ)
-- [ ] ⓒ 相对分子质量 Mr —— relative molecular mass (Mᵣ)
+> 对应 0620（2026–2028）§3.1–3.3 的 19 条学习目标（Core 3.1.1–3.1.4、3.2.1–3.2.3、3.3.1；Supplement 3.1.5–3.1.8、3.3.2–3.3.8）。正文见 `supplement/IG_CHEM_CAIE3`（完整版）与 `core/IG_CHEM_CAIE3`（Core 版）。
+> Covers the 19 learning outcomes of 0620 (2026–2028) §§3.1–3.3. Text: `supplement/IG_CHEM_CAIE3` (full edition) and `core/IG_CHEM_CAIE3` (Core edition).
 
-### The Mole — 摩尔
-- [ ] ⓒ 摩尔定义与阿伏加德罗常数 6.02 × 10²³ —— the mole and the Avogadro constant 6.02 × 10²³
-- [ ] ⓒ 物质的量 n = m / M —— amount of substance n = m / M
-- [ ] ⓒ 气体摩尔体积 24 dm³/mol（r.t.p.，25°C、1 atm）—— molar gas volume 24 dm³/mol at r.t.p.
-- [ ] ⓒ 浓度计算：mol/dm³ 与 g/dm³ —— concentration in mol/dm³ and g/dm³
+### Formulae and equations — 化学式与方程式
+- [ ] ⓒ 写出考纲点名元素与化合物的化学式 —— state formulae of elements and compounds named in the subject content (3.1.1)
+- [ ] ⓒ 分子式定义：一个分子中各元素原子的种类和实际数目 —— define molecular formula as the number and type of atoms in one molecule (3.1.2)
+- [ ] ⓒ 由模型或图示中的原子相对数目推简单化合物的化学式 —— deduce the formula of a simple compound from relative atom numbers in a model or diagram (3.1.3)
+- [ ] ⓒ 写文字方程式与配平的符号方程式，含状态符号 —— construct word and balanced symbol equations, including state symbols (3.1.4)
+- [ ] ⓔ 实验式定义：化合物中各原子或离子的最简整数比 —— define empirical formula as the simplest whole-number ratio of atoms or ions (3.1.5)
+- [ ] ⓔ 由模型/图示的离子数比或离子电荷推离子化合物化学式 —— deduce an ionic formula from ion ratios in a model/diagram or from ion charges (3.1.6)
+- [ ] ⓔ 写含状态符号的符号方程式，包括净离子方程式 —— construct symbol equations with state symbols, including ionic equations (3.1.7)
+- [ ] ⓔ 根据已知信息补产物并写含状态符号的符号方程式 —— deduce a symbol equation with state symbols from given information (3.1.8)
 
-### Calculations — 计算
-- [ ] ⓒ 配平化学方程式 —— balancing chemical equations
-- [ ] ⓒ 由方程式进行质量 / 摩尔换算 —— mass/mole calculations from balanced equations
-- [ ] ⓒ 气体体积与摩尔的换算 —— gas volume ↔ mole conversions
-- [ ] ⓔ 百分比产率与纯度计算 —— percentage yield and percentage purity
-- [ ] ⓔ 限量试剂（limiting reactant）判断 —— identifying the limiting reactant
-- [ ] ⓔ 经验式与分子式 —— empirical and molecular formulae
-- [ ] ⓔ 结晶水合物的计算 —— calculations involving water of crystallisation
-- [ ] ⓔ 滴定计算 —— titration calculations
+### Relative masses — 相对质量
+- [ ] ⓒ 相对原子质量 $A_r$：元素各同位素的平均质量与 $^{12}\mathrm{C}$ 原子质量 1/12 的比值 —— relative atomic mass as the average mass of the isotopes compared with 1/12 of the mass of a $^{12}\mathrm{C}$ atom (3.2.1)
+- [ ] ⓒ 相对分子质量 $M_r$：分子中各原子 $A_r$ 之和；离子化合物用相对式量 —— define $M_r$ as the sum of $A_r$ values; relative formula mass for ionic compounds (3.2.2)
+- [ ] ⓒ 用简单比例计算反应质量（不涉及摩尔）—— calculate reacting masses in simple proportions, without the mole concept (3.2.3)
+
+### The mole and calculations — 摩尔与化学计量计算
+- [ ] ⓒ 浓度可用 g/dm³ 或 mol/dm³ 表示（只要求识别单位）—— state that concentration can be measured in g/dm³ or mol/dm³ (3.3.1)
+- [ ] ⓔ 摩尔是物质的量的单位；1 mol 约含 $6.02 \times 10^{23}$ 个指定粒子（阿伏伽德罗常数）—— the mole as the unit of amount of substance; 1 mol contains $6.02 \times 10^{23}$ specified particles (3.3.2)
+- [ ] ⓔ 用 $n = m/M$ 求物质的量、质量、摩尔质量、$A_r$/$M_r$，并用阿伏伽德罗常数求粒子数 —— use $n = m/M$ for amount, mass, molar mass and $A_r$/$M_r$, and the Avogadro constant for particle number (3.3.3)
+- [ ] ⓔ r.t.p. 下摩尔气体体积为 24 dm³/mol —— use the molar gas volume of 24 dm³/mol at r.t.p. (3.3.4)
+- [ ] ⓔ 化学计量计算：反应质量、限量试剂、r.t.p. 气体体积、溶液体积与浓度（g/dm³ 与 mol/dm³）、cm³ 与 dm³ 换算 —— stoichiometric reacting masses, limiting reactants, gas volumes at r.t.p., solution volumes and concentrations in g/dm³ and mol/dm³, cm³↔dm³ conversion (3.3.5)
+- [ ] ⓔ 用滴定实验数据求溶质物质的量、溶液浓度或体积 —— use titration data to calculate moles of solute, concentration or volume (3.3.6)
+- [ ] ⓔ 根据数据计算实验式与分子式 —— calculate empirical and molecular formulae from data (3.3.7)
+- [ ] ⓔ 计算百分比产率、质量百分比组成与百分比纯度 —— calculate percentage yield, percentage composition by mass and percentage purity (3.3.8)
+- [ ] ⓘ 由名称写化学式（-ide / -ate 等命名辅助；写考纲点名物质属 Core 3.1.1）—— writing formulae from names (naming aid; named substances are Core 3.1.1)
+- [ ] ⓘ 结晶水合物计算与恒重（概念在 7.3.4，用 3.3.7 的摩尔比应用）—— hydrate calculations and constant mass (concept in 7.3.4, applied with mole ratios in 3.3.7)
 
 ---
 
 ## Topic 4: Electrochemistry — 电化学
 
+> 对应 0620（2026–2028）§4.1–4.2 的 13 条学习目标（Core 4.1.1–4.1.7、4.2.1；Supplement 4.1.8–4.1.11、4.2.2）。正文见 `supplement/IG_CHEM_CAIE4`（完整版）与 `core/IG_CHEM_CAIE4`（Core 版）。
+> Covers the 13 learning outcomes of 0620 (2026–2028) §§4.1–4.2. Text: `supplement/IG_CHEM_CAIE4` (full edition) and `core/IG_CHEM_CAIE4` (Core edition).
+
 ### Electrolysis — 电解
-- [ ] ⓒ 电解的定义：用电流分解电解质 —— definition of electrolysis (decomposition by an electric current)
-- [ ] ⓒ 电解池的组成：电源、电极、电解质 —— electrolytic cell: power supply, electrodes, electrolyte
-- [ ] ⓒ 阳极（正极）与阴极（负极）—— anode (positive) and cathode (negative)
-- [ ] ⓒ 惰性电极：石墨、铂 —— inert electrodes: graphite, platinum
-- [ ] ⓒ 熔融态电解的产物判断（如熔融 PbBr₂、NaCl）—— products of molten electrolysis (e.g. molten PbBr₂, NaCl)
-- [ ] ⓒ 水溶液电解的产物判断（CuCl₂ 溶液、NaCl 溶液、稀 H₂SO₄ / 水）—— products of aqueous electrolysis (CuCl₂, NaCl solution, dilute H₂SO₄ / water)
-- [ ] ⓔ 放电顺序：阳离子与阴离子的选择性放电 —— discharge order: selective discharge of cations and anions
-- [ ] ⓒ 电解的离子方程式 —— ionic equations for electrolysis
-- [ ] ⓔ 活性电极：铜的精炼 —— active electrodes: purification of copper
-- [ ] ⓔ 电镀（electroplating）—— electroplating
-- [ ] ⓒ 电解的日常应用 —— everyday applications of electrolysis
+- [ ] ⓒ 电解定义：电流使熔融或水溶液中的离子化合物分解 —— define electrolysis: decomposition of an ionic compound, when molten or in aqueous solution, by passage of an electric current (4.1.1)
+- [ ] ⓒ 识别阳极（正极，氧化）、阴极（负极，还原）与电解质 —— identify anode (+), cathode (−) and electrolyte (4.1.2)
+- [ ] ⓒ 惰性电极（石墨、铂）电解熔融 PbBr₂、浓 NaCl 水溶液、稀 H₂SO₄ 的产物与现象 —— products and observations for molten PbBr₂, concentrated aqueous NaCl and dilute H₂SO₄ with inert electrodes (4.1.3)
+- [ ] ⓒ 阴极生成金属或氢气；阳极生成氢以外的非金属 —— cathode produces a metal or hydrogen; anode produces a non-metal other than hydrogen (4.1.4)
+- [ ] ⓒ 预测熔融二元化合物（如 PbBr₂、NaCl、MgCl₂、ZnO）的两极产物 —— predict the products of electrolysis of molten binary compounds (4.1.5)
+- [ ] ⓒ 电镀目的：改善外观、提高抗腐蚀性 —— purposes of electroplating: improve appearance and increase resistance to corrosion (4.1.6)
+- [ ] ⓒ 电镀装置：待镀物作阴极、镀层金属作阳极、电解液含镀层金属离子 —— electroplating arrangement: object as cathode, plating metal as anode, electrolyte containing ions of the plating metal (4.1.7)
+- [ ] ⓔ 电荷传递三部分：外电路电子、电解质中离子迁移、电极界面电子得失 —— charge transfer in three parts: electrons in the external circuit, ion migration in the electrolyte, electron gain/loss at the electrodes (4.1.8)
+- [ ] ⓔ CuSO₄ 水溶液用惰性电极 vs 铜电极的产物与现象（蓝色是否变浅、阳极是否补充 Cu²⁺）—— products and observations for aqueous CuSO₄ with inert electrodes vs copper electrodes (4.1.9)
+- [ ] ⓔ 预测给定稀或浓卤化物水溶液的产物 —— predict products for a given dilute or concentrated aqueous halide (4.1.10)
+- [ ] ⓔ 写阳极氧化、阴极还原的离子半方程式 —— write ionic half-equations for oxidation at the anode and reduction at the cathode (4.1.11)
+- [ ] ⓘ 铜的精炼、电解的日常应用、氧化还原对与氧化数变化（拓展／选读，非考纲条款）—— copper refining, everyday uses of electrolysis, conjugate redox pairs and oxidation numbers (extension/optional, not a syllabus outcome)
 
 ### Hydrogen–Oxygen Fuel Cells — 氢氧燃料电池
-- [ ] ⓔ 燃料电池的电极反应（负极 H₂ 氧化，正极 O₂ 还原）—— electrode reactions of the H₂/O₂ fuel cell (H₂ oxidised at anode, O₂ reduced at cathode)
-- [ ] ⓔ 燃料电池产物仅为水 —— only product is water
-- [ ] ⓔ 燃料电池相比直接燃烧的优点（效率、无污染）—— advantages over direct combustion (efficiency, no pollution)
+- [ ] ⓒ 氢氧燃料电池用氢和氧发电，水是唯一的化学产物 —— a hydrogen–oxygen fuel cell uses hydrogen and oxygen to generate electricity; water is the only chemical product (4.2.1)
+- [ ] ⓔ 与汽油发动机比较：使用端唯一化学产物是水（无 CO₂）、效率更高；缺点是氢气储存与供应困难、成本高 —— compare with petrol engines: water is the only chemical product at the point of use (no CO₂) and efficiency is higher; disadvantages are difficulty of storing and supplying hydrogen and higher cost (4.2.2)
+- [ ] ⓘ 燃料电池电极半方程（酸性 PEMFC）、电解与燃料电池能量转化统一视角（拓展／理解，非条款）—— fuel-cell half-equations (acidic PEMFC) and the unified energy-conversion view of electrolysis and fuel cells (extension/background, not a clause)
 
 ---
 

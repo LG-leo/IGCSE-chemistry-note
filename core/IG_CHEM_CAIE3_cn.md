@@ -1,4 +1,6 @@
-# Topic 3：Stoichiometry — 化学计量学（深度完整版）
+# Topic 3：Stoichiometry — 化学计量学（Core 精要版）
+
+> **小节号与收录范围：** 小节号为内部编号，每节标题下的斜体标注写出对应的 0620 考纲条款；完整的“小节—条款”对照表见 `supplement/IG_CHEM_CAIE3_cn.md` 开头。本 Core 版与 Supplement 完整版共用同一套小节号，只收录 Core 条款，因此以下小节不收录（属 Supplement，见完整版）：**3.1.3（实验式定义，Supp 3.1.5）、3.1.4（由离子电荷或图示推离子式，Supp 3.1.6）、3.3.1–3.3.4（摩尔与气体摩尔体积，Supp 3.3.2–3.3.4）、3.3.6–3.3.13（化学计量计算、滴定、实验式与分子式计算、产率与纯度等，Supp 3.3.5–3.3.8）**。§3.1.5 只保留 Core 3.1.4 部分，§3.1.6 只保留系数的微观含义。编号跳号属正常。附录 A、B 的摩尔计算为 Supplement 拓展（3.3.7 的应用），Core 只要求理解实验步骤与恒重判断。
 
 ---
 
@@ -68,8 +70,8 @@ Diatomic elements include H₂, O₂, N₂, F₂, Cl₂, Br₂ and I₂.
 
 | 名称（考纲原文） | 化学式 | 出处专题 |
 |---|---|---|
-| aluminium oxide | $\text{Al}_2\text{O}_3$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_cn.md#723-两性氧化物酸碱的双重人格-amphoteric-oxides--the-dual-personality-of-acid-base-behavior) / 9.6 |
-| calcium oxide | $\text{CaO}$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_cn.md#72-氧化物的分类元素性质的体现-classification-of-oxides--a-manifestation-of-elemental-properties) / 9.6 / 10.3 |
+| aluminium oxide | $\text{Al}_2\text{O}_3$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_cn.md#723-两性氧化物酸碱的双重人格-amphoteric-oxides--the-dual-personality-of-acid-base-behavior) / 9.6 |
+| calcium oxide | $\text{CaO}$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_cn.md#72-氧化物的分类元素性质的体现-classification-of-oxides--a-manifestation-of-elemental-properties) / 9.6 / 10.3 |
 | calcium carbonate | $\text{CaCO}_3$ | 9.6 |
 | carbon dioxide | $\text{CO}_2$ | 7.2 / 10.3 |
 | carbon monoxide | $\text{CO}$ | 10.3 |
@@ -87,10 +89,10 @@ Diatomic elements include H₂, O₂, N₂, F₂, Cl₂, Br₂ and I₂.
 | lead(II) bromide | $\text{PbBr}_2$ | 4.1 |
 | silicon(IV) oxide | $\text{SiO}_2$ | 2.6 |
 | copper(II) sulfate | CuSO₄ | 4.1 / 6.3 / 10.1 |
-| 五水合硫酸铜 copper(II) sulfate pentahydrate | CuSO₄·5H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_cn.md#734-结晶水与含水盐的深度分析-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
+| 五水合硫酸铜 copper(II) sulfate pentahydrate | CuSO₄·5H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_cn.md#734-结晶水与含水盐的深度分析-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
 | cobalt(II) chloride | CoCl₂ | 6.3 / 10.1 |
-| 六水合氯化钴 cobalt(II) chloride hexahydrate | CoCl₂·6H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_cn.md#734-结晶水与含水盐的深度分析-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
-| 葡萄糖 glucose | C₆H₁₂O₆ | [10.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE10_cn.md#1036-光合作用碳循环的关键环节-photosynthesis--the-key-link-in-the-carbon-cycle) |
+| 六水合氯化钴 cobalt(II) chloride hexahydrate | CoCl₂·6H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_cn.md#734-结晶水与含水盐的深度分析-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
+| 葡萄糖 glucose | C₆H₁₂O₆ | [10.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE10_cn.md#1036-光合作用碳循环的关键环节-photosynthesis--the-key-link-in-the-carbon-cycle) |
 | ethane；ethene；but-1-ene | C₂H₆；C₂H₄；C₄H₈ | 11.2 / 11.4–5 |
 | ethanoic acid | 分子式 C₂H₄O₂；缩写结构式 CH₃COOH | 7.1 / 11.2 / 11.7 |
 | ammonia | $\text{NH}_3$ | 6.3.4 / 7.1 / 10.2 |
@@ -145,6 +147,20 @@ For example, if a molecule has the molecular formula $\text{C}_2\text{H}_6\text{
 - One molecule contains 2 carbon atoms, 6 hydrogen atoms, and 1 oxygen atom
 分子式的**前提条件是物质以独立分子形式存在**。对于以分子形式存在的共价化合物（如水 $\text{H}_2\text{O}$、甲烷 $\text{CH}_4$、乙醇 $\text{C}_2\text{H}_6\text{O}$；注意 $\text{C}_2\text{H}_5\text{OH}$ 是缩写结构式，不是分子式），分子式精确描述了每个分子的原子构成。
 For a substance made of discrete molecules, the molecular formula gives the number of atoms of each element in one molecule. Ethanol has molecular formula $\text{C}_2\text{H}_6\text{O}$ and condensed structural formula $\text{C}_2\text{H}_5\text{OH}$.
+
+**Core 自测。** 判断正误并改正：①「H₂O 的分子式说明一个水分子含 2 个 H 原子和 1 个 O 原子」；②「氯化钠的分子式是 NaCl」；③「C₂H₅OH 是乙醇的分子式」。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>①正确：分子式给出一个分子中各元素原子的种类和实际数目。②错误：NaCl 是离子化合物，没有独立分子，NaCl 是化学式（相对式量 58.5 对应一个式单位），不叫分子式。③错误：C₂H₅OH 是缩写结构式，乙醇的分子式是 C₂H₆O。</p>
+</details>
+
+**Core practice.** True or false? Correct each false statement. (1) The molecular formula H₂O shows that one water molecule contains two H atoms and one O atom. (2) The molecular formula of sodium chloride is NaCl. (3) C₂H₅OH is the molecular formula of ethanol.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1) True — a molecular formula gives the actual type and number of atoms in one molecule. (2) False — NaCl is ionic with no discrete molecules; NaCl is its chemical formula, and 58.5 is the relative formula mass of one formula unit. (3) False — C₂H₅OH is a condensed structural formula; the molecular formula of ethanol is C₂H₆O.</p>
+</details>
 
 ### 3.1.5 化学方程式的信息层次 (The Information Hierarchy of Chemical Equations)
 *考纲 3.1.4（Core）*
@@ -256,6 +272,20 @@ $$A_r = \frac{\sum_i m_i p_i}{100} = \sum_i m_i f_i$$
 **(3) $A_r$ is Dimensionless**: Because it is a ratio of two masses, the units "cancel out." However, **numerically**, the $A_r$ value is equal at this precision to "the mass (in grams) of 1 mole of atoms of that element" — this coincidence is the cornerstone of the mole concept.
 **（4）质量数／Mass number.** 单一同位素的质量数（质子数＋中子数）可作粗略的相对同位素质量近似；不能把它当作这个元素的加权 Aᵣ。The mass number may approximate the relative mass of a specified isotope, not the element's weighted Aᵣ.
 
+**Core 自测。** 填空：元素的 Aᵣ 是该元素各同位素的____质量与一个 $^{12}\mathrm{C}$ 原子质量的____之比；Aᵣ____（有／无）单位。若 Cl 的 Aᵣ = 35.5，求 Cl₂ 的 Mᵣ。
+
+<details class="note">
+<summary>参考答案</summary>
+<p>加权平均（平均）；1/12；无。Mᵣ(Cl₂) = 2 × 35.5 = 71，同样无单位。</p>
+</details>
+
+**Core practice.** Fill in the blanks: the Aᵣ of an element is the ______ mass of its isotopes compared with ______ of the mass of one $^{12}\mathrm{C}$ atom. Aᵣ has ______ units. If Aᵣ(Cl) = 35.5, find Mᵣ(Cl₂).
+
+<details class="note">
+<summary>Answer</summary>
+<p>Weighted average (average); one twelfth (1/12); no. Mᵣ(Cl₂) = 2 × 35.5 = 71, also unitless.</p>
+</details>
+
 ### 3.2.3 相对分子质量 (Relative Molecular Mass, $M_r$)
 *考纲 3.2.2（Core）*
 
@@ -308,7 +338,7 @@ With 4.0 g H₂, 32 g O₂ reacts and 36 g H₂O forms. With 2.0 g H₂, the sam
 <p>系数比 1:1，质量比 84:40。1:1 coefficients give a mass ratio of 84:40. m(MgCO₃) = 5.0 × 84 ÷ 40 = 10.5 g，为原题选项值。</p>
 </details>
 
-**天平读数 / Mass on a balance.** Topic 6 的实验中，CO₂ 逸出锥形瓶，天平所称的烧瓶及其内容物的质量减小。核算总质量时要计入逸出的 CO₂。The balance reading falls as CO₂ leaves the flask. Include the escaped CO₂ in the total mass. [Topic 6 装置 B](https://github.com/LG-leo/IGCSE-chemistry-note/blob/5265220d5d2a08de07f6a4824cf80a333c7ea652/IG_CHEM_CAIE6_cn.md#L125-L128)
+**天平读数 / Mass on a balance.** Topic 6 的实验中，CO₂ 逸出锥形瓶，天平所称的烧瓶及其内容物的质量减小。核算总质量时要计入逸出的 CO₂。The balance reading falls as CO₂ leaves the flask. Include the escaped CO₂ in the total mass. [Topic 6 装置 B](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE6_cn.md#L136)
 
 ## 3.3 The Mole and the Avogadro Constant — 摩尔与阿伏伽德罗常数
 
@@ -327,39 +357,49 @@ With 4.0 g H₂, 32 g O₂ reacts and 36 g H₂O forms. With 2.0 g H₂, the sam
 浓度描述一定体积的溶液中含有多少溶质。
 Concentration describes how much solute is dissolved in a given volume of solution.
 
-## Paper 2 / Paper 4 题型对照 (Question Types)
+**Core 自测。** 解释 g/dm³ 与 mol/dm³ 中“/dm³”的含义。What does “/dm³” mean in each unit?
 
-> Paper 2 和 Paper 4 均为 Extended。Core 和 Supplement 标记对应 0620（2026–2028）考纲内容。
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>g/dm³：每 1 dm³（1 L）溶液中含溶质的质量（g）。mol/dm³：每 1 dm³ 溶液中含溶质的物质的量（mol）。两者都是“每单位体积溶液”，不是每单位体积溶剂。Both express the amount per 1 dm³ of solution, not per dm³ of solvent.</p>
+</details>
+
+## Paper 2 / Paper 4 题型对照（Core 题型）
+
+> 本表只列 Core 题型（Core 3.1.1–3.1.4、3.2.1–3.2.3、3.3.1）。Supplement 题型（离子方程式、实验式、摩尔与气体体积、限量试剂、产率与纯度、滴定、结晶水等）见完整版 `supplement/IG_CHEM_CAIE3_cn.md` 的题型表。
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
-| 选出配平的方程式（本库如 May/June 2025 0620/22 Q8）；选出正确的状态符号（Core 3.1.4，本库 2023–2026 P2 未见，按考纲保留） | 根据文字方程式或已知信息写出方程式，补全缺失产物，然后核对各元素原子数和题目所需状态符号（Core 3.1.4、Supplement 3.1.8） |
-| 选择正确的净离子方程式（Supplement 3.1.7；本库 2023–2026 P2 未见，按考纲保留为预备题型） | 写沉淀反应的净离子方程式，约去旁观离子，核对总电荷并按要求标状态符号（Supplement 3.1.7） |
-| 辨别 $M_r$ 的定义与 $A_r$、分子式及实验式的定义，或计算 $M_r$（Core 3.1.2、3.2.1–2，Supplement 3.1.5） | $A_r$ 定义基准与计算 $M_r$（直接 Define $M_r$ 本库 P4 未见，如 Oct/Nov 2025 0620/43 Q1(c)(i)、Oct/Nov 2024 0620/41 Q4(a)(iii)）（Core 3.2.1–2） |
-| 求实验式（Supplement 3.3.7） | 由质量或质量百分比求各元素的物质的量，化成最简整数比得实验式。用分子 $M_r$ 除以实验式的相对式量求倍数，再乘各下标得分子式（Supplement 3.3.7） |
-| 由模型或图示中原子的数目推出化学式（Core 3.1.3，库内 P2 未见）；由离子个数比或电荷推出离子化合物的化学式（Supplement 3.1.6，如 May/June 2026 0620/22 Q8） | 从模型读出原子个数或从晶格图离子最简整数比写化学式（Core 3.1.3 / Supplement 3.1.6，库内 P4 未见）；由离子电荷/名称推化学式（Supplement 3.1.6，如 Feb/March 2026 0620/42 Q2(c)(ii)、May/June 2024 0620/41 Q6(d)(ii)） |
-| 用系数 × 相对质量建立比例并求反应质量（Core 3.2.3）；◻ 外部引用 [Oct/Nov 2019 0620/23 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w19_qp_23.pdf#page=4)（本库未收录，无法核验） | 由配平方程式给出质量比，再按已知质量同比缩放（Core 3.2.3；考纲推断，本库 17 套 P4 反应质量题均用摩尔，库内未见质量比缩放题） |
-| 物质的量与质量互算（Supplement 3.3.3(a)–(c)）；由摩尔质量反求 $A_r$/$M_r$（Supplement 3.3.3(d)） | 按配平方程式的系数比做多步反应质量计算（Supplement 3.3.5） |
-| 摩尔定义（1 mol 含 6.02×10²³ 个粒子；Supplement 3.3.2）与粒子数计算（Supplement 3.3.3(e)；本库如 May/June 2024 0620/21 Q12、May/June 2026 0620/21 Q9） | 用阿伏加德罗常数求粒子数（Supplement 3.3.2 / 3.3.3(e)；本库如 Oct/Nov 2025 0620/41 Q1(e)、Oct/Nov 2024 0620/43 Q4(f)(ii)） |
-| 用 r.t.p. 下的摩尔气体体积换算物质的量与体积（Supplement 3.3.4） | 由质量求物质的量，按系数比求气体物质的量，再用 24 dm³/mol 或 24 000 cm³/mol 算体积（Supplement 3.3.4–5） |
-| 识别浓度单位 g/dm³ 与 mol/dm³（Core 3.3.1），换算 cm³ 与 dm³（Supplement 3.3.5；本库 P2 仅见 mol/dm³ 计算，如 May/June 2025 0620/22 Q9，g/dm³ 单位识别题未见） | 计算浓度与溶液体积，按单位要求换算（Supplement 3.3.5） |
-| 比较各反应物的起始 n ÷ 系数，判定谁限制理论产量（Supplement 3.3.5） | 比较按系数折算的起始量，判定限量试剂（本库如 Oct/Nov 2024 0620/43 Q4(f)(i)）；求理论产量、并列最小无唯一限量试剂、实际量需题给信息（Supplement 3.3.5，按考纲保留，本库 P4 未见） |
-| 百分比产率＝实际产量 ÷ 理论产量 × 100%（同一产物、同一单位；Supplement 3.3.8；本库如 May/June 2024 0620/21 Q10、Feb/March 2026 0620/22 Q8） | 计算元素的质量百分比（本库如 Oct/Nov 2024 0620/43 Q3(a)）；百分比产率与纯度按考纲 3.3.8 保留，本库 17 套 P4 未见（Supplement 3.3.8） |
-| 滴定计算主考 P4；本库 P2 仅见滴定装置/指示剂题（如 May/June 2026 0620/22 Q21），无计算题，按考纲保留预备（Supplement 3.3.6） | 从题给数据确定滴定体积，先求已知溶液中溶质的物质的量，再用系数比求待测浓度。若问 g/dm³，把求出的 mol/dm³ 乘以摩尔质量（Supplement 3.3.6）。 |
-| 写考纲点名元素与化合物的化学式（Core 3.1.1） | 写考纲点名元素与化合物的化学式（Core 3.1.1） |
+| 识别分子式、相对原子质量与相对分子质量的定义，或计算 $M_r$（Core 3.1.2、3.2.1–2；本库 P2 见 May/June 2026 0620/22 Q9 的 $A_r$/$M_r$ 定义辨析） | 说明 $A_r$ 的比较基准、计算 $M_r$（Core 3.2.1–2；本库 P4 如 Oct/Nov 2025 0620/43 Q1(c)(i)、Oct/Nov 2024 0620/41 Q4(a)(iii)） |
+| 由模型或图示中的原子数目推出化学式（Core 3.1.3；本库 P2 未见） | 从粒子图数出各元素原子数并写化学式（Core 3.1.3；本库 P4 未见） |
+| 选出配平的方程式（Core 3.1.4；本库 P2 如 May/June 2025 0620/22 Q8）；选出正确的状态符号（本库 2023–2026 P2 未见，按考纲保留） | 由文字方程式写配平符号方程式、补状态符号（Core 3.1.4；本库 P4 如 `0620_w25_qp_42` Q1(b) 命名并配状态；完整书写方程式以正文自测补练） |
+| 用系数 × 相对质量建立比例并求反应质量（Core 3.2.3；◻ 外部引用 Oct/Nov 2019 0620/23 Q9，本库未收录，无法核验） | 由配平方程式的系数与相对质量做简单比例计算（Core 3.2.3；本库 17 套 P4 反应质量题均用摩尔，库内未见纯质量比题，按考纲保留） |
+| 识别浓度单位 g/dm³ 与 mol/dm³（Core 3.3.1；本库 P2 仅见 mol/dm³ 计算，如 May/June 2025 0620/22 Q9，单位识别题未见） | 在题给数据中辨认浓度单位（Core 3.3.1；浓度计算属 Supplement 3.3.5，Core 不要求） |
+| 写出考纲点名元素的符号与化合物化学式（Core 3.1.1） | 写出考纲点名物质的化学式（Core 3.1.1） |
 
 > 表中「本库」指库内 25 套真题（6 套 P2、1 套 P3、17 套 P4、1 套 P6）；「未见」仅表示该库未检出，不代表历年从未考过或今后不考。
 
-Paper 4 的滴定计算实例见 May/Jun 2023 0620/42 Q4(g)。
+**Paper 1 / Paper 3（Core）题型指引。** 本库未收 Paper 1，Paper 3 仅 1 套，未据此核验 Topic 3 题型。Core 卷只考上述 8 条 Core 目标，常见问法为：写指定物质化学式；判断分子式、相对式量的说法；数粒子图原子写式；配平并补状态符号；$A_r$、$M_r$ 定义与 $M_r$ 计算；用质量比求反应质量；辨认 g/dm³ 与 mol/dm³。摩尔、实验式、离子方程式、限量试剂和滴定计算不属于 Core 要求。
+
+## 一页背诵版（Core）
+
+- 化学式给出元素种类和原子个数比；**分子式**给出**一个分子**中各元素原子的实际数目。
+- 由粒子图写分子式：先分清一个分子，再数原子；下标 1 不写。
+- 写方程式：先写化学式，再改系数使各元素原子数相等，最后按题给补 $(s)$、$(l)$、$(g)$、$(aq)$；只改系数，不改下标。
+- $A_r$ 是该元素各同位素的（按丰度）平均质量与 $^{12}\mathrm{C}$ 原子质量 1/12 的比值；无单位。
+- $M_r$ = 分子中各原子的 $A_r$ 之和；离子化合物与巨型结构用“相对式量”，算法相同。
+- 反应质量比 = 系数 × 相对质量；Core 计算不用摩尔。
+- 浓度单位：g/dm³（每 dm³ 溶液含溶质质量）与 mol/dm³（每 dm³ 溶液含溶质物质的量）；1 dm³ = 1000 cm³。
 
 ---
 
-
-## 附：化学计量学关键实验操作指南
+## 附：化学计量学关键实验操作指南（Supplement 拓展）
 
 **AO3／English counterpart.** 以下中文操作与例题可到独立英文版的 Appendix A（氧化镁）、B（结晶水）和 C（电解水）逐节对照；操作以学校实验室的指导为准。Use the corresponding Appendix A–C in the English edition for the parallel worked examples.
 
-### A. 实验式的测定——氧化镁的合成
+**Core 范围提示。** 附录 A、B 的定量计算使用摩尔（Supplement 3.3.7 的应用），不属于 Core 要求；Core 考生只需理解实验步骤、恒重判断与误差分析，摩尔计算可跳过，完整讲解见 `supplement/IG_CHEM_CAIE3_cn.md` 的对应附录。**Mole calculations in Appendices A and B are Supplement extension (an application of 3.3.7) and are not required for Core; Core candidates need only the procedure, the constant-mass test and the error analysis.**
+
+### A. 实验式的测定——氧化镁的合成（Supplement 3.3.7 应用）
 
 每次称量应保持坩埚盖的使用一致。
 
@@ -408,7 +448,7 @@ $$\text{实验式} = \text{MgO}$$
 | 镁与空气中的 N₂ 形成氮化物 | 与等量 Mg 完全成 MgO 的预期相比增重较少，且增重包含氮，不能全归给 O；按全是 MgO 算，表观 Mg:O 偏高 | 把氮化物列为方法限制，不把增重当实测氧含量 |
 | 反应不完全 | 未反应的 Mg 增重少，表观 Mg:O 偏高 | 按指导反复加热、冷却、称量至恒重 |
 
-### B. 水合硫酸铜中结晶水含量的测定
+### B. 水合硫酸铜中结晶水含量的测定（Supplement 3.3.7 + 7.3.4 应用）
 
 **结晶水（water of crystallisation）**是水合盐晶体结构中的水分子。$\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ 中的 $x$ 表示每个 CuSO₄ 式单位对应的水分子数。完全失去结晶水后得到无水 CuSO₄。[下例 / Worked calculation](#hydrate-calculation) 用失去的水与无水盐的物质的量之比求 $x$，假定失去的质量均为水。
 In the hydrated salt, $x$ is the number of water molecules per CuSO₄ formula unit. The calculation divides the amount of water lost by the amount of anhydrous CuSO₄.

@@ -40,6 +40,7 @@ violates the invariants below.  Nothing here ever edits the root sources.
 from __future__ import annotations
 
 import json
+import posixpath
 import re
 import shutil
 import sys
@@ -707,44 +708,126 @@ def _page_label(entry: dict, edition: dict) -> str:
     return entry["nav"]
 
 
-def _cards(entries: list, stats: dict, edition_id: str) -> str:
-    """One grid card per page: linked title, rule, summary."""
-    out = []
+# Home-page "考纲和资料" table: category -> ordered page destinations.
+HOME_RESOURCES = {
+    "cn": [
+        ("考纲与总览", ["extras/overview-cn.md", "extras/condensed-cn.md",
+                        "extras/p2-p4-question-types.md"]),
+        ("框架与速查", ["ao2.md", "extras/ao2-exam-cn.md", "handbook.md",
+                        "extras/key-points.md"]),
+        ("元素周期表", ["extras/periodic-table.md",
+                        "extras/periodic-table-standalone.html"]),
+        ("专项训练", ["extras/mcq-traps-cn.md", "extras/organic-deduction-cn.md",
+                      "extras/p6-mock-cn.md"]),
+        ("答题语言", ["extras/exam-language.md"]),
+    ],
+    "en": [
+        ("Syllabus & overview", ["extras/overview-en.md", "extras/condensed-en.md"]),
+        ("Framework & reference", ["ao2.md", "extras/ao2-exam-en.md", "handbook.md",
+                                   "extras/key-points.md"]),
+        ("Periodic table", ["extras/periodic-table.md",
+                            "extras/periodic-table-standalone.html"]),
+        ("Skills drills", ["extras/mcq-traps-en.md", "extras/organic-deduction-en.md",
+                           "extras/p6-mock-en.md"]),
+        ("Exam language", ["extras/exam-language-en.md"]),
+    ],
+}
+
+ARTIFACT_LABELS = {
+    "extras/periodic-table-standalone.html": {
+        "cn": "交互式元素周期表",
+        "en": "Interactive periodic table",
+    },
+}
+
+
+def _topic_grid(entries: list, edition: dict) -> str:
+    """Compact link grid for the 12 topic pages (no auto-generated long blurbs)."""
+    items = []
     for entry in entries:
-        info = stats["written"].get(edition_id, {}).get(entry["dest"], {})
-        desc = info.get("desc") or "—"
-        out.append("-   __[%s](%s)__\n\n    ---\n\n    %s\n" %
-                   (entry["nav"], entry["dest"], desc))
-    return "\n".join(out)
+        items.append("- [%s](%s)" % (_page_label(entry, edition), entry["dest"]))
+    return '<div class="topic-grid" markdown>\n\n%s\n\n</div>\n' % "\n".join(items)
 
 
-def _skill_list(entries: list, edition: dict) -> str:
-    return "\n".join("- [%s](%s)" % (_page_label(e, edition), e["dest"]) for e in entries)
+def _resource_table(edition: dict, pages: list) -> str:
+    """Compact two-column table: category -> links to syllabus & resource pages."""
+    lang = edition["docs_lang"]
+    by_dest = {page["dest"]: page for page in pages if page["group"] != "home"}
+    header = "| 分类 | 资料 |" if lang == "cn" else "| Category | Resources |"
+    lines = [header, "|---|---|"]
+    for category, dests in HOME_RESOURCES[lang]:
+        chips = []
+        for dest in dests:
+            if dest in by_dest:
+                label = _page_label(by_dest[dest], edition)
+            else:
+                label = ARTIFACT_LABELS[dest][lang]
+            # trim redundant language tags / bilingual suffixes in the small table
+            if lang == "cn":
+                label = label.replace("（中文）", "").split(" / ")[0]
+            else:
+                label = label.replace(" (English)", "")
+            chips.append("[%s](%s)" % (label, dest))
+        lines.append("| **%s** | %s |" % (category, " · ".join(chips)))
+    return "\n".join(lines) + "\n"
 
 
-def _edition_switcher(manifest: dict, current_id: str) -> str:
-    buttons = []
-    for other in manifest["editions"]:
-        if other["id"] == current_id:
-            continue
-        buttons.append('<a class="md-button" href="../%s/">%s</a>' %
-                       (other["id"], other["label"]))
-    return "\n".join(buttons)
+# Order / labels of the four-edition switcher bar shown above the tabs.
+EDITION_BAR = [
+    ("core-chinese", "Core 中文"),
+    ("supplement-chinese", "Supplement 中文"),
+    ("core-english", "Core English"),
+    ("supplement-english", "Supplement English"),
+]
+
+
+def _url_path(dest: str, index_name: str) -> str:
+    """URL directory of a generated page (directory URLs are enabled)."""
+    if dest == index_name:
+        return ""
+    return dest[:-3] + "/" if dest.endswith(".md") else dest
+
+
+def edition_links_for(dest: str, current_id: str, edition_ids: list,
+                      rendered: dict, index_name: str) -> dict:
+    """Relative URL of this page in every edition (home page if it has none)."""
+    cur = posixpath.normpath(posixpath.join(current_id, _url_path(dest, index_name)))
+    links = {}
+    for tid in edition_ids:
+        exists = dest == index_name or dest in rendered.get(tid, {})
+        target = _url_path(dest, index_name) if exists else ""
+        rel = posixpath.relpath(posixpath.join(tid, target), cur)
+        links[tid] = "./" if tid == current_id else rel.rstrip("/") + "/"
+    return links
+
+
+def attach_edition_links(manifest: dict, rendered: dict, index_pages: dict) -> None:
+    """Write per-page ``edition_links`` front matter for the top edition bar."""
+    index_name = manifest["site"]["index"]
+    edition_ids = [edition["id"] for edition in manifest["editions"]]
+
+    def inject(content: str, links: dict) -> str:
+        marker = "\n---\n"
+        cut = content.find(marker, 4)
+        if cut == -1:
+            raise ValueError("页面的 front matter 缺少结束标记")
+        return content[:cut] + "\nedition_links: " + json.dumps(links, ensure_ascii=False) + content[cut:]
+
+    for eid in edition_ids:
+        index_pages[eid] = inject(
+            index_pages[eid], edition_links_for(index_name, eid, edition_ids, rendered, index_name))
+        for dest in list(rendered[eid]):
+            rendered[eid][dest] = inject(
+                rendered[eid][dest], edition_links_for(dest, eid, edition_ids, rendered, index_name))
 
 
 def build_edition_index(manifest: dict, edition: dict, stats: dict) -> str:
-    """Home page for one edition (its own cards, extras lists and edition switcher)."""
+    """Clean edition home: hero + compact 12-topic grid + 考纲和资料 table."""
     eid = edition["id"]
     lang = edition["docs_lang"]
     pages = [p for p in manifest["pages"] if eid in p.get("editions", [])]
-
-    def in_group(name: str) -> list:
-        return [p for p in pages if p["group"] == name]
-
-    primary = in_group("%s-%s" % (lang, edition["syllabus_edition"]))
-    extras = in_group("%s-extra" % lang)
-    standalone = next((a["dest"] for a in manifest.get("artifacts", [])
-                       if a["dest"].endswith("periodic-table-standalone.html")), None)
+    primary = [p for p in pages
+               if p["group"] == "%s-%s" % (lang, edition["syllabus_edition"])]
 
     head = (
         "---\n"
@@ -758,46 +841,34 @@ def build_edition_index(manifest: dict, edition: dict, stats: dict) -> str:
            json.dumps(edition["site_description"], ensure_ascii=False))
     )
 
-    parts = [head]
     if lang == "cn":
-        parts.append("# %s\n\n" % edition["index_title"])
-        parts.append("**%s**\n\n" % edition["index_subtitle"])
-        parts.append("[开始阅读 Topic 1 :material-arrow-right:](topic1.md)"
-                     "{ .md-button .md-button--primary }\n")
-        if standalone:
-            parts.append("[交互式元素周期表](%s){ .md-button }\n" % standalone)
-        parts.append("\n## 主题笔记（%s）\n\n" % edition["label"])
-        parts.append('<div class="grid cards" markdown>\n\n%s\n\n</div>\n\n'
-                     % _cards(primary, stats, eid))
-        parts.append("## 跨主题框架与速查手册\n\n%s\n\n" % _skill_list(extras, edition))
-        parts.append("## 备考专项\n\n### 考纲与总览\n\n%s\n\n" % _skill_list(in_group("syllabus"), edition))
-        parts.append("### 专项训练\n\n%s\n\n" % _skill_list(in_group("drills"), edition))
-        parts.append("### 答题语言\n\n%s\n\n" % _skill_list(in_group("language"), edition))
-        parts.append("## 切换版本 / Switch edition\n\n")
-        parts.append("本页是 **%s**。其他版本：\n\n<p>\n%s\n</p>\n\n"
-                     % (edition["label"], _edition_switcher(manifest, eid)))
-        parts.append("> 本版本共收录 %d 页：12 个主题 + AO2 跨主题框架 + 速查手册 + "
-                     "考纲与总览 + 专项训练 + 答题语言。\n" % len(pages))
+        actions = (
+            "[开始阅读 Topic 1 :material-arrow-right:](topic1.md)"
+            "{ .md-button .md-button--primary }\n"
+            "[考纲和资料 :material-arrow-down:](#syllabus){ .md-button }\n\n"
+        )
+        topics_heading = "## 主题笔记\n\n"
+        res_heading = "## 考纲和资料 {#syllabus}\n\n"
     else:
-        parts.append("# %s\n\n" % edition["index_title"])
-        parts.append("**%s**\n\n" % edition["index_subtitle"])
-        parts.append("[Start with Topic 1 :material-arrow-right:](topic1.md)"
-                     "{ .md-button .md-button--primary }\n")
-        if standalone:
-            parts.append("[Interactive periodic table](%s){ .md-button }\n" % standalone)
-        parts.append("\n## Topics\n\n")
-        parts.append('<div class="grid cards" markdown>\n\n%s\n\n</div>\n\n'
-                     % _cards(primary, stats, eid))
-        parts.append("## AO2 framework & handbook\n\n%s\n\n" % _skill_list(extras, edition))
-        parts.append("## Exam Skills\n\n### Syllabus & Overview\n\n%s\n\n" % _skill_list(in_group("syllabus"), edition))
-        parts.append("### Skills drills\n\n%s\n\n" % _skill_list(in_group("drills"), edition))
-        parts.append("### Exam language\n\n%s\n\n" % _skill_list(in_group("language"), edition))
-        parts.append("## Switch edition\n\n")
-        parts.append("This site is the **%s** edition. Other editions:\n\n<p>\n%s\n</p>\n\n"
-                     % (edition["label"], _edition_switcher(manifest, eid)))
-        parts.append("> This edition contains %d pages: the 12 topics, the AO2 framework, "
-                     "the quick-reference handbook, the syllabus overview, skills drills and "
-                     "the exam language guide.\n" % len(pages))
+        actions = (
+            "[Start with Topic 1 :material-arrow-right:](topic1.md)"
+            "{ .md-button .md-button--primary }\n"
+            "[Syllabus & resources :material-arrow-down:](#syllabus){ .md-button }\n\n"
+        )
+        topics_heading = "## Topics\n\n"
+        res_heading = "## Syllabus & resources {#syllabus}\n\n"
+
+    parts = [
+        head,
+        "# %s\n\n" % edition["index_title"],
+        "**%s**\n\n" % edition["index_subtitle"],
+        actions,
+        topics_heading,
+        _topic_grid(primary, edition),
+        "\n",
+        res_heading,
+        _resource_table(edition, pages),
+    ]
     return "".join(parts)
 
 
@@ -889,6 +960,9 @@ def build_edition_config(manifest: dict, edition: dict, nav_block: str) -> str:
         "  edition_label: %s" % json.dumps(edition["label"], ensure_ascii=False),
         "  edition_lang: %s" % json.dumps(edition["theme_lang"]),
         "  portal_url: %s" % json.dumps(base_url),
+        "  edition_bar: %s" % json.dumps(
+            [{"id": eid, "label": label} for eid, label in EDITION_BAR
+             if eid in {e["id"] for e in manifest["editions"]}], ensure_ascii=False),
         "",
     ]
     return "\n".join(lines) + nav_block
@@ -1024,6 +1098,9 @@ def main() -> int:
                 problems.add("%s/%s: 生成内容为空", eid, dest)
             elif not content.startswith("---\ntitle: "):
                 problems.add("%s/%s: 缺少 front matter", eid, dest)
+
+    # per-page edition switcher links live in the front matter (top bar)
+    attach_edition_links(manifest, rendered, index_pages)
 
     # hard math gate: render every edition page with the project's own config
     math_pages = {}

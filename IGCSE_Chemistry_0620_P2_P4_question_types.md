@@ -75,6 +75,7 @@
 | Choose the correct net ionic equation (Supplement 3.1.7) | Cancel spectator ions in a precipitation reaction, check atom counts and total charge, and add required state symbols (Supplement 3.1.7) |
 | Distinguish relative molecular mass from relative atomic mass, molecular formula and empirical formula | Define relative atomic and molecular mass, and calculate relative molecular or formula mass (Core 3.2.1–2) |
 | Use the relative numbers of atoms in a model or diagram to find a formula (Core 3.1.3) | Deduce an ionic formula from ion charges or the ratio of ions in a diagram (Supplement 3.1.6) |
+| Find a reacting mass by simple proportion using coefficient × relative mass, without the mole concept (Core 3.2.3; no direct Paper 2 item in the bank; external Oct/Nov 2019 0620/23 Q9) | Show the mass ratio from the balanced equation and scale it to the given mass (Core 3.2.3; not seen in the bank's 17 Paper 4 papers, which use moles for reacting-mass questions) |
 
 ## T5 Mole calculations (syllabus 3.3)
 

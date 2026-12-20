@@ -1,4 +1,6 @@
-# Topic 3: Stoichiometry — In-Depth Principles (Complete English Version)
+# Topic 3: Stoichiometry — Core Essentials
+
+> **Section numbers and coverage:** Section numbers are internal labels; the italic text under each heading gives the 0620 syllabus clauses covered. The full section-to-clause table is at the start of `supplement/IG_CHEM_CAIE3_en.md`. This Core edition shares the numbering of the full Supplement edition and includes Core clauses only, so these sections are omitted (Supplement content; see the complete edition): **3.1.3 (empirical formula definition, Supp 3.1.5), 3.1.4 (deducing ionic formulae from charges or diagrams, Supp 3.1.6), 3.3.1–3.3.4 (the mole and molar gas volume, Supp 3.3.2–3.3.4) and 3.3.6–3.3.13 (stoichiometric calculations, titration, formula calculations, yield and purity, Supp 3.3.5–3.3.8)**. §3.1.5 keeps only the Core 3.1.4 material, and §3.1.6 only the microscopic meaning of coefficients. Gaps in section numbers are expected. The mole calculations in Appendices A and B are Supplement extension (an application of 3.3.7); Core candidates only need the procedure and the constant-mass test.
 
 ---
 
@@ -62,8 +64,8 @@ Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens
 
 | Name (syllabus wording) | Formula | Topic |
 |---|---|---|
-| aluminium oxide | $\text{Al}_2\text{O}_3$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_en.md#723-amphoteric-oxides--the-dual-personality-of-acid-base-behavior) / 9.6 |
-| calcium oxide | $\text{CaO}$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_en.md#72-classification-of-oxides--a-manifestation-of-elemental-properties) / 9.6 / 10.3 |
+| aluminium oxide | $\text{Al}_2\text{O}_3$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_en.md#723-amphoteric-oxides--the-dual-personality-of-acid-base-behavior) / 9.6 |
+| calcium oxide | $\text{CaO}$ | [7.2](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_en.md#72-classification-of-oxides--a-manifestation-of-elemental-properties) / 9.6 / 10.3 |
 | calcium carbonate | $\text{CaCO}_3$ | 9.6 |
 | carbon dioxide | $\text{CO}_2$ | 7.2 / 10.3 |
 | carbon monoxide | $\text{CO}$ | 10.3 |
@@ -81,10 +83,10 @@ Diatomic elements: $\text{H}_2$, $\text{O}_2$, $\text{N}_2$, and common halogens
 | lead(II) bromide | $\text{PbBr}_2$ | 4.1 |
 | silicon(IV) oxide | $\text{SiO}_2$ | 2.6 |
 | copper(II) sulfate | CuSO₄ | 4.1 / 6.3 / 10.1 |
-| copper(II) sulfate pentahydrate | CuSO₄·5H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_en.md#734-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
+| copper(II) sulfate pentahydrate | CuSO₄·5H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_en.md#734-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
 | cobalt(II) chloride | CoCl₂ | 6.3 / 10.1 |
-| cobalt(II) chloride hexahydrate | CoCl₂·6H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE7_en.md#734-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
-| glucose | C₆H₁₂O₆ | [10.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE10_en.md#1036-photosynthesis--the-key-link-in-the-carbon-cycle) |
+| cobalt(II) chloride hexahydrate | CoCl₂·6H₂O | [7.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE7_en.md#734-deep-analysis-of-water-of-crystallisation-and-hydrated-salts) / 10.1 |
+| glucose | C₆H₁₂O₆ | [10.3](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE10_en.md#1036-photosynthesis--the-key-link-in-the-carbon-cycle) |
 | ethane; ethene; but-1-ene | C₂H₆; C₂H₄; C₄H₈ | 11.2 / 11.4–5 |
 | ethanoic acid | C₂H₄O₂ (molecular); CH₃COOH (condensed structural) | 7.1 / 11.2 / 11.7 |
 | ammonia | $\text{NH}_3$ | 6.3.4 / 7.1 / 10.2 |
@@ -132,6 +134,13 @@ For example, if a molecule has the molecular formula $\text{C}_2\text{H}_6\text{
 - One molecule contains 2 carbon atoms, 6 hydrogen atoms, and 1 oxygen atom
 
 The molecular formula **presupposes that the substance exists as discrete molecules**. For covalently bonded substances that exist as molecules (such as water $\text{H}_2\text{O}$, methane $\text{CH}_4$, ethanol $\text{C}_2\text{H}_6\text{O}$), the molecular formula precisely describes the atomic composition of each molecule.
+
+**Core practice.** True or false? Correct each false statement. (1) The molecular formula H₂O shows that one water molecule contains two H atoms and one O atom. (2) The molecular formula of sodium chloride is NaCl. (3) C₂H₅OH is the molecular formula of ethanol.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(1) True — a molecular formula gives the actual type and number of atoms in one molecule. (2) False — NaCl is ionic with no discrete molecules; NaCl is its chemical formula, and 58.5 is the relative formula mass of one formula unit. (3) False — C₂H₅OH is a condensed structural formula; the molecular formula of ethanol is C₂H₆O.</p>
+</details>
 
 ### 3.1.5 The Information Hierarchy of Chemical Equations
 *Syllabus 3.1.4 (Core)*
@@ -231,6 +240,13 @@ $$A_r = \frac{\sum_i m_i p_i}{100} = \sum_i m_i f_i$$
 
 **(4) Mass number.** The sum of protons and neutrons may approximate the relative mass of a specified isotope, not the element's weighted Aᵣ.
 
+**Core practice.** Fill in the blanks: the Aᵣ of an element is the ______ mass of its isotopes compared with ______ of the mass of one $^{12}\mathrm{C}$ atom. Aᵣ has ______ units. If Aᵣ(Cl) = 35.5, find Mᵣ(Cl₂).
+
+<details class="note">
+<summary>Answer</summary>
+<p>Weighted average (average); one twelfth (1/12); no. Mᵣ(Cl₂) = 2 × 35.5 = 71, also unitless.</p>
+</details>
+
 ### 3.2.3 Relative Molecular Mass ($M_r$)
 *Syllabus 3.2.2 (Core)*
 
@@ -281,7 +297,7 @@ $$\text{(relative mass of A)} \times \text{(coefficient of A)} \propto \text{(ac
 <p>The 1:1 coefficients give a mass ratio of 84:40. The required mass of MgCO₃ is 5.0 × 84 ÷ 40 = 10.5 g, the value used in the options.</p>
 </details>
 
-**Mass on a balance.** In the Topic 6 flask experiment, CO₂ leaves the flask, so the mass of the flask and its contents on the balance falls. Include the escaped CO₂ when accounting for total mass. [Topic 6, Setup B](https://github.com/LG-leo/IGCSE-chemistry-note/blob/5265220d5d2a08de07f6a4824cf80a333c7ea652/IG_CHEM_CAIE6_en.md#L108-L116)
+**Mass on a balance.** In the Topic 6 flask experiment, CO₂ leaves the flask, so the mass of the flask and its contents on the balance falls. Include the escaped CO₂ when accounting for total mass. [Topic 6, Setup B](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE6_en.md#L120)
 
 ---
 
@@ -301,41 +317,49 @@ $$\text{(relative mass of A)} \times \text{(coefficient of A)} \propto \text{(ac
 
 Concentration describes how much solute is dissolved in a given volume of solution.
 
-## Paper 2 / Paper 4 Question Types
+**Core practice.** What does “/dm³” mean in each unit?
 
-> Papers 2 and 4 are both Extended. Core and Supplement labels refer to content in the 0620 (2026–2028) syllabus.
+<details class="note">
+<summary>Answer</summary>
+<p>g/dm³: the mass of solute in grams per 1 dm³ (1 L) of solution. mol/dm³: the amount of solute in moles per 1 dm³ of solution. Both refer to a volume of solution, not a volume of solvent.</p>
+</details>
+
+## Paper 2 / Paper 4 Question Types (Core only)
+
+> This table lists Core question types only (Core 3.1.1–3.1.4, 3.2.1–3.2.3, 3.3.1). Supplement types (ionic equations, empirical formula, the mole and gas volumes, limiting reactants, yield and purity, titration, water of crystallisation) are in the question table of the full edition `supplement/IG_CHEM_CAIE3_en.md`.
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Select a balanced equation (e.g. May/June 2025 0620/22 Q8); select correct state symbols (Core 3.1.4, not seen in the 2023–2026 P2 papers in this library; kept per syllabus) | Use a word equation or the information given to write a symbol equation, supply any missing product, then check atom counts and required state symbols (Core 3.1.4, Supplement 3.1.8) |
-| Select the correct net ionic equation (Supplement 3.1.7; not seen in the 2023–2026 P2 papers in this library; kept as a syllabus-based preparatory type) | Write a net ionic equation for precipitation. Cancel spectator ions, check the total charge and add state symbols as required (Supplement 3.1.7) |
-| Distinguish the definition of $M_r$ from those of $A_r$, molecular formula and empirical formula, or calculate $M_r$ (Core 3.1.2, 3.2.1–2, Supplement 3.1.5) | Define the $A_r$ reference and calculate $M_r$ (no direct "Define $M_r$" item seen in this library's P4 papers; e.g. Oct/Nov 2025 0620/43 Q1(c)(i), Oct/Nov 2024 0620/41 Q4(a)(iii)) (Core 3.2.1–2) |
-| Work out the empirical formula (Supplement 3.3.7) | Convert masses or mass percentages to moles and find the simplest whole-number ratio for the empirical formula. Divide molecular $M_r$ by the relative mass of the empirical formula and multiply each subscript by that factor to find the molecular formula (Supplement 3.3.7). |
-| Deduce a formula from the numbers of atoms in a model or diagram (Core 3.1.3, not seen in this library's P2 papers); deduce an ionic formula from ion ratio or charge (Supplement 3.1.6, e.g. May/June 2026 0620/22 Q8) | Read atom counts from a model or write a formula from the simplest whole-number ion ratio in a lattice diagram (Core 3.1.3 / Supplement 3.1.6, not seen in this library's P4 papers); deduce a formula from ion charge/name (Supplement 3.1.6, e.g. Feb/March 2026 0620/42 Q2(c)(ii), May/June 2024 0620/41 Q6(d)(ii)) |
-| Find a reacting mass by simple proportion using coefficient × relative mass (Core 3.2.3); ◻ external reference [Oct/Nov 2019 0620/23 Q9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w19_qp_23.pdf#page=4) (not in this library; unverified) | Show the mass ratio from the balanced equation and scale it to the given mass (Core 3.2.3; syllabus-based inference — all P4 reacting-mass items in this library use moles; no mass-ratio scaling item seen) |
-| Convert between amount of substance and mass (Supplement 3.3.3(a)–(c)); find $A_r$/$M_r$ from molar mass (Supplement 3.3.3(d)) | Calculate reacting masses in multiple steps using the ratio of coefficients in the balanced equation (Supplement 3.3.5) |
-| Definition of the mole (1 mol contains 6.02×10²³ particles; Supplement 3.3.2) and number of particles (Supplement 3.3.3(e); e.g. May/June 2024 0620/21 Q12, May/June 2026 0620/21 Q9) | Use the Avogadro constant to find the number of particles (Supplement 3.3.2 / 3.3.3(e); e.g. Oct/Nov 2025 0620/41 Q1(e), Oct/Nov 2024 0620/43 Q4(f)(ii)) |
-| Convert between moles and gas volume using molar gas volume at r.t.p. (Supplement 3.3.4) | Convert mass to moles, find moles of gas from the ratio of coefficients and calculate the volume at r.t.p. using 24 dm³/mol or 24 000 cm³/mol (Supplement 3.3.4–5) |
-| Recognise g/dm³ and mol/dm³ as concentration units (Core 3.3.1) and convert between cm³ and dm³ (Supplement 3.3.5; this library's P2 items only test mol/dm³ calculations, e.g. May/June 2025 0620/22 Q9; no g/dm³ unit-recognition item seen) | Calculate concentration or solution volume and convert units as required (Supplement 3.3.5) |
-| Compare initial n divided by coefficient to identify what limits the theoretical yield (Supplement 3.3.5) | Use normalised initial amounts to identify the limiting reactant (e.g. Oct/Nov 2024 0620/43 Q4(f)(i)); find the theoretical yield, handle a tie for the minimum (no unique limiting reactant) and note that an actual amount needs more information (Supplement 3.3.5; kept per syllabus, not seen in this library's P4 papers) |
-| Percentage yield = actual yield ÷ theoretical yield × 100% (same product and units; Supplement 3.3.8; e.g. May/June 2024 0620/21 Q10, Feb/March 2026 0620/22 Q8) | Calculate percentage composition by mass (e.g. Oct/Nov 2024 0620/43 Q3(a)); percentage yield and purity kept per Supplement 3.3.8, not seen in the 17 P4 papers in this library |
-| Titration calculations are mainly P4; this library's P2 papers only have titration apparatus/indicator items (e.g. May/June 2026 0620/22 Q21), no calculation item; kept as a syllabus-based preparatory type (Supplement 3.3.6) | Determine the titre from the data, calculate moles of the known solute and use the ratio of coefficients to find the unknown concentration. For g/dm³, multiply the concentration in mol/dm³ by the molar mass (Supplement 3.3.6). |
-| Write the formulae of elements and compounds named in the syllabus (Core 3.1.1) | Write the formulae of elements and compounds named in the syllabus (Core 3.1.1) |
+| Distinguish the definitions of molecular formula, relative atomic mass and relative molecular mass, or calculate $M_r$ (Core 3.1.2, 3.2.1–2; in the bank: May/June 2026 0620/22 Q9 on $A_r$ vs $M_r$) | State the $A_r$ reference and calculate $M_r$ (Core 3.2.1–2; in the bank: Oct/Nov 2025 0620/43 Q1(c)(i), Oct/Nov 2024 0620/41 Q4(a)(iii)) |
+| Deduce a formula from the numbers of atoms in a model or diagram (Core 3.1.3; not seen in the bank's Paper 2 papers) | Count atoms of each element in a particle diagram and write the formula (Core 3.1.3; not seen in the bank's Paper 4 papers) |
+| Select a balanced equation (Core 3.1.4; in the bank: May/June 2025 0620/22 Q8); select correct state symbols (not seen in the 2023–2026 Paper 2 papers in the bank; kept per syllabus) | Write a balanced symbol equation from a word equation and add state symbols (Core 3.1.4; in the bank: `0620_w25_qp_42` Q1(b) names changes and states; practise full equations with the text self-tests) |
+| Find a reacting mass by simple proportion using coefficient × relative mass (Core 3.2.3; external reference Oct/Nov 2019 0620/23 Q9, not in the bank, unverified) | Calculate a reacting mass by simple proportion from coefficients and relative masses (Core 3.2.3; all reacting-mass items in the bank's 17 Paper 4 papers use moles, so no pure mass-ratio item was seen; kept per syllabus) |
+| Recognise g/dm³ and mol/dm³ as concentration units (Core 3.3.1; the bank's Paper 2 papers only have mol/dm³ calculations, e.g. May/June 2025 0620/22 Q9; no unit-recognition item seen) | Recognise the concentration unit in given data (Core 3.3.1; concentration calculations belong to Supplement 3.3.5 and are not required for Core) |
+| Write the symbols of elements and formulae of compounds named in the syllabus (Core 3.1.1) | Write the formulae of substances named in the syllabus (Core 3.1.1) |
 
-> In the table, "this library" means the 25 past-paper sets available here (6 P2, 1 P3, 17 P4, 1 P6); "not seen" means not detected in this library, not that the item never appeared or will not appear.
+> In the table, "the bank" means the 25 past-paper sets available here (6 P2, 1 P3, 17 P4, 1 P6); "not seen" means not detected in this bank, not that the item never appeared or will not appear.
 
-For a Paper 4 titration calculation, see May/June 2023 0620/42 Q4(g).
+**Paper 1 / Paper 3 (Core) question guide.** The bank has no Paper 1 and only one Paper 3, so Topic 3 types were not checked against it. Core papers assess only the eight Core outcomes above. Typical questions: write the formula of a named substance; judge statements about molecular formula and relative formula mass; count atoms in a particle diagram and write the formula; balance an equation and add state symbols; define $A_r$ and $M_r$ and calculate $M_r$; use a mass ratio to find a reacting mass; recognise g/dm³ and mol/dm³. Moles, empirical formulae, ionic equations, limiting reactants and titration calculations are not Core requirements.
+
+## One-Page Summary (Core)
+
+- A chemical formula gives the elements and the ratio of their atoms; a **molecular formula** gives the **actual number** of atoms of each element in **one molecule**.
+- From a particle diagram: identify one molecule first, then count atoms; omit a subscript of 1.
+- Writing equations: write formulae first, then adjust coefficients until each element is balanced, then add $(s)$, $(l)$, $(g)$, $(aq)$ as given; change coefficients, never subscripts.
+- $A_r$ is the (abundance-weighted) average mass of the element's isotopes compared with 1/12 of the mass of a $^{12}\mathrm{C}$ atom; it is unitless.
+- $M_r$ = sum of the $A_r$ values of the atoms in the molecule; ionic and giant structures use "relative formula mass" with the same arithmetic.
+- Reacting mass ratio = coefficient × relative mass; Core calculations do not use moles.
+- Concentration units: g/dm³ (mass of solute per dm³ of solution) and mol/dm³ (amount of solute per dm³ of solution); 1 dm³ = 1000 cm³.
 
 ---
 
-
----
----
-## Appendix: Key Experimental Procedures for Stoichiometry
+## Appendix: Key Experimental Procedures for Stoichiometry (Supplement Extension)
 
 **AO3.** The Chinese edition follows the same A–C order: magnesium oxide, water of crystallisation, and the link to electrolysis of water. Practical work follows school laboratory instructions.
 
-### A. Determining the Empirical Formula — Synthesis of Magnesium Oxide
+**Core scope note.** The calculations in Appendices A and B use the mole (an application of Supplement 3.3.7) and are not Core requirements. Core candidates need only the procedure, the constant-mass test and the error analysis; the mole calculations may be skipped. The full treatment is in the appendices of `supplement/IG_CHEM_CAIE3_en.md`.
+
+### A. Determining the Empirical Formula — Synthesis of Magnesium Oxide (Supplement 3.3.7 application)
 
 Include the lid consistently in the mass measurements.
 
@@ -387,7 +411,7 @@ $$\text{Empirical formula} = \text{MgO}$$
 | Some magnesium forms nitride | Gain smaller than if the same Mg all formed MgO. The gain includes N and cannot all be assigned to O; apparent Mg:O is high in the MgO-only calculation | State the method limitation rather than treating gain as a direct oxygen measurement |
 | Incomplete reaction | Unreacted magnesium gains less mass; apparent Mg:O is high | Repeat heating, cooling and weighing to constant mass under laboratory instructions |
 
-### B. Determining the Water of Crystallisation in Hydrated Copper(II) Sulfate
+### B. Determining the Water of Crystallisation in Hydrated Copper(II) Sulfate (Supplement 3.3.7 + 7.3.4 application)
 
 **Water of crystallisation** is water incorporated into a hydrated salt's crystal structure. In $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$, $x$ gives the number of water molecules per CuSO₄ formula unit. After losing that water the salt is anhydrous CuSO₄. The [worked calculation](#hydrate-calculation) uses the ratio of the amount of water lost to the amount of anhydrous salt, assuming the only mass lost is water.
 

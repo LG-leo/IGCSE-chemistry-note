@@ -1,4 +1,17 @@
-# Topic 4: Electrochemistry — 深度原理扩展
+# Topic 4: Electrochemistry — 深度原理扩展（完整版）
+
+> **小节号与考纲条款对照：** 本笔记的小节号为内部编号，按内容顺序编排，不一定等于考纲条款号；每节标题下的斜体标注也给出对应条款。Core 与 Supplement 的划分以 0620（2026–2028）考纲为准（Core 4.1.1–4.1.7、4.2.1；Supplement 4.1.8–4.1.11、4.2.2）。
+>
+> | 本节 | 考纲条款 | 本节 | 考纲条款 |
+> |---|---|---|---|
+> | 4.1.1 | 4.1.1–4.1.3、4.1.6–4.1.7（Core） | 4.1.2 | 4.1.8（Supp） |
+> | 4.1.3 | 4.1.3–4.1.5（Core） | 4.1.4 | 4.1.3(a)、4.1.5（Core）+ 4.1.11（Supp） |
+> | 4.1.5 | 4.1.3(b)（Core）+ 4.1.10–4.1.11（Supp） | 4.1.6 | 4.1.3（Core）+ 4.1.9、4.1.11（Supp） |
+> | 4.1.7 | 4.1.9（Supp） | 4.1.8 | 4.1.6–4.1.7（Core）+ 4.1.11（Supp） |
+> | 4.1.9 | 4.1.11（Supp） | 4.2.1 | 4.2.1（Core） |
+> | 4.2.2 | 4.2.2（Supp） | 4.2.3 | 无独立条款（理解拓展） |
+> | 4.2.4 | 章末总结，无条款 | 附录 A | 4.1.9（Supp）+ AO3 实验 |
+> | 附录 B | 4.1.3（Core）+ AO3 实验 | 附录 C | 4.1.3／4.1.5（Core）+ AO3 实验 |
 
 ---
 
@@ -235,7 +248,7 @@ Pure melts such as PbBr₂ and MgCl₂ have one kind of cation and one kind of a
 
 #### 熔融态电解的深层原理 (Deep Principles of Molten Electrolysis)
 固态离子晶格中的离子占据固定位置。熔化后晶格瓦解，离子可在液体中移动并传递电荷。熔融 PbCl₂ 导电题的得分点是「可移动的离子」。
-Ions are held in fixed positions in a solid ionic lattice. Melting allows the ions to move and carry charge. “Mobile ions” is the marking point for molten PbCl₂. [Topic 2 离子化合物的导电性 / Ionic conductivity](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE2_cn.md#245-离子化合物性质的物理化学解释-physicochemical-explanation-of-ionic-compound-properties) · [2023 0620/42 Q4(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
+Ions are held in fixed positions in a solid ionic lattice. Melting allows the ions to move and carry charge. “Mobile ions” is the marking point for molten PbCl₂. [Topic 2 离子化合物的导电性 / Ionic conductivity](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE2_cn.md#245-离子化合物性质的物理化学解释-physicochemical-explanation-of-ionic-compound-properties) · [2023 0620/42 Q4(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
 
 #### 电极反应的本质——半方程（Ionic Half-Equations） (The Nature of Electrode Reactions — Ionic Half-Equations)
 
@@ -411,7 +424,7 @@ In the course model for concentrated brine with inert electrodes, chloride is ox
 **Actual anode reaction**:
 $$2\text{Cl}^-(aq) \rightarrow \text{Cl}_2(g) + 2e^-$$
 **现象与检验。** 阳极产生黄绿色的氯气。考纲检验为 damp litmus paper（湿润石蕊试纸）；评分观察写 bleached / goes white（被漂白 / 变白）。2023 年熔融 PbCl₂ 题分别给石蕊试纸和漂白现象各一分。
-**Observation and test.** Chlorine is a yellow-green gas. The syllabus test is damp litmus paper; the mark-scheme observation is bleached / goes white. The 2023 molten PbCl₂ item has separate marks for litmus paper and bleaching. [Topic 12 气体检验 / Gas tests](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE12_cn.md#1255-气体鉴定的化学原理-chemical-principles-of-gas-identification) · [2023 0620/42 Q4(b)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
+**Observation and test.** Chlorine is a yellow-green gas. The syllabus test is damp litmus paper; the mark-scheme observation is bleached / goes white. The 2023 molten PbCl₂ item has separate marks for litmus paper and bleaching. [Topic 12 气体检验 / Gas tests](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE12_cn.md#1255-气体鉴定的化学原理-chemical-principles-of-gas-identification) · [2023 0620/42 Q4(b)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
 
 **剩余溶液。** 阴极还原水时生成 OH⁻，Na⁺ 留在溶液中。保持两极产物分隔，可收集氢氧化钠溶液。将半方程相加并约去电子，得到下列净离子方程式。
 **Remaining solution.** Water reduction produces OH⁻ at the cathode and Na⁺ stays dissolved. With the products kept separate, sodium hydroxide solution can be collected. Adding the half-equations and cancelling electrons gives the net ionic equation.

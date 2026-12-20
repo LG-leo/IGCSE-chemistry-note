@@ -1,4 +1,21 @@
-# Topic 4: Electrochemistry — Deep Principles Expansion
+# Topic 4: Electrochemistry — Core Essentials
+
+> **Scope:** This file shares its internal section numbers with the full edition (`supplement/IG_CHEM_CAIE4_en.md`) and includes only the **Core** outcomes of the 0620 (2026–2028) syllabus (4.1.1–4.1.7, 4.2.1). The omitted sections — §4.1.2 (three-part charge transfer, 4.1.8), §4.1.7 (CuSO₄ with inert vs copper electrodes, 4.1.9), §4.1.9 (electrode reactions and redox, 4.1.11), §4.2.2 (comparison with petrol engines, 4.2.2) and §4.2.3 (unified perspective) — are all Supplement or background understanding. Gaps in numbering do not mean missing content; see the full edition.
+>
+> **Section-to-syllabus map:**
+>
+> | Section | Syllabus clause |
+> |---|---|
+> | 4.1.1 | 4.1.1–4.1.3, 4.1.6–4.1.7 (Core) |
+> | 4.1.3 | 4.1.3–4.1.5 (Core) |
+> | 4.1.4 | 4.1.3(a), 4.1.5 (Core) |
+> | 4.1.5 | 4.1.3(b) (Core; general discharge order is extension explanation) |
+> | 4.1.6 | 4.1.3 (Core) |
+> | 4.1.8 | 4.1.6–4.1.7 (Core) |
+> | 4.2.1 | 4.2.1 (Core) |
+> | 4.2.4 | Chapter summary, no clause |
+> | Appendix A | Supplement 4.1.9 extension practical (not required for Core) |
+> | Appendices B, C | AO3 practical work for Core 4.1.3/4.1.5 |
 
 ---
 
@@ -135,7 +152,7 @@ Pure melts such as PbBr₂ and MgCl₂ have one kind of cation and one kind of a
 
 #### Deep Principles of Molten Electrolysis
 
-In a solid ionic lattice, the ions occupy fixed positions. When the compound melts, the lattice breaks down and the ions can move through the liquid and carry charge. “Mobile ions” is the marking point for conduction in molten PbCl₂. [Topic 2, ionic conductivity](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE2_en.md#245-physicochemical-explanation-of-ionic-compound-properties) · [Oct/Nov 2023 0620/42 Q4(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
+In a solid ionic lattice, the ions occupy fixed positions. When the compound melts, the lattice breaks down and the ions can move through the liquid and carry charge. “Mobile ions” is the marking point for conduction in molten PbCl₂. [Topic 2, ionic conductivity](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE2_en.md#245-physicochemical-explanation-of-ionic-compound-properties) · [Oct/Nov 2023 0620/42 Q4(b)(i)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
 
 **Core practice.** Choose the products when molten ZnO is electrolysed with inert electrodes. Read the anode column first. [May/June 2025 0620/22 Q10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s25_qp_22.pdf#page=4)
 
@@ -153,6 +170,8 @@ In a solid ionic lattice, the ions occupy fixed positions. When the compound mel
 
 ### 4.1.5 Aqueous Electrolysis — Deep Principles of Competitive Reactions
 *Syllabus 4.1.3(b) (Core)*
+
+> **Scope note (Core):** Core 4.1.3 requires only the products for concentrated aqueous NaCl and dilute H₂SO₄ with inert electrodes. The general rule about ions of metals more or less reactive than hydrogen is an extension explanation for Supplement 4.1.9–4.1.10, not a separate Core outcome.
 
 **Prediction sequence.** Identify melt or solution, check electrode materials, list candidate reactions for each electrode, then consider concentration and metal reactivity relative to hydrogen. See Topic 9 for the reactivity series.
 
@@ -227,7 +246,7 @@ According to the reactivity series, Na is far above H, so water is reduced to hy
 
 In the course model for concentrated brine with inert electrodes, chloride is oxidised at the anode.
 
-**Observation and test.** Yellow-green chlorine gas forms at the anode. The syllabus test is damp litmus paper; the mark-scheme observation is bleached / goes white. The 2023 molten PbCl₂ item gives separate marks for litmus paper and bleaching. [Topic 12, gas tests](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/IG_CHEM_CAIE12_en.md#1255-chemical-principles-of-gas-identification) · [Oct/Nov 2023 0620/42 Q4(b)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
+**Observation and test.** Yellow-green chlorine gas forms at the anode. The syllabus test is damp litmus paper; the mark-scheme observation is bleached / goes white. The 2023 molten PbCl₂ item gives separate marks for litmus paper and bleaching. [Topic 12, gas tests](https://github.com/LG-leo/IGCSE-chemistry-note/blob/main/supplement/IG_CHEM_CAIE12_en.md#1255-chemical-principles-of-gas-identification) · [Oct/Nov 2023 0620/42 Q4(b)(iii)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w23_ms_42.pdf#page=8)
 
 **Remaining solution.** Water reduction produces OH⁻ at the cathode, and Na⁺ remains in solution. With the anode and cathode products kept separate, sodium hydroxide solution can be collected.
 
@@ -374,21 +393,22 @@ $$
 
 Electroplating is an application of electrolysis, not a separate general class of cell. Both electrolysis and fuel cells involve electron transfer at electrode interfaces; the comparisons do not imply reversible operation without losses.
 
-## Paper 2 / Paper 4 Question Types
+## Paper 2 / Paper 4 Question Types (Core only)
 
-> Papers 2 and 4 are both Extended. Core and Supplement labels refer to content in the 0620 (2026–2028) syllabus.
+> This table lists Core question types only (Core 4.1.1–4.1.7, 4.2.1). Supplement types (three-part charge transfer, CuSO₄ with inert vs copper electrodes, prediction for dilute/concentrated aqueous halides, half-equations, fuel cells vs petrol engines) are in the question table of the full edition `supplement/IG_CHEM_CAIE4_en.md`.
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Identify the definition of electrolysis and the parts of the cell (Core 4.1.1–2): in this bank P2 only s24/21 Q14 is a concept choice (MS C: ionic compounds are broken down), with no full-definition or label-the-parts item. Trace electrons in the external circuit and ions in the electrolyte on a diagram (Supplement 4.1.8): m26/22 Q10 (MS A), s26/21 Q13 (MS A). | Complete the definition with ionic compound, molten or aqueous, and decomposition by an electric current (Core 4.1.1): s25/42 Q3(a), w24/43 Q2(a), s24/41 and s24/43 Q3(c)(i). No single item in this bank's P4 set covers all three charge-transfer elements (Supplement 4.1.8); they appear separately: s26/41 Q5(a)(v) wire charge particle electron(s), 5(a)(iv) involves OH⁻ moving to the anode, w24/42 Q2(d)(ii) anode loses electrons. |
-| Predict products from a molten binary compound (Core 4.1.5): s25/22 Q10 molten ZnO (MS C), w24/22 Q13 molten NaCl (MS D). Ion directions: s26/21 Q13, m26/22 Q10; no P2 item in this bank asks whether species gain or lose electrons (Supplement 4.1.8). | PbCl₂ variant (w23/42 Q4(b)): chlorine at the anode is given, and the item asks for the anode half-equation, the chlorine test and the cathode observation (MS “(shiny) grey AND solid”). No direct molten PbBr₂ products/observations/lead-state item in this bank's P4 set (only s24/43 Q1(b) asks to name the process for producing lead from molten PbBr₂; MS: electrolysis). Use the stated temperature or observation point to describe the state of lead (Core 4.1.3). |
-| Compare products from concentrated aqueous NaCl and dilute H₂SO₄ with inert electrodes (Core 4.1.3). [May/June 2026 0620/21 Q12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_21.pdf#page=4) (MS B). Predict products from a given dilute or concentrated aqueous halide (Supplement 4.1.10): this bank's P2 has only concentrated NaCl (same Q12) and the dilute NaCl cathode half-equation (s25/22 Q11, MS A), with no dilute-vs-concentrated prediction item. | Give the products at each inert electrode for concentrated aqueous NaCl and dilute H₂SO₄ (Core 4.1.3): concentrated NaCl in s26/41 Q5(a)(vi) (MS: anode chlorine, cathode hydrogen) and m26/42 Q3(d)(ii) (molten sodium / dilute hydrogen / concentrated hydrogen); dilute H₂SO₄ in w25/42 Q4(a)(vi) (MS: hydrogen and oxygen, not assigned to electrodes). For both systems this bank's P4 asks products only, not observations; 4.1.10 also has P4 items s26/41 Q5(a) (dilute NaCl) and w24/43 Q2(b)(i) (concentrated KI). |
-| Identify the electrode products from aqueous CuSO₄ with the stated electrode materials (Supplement 4.1.9): w24/22 Q12 (graphite, MS A), s26/22 Q13 (copper electrodes, MS D), s24/21 Q13 (copper-plating, MS D). | Compare electrolysis of aqueous CuSO₄ with inert or copper electrodes. Say whether the blue colour fades and whether the anode replenishes Cu²⁺ (Supplement 4.1.9): s25/42 Q3(b)(ii)(iv), 3(c)(ii); w24/41 Q3(e)(iii)–(vi); w24/43 Q2(b)(i), 2(c)(i)–(iii). |
-| Select the purpose of electroplating and the electrode positions of the plating metal and object (Core 4.1.6–7): no P2 item in this bank asks the purposes; electrode positions appear in s26/22 Q11 (MS A: aqueous silver nitrate / copper spoon / silver) and s24/21 Q13 (copper-plating a metal object, MS D). | No electroplating item in this bank's P4 set (0 hits across 17 sessions for electroplating / plating / spoon); the electroplating items are in P2 (left column), and s22/43 Q5(b) is outside this bank ◻ (reference only). Content: plating metal as anode, object as cathode, electrolyte containing ions of the plating metal (Core 4.1.7). |
-| Identify the reactants, product and energy output of a hydrogen–oxygen fuel cell (Core 4.2.1): s25/22 Q12 (MS C), s26/21 Q14 (MS A). Also m26/22 Q11 tests the fuel-cell vs petrol advantage comparison (Supplement 4.2.2, MS C). | No item in this bank's P4 set asks for the overall equation 2H₂ + O₂ → 2H₂O (Core 4.2.1, 3.1.4; writing the equation appears only outside this bank, s23/41 Q5(c)(i) ◻). The P4 fuel-cell item w24/41 Q5(a)(i)(ii) asks to name the substance that combines with hydrogen (MS: oxygen) and gives one advantage and one disadvantage (MS: water only / no CO₂ / more efficient; high-pressure storage / hard to store / heavy tanks / fewer filling stations / less efficient), covering point-of-use emissions and storage/supply (Supplement 4.2.2). |
-| Select a half-equation with balanced atoms and total charge and electrons on the correct side (Supplement 4.1.11) | Construct balanced half-equations from the given species, with electron loss at the anode and electron gain at the cathode (Supplement 4.1.11) |
+| Identify the definition of electrolysis, anode/cathode and electrolyte (Core 4.1.1–4.1.2): in this bank P2 only s24/21 Q14 is a concept choice (MS C: ionic compounds are broken down), with no full-definition or label-the-electrodes item | Complete the definition of electrolysis (ionic compound, molten or aqueous, decomposition) (Core 4.1.1): s25/42 Q3(a), w24/43 Q2(a), s24/41 and s24/43 Q3(c)(i) |
+| Predict the two electrode products from a molten binary compound (Core 4.1.5): s25/22 Q10 molten ZnO (MS C), w24/22 Q13 molten NaCl (MS D) | Write the products for molten binary compounds such as PbBr₂, and describe the state of lead using the temperature or observation point given (Core 4.1.3, 4.1.5): the closest P4 item here, s24/43 Q1(b), asks to name the process for producing lead from molten PbBr₂ (MS: electrolysis); w23/42 Q4(b) is a PbCl₂ variant with cathode observation MS "(shiny) grey AND solid", while its anode half-equation belongs to Supplement 4.1.11 |
+| Compare products at inert electrodes for concentrated aqueous NaCl and dilute H₂SO₄ (Core 4.1.3). [May/June 2026 0620/21 Q12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_s26_qp_21.pdf#page=4) (MS B) | Give the products at each inert electrode for concentrated aqueous NaCl and dilute H₂SO₄ (Core 4.1.3): concentrated NaCl in s26/41 Q5(a)(vi) (MS: anode Cl₂, cathode H₂) and m26/42 Q3(d)(ii); dilute H₂SO₄ in w25/42 Q4(a)(vi) (MS: H₂ and O₂, not assigned to electrodes). The P4 items in this bank ask products only, not observations |
+| Apply the product rule: the cathode gives a metal or hydrogen and the anode gives a non-metal other than hydrogen (Core 4.1.4): no standalone concept item in this bank's P2 papers; the rule appears within the molten NaCl/ZnO, concentrated NaCl and dilute H₂SO₄ items; no direct inert-electrode material item in this bank's P2 papers | Identify inert electrode materials and the product classes at each electrode (Core 4.1.2–4.1.4): m26/42 Q3(d)(i) asks for an inert non-metal and an inert metal electrode (MS: graphite, platinum) |
+| Select the purpose of electroplating and the electrode positions of the plating metal and object (Core 4.1.6–4.1.7): no purpose item in this bank's P2 papers; electrode positions appear in s26/22 Q11 (MS A: aqueous silver nitrate / copper spoon / silver) and s24/21 Q13 (copper-plating a metal object, MS D) | Describe the electroplating arrangement: object as cathode, plating metal as anode, electrolyte containing ions of the plating metal (Core 4.1.7). No electroplating item in this bank's 17 P4 papers; s22/43 Q5(b) is outside this bank ◻ (reference only) |
+| Identify the reactants (H₂, O₂), the only chemical product (water) and the energy output (electricity) of a hydrogen–oxygen fuel cell (Core 4.2.1): s25/22 Q12 (MS C), s26/21 Q14 (MS A) | Write the overall reaction of hydrogen with oxygen to form water and state that water is the only chemical product (Core 4.2.1, with 3.1.4): no item in this bank's P4 papers asks for that overall reaction (s23/41 Q5(c)(i) is outside this bank ◻); w24/41 Q5(a)(i) asks to name the substance that combines with hydrogen (MS: oxygen) |
 
-For half-equation practice, see May/June 2025 0620/22 Q11 for selecting an equation and May/June 2024 0620/43 Q3(c)(ii) for writing one.
+> In the table, "this bank" means the 25 past-paper sets available here (6 P2, 1 P3, 17 P4, 1 P6); "not seen" means not detected in this bank, not that the item never appeared or will not appear.
+
+**Paper 1 / Paper 3 (Core) question guide.** The bank has no Paper 1 and only one Paper 3, so Topic 4 types were not checked against it. Core papers assess only 4.1.1–4.1.7 and 4.2.1: the definition and electrode identification; products of molten PbBr₂ and molten binary compounds; products for concentrated aqueous NaCl and dilute H₂SO₄; the rule that the cathode gives a metal or hydrogen and the anode a non-metal other than hydrogen; the purposes and arrangement of electroplating; the reactants, product and energy output of a hydrogen–oxygen fuel cell. Three-part charge transfer, the CuSO₄ system, dilute/concentrated halide comparisons, half-equations and the fuel-cell vs petrol-engine comparison are all Supplement.
 
 ---
 
@@ -397,10 +417,10 @@ For half-equation practice, see May/June 2025 0620/22 Q11 for selecting an equat
 ---
 ## Appendix: Key Experimental Procedures for Electrochemistry
 
-### A. Electrolysis of Copper(II) Sulfate Solution
-*Syllabus No separate clause: practical extension (AO3)*
+### A. Electrolysis of Copper(II) Sulfate Solution (Supplement extension)
+*Syllabus Supplement 4.1.9 + AO3 practical (not required for Core)*
 
-**AO3 — Aim and scope.** Observe this specified graphite/CuSO₄ system in a teacher-approved beaker, electrode and DC arrangement. A single run cannot establish every discharge rule. With observation apparatus only, report the visible changes. If gas identification is part of the plan, also provide a school-approved separate sampling arrangement (anode-only collection opening and a separate sample container). Do not test a sample next to the live apparatus.
+**Supplement extension (not required for Core) — Aim and scope.** This practical uses aqueous CuSO₄, the Supplement 4.1.9 system; Core 4.1.3 specifies only molten PbBr₂, concentrated aqueous NaCl and dilute H₂SO₄. The corresponding section in the full edition is Appendix A of `supplement/IG_CHEM_CAIE4_en.md`. Observe this specified graphite/CuSO₄ system in a teacher-approved beaker, electrode and DC arrangement. A single run cannot establish every discharge rule. With observation apparatus only, report the visible changes. If gas identification is part of the plan, also provide a school-approved separate sampling arrangement (anode-only collection opening and a separate sample container). Do not test a sample next to the live apparatus.
 
 | Item | Observation | Interpretation |
 |---|---|---|
@@ -408,7 +428,7 @@ For half-equation practice, see May/June 2025 0620/22 Q11 for selecting an equat
 | Anode | Bubbles | Observation alone does not identify the gas |
 | Separate anode sample, if an approved sampling setup is provided | A glowing splint relights | Oxygen is present |
 
-Compare with the copper electrode case in §4.1.7: changing the anode in a comparison tests a different question from observing just one arrangement.
+Compare with the copper electrode case in §4.1.7 of the full edition: changing the anode in a comparison tests a different question from observing just one arrangement.
 
 ### B. Electrolysis of Water (Dilute Sulfuric Acid)
 *Syllabus No separate clause: practical extension (AO3)*
