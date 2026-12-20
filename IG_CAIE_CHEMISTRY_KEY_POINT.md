@@ -115,7 +115,7 @@
 - [ ] ⓔ 根据数据计算实验式与分子式 —— calculate empirical and molecular formulae from data (3.3.7)
 - [ ] ⓔ 计算百分比产率、质量百分比组成与百分比纯度 —— calculate percentage yield, percentage composition by mass and percentage purity (3.3.8)
 - [ ] ⓘ 由名称写化学式（-ide / -ate 等命名辅助；写考纲点名物质属 Core 3.1.1）—— writing formulae from names (naming aid; named substances are Core 3.1.1)
-- [ ] ⓘ 结晶水合物计算与恒重（概念在 7.3.4，用 3.3.7 的摩尔比应用）—— hydrate calculations and constant mass (concept in 7.3.4, applied with mole ratios in 3.3.7)
+- [ ] ⓘ 结晶水合物计算与恒重（概念在 7.3.5，用 3.3.7 的摩尔比应用）—— hydrate calculations and constant mass (concept in 7.3.5, applied with mole ratios in 3.3.7)
 
 ---
 
@@ -147,45 +147,68 @@
 
 ## Topic 5: Chemical Energetics — 化学能量学
 
-- [ ] ⓒ 放热反应与吸热反应的定义与实例 —— definitions and examples of exothermic and endothermic reactions
-- [ ] ⓒ 能级图：反应物 / 产物能量、ΔH 标注 —— energy level diagrams: reactant/product energies, labelling ΔH
-- [ ] ⓒ 活化能定义及在能级图中的标注 —— activation energy and its labelling on energy level diagrams
-- [ ] ⓒ 键断裂吸热、键形成放热 —— bond breaking is endothermic, bond forming is exothermic
-- [ ] ⓔ 用键能计算反应焓变 ΔH —— calculating ΔH from bond energies
-- [ ] ⓒ 中和反应放热的实验测量 —— measuring the temperature change in a neutralisation reaction
-- [ ] ⓒ 能量变化实验（燃烧、置换）—— energy change experiments (combustion, displacement)
+> 对应 0620（2026–2028）§5.1 的 8 条学习目标（Core 5.1.1–5.1.3；Supplement 5.1.4–5.1.8）。正文见 `supplement/IG_CHEM_CAIE5`（完整版）与 `core/IG_CHEM_CAIE5`（Core 版）。
+> Covers the 8 learning outcomes of 0620 (2026–2028) §5.1 (Core 5.1.1–5.1.3; Supplement 5.1.4–5.1.8). Text: `supplement/IG_CHEM_CAIE5` (full edition) and `core/IG_CHEM_CAIE5` (Core edition).
+
+### Exothermic and endothermic reactions — 放热反应与吸热反应
+- [ ] ⓒ 放热反应向周围环境传递热能，使环境温度升高 —— state that an exothermic reaction transfers thermal energy to the surroundings leading to an increase in the temperature of the surroundings (5.1.1)
+- [ ] ⓒ 吸热反应从周围环境吸收热能，使环境温度降低 —— state that an endothermic reaction takes in thermal energy from the surroundings leading to a decrease in the temperature of the surroundings (5.1.2)
+- [ ] ⓒ 解读放热反应与吸热反应的反应途径图 —— interpret reaction pathway diagrams showing exothermic and endothermic reactions (5.1.3)
+- [ ] ⓔ 焓变 ΔH：反应过程中转移的热能；放热为负、吸热为正 —— enthalpy change ΔH as the thermal energy transferred during a reaction; negative for exothermic, positive for endothermic (5.1.4)
+- [ ] ⓔ 活化能 Ea 的定义：碰撞粒子发生反应必须具有的最低能量 —— define activation energy Ea as the minimum energy that colliding particles must have to react (5.1.5)
+- [ ] ⓔ 根据题给信息画出并标注反应途径图：反应物、生成物、ΔH、Ea —— draw and label reaction pathway diagrams from given information: reactants, products, ΔH, Ea (5.1.6)
+- [ ] ⓔ 断键吸热、成键放热，并据此解释反应的焓变 —— state that bond breaking is endothermic and bond making is exothermic, and explain enthalpy change in terms of them (5.1.7)
+- [ ] ⓔ 用键能计算反应的焓变（含配平系数、反求未知键能）—— calculate the enthalpy change of a reaction using bond energies, including balancing coefficients and finding an unknown bond energy (5.1.8)
+- [ ] ⓘ 能量变化的应用（燃烧、中和、光合作用、热分解等；拓展，非考纲条款）—— applications of energy changes (combustion, neutralisation, photosynthesis, thermal decomposition; extension, not a clause)
 
 ---
 
 ## Topic 6: Chemical Reactions — 化学反应
 
-### Physical vs Chemical Change — 物理与化学变化
-- [ ] ⓒ 物理变化与化学变化的区别 —— difference between physical and chemical changes
+> 对应 0620（2026–2028）§6.1–6.4 的 33 条学习目标（Core 12 条：6.1.1、6.2.1–6.2.4、6.3.1–6.3.2、6.4.1–6.4.5；Supplement 21 条：6.2.5–6.2.8、6.3.3–6.3.11、6.4.6–6.4.13）。正文见 `supplement/IG_CHEM_CAIE6`（完整版）与 `core/IG_CHEM_CAIE6`（Core 版）。
+> Covers the 33 learning outcomes of 0620 (2026–2028) §§6.1–6.4 (Core 12; Supplement 21). Text: `supplement/IG_CHEM_CAIE6` (full edition) and `core/IG_CHEM_CAIE6` (Core edition).
 
-### Rate of Reaction — 反应速率
-- [ ] ⓒ 反应速率的定义 —— definition of rate of reaction
-- [ ] ⓒ 影响速率的五因素：温度、浓度、压强（气体）、表面积、催化剂 —— five factors: temperature, concentration, pressure (gas), surface area, catalyst
-- [ ] ⓒ 测速方法：质量损失、气体体积、浊度 / 颜色、消失十字 —— methods: mass loss, gas volume, turbidity/colour, disappearing cross
-- [ ] ⓒ 速率曲线的解读（斜率 = 速率，水平 = 反应结束）—— interpreting rate curves (slope = rate, horizontal = reaction finished)
-- [ ] ⓔ 碰撞理论：有效碰撞、活化能 —— collision theory: effective collisions, activation energy
-- [ ] ⓔ 用碰撞理论解释各因素的影响 —— explaining each factor using collision theory
-- [ ] ⓒ 催化剂的定义 —— definition of a catalyst
-- [ ] ⓒ 催化剂不改变平衡、不消耗 —— a catalyst does not change equilibrium and is not consumed
+### Physical and chemical changes — 物理变化与化学变化
+- [ ] ⓒ 识别物理变化与化学变化，并描述两者的区别（是否生成新物质）—— identify physical and chemical changes and describe the differences between them (6.1.1)
 
-### Reversible Reactions & Equilibrium — 可逆反应与平衡
-- [ ] ⓒ 可逆反应的定义与 ⇌ 符号 —— definition of reversible reaction and the ⇌ symbol
-- [ ] ⓒ 动态平衡：封闭体系、正逆速率相等、浓度恒定 —— dynamic equilibrium: closed system, equal forward/reverse rates, constant concentrations
-- [ ] ⓔ 勒夏特列原理：温度、压强、浓度对平衡的影响 —— Le Chatelier's principle: effects of temperature, pressure and concentration
-- [ ] ⓒ 哈伯法合成氨：条件（450°C、约 200 atm、铁催化剂）、原料（N₂、H₂）、产物分离 —— Haber process: conditions, reactants, product removal
-- [ ] ⓒ 接触法制硫酸：条件（450°C、V₂O₅ 催化剂、常压）、三步反应 —— Contact process: conditions and the three stages
-- [ ] ⓔ 工业条件选择的权衡（速率 vs 产率）—— compromise between rate and yield in industry
+### Rate of reaction — 反应速率
+- [ ] ⓒ 描述浓度（溶液）、压强（气体）、固体表面积、温度、加入或移除催化剂（含酶）对反应速率的影响 —— describe the effect on rate of changing concentration, pressure of gases, surface area of solids, temperature, and adding or removing a catalyst including enzymes (6.2.1)
+- [ ] ⓒ 催化剂加快速率，且反应结束时保持不变 —— state that a catalyst increases the rate and is unchanged at the end of the reaction (6.2.2)
+- [ ] ⓒ 描述研究速率的实验方法（如反应物或产物的质量变化、气体生成）—— describe practical methods for investigating rate, including change in mass and formation of a gas (6.2.3)
+- [ ] ⓒ 解读速率实验数据与图像（斜率、切线、平台）—— interpret data and graphs from rate experiments (6.2.4)
+- [ ] ⓔ 碰撞理论：单位体积粒子数、碰撞频率、粒子动能、活化能 Ea —— collision theory: particles per unit volume, collision frequency, kinetic energy, activation energy Ea (6.2.5)
+- [ ] ⓔ 用碰撞理论解释浓度、压强、表面积、温度、催化剂（含酶）对速率的影响 —— explain these effects using collision theory (6.2.6)
+- [ ] ⓔ 催化剂降低反应活化能 Ea —— state that a catalyst decreases Ea (6.2.7)
+- [ ] ⓔ 评价研究速率的实验方法（含优缺点与改进）—— evaluate practical methods for investigating rate (6.2.8)
+
+### Reversible reactions and equilibrium — 可逆反应与平衡
+- [ ] ⓒ 有些化学反应可逆，用符号 ⇌ 表示 —— state that some reactions are reversible, shown by ⇌ (6.3.1)
+- [ ] ⓒ 改变条件可改变可逆反应方向：水合 CuSO₄/CoCl₂ 受热、无水物加水（仅限这两种）—— changing conditions changes the direction: heat on hydrated compounds, water on anhydrous compounds, limited to copper(II) sulfate and cobalt(II) chloride (6.3.2)
+- [ ] ⓔ 封闭体系中正逆反应速率相等、反应物与产物浓度不变时达到平衡 —— in a closed system equilibrium is reached when forward and reverse rates are equal and concentrations are no longer changing (6.3.3)
+- [ ] ⓔ 用所给信息预测并解释温度、压强、浓度、催化剂对平衡位置的影响（Le Chatelier）—— predict and explain the effect on equilibrium position of temperature, pressure, concentration and catalyst, using information provided (6.3.4)
+- [ ] ⓔ 哈伯法合成氨方程式：N₂(g) + 3H₂(g) ⇌ 2NH₃(g) —— symbol equation for ammonia production: N₂(g) + 3H₂(g) ⇌ 2NH₃(g) (6.3.5)
+- [ ] ⓔ 哈伯法原料来源：H₂ 来自甲烷，N₂ 来自空气 —— sources of hydrogen (methane) and nitrogen (air) (6.3.6)
+- [ ] ⓔ 哈伯法典型条件：450 °C、20 000 kPa（200 atm）、铁催化剂 —— typical conditions: 450 °C, 20 000 kPa / 200 atm, iron catalyst (6.3.7)
+- [ ] ⓔ 接触法方程式：2SO₂(g) + O₂(g) ⇌ 2SO₃(g) —— symbol equation for SO₂ to SO₃: 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) (6.3.8)
+- [ ] ⓔ 接触法 SO₂ 来源（燃烧硫或焙烧硫化物矿石）与 O₂ 来源（空气）—— sources of SO₂ (burning sulfur or roasting sulfide ores) and oxygen (air) (6.3.9)
+- [ ] ⓔ 接触法典型条件：450 °C、200 kPa（2 atm）、五氧化二钒 V₂O₅ 催化剂 —— typical conditions: 450 °C, 200 kPa / 2 atm, vanadium(V) oxide catalyst (6.3.10)
+- [ ] ⓔ 从速率与平衡位置解释为何采用这些条件（含安全与经济性）—— explain, in terms of rate and equilibrium position, why these conditions are used, including safety and economics (6.3.11)
 
 ### Redox — 氧化还原
-- [ ] ⓒ 氧化 / 还原的三重定义：得失氧、得失氢、得失电子 —— three definitions of oxidation/reduction (oxygen, hydrogen, electron)
-- [ ] ⓒ 氧化剂与还原剂的定义与识别 —— definition and identification of oxidising and reducing agents
-- [ ] ⓔ 氧化数的规则 —— rules for assigning oxidation numbers
-- [ ] ⓔ 用氧化数判断氧化还原及氧化剂还原剂 —— using oxidation numbers to identify redox reactions and agents
-- [ ] ⓒ 置换反应中的氧化还原 —— redox in displacement reactions
+- [ ] ⓒ 用罗马数字表示化合物中某元素的氧化数（如 iron(II)、potassium manganate(VII)）—— use a Roman numeral to indicate the oxidation number of an element in a compound (6.4.1)
+- [ ] ⓒ 定义氧化还原反应同时包含氧化与还原 —— define redox reactions as simultaneous oxidation and reduction (6.4.2)
+- [ ] ⓒ 定义氧化为获得氧、还原为失去氧 —— define oxidation as gain of oxygen and reduction as loss of oxygen (6.4.3)
+- [ ] ⓒ 通过氧的获得与失去识别氧化还原反应 —— identify redox reactions as involving gain and loss of oxygen (6.4.4)
+- [ ] ⓒ 在氧化还原反应中识别氧化与还原 —— identify oxidation and reduction in redox reactions (6.4.5)
+- [ ] ⓔ 以电子计定义氧化：失去电子 / 氧化数升高 —— define oxidation in terms of loss of electrons / increase in oxidation number (6.4.6)
+- [ ] ⓔ 以电子计定义还原：获得电子 / 氧化数降低 —— define reduction in terms of gain of electrons / decrease in oxidation number (6.4.7)
+- [ ] ⓔ 通过电子的获得与失去识别氧化还原反应 —— identify redox reactions as involving gain and loss of electrons (6.4.8)
+- [ ] ⓔ 用氧化数变化识别氧化还原：单质为 0、单原子离子为电荷、化合物代数和为 0、多原子离子代数和为离子电荷 —— identify redox by oxidation-number changes using the four rules (6.4.9)
+- [ ] ⓔ 通过酸化 KMnO₄ 水溶液或 KI 水溶液的颜色变化识别氧化还原 —— identify redox by colour changes with acidified aqueous KMnO₄ or aqueous KI (6.4.10)
+- [ ] ⓔ 定义氧化剂：使另一物质氧化、自身被还原 —— define an oxidising agent: oxidises another substance and is itself reduced (6.4.11)
+- [ ] ⓔ 定义还原剂：使另一物质还原、自身被氧化 —— define a reducing agent: reduces another substance and is itself oxidised (6.4.12)
+- [ ] ⓔ 在氧化还原反应中识别氧化剂与还原剂 —— identify oxidising and reducing agents in redox reactions (6.4.13)
+- [ ] ⓘ 拓展：酶的最适温度/pH 与锁钥模型、催化剂选择性、氧化数优先级规则（氧 −2、氢 +1 等）、工业催化剂细节（选读，非考纲条款）—— extensions: enzyme optimum pH and lock-and-key models, catalyst selectivity, priority rules for oxidation numbers, industrial catalyst details (optional background)
 
 ---
 

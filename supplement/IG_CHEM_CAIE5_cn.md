@@ -1,4 +1,18 @@
-# Topic 5: Chemical Energetics — 化学能量学（深度扩展版）
+# Topic 5: Chemical Energetics — 化学能量学（深度扩展版 · 完整版）
+
+> **小节号与考纲条款对照：** 本笔记的小节号为内部编号，按内容顺序编排，不一定等于考纲条款号；每节标题下的斜体标注也给出对应条款。Core 与 Supplement 的划分以 0620（2026–2028）考纲为准（Core 5.1.1–5.1.3；Supplement 5.1.4–5.1.8）。
+>
+> | 本节 | 考纲条款 |
+> |---|---|
+> | 5.1 开头（热能传递与温度判断） | 5.1.1–5.1.2（Core） |
+> | 5.1.1 | 无独立条款（理解：化学键中的势能） |
+> | 5.2.1 | 5.1.4（Supp） |
+> | 5.3.1–5.3.3 | 5.1.3（Core）+ 5.1.6（Supp，画图与标注） |
+> | 5.4.1 | 5.1.5（Supp） |
+> | 5.4.2–5.4.3 | 5.1.5 / 5.1.7 的原理解释、催化剂拓展（非独立条款） |
+> | 5.5.1–5.5.5 | 5.1.7–5.1.8（Supp） |
+> | 5.6 | 选读应用（无条款） |
+> | 5.7 | 章末总结 |
 
 ---
 
@@ -12,7 +26,18 @@
 
 ## 5.1 能量的本质与化学反应中的能量转化 (The Nature of Energy in Chemical Reactions)
 
-**先从温度判断。** 反应杯中的混合液由 21°C 升至 28°C，说明反应向周围传递热能，是放热反应。若由 21°C 降至 16°C，说明反应从周围吸收热能，是吸热反应。作答时写清热能传递方向。
+**考纲陈述（Core 5.1.1–5.1.2）。** **放热反应**向周围环境传递热能，使环境温度**升高**；**吸热反应**从周围环境吸收热能，使环境温度**降低**。作答时写清热能传递方向和温度变化。
+**Syllabus statements (Core 5.1.1–5.1.2).** An **exothermic reaction** transfers thermal energy to the surroundings, leading to an **increase** in the temperature of the surroundings. An **endothermic reaction** takes in thermal energy from the surroundings, leading to a **decrease** in the temperature of the surroundings.
+
+**先从温度判断。** 反应杯中的混合液由 21°C 升至 28°C，说明反应向周围传递热能，是放热反应。若由 21°C 降至 16°C，说明反应从周围吸收热能，是吸热反应。
+
+**Core 自测 / Practice.** 把镁条加入稀盐酸，烧杯外壁发热，溶液温度由 20°C 升至 35°C。(a) 判断该反应放热还是吸热；(b) 用热能传递方向解释温度变化；(c) 若另一反应使溶液温度由 20°C 降至 12°C，判断反应类型并说明环境温度变化。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 放热反应。(b) 反应向周围环境传递热能，使环境温度（溶液温度）升高。(c) 吸热反应；反应从周围环境吸收热能，使环境温度降低。</p>
+<p>(a) Exothermic. (b) The reaction transfers thermal energy to the surroundings, so the temperature of the surroundings (the solution) increases. (c) Endothermic; the reaction takes in thermal energy from the surroundings, so the temperature of the surroundings decreases.</p>
+</details>
 
 ### 5.1.1 化学能：隐藏于化学键中的势能 (Chemical Energy: Potential Energy Hidden in Chemical Bonds)
 *考纲 无独立条款：理解性内容*
@@ -61,6 +86,14 @@ The sign convention requires emphasis on **physical intuition**:
 | Energy flow | System → Surroundings | Surroundings → System |
 | Surroundings temperature change | Increases | Decreases |
 | Enthalpy relationship | $H_{\text{products}} < H_{\text{reactants}}$ | $H_{\text{products}} > H_{\text{reactants}}$ |
+
+**Supplement 自测 / Practice.** 某反应使环境温度升高。写出：(a) 该反应的 $\Delta H$ 符号；(b) 热能传递方向；(c) 用一句话说明符号与能量流向为何一致。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 负值（$\Delta H < 0$）。(b) 系统（反应）→ 环境。(c) 放热反应向环境传递热能，系统的焓减小，所以 $\Delta H$ 为负。</p>
+<p>(a) Negative ($\Delta H < 0$). (b) System (reaction) → surroundings. (c) An exothermic reaction transfers thermal energy to the surroundings, so the enthalpy of the system decreases and $\Delta H$ is negative.</p>
+</details>
 
 ## 5.3 反应途径图（Reaction Pathway Diagrams）
 
@@ -148,6 +181,14 @@ $$E_a = E_{\text{top of the barrier}} - E_{\text{reactants}}$$
 **Further explanation (extension)**: in terms of kinetic energy, it is the minimum kinetic energy that reactant molecules must possess for an effective collision — the energy difference from the reactant level to the top of the barrier in a pathway diagram. Use the syllabus wording above when asked to define the term.
 
 **同一反应路径的逆向计算。** 逆反应从原生成物水平出发，峰顶仍在同一高度。因此 ΔH(逆) = −ΔH(正)，Eₐ(逆) = Eₐ(正) − ΔH(正)。上例的逆反应 ΔH 为 +35 kJ/mol，Eₐ 为 90 − (−35) = +125 kJ/mol。若题目要求带符号，两个值都写出正号。真题参照 0620/42 Feb–Mar 2026 Q4(c)(ii)。
+
+**Supplement 自测 / Practice.** 用考纲原句写出活化能 $E_a$ 的定义，并说明在反应途径图上它是哪两个能级之间的能量差。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>活化能是碰撞粒子发生反应所需的最低能量；在反应途径图上，它是从反应物能级到能垒最高点（峰顶）的能量差。</p>
+<p>Activation energy is the minimum energy that colliding particles must have to react. On a pathway diagram it is the energy difference from the reactant level to the top of the energy barrier (peak).</p>
+</details>
 
 ### 5.4.2 为什么需要活化能？ (Why is Activation Energy Necessary?)
 *考纲 5.1.5 / 5.1.7（Supplement）*
@@ -319,6 +360,15 @@ $\Delta H < 0$, so this reaction is **exothermic**.
 Count every bond shown in the displayed structure before multiplying by (or applying) the balancing coefficients — do not just look at the molecular formula.
 
 **反求一种键能。** H₂(g) + Br₂(g) → 2HBr(g)，取 ΔH = −103 kJ/mol、E(H–H) = 436 kJ/mol、E(Br–Br) = 193 kJ/mol。按配平方程，断一份 H–H 和一份 Br–Br，吸收 629 kJ；成键释放量为 629 − (−103) = 732 kJ。生成两份 H–Br 键，因此该键能是 732 ÷ 2 = **366 kJ/mol**。这里的 732 kJ 是按方程所写比例完全反应时的能量释放量。
+
+**Supplement 自测 / Practice.** (a) 用断键吸热、成键放热解释为什么 $\text{H}_2 + \text{Cl}_2 \rightarrow 2\text{HCl}$ 是放热反应（$E(\text{H–H}) = 436$、$E(\text{Cl–Cl}) = 243$、$E(\text{H–Cl}) = 431$ kJ/mol）。(b) 已知 $E(\text{N}\equiv\text{N}) = 946$、$E(\text{H–H}) = 436$、$E(\text{N–H}) = 391$ kJ/mol，用键能计算 $\text{N}_2 + 3\text{H}_2 \rightarrow 2\text{NH}_3$ 的 $\Delta H$。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 断键吸收 $436 + 243 = 679$ kJ；成键释放 $2 \times 431 = 862$ kJ。成键释放的能量大于断键吸收的能量，净释放 $183$ kJ，故为放热反应，$\Delta H = -183$ kJ/mol。</p>
+<p>(b) 断键吸收 $946 + 3 \times 436 = 2254$ kJ；成键释放 $2 \times 3 \times 391 = 2346$ kJ；$\Delta H = 2254 - 2346 = -92$ kJ/mol（放热）。</p>
+<p>(a) Bond breaking absorbs 436 + 243 = 679 kJ; bond forming releases 2 × 431 = 862 kJ. More energy is released than absorbed, so the reaction is exothermic with ΔH = −183 kJ/mol. (b) Bonds broken: 946 + 3 × 436 = 2254 kJ; bonds formed: 2 × 3 × 391 = 2346 kJ; ΔH = 2254 − 2346 = −92 kJ/mol (exothermic).</p>
+</details>
 
 ## 5.6 选读 · 能量变化的应用 (The Macroscopic Impact and Applications of Energy Change)
 

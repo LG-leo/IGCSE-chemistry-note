@@ -448,7 +448,7 @@ $$\text{实验式} = \text{MgO}$$
 | 镁与空气中的 N₂ 形成氮化物 | 与等量 Mg 完全成 MgO 的预期相比增重较少，且增重包含氮，不能全归给 O；按全是 MgO 算，表观 Mg:O 偏高 | 把氮化物列为方法限制，不把增重当实测氧含量 |
 | 反应不完全 | 未反应的 Mg 增重少，表观 Mg:O 偏高 | 按指导反复加热、冷却、称量至恒重 |
 
-### B. 水合硫酸铜中结晶水含量的测定（Supplement 3.3.7 + 7.3.4 应用）
+### B. 水合硫酸铜中结晶水含量的测定（Supplement 3.3.7 + 7.3.5 应用）
 
 **结晶水（water of crystallisation）**是水合盐晶体结构中的水分子。$\text{CuSO}_4 \cdot x\text{H}_2\text{O}$ 中的 $x$ 表示每个 CuSO₄ 式单位对应的水分子数。完全失去结晶水后得到无水 CuSO₄。[下例 / Worked calculation](#hydrate-calculation) 用失去的水与无水盐的物质的量之比求 $x$，假定失去的质量均为水。
 In the hydrated salt, $x$ is the number of water molecules per CuSO₄ formula unit. The calculation divides the amount of water lost by the amount of anhydrous CuSO₄.

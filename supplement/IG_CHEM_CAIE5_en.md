@@ -1,4 +1,18 @@
-# Topic 5: Chemical Energetics — Deep Extended Edition
+# Topic 5: Chemical Energetics — Deep Extended Edition (Full Edition)
+
+> **Section-to-syllabus map:** Section numbers in these notes are internal labels in content order and do not always match the syllabus clause numbers; the italic label under each heading also gives the clauses covered. Core/Supplement status follows the 0620 (2026–2028) syllabus (Core 5.1.1–5.1.3; Supplement 5.1.4–5.1.8).
+>
+> | Section | Syllabus clause |
+> |---|---|
+> | 5.1 opening (thermal energy transfer and temperature) | 5.1.1–5.1.2 (Core) |
+> | 5.1.1 | No separate clause (background: potential energy in bonds) |
+> | 5.2.1 | 5.1.4 (Supp) |
+> | 5.3.1–5.3.3 | 5.1.3 (Core) + 5.1.6 (Supp, drawing and labelling) |
+> | 5.4.1 | 5.1.5 (Supp) |
+> | 5.4.2–5.4.3 | Explanation of 5.1.5/5.1.7, catalyst extension (no separate clause) |
+> | 5.5.1–5.5.5 | 5.1.7–5.1.8 (Supp) |
+> | 5.6 | Optional applications (no clause) |
+> | 5.7 | Chapter summary |
 
 ---
 
@@ -12,7 +26,16 @@
 
 ## 5.1 The Nature of Energy in Chemical Reactions
 
-**Start with the temperature change.** If the mixture in a reaction cup warms from 21°C to 28°C, the reaction transfers thermal energy to its surroundings and is exothermic. A fall from 21°C to 16°C shows that the reaction takes in thermal energy from its surroundings and is endothermic. State the direction of energy transfer in your answer.
+**Syllabus statements (Core 5.1.1–5.1.2).** An **exothermic reaction** transfers thermal energy to the surroundings, leading to an **increase** in the temperature of the surroundings. An **endothermic reaction** takes in thermal energy from the surroundings, leading to a **decrease** in the temperature of the surroundings.
+
+**Start with the temperature change.** If the mixture in a reaction cup warms from 21°C to 28°C, the reaction transfers thermal energy to its surroundings and is exothermic. A fall from 21°C to 16°C shows that the reaction takes in thermal energy from its surroundings and is endothermic.
+
+**Core practice.** Magnesium ribbon is added to dilute hydrochloric acid; the outside of the beaker becomes warm and the solution temperature rises from 20°C to 35°C. (a) State whether the reaction is exothermic or endothermic. (b) Explain the temperature change in terms of the direction of thermal energy transfer. (c) Another reaction lowers the solution temperature from 20°C to 12°C. Identify the reaction type and state how the temperature of the surroundings changes.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Exothermic. (b) The reaction transfers thermal energy to the surroundings, so the temperature of the surroundings (the solution) increases. (c) Endothermic; the reaction takes in thermal energy from the surroundings, so the temperature of the surroundings decreases.</p>
+</details>
 
 ### 5.1.1 Chemical Energy: Potential Energy Hidden in Chemical Bonds
 *Syllabus No separate clause: background understanding*
@@ -57,6 +80,13 @@ The sign convention requires emphasis on **physical intuition**:
 | Energy flow | System → Surroundings | Surroundings → System |
 | Surroundings temperature change | Increases | Decreases |
 | Enthalpy relationship | $H_{\text{products}} < H_{\text{reactants}}$ | $H_{\text{products}} > H_{\text{reactants}}$ |
+
+**Supplement practice.** A reaction raises the temperature of its surroundings. Write (a) the sign of $\Delta H$, (b) the direction of thermal energy transfer, and (c) one sentence explaining why the sign matches this direction.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Negative ($\Delta H < 0$). (b) System (reaction) → surroundings. (c) An exothermic reaction transfers thermal energy to the surroundings, so the enthalpy of the system decreases and $\Delta H$ is negative.</p>
+</details>
 
 ---
 
@@ -136,6 +166,13 @@ $$E_a = E_{\text{top of the barrier}} - E_{\text{reactants}}$$
 **Further explanation (extension)**: in terms of kinetic energy, it is the minimum kinetic energy that reactant molecules must possess for an effective collision — the energy difference from the reactant level to the top of the barrier in a pathway diagram. Use the syllabus wording above when asked to define the term.
 
 **Use the same profile in reverse.** The reverse reaction starts at the original product level and climbs to the same peak. Hence ΔH(reverse) = −ΔH(forward) and Eₐ(reverse) = Eₐ(forward) − ΔH(forward). In the diagram exercise above, reverse ΔH is +35 kJ/mol and reverse Eₐ is 90 − (−35) = +125 kJ/mol. Include both plus signs when asked for signed values. See 0620/42 Feb–Mar 2026 Q4(c)(ii).
+
+**Supplement practice.** Define activation energy $E_a$ using the syllabus wording, and state which two energy levels on a pathway diagram it is measured between.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Activation energy is the minimum energy that colliding particles must have to react. On a pathway diagram it is the energy difference from the reactant level to the top of the energy barrier (peak).</p>
+</details>
 
 ### 5.4.2 Why is Activation Energy Necessary?
 *Syllabus 5.1.5 / 5.1.7 (Supplement)*
@@ -283,6 +320,14 @@ $\Delta H < 0$, so this reaction is **exothermic**.
 Count every bond shown in the displayed structure before multiplying by (or applying) the balancing coefficients — do not just look at the molecular formula.
 
 **Work backwards to find a bond energy.** For H₂(g) + Br₂(g) → 2HBr(g), take ΔH = −103 kJ/mol, E(H–H) = 436 kJ/mol and E(Br–Br) = 193 kJ/mol. For the amounts in the equation, breaking one mole each of H–H and Br–Br requires 629 kJ. Bond formation releases 629 − (−103) = 732 kJ. Two moles of H–Br bonds form, so E(H–Br) = 732 ÷ 2 = **366 kJ/mol**. Here 732 kJ is the energy released when the equation reacts completely in the proportions written.
+
+**Supplement practice.** (a) Use bond breaking and bond making to explain why $\text{H}_2 + \text{Cl}_2 \rightarrow 2\text{HCl}$ is exothermic ($E(\text{H–H}) = 436$, $E(\text{Cl–Cl}) = 243$, $E(\text{H–Cl}) = 431$ kJ/mol). (b) Given $E(\text{N}\equiv\text{N}) = 946$, $E(\text{H–H}) = 436$ and $E(\text{N–H}) = 391$ kJ/mol, calculate $\Delta H$ for $\text{N}_2 + 3\text{H}_2 \rightarrow 2\text{NH}_3$.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Bond breaking absorbs 436 + 243 = 679 kJ; bond forming releases 2 × 431 = 862 kJ. More energy is released than absorbed, so the reaction is exothermic with ΔH = −183 kJ/mol.</p>
+<p>(b) Bonds broken: 946 + 3 × 436 = 2254 kJ; bonds formed: 2 × 3 × 391 = 2346 kJ; ΔH = 2254 − 2346 = −92 kJ/mol (exothermic).</p>
+</details>
 
 ---
 

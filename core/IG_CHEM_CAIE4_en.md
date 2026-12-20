@@ -274,6 +274,19 @@ Dilute sulfuric acid provides mobile ions. Sulfuric acid is not consumed overall
 
 ---
 
+**Core practice｜Products and observations for the three specified systems.** Use inert electrodes in every case. Complete the table with the product at each electrode and the most obvious visible change.
+
+| Electrolyte | Cathode product | Anode product | Visible change |
+|---|---|---|---|
+| Molten PbBr₂ | … | … | … |
+| Concentrated aqueous NaCl | … | … | … |
+| Dilute H₂SO₄ | … | … | … |
+
+<details class="note">
+<summary>Answer</summary>
+<p>Molten PbBr₂: lead at the cathode (liquid, grey solid after cooling), bromine at the anode; red-brown toxic gas at the anode. Concentrated aqueous NaCl: hydrogen at the cathode, chlorine at the anode; bubbles at both electrodes, and the yellow-green gas at the anode bleaches damp litmus paper. Dilute H₂SO₄: hydrogen at the cathode, oxygen at the anode; colourless bubbles at both electrodes.</p>
+</details>
+
 ### 4.1.8 The Complete Theory of Electroplating
 *Syllabus 4.1.6, 4.1.7 (Core)*
 

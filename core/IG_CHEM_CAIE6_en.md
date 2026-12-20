@@ -1,4 +1,17 @@
-# TOPIC 6 — Chemical Reactions (Deep Expansion)
+# TOPIC 6 — Chemical Reactions — Core Essentials
+
+> **Scope:** This file shares its internal section numbers with the full edition (`supplement/IG_CHEM_CAIE6_en.md`) and includes only the **Core** outcomes of the 0620 (2026–2028) syllabus (6.1.1, 6.2.1–6.2.4, 6.3.1–6.3.2, 6.4.1–6.4.5). The omitted sections — §6.2.1 (collision theory, 6.2.5), §6.2.2 (explaining each factor with collision theory, 6.2.6–6.2.7), §6.3.2 (dynamic equilibrium, 6.3.3), §6.3.3 (Le Chatelier, 6.3.4), §6.3.4–6.3.5 (Haber process, Contact process, industrial catalysts, 6.3.5–6.3.11), §6.4.3 (electron definitions, 6.4.6–6.4.8), §6.4.4 (oxidising and reducing agents, 6.4.11–6.4.13) and §6.4.5 (KMnO₄/KI colour changes, 6.4.10) — are all Supplement. Gaps in numbering do not mean missing content; see the full edition.
+>
+> **Section-to-syllabus map:**
+>
+> | Section | Syllabus clause |
+> |---|---|
+> | 6.1 | 6.1.1 (Core) |
+> | 6.2 opening | 6.2.1–6.2.2 (Core) |
+> | 6.2.3–6.2.4 (including 6.2.3.1) | 6.2.3–6.2.4 (Core) |
+> | 6.3.1 | 6.3.1–6.3.2 (Core) |
+> | 6.4.1 | 6.4.2–6.4.5 (Core) |
+> | 6.4.2 | 6.4.1 (Core) |
 
 ---
 
@@ -6,7 +19,7 @@
 
 1. **Core · Identify the change and describe the data.** Look for a new substance, read the graph axes, and compare initial steepness and final readings separately. Use colour observations for the reversible hydration examples and follow oxygen gain or loss in a simple redox reaction.
 
-**Note on numbering.** The section numbers in these notes are internal numbering, not syllabus clause numbers; the syllabus clauses covered by each section are given in the italic syllabus label below its heading.
+> The syllabus clauses for each section are given in the map above and in the italic label under each heading; the full explanations are in `supplement/IG_CHEM_CAIE6_en.md`.
 
 ## 6.1 Physical and Chemical Changes
 
@@ -14,11 +27,27 @@
 
 Use observations, including bubbles or a temperature change, to identify what happened. Bubbles in boiling water contain water vapour, still H₂O. In the acid–carbonate reaction, limewater identifies the new substance carbon dioxide. Some chemical reactions are reversible.
 
+**Core · Describe the differences between physical and chemical changes (6.1.1).** The test is **whether a new substance forms**, and hence whether the products have a new composition and new properties. In a physical change only the state, shape or degree of subdivision changes; the particles themselves are unchanged (melting ice only overcomes intermolecular forces and leaves H₂O), and the change is usually easy to reverse. In a chemical change chemical bonds are rearranged and new substances with different composition and properties form, often with a transfer of thermal energy. Crushing, dissolving, evaporating and freezing are physical changes; burning, rusting and the reaction of an acid with a carbonate are chemical changes.
+
+**Core practice — physical and chemical changes.** Classify each change and give a reason: (a) candle wax melting; (b) a candle burning; (c) grinding marble into powder; (d) marble reacting with dilute hydrochloric acid to give a gas; (e) blue CuSO₄·5H₂O turning white on heating.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Physical change; only the state changes, the wax is still wax and no new substance forms. (b) Chemical change; new substances such as CO₂ and H₂O form and it cannot be reversed by a simple physical method. (c) Physical change; only the particle size and surface area change, the solid is still CaCO₃. (d) Chemical change; new substances including CO₂ form and turn limewater milky. (e) Chemical change; white anhydrous CuSO₄ and water form, with a change in composition and properties.</p>
+</details>
+
 ---
 
 ## 6.2 Rate of Reaction
 
-**Core · Describe the effect first.** All else being equal, increasing concentration, compressing reacting gases, increasing the surface area of a solid, raising the temperature or adding a suitable catalyst can increase the rate. Enzymes are biological catalysts. A catalyst is unchanged at the end of the reaction. Compare the steepness of the curves or the time taken to reach the same reading.
+**Core · Describe the effect first.** All else being equal, increasing concentration, compressing reacting gases, increasing the surface area of a solid, raising the temperature or adding a suitable catalyst (including enzymes) can increase the rate; removing a catalyst slows the rate. Enzymes are biological catalysts. A catalyst is unchanged at the end of the reaction (its mass and chemical properties are unchanged). Compare the steepness of the curves or the time taken to reach the same reading.
+
+**Core practice — factors affecting rate.** State whether the rate increases or decreases when the named condition is changed and all others are kept constant: (a) raising the temperature; (b) compressing the gases (all reactants gaseous); (c) crushing a solid into powder; (d) increasing the concentration of a solution; (e) adding a suitable catalyst; (f) removing the catalyst.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Increases; (b) increases; (c) increases; (d) increases; (e) increases; (f) decreases. A catalyst increases the rate but is unchanged at the end.</p>
+</details>
 
 ### 6.2.3 Measuring and Reading Rates
 *Syllabus 6.2.3–6.2.4 (Core)*
@@ -68,6 +97,13 @@ Use observations, including bubbles or a temperature change, to identify what ha
 
 **Calculate a rate.** Mass falls from 52.0 g to 51.2 g in 20 s, so the average rate of mass loss is $(52.0-51.2)/20 = 0.040$ g/s. If the tangent at 20 s falls by 0.30 g over 10 s, the rate at that instant is 0.030 g/s.
 
+**Core practice — measuring rate and reading graphs.** 0.20 g of marble (about 0.0020 mol CaCO₃) reacts with 25 cm³ of 0.50 mol/dm³ hydrochloric acid. The gas-syringe readings (cm³) every 20 s are: 0 s: 0; 20 s: 24; 40 s: 38; 60 s: 44; 80 s: 47; 100 s: 48; 120 s: 48. (a) Calculate the average rate over the first 40 s. (b) In which interval is the rate greatest? (c) Explain why the rate falls with time. (d) If 0.25 g of the same marble is used, what final volume is obtained? (e) How does the curve change if powdered marble is used? (f) Which quantity is measured, with what apparatus, and why is collection over water unsuitable?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) 38/40 = 0.95 cm³/s. (b) 0–20 s (24/20 = 1.2 cm³/s). (c) Acid concentration falls (fewer particles per unit volume and lower collision frequency) and the marble surface is also used up; the rate falls to zero when the limiting reactant is exhausted. (d) 0.25 g ≈ 0.0025 mol CaCO₃ gives about 60 cm³ of CO₂ (acid in excess), so the plateau rises to 60 cm³. (e) A steeper start and an earlier plateau, with the same final 48 cm³ (marble still limiting). (f) Volume of gas (CO₂); gas syringe; collection over water is unsuitable because CO₂ is slightly soluble and the measured volume would be low.</p>
+</details>
+
 ---
 
 ## 6.3 Reversible Reactions and Chemical Equilibrium
@@ -95,7 +131,7 @@ Answers: (1) $\text{CuSO}_4\cdot5\text{H}_2\text{O}(s) \rightleftharpoons \text{
 ## 6.4 Redox Reactions — The Universal Language of Electron Transfer
 
 ### 6.4.1 The Triple Definition System of Redox
-*Syllabus 6.4.2–6.4.3 (Core)*
+*Syllabus 6.4.2–6.4.5 (Core)*
 
 **Redox reactions involve simultaneous oxidation and reduction.** One substance is oxidised while another is reduced; the two processes occur together and cannot happen separately.
 
@@ -103,47 +139,62 @@ Answers: (1) $\text{CuSO}_4\cdot5\text{H}_2\text{O}(s) \rightleftharpoons \text{
 |-------|-----------|-----------|-------|
 | **Level 1** (oxygen gain/loss) | Gain of oxygen | Loss of oxygen | Limited to reactions involving oxygen |
 
+> **Scope note:** Levels 2 (electron gain/loss) and 3 (oxidation-number change) are Supplement 6.4.6–6.4.9; Core requires only Level 1 (6.4.2–6.4.5). See §6.4.1 of the full edition.
+
 **Identifying by gain and loss of oxygen (Core).** In $\text{Fe}_2\text{O}_3(s) + 3\text{CO}(g) \rightarrow 2\text{Fe}(s) + 3\text{CO}_2(g)$, $\text{Fe}_2\text{O}_3$ loses oxygen and is reduced, while $\text{CO}$ gains oxygen and is oxidised. Oxidation and reduction occur simultaneously, so this is a redox reaction.
 
-### 6.4.2 The Complete Rules for Determining Oxidation Numbers
+**Core practice — gain and loss of oxygen.** In $\text{CuO}(s) + \text{H}_2(g) \rightarrow \text{Cu}(s) + \text{H}_2\text{O}(l)$: (a) which substance gains oxygen? (b) which substance is oxidised? (c) which substance loses oxygen? (d) which substance is reduced? (e) Define oxidation and reduction in terms of oxygen.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) H₂; (b) H₂; (c) CuO; (d) CuO; (e) Oxidation is gain of oxygen and reduction is loss of oxygen; they occur together.</p>
+</details>
+
+### 6.4.2 Roman Numerals and Oxidation Numbers
 *Syllabus 6.4.1 (Core)*
 
 Oxidation Number (Oxidation State) is a **formal charge** assignment tool, not a real charge.
 
 A **Roman numeral** after the element name states its oxidation number, e.g. iron(II) means $\text{Fe}^{2+}$ (+2) and iron(III) means $\text{Fe}^{3+}$ (+3); in potassium manganate(VII) the Roman numeral shows that Mn has oxidation number +7.
 
-## Paper 2 / Paper 4 Question Types
+> **Scope note:** The four rules for assigning oxidation numbers (0 in an element, charge of a monatomic ion, sum 0 in a compound, sum = ion charge in a polyatomic ion) are Supplement 6.4.9; see §6.4.2 of the full edition. Core requires only reading and using the Roman numeral in a name (6.4.1).
 
-> Derived from the 0620 (2026–2028) learning outcomes — a map of question **types**, not real questions.
+**Core practice — Roman numerals and oxidation numbers.** (a) Give the ion symbol and charge indicated by iron(II) and iron(III). (b) What is the oxidation number of Mn in potassium manganate(VII)? (c) What is the oxidation number of Pb in lead(II) bromide? Give the Pb ion symbol. (d) Why is a Roman numeral used in the name of an iron compound?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Fe²⁺ (+2) and Fe³⁺ (+3). (b) +7. (c) +2; Pb²⁺. (d) Iron has more than one oxidation number (+2 and +3), so the Roman numeral states which one is present and avoids ambiguity (e.g. FeCl₂ vs FeCl₃).</p>
+</details>
+
+## Paper 2 / Paper 4 Question Types (Core only)
+
+> This table lists Core question types only (Core 6.1.1, 6.2.1–6.2.4, 6.3.1–6.3.2, 6.4.1–6.4.5). Supplement types (explaining the five factors with collision theory, catalyst lowering Ea, evaluating measuring methods, equilibrium definition, Le Chatelier, Haber and Contact processes, rules for oxidation numbers, oxidising and reducing agents, KMnO₄/KI colour changes) are in the question table of the full edition `supplement/IG_CHEM_CAIE6_en.md`.
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
-| Physical or chemical change? | — (no direct "describe the differences" question found in the available past-paper bank) |
-| Interpret a volume/mass vs time graph | Sketch and interpret rate graphs (gradient/tangent rate calculation not found in the available bank) |
-| Effect of concentration, pressure, surface area, temperature, catalyst | Explain each effect using collision theory (particles per unit volume, collision frequency, energy ≥ $E_a$) |
-| Catalyst statements (enzymes: no direct question found in the available bank) | A catalyst lowers $E_a$ (enzymes: no direct question found in the available bank) |
-| Choose the apparatus (an apparatus-choice question exists; options are images) | Describe and evaluate practical methods (e.g. time intervals too large); planning experiments and identifying variables not found in the available bank |
-| Reversible sign ⇌; hydrated/anhydrous CuSO₄ and CoCl₂ | Define equilibrium (equal rates, constant concentrations); explaining the direction change on heating/adding water not found in the available bank |
-| Le Chatelier: temperature, pressure, concentration, catalyst | Predict and explain the shift in equilibrium from the information given |
-| Haber and Contact: equation, sources, conditions | State equation, sources and conditions; "why these conditions are chosen (rate vs yield, safety, economics)" not found in the available bank |
-| What is oxidised/reduced; oxidation numbers; oxidising and reducing agents | Define redox three ways; assign oxidation numbers; identify the agents |
-| Colour changes with acidified KMnO₄ and KI | Describe the observations: acidified KMnO₄ purple → colourless; KI colourless → yellow-brown (I₂) not found as a direct colour mark |
+| Decide whether a change is physical or chemical (Core 6.1.1; such multiple-choice items exist in the available bank) | Describe the differences between physical and chemical changes (Core 6.1.1; no direct "describe the differences" question found in the available bank) |
+| Read a volume–time or mass–time graph and compare the initial steepness and final plateau (Core 6.2.4; graph-reading questions exist in the available bank) | Sketch or complete rate curves and mark the plateau; find rate from a tangent or gradient (Core 6.2.4; no direct calculation question found in the available bank) |
+| Effect of concentration, pressure, surface area, temperature and catalyst (including enzymes) on rate (Core 6.2.1; direct questions exist in the available bank) | Describe how each factor changes the rate and that a catalyst is unchanged at the end (Core 6.2.1–6.2.2) |
+| Choose the apparatus or measured quantity for a rate experiment (Core 6.2.3; apparatus-choice questions with picture options exist in the available bank) | Describe methods for measuring rate (mass loss, gas volume), control variables and reading intervals (Core 6.2.3; an item on time intervals that are too large exists in the bank and belongs to the evaluation extension 6.2.8) |
+| Reversible sign ⇌; colour changes of hydrated/anhydrous CuSO₄ and CoCl₂ (Core 6.3.1–6.3.2) | Write equations for heating hydrated salts and adding water, and describe the colours (Core 6.3.1–6.3.2); explaining the direction change on heating/adding water is supplementary practice |
+| What is oxidised/reduced in terms of oxygen; Roman numerals for oxidation numbers (Core 6.4.1–6.4.5; direct questions exist in the available bank) | Define redox in terms of gain/loss of oxygen and identify oxidation and reduction (Core 6.4.2–6.4.5); interpret the oxidation number in a Roman-numeral name (Core 6.4.1) |
 
-> "Not found in the available bank" means that no direct Paper 4 question was found in the available past-paper bank; that row is based on the syllabus learning outcomes.
+> "The available bank" means the past-paper range at the time of writing; "not found" means not detected in that bank, not that the item never appeared or will not appear.
+
+**Paper 1 / Paper 3 (Core) question guide.** The bank has no Paper 1 and only one Paper 3, so Topic 6 types were not checked against it. Core papers assess only the 12 Core outcomes above: decide physical/chemical change and describe the differences; read rate curves and compare initial rate and plateau; state the effects of the five factors and of a catalyst (including enzymes) and that a catalyst is unchanged; choose/describe rate-measuring apparatus and control variables; write ⇌ equations for hydrated/anhydrous CuSO₄ and CoCl₂ and describe the colours; decide redox by gain/loss of oxygen and identify oxidation and reduction; read oxidation numbers from Roman numerals. Collision theory, Ea, dynamic equilibrium and Le Chatelier, Haber and Contact processes, oxidation-number rules, oxidising/reducing agents and KMnO₄/KI colours are all Supplement.
 
 ---
 
-## ★ Topic 6 Summary of Core Ideas
-*Syllabus Chapter summary, no clause*
-
-The topic of chemical reactions builds a complete system for understanding "how reactions proceed":
+## ★ Topic 6 Summary — Core Essentials
 
 | Dimension | Core question | Core answer |
 |------|---------|---------|
-| **Nature of change** | Physical vs chemical change | First check **whether a new substance is formed**; bond changes are only a supplementary view (e.g. melting ice breaks intermolecular forces, not covalent bonds) |
-| **Rate of reaction** | How fast is the reaction? Why? | Collision frequency × fraction of effective collisions, controlled by concentration/temperature/surface area/catalyst |
-| **Chemical equilibrium** | How far does the reaction go? What happens when conditions change? | Le Chatelier's principle — the system shifts to counteract the disturbance |
-| **Industrial applications** | How are the principles applied in production? | The Haber process (450°C, 20 000 kPa, Fe) and the Contact process (450°C, 200 kPa, V₂O₅) demonstrate the engineering wisdom of balancing rate–yield–cost |
-| **Redox** | Where do the electrons go? | Oxidation loses electrons, reduction gains electrons; the oxidation number change is the universal criterion |
+| **Nature of change** | Physical vs chemical change | Check **whether a new substance forms**: ice melting only changes the state (still H₂O, physical change); marble with acid forms new substances such as CO₂ (chemical change). Chemical changes rearrange chemical bonds and usually transfer energy |
+| **Rate of reaction (description)** | How fast? What changes it? | Increasing concentration, gas pressure, solid surface area or temperature, or adding a catalyst (including enzymes), increases the rate; removing a catalyst decreases it. A catalyst is unchanged at the end (mass and chemical properties). Steeper curves mean faster initial rate; the plateau gives the final reading |
+| **Measuring rate and reading graphs** | How is it measured and calculated? | Mass loss (balance + cotton wool; gas must escape, spray must not); gas volume (gas syringe; gas must be sparingly soluble). Average rate = volume gained or mass lost ÷ time; instantaneous rate = tangent gradient (negative for mass remaining) |
+| **Reversible reactions (Core scope)** | Which reactions are reversible and how are they reversed? | ⇌ shows reversibility. CuSO₄·5H₂O (blue) ⇌ CuSO₄ (white) + 5H₂O; CoCl₂·6H₂O (pink) ⇌ CoCl₂ (blue) + 6H₂O. Heating drives off water of crystallisation; adding water rehydrates the anhydrous salt |
+| **Redox (Core scope)** | Where did the oxygen go? | Oxidation = gain of oxygen; reduction = loss of oxygen; both occur together. In Fe₂O₃ + 3CO → 2Fe + 3CO₂, Fe₂O₃ loses oxygen and is reduced, CO gains oxygen and is oxidised. Roman numerals show oxidation numbers: iron(II) = Fe²⁺, Mn in potassium manganate(VII) = +7 |
+
+> **Boundary with Supplement:** collision theory (6.2.5–6.2.7), evaluating experimental methods (6.2.8), dynamic equilibrium (6.3.3), Le Chatelier (6.3.4), Haber and Contact sources, conditions and reasons (6.3.5–6.3.11), electron definitions and oxidation-number rules (6.4.6–6.4.9), KMnO₄/KI colour changes (6.4.10) and oxidising/reducing agents (6.4.11–6.4.13) are all **Supplement**; see §§6.2–6.4 of the full edition.
 
 ---

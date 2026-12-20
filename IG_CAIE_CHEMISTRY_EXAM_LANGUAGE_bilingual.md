@@ -448,7 +448,7 @@ Step 3 说明结果：产率↑/↓、颜色变化、浓度变化
 - **先答熟悉的**：大题内部按小题顺序做，卡住 2 分钟直接跳
 - **复查单位**：最后 2 分钟专查计算题单位和小数点
 
-## C.11 MS 措辞对照（真题给分表实证 · Topic 1–4）
+## C.11 MS 措辞对照（真题给分表实证 · Topic 1–6）
 
 > 下表每行都来自一套已公布 Mark Scheme 的**原始给分表**。凡笔记正文与本表用词冲突，**以本表为准**——因为判卷按这张表给分。
 
@@ -507,6 +507,39 @@ Step 3 说明结果：产率↑/↓、颜色变化、浓度变化
 给分点只有一个：`They have the same electronic configuration.`
 干扰项：`the same number of electrons as protons`（同题 D）、`same number of protons`（w24 22 Q3 设项）。
 > 答题写 electronic configuration，别停在"质子数相同 / 电子数相同"。
+
+### 11.8 化学能量学（5.1.1–5.1.8）
+
+> 按考纲表述与常见给分点整理，未逐条标真题出处。
+
+| 设问 | 应写到的表述 | 对应条款 |
+|---|---|---|
+| 判断放热/吸热并用能量传递解释 | `exothermic` / `endothermic`；`thermal energy transferred to the surroundings` / `taken in from the surroundings`；`temperature of the surroundings increases` / `decreases` | 5.1.1–5.1.2（Core） |
+| 读反应途径图 | `products lower in energy than reactants` → exothermic；`products higher in energy than reactants` → endothermic | 5.1.3（Core） |
+| $\Delta H$ 的符号 | `ΔH is negative`（exothermic） / `ΔH is positive`（endothermic） | 5.1.4（Supp） |
+| 活化能定义 | `the minimum energy that colliding particles must have to react` | 5.1.5（Supp） |
+| 画并标注途径图 | 标 `reactants`、`products`、`ΔH`、`Ea`；用题目给出的化学式，不用 "reactants / products" 泛称 | 5.1.6（Supp） |
+| 用断键、成键解释 $\Delta H$ | `bond breaking is endothermic`（需输入能量）；`bond making is exothermic`（释放能量）；比较两项总能量 | 5.1.7（Supp） |
+| 键能计算 | 断键总能量 − 成键总能量；最终 $\Delta H$ 带 `+`/`−` 与 `kJ/mol` | 5.1.8（Supp） |
+
+### 11.9 化学反应（6.1–6.4）
+
+> 按考纲表述与常见给分点整理，未逐条标真题出处。
+
+| 设问 | 应写到的表述 | 对应条款 |
+|---|---|---|
+| 判断物理变化还是化学变化并说明区别 | physical change: `no new substance formed`；chemical change: `new substance(s) formed`（如新气体、颜色变化、沉淀） | 6.1.1（Core） |
+| 描述因素对速率的影响 | `increasing concentration / pressure / surface area / temperature increases the rate`；`adding a catalyst increases the rate`；`removing a catalyst decreases the rate`；`catalyst is unchanged at the end` | 6.2.1–6.2.2（Core） |
+| 测速方法与读图 | gas volume: `gas syringe` / `collect over water`；mass loss: `balance` + `cotton wool`；`record readings at regular time intervals`；`tangent` / `gradient` for rate；`plateau = final reading` | 6.2.3–6.2.4（Core） |
+| 用碰撞理论解释 | `more particles per unit volume` / `more surface exposed` → `more frequent collisions`；temperature: `higher average kinetic energy` → `more frequent collisions` AND `greater proportion of particles/collisions with energy ≥ Ea`；catalyst: `lowers activation energy` / `provides an alternative pathway of lower Ea` | 6.2.5–6.2.7（Supp） |
+| 评价测速方法 | `time intervals too large` → exact end-point unknown；`gas may escape` → use cotton wool / seal；`CO₂ slightly soluble` → collection over water loses gas | 6.2.8（Supp） |
+| 可逆反应与平衡定义 | `reversible reaction shown by ⇌`；closed system: `rate of forward reaction equals rate of reverse reaction` and `concentrations of reactants and products remain constant` | 6.3.1–6.3.3（Core/Supp） |
+| 水合盐颜色变化 | hydrated CuSO₄ `blue` ⇌ anhydrous CuSO₄ `white`；hydrated CoCl₂ `pink` ⇌ anhydrous CoCl₂ `blue`；`add water reverses the change` | 6.3.2（Core） |
+| 平衡移动解释 | `equilibrium shifts to the left/right`；`towards the endothermic/exothermic direction`；`towards the side with fewer/more gas molecules`；`catalyst does not change the position of equilibrium` | 6.3.4（Supp） |
+| 哈伯法/接触法条件与理由 | Haber: `450 °C`, `20 000 kPa / 200 atm`, `iron catalyst`; Contact: `450 °C`, `200 kPa / 2 atm`, `vanadium(V) oxide (V₂O₅)` catalyst; `compromise between rate and yield`; `high pressure shifts equilibrium to the right`；`recycling unreacted gases` | 6.3.5–6.3.11（Supp） |
+| 氧化还原定义与氧化数 | oxidation = `gain of oxygen` / `loss of electrons` / `increase in oxidation number`；reduction = `loss of oxygen` / `gain of electrons` / `decrease in oxidation number`；`sum of oxidation numbers = 0` | 6.4.1–6.4.9（Core/Supp） |
+| 氧化剂与还原剂 | oxidising agent: `oxidises another substance` and `is itself reduced`；reducing agent: `reduces another substance` and `is itself oxidised` | 6.4.11–6.4.13（Supp） |
+| 酸化 KMnO₄ / KI 现象 | acidified KMnO₄: `purple → colourless`；KI: `colourless → yellow-brown` / `brown solution`（I₂） | 6.4.10（Supp） |
 
 ---
 

@@ -1,4 +1,17 @@
-# TOPIC 6 — Chemical Reactions（化学反应）深度扩展
+# TOPIC 6 — Chemical Reactions（化学反应）Core 精要版
+
+> **范围说明：** 本文件与完整版（`supplement/IG_CHEM_CAIE6_cn.md`）共用同一套内部小节号，只收录 0620（2026–2028）的 **Core** 条款（6.1.1、6.2.1–6.2.4、6.3.1–6.3.2、6.4.1–6.4.5）。省略的小节——§6.2.1（碰撞理论，6.2.5）、§6.2.2（逐项用碰撞理论解释，6.2.6–6.2.7）、§6.3.2（动态平衡，6.3.3）、§6.3.3（Le Chatelier，6.3.4）、§6.3.4–6.3.5（哈伯法、接触法、工业催化剂，6.3.5–6.3.11）、§6.4.3（电子定义，6.4.6–6.4.8）、§6.4.4（氧化剂与还原剂，6.4.11–6.4.13）、§6.4.5（KMnO₄/KI 显色，6.4.10）——全部属于 Supplement，编号跳号不代表内容缺失，见完整版。
+>
+> **小节号与考纲条款对照：**
+>
+> | 本节 | 考纲条款 |
+> |---|---|
+> | 6.1 | 6.1.1（Core） |
+> | 6.2 导语 | 6.2.1–6.2.2（Core） |
+> | 6.2.3–6.2.4（含 6.2.3.1） | 6.2.3–6.2.4（Core） |
+> | 6.3.1 | 6.3.1–6.3.2（Core） |
+> | 6.4.1 | 6.4.2–6.4.5（Core） |
+> | 6.4.2 | 6.4.1（Core） |
 
 ---
 
@@ -6,7 +19,7 @@
 
 1. **Core · 识别变化、描述数据。** 先判断有无新物质，读速率图的坐标轴，分别比较起始陡峭程度和平台读数。用颜色描述水合物的可逆变化，用氧的得失判断简单的氧化还原。
 
-**编号说明。** 本笔记的小节号为内部编号，不是考纲条款号；每小节对应的考纲条款见标题下的斜体考纲标注。
+> 各小节对应的考纲条款见上方对照表与每节标题下的斜体标注；完整解释见 `supplement/IG_CHEM_CAIE6_cn.md`。
 
 ## 6.1 物理变化与化学变化 (Physical and Chemical Changes)
 
@@ -14,11 +27,29 @@
 
 有气泡或温度变化时，先确认这些现象来自什么过程。沸水产生的气泡是水蒸气，仍是 H₂O。酸与碳酸盐反应放出的气体可用石灰水检验，证明有新物质 CO₂ 生成。有些化学反应也可逆。
 
+**Core · 描述物理变化与化学变化的区别（6.1.1）。** 判断依据是**是否生成新物质**，因而是否具有新的组成与性质。物理变化只改变状态、形状或分散方式，粒子本身不变（冰熔化只克服分子间作用力，仍是 H₂O），通常容易逆转；化学变化中化学键重新组合，生成组成和性质不同的新物质，常伴随放热或吸热。破碎、溶解、蒸发、凝固属于物理变化；燃烧、生锈、酸与碳酸盐反应属于化学变化。
+
+**Core 自测 / Practice｜物理变化与化学变化。** 判断下列变化属于哪类，并说明依据：(a) 蜡烛受热熔化；(b) 蜡烛燃烧；(c) 研碎大理石；(d) 大理石与稀盐酸反应生成气体；(e) 蓝色 CuSO₄·5H₂O 受热变为白色。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 物理变化；只改变状态，仍是石蜡，没有新物质。(b) 化学变化；生成 CO₂、H₂O 等新物质，不能仅靠物理方法复原。(c) 物理变化；只减小颗粒、改变表面积，仍是 CaCO₃。(d) 化学变化；生成 CO₂ 等新物质，可使石灰水变浑浊。(e) 化学变化；生成白色无水 CuSO₄ 和水，组成和性质改变。</p>
+<p>(a) Physical change; only the state changes, the wax is still wax and no new substance forms. (b) Chemical change; new substances such as CO₂ and H₂O form and it cannot be reversed by a simple physical method. (c) Physical change; only the particle size and surface area change, the solid is still CaCO₃. (d) Chemical change; new substances including CO₂ form and turn limewater milky. (e) Chemical change; white anhydrous CuSO₄ and water form, with a change in composition and properties.</p>
+</details>
+
 ---
 
 ## 6.2 反应速率（Rate of Reaction）
 
-**Core 先练描述。** 在其他条件相同的情况下，提高浓度、压缩反应气体、增大固体表面积、升高温度或加入催化剂都可以加快速率。酶是生物催化剂。催化剂在反应结束时保持不变。先用曲线的陡峭程度或达到相同读数所需的时间比较快慢。
+**Core 先练描述。** 在其他条件相同的情况下，提高浓度、压缩反应气体、增大固体表面积、升高温度或加入催化剂（包括酶）都可以加快速率；移走催化剂则减慢速率。酶是生物催化剂。催化剂在反应结束时保持不变（质量和化学性质不变）。先用曲线的陡峭程度或达到相同读数所需的时间比较快慢。
+
+**Core 自测 / Practice｜影响速率的因素。** 其他条件不变时，判断速率加快还是减慢：(a) 升高温度；(b) 压缩气体（反应物均为气体）；(c) 将固体研碎；(d) 增大溶液浓度；(e) 加入适量催化剂；(f) 移走催化剂。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 加快；(b) 加快；(c) 加快；(d) 加快；(e) 加快；(f) 减慢。催化剂加快速率但在反应前后不变。</p>
+<p>(a) Increases; (b) increases; (c) increases; (d) increases; (e) increases; (f) decreases. A catalyst increases the rate but is unchanged at the end.</p>
+</details>
 
 ### 6.2.3 测量速率和读图 (Measuring and Reading Rates)
 *考纲 6.2.3–6.2.4（Core）*
@@ -89,6 +120,14 @@
 
 **算一次速率。** 剩余质量在 20 s 内由 52.0 g 降至 51.2 g，平均失重速率是 $(52.0-51.2)/20 = 0.040$ g/s。若 20 s 处切线每 10 s 下降 0.30 g，该时刻的失重速率是 0.030 g/s。
 
+**Core 自测 / Practice｜测速与读图。** 0.20 g 大理石（约 0.0020 mol $\text{CaCO}_3$）与 25 cm³ 0.50 mol/dm³ 盐酸反应，每 20 s 记录气体注射器读数（cm³）：0 s: 0；20 s: 24；40 s: 38；60 s: 44；80 s: 47；100 s: 48；120 s: 48。(a) 求前 40 s 的平均速率。(b) 哪一时段速率最大？(c) 解释速率随时间变小的原因。(d) 若改用 0.25 g 同种大理石，最终体积变为多少？(e) 若改用粉末状大理石，曲线形状如何变化？(f) 本实验测的是哪个量？用什么仪器？为什么不用排水法？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 38/40 = 0.95 cm³/s。(b) 0–20 s（24/20 = 1.2 cm³/s）。(c) 盐酸浓度下降（单位体积粒子数减少，碰撞频率降低），大理石表面也逐渐减少；反应物耗尽后速率为 0。(d) 0.25 g ≈ 0.0025 mol CaCO₃，完全反应生成约 60 cm³ CO₂（盐酸足量），平台升至 60 cm³。(e) 初始更陡、更早到达平台，最终体积仍为 48 cm³（大理石仍为限量试剂）。(f) 生成气体体积（CO₂）；气体注射器；不用排水法，因为 CO₂ 略溶于水，会使测得的体积和最终读数偏小。</p>
+<p>(a) 38/40 = 0.95 cm³/s. (b) 0–20 s (24/20 = 1.2 cm³/s). (c) Acid concentration falls (fewer particles per unit volume and lower collision frequency) and the marble surface is also used up; the rate falls to zero when the limiting reactant is exhausted. (d) 0.25 g ≈ 0.0025 mol CaCO₃ gives about 60 cm³ of CO₂ (acid in excess), so the plateau rises to 60 cm³. (e) A steeper start and an earlier plateau, with the same final 48 cm³ (marble still limiting). (f) Volume of gas (CO₂); gas syringe; collection over water is unsuitable because CO₂ is slightly soluble and the measured volume would be low.</p>
+</details>
+
 ---
 
 ## 6.3 可逆反应与化学平衡 (Reversible Reactions and Chemical Equilibrium)
@@ -119,7 +158,7 @@ $$\text{CoCl}_2\cdot6\text{H}_2\text{O}(s) \rightleftharpoons \text{CoCl}_2(s) +
 ## 6.4 氧化还原反应（Redox）— 电子转移的宇宙语言 (Redox Reactions — The Universal Language of Electron Transfer)
 
 ### 6.4.1 氧化还原的三重定义体系 (The Triple Definition System of Redox)
-*考纲 6.4.2–6.4.3（Core）*
+*考纲 6.4.2–6.4.5（Core）*
 
 **氧化还原反应同时包含氧化与还原。** 氧化还原反应（redox reaction）中，氧化与还原**同时发生**（simultaneous oxidation and reduction）：一种物质被氧化的同时，必有另一种物质被还原，两者成对出现，不能单独发生。
 **Redox reactions involve simultaneous oxidation and reduction.** One substance is oxidised while another is reduced; the two processes occur together and cannot happen separately.
@@ -128,6 +167,8 @@ $$\text{CoCl}_2\cdot6\text{H}_2\text{O}(s) \rightleftharpoons \text{CoCl}_2(s) +
 |------|------|------|---------|
 | **第一层**（氧的得失） | 获得氧 | 失去氧 | 仅限于涉及氧的反应 |
 
+> **范围提示：** 第二层（电子得失）与第三层（氧化数变化）属 Supplement 6.4.6–6.4.9，Core 只要求第一层（6.4.2–6.4.5）；完整解释见完整版 §6.4.1。
+
 | Level | Oxidation | Reduction | Scope |
 |-------|-----------|-----------|-------|
 | **Level 1** (oxygen gain/loss) | Gain of oxygen | Loss of oxygen | Limited to reactions involving oxygen |
@@ -135,7 +176,15 @@ $$\text{CoCl}_2\cdot6\text{H}_2\text{O}(s) \rightleftharpoons \text{CoCl}_2(s) +
 **按氧的得失判断（Core）。** 在 $\text{Fe}_2\text{O}_3(s) + 3\text{CO}(g) \rightarrow 2\text{Fe}(s) + 3\text{CO}_2(g)$ 中，$\text{Fe}_2\text{O}_3$ 失去氧，被还原；$\text{CO}$ 得到氧，被氧化。氧化与还原同时发生，所以这是氧化还原反应。
 **Identifying by gain and loss of oxygen (Core).** In $\text{Fe}_2\text{O}_3(s) + 3\text{CO}(g) \rightarrow 2\text{Fe}(s) + 3\text{CO}_2(g)$, $\text{Fe}_2\text{O}_3$ loses oxygen and is reduced, while $\text{CO}$ gains oxygen and is oxidised. Oxidation and reduction occur simultaneously, so this is a redox reaction.
 
-### 6.4.2 氧化数的确定规则（完整版） (The Complete Rules for Determining Oxidation Numbers)
+**Core 自测 / Practice｜氧的得失。** 在 $\text{CuO}(s) + \text{H}_2(g) \rightarrow \text{Cu}(s) + \text{H}_2\text{O}(l)$ 中：(a) 哪种物质得到氧？(b) 哪种物质被氧化？(c) 哪种物质失去氧？(d) 哪种物质被还原？(e) 用氧的得失定义氧化和还原。
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) H₂；(b) H₂；(c) CuO；(d) CuO；(e) 氧化是获得氧，还原是失去氧；两者同时发生。</p>
+<p>(a) H₂; (b) H₂; (c) CuO; (d) CuO; (e) Oxidation is gain of oxygen and reduction is loss of oxygen; they occur together.</p>
+</details>
+
+### 6.4.2 罗马数字与氧化数 (Roman Numerals and Oxidation Numbers)
 *考纲 6.4.1（Core）*
 
 氧化数（Oxidation Number / Oxidation State）是一个**形式电荷**的分配工具，并非真实电荷。
@@ -143,38 +192,45 @@ Oxidation Number (Oxidation State) is a **formal charge** assignment tool, not a
 元素名称后的**罗马数字**表示其氧化数，如 iron(II) 指 $\text{Fe}^{2+}$（+2）、iron(III) 指 $\text{Fe}^{3+}$（+3）；高锰酸钾 potassium manganate(VII) 中的罗马数字表示 Mn 的氧化数为 +7。
 A **Roman numeral** after the element name states its oxidation number, e.g. iron(II) means $\text{Fe}^{2+}$ (+2) and iron(III) means $\text{Fe}^{3+}$ (+3); in potassium manganate(VII) the Roman numeral shows that Mn has oxidation number +7.
 
-## Paper 2 / Paper 4 题型对照 (Question Types)
+> **范围提示：** 氧化数的四条确定规则（单质为 0、单原子离子等于离子电荷、化合物代数和为 0、多原子离子代数和等于离子电荷）属 Supplement 6.4.9，见完整版 §6.4.2；Core 只要求读出并使用名称中的罗马数字（6.4.1）。
 
-> 依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题。
+**Core 自测 / Practice｜罗马数字与氧化数。** (a) 写出 iron(II) 和 iron(III) 表示的离子符号与电荷。(b) potassium manganate(VII) 中 Mn 的氧化数是多少？(c) lead(II) bromide 中 Pb 的氧化数是多少？写出 Pb 的离子符号。(d) 为什么铁要用罗马数字注明？
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) Fe²⁺（+2）和 Fe³⁺（+3）。(b) +7。(c) +2；Pb²⁺。(d) 铁有 +2 和 +3 等不同氧化数，罗马数字明确指出该化合物中铁的氧化数，避免歧义（如 FeCl₂ 与 FeCl₃）。</p>
+<p>(a) Fe²⁺ (+2) and Fe³⁺ (+3). (b) +7. (c) +2; Pb²⁺. (d) Iron has more than one oxidation number (+2 and +3), so the Roman numeral states which one is present and avoids ambiguity (e.g. FeCl₂ vs FeCl₃).</p>
+</details>
+
+## Paper 2 / Paper 4 题型对照（Core 题型）
+
+> 本表只列 Core 题型（Core 6.1.1、6.2.1–6.2.4、6.3.1–6.3.2、6.4.1–6.4.5）。Supplement 题型（碰撞理论解释五因素、催化剂降低 $E_a$、评价测速方法、平衡定义、Le Chatelier、哈伯法与接触法、氧化数规则、氧化剂还原剂、$\text{KMnO}_4$ / KI 显色）见完整版 `supplement/IG_CHEM_CAIE6_cn.md` 的题型表。
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
-| 判断物理变化还是化学变化 | —（现有真题库未检索到“描述两者区别”的直接题） |
-| 读体积-时间或质量-时间图 | 画并解释速率图（由斜率或切线求速率暂无直接检索命中） |
-| 浓度、压强、表面积、温度、催化剂的影响 | 用碰撞理论逐项解释（单位体积粒子数、碰撞频率、能量 ≥ $E_a$ 的粒子比例） |
-| 催化剂的作用（酶：现有真题库未检索到直接题） | 催化剂降低 $E_a$（酶：现有真题库未检索到直接题） |
-| 选择装置（现有真题库有装置选择题，选项为图片） | 描述并评价实验方法（如读数时间间隔过大）；设计实验并指明变量暂无直接检索命中 |
-| 可逆符号 ⇌；水合/无水的 CuSO₄ 与 CoCl₂ | 定义平衡（正逆速率相等、浓度不变）；解释加热与加水引起的方向变化暂无直接检索命中 |
-| 勒沙特列：温度、压强、浓度、催化剂 | 根据所给信息预测并解释平衡移动方向 |
-| 哈伯法与接触法：方程式、原料、条件 | 写出方程式、原料与条件；“为何这样选（速率与产率、安全、成本）”暂无直接检索命中 |
-| 谁被氧化、谁被还原；氧化数；氧化剂与还原剂 | 用三种定义表述氧化还原；确定氧化数；判断氧化剂与还原剂 |
-| 酸化 KMnO₄ 与 KI 的颜色变化 | 描述现象：酸化 KMnO₄ 紫 → 无色；KI 无色 → 棕黄（I₂）暂无直接颜色给分点 |
+| 判断物理变化还是化学变化（Core 6.1.1；现有真题库有此类选择题） | 描述物理变化与化学变化的区别（Core 6.1.1；现有真题库未检索到"描述区别"的直接题） |
+| 读体积-时间或质量-时间图，比较开始陡峭程度与最终平台（Core 6.2.4；现有真题库有读图题） | 画或补全速率曲线、标出平台；由切线或斜率求速率（Core 6.2.4；现有真题库未检索到直接计算题） |
+| 浓度、压强、表面积、温度、催化剂（含酶）对速率的影响（Core 6.2.1；现有真题库有直接题） | 描述各因素如何影响速率、催化剂在反应前后不变（Core 6.2.1–6.2.2） |
+| 选择速率实验的装置或测量量（Core 6.2.3；现有真题库有装置选择题，选项为图片） | 描述测速方法（质量损失法、气体体积法）、控制变量与读数间隔（Core 6.2.3；现有真题库有评价读数间隔过大的题，属评价拓展 6.2.8） |
+| 可逆符号 ⇌；水合/无水的 $\text{CuSO}_4$ 与 $\text{CoCl}_2$ 颜色变化（Core 6.3.1–6.3.2） | 写出水合盐受热分解/加水变化的方程式并描述颜色（Core 6.3.1–6.3.2）；解释加热与加水引起的方向变化属补充练习 |
+| 谁被氧化、谁被还原（按氧的得失）；罗马数字表示氧化数（Core 6.4.1–6.4.5；现有真题库有直接题） | 用氧的得失定义氧化还原并识别氧化与还原（Core 6.4.2–6.4.5）；解释罗马数字或名称中的氧化数（Core 6.4.1） |
 
-> 表中“暂无检索命中/直接题”表示在现有真题库中未检索到直接对应的题，该行按考纲学习目标归纳。
+> 表中"现有真题库"指编写时的题库范围；"未检索到"仅表示该库内未检出，不代表历年从未考过或今后不考。
+
+**Paper 1 / Paper 3（Core）题型指引。** 本库未收 Paper 1，Paper 3 仅 1 套，未据此核验 Topic 6 题型。Core 卷只考上述 12 条 Core 目标，常见问法：判断物理/化学变化并说区别；读速率曲线、比较初始速率与平台；说出五因素与催化剂（含酶）对速率的影响、催化剂反应后不变；选择/描述测速装置并控制变量；写出 ⇌ 与 $\text{CuSO}_4$/$\text{CoCl}_2$ 水合-无水变化方程式及颜色；按氧的得失判断氧化还原并识别氧化与还原；罗马数字表示的氧化数。碰撞理论、$E_a$、动态平衡与 Le Chatelier、哈伯法、接触法、氧化数规则、氧化剂/还原剂、$\text{KMnO}_4$/KI 颜色均属 Supplement。
 
 ---
 
-## ★ Topic 6 核心思想总结
-*考纲 章末总结，无条款*
+## ★ Topic 6 核心要点总结（Core）
 
-化学反应这一主题构建了理解"反应如何进行"的完整体系：
-
-| 维度 | 核心问题 | 核心答案 |
+| 维度 | 核心问题 | Core 答案 |
 |------|---------|---------|
-| **变化本质** | 物理变化 vs 化学变化 | 首要看**是否生成新物质**；化学键/作用力视角仅作补充（如冰融化破坏的是分子间作用力） |
-| **反应速率** | 反应有多快？为什么？ | 碰撞频率 × 有效碰撞比例，由浓度/温度/表面积/催化剂调控 |
-| **化学平衡** | 反应能走多远？条件改变时如何？ | Le Chatelier 原理——系统向抵消扰动的方向移动 |
-| **工业应用** | 如何将原理应用于生产？ | Haber 法（450°C, 20 000 kPa, Fe）和接触法（450°C, 200 kPa, V₂O₅）体现了速率-产率-成本的工程智慧 |
-| **氧化还原** | 电子去了哪里？ | 氧化失电子，还原得电子；氧化数变化是普适判断标准 |
+| **变化本质** | 物理变化 vs 化学变化 | 看**是否生成新物质**：冰熔化只是状态改变（仍是 H₂O，物理变化）；大理石与盐酸反应生成 CO₂ 等新物质（化学变化）。化学变化中化学键重新组合并常伴随能量变化 |
+| **反应速率（描述）** | 反应有多快？哪些条件改变它？ | 浓度↑、气体压强↑、固体表面积↑、温度↑、加入催化剂（含酶）→ 速率加快；移走催化剂 → 减慢。催化剂在反应结束时不变（质量和化学性质不变）。曲线越陡初始速率越大；平台是最终读数 |
+| **测速与读图** | 怎样测、怎样从图求速率？ | 质量损失法（电子天平 + 棉花，气体须逸出、飞沫不能逸出）；气体体积法（气体注射器，气体需难溶于水）；平均速率 = 体积增量或质量损失 ÷ 时间；瞬时速率 = 切线斜率（剩余质量取相反数） |
+| **可逆与平衡（Core 范围）** | 哪些反应可逆？怎样改方向？ | ⇌ 表示可逆。$\text{CuSO}_4\cdot5\text{H}_2\text{O}$（蓝）⇌ $\text{CuSO}_4$（白）+ 5H₂O；$\text{CoCl}_2\cdot6\text{H}_2\text{O}$（粉红）⇌ $\text{CoCl}_2$（蓝）+ 6H₂O。加热水合盐失去结晶水，向无水盐加水重新水合 |
+| **氧化还原（Core 范围）** | 氧去了哪里？ | 氧化 = 获得氧；还原 = 失去氧；两者同时发生。$\text{Fe}_2\text{O}_3 + 3\text{CO} \rightarrow 2\text{Fe} + 3\text{CO}_2$ 中 $\text{Fe}_2\text{O}_3$ 失氧被还原，CO 得氧被氧化。罗马数字表示氧化数：iron(II) = $\text{Fe}^{2+}$，potassium manganate(VII) 中 Mn 为 +7 |
+
+> **与 Supplement 的分界：** 碰撞理论（6.2.5–6.2.7）、实验方法评价（6.2.8）、动态平衡定义（6.3.3）、Le Chatelier（6.3.4）、哈伯法与接触法的原料、条件及理由（6.3.5–6.3.11）、电子得失与氧化数规则（6.4.6–6.4.9）、KMnO₄/KI 显色（6.4.10）、氧化剂与还原剂（6.4.11–6.4.13）均属 **Supplement**，见完整版 §6.2–§6.4。
 
 ---

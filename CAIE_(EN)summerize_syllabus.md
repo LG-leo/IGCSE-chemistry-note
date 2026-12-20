@@ -217,7 +217,7 @@ $$\% \text{ of element} = \frac{\text{total } A_r \text{ of element in formula}}
 
 ## 3.9 Water of Crystallisation and Constant Mass (Supplement)
 
-**Constant mass**: heat, cool in a desiccator and weigh; repeat until two successive masses agree, confirming that all water has been lost. Find the number of water molecules $x$ from the mass of water lost and the mass of anhydrous salt (concept in 7.3.4):
+**Constant mass**: heat, cool in a desiccator and weigh; repeat until two successive masses agree, confirming that all water has been lost. Find the number of water molecules $x$ from the mass of water lost and the mass of anhydrous salt (concept in 7.3.5):
 
 $$x = \frac{m(\text{H}_2\text{O})/18}{m(\text{anhydrous salt})/M_r}$$
 
@@ -227,35 +227,38 @@ $$x = \frac{m(\text{H}_2\text{O})/18}{m(\text{anhydrous salt})/M_r}$$
 
 ## 4.1 Electrolysis
 
-**Electrolysis**: The **decomposition** of an ionic compound (when molten or in aqueous solution) by passing an electric current through it.
+**Electrolysis**: the **decomposition** of an ionic compound, when molten or in aqueous solution, by the passage of an electric current (Core 4.1.1).
 
-Key terminology:
-- **Anode**: Positive electrode (+), where **oxidation** occurs (loss of electrons)
-- **Cathode**: Negative electrode (-), where **reduction** occurs (gain of electrons)
-- **Electrolyte**: The molten or aqueous substance that conducts electricity and undergoes electrolysis
+Key terminology (Core 4.1.2):
+- **Anode**: the positive electrode (+), where **oxidation** occurs (loss of electrons)
+- **Cathode**: the negative electrode (−), where **reduction** occurs (gain of electrons)
+- **Electrolyte**: the molten or aqueous substance that undergoes electrolysis
+- **Inert electrodes**: graphite and platinum, which do not take part in the reaction (Core 4.1.3)
 
-**Charge transfer pathway**:
-1. External circuit: electrons flow from the anode to the positive supply terminal and from the negative supply terminal to the cathode
-2. Inside the electrolyte: cations ($+$) move toward the cathode, anions ($-$) move toward the anode
-3. At the electrodes: oxidation loses electrons at the anode, and reduction gains electrons at the cathode. All three parts transfer charge at the same time.
+**Charge transfer pathway (Supplement 4.1.8)**:
+1. External circuit: electrons flow along the wire from the anode to the positive terminal, and from the negative terminal to the cathode
+2. Inside the electrolyte: cations ($+$) move toward the cathode and anions ($-$) move toward the anode
+3. At the electrodes: oxidation loses electrons at the anode; reduction gains electrons at the cathode.
 
 ## 4.2 Predicting Products
 
-**Molten binary compounds**:
-- At the cathode: Metal cations gain electrons → metal
-- At the anode: Non-metal anions lose electrons → non-metal
+**General rule (Core 4.1.4)**: with inert electrodes, the cathode produces a **metal or hydrogen**, and the anode produces a **non-metal other than hydrogen**.
 
-**Core examples with inert electrodes**
+**Molten binary compounds (Core 4.1.5)**:
+- At the cathode: metal cations gain electrons → metal
+- At the anode: non-metal anions lose electrons → non-metal
 
-| Electrolyte | Cathode product | Anode product |
-|---|---|---|
-| Molten PbBr₂ | Lead | Bromine |
-| Concentrated aqueous NaCl | Hydrogen | Chlorine |
-| Dilute H₂SO₄ | Hydrogen | Oxygen |
+**Specified examples with inert electrodes (Core 4.1.3)**
 
-**Supplement.** With inert electrodes dilute aqueous NaCl still gives H₂ at the cathode and, in the syllabus model, O₂ at the anode. In aqueous CuSO₄ a copper anode dissolves, while copper is still deposited at the cathode.
+| Electrolyte | Cathode product | Anode product | Visible change |
+|---|---|---|---|
+| Molten PbBr₂ | Lead (liquid above its melting point; grey solid after cooling) | Bromine | Red-brown toxic gas at the anode |
+| Concentrated aqueous NaCl | Hydrogen | Chlorine | Bubbles at both electrodes; yellow-green gas at the anode bleaches damp litmus paper |
+| Dilute H₂SO₄ | Hydrogen | Oxygen | Colourless bubbles at both electrodes |
 
-**Half-equations (Ionic half-reactions)**:
+**Supplement transfer.** With inert electrodes, dilute aqueous NaCl still gives H₂ at the cathode and, in the syllabus model, O₂ at the anode. In aqueous CuSO₄ a copper anode dissolves, the blue colour stays almost unchanged and copper is still deposited at the cathode; with inert electrodes the anode gives O₂ and the blue colour fades gradually.
+
+**Half-equations (ionic half-reactions, Supplement 4.1.11)**:
 
 Cathode (reduction): $$\text{M}^{n+} + n e^- \rightarrow \text{M}$$
 
@@ -263,54 +266,51 @@ Anode (oxidation): $$2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$$
 
 ## 4.3 Electroplating
 
-Using electrolysis to coat one metal onto the surface of another to improve **appearance** and **corrosion resistance**.
+Using electrolysis to coat one metal onto the surface of another to improve **appearance** and **corrosion resistance** (Core 4.1.6).
 
-- Object to be plated serves as the **cathode**
+- The object to be plated serves as the **cathode**
 - The plating metal serves as the **anode**
-- The electrolyte is a soluble salt of the plating metal
+- The electrolyte is a soluble salt solution of the plating metal (Core 4.1.7)
 
-## 4.4 Hydrogen-Oxygen Fuel Cells
+## 4.4 Hydrogen–Oxygen Fuel Cells
 
-A hydrogen-oxygen fuel cell converts chemical energy directly into **electrical energy**, with **water** as the only chemical product.
+A hydrogen–oxygen fuel cell converts chemical energy directly into **electrical energy**, with **water** as the only chemical product (Core 4.2.1).
 
 $$\text{Overall reaction:} \quad 2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$$
 
 **Optional background.** The following half-equations describe an acidic proton-exchange membrane fuel cell.
 
-**Anode reaction (oxidation)**:
+**Anode reaction (oxidation)**: $$2\text{H}_2 \rightarrow 4\text{H}^+ + 4e^-$$
 
-$$2\text{H}_2 \rightarrow 4\text{H}^+ + 4e^-$$
+**Cathode reaction (reduction)**: $$\text{O}_2 + 4\text{H}^+ + 4e^- \rightarrow 2\text{H}_2\text{O}$$
 
-**Cathode reaction (reduction)**:
-
-$$\text{O}_2 + 4\text{H}^+ + 4e^- \rightarrow 2\text{H}_2\text{O}$$
-
-Compared to gasoline/petrol engines, fuel cells offer advantages: water as the only chemical product at point of use, higher efficiency; disadvantages: **hydrogen storage and transport are difficult**, higher cost.
+Compared with petrol engines (Supplement 4.2.2): at the point of use the only chemical product is water (no CO₂ emissions) and efficiency is higher; disadvantages are difficult **storage and supply of hydrogen** (high-pressure storage, hard to store, few refuelling stations) and higher cost.
 
 ---
 
 # V. Chemical Energetics
 
-## 5.1 Exothermic and Endothermic Reactions
+## 5.1 Exothermic and Endothermic Reactions (Core 5.1.1–5.1.2; pathway diagram Core 5.1.3)
 
-**Exothermic Reaction**: **Releases** thermal energy to the surroundings, causing an increase in the temperature of the surroundings. $\Delta H$ is **negative**.
+**Exothermic Reaction**: **Releases** thermal energy to the surroundings, causing an increase in the temperature of the surroundings. $\Delta H$ is **negative** (Supplement 5.1.4).
 
-**Endothermic Reaction**: **Absorbs** thermal energy from the surroundings, causing a decrease in the temperature of the surroundings. $\Delta H$ is **positive**.
+**Endothermic Reaction**: **Absorbs** thermal energy from the surroundings, causing a decrease in the temperature of the surroundings. $\Delta H$ is **positive** (Supplement 5.1.4).
 
-**Core · Read a pathway diagram.** Products below reactants indicate an exothermic reaction. Products above reactants indicate an endothermic reaction. At Supplement, draw ΔH from reactant to product level and Eₐ from reactant level to the peak.
+**Core · Read a pathway diagram (5.1.3).** Products below reactants indicate an exothermic reaction; products above reactants indicate an endothermic reaction.
 
-**Enthalpy Change ($\Delta H$)**:
+**Supplement · Draw and label (5.1.6).** On the pathway diagram label the reactants, products, $\Delta H$ and $E_a$: draw $E_a$ from the reactant level up to the peak, and $\Delta H$ from the reactant level to the product level (downwards for exothermic, upwards for endothermic).
+
+**Enthalpy Change ($\Delta H$) (Supplement 5.1.4)**: the thermal energy transferred during a reaction; negative for exothermic, positive for endothermic.
 
 $$\Delta H = H_{\text{products}} - H_{\text{reactants}}$$
 
-- If $\Delta H < 0$: exothermic reaction
-- If $\Delta H > 0$: endothermic reaction
+(Extension relationship, not a syllabus requirement; a negative value is exothermic and a positive value is endothermic.)
 
-## 5.2 Activation Energy ($E_a$)
+## 5.2 Activation Energy ($E_a$) (Supplement 5.1.5)
 
-Activation energy is the **minimum energy** that colliding particles must have for a reaction to occur. Only collisions with kinetic energy $\geq E_a$ can lead to a successful reaction.
+Activation energy is the **minimum energy** that colliding particles must have to react; only collisions with energy $\geq E_a$ can lead to a reaction.
 
-## 5.3 Bond Energy and Enthalpy Change
+## 5.3 Bond Energy and Enthalpy Change (Supplement 5.1.7–5.1.8)
 
 **Bond breaking** is endothermic (requires energy), **bond making** is exothermic (releases energy).
 
@@ -324,95 +324,47 @@ $$\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})$$
 
 - If total energy required to break bonds > total energy released by forming bonds → $\Delta H > 0$ (endothermic)
 - If total energy required to break bonds < total energy released by forming bonds → $\Delta H < 0$ (exothermic)
+- The final $\Delta H$ carries a sign and the unit kJ/mol.
 
 ---
 
 # VI. Chemical Reactions
 
-## 6.1 Rate of Reaction
+## 6.1 Physical and Chemical Changes (Core 6.1.1)
 
-### Collision Theory
+Decide by **whether a new substance forms**. A physical change only alters the state, shape or degree of subdivision (melting ice only overcomes intermolecular forces, leaving H₂O); a chemical change rearranges chemical bonds and forms new substances with different composition and properties, usually with a transfer of thermal energy. Bubbles or a temperature change alone do not prove a chemical change (bubbles in boiling water are water vapour).
 
-**Supplement.** Particles must collide and have at least the activation energy $E_a$ to react. Use particles per unit volume, collision frequency, kinetic energy and activation energy to explain changes in rate.
+## 6.2 Rate of Reaction (Core 6.2.1–6.2.4; collision theory Supplement 6.2.5–6.2.8)
 
-### Factors Affecting Reaction Rate
+**Core — describe the effects.** With all else equal: increasing concentration, compressing a gas (higher pressure), increasing solid surface area or raising temperature, or adding a catalyst (including enzymes) increases the rate; removing a catalyst decreases it. **A catalyst** increases the rate and is unchanged at the end (mass and chemical properties unchanged).
 
-**Concentration**: Higher concentration → more particles per unit volume → higher collision frequency → faster rate
+**Core — measuring rate.** Mass loss (electronic balance + cotton wool; gas must escape, spray must not) measures the decrease in the mass of the system; gas volume (gas syringe or collection over water; gas must be sparingly soluble) measures cumulative volume. On a mass-remaining graph take the negative of the tangent gradient; on a volume graph take the positive gradient. The plateau is the final reading; the initial steepness gives the initial rate.
 
-**Pressure (gases)**: Higher pressure → smaller gas volume → higher particle density → higher collision frequency → faster rate
+**Supplement — collision theory.** Reacting particles must collide with energy ≥ activation energy $E_a$ for a successful collision. Higher concentration, pressure or surface area → more particles per unit volume or more exposed particles → higher collision frequency; higher temperature → higher average kinetic energy → higher collision frequency AND a larger proportion of collisions with energy ≥ $E_a$; a catalyst provides an alternative pathway of lower $E_a$ (it does not change ΔH or the equilibrium position).
 
-**Temperature**: Higher temperature → higher average particle kinetic energy → more frequent collisions and a larger proportion meeting $E_a$ → more successful collisions per second → faster rate
+**Supplement — evaluating methods.** Mass-loss readings at intervals that are too large miss the end-point; gas-volume methods can leak, and collection over water requires a gas with low solubility.
 
-**Surface Area (solids)**: Larger surface area → more exposed particles → higher collision frequency → faster rate
+## 6.3 Reversible Reactions and Equilibrium (Core 6.3.1–6.3.2; equilibrium and industrial conditions Supplement 6.3.3–6.3.11)
 
-**Catalyst**: Lowers the **activation energy ($E_a$)** → more particles have energy $\geq E_a$ → faster rate. The catalyst is **unchanged** at the end of the reaction.
+**Core.** Reversible reactions are shown by ⇌. Hydrated copper(II) sulfate $\text{CuSO}_4\cdot5\text{H}_2\text{O}$ (blue) on heating gives white anhydrous $\text{CuSO}_4$, which turns blue on adding water; hydrated cobalt(II) chloride $\text{CoCl}_2\cdot6\text{H}_2\text{O}$ (pink) on heating gives blue anhydrous $\text{CoCl}_2$, which turns pink on adding water.
 
-**Core · Read a rate graph.** Check the vertical axis. Use the gradient for gas volume and the negative gradient for rate of mass loss on a mass-remaining graph. Read the final amount from the plateau and identify the limiting reactant before comparing plateaus.
+**Supplement — dynamic equilibrium.** In a closed system the forward and reverse rates are equal and the concentrations of reactants and products no longer change.
 
-## 6.2 Reversible Reactions and Chemical Equilibrium
+**Le Chatelier (Supplement 6.3.4).** The position of equilibrium shifts to oppose a change: raising temperature → endothermic direction; lowering temperature → exothermic direction; increasing pressure → side with fewer gas molecules; decreasing pressure → side with more gas molecules; adding a reactant → direction that consumes it; a catalyst only speeds up the approach to equilibrium and does not change the position.
 
-Reversible reactions are represented by the symbol $\rightleftharpoons$, indicating the reaction can proceed in both forward and reverse directions simultaneously.
+**Haber process (Supplement 6.3.5–6.3.7, 6.3.11).** $\text{N}_2(g)+3\text{H}_2(g)\rightleftharpoons 2\text{NH}_3(g)$, $\Delta H=-92$ kJ/mol. H₂ from methane, N₂ from air. Conditions: 450 °C, 20 000 kPa (200 atm), iron catalyst. Reasons: 450 °C is a compromise between rate and yield; high pressure increases rate and shifts equilibrium right; the iron catalyst lowers $E_a$; yield is about 15%, unreacted gases are recycled and ammonia is removed.
 
-### Conditions for Dynamic Equilibrium (Closed System)
+**Contact process (Supplement 6.3.8–6.3.11).** $2\text{SO}_2(g)+\text{O}_2(g)\rightleftharpoons 2\text{SO}_3(g)$, $\Delta H=-196$ kJ/mol. SO₂ from burning sulfur or roasting sulfide ores; O₂ from air. Conditions: 450 °C, 200 kPa (2 atm), $\text{V}_2\text{O}_5$ catalyst. Reasons: conversion exceeds 95% at atmospheric pressure, so high pressure is unnecessary; 450 °C and the catalyst give a reasonable rate; SO₃ is dissolved in concentrated sulfuric acid to form oleum and is removed, shifting equilibrium right; SO₂ is toxic and SO₃ is corrosive, so sealed equipment and safety precautions are needed.
 
-When the **forward reaction rate = reverse reaction rate** and the **concentrations of reactants and products remain constant**, the system has reached **dynamic equilibrium**.
+## 6.4 Redox Reactions (Core 6.4.1–6.4.5; electrons and oxidation numbers Supplement 6.4.6–6.4.13)
 
-### Le Chatelier's Principle
+**Core — gain and loss of oxygen.** Oxidation = gain of oxygen; reduction = loss of oxygen. Both occur together. Example: in $\text{Fe}_2\text{O}_3 + 3\text{CO}\rightarrow 2\text{Fe}+3\text{CO}_2$, Fe₂O₃ loses oxygen and is reduced, while CO gains oxygen and is oxidised. Roman numerals show oxidation numbers: iron(II) = Fe²⁺, iron(III) = Fe³⁺, and Mn in potassium manganate(VII) is +7.
 
-If a condition (temperature, pressure, concentration) of a system at equilibrium is changed, the system will shift in the direction that **opposes the change**.
-
-**Temperature change**:
-- Heating → equilibrium shifts in the **endothermic** direction
-- Cooling → equilibrium shifts in the **exothermic** direction
-
-**Pressure change** (applies to gaseous reactions):
-- Increasing pressure → equilibrium shifts toward the side with **fewer gas molecules**
-- Decreasing pressure → equilibrium shifts toward the side with **more gas molecules**
-
-**Concentration change**:
-- Increasing concentration of a substance → equilibrium shifts to **consume that substance**
-- Decreasing concentration of a substance → equilibrium shifts to **produce that substance**
-
-**Catalyst**: Speeds up both forward and reverse reactions equally, **does not change the equilibrium position**, only helps the system reach equilibrium faster.
-
-### The Haber Process
-
-$$ \text{N}_2(g) + 3\text{H}_2(g) \rightleftharpoons 2\text{NH}_3(g) \quad \Delta H = -92 \text{ kJ/mol (exothermic)} $$
-
-Typical conditions: 450°C, 200 atm, iron catalyst
-
-### The Contact Process
-
-$$ 2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delta H = -196 \text{ kJ/mol (exothermic)} $$
-
-Typical conditions: 450°C, 2 atm, vanadium(V) oxide ($\text{V}_2\text{O}_5$) catalyst
-
-## 6.3 Redox Reactions and Oxidation Numbers
-
-### Three Levels of Definition
-
-**1. Oxygen gain/loss definition (Core)**:
-- **Oxidation**: Gain of oxygen
-- **Reduction**: Loss of oxygen
-
-**2. Electron transfer definition (Supplement)**:
-- **Oxidation**: Loss of electrons
-- **Reduction**: Gain of electrons
-
-**3. Oxidation number change definition (Supplement)**:
-- **Oxidation**: Increase in oxidation number
-- **Reduction**: Decrease in oxidation number
-
-### Rules for Oxidation Numbers
-
-1. Oxidation number of an element in its uncombined state = $0$
-2. Oxidation number of a monatomic ion = charge on the ion
-3. Sum of oxidation numbers in a compound = $0$
-4. Sum of oxidation numbers in a polyatomic ion = charge on the ion
-
-**Oxidising Agent**: Oxidises another substance while being reduced itself (its oxidation number decreases, it gains electrons).
-
-**Reducing Agent**: Reduces another substance while being oxidised itself (its oxidation number increases, it loses electrons).
+**Supplement — electrons and oxidation numbers.**
+- Oxidation = loss of electrons / increase in oxidation number; reduction = gain of electrons / decrease in oxidation number.
+- Rules: oxidation number of an element in its uncombined state = 0; of a monatomic ion = the ion charge; sum in a compound = 0; sum in a polyatomic ion = the ion charge.
+- Oxidising agent: oxidises another substance and is itself reduced (gains electrons); reducing agent: reduces another substance and is itself oxidised (loses electrons).
+- Colour changes: acidified KMnO₄ (purple) is reduced to colourless Mn²⁺ (purple → colourless); colourless KI is oxidised to yellow-brown I₂.
 
 ---
 

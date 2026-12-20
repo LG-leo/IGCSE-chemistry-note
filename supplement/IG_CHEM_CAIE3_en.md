@@ -15,7 +15,7 @@
 > | 3.3.7 | 3.3.5 | 3.3.8 | 3.3.6 |
 > | 3.3.9 | 3.3.7 | 3.3.10 | 3.3.8 |
 > | 3.3.11 | 3.3.8 | 3.3.12 | 3.3.8 |
-> | 3.3.13 | 3.3.5 / 3.3.8 | Appendices A, B | 3.3.7 (+ 7.3.4 concept) |
+> | 3.3.13 | 3.3.5 / 3.3.8 | Appendices A, B | 3.3.7 (+ 7.3.5 concept) |
 
 ---
 
@@ -934,7 +934,7 @@ Use the table for conversions within one substance. To calculate an amount for a
 | Compare initial n divided by coefficient to identify what limits the theoretical yield (Supplement 3.3.5) | Use normalised initial amounts to identify the limiting reactant (e.g. Oct/Nov 2024 0620/43 Q4(f)(i)); find the theoretical yield, handle a tie for the minimum (no unique limiting reactant) and note that an actual amount needs more information (Supplement 3.3.5; kept per syllabus, not seen in this library's P4 papers) |
 | Percentage yield = actual yield ÷ theoretical yield × 100% (same product and units; Supplement 3.3.8; e.g. May/June 2024 0620/21 Q10, Feb/March 2026 0620/22 Q8) | Calculate percentage composition by mass (e.g. Oct/Nov 2024 0620/43 Q3(a)); percentage yield and purity kept per Supplement 3.3.8, not seen in the 17 P4 papers in this library |
 | Titration calculations are mainly P4; this library's P2 papers only have titration apparatus/indicator items (e.g. May/June 2026 0620/22 Q21), no calculation item; kept as a syllabus-based preparatory type (Supplement 3.3.6) | Determine the titre from the data, calculate moles of the known solute and use the ratio of coefficients to find the unknown concentration. For g/dm³, multiply the concentration in mol/dm³ by the molar mass (Supplement 3.3.6). |
-| Not seen directly in the Paper 2 papers here; kept per syllabus 3.3.7 + 7.3.4 | Explain how to reach constant mass (heat, cool and weigh repeatedly until two successive readings agree within the balance precision), then use the mass of water lost and of anhydrous salt to find the water-of-crystallisation number $x$ (Supplement 3.3.7 + 7.3.4; past-paper examples listed in the question-types table: May/June 2024 0620/41 Q5(d), Oct/Nov 2025 0620/41 Q2(e), not among the 17 Paper 4 papers in this library; full worked example in Appendix B; practice in `IG_CAIE_CHEMISTRY_P6_MOCK_en.md` Q2) |
+| Not seen directly in the Paper 2 papers here; kept per syllabus 3.3.7 + 7.3.5 | Explain how to reach constant mass (heat, cool and weigh repeatedly until two successive readings agree within the balance precision), then use the mass of water lost and of anhydrous salt to find the water-of-crystallisation number $x$ (Supplement 3.3.7 + 7.3.5; past-paper examples listed in the question-types table: May/June 2024 0620/41 Q5(d), Oct/Nov 2025 0620/41 Q2(e), not among the 17 Paper 4 papers in this library; full worked example in Appendix B; practice in `IG_CAIE_CHEMISTRY_P6_MOCK_en.md` Q2) |
 | Write the formulae of elements and compounds named in the syllabus (Core 3.1.1) | Write the formulae of elements and compounds named in the syllabus (Core 3.1.1) |
 
 > In the table, "this library" means the 25 past-paper sets available here (6 P2, 1 P3, 17 P4, 1 P6); "not seen" means not detected in this library, not that the item never appeared or will not appear. Cross-topic calculation combinations (with electrolysis, titration and purity, yield and equilibrium, gas volumes) are in `IG_CHEM_EXAM_AO2_en.md`.

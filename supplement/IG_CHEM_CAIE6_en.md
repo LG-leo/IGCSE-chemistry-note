@@ -1,4 +1,24 @@
-# TOPIC 6 — Chemical Reactions (Deep Expansion)
+# TOPIC 6 — Chemical Reactions (Deep Expansion — Full Edition)
+
+> **Section-to-syllabus map:** Section numbers in these notes are internal labels in content order and do not always match the syllabus clause numbers; the italic label under each heading also gives the clauses covered. Core/Supplement status follows the 0620 (2026–2028) syllabus (Core: 6.1.1, 6.2.1–6.2.4, 6.3.1–6.3.2, 6.4.1–6.4.5; Supplement: 6.2.5–6.2.8, 6.3.3–6.3.11, 6.4.6–6.4.13).
+>
+> | Section | Syllabus clause |
+> |---|---|
+> | 6.1 | 6.1.1 (Core) |
+> | 6.2 opening | 6.2.1–6.2.2 (Core) |
+> | 6.2.1 | 6.2.5 (Supp) |
+> | 6.2.2 | 6.2.1–6.2.2 (Core) + 6.2.6–6.2.7 (Supp) |
+> | 6.2.3–6.2.4 (including 6.2.3.1) | 6.2.3–6.2.4 (Core) + 6.2.8 (Supp) |
+> | 6.3.1 | 6.3.1–6.3.2 (Core) |
+> | 6.3.2 | 6.3.3 (Supp) |
+> | 6.3.3 | 6.3.4 (Supp) |
+> | 6.3.4 | 6.3.5–6.3.11 (Supp) |
+> | 6.3.5 | 6.3.7, 6.3.10 (Supp) |
+> | 6.4.1 | 6.4.2–6.4.5 (Core) + 6.4.6–6.4.7 (Supp) |
+> | 6.4.2 | 6.4.1 (Core) + 6.4.9 (Supp) |
+> | 6.4.3 | 6.4.6–6.4.8 (Supp) |
+> | 6.4.4 | 6.4.11–6.4.13 (Supp) |
+> | 6.4.5 | 6.4.10 (Supp) |
 
 ---
 
@@ -8,7 +28,7 @@
 2. **Supplement · Explain with a model.** Use collision frequency and activation energy for rate. Use equal forward and reverse rates for dynamic equilibrium. Keep rate, equilibrium position and the amount finally made distinct.
 3. **Supplement · Apply the model to an unfamiliar system.** Explain one change at a time, using the gas coefficients, the heat of the stated reaction or changes in oxidation number as appropriate.
 
-**Note on numbering.** The section numbers in these notes are internal numbering, not syllabus clause numbers; the syllabus clauses covered by each section are given in the italic syllabus label below its heading.
+> The syllabus clauses for each section are given in the map above and in the italic label under each heading.
 
 ## 6.1 Physical and Chemical Changes
 
@@ -16,11 +36,20 @@
 
 Use observations, including bubbles or a temperature change, to identify what happened. Bubbles in boiling water contain water vapour, still H₂O. In the acid–carbonate reaction, limewater identifies the new substance carbon dioxide. Some chemical reactions are reversible.
 
+**Core · Describe the differences between physical and chemical changes (6.1.1).** The test is **whether a new substance forms**, and hence whether the products have a new composition and new properties. In a physical change only the state, shape or degree of subdivision changes; the particles themselves are unchanged (melting ice only overcomes intermolecular forces and leaves H₂O), and the change is usually easy to reverse. In a chemical change chemical bonds are rearranged and new substances with different composition and properties form, often with a transfer of thermal energy. Crushing, dissolving, evaporating and freezing are physical changes; burning, rusting and the reaction of an acid with a carbonate are chemical changes.
+
+**Core practice — physical and chemical changes.** Classify each change and give a reason: (a) candle wax melting; (b) a candle burning; (c) grinding marble into powder; (d) marble reacting with dilute hydrochloric acid to give a gas; (e) blue CuSO₄·5H₂O turning white on heating.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Physical change; only the state changes, the wax is still wax and no new substance forms. (b) Chemical change; new substances such as CO₂ and H₂O form and it cannot be reversed by a simple physical method. (c) Physical change; only the particle size and surface area change, the solid is still CaCO₃. (d) Chemical change; new substances including CO₂ form and turn limewater milky. (e) Chemical change; white anhydrous CuSO₄ and water form, with a change in composition and properties.</p>
+</details>
+
 ---
 
 ## 6.2 Rate of Reaction
 
-**Core · Describe the effect first.** All else being equal, increasing concentration, compressing reacting gases, increasing the surface area of a solid, raising the temperature or adding a suitable catalyst can increase the rate. Enzymes are biological catalysts. A catalyst is unchanged at the end of the reaction. Compare the steepness of the curves or the time taken to reach the same reading before explaining why.
+**Core · Describe the effect first.** All else being equal, increasing concentration, compressing reacting gases, increasing the surface area of a solid, raising the temperature or adding a suitable catalyst (including enzymes) can increase the rate; removing a catalyst slows the rate. Enzymes are biological catalysts. A catalyst is unchanged at the end of the reaction (its mass and chemical properties are unchanged). Compare the steepness of the curves or the time taken to reach the same reading before explaining why.
 
 ### 6.2.1 The Deep Principles of Collision Theory
 *Syllabus 6.2.5 (Supplement)*
@@ -73,7 +102,7 @@ $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With
 - **Exhibit selectivity** (Extension optional) — different catalysts catalyze different reactions
 - **Can be poisoned** (Extension optional) — certain impurities adsorb onto the catalyst surface, rendering it inactive
 
-**Extension (optional): Enzymes.** Enzymes are biological catalysts with high specificity (substrate binding at the active site by the **lock-and-key** or **induced-fit** model). Each enzyme has an optimum temperature and an optimum pH: too high a temperature destroys the protein's three-dimensional structure, causing irreversible **denaturation** and loss of activity; a pH away from the optimum changes the charges and conformation at the active site and lowers activity.
+**Enzymes — biological catalysts (Core 6.2.1(e) / Supp 6.2.6(e)).** Enzymes are biological catalysts: they increase the rate, are unchanged themselves at the end of the reaction, and are highly specific. **Extension/optional detail**: the substrate binds at the active site by the **lock-and-key** or **induced-fit** model; each enzyme has an optimum temperature and an optimum pH — too high a temperature destroys the protein's three-dimensional structure, causing irreversible **denaturation** and loss of activity, and a pH away from the optimum changes the charges and conformation at the active site, lowering activity.
 
 **The chain for every factor**: a change in concentration, pressure or surface area alters the **frequency of collisions**, while a change in temperature or the addition of a catalyst alters the **proportion of collisions with energy $\geq E_a$** (the proportion of effective collisions) — either way the **rate** changes.
 
@@ -86,6 +115,13 @@ $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With
 | Add a catalyst at constant temperature | Approximately unchanged in the course model | Increases because the alternative pathway has lower activation energy |
 
 > Exam wording: write "collision frequency increases/decreases" or "more/fewer collisions per unit time"; mark schemes ignore "collision probability increases/decreases" and "fewer collisions", and do not refer to collisions with the container walls.
+
+**Supplement practice — collision theory.** Explain using collision theory: (a) why raising the temperature increases the rate (give two factors); (b) why increasing the acid concentration at constant temperature increases the rate; (c) why a catalyst increases the rate; (d) which change does NOT alter the proportion of collisions with energy ≥ Ea? A raising temperature  B adding a catalyst  C increasing concentration.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Average kinetic energy increases, collisions are more frequent, and a greater proportion of collisions have energy ≥ Ea, so more successful collisions occur per second. (b) More particles per unit volume → higher collision frequency; the proportion with energy ≥ Ea is essentially unchanged. (c) A catalyst provides an alternative pathway of lower activation energy, increasing the proportion of collisions with energy ≥ Ea (ΔH is unchanged). (d) C.</p>
+</details>
 
 ### 6.2.3 Measuring and Reading Rates
 *Syllabus 6.2.3–6.2.4 (Core) + 6.2.8 (Supplement)*
@@ -139,6 +175,13 @@ $$\text{Without catalyst: } E_a \text{ (high)} \quad \text{vs.} \quad \text{With
 
 **Calculate a rate.** Mass falls from 52.0 g to 51.2 g in 20 s, so the average rate of mass loss is $(52.0-51.2)/20 = 0.040$ g/s. If the tangent at 20 s falls by 0.30 g over 10 s, the rate at that instant is 0.030 g/s. For the distinction between collision frequency and the energy threshold, see the table in 0620/42 Oct–Nov 2024 Q3(e)(iii).
 
+**Core practice — measuring rate and reading graphs.** 0.20 g of marble (about 0.0020 mol CaCO₃) reacts with 25 cm³ of 0.50 mol/dm³ hydrochloric acid. The gas-syringe readings (cm³) every 20 s are: 0 s: 0; 20 s: 24; 40 s: 38; 60 s: 44; 80 s: 47; 100 s: 48; 120 s: 48. (a) Calculate the average rate over the first 40 s. (b) In which interval is the rate greatest? (c) Explain why the rate falls with time. (d) If 0.25 g of the same marble is used, what final volume is obtained? (e) How does the curve change if powdered marble is used? (f) Which quantity is measured, with what apparatus, and why is collection over water unsuitable?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) 38/40 = 0.95 cm³/s. (b) 0–20 s (24/20 = 1.2 cm³/s). (c) Acid concentration falls (fewer particles per unit volume and lower collision frequency) and the marble surface is also used up; the rate falls to zero when the limiting reactant is exhausted. (d) 0.25 g ≈ 0.0025 mol CaCO₃ gives about 60 cm³ of CO₂ (acid in excess), so the plateau rises to 60 cm³. (e) A steeper start and an earlier plateau, with the same final 48 cm³ (marble still limiting). (f) Volume of gas (CO₂); gas syringe; collection over water is unsuitable because CO₂ is slightly soluble and the measured volume would be low.</p>
+</details>
+
 ---
 
 ## 6.3 Reversible Reactions and Chemical Equilibrium
@@ -178,6 +221,13 @@ $$[\text{Reactants}] = \text{constant}, \quad [\text{Products}] = \text{constant
 - The forward and reverse reactions **are still ongoing**
 - Only the **net effect is zero**
 - In any unit of time, the number of reactant molecules consumed by the forward reaction equals the number of reactant molecules regenerated by the reverse reaction
+
+**Supplement practice — dynamic equilibrium.** True or false? Correct each false statement: (a) Both forward and reverse reactions stop at equilibrium. (b) At equilibrium the forward and reverse rates are equal and the concentrations of reactants and products remain constant. (c) At equilibrium the concentrations of reactants and products are equal. (d) Equilibrium can be reached only in a closed system.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) False; equilibrium is dynamic and both reactions continue. (b) True; these are the conditions for equilibrium in a closed system. (c) False; concentrations remain constant, not necessarily equal. (d) True; material must not escape or enter, so the system must be closed.</p>
+</details>
 
 ### 6.3.3 The Deep Logic of Le Chatelier's Principle
 *Syllabus 6.3.4 (Supplement)*
@@ -241,6 +291,13 @@ Catalysts **simultaneously and equally** lower the activation energies of both f
 | Lower pressure by expansion at constant temperature | Decreases | Decreases |
 | Remove catalyst | No change | Decreases |
 
+**Supplement practice — Le Chatelier.** For $2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g)$, $\Delta H = -196$ kJ/mol, predict the direction of shift and give a reason: (a) raise the temperature; (b) increase the pressure; (c) add more O₂; (d) add a V₂O₅ catalyst; (e) remove SO₃.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) Left (reverse, endothermic direction); heating favours the endothermic direction. (b) Right; the forward reaction forms fewer gas molecules (3 → 2). (c) Right; the added O₂ is consumed. (d) No shift; the catalyst speeds up both directions equally and only shortens the time to reach equilibrium. (e) Right; more SO₃ is formed to replace what was removed.</p>
+</details>
+
 ### 6.3.4 The Deep Principles of the Haber Process and Contact Process
 *Syllabus 6.3.5–6.3.11 (Supplement)*
 
@@ -287,6 +344,13 @@ $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 
 **Safety considerations**: $\text{SO}_2$ is a toxic gas; $\text{SO}_3$ is highly corrosive. Equipment sealing and safety protection are critical. $\text{SO}_3$ cannot be dissolved directly in water (it forms an acid mist that corrodes equipment); instead, it is dissolved in concentrated sulfuric acid to form oleum.
 
+**Supplement practice — Haber and Contact processes.** (a) Write the balanced equation for ammonia synthesis in the Haber process and state the typical conditions. (b) Why does the Haber process use 20 000 kPa while the second stage of the Contact process uses only about 200 kPa? (c) Why do both use 450 °C rather than a lower temperature? (d) Where do SO₂ and O₂ come from in the Contact process? (e) Why is SO₃ not dissolved directly in water?
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ/mol; 450 °C, 20 000 kPa (200 atm), iron catalyst. (b) The Haber forward reaction has fewer gas molecules (4 → 2), so high pressure shifts equilibrium right and raises the rate; in the Contact process the conversion of SO₂ at atmospheric pressure already exceeds 95%, so high pressure adds equipment cost for little gain, and removing SO₃ keeps shifting the equilibrium right. (c) Low temperature favours the exothermic yield but the rate is too slow and reaching equilibrium takes too long to be economic; 450 °C is a compromise between rate and yield, with a catalyst maintaining an acceptable rate. (d) SO₂ from burning sulfur or roasting sulfide ores (e.g. pyrite, FeS₂); O₂ from air. (e) SO₃ dissolved in water forms an acid mist that corrodes equipment; it is dissolved in concentrated sulfuric acid to form oleum.</p>
+</details>
+
 ### 6.3.5 Industrial Catalysts at a Glance
 *Syllabus 6.3.7 / 6.3.10 (Supplement)*
 
@@ -304,7 +368,7 @@ $$2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g) \quad \Delt
 ## 6.4 Redox Reactions — The Universal Language of Electron Transfer
 
 ### 6.4.1 The Triple Definition System of Redox
-*Syllabus 6.4.2–6.4.3 (Core) + 6.4.6–6.4.7 (Supplement)*
+*Syllabus 6.4.2–6.4.5 (Core) + 6.4.6–6.4.7 (Supplement)*
 
 **Redox reactions involve simultaneous oxidation and reduction.** One substance is oxidised while another is reduced; the two processes occur together and cannot happen separately.
 
@@ -322,7 +386,14 @@ These three levels are not contradictory; they are **progressively more encompas
 
 **Identifying by gain and loss of oxygen (Core).** In $\text{Fe}_2\text{O}_3(s) + 3\text{CO}(g) \rightarrow 2\text{Fe}(s) + 3\text{CO}_2(g)$, $\text{Fe}_2\text{O}_3$ loses oxygen and is reduced, while $\text{CO}$ gains oxygen and is oxidised. Oxidation and reduction occur simultaneously, so this is a redox reaction.
 
-### 6.4.2 The Complete Rules for Determining Oxidation Numbers
+**Core practice — gain and loss of oxygen.** In $\text{CuO}(s) + \text{H}_2(g) \rightarrow \text{Cu}(s) + \text{H}_2\text{O}(l)$: (a) which substance gains oxygen? (b) which substance is oxidised? (c) which substance loses oxygen? (d) which substance is reduced? (e) Define oxidation and reduction in terms of oxygen.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) H₂; (b) H₂; (c) CuO; (d) CuO; (e) Oxidation is gain of oxygen and reduction is loss of oxygen; they occur together.</p>
+</details>
+
+### 6.4.2 Rules for Determining Oxidation Numbers
 *Syllabus 6.4.1 (Core) + 6.4.9 (Supplement)*
 
 Oxidation Number (Oxidation State) is a **formal charge** assignment tool, not a real charge.
@@ -346,6 +417,13 @@ A **Roman numeral** after the element name states its oxidation number, e.g. iro
 **Worked example — oxidation number of Mn in $\text{KMnO}_4$:** let it be $x$; then $(+1) + x + 4(-2) = 0$, which gives $x = +7$ — hence potassium manganate(VII).
 
 **Polyatomic ions and brackets.** All oxidation numbers in Cr₂O₇²⁻ sum to −2. If each Cr is x, then 2x + 7(−2) = −2, giving x = +6. In Al(NO₃)₃, three NO₃⁻ ions balance Al³⁺. In one NO₃⁻ ion, y + 3(−2) = −1, so N is +5.
+
+**Supplement practice — oxidation numbers.** Find the oxidation number of the named element and state the rule used: (a) S in $\text{H}_2\text{SO}_4$; (b) N in $\text{NO}_3^-$; (c) Fe in $\text{Fe}_2\text{O}_3$; (d) Cl in $\text{Cl}_2$; (e) Mn in $\text{MnO}_4^-$.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(a) +6, from 2(+1) + x + 4(−2) = 0. (b) +5, from x + 3(−2) = −1. (c) +3, from 2x + 3(−2) = 0. (d) 0, an element in its uncombined state. (e) +7, from x + 4(−2) = −1.</p>
+</details>
 
 ### 6.4.3 Core Mnemonic Framework for Electron Transfer in Redox
 *Syllabus 6.4.6–6.4.8 (Supplement)*
@@ -378,6 +456,13 @@ $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{
 - $\text{Mg}(s) + \text{CuSO}_4(aq) \rightarrow \text{MgSO}_4(aq) + \text{Cu}(s)$ (ionic equation: $\text{Mg}(s) + \text{Cu}^{2+}(aq) \rightarrow \text{Mg}^{2+}(aq) + \text{Cu}(s)$): Mg rises from $0$ to $+2$ and loses electrons, so it is **oxidised** and is the **reducing agent**; $\text{Cu}^{2+}$ falls from $+2$ to $0$ and gains electrons, so it is **reduced** and $\text{CuSO}_4$ is the **oxidising agent**.
 - $\text{C}(s) + \text{CO}_2(g) \rightarrow 2\text{CO}(g)$: the oxidation number of carbon in the element rises from $0$ to $+2$, so C is **oxidised** and is the **reducing agent**; the oxidation number of carbon in $\text{CO}_2$ falls from $+4$ to $+2$, so $\text{CO}_2$ is **reduced** and is the **oxidising agent**.
 
+**Supplement practice — oxidising and reducing agents.** For each reaction state the oxidising agent and the reducing agent, and say which substance is oxidised and which is reduced: (i) $\text{Fe}_2\text{O}_3(s) + 3\text{CO}(g) \rightarrow 2\text{Fe}(s) + 3\text{CO}_2(g)$; (ii) $\text{Zn}(s) + \text{CuSO}_4(aq) \rightarrow \text{ZnSO}_4(aq) + \text{Cu}(s)$.
+
+<details class="note">
+<summary>Answer</summary>
+<p>(i) Fe₂O₃ is the oxidising agent (Fe falls from +3 to 0 and is reduced) and CO is the reducing agent (C rises from +2 to +4 and is oxidised). (ii) Zn is the reducing agent (0 → +2, oxidised) and CuSO₄ is the oxidising agent (Cu²⁺ falls from +2 to 0, reduced).</p>
+</details>
+
 ### 6.4.5 Color Changes of Common Oxidising and Reducing Agents
 *Syllabus 6.4.10 (Supplement)*
 
@@ -392,6 +477,13 @@ $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{
 - I oxidation number increases from $-1 \rightarrow 0$ (increase), it is oxidised
 - Potassium iodide is a **reducing agent**
 - Conditions: colourless $\text{I}^-$ must be **oxidised by an added oxidising agent** (e.g. acidified $\text{KMnO}_4$, chlorine water) to form $\text{I}_2$; the solution turns yellow to yellow-brown, deeper when the $\text{I}_2$ concentration is higher (dark brown at high concentration).
+
+**Supplement practice — colour changes.** Acidified KMnO₄ solution is added dropwise to a solution containing I⁻. What is observed? State which substance is the oxidising agent and which is the reducing agent. What is the final colour if excess I⁻ solution is added?
+
+<details class="note">
+<summary>Answer</summary>
+<p>The purple colour fades and the solution turns colourless (Mn²⁺), while I⁻ is oxidised to yellow-brown I₂; MnO₄⁻ is the oxidising agent and I⁻ the reducing agent. If excess I⁻ is added after KMnO₄ is used up, the purple does not return and the solution stays yellow-brown from I₂.</p>
+</details>
 
 ## Paper 2 / Paper 4 Question Types
 
@@ -411,6 +503,10 @@ $$ \text{Reducing agent (RA): } \text{RA} \xrightarrow{\text{loses } e^-} \text{
 | Colour changes with acidified KMnO₄ and KI | Describe the observations: acidified KMnO₄ purple → colourless; KI colourless → yellow-brown (I₂) not found as a direct colour mark |
 
 > "Not found in the available bank" means that no direct Paper 4 question was found in the available past-paper bank; that row is based on the syllabus learning outcomes.
+>
+> Paper references: the verifiable paper/question references in the text are 0620/43 Oct–Nov 2024 Q5(a)(iii) (mass-loss readings at too-large intervals) and 0620/42 Oct–Nov 2024 Q3(e)(iii) (collision frequency and energy threshold); the remaining rows share their source with T8–T10 of `IGCSE_Chemistry_0620_P2_P4_question_types.md`, which does not list paper codes.
+
+> **Related practice and references.** Rate experiments: Q1 (rate, 15 marks) and Q4 (rate experimental design, 7 marks) of `IG_CAIE_CHEMISTRY_P6_MOCK_en.md`; cross-topic combinations: `IG_CHEM_EXAM_AO2_en.md` (rate curve + collision theory, evaluating measuring methods, displacement/electrolysis/fuel cells + redox, yield + equilibrium); quick reference: `IG_CHEM_EXAM_HANDBOOK_en.md` B.4–B.5; Chinese edition: `supplement/IG_CHEM_CAIE6_cn.md`.
 
 ---
 

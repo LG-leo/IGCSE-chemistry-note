@@ -287,6 +287,20 @@ Dilute sulfuric acid provides mobile ions. Sulfuric acid is not consumed overall
 
 **真题锚点 / Exam anchor.** [2025 0620/42 Q4(a)(vi)](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0620_w25_qp_42.pdf#page=8) 只问稀硫酸（惰性电极）的两种气态产物（MS：hydrogen、oxygen），未分电极、不问现象。
 
+**Core 自测 / Practice｜三个指定体系的产物与现象。** 均用惰性电极。填表：两极产物与最显著的可见现象。
+
+| 电解质 / Electrolyte | 阴极产物 / Cathode product | 阳极产物 / Anode product | 可见现象 / Visible change |
+|---|---|---|---|
+| 熔融 PbBr₂ / Molten PbBr₂ | … | … | … |
+| 浓 NaCl 水溶液 / Concentrated aqueous NaCl | … | … | … |
+| 稀 H₂SO₄ / Dilute H₂SO₄ | … | … | … |
+
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>熔融 PbBr₂：阴极铅（液态，冷却后灰色固体），阳极溴；阳极产生红棕色有毒气体。浓 NaCl 水溶液：阴极氢气，阳极氯气；两极均有气泡，阳极黄绿色气体能使湿润石蕊试纸漂白。稀 H₂SO₄：阴极氢气，阳极氧气；两极均产生无色气泡。</p>
+<p>Molten PbBr₂: lead at the cathode (liquid, grey solid after cooling), bromine at the anode; red-brown toxic gas at the anode. Concentrated aqueous NaCl: hydrogen at the cathode, chlorine at the anode; bubbles at both, yellow-green gas at the anode bleaches damp litmus paper. Dilute H₂SO₄: hydrogen at the cathode, oxygen at the anode; colourless bubbles at both electrodes.</p>
+</details>
+
 ### 4.1.8 电镀（Electroplating）的完整理论
 *考纲 4.1.6、4.1.7（Core）*
 

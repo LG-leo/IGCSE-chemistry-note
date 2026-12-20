@@ -411,7 +411,7 @@ $$\text{Empirical formula} = \text{MgO}$$
 | Some magnesium forms nitride | Gain smaller than if the same Mg all formed MgO. The gain includes N and cannot all be assigned to O; apparent Mg:O is high in the MgO-only calculation | State the method limitation rather than treating gain as a direct oxygen measurement |
 | Incomplete reaction | Unreacted magnesium gains less mass; apparent Mg:O is high | Repeat heating, cooling and weighing to constant mass under laboratory instructions |
 
-### B. Determining the Water of Crystallisation in Hydrated Copper(II) Sulfate (Supplement 3.3.7 + 7.3.4 application)
+### B. Determining the Water of Crystallisation in Hydrated Copper(II) Sulfate (Supplement 3.3.7 + 7.3.5 application)
 
 **Water of crystallisation** is water incorporated into a hydrated salt's crystal structure. In $\text{CuSO}_4 \cdot x\text{H}_2\text{O}$, $x$ gives the number of water molecules per CuSO₄ formula unit. After losing that water the salt is anhydrous CuSO₄. The [worked calculation](#hydrate-calculation) uses the ratio of the amount of water lost to the amount of anhydrous salt, assuming the only mass lost is water.
 

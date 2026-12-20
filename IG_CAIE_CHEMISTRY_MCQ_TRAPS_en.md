@@ -141,7 +141,7 @@ A) −185 kJ/mol  B) +185 kJ/mol  C) −1111 kJ/mol  D) +1111 kJ/mol
 A) increases the yield of products  B) lowers the activation energy  C) changes the ΔH of the reaction  D) is used up in the reaction
 **Answer: B** — provides an alternative pathway with lower Ea. **Trap**: A (never changes yield/position of equilibrium); C (ΔH is a property of the reaction); D (catalysts are not consumed).
 
-## Topic 6 — Chemical Reactions (Q26–30)
+## Topic 6 — Chemical Reactions (Q26–30 + extra Q30A–Q30G)
 
 **Q26** Increasing temperature increases reaction rate because:
 A) particles collide more often  B) more particles have energy ≥ activation energy  C) particles get bigger  D) both A and B
@@ -162,6 +162,34 @@ A) to the left  B) to the right  C) no change  D) depends on temperature
 **Q30** In Zn + CuSO₄ → ZnSO₄ + Cu, zinc is oxidised because it:
 A) gains oxygen  B) loses electrons  C) gains electrons  D) is a solid
 **Answer: B** — Zn → Zn²⁺ + 2e⁻ (loses electrons = oxidation). **Trap**: A (no oxygen involved — the redox here is electron transfer); C (reduction).
+
+**Q30A** Which change is a chemical change?
+A) melting ice  B) dissolving sodium chloride in water  C) burning a candle  D) boiling water
+**Answer: C** — burning forms new substances such as CO₂ and H₂O. **Trap**: A/D (only a change of state); B (dissolving is just dispersion — it is still NaCl).
+
+**Q30B** Blue CuSO₄·5H₂O is heated and turns into a white solid. When water is added to the white solid, the observation is:
+A) it stays white  B) it turns blue  C) it turns pink  D) it turns black
+**Answer: B** — anhydrous CuSO₄ takes up water and blue CuSO₄·5H₂O re-forms. **Trap**: C (pink is the cobalt salt); A (the anhydrous salt turns blue when water is added).
+
+**Q30C** In Fe₂O₃ + 3CO → 2Fe + 3CO₂, which statement is correct?
+A) Fe₂O₃ is oxidised  B) CO is reduced  C) Fe₂O₃ is reduced and CO is oxidised  D) the reaction is not a redox reaction
+**Answer: C** — Fe₂O₃ loses oxygen and is reduced; CO gains oxygen and is oxidised. **Trap**: A/B (oxidation and reduction swapped).
+
+**Q30D** The Roman numeral in potassium manganate(VII) shows that the oxidation number of Mn is:
+A) +2  B) +4  C) +6  D) +7
+**Answer: D** — (VII) directly gives +7. **Trap**: C (miscounting the charges in MnO₄⁻); A (Mn²⁺ is the reduction product).
+
+**Q30E** When a reducing agent is added dropwise to acidified KMnO₄ solution, the colour changes from purple to:
+A) colourless  B) green  C) yellow-brown  D) deep blue
+**Answer: A** — purple MnO₄⁻ is reduced to colourless Mn²⁺. **Trap**: C (yellow-brown is I₂ formed when I⁻ is oxidised).
+
+**Q30F** For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ/mol, which change increases the equilibrium yield of NH₃?
+A) raising the temperature  B) lowering the pressure  C) adding an iron catalyst  D) lowering the temperature
+**Answer: D** — the forward reaction is exothermic, so lowering the temperature shifts equilibrium right. **Trap**: A (raising T shifts equilibrium left, yield falls); B (lowering pressure shifts to the side with more gas molecules, left); C (a catalyst does not change the position of equilibrium).
+
+**Q30G** A reversible reaction in a closed system is at dynamic equilibrium when:
+A) the forward and reverse rates are equal and the concentrations remain constant  B) both forward and reverse reactions stop  C) all reactants have been used up  D) both forward and reverse rates are zero
+**Answer: A** — dynamic equilibrium: equal, non-zero forward and reverse rates and constant concentrations. **Trap**: B/D (equilibrium is not a stop); C (a reversible reaction does not go to completion).
 
 ## Topic 7 — Acids, Bases & Salts (Q31–35)
 
@@ -277,5 +305,11 @@ Extra questions (Topic 3, Q17A–Q17F, 6 questions):
 | Q | Q17A | Q17B | Q17C | Q17D | Q17E | Q17F |
 |---|---|---|---|---|---|---|
 | A | D | A | A | A | A | B |
+
+Extra questions (Topic 6, Q30A–Q30G, 7 questions):
+
+| Q | Q30A | Q30B | Q30C | Q30D | Q30E | Q30F | Q30G |
+|---|---|---|---|---|---|---|---|
+| A | C | B | C | D | A | D | A |
 
 **Note**: The heavy concentration of "B" answers is a quirk of this selection (real papers randomise). In the actual exam, do NOT pattern-match — always eliminate distractors.

@@ -199,3 +199,21 @@ Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)
 You have one unknown blue dye and two reference blue dyes. Plan a paper chromatography experiment to test whether the unknown may contain both reference dyes. Explain how you will make the comparison fair and what result supports the conclusion.
 
 **Answer.** Spot all three samples separately on a pencil baseline on the same paper. Keep the baseline above the solvent and mark the solvent front immediately after development. Compare the positions of the unknown’s spots with the references on the same paper. A spot aligning with each reference supports the conclusion that both dyes may be present. An extra spot indicates a further component.
+
+
+## Additional practice — Electrolysis (outside the 40 marks)
+
+A student electrolyses dilute sulfuric acid with inert electrodes and measures the volume ratio of the gases.
+
+(a) State the electrode material, power supply and collection method needed so that the volumes of H₂ and O₂ can be compared under the same conditions. [2]
+(b) Describe the test and observation used to identify the gas at the cathode and at the anode. [2]
+(c) After prolonged electrolysis the measured V(H₂):V(O₂) is slightly greater than 2:1. Give one possible reason. [1]
+(d) Explain why concentrated aqueous NaCl cannot replace dilute sulfuric acid in this experiment. [1]
+
+**Answers and marks**
+- (a) Inert electrodes such as graphite or platinum and a DC supply (1); two graduated gas collectors, one for each electrode, read at the same temperature and pressure over the same time interval (1).
+- (b) Cathode gas: a lighted splint gives a squeaky pop → H₂ (1). Anode gas: a glowing splint relights → O₂ (1).
+- (c) A greater fraction of the oxygen than of the hydrogen dissolves in the water (or a side reaction at the graphite anode consumes some oxygen), making V(H₂):V(O₂) higher (1).
+- (d) NaCl solution contains Cl⁻, so chlorine (a yellow-green gas) forms at the anode instead of oxygen; the products change, so it cannot demonstrate the electrolysis of water (1).
+
+**Marking note:** In (c), "experimental error" alone scores nothing; a specific cause that makes the ratio higher is required.
