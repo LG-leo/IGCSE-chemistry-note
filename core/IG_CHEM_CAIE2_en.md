@@ -2,7 +2,7 @@
 
 > This topic is the **foundation** of chemistry. Starting from the most fundamental question — "what is matter made of" — it builds a complete cognitive framework from microscopic particles to macroscopic substances. Below is a detailed exposition, section by section, focusing on principles and in-depth explanation.
 >
-> **Note on section numbers:** Section numbers in these notes (e.g. 2.4.4, 2.4.5) are internal labels and do not always match the 0620 syllabus clause numbers; the clauses a section covers are given in the italic syllabus label under its heading. Common mismatches: 2.2.4 → 2.3.2; 2.3.4 → no separate clause; 2.3.5 → 2.3.4; 2.4.4 → 2.4.5; 2.4.5 → 2.4.4 + 2.4.7.
+> **Note on section numbers and scope:** Section numbers are internal labels; the 0620 syllabus clauses covered by each section are given in the italic label under its heading (the full section-to-clause map is at the top of `supplement/IG_CHEM_CAIE2_en.md`). This Core edition keeps the same section numbers as the Supplement edition but includes Core outcomes only, so the following sections are not included (they belong to the Supplement or are extensions — see the Supplement edition): **2.2.2 (model explanation), 2.3.3–2.3.6 (isotope explanation, calculation and background), 2.4.4 (giant ionic lattice, Supp 2.4.5), 2.6.4 (SiO₂, Supp 2.6.3–4), 2.7 (metallic bonding, all Supplement)**. Gaps in the numbering are expected.
 
 ---
 
@@ -116,7 +116,7 @@ Find neutrons from $A-Z$. A neutral atom has $Z$ electrons. To find the charge o
 |---|---:|---:|---:|
 | $^{35}_{17}\mathrm{Cl}$ | … | … | … |
 | $^{37}_{17}\mathrm{Cl}^{-}$ | … | … | … |
-| $^{63}_{29}\mathrm{Cu}^{+}$ | … | … | … |
+| $^{27}_{13}\mathrm{Al}^{3+}$ | … | … | … |
 | … | 16 | 17 | 18 |
 
 <details class="note" markdown="1">
@@ -126,7 +126,7 @@ Find neutrons from $A-Z$. A neutral atom has $Z$ electrons. To find the charge o
 |---|---:|---:|---:|
 | $^{35}_{17}\mathrm{Cl}$ | 17 | 18 | 17 |
 | $^{37}_{17}\mathrm{Cl}^{-}$ | 17 | 20 | 18 |
-| $^{63}_{29}\mathrm{Cu}^{+}$ | 29 | 34 | 28 |
+| $^{27}_{13}\mathrm{Al}^{3+}$ | 13 | 14 | 10 |
 | $^{33}_{16}\mathrm{S}^{2-}$ | 16 | 17 | 18 |
 
 In the last row, 16 protons identify S, $16+17=33$ gives the mass number, and $16-18=-2$ gives the charge. May/June 2024 Paper 41 Q2 awards separate marks in this row for the two numbers in their correct positions, the element symbol and the charge.
@@ -287,10 +287,19 @@ Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transfer
 
 </details>
 
-### 2.4.5 Physicochemical Explanation of Ionic Compound Properties
+### 2.4.5 Properties of Ionic Compounds
 *Syllabus 2.4.4 (Core)*
 
-**Core 2.4.4 — Properties.** Ionic compounds generally have high melting and boiling points and conduct poorly as solids but conduct when molten or in aqueous solution.
+**Core 2.4.4 — Describe the properties.**
+- **High melting and boiling points** (compared with simple molecular compounds and many metals).
+- **Electrical conductivity:** poor as a solid (ions are fixed in the lattice and cannot move freely); conducts when molten or in aqueous solution (ions can move freely).
+- **Usually hard and brittle** (extension, not a required property of 2.4.4).
+
+**Core check.** State the electrical conductivity of an ionic compound as a solid, when molten and in aqueous solution, and say whether explaining why it has a high melting point is required by 2.4.4.
+<details class="note">
+<summary>Answer</summary>
+<p>Poor as a solid (ions fixed in lattice positions); conducts when molten or in aqueous solution (ions can move). 2.4.4 requires <strong>describing</strong> the properties; <strong>explaining</strong> them with strong ionic bonds and whether ions are mobile is Supplement 2.4.7 (see the Supplement edition §2.4.5).</p>
+</details>
 
 ---
 
@@ -439,27 +448,40 @@ Diamond and graphite are both elemental carbon; their different structures and m
 <p>May/June 2024 Paper 43 Q3(a)(iv) credits graphite's giant covalent structure, attractions between CO molecules, and their relative weakness.</p>
 </details>
 
+## Paper 1 / Paper 3 (Core) Question Guide
+
+Core candidates sit **Paper 1** (Core MCQ, 40 questions) and **Paper 3** (Core structured, 80 marks); Papers 2 and 4 are Extended. The past-paper bank used for these notes contains only Papers 2 and 4, so the table below lists common Core-paper question forms derived from the same Core outcomes:
+
+| Paper 1 (Core MCQ) | Paper 3 (Core structured) |
+| --- | --- |
+| Identify an element, compound or mixture from a particle diagram (Core 2.1.1) | Describe the differences between elements, compounds and mixtures (Core 2.1.1) |
+| Relative charges and masses of protons, neutrons, electrons; particle counts from notation (Core 2.2.2–4, 2.3.2) | Complete a proton/neutron/electron table for atoms and ions, or write the symbol from particle counts (Core 2.2.3–4, 2.3.2) |
+| Deduce the element, group and period from electronic configuration (Core 2.2.5–2.2.6) | Give electronic configurations of atoms or ions and link them to group and period (Core 2.2.5–2.2.6) |
+| Identify isotopes (Core 2.3.1–2) | Define isotopes (Core 2.3.1) |
+| Decide the conductivity or use of an ionic compound, simple molecular substance or graphite (Core 2.4.4, 2.5.3, 2.6.1–2) | Draw dot-and-cross diagrams for Group I + VII ions and for H₂/Cl₂/H₂O/CH₄/NH₃/HCl (Core 2.4.3, 2.5.2); describe properties of ionic and simple molecular compounds and the structures and uses of diamond and graphite (Core 2.4.4, 2.5.3, 2.6.1–2) |
+
 ## Paper 2 / Paper 4 Question Types
 
-> Papers 2 and 4 are both Extended. Core and Supplement labels refer to content in the 0620 (2026–2028) syllabus.
+> **Core question types only.** Papers 2 and 4 are both Extended; this Core edition covers only the Core outcomes of the 0620 (2026–2028) syllabus. Question types for the Supplement outcomes (2.3.3–4, 2.4.5–7, 2.5.4–5, 2.6.3–4, 2.7.1–2) are in the question-type table at the end of the Supplement edition. The table is checked against the past-paper bank used for these notes (six Paper 2 and seventeen Paper 4 papers). "Not seen in the bank" means only that no matching question was found in this bank, not that the question type never occurs.
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
 | Distinguish an element, a compound and a mixture from particle diagrams. Identify the different kinds of particles, then inspect their composition (Core 2.1.1) | Describe the differences between elements, compounds and mixtures (Core 2.1.1) — no direct question in the 17 Paper 4 papers in this library; only classification edge items (e.g. w24_qp_42 Q1(a), s25_qp_43 Q1(a)) |
 | Relative charge and mass of proton, neutron, electron (Core 2.2.2) — no direct Paper 2 question in the 6 papers here; indirect only: s24_qp_21 Q4 (atomic-structure statements), m26_qp_22 Q3 (X²⁺ ion) | State relative charges and masses (e.g. w25_qp_41 Q1(a), s25_qp_41 Q2(a)); define nucleon number (w24_qp_41 Q2(a)); define proton number — only indirectly in this library (e.g. s26_qp_41 Q1(a)(iii) "23 protons", w23_qp_42 Q1(c) "atomic number 14"); complete a particle table (Core 2.2.2–4) |
 | Deduce proton, neutron and electron counts from nuclide notation and charge (Core 2.2.3–4, 2.3.2) — no direct Paper 2 question in the 6 papers here; closest: particle-count table (s26_qp_22 Q5), Zn counts (s25_qp_22 Q3), X²⁺ inference (m26_qp_22 Q3) | Complete a particle table in both directions. Find particle counts from an atom or ion symbol, or use the counts to write its full symbol (Core 2.2.3–4, 2.3.2) |
-| Electronic configuration ($Z$ = 1–20); group and period from it | Give the electronic configuration; link outer electrons to group and shells to period |
-| Identify isotopes (Core 2.3.1–2: s24_qp_21 Q6, w24_qp_22 Q3, s26_qp_22 Q5) and select the electronic explanation for their identical chemical properties (Supplement 2.3.3); also calculate $A_r$ from relative isotopic masses and abundances (Supplement 2.3.4: s25_qp_22 Q5, s26_qp_21 Q4) | Define isotopes (Core 2.3.1). Explain their identical chemical properties using the same electron count and therefore the same electronic configuration. Calculate $A_r$ from relative isotopic masses and abundances (Supplement 2.3.3–4) |
-| Identify the structure type from properties and select the forces overcome during melting (Supplement 2.4.7, 2.5.5) | Explain melting-point differences by comparing the strong attractions in an ionic or giant covalent structure with the weak attractions between simple molecules (Supplement 2.4.7, 2.5.5) |
-| Judge electrical conductivity and its reasons (solid / molten / aqueous) (Core 2.4.4(b), 2.5.3(b)) — no exact "which substance conducts" MCQ in this library; close items: s24_qp_21 Q7, m26_qp_22 Q7, s25_qp_22 Q6, s26_qp_21 Q5, w24_qp_22 Q5 | Explain why ionic compounds conduct when molten or aqueous but not when solid |
-| Select a dot-and-cross diagram by checking shared pairs and lone pairs (Supplement 2.5.4) — no dot-and-cross text found in the 6 Paper 2 papers here (diagrams may be lost by OCR); close items: w24_qp_22 Q6 (CO₂ covalent-bond diagram), s24_qp_21 Q8 (shared electrons in N₂ and C₂H₄), Q9 (total electrons in NH₃) | Draw dot-and-cross diagrams (Core 2.4.3, 2.5.2; Supplement 2.4.6, 2.5.4). Observed in the 17 Paper 4 papers here: ionic — NaCl, MgO, MgS, MgF₂, AlF₃ (2.4.3, 2.4.6); covalent — F₂, O₂, N₂, Cl₂O, SCl₂, SnCl₄, NCl₃, NF₃, CH₃OH, ethanol, ethanoic acid (2.5.2, 2.5.4). Dot-and-cross diagrams of the syllabus examples H₂, Cl₂, H₂O, CH₄, NH₃, HCl and of C₂H₄, CO₂ were not found here. Label the charges on ions. |
-| Write the formula of an ionic compound | Deduce the formula from ion charges or from a diagram (e.g. s24_qp_41 Q6(d)(ii), s26_qp_42 Q4(b), w25_qp_43 Q3(f)); describe the formation of ions — this library has "describe how atoms form positive ions" (s24_qp_42 Q2(a)(i)), but no Paper 4 question directly asking to describe the formation of ionic bonds |
-| Match diamond and graphite structures to properties and uses (Core 2.6.1–2), or compare diamond and SiO₂ (Supplement 2.6.3–4) | Explain graphite conductivity using delocalised electrons (s24_qp_43 Q3(a)(i), s25_qp_42 Q2(c)(i)(ii)) and link it to electrodes (s26_qp_41 Q5(a)(ii), w24_qp_41 Q3(e)(ii)) and lubricants (w24_qp_43 Q1(h)) (Core 2.6.1–2). Giant covalent SiO₂ (w24_qp_43 Q1(g), s23_qp_42 Q1(b), w25_qp_43 Q2(b)(i)) and a substance similar to SiO₂ (s26_qp_42 Q2(b)(ii), MS: diamond); no Paper 4 question here directly tests diamond in cutting tools (see Paper 2 s26_qp_22 Q7), nor asks for an explanation of the similar properties (Supplement 2.6.3–4) |
-| Use the metallic bonding model to assess statements about conductivity, malleability or ductility (Supplement 2.7.1–2) | Describe the electrostatic attraction between positive ions in a giant metallic lattice and delocalised electrons (s25_qp_41 Q3(a)(i), w25_qp_41 Q2(b), s25_qp_43 Q3(a)(i)–(iii)); explain why the attraction persists as the layers of ions slide — no direct Paper 4 question in the 17 papers here; this explanation appears only in Paper 2 (s26_qp_21 Q6, w24_qp_22 Q9) (Supplement 2.7.1–2) |
-| Nucleus (protons, neutrons) and electron shells (Core 2.2.1) — closest in this library: s24_qp_21 Q4 (atomic-structure statements) | Electronic configurations of atoms and ions (Core 2.2.5) — s25_qp_41 Q2(c) (Ca 2,8,8,2 and a negative ion with the same configuration), s25_qp_43 Q2(c) (O 2,6 and a positive ion with the same configuration); particle table: see row 3 |
-| Identify ions (including their electronic configurations) (Core 2.2.5) — s25_qp_22 Q4 (2,8,8 particle; MS: Ar/Cl⁻) | Giant ionic lattice as a regular arrangement of alternating positive and negative ions (Supplement 2.4.5) — s26_qp_42 Q2(b)(i) |
-| Formation of ions and ionic bonding (Core 2.4.1–2.4.2) — w24_qp_22 Q4 (which pair of elements forms a compound with a strong attraction between oppositely charged ions) | Define a covalent bond (a pair of electrons shared between two atoms, giving noble gas configurations) (Core 2.5.1) — s25_qp_42 Q2(a) (MS: pair of electrons / shared between two atoms) |
-| Why simple molecular substances do not conduct (Core 2.5.3(b), Supplement 2.5.5(b)) — no direct question in the 6 Paper 2 papers here | Explain the poor conductivity of simple molecular substances (Core 2.5.3(b), Supplement 2.5.5(b)) — s25_qp_42 Q2(b)(iv) (liquid Cl₂O poor conductor: no ions / no mobile electrons) |
+| Electronic configuration ($Z$ = 1–20); group and period from it (Core 2.2.5–2.2.6) | Give electronic configurations of atoms and ions; link outer electrons to group and shells to period (Core 2.2.5–2.2.6) |
+| Identify isotopes (Core 2.3.1–2: s24_qp_21 Q6, w24_qp_22 Q3, s26_qp_22 Q5) | Define isotopes (Core 2.3.1); read and write atom/ion notation (Core 2.3.2) |
+| Judge electrical conductivity and its reasons (solid / molten / aqueous) (Core 2.4.4(b), 2.5.3(b)) — no exact "which substance conducts" MCQ in this library; close items: s24_qp_21 Q7, m26_qp_22 Q7, s25_qp_22 Q6, s26_qp_21 Q5, w24_qp_22 Q5 | Describe the properties of ionic compounds (Core 2.4.4): high melting/boiling points, poor conductivity as solid, conducts when molten or aqueous; explain why simple molecular substances do not conduct (Core 2.5.3(b)) — s25_qp_42 Q2(b)(iv) (liquid Cl₂O: no ions / no mobile electrons) |
+| Core requires drawing Group I + VII ions (NaCl, LiF) and H₂, Cl₂, H₂O, CH₄, NH₃, HCl (Core 2.4.3, 2.5.2). No dot-and-cross text found in the 6 Paper 2 papers here; close items: w24_qp_22 Q6 (CO₂ diagram), s24_qp_21 Q8/Q9 | Draw dot-and-cross diagrams for the ions and molecules above and label ion charges (Core 2.4.3, 2.5.2). Observed in the 17 Paper 4 papers here (some are Supplement extensions): ionic — NaCl, MgO, MgS, MgF₂, AlF₃; covalent — F₂, O₂, N₂, Cl₂O, SCl₂, SnCl₄, NCl₃, NF₃, CH₃OH, ethanol, ethanoic acid; dot-and-cross diagrams of the syllabus examples H₂, Cl₂, H₂O, CH₄, NH₃, HCl were not found here |
+| Match diamond and graphite structures to properties and uses (Core 2.6.1–2) | Explain graphite conductivity using delocalised electrons (s24_qp_43 Q3(a)(i), s25_qp_42 Q2(c)(i)(ii)) and link it to electrodes (s26_qp_41 Q5(a)(ii), w24_qp_41 Q3(e)(ii)) and lubricants (w24_qp_43 Q1(h)) (Core 2.6.1–2); no Paper 4 question here directly tests diamond in cutting tools (see Paper 2 s26_qp_22 Q7) |
+| Nucleus (protons, neutrons) and electron shells (Core 2.2.1); identify ions including their electronic configurations (Core 2.2.5) — closest: s24_qp_21 Q4, s25_qp_22 Q4 (2,8,8 particle; MS: Ar/Cl⁻) | Give electronic configurations of atoms and ions (Core 2.2.5) — s25_qp_41 Q2(c) (Ca 2,8,8,2 and a negative ion with the same configuration), s25_qp_43 Q2(c) (O 2,6 and a positive ion with the same configuration) |
+| Formation of ions and ionic bonding (Core 2.4.1–2.4.2) — w24_qp_22 Q4 (which pair of elements forms a compound with a strong attraction between oppositely charged ions) | Define a covalent bond (a pair of electrons shared between two atoms, giving noble gas configurations) (Core 2.5.1) — s25_qp_42 Q2(a) (MS: pair of electrons / shared between two atoms); describe the formation of ions (Core 2.4.1) |
+| Why simple molecular substances do not conduct (Core 2.5.3(b)) — no direct question in the 6 Paper 2 papers here | Explain the poor conductivity of simple molecular substances (Core 2.5.3(b)) — s25_qp_42 Q2(b)(iv) (liquid Cl₂O poor conductor: no ions / no mobile electrons) |
+| Write the formula of an ionic compound (cross-topic; rules in Topic 3 §3.1) | Write the formula of an ionic compound, or deduce it from ion charges or a diagram (cross-topic; rules in Topic 3 §3.1; deducing from charges/diagrams also involves Supplement 3.1.6) |
+
+> **Question types not listed:** 2.3.3–2.3.4 (electronic explanation of isotope properties, $A_r$ calculation), 2.4.5–2.4.7 (giant ionic lattice, metal + non-metal dot-and-cross diagrams, explaining ionic properties), 2.5.4–2.5.5 (CH₃OH/C₂H₄/O₂/CO₂/N₂ dot-and-cross diagrams, explaining simple molecular properties), 2.6.3–2.6.4 (SiO₂ and its similarity to diamond), and 2.7.1–2.7.2 (metallic bonding and explaining metallic properties) are Supplement content; see the question-type table at the end of the Supplement edition.
+
+> **Note on Paper 3.** This table lists Papers 2 and 4 only; the only Paper 3 paper in the bank is `0620_s24_qp_31`. There are no Paper 1 or Paper 5 papers in the bank, and no Topic 2 question was found in the Paper 6 papers collected.
 
 ---
 
@@ -471,11 +493,12 @@ Topic 2 establishes a complete framework for understanding the material world fr
 |---------|--------------|-------------|
 | **2.1** | How is matter classified? | Elements (single atom type) → Compounds (chemically bonded) → Mixtures (physically mixed) |
 | **2.2** | What is inside an atom? | Nucleus (protons + neutrons) + electron shells; electron configuration determines the Periodic Table structure |
-| **2.3** | Can the same element have different masses? | Isotopes: same number of protons, different numbers of neutrons; identical chemical properties |
-| **2.4** | How do metals and non-metals combine? | Electron transfer → formation of ions → electrostatic attraction forms ionic bonds → giant lattice |
+| **2.3** | Can the same element have different masses? | Isotopes: same number of protons, different numbers of neutrons (the electronic explanation and $A_r$ calculation are in the Supplement) |
+| **2.4** | How do metals and non-metals combine? | Electron transfer → formation of cations and anions → electrostatic attraction forms ionic bonds; ionic compounds have high melting/boiling points, do not conduct as solids and conduct when molten or aqueous |
 | **2.5** | How do non-metals combine with each other? | Electron sharing → covalent bonds → formation of molecules → weak intermolecular forces |
 | **2.6** | Why are the two faces of carbon so different? | Same atoms, different arrangements → diamond (3D network) vs graphite (layered + delocalized electrons) |
-| **2.7** | What makes metals unique? | Positive ions + delocalized electron sea → combination of electrical/thermal conductivity and malleability |
+
+> Supplement content ($A_r$ from isotopes, giant ionic lattice, SiO₂, metallic bonding, etc.) is in `supplement/IG_CHEM_CAIE2_en.md`.
 
 **The central concept running through the entire topic**: Different arrangements and bonding give substances different properties. Full outer shells help predict many of the simple structures in this chapter. Understanding the **causal relationship between microscopic structure and macroscopic properties** is the key to mastering chemical thinking.
 

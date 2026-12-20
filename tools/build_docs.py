@@ -1,13 +1,22 @@
 #!/usr/bin/env python3
-"""Stage the source notes into ``docs/`` for the MkDocs build.
+"""Stage the source notes into four independent edition sites.
 
 The 12 topic notes live in two editions: ``core/IG_CHEM_CAIE1..12_*`` (Core-only)
 and ``supplement/IG_CHEM_CAIE1..12_*`` (complete Core + Supplement edition).
-The remaining sources (``IG_CHEM_EXAM_*``, ``IG_CAIE_CHEMISTRY_*``, ``CAIE_*``,
-``periodic_table_IGCSE.md``) stay at the repository root.  MkDocs needs a single
-``docs_dir``; this script is the only generator:
+The published site is split into four independent MkDocs sites (see
+``tools/pages.json`` -> ``editions``):
 
-  1. reads ``tools/pages.json`` (the manifest: every published page, source -> target),
+  * ``core-chinese``       — Core only, Chinese
+  * ``supplement-chinese`` — Core + Supplement, Chinese
+  * ``core-english``       — Core only, English
+  * ``supplement-english`` — Core + Supplement, English
+
+The remaining sources (``IG_CHEM_EXAM_*``, ``IG_CAIE_CHEMISTRY_*``, ``CAIE_*``,
+``periodic_table_IGCSE.md``) stay at the repository root and are shared into the
+editions that need them.  MkDocs needs one ``docs_dir`` per site; this script is
+the only staging generator:
+
+  1. reads ``tools/pages.json`` (the manifest: editions, nav, every page),
   2. strips the boilerplate credit lines,
   3. splits the "📋 考纲综合整理 — 全书总览" / "📋 Syllabus Overview" H1 section out of
      topic 1 into its own page (so topic 1 starts at "TOPIC 1"),
@@ -15,12 +24,14 @@ The remaining sources (``IG_CHEM_EXAM_*``, ``IG_CAIE_CHEMISTRY_*``, ``CAIE_*``,
      that into a giant setext <h2>),
   5. turns the first H1 into the front-matter ``title`` and demotes every other H1 to H2,
   6. unwraps the fenced-HTML interactive periodic table into a standalone page,
-  7. regenerates ``docs/index.md`` and the ``# >>> nav`` block of ``mkdocs.yml``,
-  8. copies ``assets/`` into ``docs/assets/``.
+  7. for each edition, writes ``build/editions/<id>/docs/``, its ``index.md`` and
+     a child MkDocs config (``build/editions/<id>/mkdocs.yml`` inheriting the
+     repository-level ``mkdocs.yml`` template),
+  8. copies ``assets/`` into each edition's ``docs/assets/``.
 
 Run from the repository root:
 
-    python tools/build_docs.py            # validate + write
+    python tools/build_docs.py            # validate + stage the four editions
     python tools/build_docs.py --check    # validate only, write nothing
 
 Exit code is non-zero (loudly) if the manifest, a source file, or a generated page
@@ -35,7 +46,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DOCS = ROOT / "docs"
+BUILD = ROOT / "build"
+EDITIONS_ROOT = BUILD / "editions"
 MKDOCS = ROOT / "mkdocs.yml"
 MANIFEST_PATH = ROOT / "tools" / "pages.json"
 ASSETS = ROOT / "assets"
@@ -521,7 +533,7 @@ def render_page(entry: dict, lines: list, problems: Problems, stats: dict,
     title = (title or entry.get("nav") or Path(entry["dest"]).stem).strip()
     body = "\n".join(lines) + "\n"
     # Topic sources live in the repository root or in core/ / supplement/, while
-    # generated pages can be nested (cn/core/topic1.md -> ../../assets/...).
+    # generated pages inside an edition can be nested (extras/foo.md -> ../assets/...).
     # Normalise every source link (assets/ or ../assets/) to the page's own depth.
     depth = len(Path(entry["dest"]).parent.parts)
     body = re.sub(r"(!\[[^]\n]*\]\()(?:\.\./)*assets/",
@@ -534,19 +546,31 @@ def render_page(entry: dict, lines: list, problems: Problems, stats: dict,
         head += "\n".join(prepend) + "\n\n"
     if entry.get("section_heading"):
         head += "## %s\n\n" % entry["section_heading"]
-    stats["written"][entry["dest"]] = {"title": title, "nav": entry["nav"],
-                                       "group": entry["group"], "topic": entry.get("topic"),
-                                       "lines": lines}
+    info = {"title": title, "nav": entry["nav"], "group": entry["group"],
+            "topic": entry.get("topic"), "lines": lines}
+    for edition_id in entry.get("editions", []):
+        stats["written"].setdefault(edition_id, {})[entry["dest"]] = dict(info)
     return head + body
 
 
 def build_pages(manifest: dict, problems: Problems, stats: dict) -> dict:
+    """Render every manifest entry once and place it in each edition it belongs to.
+
+    Returns ``{edition_id: {dest: markdown}}``.  A shared page (e.g. the bilingual
+    key-points checklist) is rendered once and copied into its editions.
+    """
     pages = manifest["pages"]
     by_source = {}
     for entry in pages:
         by_source.setdefault(entry["src"], []).append(entry)
 
-    rendered = {}
+    rendered = {edition["id"]: {} for edition in manifest["editions"]}
+
+    def place(entry: dict, content: str) -> None:
+        for edition_id in entry.get("editions", []):
+            if edition_id in rendered:
+                rendered[edition_id][entry["dest"]] = content
+
     for src, entries in by_source.items():
         path = ROOT / src
         if not path.exists():
@@ -570,10 +594,10 @@ def build_pages(manifest: dict, problems: Problems, stats: dict) -> dict:
 
         for entry in entries:
             if "extract" not in entry:
-                rendered[entry["dest"]] = render_page(entry, lines, problems, stats)
+                place(entry, render_page(entry, lines, problems, stats))
         for entry, section, title in extracts:
-            rendered[entry["dest"]] = render_page(
-                entry, section, problems, stats, title_override=title, heading_consumed=True)
+            place(entry, render_page(
+                entry, section, problems, stats, title_override=title, heading_consumed=True))
     return rendered
 
 
@@ -677,141 +701,104 @@ def verify_math_rendering(pages: dict, problems: Problems, stats: dict) -> None:
 
 
 # --------------------------------------------------------------------------- index
-def build_index(manifest: dict, rendered: dict, stats: dict) -> str:
-    pages = manifest["pages"]
+def _page_label(entry: dict, edition: dict) -> str:
+    if edition.get("docs_lang") == "en" and entry.get("nav_en"):
+        return entry["nav_en"]
+    return entry["nav"]
+
+
+def _cards(entries: list, stats: dict, edition_id: str) -> str:
+    """One grid card per page: linked title, rule, summary."""
+    out = []
+    for entry in entries:
+        info = stats["written"].get(edition_id, {}).get(entry["dest"], {})
+        desc = info.get("desc") or "—"
+        out.append("-   __[%s](%s)__\n\n    ---\n\n    %s\n" %
+                   (entry["nav"], entry["dest"], desc))
+    return "\n".join(out)
+
+
+def _skill_list(entries: list, edition: dict) -> str:
+    return "\n".join("- [%s](%s)" % (_page_label(e, edition), e["dest"]) for e in entries)
+
+
+def _edition_switcher(manifest: dict, current_id: str) -> str:
+    buttons = []
+    for other in manifest["editions"]:
+        if other["id"] == current_id:
+            continue
+        buttons.append('<a class="md-button" href="../%s/">%s</a>' %
+                       (other["id"], other["label"]))
+    return "\n".join(buttons)
+
+
+def build_edition_index(manifest: dict, edition: dict, stats: dict) -> str:
+    """Home page for one edition (its own cards, extras lists and edition switcher)."""
+    eid = edition["id"]
+    lang = edition["docs_lang"]
+    pages = [p for p in manifest["pages"] if eid in p.get("editions", [])]
 
     def in_group(name: str) -> list:
         return [p for p in pages if p["group"] == name]
 
-    repo = "https://github.com/LG-leo/IGCSE-chemistry-note"
-
-    def cards(entries: list, lang: str) -> str:
-        """One grid card per page: summary + a button to itself + a link to the twin."""
-        out = []
-        for entry in entries:
-            info = stats["written"][entry["dest"]]
-            if lang == "cn":
-                other = entry["dest"].replace("cn/", "en/", 1)
-                primary, secondary = "中文笔记", "English"
-            else:
-                other = entry["dest"].replace("en/", "cn/", 1)
-                primary, secondary = "English notes", "中文"
-            desc = info.get("desc") or "—"
-            out.append(
-                "-   __%s__\n\n    ---\n\n    %s\n\n    [%s](%s){ .md-button } · [%s](%s)\n"
-                % (entry["nav"], desc, primary, entry["dest"], secondary, other))
-        return "\n".join(out)
-
-    def skill_list(entries: list) -> str:
-        return "\n".join("- [%s](%s)" % (e["nav"], e["dest"]) for e in entries)
-
+    primary = in_group("%s-%s" % (lang, edition["syllabus_edition"]))
+    extras = in_group("%s-extra" % lang)
     standalone = next((a["dest"] for a in manifest.get("artifacts", [])
                        if a["dest"].endswith("periodic-table-standalone.html")), None)
-    standalone_link = ""
-    if standalone:
-        standalone_link = ("[交互式元素周期表 / Interactive periodic table](%s){ .md-button }\n"
-                           % standalone)
 
-    cn_core, cn_supp = in_group("cn-core"), in_group("cn-supplement")
-    en_core, en_supp = in_group("en-core"), in_group("en-supplement")
-    body = f"""---
-title: "IGCSE Chemistry 0620 笔记 · Core 核心版 + Supplement 完整版 · 中英双语"
-description: "Cambridge IGCSE Chemistry 0620（2026–2028）深度原理笔记：12 个主题、中英双语，分 Core 核心版与 Supplement 完整版两套，共 {len(pages)} 份文档，外加 AO2 跨主题框架、速查手册与备考专项，点开即读。"
-hide:
-  - navigation
-  - toc
----
+    head = (
+        "---\n"
+        "title: %s\n"
+        "description: %s\n"
+        "hide:\n"
+        "  - navigation\n"
+        "  - toc\n"
+        "---\n\n"
+        % (json.dumps(edition["index_title"], ensure_ascii=False),
+           json.dumps(edition["site_description"], ensure_ascii=False))
+    )
 
-# IGCSE Chemistry 0620 笔记
-
-**Core 核心版 + Supplement 完整版 · 12 个主题 · {len(pages)} 份文档 · 中英双语 · 对齐 2026–2028 考纲**
-
-[中文 Core 核心版 :material-arrow-right:](cn/core/topic1.md){{ .md-button .md-button--primary }}
-[中文 Supplement 完整版](cn/topic1.md){{ .md-button }}
-[English Core](en/core/topic1.md){{ .md-button }}
-[English Supplement](en/topic1.md){{ .md-button }}
-{standalone_link}
-## 中文笔记 · Core 核心版（只含 Core）
-
-<div class="grid cards" markdown>
-
-{cards(cn_core, "cn")}
-
-</div>
-
-## 中文笔记 · Supplement 完整版（Core + Supplement）
-
-<div class="grid cards" markdown>
-
-{cards(cn_supp, "cn")}
-
-</div>
-
-### 跨主题框架与速查手册
-
-{skill_list(in_group("cn-extra"))}
-
-## English Notes · Core Edition (Core only)
-
-<div class="grid cards" markdown>
-
-{cards(en_core, "en")}
-
-</div>
-
-## English Notes · Supplement Complete Edition (Core + Supplement)
-
-<div class="grid cards" markdown>
-
-{cards(en_supp, "en")}
-
-</div>
-
-### AO2 framework & handbook
-
-{skill_list(in_group("en-extra"))}
-
-## 备考专项 / Exam skills
-
-### 考纲与总览 / Syllabus & Overview
-
-{skill_list(in_group("syllabus"))}
-
-### 专项训练 / Skills drills
-
-{skill_list(in_group("drills"))}
-
-### 答题语言 / Exam language
-
-{skill_list(in_group("language"))}
-
-## 这套笔记怎么组织
-
-- **两套版本，按需选读**：每个主题各有 **Core 核心版**（只含考纲 Core 条款）与 **Supplement 完整版**（Core + Supplement 全部内容）两份中英双语文档。
-  考 Core 的同学读 Core 版即可；考 Extended 的同学读 Supplement 完整版。
-- **主题即章节**：12 个主题的中英两版同源同结构，小节标题一一对应。
-- **原理优先、带完整步骤**：主题页先讲机理再给结论，而不是罗列事实——《化学反应》讲碰撞理论与
-  Le Chatelier 原理，《化学计量学》把摩尔、气体体积、浓度与滴定串成一条链；关键计算给出完整
-  代入过程（摩尔与气体体积、滴定、焓变、产率与纯度）。多数主题页末尾另有总结性小节。
-- **考场套路放在「备考专项」**：选择题陷阱、有机推断、Paper 6 模拟卷、命令词与 Mark Scheme 措辞、
-  考点总清单都不在主题页里，而在侧栏的「备考专项 / Exam Skills」分组。
-- **公式可读**：所有化学式与公式由**本地托管**的 MathJax 在浏览器端渲染，页面不请求任何 CDN。
-
-## 中文版和 English 版的关系
-
-| 你要什么 | 看哪一版 |
-| --- | --- |
-| 快速理解概念、背定义（母语） | 中文版，术语后附英文原词，考场上直接写英文 |
-| 习惯英文作答 / 练 Paper 4 表述 | English 版，措辞贴近 mark scheme |
-| 中英对照查漏 | 同一主题两版内容一一对应，可以并排看 |
-
-## 边界声明
-
-- 本笔记为个人整理，**非 CAIE 官方教材**；考纲条目与层级一律以官方 syllabus 为准。
-- 正文按 Core / Supplement 分版收录，覆盖情况以 `IG_chem_syllabus.md` 为准逐条核对。
-- 源码、考纲摘要与构建脚本：[GitHub 仓库]({repo}) · 构建与部署说明见仓库的 `SITE.md`。
-"""
-    return body
+    parts = [head]
+    if lang == "cn":
+        parts.append("# %s\n\n" % edition["index_title"])
+        parts.append("**%s**\n\n" % edition["index_subtitle"])
+        parts.append("[开始阅读 Topic 1 :material-arrow-right:](topic1.md)"
+                     "{ .md-button .md-button--primary }\n")
+        if standalone:
+            parts.append("[交互式元素周期表](%s){ .md-button }\n" % standalone)
+        parts.append("\n## 主题笔记（%s）\n\n" % edition["label"])
+        parts.append('<div class="grid cards" markdown>\n\n%s\n\n</div>\n\n'
+                     % _cards(primary, stats, eid))
+        parts.append("## 跨主题框架与速查手册\n\n%s\n\n" % _skill_list(extras, edition))
+        parts.append("## 备考专项\n\n### 考纲与总览\n\n%s\n\n" % _skill_list(in_group("syllabus"), edition))
+        parts.append("### 专项训练\n\n%s\n\n" % _skill_list(in_group("drills"), edition))
+        parts.append("### 答题语言\n\n%s\n\n" % _skill_list(in_group("language"), edition))
+        parts.append("## 切换版本 / Switch edition\n\n")
+        parts.append("本页是 **%s**。其他版本：\n\n<p>\n%s\n</p>\n\n"
+                     % (edition["label"], _edition_switcher(manifest, eid)))
+        parts.append("> 本版本共收录 %d 页：12 个主题 + AO2 跨主题框架 + 速查手册 + "
+                     "考纲与总览 + 专项训练 + 答题语言。\n" % len(pages))
+    else:
+        parts.append("# %s\n\n" % edition["index_title"])
+        parts.append("**%s**\n\n" % edition["index_subtitle"])
+        parts.append("[Start with Topic 1 :material-arrow-right:](topic1.md)"
+                     "{ .md-button .md-button--primary }\n")
+        if standalone:
+            parts.append("[Interactive periodic table](%s){ .md-button }\n" % standalone)
+        parts.append("\n## Topics\n\n")
+        parts.append('<div class="grid cards" markdown>\n\n%s\n\n</div>\n\n'
+                     % _cards(primary, stats, eid))
+        parts.append("## AO2 framework & handbook\n\n%s\n\n" % _skill_list(extras, edition))
+        parts.append("## Exam Skills\n\n### Syllabus & Overview\n\n%s\n\n" % _skill_list(in_group("syllabus"), edition))
+        parts.append("### Skills drills\n\n%s\n\n" % _skill_list(in_group("drills"), edition))
+        parts.append("### Exam language\n\n%s\n\n" % _skill_list(in_group("language"), edition))
+        parts.append("## Switch edition\n\n")
+        parts.append("This site is the **%s** edition. Other editions:\n\n<p>\n%s\n</p>\n\n"
+                     % (edition["label"], _edition_switcher(manifest, eid)))
+        parts.append("> This edition contains %d pages: the 12 topics, the AO2 framework, "
+                     "the quick-reference handbook, the syllabus overview, skills drills and "
+                     "the exam language guide.\n" % len(pages))
+    return "".join(parts)
 
 
 # --------------------------------------------------------------------------- nav
@@ -829,14 +816,19 @@ def collect_groups(nav: list) -> set:
     return groups
 
 
-def build_nav(manifest: dict, rendered: dict) -> tuple:
-    pages = manifest["pages"]
+def build_edition_nav(manifest: dict, edition: dict, problems: Problems,
+                      rendered: dict) -> tuple:
+    """Nav YAML block for one edition; also verifies nav covers every edition page."""
+    eid = edition["id"]
     by_group = {}
-    for entry in pages:
-        by_group.setdefault(entry["group"], []).append(entry)
+    for entry in manifest["pages"]:
+        if eid in entry.get("editions", []):
+            by_group.setdefault(entry["group"], []).append(entry)
 
-    lines = ["nav:", "  - %s: %s" % (quote(manifest["site"]["home_nav"]), manifest["site"]["index"])]
+    lines = ["nav:", "  - %s: %s" % (quote(edition["home_nav"]), manifest["site"]["index"])]
     leaves = 1
+    emitted = set()
+    base_url = manifest["site"]["base_url"].rstrip("/") + "/"
 
     def render(node: dict, depth: int) -> list:
         nonlocal leaves
@@ -844,35 +836,109 @@ def build_nav(manifest: dict, rendered: dict) -> tuple:
         out = ["%s- %s:" % (pad, quote(node["label"]))]
         if "group" in node:
             for entry in by_group.get(node["group"], []):
-                out.append("%s  - %s: %s" % (pad, quote(entry["nav"]), entry["dest"]))
+                if entry["dest"] in emitted:
+                    problems.add("%s: 页面被 nav 重复引用：%s", eid, entry["dest"])
+                emitted.add(entry["dest"])
+                out.append("%s  - %s: %s" % (pad, quote(_page_label(entry, edition)), entry["dest"]))
                 leaves += 1
+        elif "links" in node:
+            for link in node["links"]:
+                out.append("%s  - %s: %s" % (pad, quote(link["label"]),
+                                             quote(base_url + link["edition"] + "/")))
         else:
             for child in node.get("children", []):
                 out.extend(render(child, depth + 1))
         return out
 
-    for node in manifest["nav"]:
+    for node in edition["nav"]:
         lines.extend(render(node, 1))
+
+    generated = set(rendered.get(eid, {}))
+    missing = sorted(generated - emitted)
+    extra = sorted(emitted - generated)
+    if missing:
+        problems.add("%s: 以下页面未加入 nav：%s", eid, ", ".join(missing))
+    if extra:
+        problems.add("%s: nav 引用了未生成的页面：%s", eid, ", ".join(extra))
     return "\n".join(lines) + "\n", leaves
 
 
-NAV_START = "# >>> nav (auto-generated by tools/build_docs.py — do not edit)"
-NAV_END = "# <<< nav"
+def build_edition_config(manifest: dict, edition: dict, nav_block: str) -> str:
+    """Child MkDocs config (inherits the root ``mkdocs.yml`` template)."""
+    base = "../../../"
+    site = manifest["site"]
+    base_url = site["base_url"].rstrip("/") + "/"
+    lines = [
+        "# 由 tools/build_docs.py 自动生成（继承仓库根目录的 mkdocs.yml）— 不要手改",
+        "INHERIT: %smkdocs.yml" % base,
+        "site_name: %s" % json.dumps(edition["site_name"], ensure_ascii=False),
+        "site_description: %s" % json.dumps(edition["site_description"], ensure_ascii=False),
+        "site_url: %s" % json.dumps(base_url + edition["id"] + "/", ensure_ascii=False),
+        "docs_dir: docs",
+        "site_dir: site",
+        "hooks:",
+        "  - %shooks/hreflang.py" % base,
+        "theme:",
+        "  custom_dir: %soverrides" % base,
+        "  language: %s" % json.dumps(edition["theme_lang"]),
+        "plugins:",
+        "  - search:",
+        "      lang: [%s]" % ", ".join(json.dumps(x) for x in edition["search_lang"]),
+        "extra:",
+        "  edition_id: %s" % json.dumps(edition["id"]),
+        "  edition_label: %s" % json.dumps(edition["label"], ensure_ascii=False),
+        "  edition_lang: %s" % json.dumps(edition["theme_lang"]),
+        "  portal_url: %s" % json.dumps(base_url),
+        "",
+    ]
+    return "\n".join(lines) + nav_block
 
 
-def write_nav(nav_block: str) -> None:
-    """Rewrite the whole marker-delimited nav block (idempotent, line based)."""
-    lines = MKDOCS.read_text(encoding="utf-8").splitlines(keepends=True)
-    start = end = None
-    for index, line in enumerate(lines):
-        if start is None and ">>> nav" in line:
-            start = index
-        elif start is not None and end is None and "<<< nav" in line:
-            end = index
-    if start is None or end is None:
-        raise SystemExit("ERROR: mkdocs.yml 缺少 `# >>> nav` / `# <<< nav` 标记")
-    block = [NAV_START + "\n"] + [nav_block, NAV_END + "\n"]
-    MKDOCS.write_text("".join(lines[:start] + block + lines[end + 1:]), encoding="utf-8")
+# --------------------------------------------------------------------------- staging
+def stage_editions(manifest: dict, rendered: dict, artifacts: dict,
+                   index_pages: dict, configs: dict) -> None:
+    if EDITIONS_ROOT.exists():
+        shutil.rmtree(EDITIONS_ROOT)
+    EDITIONS_ROOT.mkdir(parents=True, exist_ok=True)
+    artifact_by_dest = {a["dest"]: a for a in manifest.get("artifacts", [])}
+    for edition in manifest["editions"]:
+        eid = edition["id"]
+        ed_dir = EDITIONS_ROOT / eid
+        docs = ed_dir / "docs"
+        docs.mkdir(parents=True, exist_ok=True)
+
+        for dest, content in sorted(rendered[eid].items()):
+            target = docs / dest
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(content, encoding="utf-8")
+        (docs / manifest["site"]["index"]).write_text(index_pages[eid], encoding="utf-8")
+
+        artifacts_copied = 0
+        for dest, html in artifacts.items():
+            art = artifact_by_dest.get(dest, {})
+            if eid in art.get("editions", []):
+                target = docs / dest
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(html, encoding="utf-8")
+                artifacts_copied += 1
+
+        dst_assets = docs / "assets"
+        dst_assets.mkdir(parents=True, exist_ok=True)
+        copied = 0
+        for source in sorted(ASSETS.rglob("*")):
+            if source.is_dir() or source.name == ".DS_Store":
+                continue
+            rel = source.relative_to(ASSETS)
+            target = dst_assets / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, target)
+            copied += 1
+        for rel in ("images", "js", "vendor/mathjax"):
+            (dst_assets / rel).mkdir(parents=True, exist_ok=True)
+
+        (ed_dir / "mkdocs.yml").write_text(configs[eid], encoding="utf-8")
+        print("  staged build/editions/%s: %d pages + index, %d artifact(s), %d assets"
+              % (eid, len(rendered[eid]), artifacts_copied, copied))
 
 
 # --------------------------------------------------------------------------- main
@@ -888,47 +954,85 @@ def main() -> int:
         return 1
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     pages = manifest["pages"]
+    editions = manifest.get("editions") or []
+    if not editions:
+        problems.add("清单缺少 editions 定义")
+    edition_ids = [ed["id"] for ed in editions]
+    if len(set(edition_ids)) != len(edition_ids):
+        problems.add("editions 的 id 重复：%s", ", ".join(edition_ids))
+
+    declared_groups = set()
+    for edition in editions:
+        declared_groups |= collect_groups(edition.get("nav", []))
 
     # --- manifest-level invariants -----------------------------------------
     seen = {}
     for entry in pages:
         dest = entry["dest"]
-        if dest in seen:
-            problems.add("清单里目标页重复：%s（%s 与 %s）", dest, seen[dest], entry["src"])
-        seen[dest] = entry["src"]
         if dest == manifest["site"]["index"]:
             problems.add("清单不能再定义首页 %s（它是生成的）", dest)
         if not dest.endswith(".md"):
             problems.add("清单目标页必须是 .md：%s", dest)
-        if entry["group"] not in collect_groups(manifest["nav"]):
+        if entry["group"] not in declared_groups:
             problems.add("%s: 未知的 nav 分组 %s", dest, entry["group"])
+        entry_editions = entry.get("editions") or []
+        if not entry_editions:
+            problems.add("%s: 没有指定 editions", dest)
+        for eid in entry_editions:
+            if eid not in edition_ids:
+                problems.add("%s: 未知的版本 %s", dest, eid)
+                continue
+            key = (eid, dest)
+            if key in seen:
+                problems.add("版本 %s 里目标页重复：%s（%s 与 %s）", eid, dest, seen[key], entry["src"])
+            seen[key] = entry["src"]
+
+    for artifact in manifest.get("artifacts", []):
+        for eid in artifact.get("editions", []):
+            if eid not in edition_ids:
+                problems.add("%s: artifact 引用了未知版本 %s", artifact["dest"], eid)
 
     rendered = build_pages(manifest, problems, stats)
     artifacts = build_artifacts(manifest, problems, stats)
 
-    # --- description for the home-page cards -------------------------------
-    for entry in pages:
-        info = stats["written"].get(entry["dest"])
-        if info:
-            lang = info["group"].split("-")[0] if info["group"].split("-")[0] in ("cn", "en") else None
+    # --- description for each edition's home-page cards ---------------------
+    for edition in editions:
+        eid = edition["id"]
+        lang = edition["docs_lang"]
+        for dest, info in stats["written"].get(eid, {}).items():
             info["desc"] = describe(info["lines"], "%s · IGCSE Chemistry 0620" % info["title"], lang)
 
-    index = build_index(manifest, rendered, stats)
-    nav_block, nav_leaves = build_nav(manifest, rendered)
+    index_pages, configs = {}, {}
+    for edition in editions:
+        eid = edition["id"]
+        index_pages[eid] = build_edition_index(manifest, edition, stats)
+        nav_block, nav_leaves = build_edition_nav(manifest, edition, problems, rendered)
+        configs[eid] = build_edition_config(manifest, edition, nav_block)
 
-    # --- generated-page invariants -----------------------------------------
-    if len(rendered) != len(pages):
-        problems.add("生成页面数 %d != 清单条数 %d", len(rendered), len(pages))
-    if nav_leaves != len(pages) + 1:          # + index.md
-        problems.add("nav 条目数 %d != 页面数 %d（含首页）", nav_leaves, len(pages) + 1)
-    for dest, content in rendered.items():
-        if not content.strip():
-            problems.add("%s: 生成内容为空", dest)
-        elif not content.startswith("---\ntitle: "):
-            problems.add("%s: 缺少 front matter", dest)
+        n_pages = len(rendered.get(eid, {}))
+        expected = sum(1 for p in pages if eid in p.get("editions", []))
+        if n_pages != expected:
+            problems.add("%s: 生成页面数 %d != 清单条数 %d", eid, n_pages, expected)
+        if nav_leaves != n_pages + 1:          # + index.md
+            problems.add("%s: nav 条目数 %d != 页面数 %d（含首页）", eid, nav_leaves, n_pages + 1)
+        if not index_pages[eid].strip():
+            problems.add("%s: 首页内容为空", eid)
+        elif not index_pages[eid].startswith("---\ntitle: "):
+            problems.add("%s: 首页缺少 front matter", eid)
+        for dest, content in rendered.get(eid, {}).items():
+            if not content.strip():
+                problems.add("%s/%s: 生成内容为空", eid, dest)
+            elif not content.startswith("---\ntitle: "):
+                problems.add("%s/%s: 缺少 front matter", eid, dest)
 
-    # hard math gate: render every page with the project's own config
-    verify_math_rendering(dict(rendered, **{manifest["site"]["index"]: index}), problems, stats)
+    # hard math gate: render every edition page with the project's own config
+    math_pages = {}
+    for edition in editions:
+        eid = edition["id"]
+        for dest, content in rendered.get(eid, {}).items():
+            math_pages["%s/%s" % (eid, dest)] = content
+        math_pages["%s/%s" % (eid, manifest["site"]["index"])] = index_pages[eid]
+    verify_math_rendering(math_pages, problems, stats)
 
     if problems:
         print("构建校验失败（%d 处）：" % len(problems), file=sys.stderr)
@@ -936,8 +1040,13 @@ def main() -> int:
             print("  ! " + problem, file=sys.stderr)
         return 1
 
-    print("清单校验通过：%d 个源文件 -> %d 个页面 + 首页，nav %d 条"
-          % (len({p["src"] for p in pages}), len(pages), nav_leaves))
+    total = sum(len(rendered[eid]) for eid in edition_ids)
+    print("清单校验通过：%d 个源文件 -> %d 个版本共 %d 个页面 + %d 个版本首页"
+          % (len({p["src"] for p in pages}), len(edition_ids), total, len(edition_ids)))
+    for edition in editions:
+        eid = edition["id"]
+        print("  %-18s %2d 页 + 首页（nav %d 条）"
+              % (eid, len(rendered[eid]), len(rendered[eid]) + 1))
     print("  剔除署名行 %d 行 · 列表前补空行 %d 处 · 修正公式块 %d 处（其中重排缩进 %d 处）"
           " · 修正 setext 隐患 %d 处"
           " · 去掉封面 H1 %d 个"
@@ -954,47 +1063,8 @@ def main() -> int:
         print("--check：只校验，未写任何文件")
         return 0
 
-    # --- write --------------------------------------------------------------
-    for sub in ("cn", "en", "extras"):
-        if (DOCS / sub).exists():
-            shutil.rmtree(DOCS / sub)
-    DOCS.mkdir(parents=True, exist_ok=True)
-
-    for dest, content in sorted(rendered.items()):
-        target = DOCS / dest
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(content, encoding="utf-8")
-    for dest, content in artifacts.items():
-        target = DOCS / dest
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(content, encoding="utf-8")
-        print("  artifact docs/%s" % dest)
-    (DOCS / manifest["site"]["index"]).write_text(index, encoding="utf-8")
-
-    # assets: favicon / mathjax config / local MathJax bundle
-    dst_assets = DOCS / "assets"
-    if dst_assets.exists():
-        shutil.rmtree(dst_assets)
-    dst_assets.mkdir(parents=True, exist_ok=True)
-    copied = 0
-    for source in sorted(ASSETS.rglob("*")):
-        if source.is_dir() or source.name == ".DS_Store":
-            continue
-        rel = source.relative_to(ASSETS)
-        target = dst_assets / rel
-        target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(source, target)
-        copied += 1
-    for rel in ("images", "js", "vendor/mathjax"):    # keep dirs stable even when empty
-        (dst_assets / rel).mkdir(parents=True, exist_ok=True)
-
-    write_nav(nav_block)
-
-    print("  wrote docs/%s (%d 张卡片) + %d 个页面 + %d 个 artifact"
-          % (manifest["site"]["index"], len(pages), len(rendered), len(artifacts)))
-    print("  copied assets/ -> docs/assets/ (%d 个文件)" % copied)
-    print("  rewrote nav in mkdocs.yml (%d entries)" % nav_leaves)
-    print("Done.")
+    stage_editions(manifest, rendered, artifacts, index_pages, configs)
+    print("Done. 下一步：python tools/build_site.py（逐版 mkdocs build --strict 并组装 site/）")
     return 0
 
 

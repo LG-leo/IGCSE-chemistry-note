@@ -61,7 +61,7 @@ Each box shows the same total number of particles. The solid and liquid occupy o
 物质之所以呈现出固态、液态、气态这三种截然不同的宏观形式，根源在于**微观粒子的三大特征**：**间距**、**排列方式**和**运动模式**。这三者之间并非独立，而是紧密交织、互为因果。
 The reason matter manifests in three distinct macroscopic forms—solid, liquid, and gas—lies in three fundamental characteristics of **microscopic particles**: **separation**, **arrangement**, and **mode of motion**. These three are not independent but are tightly interwoven and mutually causal.
 
-### 1.1.1 固态（Solid）
+### 1.1.A 固态（Solid）
 *考纲 1.1.1 / 1.1.2（Core）*
 固体的粒子受周围粒子吸引，在固定位置附近振动。
 In a solid, attractions hold particles near fixed positions, where the particles vibrate.
@@ -84,7 +84,7 @@ In a solid, attractions hold particles near fixed positions, where the particles
 - **High density** (typically): Particles are densely packed.
 - **Usually very slow diffusion**: In this model particles mainly vibrate about fixed positions.
 
-### 1.1.2 液态（Liquid）
+### 1.1.B 液态（Liquid）
 *考纲 1.1.1 / 1.1.2（Core）*
 液态粒子彼此靠近，并能相互滑过。
 In a liquid, particles remain close together and can move past one another.
@@ -102,7 +102,7 @@ In a liquid, particles remain close together and can move past one another.
 
 At a given temperature and pressure liquids have a definite volume and take the shape of the part of the container they occupy. They are difficult to compress because their particles are already close together.
 
-### 1.1.3 气态（Gas）
+### 1.1.C 气态（Gas）
 *考纲 1.1.1 / 1.1.2（Core）；节末自测另涉 1.1.3（Core）与 6.1.1（Core）*
 气体粒子相距很远。在简单气体模型中，粒子间吸引对运动的影响很小。
 Gas particles are much farther apart than in a liquid. In the simple gas model, attractions between them have little effect on their motion.
@@ -142,9 +142,9 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 
 **Core｜先认方向。** 固→液是熔化，液→固是凝固，液→气可通过蒸发或沸腾发生，气→液是冷凝。
 
-**相关物理变化（考纲 6.1.1）。** 食盐晶粒在水中形成溶液，属于溶解（dissolving）。状态符号 (aq) 表示物质在水溶液中。其他状态符号见 Topic 3。
+**相关物理变化（考纲 6.1.1）。** 食盐晶粒在水中形成溶液，属于溶解（dissolving）。状态符号 (aq) 表示物质在水溶液中。其他状态符号见 Topic 3。物理变化与化学变化的区分见 Topic 6 §6.1。
 
-### 1.2.1 状态变化中的能量分配 (Energy Distribution During State Changes)
+### 1.2.A 状态变化中的能量分配 (Energy Distribution During State Changes)
 *考纲 1.1.3（Core）+ 1.1.5（Supplement）*
 
 - **一个物态内升温**。粒子平均动能增加，温度上升。
@@ -154,7 +154,7 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 
 **Heating within one state** increases average particle kinetic energy and raises the temperature. **Melting (solid to liquid) and boiling (liquid to gas)** absorb energy: for a pure substance at constant pressure the temperature stays constant while the two phases coexist, and the supplied energy overcomes attractions, changing particle arrangement or separation while average kinetic energy stays constant. **Condensation (gas to liquid) and freezing (liquid to solid)** transfer energy to the surroundings at the corresponding plateau until the change of state is complete. **The particles keep their identity**: water remains H₂O and molten sodium chloride still contains Na⁺ and Cl⁻.
 
-### 1.2.2 蒸发（Evaporation）vs 沸腾（Boiling）——两个截然不同的过程 (Evaporation vs. Boiling — Two Fundamentally Different Processes)
+### 1.2.B 蒸发（Evaporation）vs 沸腾（Boiling）——两个截然不同的过程 (Evaporation vs. Boiling — Two Fundamentally Different Processes)
 *考纲 1.1.3（Core）*
 
 | 比较 | 蒸发 | 沸腾 |
@@ -181,7 +181,7 @@ Gas particles are much farther apart than in a liquid. In the simple gas model, 
 M 为熔点／凝固点，B 为沸点／冷凝点。相变进行时两相共存。例如只看到一段温度下降的液态曲线，随后出现平台，再降温时样品已全为固态，则图中的唯一平台是凝固。该图是纯物质、压强恒定的示意。时间轴上的平台长短和斜率还受质量、净传热速率等因素影响。
 
 
-### 1.3.1 加热曲线 (Heating Curve)
+### 1.3.A 加热曲线 (Heating Curve)
 *考纲 1.1.5（Supplement）*
 加热曲线记录**加热时温度随时间或输入能量的变化**，所示温度范围可包含一次或多次相变。
 A heating curve shows how **temperature changes with time or energy supplied during heating**. The temperature range shown may include one or more changes of state.
@@ -224,7 +224,7 @@ A heating curve shows how **temperature changes with time or energy supplied dur
 
 **读图要点**：若从固态升温直到全为气态，第一个平台对应的温度是**熔点**，第二个平台对应的温度是**沸点**。
 
-### 1.3.2 冷却曲线 (Cooling Curve)
+### 1.3.B 冷却曲线 (Cooling Curve)
 *考纲 1.1.5（Supplement）*
 冷却时，各物态变化的次序与加热时相反。斜段越陡，降温越快。**拓展／选读（Extension, optional）：** 在同一物态下，若散热速率相同，热容（thermal capacity）较大的样品降温较慢（热容不属于 Topic 1 考纲条款）。
 
@@ -251,7 +251,7 @@ A cooling curve follows the phase changes in reverse order. A steeper downward s
 
 **Paper 2 练习。** 做 2025 年 5/6 月 Paper 22 第 2 题时，检查曲线是否升到沸点以上、冷凝平台是否与沸腾平台等高，以及凝固平台是否更低。逐项用这些条件排除选项。
 
-### 1.3.3 加热/冷却曲线的实验测定——以硬脂酸为例
+### 1.3.C 加热/冷却曲线的实验测定——以硬脂酸为例
 *考纲 1.1.5（Supplement，相变的粒子解释与理论判读）；拓展／选读（实验应用，AO3；硬脂酸实验细节不在 Topic 1 条款内）*
 
 **拓展／选读。** 实测记录用“时间 / s｜温度 / °C｜观察到的状态”三列。此实验观测固液转变；过冷（液体暂低于凝固点却尚未凝固）、传热滞后或样品成分可能使实测平台与理想图不同。
@@ -349,6 +349,8 @@ Use this simulated cooling record to estimate the freezing temperature and give 
 <p>(a) The energy supplied overcomes attractions between particles so that they separate into the gas; it does not increase their average kinetic energy (1 mark). The temperature therefore stays constant (1 mark). (b) Once all the substance is gaseous, the energy supplied increases the average kinetic energy of the particles, so the temperature rises again (1 mark).</p>
 </details>
 
+**Paper 6 练习。** 冷却曲线实验与读图练习见 `IG_CAIE_CHEMISTRY_P6_MOCK_cn.md` 的附加练习（不计入 40 分）。
+
 ---
 
 ## 1.4 气体体积与温度、压强的深度原理 (Deep Principles of Gas Volume, Temperature, and Pressure)
@@ -357,7 +359,7 @@ Use this simulated cooling record to estimate the freezing temperature and give 
 
 **Core trends.** For a fixed amount of gas, at constant pressure its volume increases on heating and decreases on cooling. At constant temperature its volume decreases as pressure increases and increases as pressure decreases.
 
-### 1.4.1 微观机制 (Microscopic Mechanism)
+### 1.4.A 微观机制 (Microscopic Mechanism)
 *考纲 1.1.4（Core）+ 1.1.6（Supplement）*
 
 以下三种情况都固定气体的粒子总数。**压强（pressure）**是单位面积所受的力。气体粒子不断撞壁；比较同一片壁时，撞击更频繁或每次撞击通常更强，都可使压强升高。
@@ -405,7 +407,7 @@ Lower the pressure outside a movable piston at constant temperature. Predict the
 
 ## 1.5 扩散（Diffusion）的深度原理 (Deep Principles of Diffusion)
 
-### 1.5.1 扩散的本质 (The Nature of Diffusion)
+### 1.5.A 扩散的本质 (The Nature of Diffusion)
 *考纲 1.2.1（Core）*
 
 想象等大的相邻区域中，左侧有 8 个粒子，右侧有 2 个。粒子可向两边跨过分界线。起初左边可跨过分界线的粒子较多，因此平均来看，从左到右的粒子比从右到左的多。浓度均匀后，粒子仍会向两边运动，平均净迁移量为零。
@@ -413,7 +415,11 @@ Lower the pressure outside a movable piston at constant temperature. Predict the
 扩散是粒子因**随机运动**而从较高浓度处向较低浓度处的净移动。这里的浓度指单位体积内所讨论物质的粒子数。
 Diffusion is the net movement of particles from higher to lower concentration due to their **random motion**. Here, concentration means the number of particles of the substance being considered per unit volume.
 
-### 1.5.2 相对分子质量对扩散速率的影响（定性）(Effect of Relative Molecular Mass on Diffusion Rate)
+**例子。** 少量红棕色溴蒸气进入充满空气的集气瓶后，颜色逐渐扩散到整个瓶内；在静置的水中投入硫酸铜（或高锰酸钾）晶体，颜色也慢慢从底部的高浓度区域向周围扩散。气体粒子间距大、碰撞较少，扩散通常比液体明显更快；固体中的扩散极慢。
+
+**Examples.** A little red-brown bromine vapour admitted to a gas jar of air spreads until the colour is uniform. A copper(II) sulfate (or potassium manganate(VII)) crystal left at the bottom of still water produces colour that slowly spreads outward from the region of higher concentration. Gas particles are farther apart and collide less often, so gases usually diffuse much faster than liquids; diffusion in solids is very slow.
+
+### 1.5.B 相对分子质量对扩散速率的影响（定性）(Effect of Relative Molecular Mass on Diffusion Rate)
 *考纲 1.2.2（Supplement）*
 
 相对分子质量 Mᵣ 是分子中各原子的相对原子质量之和（详见 Topic 3 §3.2）。在同温、相近实验条件下用它比较气体扩散。
@@ -448,7 +454,7 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 <p>粒子仍随机运动并向两边跨过中央，平均净迁移为零。其他条件相同，Mᵣ 为 28 的气体扩散较快。</p>
 </details>
 
-### 1.5.3 扩散速率的其他影响因素 (Other Factors Affecting Diffusion Rate)
+### 1.5.C 扩散速率的其他影响因素 (Other Factors Affecting Diffusion Rate)
 *考纲 无独立条款：选读应用（关联 1.2.1 / 1.2.2）*
 
 其他条件相近时，升温使粒子的平均**速率**增加。同一体系中，**浓度梯度**（每单位距离的浓度变化）更大，单位时间的净迁移可更大，并不表示粒子因梯度本身跑得更快。**平均自由程**指相邻两次碰撞之间走过的平均距离；不能只用介质的质量密度比较不同体系的扩散快慢。
@@ -575,11 +581,12 @@ Particles with more kinetic energy at the surface are more likely to escape into
 | --- | --- |
 | 比较给定温度与熔点、沸点判断物态（Core 1.1.1–3；本库 P2 见 `0620_w24_qp_22` Q1）。由已知物态反推熔点/沸点范围：本库 P2 未见 | 描述三态中粒子的间隔、排列与运动（Core 1.1.2；本库 P4 见 `0620_w25_qp_42` Q1(a)，MS 用词如固态排列 `uniform`、固态运动 `vibrate`）。同题 Q1(b) 命名物理变化（melting、condensing／condensation 属 Core 1.1.3；dissolving 属 Core 6.1.1） |
 | 从粒子排列、运动或相变中的间距与能量变化判断物态或相变（Core 1.1.2–3；本库 P2 见 `0620_s26_qp_22` Q1、`0620_s24_qp_21` Q2、`0620_s26_qp_21` Q2）。“等体积内粒子数变化”本库 P2 未见 | 用粒子间的吸引、间隔和能量变化解释相变；纯物质在定压沸腾的平台上吸收能量、平均动能保持不变（Supplement 1.1.5）。本库 P4 未见直接对应题（`0620_w25_qp_42` Q1(a)(b) 只补表和命名变化） |
-| 先标在加热还是冷却、开始的物态与温度，再认平台（Supplement 1.1.5；本库 P2 见 `0620_s25_qp_22` Q2）。“单平台”冷却本库 P2 未见（§1.3.3 的冷却自测为自拟数据） | 解释斜段和平台各是什么物态、能量如何转移；平台上可两相共存，不能仅凭读数判断转变已完成（Supplement 1.1.5）。本库 P4 未见对应题 |
+| 先标在加热还是冷却、开始的物态与温度，再认平台（Supplement 1.1.5；本库 P2 见 `0620_s25_qp_22` Q2）。“单平台”冷却本库 P2 未见（§1.3.C 的冷却自测为自拟数据） | 解释斜段和平台各是什么物态、能量如何转移；平台上可两相共存，不能仅凭读数判断转变已完成（Supplement 1.1.5）。本库 P4 未见对应题 |
 | 先找题设中的恒定条件，再判断温度改变时气体体积如何变化（Core 1.1.4；本库 P2 见 `0620_m26_qp_22` Q1、`0620_s24_qp_21` Q1）；用粒子运动、碰撞与平均动能解释气体压强或体积的变化（Supplement 1.1.6；本库 P2 见 `0620_w24_qp_22` Q2、`0620_s26_qp_21` Q3、`0620_s26_qp_22` Q2）。“压强→体积”的直接题本库 P2 未见 | 用粒子运动和间隔解释体积变化，例如定压升温时气体膨胀、粒子平均间距增大（Supplement 1.1.6；涉及 Core 1.1.4 的趋势）。本库 P4 未见对应题 |
 | 按相同条件下的 $M_r$ 比较气体扩散速率（Supplement 1.2.2；本库 P2 见 `0620_m26_qp_22` Q2、`0620_s24_qp_21` Q3）。“净扩散方向”本库 P2 未见 | 用粒子运动说明气体为什么会扩散（Core 1.2.1；`0620_w25_qp_42` Q1(c)(i) MS：`motion / movement of particles`，1 分）；说出同温下决定气体相对扩散速率的因素（Supplement 1.2.2；Q1(c)(ii) MS：`relative molecular mass`，1 分）。MS 未要求这两个设问写“随机运动”或“高→低浓度”；该解释性给分点见 P3 说明 |
+| 判断物理变化还是化学变化（Core 6.1.1；完整讲解见 Topic 6 §6.1；本库 P2 未见直接题） | 描述物理变化与化学变化的区别（Core 6.1.1；正文见 Topic 6 §6.1）；本库 P4 未见直接题 |
 
-> **P3 说明（Core 1.2.1）。** 本表只列 Paper 2 / Paper 4；本库 Paper 3 仅有一套 `0620_s24_qp_31`，其中 Q6(f) 为 3 分扩散题，评分标准 `0620_s24_ms_31` 的给分点包括 diffusion、粒子运动／碰撞／迁移、随机运动／各方向、粒子扩散混合、到达滤纸、从较高浓度向较低浓度。本库无 Paper 1 / Paper 5 套题，Paper 6 未见 Topic 1 题。
+> **P3 说明（Core 1.2.1）。** 本表只列 Paper 2 / Paper 4；本库 Paper 3 仅有一套 `0620_s24_qp_31`，其中 Q6(f) 为 3 分扩散题，评分标准 `0620_s24_ms_31` 的给分点包括 diffusion、粒子运动／碰撞／迁移、随机运动／各方向、粒子扩散混合、到达滤纸、从较高浓度向较低浓度。本库无 Paper 1 / Paper 5 套题，所收 Paper 6 真题中未见 Topic 1 题；Paper 6 相关实验技能练习见 `IG_CAIE_CHEMISTRY_P6_MOCK_cn.md` 的附加练习（冷却曲线与扩散）。
 
 ---
 

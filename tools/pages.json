@@ -1,59 +1,277 @@
 {
- "version": 1,
+ "version": 2,
  "site": {
   "name": "IGCSE Chemistry (0620) Notes",
-  "home_nav": "首页 / Home",
+  "base_url": "https://lg-leo.github.io/IGCSE-chemistry-note/",
+  "repo": "https://github.com/LG-leo/IGCSE-chemistry-note",
+  "author": "Leo Yang (LG-leo)",
+  "copyright": "© 2026 Leo Yang · Licensed under CC BY-NC-SA 4.0",
   "index": "index.md"
  },
- "nav": [
+ "editions": [
   {
-   "label": "中文笔记 (Chinese)",
-   "children": [
+   "id": "core-chinese",
+   "lang": "zh",
+   "docs_lang": "cn",
+   "syllabus_edition": "core",
+   "label": "Core 中文版",
+   "card_title": "Core 中文版",
+   "card_desc": "只含考纲 Core 条款 · 12 个主题 · 中文讲解",
+   "site_name": "IGCSE Chemistry 0620 · Core 核心版（中文）",
+   "site_description": "Cambridge IGCSE Chemistry 0620（2026–2028）Core 核心版中文笔记：12 个主题完整讲原理，只含考纲 Core 条款；附 AO2 跨主题框架、速查手册与备考专项。",
+   "index_title": "IGCSE Chemistry 0620 · Core 核心版（中文）",
+   "index_subtitle": "只含考纲 Core 条款 · 12 个主题 · 中文 · 对齐 2026–2028 考纲",
+   "home_nav": "首页",
+   "theme_lang": "zh",
+   "search_lang": [
+    "zh",
+    "en"
+   ],
+   "nav": [
     {
      "group": "cn-core",
-     "label": "Core 核心版（只含 Core）"
-    },
-    {
-     "group": "cn-supplement",
-     "label": "Supplement 完整版（Core + Supplement）"
+     "label": "主题笔记（Core 核心版）"
     },
     {
      "group": "cn-extra",
      "label": "跨主题框架与速查手册"
+    },
+    {
+     "label": "备考专项 / Exam Skills",
+     "children": [
+      {
+       "group": "syllabus",
+       "label": "考纲与总览"
+      },
+      {
+       "group": "drills",
+       "label": "专项训练"
+      },
+      {
+       "group": "language",
+       "label": "答题语言"
+      }
+     ]
+    },
+    {
+     "label": "切换版本 / Editions",
+     "links": [
+      {
+       "edition": "core-chinese",
+       "label": "Core 中文版（当前）"
+      },
+      {
+       "edition": "supplement-chinese",
+       "label": "Supplement 中文版"
+      },
+      {
+       "edition": "core-english",
+       "label": "Core English"
+      },
+      {
+       "edition": "supplement-english",
+       "label": "Supplement English"
+      }
+     ]
     }
    ]
   },
   {
-   "label": "English Notes",
-   "children": [
+   "id": "supplement-chinese",
+   "lang": "zh",
+   "docs_lang": "cn",
+   "syllabus_edition": "supplement",
+   "label": "Supplement 中文版",
+   "card_title": "Supplement 中文版",
+   "card_desc": "Core + Supplement 完整版 · 12 个主题 · 中文讲解",
+   "site_name": "IGCSE Chemistry 0620 · Supplement 完整版（中文）",
+   "site_description": "Cambridge IGCSE Chemistry 0620（2026–2028）Supplement 完整版中文笔记：12 个主题完整讲原理，覆盖考纲 Core 与 Supplement 全部条款；附 AO2 跨主题框架、速查手册与备考专项。",
+   "index_title": "IGCSE Chemistry 0620 · Supplement 完整版（中文）",
+   "index_subtitle": "Core + Supplement 完整版 · 12 个主题 · 中文 · 对齐 2026–2028 考纲",
+   "home_nav": "首页",
+   "theme_lang": "zh",
+   "search_lang": [
+    "zh",
+    "en"
+   ],
+   "nav": [
     {
-     "group": "en-core",
-     "label": "Core Edition (Core only)"
+     "group": "cn-supplement",
+     "label": "主题笔记（Supplement 完整版）"
     },
     {
-     "group": "en-supplement",
-     "label": "Supplement Complete Edition (Core + Supplement)"
+     "group": "cn-extra",
+     "label": "跨主题框架与速查手册"
+    },
+    {
+     "label": "备考专项 / Exam Skills",
+     "children": [
+      {
+       "group": "syllabus",
+       "label": "考纲与总览"
+      },
+      {
+       "group": "drills",
+       "label": "专项训练"
+      },
+      {
+       "group": "language",
+       "label": "答题语言"
+      }
+     ]
+    },
+    {
+     "label": "切换版本 / Editions",
+     "links": [
+      {
+       "edition": "core-chinese",
+       "label": "Core 中文版"
+      },
+      {
+       "edition": "supplement-chinese",
+       "label": "Supplement 中文版（当前）"
+      },
+      {
+       "edition": "core-english",
+       "label": "Core English"
+      },
+      {
+       "edition": "supplement-english",
+       "label": "Supplement English"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "core-english",
+   "lang": "en",
+   "docs_lang": "en",
+   "syllabus_edition": "core",
+   "label": "Core English",
+   "card_title": "Core English",
+   "card_desc": "Core syllabus only · 12 topics · English",
+   "site_name": "IGCSE Chemistry 0620 · Core Edition (English)",
+   "site_description": "Cambridge IGCSE Chemistry 0620 (2026–2028) Core Edition notes in English: all 12 topics explained in depth, covering the Core syllabus statements only, with an AO2 framework, a quick-reference handbook and exam-skills practice.",
+   "index_title": "IGCSE Chemistry 0620 · Core Edition (English)",
+   "index_subtitle": "Core syllabus only · 12 topics · English · aligned to 2026–2028",
+   "home_nav": "Home",
+   "theme_lang": "en",
+   "search_lang": [
+    "en"
+   ],
+   "nav": [
+    {
+     "group": "en-core",
+     "label": "Topics (Core Edition)"
     },
     {
      "group": "en-extra",
      "label": "AO2 framework & handbook"
+    },
+    {
+     "label": "Exam Skills",
+     "children": [
+      {
+       "group": "syllabus",
+       "label": "Syllabus & Overview"
+      },
+      {
+       "group": "drills",
+       "label": "Skills drills"
+      },
+      {
+       "group": "language",
+       "label": "Exam language"
+      }
+     ]
+    },
+    {
+     "label": "Editions",
+     "links": [
+      {
+       "edition": "core-chinese",
+       "label": "Core 中文版"
+      },
+      {
+       "edition": "supplement-chinese",
+       "label": "Supplement 中文版"
+      },
+      {
+       "edition": "core-english",
+       "label": "Core English (current)"
+      },
+      {
+       "edition": "supplement-english",
+       "label": "Supplement English"
+      }
+     ]
     }
    ]
   },
   {
-   "label": "备考专项 / Exam Skills",
-   "children": [
+   "id": "supplement-english",
+   "lang": "en",
+   "docs_lang": "en",
+   "syllabus_edition": "supplement",
+   "label": "Supplement English",
+   "card_title": "Supplement English",
+   "card_desc": "Core + Supplement complete · 12 topics · English",
+   "site_name": "IGCSE Chemistry 0620 · Supplement Complete Edition (English)",
+   "site_description": "Cambridge IGCSE Chemistry 0620 (2026–2028) Supplement Complete Edition notes in English: all 12 topics explained in depth, covering every Core and Supplement syllabus statement, with an AO2 framework, a quick-reference handbook and exam-skills practice.",
+   "index_title": "IGCSE Chemistry 0620 · Supplement Complete Edition (English)",
+   "index_subtitle": "Core + Supplement complete · 12 topics · English · aligned to 2026–2028",
+   "home_nav": "Home",
+   "theme_lang": "en",
+   "search_lang": [
+    "en"
+   ],
+   "nav": [
     {
-     "group": "syllabus",
-     "label": "考纲与总览 / Syllabus & Overview"
+     "group": "en-supplement",
+     "label": "Topics (Supplement Complete Edition)"
     },
     {
-     "group": "drills",
-     "label": "专项训练 / Skills drills"
+     "group": "en-extra",
+     "label": "AO2 framework & handbook"
     },
     {
-     "group": "language",
-     "label": "答题语言 / Exam language"
+     "label": "Exam Skills",
+     "children": [
+      {
+       "group": "syllabus",
+       "label": "Syllabus & Overview"
+      },
+      {
+       "group": "drills",
+       "label": "Skills drills"
+      },
+      {
+       "group": "language",
+       "label": "Exam language"
+      }
+     ]
+    },
+    {
+     "label": "Editions",
+     "links": [
+      {
+       "edition": "core-chinese",
+       "label": "Core 中文版"
+      },
+      {
+       "edition": "supplement-chinese",
+       "label": "Supplement 中文版"
+      },
+      {
+       "edition": "core-english",
+       "label": "Core English"
+      },
+      {
+       "edition": "supplement-english",
+       "label": "Supplement English (current)"
+      }
+     ]
     }
    ]
   }
@@ -62,414 +280,574 @@
   {
    "group": "cn-core",
    "src": "core/IG_CHEM_CAIE1_cn.md",
-   "dest": "cn/core/topic1.md",
+   "dest": "topic1.md",
    "nav": "Topic 1 · 物质状态",
    "hreflang": "topic1",
-   "topic": 1
+   "topic": 1,
+   "editions": [
+    "core-chinese"
+   ]
   },
   {
    "group": "cn-supplement",
    "src": "supplement/IG_CHEM_CAIE1_cn.md",
-   "dest": "cn/topic1.md",
+   "dest": "topic1.md",
    "nav": "Topic 1 · 物质状态",
    "hreflang": "topic1",
-   "topic": 1
+   "topic": 1,
+   "editions": [
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-core",
    "src": "core/IG_CHEM_CAIE2_cn.md",
-   "dest": "cn/core/topic2.md",
+   "dest": "topic2.md",
    "nav": "Topic 2 · 原子、元素与化合物",
    "hreflang": "topic2",
-   "topic": 2
+   "topic": 2,
+   "editions": [
+    "core-chinese"
+   ]
   },
   {
    "group": "cn-supplement",
    "src": "supplement/IG_CHEM_CAIE2_cn.md",
-   "dest": "cn/topic2.md",
+   "dest": "topic2.md",
    "nav": "Topic 2 · 原子、元素与化合物",
    "hreflang": "topic2",
-   "topic": 2
+   "topic": 2,
+   "editions": [
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-core",
    "src": "core/IG_CHEM_CAIE3_cn.md",
-   "dest": "cn/core/topic3.md",
+   "dest": "topic3.md",
    "nav": "Topic 3 · 化学计量学",
    "hreflang": "topic3",
-   "topic": 3
+   "topic": 3,
+   "editions": [
+    "core-chinese"
+   ]
   },
   {
    "group": "cn-supplement",
    "src": "supplement/IG_CHEM_CAIE3_cn.md",
-   "dest": "cn/topic3.md",
+   "dest": "topic3.md",
    "nav": "Topic 3 · 化学计量学",
    "hreflang": "topic3",
-   "topic": 3
+   "topic": 3,
+   "editions": [
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-core",
    "src": "core/IG_CHEM_CAIE4_cn.md",
-   "dest": "cn/core/topic4.md",
+   "dest": "topic4.md",
    "nav": "Topic 4 · 电化学",
    "hreflang": "topic4",
-   "topic": 4
+   "topic": 4,
+   "editions": [
+    "core-chinese"
+   ]
   },
   {
    "group": "cn-supplement",
    "src": "supplement/IG_CHEM_CAIE4_cn.md",
-   "dest": "cn/topic4.md",
+   "dest": "topic4.md",
    "nav": "Topic 4 · 电化学",
    "hreflang": "topic4",
-   "topic": 4
+   "topic": 4,
+   "editions": [
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-core",
    "src": "core/IG_CHEM_CAIE5_cn.md",
-   "dest": "cn/core/topic5.md",
+   "dest": "topic5.md",
    "nav": "Topic 5 · 化学能量学",
    "hreflang": "topic5",
-   "topic": 5
+   "topic": 5,
+   "editions": [
+    "core-chinese"
+   ]
   },
   {
    "group": "cn-supplement",
    "src": "supplement/IG_CHEM_CAIE5_cn.md",
-   "dest": "cn/topic5.md",
+   "dest": "topic5.md",
    "nav": "Topic 5 · 化学能量学",
    "hreflang": "topic5",
-   "topic": 5
+   "topic": 5,
+   "editions": [
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-core",
    "src": "core/IG_CHEM_CAIE6_cn.md",
-   "dest": "cn/core/topic6.md",
+   "dest": "topic6.md",
    "nav": "Topic 6 · 化学反应",
    "hreflang": "topic6",
-   "topic": 6
+   "topic": 6,
+   "editions": [
+    "core-chinese"
+   ]
   },
   {
    "group": "cn-supplement",
    "src": "supplement/IG_CHEM_CAIE6_cn.md",
-   "dest": "cn/topic6.md",
+   "dest": "topic6.md",
    "nav": "Topic 6 · 化学反应",
    "hreflang": "topic6",
-   "topic": 6
+   "topic": 6,
+   "editions": [
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-core",
    "src": "core/IG_CHEM_CAIE7_cn.md",
-   "dest": "cn/core/topic7.md",
+   "dest": "topic7.md",
    "nav": "Topic 7 · 酸、碱与盐",
    "hreflang": "topic7",
-   "topic": 7
+   "topic": 7,
+   "editions": [
+    "core-chinese"
+   ]
   },
   {
    "group": "cn-supplement",
    "src": "supplement/IG_CHEM_CAIE7_cn.md",
-   "dest": "cn/topic7.md",
+   "dest": "topic7.md",
    "nav": "Topic 7 · 酸、碱与盐",
    "hreflang": "topic7",
-   "topic": 7
+   "topic": 7,
+   "editions": [
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-core",
    "src": "core/IG_CHEM_CAIE8_cn.md",
-   "dest": "cn/core/topic8.md",
+   "dest": "topic8.md",
    "nav": "Topic 8 · 元素周期表",
    "hreflang": "topic8",
-   "topic": 8
+   "topic": 8,
+   "editions": [
+    "core-chinese"
+   ]
   },
   {
    "group": "cn-supplement",
    "src": "supplement/IG_CHEM_CAIE8_cn.md",
-   "dest": "cn/topic8.md",
+   "dest": "topic8.md",
    "nav": "Topic 8 · 元素周期表",
    "hreflang": "topic8",
-   "topic": 8
+   "topic": 8,
+   "editions": [
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-core",
    "src": "core/IG_CHEM_CAIE9_cn.md",
-   "dest": "cn/core/topic9.md",
+   "dest": "topic9.md",
    "nav": "Topic 9 · 金属",
    "hreflang": "topic9",
-   "topic": 9
+   "topic": 9,
+   "editions": [
+    "core-chinese"
+   ]
   },
   {
    "group": "cn-supplement",
    "src": "supplement/IG_CHEM_CAIE9_cn.md",
-   "dest": "cn/topic9.md",
+   "dest": "topic9.md",
    "nav": "Topic 9 · 金属",
    "hreflang": "topic9",
-   "topic": 9
+   "topic": 9,
+   "editions": [
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-core",
    "src": "core/IG_CHEM_CAIE10_cn.md",
-   "dest": "cn/core/topic10.md",
+   "dest": "topic10.md",
    "nav": "Topic 10 · 环境化学",
    "hreflang": "topic10",
-   "topic": 10
+   "topic": 10,
+   "editions": [
+    "core-chinese"
+   ]
   },
   {
    "group": "cn-supplement",
    "src": "supplement/IG_CHEM_CAIE10_cn.md",
-   "dest": "cn/topic10.md",
+   "dest": "topic10.md",
    "nav": "Topic 10 · 环境化学",
    "hreflang": "topic10",
-   "topic": 10
+   "topic": 10,
+   "editions": [
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-core",
    "src": "core/IG_CHEM_CAIE11_cn.md",
-   "dest": "cn/core/topic11.md",
+   "dest": "topic11.md",
    "nav": "Topic 11 · 有机化学",
    "hreflang": "topic11",
-   "topic": 11
+   "topic": 11,
+   "editions": [
+    "core-chinese"
+   ]
   },
   {
    "group": "cn-supplement",
    "src": "supplement/IG_CHEM_CAIE11_cn.md",
-   "dest": "cn/topic11.md",
+   "dest": "topic11.md",
    "nav": "Topic 11 · 有机化学",
    "hreflang": "topic11",
-   "topic": 11
+   "topic": 11,
+   "editions": [
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-core",
    "src": "core/IG_CHEM_CAIE12_cn.md",
-   "dest": "cn/core/topic12.md",
+   "dest": "topic12.md",
    "nav": "Topic 12 · 实验技术与化学分析",
    "hreflang": "topic12",
-   "topic": 12
+   "topic": 12,
+   "editions": [
+    "core-chinese"
+   ]
   },
   {
    "group": "cn-supplement",
    "src": "supplement/IG_CHEM_CAIE12_cn.md",
-   "dest": "cn/topic12.md",
+   "dest": "topic12.md",
    "nav": "Topic 12 · 实验技术与化学分析",
    "hreflang": "topic12",
-   "topic": 12
+   "topic": 12,
+   "editions": [
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-extra",
    "src": "IG_CHEM_EXAM_AO2_cn.md",
-   "dest": "cn/ao2.md",
+   "dest": "ao2.md",
    "nav": "AO2 跨主题框架",
-   "hreflang": "ao2"
+   "hreflang": "ao2",
+   "editions": [
+    "core-chinese",
+    "supplement-chinese"
+   ]
   },
   {
    "group": "cn-extra",
    "src": "IG_CHEM_EXAM_HANDBOOK_cn.md",
-   "dest": "cn/handbook.md",
+   "dest": "handbook.md",
    "nav": "考试速查手册",
-   "hreflang": "handbook"
+   "hreflang": "handbook",
+   "editions": [
+    "core-chinese",
+    "supplement-chinese"
+   ]
   },
   {
    "group": "en-core",
    "src": "core/IG_CHEM_CAIE1_en.md",
-   "dest": "en/core/topic1.md",
+   "dest": "topic1.md",
    "nav": "Topic 1 · States of Matter",
    "hreflang": "topic1",
-   "topic": 1
+   "topic": 1,
+   "editions": [
+    "core-english"
+   ]
   },
   {
    "group": "en-supplement",
    "src": "supplement/IG_CHEM_CAIE1_en.md",
-   "dest": "en/topic1.md",
+   "dest": "topic1.md",
    "nav": "Topic 1 · States of Matter",
    "hreflang": "topic1",
-   "topic": 1
+   "topic": 1,
+   "editions": [
+    "supplement-english"
+   ]
   },
   {
    "group": "en-core",
    "src": "core/IG_CHEM_CAIE2_en.md",
-   "dest": "en/core/topic2.md",
+   "dest": "topic2.md",
    "nav": "Topic 2 · Atoms, Elements and Compounds",
    "hreflang": "topic2",
-   "topic": 2
+   "topic": 2,
+   "editions": [
+    "core-english"
+   ]
   },
   {
    "group": "en-supplement",
    "src": "supplement/IG_CHEM_CAIE2_en.md",
-   "dest": "en/topic2.md",
+   "dest": "topic2.md",
    "nav": "Topic 2 · Atoms, Elements and Compounds",
    "hreflang": "topic2",
-   "topic": 2
+   "topic": 2,
+   "editions": [
+    "supplement-english"
+   ]
   },
   {
    "group": "en-core",
    "src": "core/IG_CHEM_CAIE3_en.md",
-   "dest": "en/core/topic3.md",
+   "dest": "topic3.md",
    "nav": "Topic 3 · Stoichiometry",
    "hreflang": "topic3",
-   "topic": 3
+   "topic": 3,
+   "editions": [
+    "core-english"
+   ]
   },
   {
    "group": "en-supplement",
    "src": "supplement/IG_CHEM_CAIE3_en.md",
-   "dest": "en/topic3.md",
+   "dest": "topic3.md",
    "nav": "Topic 3 · Stoichiometry",
    "hreflang": "topic3",
-   "topic": 3
+   "topic": 3,
+   "editions": [
+    "supplement-english"
+   ]
   },
   {
    "group": "en-core",
    "src": "core/IG_CHEM_CAIE4_en.md",
-   "dest": "en/core/topic4.md",
+   "dest": "topic4.md",
    "nav": "Topic 4 · Electrochemistry",
    "hreflang": "topic4",
-   "topic": 4
+   "topic": 4,
+   "editions": [
+    "core-english"
+   ]
   },
   {
    "group": "en-supplement",
    "src": "supplement/IG_CHEM_CAIE4_en.md",
-   "dest": "en/topic4.md",
+   "dest": "topic4.md",
    "nav": "Topic 4 · Electrochemistry",
    "hreflang": "topic4",
-   "topic": 4
+   "topic": 4,
+   "editions": [
+    "supplement-english"
+   ]
   },
   {
    "group": "en-core",
    "src": "core/IG_CHEM_CAIE5_en.md",
-   "dest": "en/core/topic5.md",
+   "dest": "topic5.md",
    "nav": "Topic 5 · Chemical Energetics",
    "hreflang": "topic5",
-   "topic": 5
+   "topic": 5,
+   "editions": [
+    "core-english"
+   ]
   },
   {
    "group": "en-supplement",
    "src": "supplement/IG_CHEM_CAIE5_en.md",
-   "dest": "en/topic5.md",
+   "dest": "topic5.md",
    "nav": "Topic 5 · Chemical Energetics",
    "hreflang": "topic5",
-   "topic": 5
+   "topic": 5,
+   "editions": [
+    "supplement-english"
+   ]
   },
   {
    "group": "en-core",
    "src": "core/IG_CHEM_CAIE6_en.md",
-   "dest": "en/core/topic6.md",
+   "dest": "topic6.md",
    "nav": "Topic 6 · Chemical Reactions",
    "hreflang": "topic6",
-   "topic": 6
+   "topic": 6,
+   "editions": [
+    "core-english"
+   ]
   },
   {
    "group": "en-supplement",
    "src": "supplement/IG_CHEM_CAIE6_en.md",
-   "dest": "en/topic6.md",
+   "dest": "topic6.md",
    "nav": "Topic 6 · Chemical Reactions",
    "hreflang": "topic6",
-   "topic": 6
+   "topic": 6,
+   "editions": [
+    "supplement-english"
+   ]
   },
   {
    "group": "en-core",
    "src": "core/IG_CHEM_CAIE7_en.md",
-   "dest": "en/core/topic7.md",
+   "dest": "topic7.md",
    "nav": "Topic 7 · Acids, Bases and Salts",
    "hreflang": "topic7",
-   "topic": 7
+   "topic": 7,
+   "editions": [
+    "core-english"
+   ]
   },
   {
    "group": "en-supplement",
    "src": "supplement/IG_CHEM_CAIE7_en.md",
-   "dest": "en/topic7.md",
+   "dest": "topic7.md",
    "nav": "Topic 7 · Acids, Bases and Salts",
    "hreflang": "topic7",
-   "topic": 7
+   "topic": 7,
+   "editions": [
+    "supplement-english"
+   ]
   },
   {
    "group": "en-core",
    "src": "core/IG_CHEM_CAIE8_en.md",
-   "dest": "en/core/topic8.md",
+   "dest": "topic8.md",
    "nav": "Topic 8 · The Periodic Table",
    "hreflang": "topic8",
-   "topic": 8
+   "topic": 8,
+   "editions": [
+    "core-english"
+   ]
   },
   {
    "group": "en-supplement",
    "src": "supplement/IG_CHEM_CAIE8_en.md",
-   "dest": "en/topic8.md",
+   "dest": "topic8.md",
    "nav": "Topic 8 · The Periodic Table",
    "hreflang": "topic8",
-   "topic": 8
+   "topic": 8,
+   "editions": [
+    "supplement-english"
+   ]
   },
   {
    "group": "en-core",
    "src": "core/IG_CHEM_CAIE9_en.md",
-   "dest": "en/core/topic9.md",
+   "dest": "topic9.md",
    "nav": "Topic 9 · Metals",
    "hreflang": "topic9",
-   "topic": 9
+   "topic": 9,
+   "editions": [
+    "core-english"
+   ]
   },
   {
    "group": "en-supplement",
    "src": "supplement/IG_CHEM_CAIE9_en.md",
-   "dest": "en/topic9.md",
+   "dest": "topic9.md",
    "nav": "Topic 9 · Metals",
    "hreflang": "topic9",
-   "topic": 9
+   "topic": 9,
+   "editions": [
+    "supplement-english"
+   ]
   },
   {
    "group": "en-core",
    "src": "core/IG_CHEM_CAIE10_en.md",
-   "dest": "en/core/topic10.md",
+   "dest": "topic10.md",
    "nav": "Topic 10 · Chemistry of the Environment",
    "hreflang": "topic10",
-   "topic": 10
+   "topic": 10,
+   "editions": [
+    "core-english"
+   ]
   },
   {
    "group": "en-supplement",
    "src": "supplement/IG_CHEM_CAIE10_en.md",
-   "dest": "en/topic10.md",
+   "dest": "topic10.md",
    "nav": "Topic 10 · Chemistry of the Environment",
    "hreflang": "topic10",
-   "topic": 10
+   "topic": 10,
+   "editions": [
+    "supplement-english"
+   ]
   },
   {
    "group": "en-core",
    "src": "core/IG_CHEM_CAIE11_en.md",
-   "dest": "en/core/topic11.md",
+   "dest": "topic11.md",
    "nav": "Topic 11 · Organic Chemistry",
    "hreflang": "topic11",
-   "topic": 11
+   "topic": 11,
+   "editions": [
+    "core-english"
+   ]
   },
   {
    "group": "en-supplement",
    "src": "supplement/IG_CHEM_CAIE11_en.md",
-   "dest": "en/topic11.md",
+   "dest": "topic11.md",
    "nav": "Topic 11 · Organic Chemistry",
    "hreflang": "topic11",
-   "topic": 11
+   "topic": 11,
+   "editions": [
+    "supplement-english"
+   ]
   },
   {
    "group": "en-core",
    "src": "core/IG_CHEM_CAIE12_en.md",
-   "dest": "en/core/topic12.md",
+   "dest": "topic12.md",
    "nav": "Topic 12 · Experimental Techniques and Chemical Analysis",
    "hreflang": "topic12",
-   "topic": 12
+   "topic": 12,
+   "editions": [
+    "core-english"
+   ]
   },
   {
    "group": "en-supplement",
    "src": "supplement/IG_CHEM_CAIE12_en.md",
-   "dest": "en/topic12.md",
+   "dest": "topic12.md",
    "nav": "Topic 12 · Experimental Techniques and Chemical Analysis",
    "hreflang": "topic12",
-   "topic": 12
+   "topic": 12,
+   "editions": [
+    "supplement-english"
+   ]
   },
   {
    "group": "en-extra",
    "src": "IG_CHEM_EXAM_AO2_en.md",
-   "dest": "en/ao2.md",
+   "dest": "ao2.md",
    "nav": "AO2 cross-topic framework",
-   "hreflang": "ao2"
+   "hreflang": "ao2",
+   "editions": [
+    "core-english",
+    "supplement-english"
+   ]
   },
   {
    "group": "en-extra",
    "src": "IG_CHEM_EXAM_HANDBOOK_en.md",
-   "dest": "en/handbook.md",
+   "dest": "handbook.md",
    "nav": "Quick-reference handbook",
-   "hreflang": "handbook"
+   "hreflang": "handbook",
+   "editions": [
+    "core-english",
+    "supplement-english"
+   ]
   },
   {
    "group": "syllabus",
@@ -478,7 +856,11 @@
    "nav": "考纲总览 · 全书框架（中文）",
    "extract": "📋 考纲综合整理",
    "title": "📋 考纲综合整理 — 全书总览",
-   "section_heading": "十二主题覆盖范围 / Scope of coverage"
+   "section_heading": "十二主题覆盖范围 / Scope of coverage",
+   "editions": [
+    "core-chinese",
+    "supplement-chinese"
+   ]
   },
   {
    "group": "syllabus",
@@ -487,27 +869,46 @@
    "nav": "Syllabus overview (English)",
    "extract": "📋 Syllabus Overview",
    "title": "📋 Syllabus Overview — Complete Framework",
-   "section_heading": "Scope of coverage / 十二主题覆盖范围"
+   "section_heading": "Scope of coverage / 十二主题覆盖范围",
+   "editions": [
+    "core-english",
+    "supplement-english"
+   ]
   },
   {
    "group": "syllabus",
    "src": "CAIE_(CN)summerize_syllabus.md",
    "dest": "extras/condensed-cn.md",
    "nav": "考纲浓缩版（中文）",
-   "title": "考纲浓缩整理 — 十二主题原理速览"
+   "title": "考纲浓缩整理 — 十二主题原理速览",
+   "editions": [
+    "core-chinese",
+    "supplement-chinese"
+   ]
   },
   {
    "group": "syllabus",
    "src": "CAIE_(EN)summerize_syllabus.md",
    "dest": "extras/condensed-en.md",
    "nav": "Condensed syllabus (English)",
-   "title": "Condensed Syllabus — All 12 Topics"
+   "title": "Condensed Syllabus — All 12 Topics",
+   "editions": [
+    "core-english",
+    "supplement-english"
+   ]
   },
   {
    "group": "syllabus",
    "src": "IG_CAIE_CHEMISTRY_KEY_POINT.md",
    "dest": "extras/key-points.md",
-   "nav": "考点总清单（双语）"
+   "nav": "考点总清单（双语）",
+   "editions": [
+    "core-chinese",
+    "supplement-chinese",
+    "core-english",
+    "supplement-english"
+   ],
+   "nav_en": "Key points checklist (bilingual)"
   },
   {
    "group": "syllabus",
@@ -517,73 +918,124 @@
    "prepend": [
     "[打开交互式周期表（新标签页）](periodic-table-standalone.html){ target=_blank .md-button .md-button--primary }",
     "[Open the interactive periodic table (new tab)](periodic-table-standalone.html){ target=_blank .md-button }"
-   ]
+   ],
+   "editions": [
+    "core-chinese",
+    "supplement-chinese",
+    "core-english",
+    "supplement-english"
+   ],
+   "nav_en": "Periodic table (exam edition)"
   },
   {
    "group": "drills",
    "src": "IG_CAIE_CHEMISTRY_MCQ_TRAPS_cn.md",
    "dest": "extras/mcq-traps-cn.md",
-   "nav": "选择题陷阱 50 题（中文）"
+   "nav": "选择题陷阱 50 题（中文）",
+   "editions": [
+    "core-chinese",
+    "supplement-chinese"
+   ]
   },
   {
    "group": "drills",
    "src": "IG_CAIE_CHEMISTRY_MCQ_TRAPS_en.md",
    "dest": "extras/mcq-traps-en.md",
-   "nav": "50 MCQ traps (English)"
+   "nav": "50 MCQ traps (English)",
+   "editions": [
+    "core-english",
+    "supplement-english"
+   ]
   },
   {
    "group": "drills",
    "src": "IG_CAIE_CHEMISTRY_ORGANIC_DEDUCTION_cn.md",
    "dest": "extras/organic-deduction-cn.md",
-   "nav": "有机推断专项（中文）"
+   "nav": "有机推断专项（中文）",
+   "editions": [
+    "core-chinese",
+    "supplement-chinese"
+   ]
   },
   {
    "group": "drills",
    "src": "IG_CAIE_CHEMISTRY_ORGANIC_DEDUCTION_en.md",
    "dest": "extras/organic-deduction-en.md",
-   "nav": "Organic deduction (English)"
+   "nav": "Organic deduction (English)",
+   "editions": [
+    "core-english",
+    "supplement-english"
+   ]
   },
   {
    "group": "drills",
    "src": "IG_CAIE_CHEMISTRY_P6_MOCK_cn.md",
    "dest": "extras/p6-mock-cn.md",
-   "nav": "Paper 6 模拟卷（中文）"
+   "nav": "Paper 6 模拟卷（中文）",
+   "editions": [
+    "core-chinese",
+    "supplement-chinese"
+   ]
   },
   {
    "group": "drills",
    "src": "IG_CAIE_CHEMISTRY_P6_MOCK_en.md",
    "dest": "extras/p6-mock-en.md",
-   "nav": "Paper 6 mock exam (English)"
+   "nav": "Paper 6 mock exam (English)",
+   "editions": [
+    "core-english",
+    "supplement-english"
+   ]
   },
   {
    "group": "drills",
    "src": "IGCSE_Chemistry_0620_P2_P4_question_types.md",
    "dest": "extras/p2-p4-question-types.md",
-   "nav": "Paper 2 / Paper 4 题型地图（按主题）"
+   "nav": "Paper 2 / Paper 4 题型地图（按主题）",
+   "editions": [
+    "core-chinese",
+    "supplement-chinese"
+   ]
   },
   {
    "group": "drills",
    "src": "CAIE_AO2.md",
    "dest": "extras/ao2-exam-cn.md",
-   "nav": "AO2 综合题框架（中文）"
+   "nav": "AO2 综合题框架（中文）",
+   "editions": [
+    "core-chinese",
+    "supplement-chinese"
+   ]
   },
   {
    "group": "drills",
    "src": "CAIE_AO2_EN.md",
    "dest": "extras/ao2-exam-en.md",
-   "nav": "AO2 question frameworks (English)"
+   "nav": "AO2 question frameworks (English)",
+   "editions": [
+    "core-english",
+    "supplement-english"
+   ]
   },
   {
    "group": "language",
    "src": "IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md",
    "dest": "extras/exam-language.md",
-   "nav": "答题语言 · 命令词与模板（双语）"
+   "nav": "答题语言 · 命令词与模板（双语）",
+   "editions": [
+    "core-chinese",
+    "supplement-chinese"
+   ]
   },
   {
    "group": "language",
    "src": "IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_en.md",
    "dest": "extras/exam-language-en.md",
-   "nav": "Exam language (English)"
+   "nav": "Exam language (English)",
+   "editions": [
+    "core-english",
+    "supplement-english"
+   ]
   }
  ],
  "artifacts": [
@@ -591,7 +1043,13 @@
    "src": "periodic table of the elements.html",
    "dest": "extras/periodic-table-standalone.html",
    "kind": "fenced-html",
-   "note": "Markdown file whose whole content is one ```html fence; unwrapped verbatim, duplicated trailing </body></html> pair dropped, reachable from extras/periodic-table.md and the home page only (never in the nav)."
+   "note": "Markdown file whose whole content is one ```html fence; unwrapped verbatim, duplicated trailing </body></html> pair dropped, reachable from extras/periodic-table.md and the home page only (never in the nav).",
+   "editions": [
+    "core-chinese",
+    "supplement-chinese",
+    "core-english",
+    "supplement-english"
+   ]
   }
  ],
  "excluded": [

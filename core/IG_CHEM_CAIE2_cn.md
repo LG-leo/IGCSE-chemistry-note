@@ -2,7 +2,7 @@
 
 > 本主题是化学学科的**基石**。从"物质由什么构成"这一最根本的问题出发，逐步建立从微观粒子到宏观物质的完整认知体系。以下将以**多原理、深层次**的方式，逐节展开详细论述。
 >
-> **小节号说明：** 本笔记的小节号（如 2.4.4、2.4.5）为内部编号，不一定与 0620 考纲条款号一致；每节对应的考纲条款见标题下的斜体考纲标注。常见错位：2.2.4→2.3.2；2.3.4→无独立条款；2.3.5→2.3.4；2.4.4→2.4.5；2.4.5→2.4.4 + 2.4.7。
+> **小节号与收录范围：** 小节号为内部编号，每节标题下的斜体标注写出对应的 0620 考纲条款；完整的小节—条款对照表见 `supplement/IG_CHEM_CAIE2_cn.md` 开头。本 Core 版与 Supplement 完整版使用同一套小节号，只收录 Core 条款，因此以下小节不收录（属 Supplement／拓展，见完整版）：**2.2.2（模型解释）、2.3.3–2.3.6（同位素解释、计算与背景）、2.4.4（巨型离子晶格，Supp 2.4.5）、2.6.4（SiO₂，Supp 2.6.3–4）、2.7（金属键，全部为 Supplement）**。编号跳号属正常。
 
 ---
 
@@ -138,7 +138,7 @@ Find neutrons from $A-Z$. A neutral atom has $Z$ electrons. For a monatomic ion,
 |---|---:|---:|---:|
 | $^{35}_{17}\mathrm{Cl}$ | … | … | … |
 | $^{37}_{17}\mathrm{Cl}^{-}$ | … | … | … |
-| $^{63}_{29}\mathrm{Cu}^{+}$ | … | … | … |
+| $^{27}_{13}\mathrm{Al}^{3+}$ | … | … | … |
 | … | 16 | 17 | 18 |
 
 <details class="note" markdown="1">
@@ -148,7 +148,7 @@ Find neutrons from $A-Z$. A neutral atom has $Z$ electrons. For a monatomic ion,
 |---|---:|---:|---:|
 | $^{35}_{17}\mathrm{Cl}$ | 17 | 18 | 17 |
 | $^{37}_{17}\mathrm{Cl}^{-}$ | 17 | 20 | 18 |
-| $^{63}_{29}\mathrm{Cu}^{+}$ | 29 | 34 | 28 |
+| $^{27}_{13}\mathrm{Al}^{3+}$ | 13 | 14 | 10 |
 | $^{33}_{16}\mathrm{S}^{2-}$ | 16 | 17 | 18 |
 
 最后一行中，16 个质子确定元素为 S，质量数是 $16+17=33$，电荷数是 $16-18=-2$。2024 年 5/6 月 Paper 41 Q2 对这一行的质量数和质子数及其位置、元素符号、电荷分别给分。
@@ -338,10 +338,27 @@ Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transfer
 
 </details>
 
-### 2.4.5 离子化合物性质的物理化学解释 (Physicochemical Explanation of Ionic Compound Properties)
+### 2.4.5 离子化合物的性质 (Properties of Ionic Compounds)
 *考纲 2.4.4（Core）*
 
-**Core 2.4.4｜先记性质。** 离子化合物通常有较高熔沸点；固态导电性差，熔融或溶于水时能导电。**Core properties:** high melting and boiling points; poor conductivity as a solid, but conductivity when molten or in aqueous solution.
+**Core 2.4.4｜描述性质。**
+- **熔点和沸点较高**（与简单分子化合物、部分金属相比）。
+- **导电性**：固态时导电性差（离子被固定在晶格中，不能自由移动）；熔融态或水溶液中能导电（离子可自由移动）。
+- **通常硬而脆**（拓展，不是 2.4.4 的必背性质）。
+
+**Core 自测。** 分别说明离子化合物在固态、熔融态和水溶液中的导电性，并指出高温下熔点较高的原因是否属于 2.4.4 的要求。
+<details class="note">
+<summary>参考答案</summary>
+<p>固态：导电性差（离子固定在晶格位置）；熔融态和水溶液：能导电（离子可自由移动）。2.4.4 要求<strong>描述</strong>性质；用强离子键和离子是否可移动去<strong>解释</strong>属于 Supplement 2.4.7（见 Supplement 完整版 §2.4.5）。</p>
+</details>
+
+**Core properties.** Ionic compounds have high melting and boiling points; they conduct poorly as solids but conduct when molten or in aqueous solution. They are usually hard and brittle (extension).
+
+**Core check.** State the electrical conductivity of an ionic compound as a solid, when molten and in aqueous solution.
+<details class="note">
+<summary>Answer</summary>
+<p>Poor as a solid (ions fixed in the lattice); conducts when molten or in aqueous solution (ions can move). The explanation using strong ionic bonds and mobile ions is Supplement 2.4.7 (see the Supplement edition §2.4.5).</p>
+</details>
 
 ---
 
@@ -536,27 +553,40 @@ C---C---C                        C       C
 <p>May/June 2024 Paper 43 Q3(a)(iv) credits graphite's giant covalent structure, attractions between CO molecules, and their relative weakness.</p>
 </details>
 
+## Paper 1 / Paper 3（Core）题型指引
+
+Core 考生实际参加 **Paper 1**（Core 选择题，40 题）与 **Paper 3**（Core 结构题，80 分）；Paper 2 / Paper 4 为 Extended。本笔记的真题库只收 P2 / P4，下表按同样的 Core 条款整理 Core 卷常见问法：
+
+| Paper 1（Core 选择题） | Paper 3（Core 结构题） |
+| --- | --- |
+| 由粒子图判断单质、化合物或混合物（Core 2.1.1） | 描述单质、化合物与混合物的区别（Core 2.1.1） |
+| 质子、中子、电子的相对电荷与质量；由符号求粒子数（Core 2.2.2–4、2.3.2） | 填写原子与离子的质子/中子/电子表，或由粒子数反写符号（Core 2.2.3–4、2.3.2） |
+| 由电子排布判断元素、族、周期（Core 2.2.5–2.2.6） | 写出原子或离子的电子排布，并联系族与周期（Core 2.2.5–2.2.6） |
+| 识别同位素（Core 2.3.1–2） | 定义同位素（Core 2.3.1） |
+| 判断离子化合物、简单分子或石墨的导电性与用途（Core 2.4.4、2.5.3、2.6.1–2） | 画第 I+VII 族离子和 H₂/Cl₂/H₂O/CH₄/NH₃/HCl 的点叉图（Core 2.4.3、2.5.2）；描述离子化合物、简单分子性质与金刚石/石墨结构用途（Core 2.4.4、2.5.3、2.6.1–2） |
+
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 
-> Paper 2 和 Paper 4 均为 Extended。Core 和 Supplement 标记对应 0620（2026–2028）考纲内容。
+> **只列 Core 题型。** Paper 2 和 Paper 4 均为 Extended；本 Core 版只覆盖 0620（2026–2028）考纲的 Core 条款。Supplement 条款（2.3.3–4、2.4.5–7、2.5.4–5、2.6.3–4、2.7.1–2）的题型见 Supplement 完整版文末的题型对照表。下表按本笔记所收真题库核验（Paper 2 六套、Paper 4 十七套）；“本库未见”只表示本库范围内未检索到，不代表从未考过。
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
 | 从粒子图判断单质、化合物或混合物，先数不同种粒子，再看每种粒子的组成（Core 2.1.1） | 描述单质、化合物与混合物的区别（Core 2.1.1）——本库 17 套 P4 未见直接设问；仅有分类识别边缘题（如 w24_qp_42 Q1(a)、s25_qp_43 Q1(a)） |
 | 质子、中子、电子的相对电荷与相对质量（Core 2.2.2）——本库 6 套 P2 未见直接题；仅间接：s24_qp_21 Q4（原子结构陈述）、m26_qp_22 Q3（X²⁺ 离子） | 说出相对电荷与相对质量（如 w25_qp_41 Q1(a)、s25_qp_41 Q2(a)）；定义核子数（w24_qp_41 Q2(a)）；定义质子数——本库仅间接出现（如 s26_qp_41 Q1(a)(iii)「23 protons」、w23_qp_42 Q1(c)「atomic number 14」）；填写粒子表（Core 2.2.2–4） |
 | 由核素符号和电荷推出质子、中子、电子数（Core 2.2.3–4、2.3.2）——本库 6 套 P2 未见直接题；相近：粒子计数表（s26_qp_22 Q5）、Zn 计数（s25_qp_22 Q3）、X²⁺ 推断（m26_qp_22 Q3） | 填写原子和离子的粒子数表。既能由符号得出粒子数，也能由粒子数反写完整符号（Core 2.2.3–4、2.3.2） |
-| 电子排布（$Z$ = 1–20）；由此判断族与周期 | 写出电子排布；把最外层电子与族、电子层与周期对应起来 |
-| 识别同位素（Core 2.3.1–2：s24_qp_21 Q6、w24_qp_22 Q3、s26_qp_22 Q5），选择能用电子排布解释同位素化学性质相同的陈述（Supplement 2.3.3）；另考由相对同位素质量与丰度计算 $A_r$（Supplement 2.3.4：s25_qp_22 Q5、s26_qp_21 Q4） | 定义同位素（Core 2.3.1），以「电子数相同，因此电子排布相同」解释化学性质相同。用相对同位素质量和丰度计算 $A_r$（Supplement 2.3.3–4） |
-| 由性质判断结构类型，识别熔化时须克服的作用力（Supplement 2.4.7、2.5.5） | 比较离子晶体或巨型共价结构中的强键与简单分子之间的弱作用力，解释熔点差异（Supplement 2.4.7、2.5.5） |
-| 判断物质的导电性及导电原因（固态/熔融/水溶液）（Core 2.4.4(b)、2.5.3(b)）——本库未见「哪一种能导电」完全匹配的单选题；相近：s24_qp_21 Q7、m26_qp_22 Q7、s25_qp_22 Q6、s26_qp_21 Q5、w24_qp_22 Q5 | 解释离子化合物熔融或溶于水时导电、固态时不导电 |
-| 选出正确的点叉图，检查共用电子对和孤对电子（Supplement 2.5.4）——本库 6 套 P2 文本未检出点叉图题（可能含图，受 OCR 限制）；相近：w24_qp_22 Q6（CO₂ 共价键图示）、s24_qp_21 Q8（N₂ 与 C₂H₄ 共用电子数）、Q9（NH₃ 总电子数） | 画点叉图（Core 2.4.3、2.5.2；Supplement 2.4.6、2.5.4）。库内 17 套 P4 实测：离子图 NaCl、MgO、MgS、MgF₂、AlF₃（2.4.3、2.4.6）；共价图 F₂、O₂、N₂、Cl₂O、SCl₂、SnCl₄、NCl₃、NF₃、CH₃OH、乙醇、乙酸（2.5.2、2.5.4）。考纲示例 H₂、Cl₂、H₂O、CH₄、NH₃、HCl 及 C₂H₄、CO₂ 的点叉图在本库未见。离子图要标电荷。 |
-| 写出离子化合物的化学式 | 由离子电荷或图示推出化学式（如 s24_qp_41 Q6(d)(ii)、s26_qp_42 Q4(b)、w25_qp_43 Q3(f)）；描述离子的形成——本库见「如何形成阳离子」（s24_qp_42 Q2(a)(i)），未见直接要求「描述离子键形成」的 P4 题 |
-| 由结构判断金刚石和石墨的性质与用途（Core 2.6.1–2），或比较金刚石与 SiO₂（Supplement 2.6.3–4） | 用离域电子解释石墨导电（s24_qp_43 Q3(a)(i)、s25_qp_42 Q2(c)(i)(ii)），并联系电极（s26_qp_41 Q5(a)(ii)、w24_qp_41 Q3(e)(ii)）与润滑剂（w24_qp_43 Q1(h)）用途（Core 2.6.1–2）。SiO₂ 巨型共价结构（w24_qp_43 Q1(g)、s23_qp_42 Q1(b)、w25_qp_43 Q2(b)(i)）与 SiO₂ 的相似物质（s26_qp_42 Q2(b)(ii)，MS 为 diamond）；本库 P4 未见直接考金刚石切割工具（见 P2 s26_qp_22 Q7），也未见要求解释两者相似性质原因的题（Supplement 2.6.3–4） |
-| 用金属键模型判断导电性、可锻性或延展性的说法（Supplement 2.7.1–2） | 描述金属键（正离子与离域电子海的静电吸引）（s25_qp_41 Q3(a)(i)、w25_qp_41 Q2(b)、s25_qp_43 Q3(a)(i)–(iii)）；解释金属离子层滑动时吸引如何维持——本库 17 套 P4 检索无直接题，该解释仅见 P2（s26_qp_21 Q6、w24_qp_22 Q9）（Supplement 2.7.1–2） |
-| 原子核（质子、中子）与核外电子壳层（Core 2.2.1）——本库相近：s24_qp_21 Q4（原子结构陈述） | 离子/原子的电子排布（Core 2.2.5）——s25_qp_41 Q2(c)（Ca 2,8,8,2 及同排布负离子）、s25_qp_43 Q2(c)（O 2,6 及同排布正离子）；粒子表见第 3 行 |
-| 离子（含电子排布）的识别（Core 2.2.5）——s25_qp_22 Q4（2,8,8 粒子，MS 为 Ar/Cl⁻） | 巨型离子晶格为规则（regular）且交替（alternating）排列的异号离子（Supplement 2.4.5）——s26_qp_42 Q2(b)(i) |
-| 离子形成与离子键（Core 2.4.1–2.4.2）——w24_qp_22 Q4（两种元素反应生成带相反电荷离子的化合物） | 共价键定义（一对电子在两个原子间共用，使双方达到稀有气体电子构型）（Core 2.5.1）——s25_qp_42 Q2(a)（MS：pair of electrons / shared between two atoms） |
-| 简单分子不导电的原因（Core 2.5.3(b)、Supplement 2.5.5(b)）——本库 6 套 P2 未见直接设问 | 简单分子不导电的解释（Core 2.5.3(b)、Supplement 2.5.5(b)）——s25_qp_42 Q2(b)(iv)（液态 Cl₂O 不导电：no ions / no mobile electrons） |
+| 电子排布（$Z$ = 1–20）；由此判断族与周期（Core 2.2.5–2.2.6） | 写出电子排布；把最外层电子与族、电子层与周期对应起来（Core 2.2.5–2.2.6） |
+| 识别同位素（Core 2.3.1–2：s24_qp_21 Q6、w24_qp_22 Q3、s26_qp_22 Q5） | 定义同位素（Core 2.3.1）；读写原子/离子符号（Core 2.3.2） |
+| 判断物质的导电性及原因（固态/熔融/水溶液）（Core 2.4.4(b)、2.5.3(b)）——本库未见「哪一种能导电」完全匹配的单选题；相近：s24_qp_21 Q7、m26_qp_22 Q7、s25_qp_22 Q6、s26_qp_21 Q5、w24_qp_22 Q5 | 描述离子化合物的性质（Core 2.4.4）：高熔沸点、固态导电性差、熔融或水溶液导电；用结构解释简单分子不导电（Core 2.5.3(b)）——s25_qp_42 Q2(b)(iv)（液态 Cl₂O：no ions / no mobile electrons） |
+| Core 要求会画第 I+VII 族离子（NaCl、LiF）及 H₂、Cl₂、H₂O、CH₄、NH₃、HCl 的点叉图（Core 2.4.3、2.5.2）。本库 6 套 P2 文本未检出点叉图题；相近：w24_qp_22 Q6（CO₂ 图示）、s24_qp_21 Q8/Q9 | 画上述离子和分子的点叉图并标出离子电荷（Core 2.4.3、2.5.2）。库内 17 套 P4 实测（部分为 Supplement 进阶题）：离子图 NaCl、MgO、MgS、MgF₂、AlF₃；共价图 F₂、O₂、N₂、Cl₂O、SCl₂、SnCl₄、NCl₃、NF₃、CH₃OH、乙醇、乙酸；本库未见考纲示例 H₂、Cl₂、H₂O、CH₄、NH₃、HCl 的点叉图 |
+| 由结构判断金刚石和石墨的性质与用途（Core 2.6.1–2） | 用离域电子解释石墨导电（s24_qp_43 Q3(a)(i)、s25_qp_42 Q2(c)(i)(ii)），并联系电极（s26_qp_41 Q5(a)(ii)、w24_qp_41 Q3(e)(ii)）与润滑剂（w24_qp_43 Q1(h)）用途（Core 2.6.1–2）；本库 P4 未见直接考金刚石切割工具（见 P2 s26_qp_22 Q7） |
+| 原子核（质子、中子）与核外电子壳层（Core 2.2.1）；离子（含电子排布）的识别（Core 2.2.5）——本库相近：s24_qp_21 Q4、s25_qp_22 Q4（2,8,8 粒子，MS 为 Ar/Cl⁻） | 写出原子和离子的电子排布（Core 2.2.5）——s25_qp_41 Q2(c)（Ca 2,8,8,2 及同排布负离子）、s25_qp_43 Q2(c)（O 2,6 及同排布正离子） |
+| 离子形成与离子键（Core 2.4.1–2.4.2）——w24_qp_22 Q4（两种元素反应生成带相反电荷离子的化合物） | 共价键定义（一对电子在两个原子间共用，使双方达到稀有气体电子构型）（Core 2.5.1）——s25_qp_42 Q2(a)（MS：pair of electrons / shared between two atoms）；描述离子的形成（Core 2.4.1） |
+| 简单分子不导电的原因（Core 2.5.3(b)）——本库 6 套 P2 未见直接设问 | 简单分子不导电的解释（Core 2.5.3(b)）——s25_qp_42 Q2(b)(iv)（液态 Cl₂O 不导电：no ions / no mobile electrons） |
+| 写出离子化合物的化学式（跨主题，规则见 Topic 3 §3.1） | 写出或由离子电荷/图示推出离子化合物化学式（跨主题，规则见 Topic 3 §3.1；由电荷/图示推导亦涉及 Supplement 3.1.6） |
+
+> **关于未列出的题型：** 2.3.3–2.3.4（同位素化学性质解释、$A_r$ 计算）、2.4.5–2.4.7（巨型离子晶格、金属+非金属点叉图、离子化合物性质解释）、2.5.4–2.5.5（CH₃OH/C₂H₄/O₂/CO₂/N₂ 点叉图、简单分子性质解释）、2.6.3–2.6.4（SiO₂ 及与金刚石比较）、2.7.1–2.7.2（金属键、金属性质解释）均为 Supplement 内容，题型见 Supplement 完整版文末。
+
+> **P3 说明。** 本表只列 Paper 2 / Paper 4；本库 Paper 3 仅有一套 `0620_s24_qp_31`。本库无 Paper 1 / Paper 5 套题，所收 Paper 6 真题中未见 Topic 2 题。
 
 ---
 
@@ -569,11 +599,12 @@ Topic 2 建立了一个从**原子尺度**理解物质世界的完整框架：
 |------|---------|---------|
 | **2.1** | 物质如何分类？ | 元素（同一质子数的一类原子）→ 化合物（化学键合）→ 混合物（物理混合） |
 | **2.2** | 原子内部什么样？ | 核（质子+中子）+ 电子壳层，电子排布决定周期表结构 |
-| **2.3** | 同一元素有不同质量？ | 同位素：质子数相同，中子数不同，化学性质相同 |
-| **2.4** | 金属与非金属如何结合？ | 电子转移 → 形成离子 → 静电引力形成离子键 → 巨晶格 |
+| **2.3** | 同一元素有不同质量？ | 同位素：质子数相同，中子数不同（化学性质相同的电子解释与 $A_r$ 计算见 Supplement） |
+| **2.4** | 金属与非金属如何结合？ | 电子转移 → 形成阴、阳离子 → 静电引力形成离子键；离子化合物高熔沸点，固态不导电，熔融/水溶液导电 |
 | **2.5** | 非金属之间如何结合？ | 电子共享 → 共价键 → 形成分子 → 弱分子间作用力 |
-| **2.6** | 碳的两种面貌为何不同？ | 同种原子，不同排列 → 金刚石（三维网络）vs 石墨（层状+离域电子）|
-| **2.7** | 金属为什么独特？ | 正离子 + 离域电子海 → 导电导热延展的综合性能 |
+| **2.6** | 碳的两种面貌为何不同？ | 同种原子，不同排列 → 金刚石（三维网络）vs 石墨（层状 + 离域电子） |
+
+> Supplement 内容（同位素 $A_r$ 计算、巨型离子晶格、SiO₂、金属键等）见 `supplement/IG_CHEM_CAIE2_cn.md`。
 
 **贯穿全章的核心理念**：粒子的排列和键合决定物质的多种性质。满外层电子可用来预测本章常见主族粒子的排布。理解**微观结构与宏观性质之间的因果关系**，是掌握化学思维的关键。
 

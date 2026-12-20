@@ -1,6 +1,16 @@
 # IGCSE Chemistry 0620 (2026–2028) — Notes / 化学笔记
 
-### 🌐 **在线阅读 / Read online**：<https://lg-leo.github.io/IGCSE-chemistry-note/> — 带章节导航、中英切换与全文搜索的网页版 / browsable web edition with sidebar navigation, a CN-EN switch and full-text search.
+### 🌐 **在线阅读 / Read online**（四个独立站点，各有独立首页、导航与全文搜索）
+
+| 版本 | 网址 | 内容 |
+|---|---|---|
+| **Core 中文版** | <https://lg-leo.github.io/IGCSE-chemistry-note/core-chinese/> | 只含考纲 Core 条款 · 12 个主题 · 中文 |
+| **Supplement 中文版** | <https://lg-leo.github.io/IGCSE-chemistry-note/supplement-chinese/> | Core + Supplement 完整版 · 12 个主题 · 中文 |
+| **Core English** | <https://lg-leo.github.io/IGCSE-chemistry-note/core-english/> | Core syllabus only · 12 topics · English |
+| **Supplement English** | <https://lg-leo.github.io/IGCSE-chemistry-note/supplement-english/> | Core + Supplement complete · 12 topics · English |
+
+入口页：<https://lg-leo.github.io/IGCSE-chemistry-note/>（四个版本选一个进入）。
+每版内置 AO2 框架、速查手册与备考专项；旧版链接（`/cn/...`、`/en/...`、`/extras/...`）会自动跳转到对应新版页面。
 
 ### [制作所有IG/AP类REPO流程文档](https://github.com/LG-leo/LG-leo/blob/main/self-study.md)
 
@@ -25,7 +35,7 @@
 主题笔记按考纲层级分成两套，放在两个文件夹里：**`core/`** 是只含 Core 条款的 **Core 核心版**，
 **`supplement/`** 是 Core + Supplement 全部内容的 **Supplement 完整版**。两个文件夹里的文件名相同
 （`IG_CHEM_CAIE{n}_{cn,en}.md`）；根目录保留其余内容源（`IG_CHEM_EXAM_*`、`IG_CAIE_CHEMISTRY_*`、
-`CAIE_*.md`、`periodic_table_IGCSE.md` 等）。`docs/` 下的网页由脚本生成（见下文"构建"）。
+`CAIE_*.md`、`periodic_table_IGCSE.md` 等）。网页构建时会按版本暂存到 `build/editions/<id>/docs/`（见下文"构建"）。
 
 ### 1. 十二个主题 / 12 topics
 
@@ -74,12 +84,14 @@ AO2 = *Handling information and problem-solving*。`IG_CHEM_EXAM_AO2_*` 按"桥�
 
 ### 4. 考纲摘要与元素周期表 / Syllabus summary & periodic table
 
-| 内容 | 文件 | 网页版 |
+| 内容 | 文件 | 网页版（版本内路径） |
 |---|---|---|
-| 0620 考纲浓缩整理（按主题） | `CAIE_(CN)summerize_syllabus.md` | `/extras/condensed-cn/` |
-| Condensed syllabus (by topic) | `CAIE_(EN)summerize_syllabus.md` | `/extras/condensed-en/` |
-| 双语考点版元素周期表（只列 0620 涉及的常见元素与考点） | `periodic_table_IGCSE.md` | `/extras/periodic-table/` |
-| 单文件交互式元素周期表（72 个元素格，鼠标悬停出常用性质 tooltip；一个 markdown 文件内嵌一整段 HTML，可单独打开） | `periodic table of the elements.html` | `/extras/periodic-table-standalone.html` |
+| 0620 考纲浓缩整理（按主题） | `CAIE_(CN)summerize_syllabus.md` | `/<edition>/extras/condensed-cn/`（中文两版） |
+| Condensed syllabus (by topic) | `CAIE_(EN)summerize_syllabus.md` | `/<edition>/extras/condensed-en/`（English 两版） |
+| 双语考点版元素周期表（只列 0620 涉及的常见元素与考点） | `periodic_table_IGCSE.md` | `/<edition>/extras/periodic-table/` |
+| 单文件交互式元素周期表（72 个元素格，鼠标悬停出常用性质 tooltip；一个 markdown 文件内嵌一整段 HTML，可单独打开） | `periodic table of the elements.html` | `/<edition>/extras/periodic-table-standalone.html` |
+
+> `<edition>` 为 `core-chinese`、`supplement-chinese`、`core-english`、`supplement-english` 之一。
 
 > `periodic table of the elements.html` 的文件名容易误会：它本身仍是 markdown，
 > 内部用一段 HTML 代码块装了一张自包含、无外部依赖的周期表，所以能像普通笔记一样被构建和索引。
@@ -91,16 +103,23 @@ AO2 = *Handling information and problem-solving*。`IG_CHEM_EXAM_AO2_*` 按"桥�
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-python tools/build_docs.py          # 生成 docs/ 下的页面 + 重写 mkdocs.yml 的 nav
-mkdocs build --strict               # 产出 site/
-mkdocs serve                        # 本地预览 http://127.0.0.1:8000
+
+python tools/build_docs.py --check  # 只校验清单/源文件/数学公式，不写文件
+python tools/build_docs.py          # 暂存 build/editions/<id>/docs 并为四版生成 mkdocs.yml
+python tools/build_site.py          # 逐版 mkdocs build --strict，组装 site/（根入口页 + 四个版本 + 旧链接跳转）
+
+# 单独本地预览某一版（先跑一次 build_docs.py）：
+mkdocs serve -f build/editions/core-chinese/mkdocs.yml   # http://127.0.0.1:8000
 ```
 
-需要 Python 3.9+。`python tools/build_docs.py --check` 只校验、不写文件；
-`mkdocs build --strict` 会把任何断链、缺文件或未进 nav 的页面当成错误——CI 就是用这条命令把关的。
+需要 Python 3.9+。站点按 `tools/pages.json` 的 `editions` 拆成四个独立 MkDocs 站点：
+`core-chinese`、`supplement-chinese`、`core-english`、`supplement-english`，每个版本有独立的
+首页、导航和搜索索引；`mkdocs.yml` 只是基础模板（无 nav），真正的子配置在
+`build/editions/<id>/mkdocs.yml`，通过 `INHERIT` 继承主题与 Markdown 扩展。
+`mkdocs build --strict` 会把任何断链、缺文件或未进 nav 的页面当成错误——`build_site.py` 对每一版都这样把关。
 
-**`docs/` 是生成产物，不要手改。** 改内容请改 `core/`、`supplement/` 或根目录对应的源 `.md`，然后重新运行 `build_docs.py`；
-`docs/cn/`、`docs/en/`、`docs/extras/`、`docs/assets/` 以及 `site/` 均已 gitignore。
+**`build/` 与 `site/` 都是生成产物，不要手改。** 改内容请改 `core/`、`supplement/` 或根目录对应的源 `.md`，
+然后重新运行 `python tools/build_site.py`；`build/`、`site/` 以及已废弃的 `docs/` 均已 gitignore。
 
 ## 部署 / Deployment
 
@@ -110,8 +129,19 @@ mkdocs serve                        # 本地预览 http://127.0.0.1:8000
 2. 确认 `.github/workflows/build-deploy.yml` 会被触发。
 
 之后每次 push 到 `main`，workflow 会依次执行 `pip install -r requirements.txt` →
-`python tools/build_docs.py --check` → `python tools/build_docs.py` → `mkdocs build --strict`，
-再用 `peaceiris/actions-gh-pages` 把 `site/` 推到 **`gh-pages`** 分支（`force_orphan`，不污染主分支历史）。
+`python tools/build_docs.py --check` → `python tools/build_site.py`（四版分别 `mkdocs build --strict`，
+再组装根入口页 `site/index.html`、四个版本目录 `site/<edition>/` 和 74 个旧链接跳转页），
+再用 `peaceiris/actions-gh-pages` 把整个 `site/` 推到 **`gh-pages`** 分支（`force_orphan`，不污染主分支历史）。
+
+部署后的站点结构：
+
+```text
+https://lg-leo.github.io/IGCSE-chemistry-note/                  # 根入口页（四版卡片）
+├── core-chinese/         # 独立站点：中文 Core 核心版
+├── supplement-chinese/   # 独立站点：中文 Supplement 完整版
+├── core-english/         # 独立站点：English Core Edition
+└── supplement-english/   # 独立站点：English Supplement Complete Edition
+```
 
 维护细节（目录职责、构建期硬约束、已知局限）见 [`SITE.md`](SITE.md)。
 
@@ -119,9 +149,11 @@ mkdocs serve                        # 本地预览 http://127.0.0.1:8000
 
 ## 怎么用 / How to use
 
-- **先看网页版**：侧栏分「中文笔记 / English Notes / 备考专项」三组；中英笔记各有 **Core 核心版**（`cn/core/`、`en/core/`）与 **Supplement 完整版**（`cn/`、`en/`）两套，同号 Topic 的中英两页互相指向（页面 head 带 `hreflang`）；搜索框按 jieba 分词，中英都能搜。
+- **先看网页版**：Core 与 Supplement、中文与 English 已经拆成**四个独立站点**，从入口页选一版进入：
+  `core-chinese/`、`supplement-chinese/`、`core-english/`、`supplement-english/`。每版侧栏为「主题笔记 / 跨主题框架与速查手册 / 备考专项 / 切换版本」；
+  同号 Topic 的中英对应页互相声明 `hreflang`（如 `core-chinese/topic1/` ↔ `core-english/topic1/`）；搜索只索引当前版本自己的页面，中文用 jieba 分词。
 - **考前一周**：`IG_CAIE_CHEMISTRY_KEY_POINT.md` 过一遍清单，配合 `IG_CHEM_EXAM_HANDBOOK_*` 速查手册。
-- **背元素**：网页版 `/extras/periodic-table/` 是按 0620 考点裁过的双语周期表（60 个元素，可打印）；要看单个元素的常用性质就开 `/extras/periodic-table-standalone.html`（鼠标悬停在元素格上出 tooltip，触屏设备体验有限）。
+- **背元素**：各版网页 `/<edition>/extras/periodic-table/` 是按 0620 考点裁过的双语周期表（60 个元素，可打印）；要看单个元素的常用性质就开 `/<edition>/extras/periodic-table-standalone.html`（鼠标悬停在元素格上出 tooltip，触屏设备体验有限）。
 - **刷题前**：`IG_CAIE_CHEMISTRY_EXAM_LANGUAGE_bilingual.md` 背命令词（*state / describe / explain / suggest / deduce*）——答题语言不对，知识点对也拿不到分。
 - **Paper 6**：`IG_CAIE_CHEMISTRY_P6_MOCK_*` 掐表做整卷，对照 Mark Scheme 评分点自评。
 - **综合题卡住**：回 `IG_CHEM_EXAM_AO2_*` 查"这个考点通常和哪些主题联动"。

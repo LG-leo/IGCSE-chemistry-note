@@ -1,30 +1,36 @@
 # IGCSE Chemistry 0620 — 考点总清单 Key Points Checklist（双语 Bilingual）
 
-> **说明 Notes**：本清单按考纲主题整理复习条目，不做原理展开。ⓒ = Core（必考）；ⓔ = Supplement（Extended 路线需掌握的补充内容）。按官方大纲 12 大主题组织。
-> This checklist organises revision points by syllabus topic, with no expansion. ⓒ = Core (compulsory); ⓔ = Extended / Supplement (required only for the Extended route). Organised by the 12 official syllabus topics.
+> **说明 Notes**：本清单按考纲主题整理复习条目，不做原理展开。ⓒ = Core（必考）；ⓔ = Supplement（Extended 路线需掌握的补充内容）；ⓘ = 拓展／应用示例（不在 0620 考纲条款内，帮助理解，不单独出题）。按官方大纲 12 大主题组织。
+> This checklist organises revision points by syllabus topic, with no expansion. ⓒ = Core (compulsory); ⓔ = Extended / Supplement (required only for the Extended route); ⓘ = extension or application example beyond the 0620 syllabus clauses (useful context, not a separate learning outcome). Organised by the 12 official syllabus topics.
 
 ---
 
 ## Topic 1: States of Matter — 物质状态
 
+> 对应 0620（2026–2028）§1.1–1.2 的 8 条学习目标（§1.1.1–1.1.6、§1.2.1–1.2.2）。正文见 `supplement/IG_CHEM_CAIE1`（完整版）与 `core/IG_CHEM_CAIE1`（Core 版）。
+> Covers the 8 learning outcomes of 0620 (2026–2028) §§1.1–1.2 (§1.1.1–1.1.6, §1.2.1–1.2.2). Text: `supplement/IG_CHEM_CAIE1` (full edition) and `core/IG_CHEM_CAIE1` (Core edition).
+
 ### Solids, Liquids & Gases — 固体、液体与气体
-- [ ] ⓒ 三态的粒子排列、间距与运动差异 —— arrangement, spacing and motion of particles in solids, liquids and gases
-- [ ] ⓒ 动能粒子理论的基本假设 —— basic assumptions of the kinetic particle theory
-- [ ] ⓒ 用动能理论解释三态宏观性质（固定形状、可流动、充满容器、可压缩性）—— explain macroscopic properties of the three states using kinetic theory (fixed shape, flow, fill container, compressibility)
-- [ ] ⓒ 状态变化术语：熔融、沸腾、蒸发、冷凝、凝固 —— terms for state changes: melting, boiling, evaporating, condensing, freezing
-- [ ] ⓒ 状态变化中的能量变化（吸热 / 放热）—— energy changes during state changes (endothermic / exothermic)
-- [ ] ⓒ 加热 / 冷却曲线：平台 = 相变，温度不变 —— heating / cooling curves: plateau = state change at constant temperature
-- [ ] ⓒ 由熔沸点判断物质在给定温度下的状态 —— deduce the physical state from melting/boiling point data
-- [ ] ⓒ 蒸发与沸腾的区别 —— differences between evaporation and boiling
-- [ ] ⓒ 蒸发的冷却效应 —— evaporative cooling effect
-- [ ] ⓒ 压强对沸点的影响 —— effect of pressure on boiling point
+- [ ] ⓒ 三态的区别性性质：形状、体积、可压缩性、密度、扩散快慢 —— distinguishing properties of solids, liquids and gases: shape, volume, compressibility, density, diffusion (1.1.1)
+- [ ] ⓒ 三态的粒子间距、排列与运动差异 —— particle separation, arrangement and motion in solids, liquids and gases (1.1.2)
+- [ ] ⓒ 用粒子模型解释三态宏观性质（固定形状、可流动、充满容器、可压缩性）—— explain macroscopic properties of the three states using the particle model (fixed shape, flow, fill container, compressibility) (1.1.1–1.1.2)
+- [ ] ⓘ 动能粒子理论的基本假设（解释基础，无独立考纲条款）—— basic assumptions of the kinetic particle theory (explanatory basis, no separate clause)
+- [ ] ⓒ 状态变化术语：熔化、沸腾、蒸发、凝固、冷凝 —— terms for changes of state: melting, boiling, evaporating, freezing, condensing (1.1.3)
+- [ ] ⓒ 状态变化中的能量变化：熔化／沸腾／蒸发吸热，凝固／冷凝放热 —— energy changes during state changes: melting, boiling and evaporation absorb energy; freezing and condensation release energy (1.1.3)
+- [ ] ⓒ 由熔沸点判断物质在给定温度下的状态 —— deduce the physical state from melting/boiling point data (1.1.1–1.1.3)
+- [ ] ⓒ 蒸发与沸腾的区别 —— differences between evaporation and boiling (1.1.3)
+- [ ] ⓒ 温度、压强对气体体积的定性影响 —— qualitative effects of temperature and pressure on the volume of a gas (1.1.4)
+- [ ] ⓔ 用动能粒子理论解释状态变化，包括加热／冷却曲线的判读 —— explain changes of state in terms of kinetic particle theory, including the interpretation of heating and cooling curves (1.1.5)
+- [ ] ⓔ 用动能粒子理论解释温度、压强对气体体积的影响 —— explain the effects of temperature and pressure on the volume of a gas in terms of kinetic particle theory (1.1.6)
+- [ ] ⓘ 蒸发的冷却效应 —— evaporative cooling effect (application beyond the clauses)
+- [ ] ⓘ 压强对沸点的影响 —— effect of pressure on boiling point (application beyond the clauses)
 
 ### Diffusion — 扩散
-- [ ] ⓒ 扩散的定义及动能理论解释 —— definition of diffusion and its explanation by kinetic theory
-- [ ] ⓒ 扩散演示实验（氨 + 氯化氢白烟；硫酸铜在水中扩散）—— demonstration experiments (NH₃ + HCl white smoke; CuSO₄ diffusing in water)
-- [ ] ⓔ 相对分子质量对扩散速率的影响（Graham 定律）—— effect of relative molecular mass on rate of diffusion (Graham's law)
-- [ ] ⓔ 温度对扩散速率的影响 —— effect of temperature on rate of diffusion
-- [ ] ⓔ 布朗运动作为粒子运动与存在的证据 —— Brownian motion as evidence for the existence and motion of particles
+- [ ] ⓒ 用动能粒子理论描述并解释扩散 —— describe and explain diffusion in terms of kinetic particle theory (1.2.1)
+- [ ] ⓘ 扩散示例：氨 + 氯化氢白烟、溴蒸气在空气中扩散、硫酸铜／高锰酸钾在水中扩散 —— diffusion examples: ammonia + hydrogen chloride white smoke, bromine vapour in air, copper(II) sulfate / potassium manganate(VII) in water
+- [ ] ⓔ 相对分子质量对气体扩散速率的影响 —— effect of relative molecular mass on the rate of diffusion of gases (1.2.2)
+- [ ] ⓘ 温度对扩散速率的影响 —— effect of temperature on diffusion rate (qualitative extension)
+- [ ] ⓘ 布朗运动作为粒子运动与存在的证据 —— Brownian motion as evidence for the existence and motion of particles (extension beyond the clauses)
 
 ---
 

@@ -2,7 +2,25 @@
 
 > This topic is the **foundation** of chemistry. Starting from the most fundamental question — "what is matter made of" — it builds a complete cognitive framework from microscopic particles to macroscopic substances. Below is a detailed exposition, section by section, focusing on principles and in-depth explanation.
 >
-> **Note on section numbers:** Section numbers in these notes (e.g. 2.4.4, 2.4.5) are internal labels and do not always match the 0620 syllabus clause numbers; the clauses a section covers are given in the italic syllabus label under its heading. Common mismatches: 2.2.4 → 2.3.2; 2.3.4 → no separate clause; 2.3.5 → 2.3.4; 2.4.4 → 2.4.5; 2.4.5 → 2.4.4 + 2.4.7.
+> **Section-to-syllabus map:** Section numbers are internal labels arranged in teaching order; the table below gives the 0620 (2026–2028) syllabus clause(s) each section covers (the italic label under each heading repeats this mapping).
+>
+> | Section | Syllabus clause | Section | Syllabus clause |
+> |---|---|---|---|
+> | 2.1.1–2.1.3 | 2.1.1 | 2.4.1 | 2.4.1 |
+> | 2.2.1 | 2.2.1–2.2.2 | 2.4.2 | 2.4.2 |
+> | 2.2.2 | No separate clause (model explanation for 2.2.1) | 2.4.3 | 2.4.3 + 2.4.6 |
+> | 2.2.3 | 2.2.3–2.2.4 | 2.4.4 | 2.4.5 |
+> | 2.2.4 | 2.3.2 | 2.4.5 | 2.4.4 + 2.4.7 |
+> | 2.2.5 | 2.2.5 | 2.5.1 | 2.5.1 |
+> | 2.2.6 | 2.2.6 | 2.5.2 | 2.5.2 + 2.5.4 |
+> | 2.3.1 | 2.3.1 | 2.5.3 | 2.5.2 + 2.5.4 |
+> | 2.3.2 | 2.3.2 | 2.5.4 | 2.5.3 + 2.5.5 |
+> | 2.3.3 | 2.3.3 | 2.6.1 | 2.6.1 + 2.6.2(b) |
+> | 2.3.4 | No separate clause (extension) | 2.6.2 | 2.6.1 + 2.6.2 |
+> | 2.3.5 | 2.3.4 | 2.6.3 | 2.6.1–2.6.2 review |
+> | 2.3.6 | No separate clause (background) | 2.6.4 | 2.6.3 + 2.6.4 |
+> | | | 2.7.1 | 2.7.1 |
+> | | | 2.7.2 | 2.7.2 |
 
 ---
 
@@ -121,7 +139,7 @@ Find neutrons from $A-Z$. A neutral atom has $Z$ electrons. To find the charge o
 |---|---:|---:|---:|
 | $^{35}_{17}\mathrm{Cl}$ | … | … | … |
 | $^{37}_{17}\mathrm{Cl}^{-}$ | … | … | … |
-| $^{63}_{29}\mathrm{Cu}^{+}$ | … | … | … |
+| $^{27}_{13}\mathrm{Al}^{3+}$ | … | … | … |
 | … | 16 | 17 | 18 |
 
 <details class="note" markdown="1">
@@ -131,7 +149,7 @@ Find neutrons from $A-Z$. A neutral atom has $Z$ electrons. To find the charge o
 |---|---:|---:|---:|
 | $^{35}_{17}\mathrm{Cl}$ | 17 | 18 | 17 |
 | $^{37}_{17}\mathrm{Cl}^{-}$ | 17 | 20 | 18 |
-| $^{63}_{29}\mathrm{Cu}^{+}$ | 29 | 34 | 28 |
+| $^{27}_{13}\mathrm{Al}^{3+}$ | 13 | 14 | 10 |
 | $^{33}_{16}\mathrm{S}^{2-}$ | 16 | 17 | 18 |
 
 In the last row, 16 protons identify S, $16+17=33$ gives the mass number, and $16-18=-2$ gives the charge. May/June 2024 Paper 41 Q2 awards separate marks in this row for the two numbers in their correct positions, the element symbol and the charge.
@@ -504,22 +522,34 @@ Put two dots and two crosses in the overlap to show the two shared pairs. Put tw
 
 </details>
 
-The backbone of CH₃OH is H₃C–O–H.
+The backbone of CH₃OH is H₃C–O–H (• from C, ○ from O, × from H).
 
+**CH₃OH**
 ~~~text
-Supplement
-CH₃OH          H
+              H
               [×•]
-        H[×•] C [•○]O(○○ ○○)[○×]H
+        H [×•] C [•○] O (○○ ○○) [○×] H
               [•×]
-               H
-C₂H₄           H          H
-              [○•]      [○×]
-               C [•× •×] C
-              [•○]      [×○]
-               H          H
-CO₂    (×× ××)O[×• ×•]C[•○ •○]O(○○ ○○)
-N₂      (••)N[•× •× •×]N(××)
+              H
+~~~
+
+**C₂H₄**
+~~~text
+          H          H
+          [○•]      [○×]
+           C [•× •×] C
+          [•○]      [×○]
+          H          H
+~~~
+
+**CO₂**
+~~~text
+(×× ××) O [×• ×•] C [•○ •○] O (○○ ○○)
+~~~
+
+**N₂**
+~~~text
+(••) N [•× •× •×] N (××)
 ~~~
 
 **Paper 2 style check.** Which statement about a correct dot-and-cross diagram of CO₂ is correct?

@@ -1,34 +1,49 @@
-"""Declare hreflang between the Chinese and English version of the same page.
+"""Declare hreflang between the Chinese and English edition of the same page.
 
-Site layout is ``{cn,en}/<slug>/`` for the Supplement (complete) edition and
-``{cn,en}/core/<slug>/`` for the Core edition, where ``<slug>`` is the same on both
-sides (``topic1`` … ``topic12``, ``ao2``, ``handbook``), so the counterpart URL is
-obtained by swapping the first path segment and keeping any edition segment.
-Single-language extra pages never match, which is intended.  Never let an
-exception break the build.
+The site is built as four independent MkDocs sites, each with its own
+``site_url`` ending in the edition id::
+
+    https://…/IGCSE-chemistry-note/core-chinese/
+    https://…/IGCSE-chemistry-note/supplement-chinese/
+    https://…/IGCSE-chemistry-note/core-english/
+    https://…/IGCSE-chemistry-note/supplement-english/
+
+A page ``<slug>/`` in ``core-chinese`` is paired with ``<slug>/`` in
+``core-english`` (and the same for the supplement pair), so the CN / EN URLs are
+built from the edition's own ``site_url``.  Only topic / AO2 / handbook slugs are
+paired (kept in sync with ``hreflang`` in tools/pages.json); single-language
+extras never match, which is intended.  Never let an exception break the build.
 """
 from __future__ import annotations
 
-import re
-
 # keep in sync with tools/pages.json ("hreflang" field)
 PAIRED = {"topic%d" % n for n in range(1, 13)} | {"ao2", "handbook"}
-
-_PAGE = re.compile(r"^(cn|en)/(?:(core|supplement)/)?([A-Za-z0-9_-]+)/$")
+EDITION_PAIRS = {
+    "core-chinese": "core-english",
+    "core-english": "core-chinese",
+    "supplement-chinese": "supplement-english",
+    "supplement-english": "supplement-chinese",
+}
 
 
 def on_post_page(output: str, page, config) -> str:
     try:
-        match = _PAGE.match((getattr(page, "url", "") or "").lstrip("/"))
-        if not match or "</head>" not in output:
+        site_url = (config.get("site_url") or "").rstrip("/")
+        prefix, _, edition = site_url.rpartition("/")
+        if edition not in EDITION_PAIRS or "</head>" not in output:
             return output
-        lang, edition, slug = match.groups()
+        page_url = (getattr(page, "url", "") or "").lstrip("/")
+        slug = page_url.split("/", 1)[0]
         if slug not in PAIRED:
             return output
-        base = (config.get("site_url") or "").rstrip("/")
-        middle = edition + "/" if edition else ""
-        cn = "%s/cn/%s%s/" % (base, middle, slug)
-        en = "%s/en/%s%s/" % (base, middle, slug)
+        if not page_url.endswith("/"):
+            page_url += "/"
+        other = EDITION_PAIRS[edition]
+        base = prefix + "/"
+        cn_edition = edition if edition.endswith("chinese") else other
+        en_edition = edition if edition.endswith("english") else other
+        cn = "%s%s/%s" % (base, cn_edition, page_url)
+        en = "%s%s/%s" % (base, en_edition, page_url)
         links = (
             '<link rel="alternate" hreflang="zh-Hans" href="%s">\n'
             '<link rel="alternate" hreflang="en" href="%s">\n'

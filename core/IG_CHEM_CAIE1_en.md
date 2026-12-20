@@ -58,7 +58,7 @@ Each box shows the same total number of particles. The solid and liquid occupy o
 
 The reason matter manifests in three distinct macroscopic forms—solid, liquid, and gas—lies in three fundamental characteristics of **microscopic particles**: **separation**, **arrangement**, and **mode of motion**. These three are not independent but are tightly interwoven and mutually causal.
 
-### 1.1.1 Solid
+### 1.1.A Solid
 *Syllabus 1.1.1 / 1.1.2 (Core)*
 
 In a solid, attractions hold particles near fixed positions, where the particles vibrate.
@@ -74,7 +74,7 @@ In a solid, attractions hold particles near fixed positions, where the particles
 - **High density** (typically): Particles are densely packed.
 - **Usually very slow diffusion**: In this model particles mainly vibrate about fixed positions.
 
-### 1.1.2 Liquid
+### 1.1.B Liquid
 *Syllabus 1.1.1 / 1.1.2 (Core)*
 
 In a liquid, particles remain close together and can move past one another.
@@ -88,7 +88,7 @@ In a liquid, particles remain close together and can move past one another.
 - **No fixed shape, definite volume**: A liquid takes the shape of the part of the container it occupies and can flow out when poured. Its particles remain close together, giving it a definite volume at a given temperature and pressure.
 - **Nearly incompressible**: The particles are close together, leaving very little space for compression.
 
-### 1.1.3 Gas
+### 1.1.C Gas
 *Syllabus 1.1.1 / 1.1.2 (Core); the check at the end of this section also touches 1.1.3 (Core) and 6.1.1 (Core)*
 
 Gas particles are much farther apart than in a liquid. In the simple gas model, attractions between them have little effect on their motion.
@@ -124,14 +124,15 @@ Name the physical change when ice turns to liquid water and the change when salt
 
 **Core.** Solid → liquid is melting, liquid → solid is freezing, liquid → gas can occur by evaporation or boiling, and gas → liquid is condensation.
 
-**Related physical change (syllabus 6.1.1).** Salt crystals forming a solution in water is dissolving. The state symbol (aq) tells you the substance is in aqueous solution. See Topic 3 for state symbols.
+**Related physical change (syllabus 6.1.1).** Salt crystals forming a solution in water is dissolving. The state symbol (aq) tells you the substance is in aqueous solution. See Topic 3 for state symbols. The distinction between physical and chemical changes is explained in Topic 6 §6.1.
 
-### 1.2.1 Energy Distribution During State Changes
+### 1.2.A Energy Distribution During State Changes
 *Syllabus 1.1.3 (Core)*
 
+- **Melting (solid → liquid), boiling (liquid → gas) and evaporation absorb energy; freezing (liquid → solid) and condensation (gas → liquid) release energy.** At constant pressure a pure substance changes state at a fixed temperature (its melting point or boiling point).
 - **The particles keep their identity.** Water still consists of H₂O molecules when ice melts. Molten sodium chloride still contains Na⁺ and Cl⁻ ions. See Topic 2 for the attractions in different structures.
 
-### 1.2.2 Evaporation vs. Boiling — Two Fundamentally Different Processes
+### 1.2.B Evaporation vs. Boiling — Two Fundamentally Different Processes
 *Syllabus 1.1.3 (Core)*
 
 | Feature | Evaporation | Boiling |
@@ -148,11 +149,13 @@ Name the physical change when ice turns to liquid water and the change when salt
 <p>68 °C. At 20 °C the sample is already above its melting point. If it boiled at 12 °C, it would be a gas at 20 °C at the same pressure. A boiling point of 68 °C is consistent with the observation.</p>
 </details>
 
-## 1.4 Deep Principles of Gas Volume, Temperature, and Pressure
+**Paper 6 skill (optional, not a Core 1.1 learning outcome).** A horizontal plateau on a cooling curve marks a change of state. First check whether the curve is heating or cooling, then identify the temperature and states at each plateau. Full curve interpretation and the stearic acid experiment are in the Supplement edition §1.3.
+
+## 1.3 Deep Principles of Gas Volume, Temperature, and Pressure
 
 **Core trends.** For a fixed amount of gas, at constant pressure its volume increases on heating and decreases on cooling. At constant temperature its volume decreases as pressure increases and increases as pressure decreases.
 
-### 1.4.1 Microscopic Mechanism
+### 1.3.A Microscopic Mechanism
 *Syllabus 1.1.4 (Core)*
 
 All three comparisons keep the particle count fixed. **Pressure** is force per unit area.
@@ -170,9 +173,9 @@ All three comparisons keep the particle count fixed. **Pressure** is force per u
 <p>The volume of A is fixed, so pressure rises. For B, the heated gas pushes the piston out. Its volume increases, and its final pressure matches the constant external pressure again.</p>
 </details>
 
-## 1.5 Deep Principles of Diffusion
+## 1.4 Deep Principles of Diffusion
 
-### 1.5.1 The Nature of Diffusion
+### 1.4.A The Nature of Diffusion
 *Syllabus 1.2.1 (Core)*
 
 Imagine eight particles in the left half of a box and two in the right half. Particles cross the midpoint in both directions. At first, more particles are available to cross from the left, so on average more cross from left to right. Once concentration is uniform, random motion continues and net transfer is zero on average.
@@ -180,7 +183,9 @@ Imagine eight particles in the left half of a box and two in the right half. Par
 
 Diffusion is the net movement of particles from higher to lower concentration due to their **random motion**. Here, concentration means the number of particles of the substance being considered per unit volume.
 
-## 1.7 Comparison of Particle Behavior in Each State
+**Examples.** A little red-brown bromine vapour admitted to a gas jar of air spreads until the colour is uniform. A copper(II) sulfate crystal left at the bottom of still water produces blue colour that slowly spreads outward from the region of higher concentration. Gases usually diffuse much faster than liquids; diffusion in solids is very slow.
+
+## 1.5 Comparison of Particle Behavior in Each State
 *Syllabus 1.1.1 / 1.1.2 (Core)*
 
 | Feature | Solid | Liquid | Gas |
@@ -192,7 +197,7 @@ Diffusion is the net movement of particles from higher to lower concentration du
 
 > October/November 2025 Paper 42 (`0620_w25_qp_42`) Q1(a) gives a partly completed table and asks you to fill the six missing cells across particle separation, arrangement and motion (3 marks). Q1(b) asks you to name each physical change (melting, condensing/condensation, dissolving). The mark scheme (`0620_w25_ms_42`) uses these words for the six missing cells: solid arrangement `uniform`, solid motion `vibrate`; liquid separation `touching`, liquid arrangement `random`, liquid motion `random`; gas separation `apart`. Phrases such as `Regular in the model`, `Close together` and `Far apart` are descriptive synonyms; use the mark-scheme words in answers.
 
-## 1.8 Application of the Theory—Explaining Macroscopic Phenomena
+## 1.6 Application of the Theory—Explaining Macroscopic Phenomena
 *Syllabus 1.1.1 / 1.1.2 (Core)*
 
 ### Why do solids have fixed shapes?
@@ -210,7 +215,7 @@ The kinetic energy of liquid particles is sufficient to partially overcome attra
 
 Gas particles move freely through the available space. Their continuous collisions with the container walls produce gas pressure.
 
-## 1.11 Answer Templates and Common Confusions (States of Matter and Diffusion)
+## 1.7 Answer Templates and Common Confusions (States of Matter and Diffusion)
 *Syllabus 1.1.1–1.1.4 (Core) + 1.2.1 (Core)*
 
 **Three core statements**
@@ -218,30 +223,45 @@ Gas particles move freely through the available space. Their continuous collisio
 - Liquid: particles are close without a fixed regular arrangement and can move past one another. A liquid has fixed volume but no fixed shape.
 - Gas: particles are far apart and move rapidly in random directions; gas fills the available container.
 
+**Energy direction in changes of state**
+- **Melting, boiling and evaporation absorb energy; freezing and condensation release energy.** At constant pressure a pure substance changes state at a fixed temperature.
+
 **Templates**
 1. Why can a liquid flow? — *The kinetic energy of its particles is sufficient to partially overcome attractions so that the particles can slide past one another, but the attractions are still strong enough to prevent them from flying apart, so the volume stays fixed.*
 2. Why can a gas be compressed? — *There is a lot of empty space between the gas particles.*
 3. **Explain diffusion.** *Particles move randomly, with net movement from higher to lower concentration.* October/November 2025 Paper 42 Q1(c)(i) asks why gases diffuse and awards one mark for saying that particles move.
 4. **Deduce the state at the given temperature and pressure.** Give the state and compare the temperature with the melting and boiling points. For a pure substance exactly at a transition temperature, use the process or observations to decide; the temperature alone cannot tell you that the sample is wholly in one state.
+5. **State the energy change on melting / freezing.** *Melting, boiling and evaporation absorb energy; freezing and condensation release energy.*
 
 **Common confusions**
 - Evaporation can occur at the surface whenever a liquid is present; boiling happens throughout the liquid at its boiling point.
 
-**One-page summary.** Solid particles are close, regularly arranged in the model and vibrate about fixed positions. Liquid particles stay close and move past one another. Gas particles are far apart and move randomly through the available space. For a fixed amount of gas, warming at constant pressure increases volume and raising pressure at constant temperature decreases volume. Random motion leads to net diffusion from higher to lower concentration.
+**One-page summary.** Solid particles are close, regularly arranged in the model and vibrate about fixed positions. Liquid particles stay close and move past one another. Gas particles are far apart and move randomly through the available space. Melting, boiling and evaporation absorb energy; freezing and condensation release energy. For a fixed amount of gas, warming at constant pressure increases volume and raising pressure at constant temperature decreases volume. Random motion leads to net diffusion from higher to lower concentration.
+
+## Paper 1 / Paper 3 (Core) Question Guide
+
+Core candidates sit **Paper 1** (Core MCQ, 40 questions) and **Paper 3** (Core structured, 80 marks); Papers 2 and 4 are Extended. The past-paper bank used for these notes contains only Papers 2 and 4, so the table below lists common Core-paper question forms derived from the same Core outcomes:
+
+| Paper 1 (Core MCQ) | Paper 3 (Core structured) |
+| --- | --- |
+| Use a particle diagram or table of the three states to identify separation, arrangement or motion (Core 1.1.2) | Complete a table of particle properties in the three states; name changes of state (Core 1.1.2–1.1.3) |
+| Compare a given temperature with melting/boiling points to identify the state (Core 1.1.1–1.1.3) | Identify melting, boiling, evaporating, freezing and condensation and state whether energy is absorbed or released (Core 1.1.3) |
+| Predict how gas volume changes when temperature or pressure is changed (Core 1.1.4) | Explain macroscopic properties of the three states using the particle model (Core 1.1.1–1.1.2) |
+| Identify the direction of net diffusion, or explain diffusion in terms of particle motion (Core 1.2.1) | Deduce the state from a given temperature and justify it; explain diffusion in terms of particle motion (Core 1.1.1–1.1.3, 1.2.1) |
 
 ## Paper 2 / Paper 4 Question Types
 
-> Papers 2 and 4 are both Extended. Core and Supplement labels refer to content in the 0620 (2026–2028) syllabus. The table is checked against the past-paper bank used for these notes (six Paper 2 and seventeen Paper 4 papers; see also the note on Paper 3 below). "Not seen in the bank" means only that no matching question was found in this bank, not that the question type never occurs. Use the table to practise recognising what a question asks and structuring your answer.
+> **Core question types only.** Papers 2 and 4 are both Extended; this Core edition covers only the Core outcomes 1.1.1–1.1.4 and 1.2.1 of the 0620 (2026–2028) syllabus. Question types for the Supplement outcomes (1.1.5 interpretation of heating and cooling curves, 1.1.6 particle explanation of pressure and volume, 1.2.2 effect of relative molecular mass on diffusion rate) are in the question-type table at the end of the Supplement edition. The table is checked against the past-paper bank used for these notes (six Paper 2 and seventeen Paper 4 papers; see also the note on Paper 3 below). "Not seen in the bank" means only that no matching question was found in this bank, not that the question type never occurs.
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |
 | Compare the given temperature with melting and boiling points to identify the state (Core 1.1.1–3; in the bank: `0620_w24_qp_22` Q1). Inferring a melting or boiling point range from a known state: not seen in the bank for Paper 2 | Describe particle separation, arrangement and motion in the three states (Core 1.1.2; in the bank: `0620_w25_qp_42` Q1(a), with mark-scheme words such as `uniform` for solid arrangement and `vibrate` for solid motion). Q1(b) of the same paper names physical changes (melting and condensing/condensation are Core 1.1.3; dissolving is Core 6.1.1) |
-| Infer the state or change of state from particle arrangement, motion, or changes in spacing and energy during a change of state (Core 1.1.2–3; in the bank: `0620_s26_qp_22` Q1, `0620_s24_qp_21` Q2, `0620_s26_qp_21` Q2). Change in particle count in equal volumes: not seen in the bank for Paper 2 | Explain changes of state using particle attractions, separation and energy; a pure substance absorbs energy on the boiling plateau at constant pressure while mean kinetic energy stays constant (Supplement 1.1.5). Not seen in the bank for Paper 4 (`0620_w25_qp_42` Q1(a)(b) only completes a table and names changes) |
-| Identify heating or cooling and the initial state and temperature before naming a plateau (Supplement 1.1.5; in the bank: `0620_s25_qp_22` Q2). A "single plateau" cooling question is not seen in the bank for Paper 2 (the cooling check in §1.3.3 uses simulated data) | Explain the states and energy transfers on slopes and plateaux; two phases can coexist on a plateau, so a temperature reading alone does not show that the transition is complete (Supplement 1.1.5). Not seen in the bank for Paper 4 |
-| Identify which variable is held constant, then predict how changing temperature affects gas volume (Core 1.1.4; in the bank: `0620_m26_qp_22` Q1, `0620_s24_qp_21` Q1); explain changes in gas pressure or volume using particle motion, collisions and average kinetic energy (Supplement 1.1.6; in the bank: `0620_w24_qp_22` Q2, `0620_s26_qp_21` Q3, `0620_s26_qp_22` Q2). A direct "pressure → volume" question is not seen in the bank for Paper 2 | Explain volume changes using particle motion and separation, for example a gas expanding on heating at constant pressure and the average particle separation increasing (Supplement 1.1.6, involving the Core 1.1.4 trend). Not seen in the bank for Paper 4 |
-| Compare gas diffusion rates using $M_r$ under the same conditions (Supplement 1.2.2; in the bank: `0620_m26_qp_22` Q2, `0620_s24_qp_21` Q3). Direction of net diffusion: not seen in the bank for Paper 2 | Describe, in terms of particles, why gases diffuse (Core 1.2.1; `0620_w25_qp_42` Q1(c)(i) MS: `motion / movement of particles`, 1 mark); state what determines the relative rate of diffusion of gases at constant temperature (Supplement 1.2.2; Q1(c)(ii) MS: `relative molecular mass`, 1 mark). The mark scheme does not require "random" or "higher to lower concentration" for these two parts; that explanatory mark point appears in the Paper 3 note below |
+| Infer the state or change of state from particle arrangement, motion, or changes in spacing and energy during a change of state (Core 1.1.2–3; in the bank: `0620_s26_qp_22` Q1, `0620_s24_qp_21` Q2, `0620_s26_qp_21` Q2). Change in particle count in equal volumes: not seen in the bank for Paper 2 | — (explaining changes of state with kinetic theory is Supplement 1.1.5; see the Supplement edition §§1.2.A, 1.3) |
+| Identify which variable is held constant, then predict how changing temperature affects gas volume (Core 1.1.4; in the bank: `0620_m26_qp_22` Q1, `0620_s24_qp_21` Q1). A direct "pressure → volume" question is not seen in the bank for Paper 2 | — (explaining volume changes with particle motion is Supplement 1.1.6; see the Supplement edition §1.3.A) |
+| Identify the direction of net diffusion (Core 1.2.1; not seen in the bank for Paper 2); comparing gas diffusion rates using $M_r$ is Supplement 1.2.2 | Describe, in terms of particles, why gases diffuse (Core 1.2.1; `0620_w25_qp_42` Q1(c)(i) MS: `motion / movement of particles`, 1 mark). The MS does not require "random" or "higher to lower concentration" for this part; "what determines the relative rate" is Supplement 1.2.2 (Supplement edition §1.5.B) |
+| Decide whether a change is physical or chemical (Core 6.1.1; full explanation in Topic 6 §6.1; no direct question in the bank for Paper 2) | Describe the differences between physical and chemical changes (Core 6.1.1; text in Topic 6 §6.1); not seen in the bank for Paper 4 |
 
-> **Note on Paper 3 (Core 1.2.1).** This table lists Papers 2 and 4 only. The only Paper 3 paper in the bank is `0620_s24_qp_31`; its Q6(f) is a three-mark diffusion question, and the mark scheme (`0620_s24_ms_31`) includes diffusion, particle motion/collisions/travel, random motion/in every direction, particles spreading and mixing, particles hitting the filter paper, and movement from higher to lower concentration. There are no Paper 1 or Paper 5 papers in the bank, and Paper 6 has no Topic 1 question.
+> **Note on Paper 3 (Core 1.2.1).** This table lists Papers 2 and 4 only. The only Paper 3 paper in the bank is `0620_s24_qp_31`; its Q6(f) is a three-mark diffusion question, and the mark scheme (`0620_s24_ms_31`) includes diffusion, particle motion/collisions/travel, random motion/in every direction, particles spreading and mixing, particles hitting the filter paper, and movement from higher to lower concentration. There are no Paper 1 or Paper 5 papers in the bank, and no Topic 1 question was found in the Paper 6 papers collected; Paper 6 practical practice for this topic is in the extra practice section of `IG_CAIE_CHEMISTRY_P6_MOCK_cn.md` (cooling curve and diffusion).
 
 ---
 

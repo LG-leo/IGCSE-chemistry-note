@@ -7,12 +7,11 @@ __pycache__/
 # 本地虚拟环境
 .venv/
 
-# MkDocs 生成产物与暂存目录（内容源在仓库根目录，docs/ 全部由 tools/build_docs.py 生成）
-docs/cn/
-docs/en/
-docs/extras/
-docs/assets/
+# MkDocs 构建产物与分版暂存目录（内容源在 core/、supplement/ 与仓库根目录）
+# build/editions/<id>/ 由 tools/build_docs.py 生成；site/ 是最终部署目录（含四版 + 根入口页）
+build/
 site/
+docs/
 
 # 旧版自建站点的产物目录（已废弃，防误提交）
 _site/
@@ -31,3 +30,4 @@ Topic2_Revision.patch
 Topic3_Revision.patch
 Topic4_Revision.patch
 Topic1-4_Revision.md
+/.workbuddy

@@ -32,11 +32,8 @@ jobs:
       - name: Validate page manifest
         run: python tools/build_docs.py --check
 
-      - name: Stage notes into docs/ and refresh nav
-        run: python tools/build_docs.py
-
-      - name: Build site with MkDocs
-        run: mkdocs build --strict
+      - name: Build four edition sites and assemble site/
+        run: python tools/build_site.py
 
       - name: Deploy to gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
