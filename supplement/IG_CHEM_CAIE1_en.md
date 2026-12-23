@@ -57,8 +57,8 @@ This chapter uses one language—particles—to describe the three states, read 
 
 1. §1.1 first; skim §1.6 now and reread it later.
 2. §1.2 builds the energy view that §1.3 needs; §1.3.C is optional extension work.
-3. §1.4 gas volume and pressure; §1.5 diffusion.
-4. §1.6–§1.8 the theory itself; §1.9–§1.10 optional applications; §1.11 and the question-type table last.
+3. §1.4 gas volume and pressure; §1.5 diffusion—§1.5.C has no separate clause and is optional.
+4. §1.6–§1.8 the theory itself; §1.9–§1.10 evaporation, whose main body belongs to 1.1.3 (Core) and 1.1.5 (Supplement) and must be read, while the list of factors and the "drier air cools more" example inside them are optional; §1.11 and the question-type table last.
 
 ---
 
@@ -77,15 +77,15 @@ This chapter uses one language—particles—to describe the three states, read 
 ~~~text
        solid            liquid             gas
     +---------+      +---------+      +---------+
-    |         |      |         |      | o     o |
-    | o o o   |      | o  o    |      |    o    |
-    | o o o   |      |  o o o  |      | o       |
-    | o o o   |      | o    o  |      |    o  o |
-    |         |      |   o  o  |      |  o o  o |
+    |         |      |         |      | o       |
+    |         |      |         |      |       o |
+    |  o o o  |      |         |      |         |
+    |  o o o  |      | o o  o o|      |  o      |
+    |  o o o  |      |o oo o o |      |      o  |
     +---------+      +---------+      +---------+
 ~~~
 
-Each box shows the same total number of particles. The solid and liquid occupy only part of their boxes; the gas fills its box. Compare particle counts in equal-sized regions **within** each state, not in the entire boxes. Solid particles vibrate about fixed positions, liquid particles move past one another, and gas particles move randomly.
+Each box shows an **equal-sized container view**: the solid and liquid occupy only the lower part of their boxes, whereas the gas fills the whole box with far fewer particles (showing its much lower number density). Look closely at the liquid: it is almost like a solid in that its particles remain close together (nearly touching) and hard to compress, yet it is contained by the container—it settles close to the bottom rather than standing upright in a rigid block, with slightly looser, uneven gaps and no neat, regular rows. Solid particles vibrate about fixed positions, liquid particles slide past one another, and gas particles are far apart and move rapidly at random.
 
 **Break it down.** The reason matter manifests in three distinct macroscopic forms—solid, liquid, and gas—lies in three fundamental characteristics of **microscopic particles**: **separation**, **arrangement**, and **mode of motion**. These three are not independent but are tightly interwoven and mutually causal.
 
@@ -148,8 +148,8 @@ Each box shows the same total number of particles. The solid and liquid occupy o
 
 **Structural characteristics**:
 
-- **Particle separation**: The particles remain close together.
-- **Arrangement**: Particles are close but have no fixed regular arrangement.
+- **Particle separation**: The particles remain close together (only slightly looser than in a solid, with small uneven gaps).
+- **Arrangement**: Particles are close together with no fixed regular arrangement; they settle along the bottom of the container instead of standing upright on their own.
 - **Mode of motion**: Particles move and can slide past one another.
 
 **Macroscopic manifestations**:
@@ -602,6 +602,8 @@ Under comparable conditions at the same temperature CH₄ diffuses faster than H
 
 **Formal statement.** Other conditions being comparable, heating raises average particle **speed**. In the same system a greater **concentration gradient** (change in concentration per unit distance) can increase net transfer per unit time without making an individual particle faster. **Mean free path** is the average distance travelled between collisions; the mass density of the medium alone does not rank different diffusion systems.
 
+**Syllabus boundary.** Syllabus 1.2 has only two learning outcomes: 1.2.1 (Core) asks you to describe and explain diffusion in terms of kinetic particle theory, and 1.2.2 (Supplement) asks only about the effect of **relative molecular mass** on the rate of diffusion of gases. A full-text search for "concentration gradient", "mean free path" and "other factors affecting the rate of diffusion" finds nothing in the whole syllabus (252 numbered learning outcomes in Section 3). That is why this section is marked "no separate clause, optional application": use it to understand diffusion, do not memorise it, and it is not examined on its own.
+
 **P2-style multiple choice｜Direction of net diffusion.** Cotton wool soaked in concentrated ammonia solution is placed at one end of a long glass tube, and cotton wool soaked in concentrated hydrochloric acid at the other. Which statement about the motion of the gas particles in the tube is correct?
 
 - A. Particles of both gases move only from higher to lower concentration and stop moving once the concentration is uniform.
@@ -735,6 +737,8 @@ Gas particles move freely through the available space. Their continuous collisio
 
 **Optional application.** With other conditions fixed, warming or a larger exposed surface can increase net evaporation. Moving air removes nearby vapour; for water, more humid air allows more particles to return and can slow net evaporation.
 
+**Syllabus boundary.** Evaporation itself is examined: 1.1.3 (Core) lists evaporating among the changes of state, and 1.1.5 (Supplement) asks you to explain changes of state in terms of kinetic particle theory—so "what evaporation is and why it happens" must be known. "What makes evaporation faster" has no clause, and no learning outcome corresponds to it; "surface area" appears in the syllabus only in 6.2 rate of reaction (6.2.1(c) Core / 6.2.6(c) Supplement, changing the surface area of solids), not in Topic 1. The factor list is therefore optional throughout.
+
 **Check.** Why does wet washing dry faster on a windy day?
 
 <details class="note">
@@ -754,6 +758,8 @@ Gas particles move freely through the available space. Their continuous collisio
 **Intuition.** Evaporation takes away the most energetic particles, so the liquid left is cooler and the energy comes from your skin. Where it fails: the wind does not cool you—it only speeds evaporation.
 
 **Formal statement.** **Optional example.** Evaporating sweat takes energy from skin. At the same air temperature and wind speed, drier air can favour net evaporation and allow more cooling.
+
+**Syllabus boundary.** As in §1.9, the only clauses are 1.1.3 (Core) and 1.1.5 (Supplement), which cover the change of state "evaporation" and its particle explanation; the "drier air cools more" example is not in any clause and is optional.
 
 **Check.** Two 30 °C days, one dry and one humid: on which does sweat cool you more?
 

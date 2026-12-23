@@ -162,6 +162,12 @@ This chapter takes matter apart: elements, compounds and mixtures; the inside of
 | 成分的化学身份 | 成键形成具有自身性质的化合物 | 在物理混合中保持不变 |
 | 分离方法 | 需要**化学方法**（破坏化学键） | 可用**物理方法**（利用物理性质差异） |
 
+| Dimension of Comparison | Compound | Mixture |
+|---|---|---|
+| Component ratio | **Fixed** | Variable |
+| Chemical identity of components | Chemically combined to form a compound with its own properties | Remains unchanged by physical mixing |
+| Separation method | Requires **chemical methods** (breaking chemical bonds) | Can use **physical methods** (exploiting differences in physical properties) |
+
 **分离混合物的核心原理**：利用各成分在**物理性质**上的差异——如沸点（蒸馏）、溶解度（结晶）、颗粒大小（过滤）、在不同介质中的迁移速率（色谱法）等。
 
 **Core principle of separating mixtures**: exploiting the differences in **physical properties** between components — such as boiling point (distillation), solubility (crystallization), particle size (filtration), and migration rate in different media (chromatography).
@@ -360,7 +366,7 @@ In the last row, 16 protons identify S, $16+17=33$ gives the mass number, and $1
 
 **Introduction.** Sodium's configuration is written $2,8,1$. By what rule were those numbers laid down, and why is potassium not written $2,8,8$?
 
-**直觉。** 把壳层想成一排大小不同的盒子：电子先装满最小的盒子，再往外开新盒子。类比失效之处在容量：盒子不是「越外越大」，本章用的规则是前两层最多放 2 个和 8 个电子，第三层放到 8 个之后，钾和钙才开第四层。
+**直觉。** 把壳层想成一排盒子：电子先装满最里面的盒子，再往外开新盒子。这个类比只借用「先内后外」的填充顺序，不用来比较盒子大小——本章用的规则是前两层最多放 2 个和 8 个电子，第三层放到 8 个之后，钾和钙才开第四层。
 
 **Intuition.** Picture the shells as boxes: fill the smallest first, then open a new one further out. The analogy fails on capacity — the rule here is 2 then 8 for the first two shells, and it is not a general capacity rule for the third.
 
@@ -395,6 +401,10 @@ In the last row, 16 protons identify S, $16+17=33$ gives the mass number, and $1
 
 ### 2.2.6 电子排布与周期表的深层关联 (The Deep Connection Between Electron Configuration and the Periodic Table)
 *考纲 2.2.6（Core）*
+
+**考纲范围注记。** 本节对应 2.2.6（Core）；下文「同周期从金属性到非金属性」的趋势属跨章条款 8.1.2（Core），不是 2.2.6 的内容。
+
+**Scope note.** This section covers 2.2.6 (Core); the "metallic to non-metallic across a period" trend below belongs to the cross-topic Core outcome 8.1.2, not to 2.2.6.
 
 **引入。** 周期表长得像一张有行有列的表格：横着是「周期」，竖着是「族」。为什么横着一排的元素在壳层上有一件共同的事，竖着一列的元素又有一件共同的事？
 
@@ -714,18 +724,18 @@ Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transfer
 
 **Introduction.** Table salt melts at a high temperature; dry salt does not conduct, but once melted or dissolved it does. This section is about the **properties themselves**.
 
-**直觉。** 教科书把「说出性质」和「解释性质」分成两个台阶：Core 只要求你把性质**说清楚**；至于「为什么」，属 Supplement 的 2.4.7（见完整版 §2.4.5）。
+**直觉。** 教科书把「说出性质」和「解释性质」分成两个台阶：Core 只要求你把性质**说清楚**——什么状态、导不导电、离子能不能动，答出这三句就够；至于用强离子键、要克服大量离子键去解释**为什么**，属 Supplement 的 2.4.7（见完整版 §2.4.5）。
 
-**Intuition.** Describing and explaining are two separate steps: the Core outcome asks you to state the properties clearly; the "why" belongs to Supplement 2.4.7.
+**Intuition.** Describing and explaining are two separate steps: the Core outcome asks you to state the properties clearly — the state, whether it conducts, whether the ions can move; explaining why in terms of strong ionic bonds and the many bonds to overcome belongs to Supplement 2.4.7 (see the Supplement edition §2.4.5).
 
-**正式表述。** **Core 2.4.4｜描述性质。** 离子化合物通常有：熔点和沸点较高（与简单分子化合物、部分金属相比）；固态时导电性差（离子被固定在晶格中，不能自由移动），熔融态或水溶液中能导电（离子可自由移动）；通常硬而脆（拓展，不是 2.4.4 的必背性质）。
+**正式表述。** **Core 2.4.4｜描述性质。** 离子化合物通常有：熔点和沸点较高（与简单分子化合物、部分金属相比）；固态时导电性差（离子被固定在各自的位置上，不能移动），熔融态或水溶液中能导电（离子可自由移动）；通常硬而脆（拓展，不是 2.4.4 的必背性质）。
 
-**Formal statement.** **Core 2.4.4 — describe the properties.** High melting and boiling points; poor conduction as solids (ions fixed in the lattice) but conduction when molten or aqueous (ions can move); usually hard and brittle (an extension).
+**Formal statement.** **Core 2.4.4 — describe the properties.** High melting and boiling points; poor conduction as solids (ions fixed in their positions, unable to move) but conduction when molten or aqueous (ions can move); usually hard and brittle (an extension).
 
 **拆开讲。** 把三条性质按「状态—现象—理由（一句就够）」记：
 
 1. **熔点和沸点。** 较高；比较对象要写清：与简单分子化合物、部分金属相比。
-2. **导电性。** 固态：导电性差（离子固定在晶格位置）；熔融态、水溶液：能导电（离子可自由移动）。
+2. **导电性。** 固态：导电性差（离子固定在各自位置上）；熔融态、水溶液：能导电（离子可自由移动）。
 3. **力学性质。** 通常硬而脆——这是**拓展**，不是 2.4.4 的必背项。
 4. **范围提醒。** 用强离子键、离子能否移动去**解释**这些性质，属 Supplement 2.4.7（见完整版 §2.4.5）。
 
@@ -737,11 +747,11 @@ Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transfer
 
 <details class="note">
 <summary>参考答案</summary>
-<p>固态：导电性差（离子固定在晶格位置）；熔融态和水溶液：能导电（离子可自由移动）。2.4.4 要求<strong>描述</strong>性质；用强离子键和离子是否可移动去<strong>解释</strong>属于 Supplement 2.4.7（见 Supplement 完整版 §2.4.5）。</p>
+<p>固态：导电性差（离子固定在各自位置）；熔融态和水溶液：能导电（离子可自由移动）。2.4.4 要求「描述」性质；用强离子键和离子是否可移动去「解释」属于 Supplement 2.4.7（见 Supplement 完整版 §2.4.5）。</p>
 <p>Poor as a solid (ions fixed in the lattice); conducts when molten or in aqueous solution (ions can move). The explanation using strong ionic bonds and mobile ions is Supplement 2.4.7 (see the Supplement edition §2.4.5).</p>
 </details>
 
-**易错：** 把「解释」写成一整段——Core 卷只问「describe」，答案回到「什么状态、导不导电、离子能不能动」三句即可；多余的解释留给 Supplement。另一处易错是说「固态不导电是因为没有离子」，其实是离子被固定在晶格中不能移动。
+**易错：** 把「解释」写成一整段——Core 卷只问「describe」，答案回到「什么状态、导不导电、离子能不能动」三句即可；多余的解释留给 Supplement。另一处易错是说「固态不导电是因为没有离子」，其实是离子被固定在各自的位置上、不能移动。
 
 **Common mistake.** Over-answering with a full explanation when the Core command word is "describe"; and saying a solid has no ions — the ions are there, they are fixed in the lattice.
 
@@ -884,10 +894,6 @@ Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transfer
 <details class="note">
 <summary>参考答案</summary>
 <p>两图的 N 都画三对共用电子及一对孤对，每个共用电子对各含一个来自 N 的电子。NH₃ 中 H 无孤对。NF₃ 中每个 F 有三对孤对。</p>
-</details>
-
-<details class="note">
-<summary>Answer</summary>
 <p>In both diagrams, draw three shared pairs, each containing one electron from N and one from its neighbour. Nitrogen retains one lone pair. H has no lone pairs. Each F in NF₃ retains three lone pairs.</p>
 </details>
 
@@ -932,6 +938,10 @@ NF₃ transfer check / 迁移练习（• from N, × from F）
 1. **先看被克服的是什么。** 熔化或沸腾简单分子化合物时，需要**打破分子间作用力**，而非分子内的共价键。
 2. **再比较强弱。** 分子间作用力就是分子之间**微弱的作用力**（考纲不要求具体的类型），远弱于共价键，因此熔沸点低。
 3. **再看导电性。** 简单分子物质通常缺少可自由移动的带电粒子，导电性差；若物质溶于水形成可移动离子，所得水溶液可以导电。
+
+**考纲边界。** Core 2.5.3 只要求**描述**简单分子化合物的这两条性质（低熔沸点、导电性差）；把低熔沸点解释为**分子间作用力弱**，属 Supplement 2.5.5(a)（考纲写明不要求分子间作用力的具体类型）。Core 卷答「分子间作用力弱、熔化时不必破坏共价键」即可；本节保留这层解释，是为了讲清「低」从哪里来。
+
+**Syllabus boundary.** Core 2.5.3 asks you only to **describe** these two properties of simple molecular compounds (low melting and boiling points; poor conductivity); explaining the low melting point by **weak intermolecular forces** is Supplement 2.5.5(a) (specific types of intermolecular force are not required). On a Core paper, "the forces between molecules are weak, so the covalent bonds need not be broken" is enough; the explanation is kept here to show where the "low" comes from.
 
 **例 1。** 解释为什么简单分子化合物（如液态 Cl₂O）不导电；再说明什么情况下它的水溶液能导电。
 
@@ -1092,7 +1102,7 @@ C---C---C                        C       C
 
 ## Paper 1 / Paper 3（Core）题型指引
 
-Core 考生实际参加 **Paper 1**（Core 选择题，40 题）与 **Paper 3**（Core 结构题，80 分）；Paper 2 / Paper 4 为 Extended。本库所收真题只含 P2 / P4，下表按同样的 Core 条款整理 Core 卷常见问法：
+Core 考生实际参加 **Paper 1**（Core 选择题，40 题）与 **Paper 3**（Core 结构题，80 分）；Paper 2 / Paper 4 为 Extended。本表所核验的抽查子集只有 6 套 Paper 2 与 17 套 Paper 4（见文末「P3 说明」）；索引文件 `IGCSE_Chemistry_0620_Past_Paper_Index.local.md` 则登记了更大的清单（141 对，含 Paper 1/3/5/6）。两处口径不同，下文所有“本库”均指这个抽查子集。下表按同样的 Core 条款整理 Core 卷常见问法：
 
 | Paper 1（Core 选择题） | Paper 3（Core 结构题） |
 | --- | --- |
@@ -1104,7 +1114,7 @@ Core 考生实际参加 **Paper 1**（Core 选择题，40 题）与 **Paper 3**�
 
 ## Paper 2 / Paper 4 题型对照 (Question Types)
 
-> **只列 Core 题型。** Paper 2 和 Paper 4 均为 Extended；本 Core 版只覆盖 0620（2026–2028）考纲的 Core 条款。Supplement 条款（2.3.3–4、2.4.5–7、2.5.4–5、2.6.3–4、2.7.1–2）的题型见 Supplement 完整版文末的题型对照表。下表按本库所收真题核验（Paper 2 六套、Paper 4 十七套）；“本库未见”只表示本库范围内未检索到，不代表从未考过。
+> **只列 Core 题型。** Paper 2 和 Paper 4 均为 Extended；本 Core 版只覆盖 0620（2026–2028）考纲的 Core 条款。Supplement 条款（2.3.3–4、2.4.5–7、2.5.4–5、2.6.3–4、2.7.1–2）的题型见 Supplement 完整版文末的题型对照表。下表按本库（抽查子集，见上）核验（Paper 2 六套、Paper 4 十七套）；“本库未见”只表示在这 23 套里未检索到，不代表从未考过。
 
 | Paper 2（选择题） | Paper 4（结构题） |
 | --- | --- |
@@ -1123,7 +1133,7 @@ Core 考生实际参加 **Paper 1**（Core 选择题，40 题）与 **Paper 3**�
 
 > **关于未列出的题型：** 2.3.3–2.3.4（同位素化学性质解释、$A_r$ 计算）、2.4.5–2.4.7（巨型离子晶格、金属+非金属点叉图、离子化合物性质解释）、2.5.4–2.5.5（CH₃OH/C₂H₄/O₂/CO₂/N₂ 点叉图、简单分子性质解释）、2.6.3–2.6.4（SiO₂ 及与金刚石比较）、2.7.1–2.7.2（金属键、金属性质解释）均为 Supplement 内容，题型见 Supplement 完整版文末。
 
-> **P3 说明。** 本表只列 Paper 2 / Paper 4；本库 Paper 3 仅有一套 `0620_s24_qp_31`。本库无 Paper 1 / Paper 5 套题，所收 Paper 6 真题中未见 Topic 2 题。
+> **P3 说明。** 本表只列 Paper 2 / Paper 4；本表核验的抽查子集里 Paper 3 只有一套 `0620_s24_qp_31`，没有 Paper 1 / Paper 5 / Paper 6 套题。索引文件另登记 141 对，其中 Paper 1 19 对、Paper 3 19 对、Paper 5 17 对、Paper 6 19 对——两处口径不同，引用时请注明出处。
 
 ---
 

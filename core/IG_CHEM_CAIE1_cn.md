@@ -81,17 +81,17 @@
 ~~~text
        solid            liquid             gas
     +---------+      +---------+      +---------+
-    |         |      |         |      | o     o |
-    | o o o   |      | o  o    |      |    o    |
-    | o o o   |      |  o o o  |      | o       |
-    | o o o   |      | o    o  |      |    o  o |
-    |         |      |   o  o  |      |  o o  o |
+    |         |      |         |      | o       |
+    |         |      |         |      |       o |
+    |  o o o  |      |         |      |         |
+    |  o o o  |      | o o  o o|      |  o      |
+    |  o o o  |      |o oo o o |      |      o  |
     +---------+      +---------+      +---------+
 ~~~
 
-每框有相同的粒子总数。固态和液态粒子所在区域只占外框的一部分，气体填满外框。比较数密度时，要在各物态**内部**取同样大小的区域，而不是数整个外框。固体粒子在固定位置附近振动，液体粒子可以彼此滑过，气体粒子随机运动。
+三个外框代表**同样大小的容器视窗**：固态和液态只占容器下部，气态充满整个容器且框内粒子数明显更少（说明气体单位体积内的粒子数远低于固态和液态）。仔细看液态：它和固态很像——粒子依然彼此靠近（几乎接触）、难以压缩；但液态受容器约束，**贴近容器底部铺开而不是像固体那样立成固定方块**，粒子之间只有略微松散、不均匀的小空隙，**并不排列得整齐**。固态粒子在固定位置附近振动，液态粒子可彼此滑过，气态粒子则相距很远并快速随机运动。
 
-Each box shows the same total number of particles. The solid and liquid occupy only part of their boxes; the gas fills its box. Compare particle counts in equal-sized regions **within** each state, not in the entire boxes. Solid particles vibrate about fixed positions, liquid particles move past one another, and gas particles move randomly.
+Each box shows an **equal-sized container view**: the solid and liquid occupy only the lower part of their boxes, whereas the gas fills the whole box with far fewer particles (showing its much lower number density). Look closely at the liquid: it is almost like a solid in that its particles remain close together (nearly touching) and hard to compress, yet it is contained by the container—it settles close to the bottom rather than standing upright in a rigid block, with slightly looser, uneven gaps and no neat, regular rows. Solid particles vibrate about fixed positions, liquid particles slide past one another, and gas particles are far apart and move rapidly at random.
 
 物质之所以呈现出固态、液态、气态这三种截然不同的宏观形式，根源在于**微观粒子的三大特征**：**间距**、**排列方式**和**运动模式**。这三者之间并非独立，而是紧密交织、互为因果。
 
@@ -175,14 +175,14 @@ The reason matter manifests in three distinct macroscopic forms—solid, liquid,
 
 **结构特征**：
 
-- **粒子间距**：粒子仍彼此靠近。
-- **排列方式**：粒子靠得近，但没有固定的规则排列（no fixed regular arrangement）。
+- **粒子间距**：粒子仍彼此靠近（仅比固态略松散，存在不规则的微小空隙）。
+- **排列方式**：粒子靠得近，但没有固定的规则排列（no fixed regular arrangement），会贴近容器底部铺开，而不是自己立起来保持形状。
 - **运动模式**：粒子不断运动，可以彼此滑过。
 
 **Structural characteristics**:
 
-- **Particle separation**: The particles remain close together.
-- **Arrangement**: Particles are close but have no fixed regular arrangement.
+- **Particle separation**: The particles remain close together (only slightly looser than in a solid, with small uneven gaps).
+- **Arrangement**: Particles are close together with no fixed regular arrangement; they settle along the bottom of the container instead of standing upright on their own.
 - **Mode of motion**: Particles move and can slide past one another.
 
 **宏观表现**：

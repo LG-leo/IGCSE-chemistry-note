@@ -289,7 +289,7 @@ In the last row, 16 protons identify S, $16+17=33$ gives the mass number, and $1
 
 **Introduction.** The electron configuration of sodium is written $2,8,1$. By what rule were those numbers laid down? And why is potassium not written $2,8,8$?
 
-**Intuition.** Picture the shells as boxes: electrons fill the smallest first, then open a new one further out. The analogy fails on capacity — the rule here is 2 then 8 for the first two shells, and it is not a general capacity rule for the third.
+**Intuition.** Picture the shells as a row of boxes: electrons fill the innermost box first, then open a new one further out. The analogy borrows only the filling order, not any comparison of box sizes — the rule used here is 2 then 8 for the first two shells, and only after 8 electrons in the third shell do potassium and calcium open the fourth; it is not a general capacity rule for the third.
 
 **Formal statement.** Electrons are arranged around the nucleus in **energy levels** called **electron shells**, numbered from the inside outward as 1, 2, 3…
 
@@ -1034,7 +1034,17 @@ The dotted bond points behind the plane. Each graphite-ring atom also bonds to a
 <p>Diamond: each C joins 4 C atoms, a three-dimensional network, non-conductive, used for cutting tools. Graphite: each C joins 3 C atoms, layered, each C contributes one delocalised electron so it conducts along the layers, used as a lubricant and as electrodes.</p>
 </details>
 
-**Common mistake.** Treating "both are elemental carbon" as "the same substance": different structures make them two different elemental substances.
+**Example 2 (Paper 4 practice).** Explain why graphite has a much higher melting point than carbon monoxide, CO. Refer to the structure of graphite, the attractions between particles in both substances, and the energy needed to overcome them.
+
+**Idea.** First identify the particles in each substance and what holds them together; then compare how strong the attractions to be broken are, and finish with the energy needed.
+
+<details class="note">
+<summary>Answer</summary>
+<p>Graphite has a giant covalent structure with strong covalent bonds between carbon atoms within the layers. Carbon monoxide consists of simple molecules with weaker intermolecular attractions. Less energy is needed to overcome the attractions between CO molecules than to disrupt the strong covalent network in graphite.</p>
+<p>May/June 2024 Paper 43 Q3(a)(iv) credits graphite's giant covalent structure, attractions between CO molecules, and their relative weakness.</p>
+</details>
+
+**Common mistake.** Treating "both are elemental carbon" as "the same substance": different structures make them two different elemental substances. In Example 2, "graphite's bonds are stronger" alone is not enough either: state what is overcome — strong covalent bonds within the layers for graphite, weak intermolecular forces for CO.
 
 **One-line summary.** The same atoms in a different arrangement give a substance with entirely different properties — the single most important summary of Topic 2.
 
@@ -1062,17 +1072,7 @@ The dotted bond points behind the plane. Each graphite-ring atom also bonds to a
 <p>A, C, E, H and I are Si, each with four bonds. B, D, F and G are O, each with two. In the whole network each Si has four O neighbours and each O is shared between two Si atoms, giving Si:O = 1:2. The crop omits atoms beyond the edges.</p>
 </details>
 
-**Example 2 (Paper 4 practice).** Explain why graphite has a much higher melting point than carbon monoxide, CO. Refer to the structure of graphite, the attractions between particles in both substances, and the energy needed to overcome them.
-
-**Idea.** First identify the particles in each substance and what holds them together; then compare how strong the attractions to be broken are, and finish with the energy needed.
-
-<details class="note">
-<summary>Answer</summary>
-<p>Graphite has a giant covalent structure with strong covalent bonds between carbon atoms within the layers. Carbon monoxide consists of simple molecules with weaker intermolecular attractions. Less energy is needed to overcome the attractions between CO molecules than to disrupt the strong covalent network in graphite.</p>
-<p>May/June 2024 Paper 43 Q3(a)(iv) credits graphite's giant covalent structure, attractions between CO molecules, and their relative weakness.</p>
-</details>
-
-**Common mistake.** Answering the melting-point comparison with "graphite's bonds are stronger" alone: you must say what is overcome — strong covalent bonds within the layers for graphite, weak intermolecular forces for CO.
+**Common mistake.** The "2" in SiO₂ comes from sharing (each O is shared by two Si atoms), not from "each Si sits next to two O atoms"; and SiO₂ is not made of "SiO₂ molecules".
 
 **One-line summary.** SiO₂ is a three-dimensional covalent network with each Si bonded to four O and each O shared by two Si, which is why its formula is SiO₂ and its properties resemble diamond's.
 
@@ -1142,7 +1142,7 @@ In Br₂, the strong covalent bond joins two Br atoms within each molecule. The 
 
 **Step by step.** (1) In an electric field the delocalised electrons drift and carry charge, opposite to the field direction. (2) When a force is applied, the **layers of positive ions slide** but the metallic bond is not broken — the **electron sea is fluid**, so the delocalised electrons redistribute and keep the attraction.
 
-**Cross-topic Core (9.1.1).** Compare typical properties of metals and non-metals; do not assume every metal has a high melting point.
+**Cross-topic Core (9.1.1) — the separate cross-topic note.** Compare typical properties of metals and non-metals; do not assume every metal has a high melting point.
 
 **Optional mechanism.** Delocalised electrons can transfer thermal energy; melting also disrupts the ordered lattice. These mechanisms are not a requirement of the Core comparison.
 

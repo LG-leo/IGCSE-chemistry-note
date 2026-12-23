@@ -64,9 +64,9 @@ This chapter uses one language—particles—to do four things: describe the sep
 2. §1.2 建立「能量往哪里去」的视角，这是读懂 §1.3 曲线的前提。
 3. §1.3 读曲线；§1.3.C 的实验为拓展选读，可跳过。
 4. §1.4 用同一套粒子语言解释气体体积与压强。
-5. §1.5 用同一套语言解释扩散。
+5. §1.5 用同一套语言解释扩散；§1.5.C 无独立条款，是选读应用，可跳过。
 6. §1.6–§1.8 回到理论本身，并用理论解释宏观现象。
-7. §1.9–§1.10 是蒸发的选读应用。
+7. §1.9–§1.10 讲蒸发：两节主体属 1.1.3（Core）与 1.1.5（Supplement），必读；节内「影响净蒸发的因素」清单与「干燥空气更凉」实例是选读。
 8. §1.11 与题型对照表放在最后，用来检查能否把答案说成考官要的那句话。
 
 ---
@@ -86,17 +86,17 @@ This chapter uses one language—particles—to do four things: describe the sep
 ~~~text
        solid            liquid             gas
     +---------+      +---------+      +---------+
-    |         |      |         |      | o     o |
-    | o o o   |      | o  o    |      |    o    |
-    | o o o   |      |  o o o  |      | o       |
-    | o o o   |      | o    o  |      |    o  o |
-    |         |      |   o  o  |      |  o o  o |
+    |         |      |         |      | o       |
+    |         |      |         |      |       o |
+    |  o o o  |      |         |      |         |
+    |  o o o  |      | o o  o o|      |  o      |
+    |  o o o  |      |o oo o o |      |      o  |
     +---------+      +---------+      +---------+
 ~~~
 
-每框有相同的粒子总数。固态和液态粒子所在区域只占外框的一部分，气体填满外框。比较数密度时，要在各物态**内部**取同样大小的区域，而不是数整个外框。固体粒子在固定位置附近振动，液体粒子可以彼此滑过，气体粒子随机运动。
+三个外框代表**同样大小的容器视窗**：固态和液态只占容器下部，气态充满整个容器且框内粒子数明显更少（说明气体单位体积内的粒子数远低于固态和液态）。仔细看液态：它和固态很像——粒子依然彼此靠近（几乎接触）、难以压缩；但液态受容器约束，**贴近容器底部铺开而不是像固体那样立成固定方块**，粒子之间只有略微松散、不均匀的小空隙，**并不排列得整齐**。固态粒子在固定位置附近振动，液态粒子可彼此滑过，气态粒子则相距很远并快速随机运动。
 
-Each box shows the same total number of particles. The solid and liquid occupy only part of their boxes; the gas fills its box. Compare particle counts in equal-sized regions **within** each state, not in the entire boxes. Solid particles vibrate about fixed positions, liquid particles move past one another, and gas particles move randomly.
+Each box shows an **equal-sized container view**: the solid and liquid occupy only the lower part of their boxes, whereas the gas fills the whole box with far fewer particles (showing its much lower number density). Look closely at the liquid: it is almost like a solid in that its particles remain close together (nearly touching) and hard to compress, yet it is contained by the container—it settles close to the bottom rather than standing upright in a rigid block, with slightly looser, uneven gaps and no neat, regular rows. Solid particles vibrate about fixed positions, liquid particles slide past one another, and gas particles are far apart and move rapidly at random.
 
 **拆开讲。** 物质之所以呈现出固态、液态、气态这三种截然不同的宏观形式，根源在于**微观粒子的三大特征**：**间距**、**排列方式**和**运动模式**。这三者之间并非独立，而是紧密交织、互为因果。
 
@@ -193,14 +193,14 @@ In a liquid, particles remain close together and can move past one another.
 
 **结构特征**：
 
-- **粒子间距**：粒子仍彼此靠近。
-- **排列方式**：粒子靠得近，但没有固定的规则排列（no fixed regular arrangement）。
+- **粒子间距**：粒子仍彼此靠近（仅比固态略松散，存在不规则的微小空隙）。
+- **排列方式**：粒子靠得近，但没有固定的规则排列（no fixed regular arrangement），会贴近容器底部铺开，而不是自己立起来保持形状。
 - **运动模式**：粒子不断运动，可以彼此滑过。
 
 **Structural characteristics**:
 
-- **Particle separation**: The particles remain close together.
-- **Arrangement**: Particles are close but have no fixed regular arrangement.
+- **Particle separation**: The particles remain close together (only slightly looser than in a solid, with small uneven gaps).
+- **Arrangement**: Particles are close together with no fixed regular arrangement; they settle along the bottom of the container instead of standing upright on their own.
 - **Mode of motion**: Particles move and can slide past one another.
 
 **宏观表现**：
@@ -759,6 +759,10 @@ $$\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}$$
 
 Other conditions being comparable, heating raises average particle **speed**. In the same system a greater **concentration gradient** (change in concentration per unit distance) can increase net transfer per unit time without making an individual particle faster. **Mean free path** is the average distance travelled between collisions; the mass density of the medium alone does not rank different diffusion systems.
 
+**考纲边界。** 考纲 1.2 只有两条学习目标：1.2.1（Core）要求用动能粒子理论描述并解释扩散，1.2.2（Supplement）只要求**相对分子质量**对气体扩散速率的影响。对「浓度梯度」「平均自由程」和「扩散速率的其他影响因素」做全文检索，整份考纲（第 3 章共 252 条编号学习目标）里一条也没有。所以本节标为「无独立条款·选读应用」：理解扩散时可以用它，不背，也不单独出题。
+
+**Syllabus boundary.** Syllabus 1.2 has only two learning outcomes: 1.2.1 (Core) asks you to describe and explain diffusion in terms of kinetic particle theory, and 1.2.2 (Supplement) asks only about the effect of **relative molecular mass** on the rate of diffusion of gases. A full-text search for "concentration gradient", "mean free path" and "other factors affecting the rate of diffusion" finds nothing in the whole syllabus (252 numbered learning outcomes in Section 3). That is why this section is marked "no separate clause, optional application": use it to understand diffusion, do not memorise it, and it is not examined on its own.
+
 **P2 式选择题｜净扩散方向（本节的例题）。** 长玻璃管的两端分别放置浸有浓氨水和浓盐酸的棉花。关于管内气体粒子的运动，下列叙述哪一项正确？
 
 - A. 两种气体的粒子都只从较高浓度处向较低浓度处移动，浓度均匀后停止运动。
@@ -901,6 +905,10 @@ Particles with more kinetic energy at the surface are more likely to escape into
 
 **Optional application.** With other conditions fixed, warming or a larger exposed surface can increase net evaporation. Moving air removes nearby vapour; for water, more humid air allows more particles to return and can slow net evaporation.
 
+**考纲边界。** 蒸发本身有条款：1.1.3（Core）把 evaporating 列为物态变化之一，1.1.5（Supplement）要求用动能粒子理论解释物态变化——「蒸发是什么、为什么」要考。「哪些因素让蒸发变快」没有条款，考纲里找不到任何一条学习目标对应它；而「表面积」在整份考纲里只出现在 6.2 反应速率（6.2.1(c) Core / 6.2.6(c) Supplement，改变固体的表面积），不在 Topic 1。所以因素清单一律选读。
+
+**Syllabus boundary.** Evaporation itself is examined: 1.1.3 (Core) lists evaporating among the changes of state, and 1.1.5 (Supplement) asks you to explain changes of state in terms of kinetic particle theory—so "what evaporation is and why it happens" must be known. "What makes evaporation faster" has no clause, and no learning outcome corresponds to it; "surface area" appears in the syllabus only in 6.2 rate of reaction (6.2.1(c) Core / 6.2.6(c) Supplement, changing the surface area of solids), not in Topic 1. The factor list is therefore optional throughout.
+
 **自测（本节的例题）.** 为什么把湿衣服晾在有风的地方干得更快？
 
 <details class="note">
@@ -920,6 +928,10 @@ Particles with more kinetic energy at the surface are more likely to escape into
 **直觉。** 蒸发要带走动能高的粒子，剩下的液体能量少了、温度降了，而这份能量取自皮肤。失效点：凉感不是风在吹冷你，风只是加快了蒸发。
 
 **正式表述。** **选读实例。** 汗液蒸发从皮肤吸收能量。同温、同风速下，较干燥的空气有利于净蒸发，从而增强冷却。**Optional example.** Evaporating sweat takes energy from skin. At the same air temperature and wind speed, drier air can favour net evaporation and allow more cooling.
+
+**考纲边界。** 本节同 §1.9：条款只有 1.1.3（Core）与 1.1.5（Supplement），讲的是「蒸发」这一状态变化及其粒子解释；「干燥空气更凉」这一实例不在条款内，属选读。
+
+**Syllabus boundary.** As in §1.9, the only clauses are 1.1.3 (Core) and 1.1.5 (Supplement), which cover the change of state "evaporation" and its particle explanation; the "drier air cools more" example is not in any clause and is optional.
 
 **自测（本节的例题）.** 同样 30 °C 的两天，一天很干燥、一天很潮湿。哪一天出汗后更凉？为什么？
 

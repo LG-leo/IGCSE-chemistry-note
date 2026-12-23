@@ -403,7 +403,7 @@ In the last row, 16 protons identify S, $16+17=33$ gives the mass number, and $1
 
 **Introduction.** The electron configuration of sodium is written $2,8,1$. By what rule were those three numbers laid down? And why is potassium not written $2,8,8$, but with one more 1?
 
-**直觉。** 把壳层想成一排大小不同的盒子：电子先装满最小的盒子，再往外开新盒子。类比失效之处在容量：盒子的大小不是「越外越大」，本章用的规则是前两层各能放 2 个和 8 个，第三层再放 8 个之后，钾和钙才开第四层——这不是通用的第三层容量规则。
+**直觉。** 把壳层想成一排盒子：电子先装满最里面的盒子，再往外开新盒子。这个类比只借用「先内后外」的填充顺序，不用来比较盒子大小——本章用的规则是前两层最多放 2 个和 8 个电子，第三层放到 8 个之后，钾和钙才开第四层；这不是通用的第三层容量规则。
 
 **Intuition.** Picture the shells as boxes: electrons fill the smallest first, then open a new one further out. The analogy fails on capacity — the rule here is 2 then 8 for the first two shells, and this is not a general capacity rule for the third.
 
@@ -1099,6 +1099,7 @@ The regular, alternating arrangement is stable because the overall electrostatic
 **一句话小结。** 高熔沸点来自要克服大量强离子键；导电与否只看带电粒子能不能动——固态不能动，熔融或溶于水就能动。
 
 **One-line summary.** High melting points come from the many strong ionic bonds to be overcome; conduction depends only on whether charged particles can move — they cannot in the solid, they can in a melt or solution.
+
 ## 2.5 简单分子与共价键（Simple Molecules and Covalent Bonds）
 
 ### 2.5.1 共价键的本质 (The Nature of the Covalent Bond)
@@ -1237,10 +1238,6 @@ The regular, alternating arrangement is stable because the overall electrostatic
 <details class="note">
 <summary>参考答案</summary>
 <p>两图的 N 都画三对共用电子及一对孤对，每个共用电子对各含一个来自 N 的电子。NH₃ 中 H 无孤对。NF₃ 中每个 F 有三对孤对。</p>
-</details>
-
-<details class="note">
-<summary>Answer</summary>
 <p>In both diagrams, draw three shared pairs, each containing one electron from N and one from its neighbour. Nitrogen retains one lone pair. H has no lone pairs. Each F in NF₃ retains three lone pairs.</p>
 </details>
 
@@ -1505,9 +1502,23 @@ C---C---C                        C       C
 <p>金刚石：每个 C 连 4 个 C，三维网络，不导电，作切割工具。石墨：每个 C 连 3 个 C，层状，每个 C 贡献一个离域电子故沿层导电，作润滑剂与电极。</p>
 </details>
 
-**易错：** 把「同为碳的单质」写成「同一种物质」——它们结构不同，是两种不同的单质；另外同素异形体只是选读术语，考试不要求写这个词。
+**例 2（Paper 4 练习）。** 解释为什么石墨的熔点远高于一氧化碳 CO。写出石墨的结构、两种物质粒子之间的作用力，以及克服这些作用力所需能量的差异。
 
-**Common mistake.** Treating "both are elemental carbon" as "the same substance": different structures make them two different elemental substances.
+**思路。** 先分清两种物质的粒子是什么、它们之间靠什么相连；再比较「要打破的作用力」的强弱，最后落到所需能量。
+
+**Paper 4 practice.** Explain why graphite has a much higher melting point than carbon monoxide, CO. Refer to the structure of graphite, the attractions between particles in both substances, and the energy needed to overcome them.
+
+<details class="note">
+<summary>参考答案／Answer</summary>
+<p>石墨是巨型共价结构，每层的碳原子之间有强共价键。一氧化碳由简单分子组成，分子间的作用力较弱。克服 CO 分子间作用力所需的能量比破坏石墨中强共价键所需的能量少。</p>
+<p>Graphite has a giant covalent structure with strong covalent bonds between carbon atoms within the layers. Carbon monoxide consists of simple molecules with weaker intermolecular attractions. Less energy is needed to overcome the attractions between CO molecules than to disrupt the strong covalent network in graphite.</p>
+<p>2024 年 5/6 月 Paper 43 Q3(a)(iv) 分别考查石墨的巨型共价结构、CO 分子之间存在作用力，以及这种作用力相对较弱。</p>
+<p>May/June 2024 Paper 43 Q3(a)(iv) credits graphite's giant covalent structure, attractions between CO molecules, and their relative weakness.</p>
+</details>
+
+**易错：** 把「同为碳的单质」写成「同一种物质」——它们结构不同，是两种不同的单质；另外同素异形体只是选读术语，考试不要求写这个词。解释例 2 的熔点差异时只写「石墨的键更强」也不够：必须写出被克服的是什么——石墨要破坏层内强共价键，CO 只需克服分子间的弱作用力。
+
+**Common mistake.** Treating "both are elemental carbon" as "the same substance": different structures make them two different elemental substances. In Example 2, "graphite's bonds are stronger" alone is not enough either: state what is overcome — strong covalent bonds within the layers for graphite, weak intermolecular forces for CO.
 
 **一句话小结。** 同种原子、不同排列，就会得到性质完全不同的物质——这是 Topic 2 最重要的一句总结。
 
@@ -1545,30 +1556,12 @@ C---C---C                        C       C
 <details class="note">
 <summary>参考答案</summary>
 <p>A、C、E、H、I 是 Si，各连四条键。B、D、F、G 是 O，各连两条键。各个 Si 的四个 O 邻居在整个网络中都由两个 Si 共享，因此 Si:O = 1:2。局部截取的边缘漏画了部分邻居。</p>
-</details>
-
-<details class="note">
-<summary>Answer</summary>
 <p>A, C, E, H and I are Si, each with four bonds. B, D, F and G are O, each with two. In the whole network each Si has four O neighbours and each O is shared between two Si atoms, giving Si:O = 1:2. The crop omits atoms beyond the edges.</p>
 </details>
 
-**例 2（Paper 4 练习）。** 解释为什么石墨的熔点远高于一氧化碳 CO。写出石墨的结构、两种物质粒子之间的作用力，以及克服这些作用力所需能量的差异。
+**易错：** SiO₂ 的「2」来自共享（每个 O 被两个 Si 共用），不来自「每个 Si 旁边有两个 O」；把 SiO₂ 说成「由 SiO₂ 分子组成」也是错的。
 
-**思路。** 先分清两种物质的粒子是什么、它们之间靠什么相连；再比较「要打破的作用力」的强弱，最后落到所需能量。
-
-**Paper 4 practice.** Explain why graphite has a much higher melting point than carbon monoxide, CO. Refer to the structure of graphite, the attractions between particles in both substances, and the energy needed to overcome them.
-
-<details class="note">
-<summary>参考答案／Answer</summary>
-<p>石墨是巨型共价结构，每层的碳原子之间有强共价键。一氧化碳由简单分子组成，分子间的作用力较弱。克服 CO 分子间作用力所需的能量比破坏石墨中强共价键所需的能量少。</p>
-<p>Graphite has a giant covalent structure with strong covalent bonds between carbon atoms within the layers. Carbon monoxide consists of simple molecules with weaker intermolecular attractions. Less energy is needed to overcome the attractions between CO molecules than to disrupt the strong covalent network in graphite.</p>
-<p>2024 年 5/6 月 Paper 43 Q3(a)(iv) 分别考查石墨的巨型共价结构、CO 分子之间存在作用力，以及这种作用力相对较弱。</p>
-<p>May/June 2024 Paper 43 Q3(a)(iv) credits graphite's giant covalent structure, attractions between CO molecules, and their relative weakness.</p>
-</details>
-
-**易错：** 解释熔点差异时只写「石墨的键更强」——必须写出被克服的是什么：石墨要破坏层内强共价键，CO 只需克服分子间的弱作用力。另外 SiO₂ 的「2」来自共享，不来自「每个 Si 旁边有两个 O」。
-
-**Common mistake.** Answering the melting-point comparison with "graphite's bonds are stronger" alone: you must say what is overcome — strong covalent bonds within the layers for graphite, weak intermolecular forces for CO.
+**Common mistake.** The "2" in SiO₂ comes from sharing (each O is shared by two Si atoms), not from "each Si sits next to two O atoms"; and SiO₂ is not made of "SiO₂ molecules".
 
 **一句话小结。** SiO₂ 是每个 Si 连四个 O、每个 O 被两个 Si 共享的三维共价网络，所以化学式为 SiO₂，性质与金刚石相似。
 
@@ -1639,7 +1632,7 @@ In Br₂, the strong covalent bond joins two Br atoms within each molecule. The 
 
 </details>
 
-**易错：** 说金属键是「金属原子之间的共价键」，或说「金属离子之间相互吸引」都不对：金属键的一头是正离子，另一头是离域电子。答导电时也要写清载流粒子是电子（空书写「电子」而不是「离子」）。
+**易错：** 说金属键是「金属原子之间的共价键」，或说「金属离子之间相互吸引」都不对：金属键的一头是正离子，另一头是离域电子。答导电时也要写清载流粒子是电子，不要写成「离子」。
 
 **Common mistake.** Metallic bonds are neither covalent bonds between atoms nor attractions between ions: one partner is the positive ion, the other the delocalised electrons.
 
@@ -1666,7 +1659,7 @@ In Br₂, the strong covalent bond joins two Br atoms within each molecule. The 
 
 **Step by step.** (1) In an electric field the delocalised electrons drift and carry charge, opposite to the field direction. (2) When a force is applied, the **layers of positive ions slide** but the metallic bond is not broken — the **electron sea is fluid**, so the delocalised electrons redistribute and keep the attraction, unlike the brittleness of ionic compounds.
 
-**考纲内跨章（9.1.1 Core）／Cross-topic Core.** 比较金属与非金属时，看导热、导电、可锻／延展、熔点和沸点的一般差异，不用说所有金属熔点都高。Compare typical properties of metals and non-metals; do not assume every metal has a high melting point.
+**考纲内跨章（9.1.1 Core）——独立跨章卡／Cross-topic Core (the separate cross-topic card).** 比较金属与非金属时，看导热、导电、可锻／延展、熔点和沸点的一般差异，不用说所有金属熔点都高。Compare typical properties of metals and non-metals; do not assume every metal has a high melting point.
 
 **选读机制／Optional mechanism.** 离域电子可传递热能；熔化也需使晶格失去原有的排列。这些机制不是 9.1.1 的性质描述要求。Delocalised electrons can transfer thermal energy; melting also disrupts the ordered lattice. These mechanisms are not a requirement of the Core comparison.
 
@@ -1679,10 +1672,6 @@ In Br₂, the strong covalent bond joins two Br atoms within each molecule. The 
 <details class="note">
 <summary>参考答案</summary>
 <p>A 最符合离子化合物。熔融后载流粒子是可移动的离子。B 最符合石墨：石墨是层状非金属结构，层内为强共价键（离域电子负责导电），层间只有微弱作用力，所以质软、各层容易滑动；固态导电时载流粒子是层内离域电子。金属（如 Na、K）虽然也固态导电、质软且正离子层可滑动，但金属键是正离子与离域电子海之间的静电吸引，没有「层内强共价键／层间弱作用力」的层状结构；B 的「质软、容易沿层面滑动」更符合石墨层间弱作用力，因此排除金属。单凭高熔点或固态能导电，证据都不足以认定结构。</p>
-</details>
-
-<details class="note">
-<summary>Answer</summary>
 <p>A is most consistent with an ionic compound. Mobile ions carry charge in the melt. B is most consistent with graphite. Weak attractions between layers let them slide, and delocalised electrons carry charge within the layers. A high melting point or solid-state conductivity on its own would be insufficient to identify the structure.</p>
 </details>
 

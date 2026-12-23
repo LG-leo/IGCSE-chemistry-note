@@ -284,7 +284,7 @@ In the last row, 16 protons identify S, $16+17=33$ gives the mass number, and $1
 
 **Introduction.** Sodium's configuration is written $2,8,1$. By what rule were those numbers laid down, and why is potassium not written $2,8,8$?
 
-**Intuition.** Picture the shells as boxes: fill the smallest first, then open a new one further out. The analogy fails on capacity — the rule here is 2 then 8 for the first two shells, and it is not a general capacity rule for the third.
+**Intuition.** Picture the shells as a row of boxes: electrons fill the innermost box first, then open a new one further out. The analogy borrows only the filling order, not any comparison of box sizes — the rule used here is 2 then 8 for the first two shells, and only after 8 electrons in the third shell do potassium and calcium open the fourth.
 
 **Formal statement.** Electrons are arranged around the nucleus in **energy levels** called **electron shells**, numbered from the inside outward as 1, 2, 3…
 
@@ -310,6 +310,8 @@ In the last row, 16 protons identify S, $16+17=33$ gives the mass number, and $1
 
 ### 2.2.6 The Deep Connection Between Electron Configuration and the Periodic Table
 *Syllabus 2.2.6 (Core)*
+
+**Scope note.** This section covers 2.2.6 (Core); the "metallic to non-metallic across a period" trend below belongs to the cross-topic Core outcome 8.1.2, not to 2.2.6.
 
 **Introduction.** The Periodic Table is a grid: horizontally periods, vertically groups. Why does one row share a shell feature and one column share another?
 
@@ -532,14 +534,14 @@ Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transfer
 
 **Introduction.** Table salt melts at a high temperature; dry salt does not conduct, but once melted or dissolved it does. This section is about the **properties themselves**.
 
-**Intuition.** Describing and explaining are two separate steps: the Core outcome asks you to state the properties clearly; the "why" belongs to Supplement 2.4.7.
+**Intuition.** Describing and explaining are two separate steps: the Core outcome asks you to state the properties clearly — the state, whether it conducts, whether the ions can move; explaining why in terms of strong ionic bonds and the many bonds to overcome belongs to Supplement 2.4.7 (see the Supplement edition §2.4.5).
 
-**Formal statement.** **Core 2.4.4 — describe the properties.** High melting and boiling points; poor conduction as solids (ions fixed in the lattice) but conduction when molten or aqueous (ions can move); usually hard and brittle (an extension).
+**Formal statement.** **Core 2.4.4 — describe the properties.** High melting and boiling points; poor conduction as solids (ions fixed in their positions, unable to move) but conduction when molten or aqueous (ions can move); usually hard and brittle (an extension).
 
 **Step by step.** Record each property as state, observation and a one-clause reason.
 
 1. **Melting and boiling points.** High; state the comparison: simple molecular compounds and some metals.
-2. **Conductivity.** Solid: poor (ions fixed in the lattice). Molten and aqueous: conducts (ions can move).
+2. **Conductivity.** Solid: poor (ions fixed in their positions). Molten and aqueous: conducts (ions can move).
 3. **Mechanical properties.** Usually hard and brittle — an **extension**, not required for 2.4.4.
 4. **Scope reminder.** Explaining these properties with strong ionic bonds and mobile ions is Supplement 2.4.7 (see the Supplement edition §2.4.5).
 
@@ -549,10 +551,10 @@ Li⁺ has two electrons in its outer shell. F⁻ has seven dots and one transfer
 
 <details class="note">
 <summary>Answer</summary>
-<p>Poor as a solid (ions fixed in the lattice); conducts when molten or in aqueous solution (ions can move). 2.4.4 asks you to <strong>describe</strong> the properties; explaining them with strong ionic bonds and mobile ions is Supplement 2.4.7 (see the Supplement edition §2.4.5).</p>
+<p>Poor as a solid (ions fixed in their positions); conducts when molten or in aqueous solution (ions can move). 2.4.4 asks you to "describe" the properties; explaining them with strong ionic bonds and mobile ions is Supplement 2.4.7 (see the Supplement edition §2.4.5).</p>
 </details>
 
-**Common mistake.** Over-answering with a full explanation when the Core command word is "describe"; and saying a solid has no ions — the ions are there, they are fixed in the lattice.
+**Common mistake.** Over-answering with a full explanation when the Core command word is "describe"; and saying a solid has no ions — the ions are there, they are fixed in their positions and cannot move.
 
 **One-line summary.** Ionic compounds have high melting and boiling points, conduct poorly as solids and conduct when molten or aqueous, and are usually hard and brittle; the Core outcome asks you to describe them.
 
@@ -685,6 +687,8 @@ NF₃ transfer check (• from N, × from F)
 2. **How strong?** The intermolecular forces are simply the **weak forces between molecules** (*specific types are **not** required*), far weaker than covalent bonds.
 3. **Conductivity.** Simple molecular substances lack mobile charged particles and conduct poorly; a substance that forms ions in water can conduct in aqueous solution.
 
+**Syllabus boundary.** Core 2.5.3 asks you only to **describe** these two properties of simple molecular compounds (low melting and boiling points; poor conductivity); explaining the low melting point by **weak intermolecular forces** is Supplement 2.5.5(a) (specific types of intermolecular force are not required). On a Core paper, "the forces between molecules are weak, so the covalent bonds need not be broken" is enough; the explanation is kept here to show where the "low" comes from.
+
 **Example 1.** Explain why a simple molecular compound (e.g. liquid Cl₂O) does not conduct, and state when its aqueous solution can conduct.
 
 **Idea.** Conduction needs freely moving charged particles. Ask first whether the substance contains ions or electrons, then whether dissolving produces mobile ions.
@@ -804,7 +808,7 @@ The dotted bond points behind the plane. Each graphite-ring atom also bonds to a
 
 ## Paper 1 / Paper 3 (Core) Question Guide
 
-Core candidates sit **Paper 1** (Core MCQ) and **Paper 3** (Core structured); Papers 2 and 4 are Extended. The bank used here holds only Papers 2 and 4, so the table gives Core-paper forms of the same outcomes:
+Core candidates sit **Paper 1** (Core MCQ) and **Paper 3** (Core structured); Papers 2 and 4 are Extended. The table below was checked against a sample subset of 6 Paper 2 sets and 17 Paper 4 sets (plus one Paper 3 set, `0620_s24_qp_31`); the index file `IGCSE_Chemistry_0620_Past_Paper_Index.local.md` lists a larger inventory (141 pairs, including Papers 1/3/5/6). The two counts use different scopes, so "the bank" below always means this sample subset. The table gives Core-paper forms of the same outcomes:
 
 | Paper 1 (Core MCQ) | Paper 3 (Core structured) |
 | --- | --- |
@@ -816,7 +820,7 @@ Core candidates sit **Paper 1** (Core MCQ) and **Paper 3** (Core structured); Pa
 
 ## Paper 2 / Paper 4 Question Types
 
-> **Core question types only.** Papers 2 and 4 are Extended; this Core edition covers Core outcomes only. Supplement question types (2.3.3–4, 2.4.5–7, 2.5.4–5, 2.6.3–4, 2.7.1–2) are in the Supplement edition. "Not seen in the bank" means only that no matching question was found there.
+> **Core question types only.** Papers 2 and 4 are Extended; this Core edition covers Core outcomes only. Supplement question types (2.3.3–4, 2.4.5–7, 2.5.4–5, 2.6.3–4, 2.7.1–2) are in the Supplement edition. "Not seen in the bank" means only that no matching question was found in the 6 Paper 2 + 17 Paper 4 sample subset, not that it has never been examined.
 
 | Paper 2 (MCQ) | Paper 4 (structured) |
 | --- | --- |

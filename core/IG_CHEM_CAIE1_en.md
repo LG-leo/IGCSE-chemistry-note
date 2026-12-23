@@ -76,15 +76,15 @@ This chapter covers only the **Core** outcomes of the 0620 syllabus: 1.1.1–1.1
 ~~~text
        solid            liquid             gas
     +---------+      +---------+      +---------+
-    |         |      |         |      | o     o |
-    | o o o   |      | o  o    |      |    o    |
-    | o o o   |      |  o o o  |      | o       |
-    | o o o   |      | o    o  |      |    o  o |
-    |         |      |   o  o  |      |  o o  o |
+    |         |      |         |      | o       |
+    |         |      |         |      |       o |
+    |  o o o  |      |         |      |         |
+    |  o o o  |      | o o  o o|      |  o      |
+    |  o o o  |      |o oo o o |      |      o  |
     +---------+      +---------+      +---------+
 ~~~
 
-Each box shows the same total number of particles. The solid and liquid occupy only part of their boxes; the gas fills its box. Compare particle counts in equal-sized regions **within** each state, not in the entire boxes. Solid particles vibrate about fixed positions, liquid particles move past one another, and gas particles move randomly.
+Each box shows an **equal-sized container view**: the solid and liquid occupy only the lower part of their boxes, whereas the gas fills the whole box with far fewer particles (showing its much lower number density). Look closely at the liquid: it is almost like a solid in that its particles remain close together (nearly touching) and hard to compress, yet it is contained by the container—it settles close to the bottom rather than standing upright in a rigid block, with slightly looser, uneven gaps and no neat, regular rows. Solid particles vibrate about fixed positions, liquid particles slide past one another, and gas particles are far apart and move rapidly at random.
 
 The reason matter manifests in three distinct macroscopic forms—solid, liquid, and gas—lies in three fundamental characteristics of **microscopic particles**: **separation**, **arrangement**, and **mode of motion**. These three are not independent but are tightly interwoven and mutually causal.
 
@@ -149,8 +149,8 @@ The reason matter manifests in three distinct macroscopic forms—solid, liquid,
 
 **Structural characteristics**:
 
-- **Particle separation**: The particles remain close together.
-- **Arrangement**: Particles are close but have no fixed regular arrangement.
+- **Particle separation**: The particles remain close together (only slightly looser than in a solid, with small uneven gaps).
+- **Arrangement**: Particles are close together with no fixed regular arrangement; they settle along the bottom of the container instead of standing upright on their own.
 - **Mode of motion**: Particles move and can slide past one another.
 
 **Macroscopic manifestations**:
