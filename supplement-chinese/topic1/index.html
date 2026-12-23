@@ -1,0 +1,3434 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="这一章用一套「粒子」的语言讲四件事：用粒子模型描述固、液、气三态的粒子间距、排列和运动；判读加热与冷却曲线的斜段和平台；说明温度和压强如何影响气体体积；用粒子运动解释扩散。">
+      
+      
+        <meta name="author" content="Leo Yang (LG-leo)">
+      
+      
+        <link rel="canonical" href="https://lg-leo.github.io/IGCSE-chemistry-note/supplement-chinese/topic1/">
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../topic2/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>TOPIC 1: States of Matter — 物质状态（从零讲起 · 完整版） - IGCSE Chemistry 0620 · Supplement 完整版（中文）</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="keywords" content="IGCSE Chemistry, 0620, IGCSE 0620 notes, chemistry notes, CAIE chemistry, states of matter, stoichiometry, electrolysis, organic chemistry, periodic table, Paper 4, Paper 6, free IGCSE notes, 化学笔记, 0620 笔记, 中英双语">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IGCSE Chemistry 0620 · Supplement 完整版（中文）">
+  <meta property="og:title" content="Topic 1 · 物质状态 · IGCSE Chemistry 0620 · Supplement 完整版（中文）">
+  <meta property="og:description" content="这一章用一套「粒子」的语言讲四件事：用粒子模型描述固、液、气三态的粒子间距、排列和运动；判读加热与冷却曲线的斜段和平台；说明温度和压强如何影响气体体积；用粒子运动解释扩散。">
+  <meta property="og:url" content="https://lg-leo.github.io/IGCSE-chemistry-note/supplement-chinese/topic1/">
+  <meta name="twitter:card" content="summary">
+  <style>
+    /* 顶部版本切换条：Core / Supplement × 中文 / English
+       始终位于页头之上，窄屏自动换行，不会像横向 tab 那样被截断。 */
+    .md-banner .edition-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: .35rem .5rem;
+      font-size: .7rem;
+      line-height: 1.25;
+      text-align: center;
+    }
+    .md-banner .edition-bar__label {
+      opacity: .72;
+      letter-spacing: .02em;
+      white-space: nowrap;
+    }
+    .md-banner .edition-bar__group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .3rem;
+    }
+    .md-banner .edition-bar__item {
+      display: inline-flex;
+      align-items: center;
+      padding: .18rem .62rem;
+      border: 1px solid currentColor;
+      border-radius: 999px;
+      color: inherit;
+      text-decoration: none;
+      white-space: nowrap;
+      opacity: .92;
+      transition: background-color .15s, color .15s, border-color .15s, opacity .15s;
+    }
+    .md-banner .edition-bar__item:hover,
+    .md-banner .edition-bar__item:focus-visible {
+      background: rgba(255, 255, 255, .16);
+      opacity: 1;
+    }
+    .md-banner .edition-bar__item--current {
+      background: var(--md-footer-fg-color);
+      border-color: transparent;
+      color: var(--md-footer-bg-color);
+      font-weight: 600;
+      opacity: 1;
+    }
+    @media screen and (max-width: 480px) {
+      .md-banner .edition-bar__label { display: none; }
+      .md-banner .edition-bar { font-size: .66rem; gap: .25rem; }
+      .md-banner .edition-bar__item { padding: .16rem .5rem; }
+    }
+
+    /* 版本首页：12 个主题的紧凑入口网格（替代又高又长的大卡片） */
+    .md-typeset .topic-grid ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+      gap: .55rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .md-typeset .topic-grid li { margin: 0; }
+    .md-typeset .topic-grid a {
+      display: flex;
+      align-items: center;
+      height: 100%;
+      padding: .7rem .85rem;
+      border: 1px solid var(--md-default-fg-color--lightest);
+      border-radius: .55rem;
+      background: var(--md-default-bg-color);
+      color: var(--md-default-fg-color);
+      font-weight: 600;
+      line-height: 1.4;
+      text-decoration: none;
+      transition: border-color .15s, color .15s, box-shadow .15s, transform .15s;
+    }
+    .md-typeset .topic-grid a:hover,
+    .md-typeset .topic-grid a:focus-visible {
+      border-color: var(--md-primary-fg-color);
+      color: var(--md-primary-fg-color);
+      box-shadow: 0 .15rem .5rem rgba(0, 0, 0, .08);
+      transform: translateY(-1px);
+    }
+  </style>
+
+  <link rel="alternate" hreflang="zh-Hans" href="https://lg-leo.github.io/IGCSE-chemistry-note/supplement-chinese/topic1/">
+<link rel="alternate" hreflang="en" href="https://lg-leo.github.io/IGCSE-chemistry-note/supplement-english/topic1/">
+<link rel="alternate" hreflang="x-default" href="https://lg-leo.github.io/IGCSE-chemistry-note/supplement-english/topic1/">
+</head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#cambridge-igcse-chemistry-0620" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+        <aside class="md-banner">
+          <div class="md-banner__inner md-grid md-typeset">
+            
+            
+  
+  <nav class="edition-bar" aria-label="版本切换 / Switch edition">
+    <span class="edition-bar__label">版本 / Edition</span>
+    <span class="edition-bar__group">
+      
+        
+          <a class="edition-bar__item" href="../../core-chinese/topic1/">Core 中文</a>
+        
+      
+        
+          <span class="edition-bar__item edition-bar__item--current" aria-current="true">Supplement 中文</span>
+        
+      
+        
+          <a class="edition-bar__item" href="../../core-english/topic1/">Core English</a>
+        
+      
+        
+          <a class="edition-bar__item" href="../../supplement-english/topic1/">Supplement English</a>
+        
+      
+    </span>
+  </nav>
+
+          </div>
+          
+        </aside>
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href=".." title="IGCSE Chemistry 0620 · Supplement 完整版（中文）" class="md-header__button md-logo" aria-label="IGCSE Chemistry 0620 · Supplement 完整版（中文）" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IGCSE Chemistry 0620 · Supplement 完整版（中文）
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              TOPIC 1: States of Matter — 物质状态（从零讲起 · 完整版）
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/LG-leo/IGCSE-chemistry-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/IGCSE-chemistry-note
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Supplement 主题笔记
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../ao2/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  框架与速查
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../extras/overview-cn/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  备考专项
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="IGCSE Chemistry 0620 · Supplement 完整版（中文）" class="md-nav__button md-logo" aria-label="IGCSE Chemistry 0620 · Supplement 完整版（中文）" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    IGCSE Chemistry 0620 · Supplement 完整版（中文）
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/LG-leo/IGCSE-chemistry-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/IGCSE-chemistry-note
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Supplement 主题笔记
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Supplement 主题笔记
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 1 · 物质状态
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 1 · 物质状态
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#cambridge-igcse-chemistry-0620" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cambridge IGCSE Chemistry 0620 — 从零讲起的化学教材（完整版）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        本章导读
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-defining-differences-of-the-three-states" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 物质三态的定义性差异 (Defining Differences of the Three States)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.1 物质三态的定义性差异 (Defining Differences of the Three States)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11a-solid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.A 固态（Solid）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11b-liquid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.B 液态（Liquid）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11c-gas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.C 气态（Gas）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-interconversion-between-the-three-states-an-energy-perspective" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 三态之间的相互转化：能量视角 (Interconversion Between the Three States: An Energy Perspective)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.2 三态之间的相互转化：能量视角 (Interconversion Between the Three States: An Energy Perspective)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#12a-energy-distribution-during-state-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.A 状态变化中的能量分配 (Energy Distribution During State Changes)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12b-evaporationvs-boiling-evaporation-vs-boiling-two-fundamentally-different-processes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.B 蒸发（Evaporation）vs 沸腾（Boiling）——两个截然不同的过程 (Evaporation vs. Boiling — Two Fundamentally Different Processes)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-deep-interpretation-of-heating-and-cooling-curves" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 加热与冷却曲线的深度解读 (Deep Interpretation of Heating and Cooling Curves)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.3 加热与冷却曲线的深度解读 (Deep Interpretation of Heating and Cooling Curves)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#13a-heating-curve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.A 加热曲线 (Heating Curve)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13b-cooling-curve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.B 冷却曲线 (Cooling Curve)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13c" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.C 加热/冷却曲线的实验测定——以硬脂酸为例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-deep-principles-of-gas-volume-temperature-and-pressure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 气体体积与温度、压强的深度原理 (Deep Principles of Gas Volume, Temperature, and Pressure)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.4 气体体积与温度、压强的深度原理 (Deep Principles of Gas Volume, Temperature, and Pressure)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#14a-microscopic-mechanism" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.A 微观机制 (Microscopic Mechanism)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-diffusion-deep-principles-of-diffusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5 扩散（Diffusion）的深度原理 (Deep Principles of Diffusion)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.5 扩散（Diffusion）的深度原理 (Deep Principles of Diffusion)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#15a-the-nature-of-diffusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.A 扩散的本质 (The Nature of Diffusion)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15b-effect-of-relative-molecular-mass-on-diffusion-rate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.B 相对分子质量对扩散速率的影响（定性）(Effect of Relative Molecular Mass on Diffusion Rate)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15c-other-factors-affecting-diffusion-rate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.C 扩散速率的其他影响因素 (Other Factors Affecting Diffusion Rate)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-fundamental-assumptions-of-the-theory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6 理论的基本假设 (Fundamental Assumptions of the Theory)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17-comparison-of-particle-behavior-in-each-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7 各状态下的粒子行为对比 (Comparison of Particle Behavior in Each State)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18-application-of-the-theoryexplaining-macroscopic-phenomena" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.8 理论的应用——解释宏观现象 (Application of the Theory—Explaining Macroscopic Phenomena)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.8 理论的应用——解释宏观现象 (Application of the Theory—Explaining Macroscopic Phenomena)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么固体有固定形状？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么液体能流动？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么气体能充满容器？
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#19-microscopic-mechanism-of-evaporation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.9 蒸发的微观机制 (Microscopic Mechanism of Evaporation)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#110-evaporative-cooling-effect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.10 蒸发冷却效应 (Evaporative Cooling Effect)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#111" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.11 答题模板（状态变化与扩散）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paper-2-paper-4-question-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paper 2 / Paper 4 题型对照 (Question Types)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        总结性思考
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 2 · 原子、元素与化合物
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 3 · 化学计量学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 4 · 电化学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 5 · 化学能量学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 6 · 化学反应
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 7 · 酸、碱与盐
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 8 · 元素周期表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic9/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 9 · 金属
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 10 · 环境化学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 11 · 有机化学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 12 · 实验技术与化学分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    框架与速查
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    框架与速查
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ao2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AO2 跨主题框架
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../handbook/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    考试速查手册
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    备考专项
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    备考专项
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    考纲与总览
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    考纲与总览
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/overview-cn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    考纲总览 · 全书框架（中文）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/condensed-cn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    考纲浓缩版（中文）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/key-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    考点总清单（双语）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/periodic-table/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    元素周期表（考点版） / Periodic table (exam)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    专项训练
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    专项训练
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/mcq-traps-cn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    选择题陷阱 56 题（中文）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/organic-deduction-cn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    有机推断专项（中文）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/p6-mock-cn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Paper 6 模拟卷（中文）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/p2-p4-question-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Paper 2 / Paper 4 题型地图（按主题）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/ao2-exam-cn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AO2 综合题框架（中文）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    答题语言
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    答题语言
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/exam-language/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    答题语言 · 命令词与模板（双语）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#cambridge-igcse-chemistry-0620" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cambridge IGCSE Chemistry 0620 — 从零讲起的化学教材（完整版）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        本章导读
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-defining-differences-of-the-three-states" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 物质三态的定义性差异 (Defining Differences of the Three States)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.1 物质三态的定义性差异 (Defining Differences of the Three States)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11a-solid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.A 固态（Solid）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11b-liquid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.B 液态（Liquid）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11c-gas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.C 气态（Gas）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-interconversion-between-the-three-states-an-energy-perspective" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 三态之间的相互转化：能量视角 (Interconversion Between the Three States: An Energy Perspective)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.2 三态之间的相互转化：能量视角 (Interconversion Between the Three States: An Energy Perspective)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#12a-energy-distribution-during-state-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.A 状态变化中的能量分配 (Energy Distribution During State Changes)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12b-evaporationvs-boiling-evaporation-vs-boiling-two-fundamentally-different-processes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.B 蒸发（Evaporation）vs 沸腾（Boiling）——两个截然不同的过程 (Evaporation vs. Boiling — Two Fundamentally Different Processes)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-deep-interpretation-of-heating-and-cooling-curves" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 加热与冷却曲线的深度解读 (Deep Interpretation of Heating and Cooling Curves)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.3 加热与冷却曲线的深度解读 (Deep Interpretation of Heating and Cooling Curves)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#13a-heating-curve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.A 加热曲线 (Heating Curve)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13b-cooling-curve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.B 冷却曲线 (Cooling Curve)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13c" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.C 加热/冷却曲线的实验测定——以硬脂酸为例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-deep-principles-of-gas-volume-temperature-and-pressure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 气体体积与温度、压强的深度原理 (Deep Principles of Gas Volume, Temperature, and Pressure)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.4 气体体积与温度、压强的深度原理 (Deep Principles of Gas Volume, Temperature, and Pressure)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#14a-microscopic-mechanism" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.A 微观机制 (Microscopic Mechanism)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-diffusion-deep-principles-of-diffusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5 扩散（Diffusion）的深度原理 (Deep Principles of Diffusion)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.5 扩散（Diffusion）的深度原理 (Deep Principles of Diffusion)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#15a-the-nature-of-diffusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.A 扩散的本质 (The Nature of Diffusion)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15b-effect-of-relative-molecular-mass-on-diffusion-rate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.B 相对分子质量对扩散速率的影响（定性）(Effect of Relative Molecular Mass on Diffusion Rate)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15c-other-factors-affecting-diffusion-rate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.C 扩散速率的其他影响因素 (Other Factors Affecting Diffusion Rate)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-fundamental-assumptions-of-the-theory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6 理论的基本假设 (Fundamental Assumptions of the Theory)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17-comparison-of-particle-behavior-in-each-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7 各状态下的粒子行为对比 (Comparison of Particle Behavior in Each State)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18-application-of-the-theoryexplaining-macroscopic-phenomena" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.8 理论的应用——解释宏观现象 (Application of the Theory—Explaining Macroscopic Phenomena)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.8 理论的应用——解释宏观现象 (Application of the Theory—Explaining Macroscopic Phenomena)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么固体有固定形状？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么液体能流动？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么气体能充满容器？
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#19-microscopic-mechanism-of-evaporation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.9 蒸发的微观机制 (Microscopic Mechanism of Evaporation)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#110-evaporative-cooling-effect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.10 蒸发冷却效应 (Evaporative Cooling Effect)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#111" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.11 答题模板（状态变化与扩散）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paper-2-paper-4-question-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paper 2 / Paper 4 题型对照 (Question Types)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        总结性思考
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>Topic 1 · 物质状态</h1>
+
+<h2 id="cambridge-igcse-chemistry-0620">Cambridge IGCSE Chemistry 0620 — 从零讲起的化学教材（完整版）<a class="headerlink" href="#cambridge-igcse-chemistry-0620" title="Permanent link">&para;</a></h2>
+<hr />
+<p>这一章用一套「粒子」的语言讲四件事：用粒子模型描述固、液、气三态的粒子间距、排列和运动；判读加热与冷却曲线的斜段和平台；说明温度和压强如何影响气体体积；用粒子运动解释扩散。</p>
+<p>This chapter uses one language—particles—to do four things: describe the separation, arrangement and motion of particles in solids, liquids and gases; read the sloped sections and plateaus of heating and cooling curves; explain how temperature and pressure affect the volume of a gas; and explain diffusion in terms of particle motion.</p>
+<h2 id="_1">本章导读<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p><strong>这一章要回答的问题</strong></p>
+<ol>
+<li>固态、液态、气态究竟差在哪里：为什么固体有固定形状、液体能流动、气体能充满容器？</li>
+<li>把冰一路加热成水蒸气，温度为什么会在两处停住不动？停住的时候，能量去了哪里？</li>
+<li>一定量的气体，为什么加热就膨胀、加压就缩小？</li>
+<li>氨气和氯化氢在玻璃管里相遇，白环为什么出现在靠近氯化氢那一端？</li>
+<li>仅凭「物质由运动的粒子组成」这一套假设，能解释多少种宏观现象？</li>
+</ol>
+<p><strong>你需要的先修知识</strong></p>
+<ul>
+<li>无化学前置知识：这一章从「物质由粒子组成」讲起。你只需要会读温度计上的负数、会比较两个数的大小。</li>
+</ul>
+<p><strong>学完这一章，你能做到</strong></p>
+<ol>
+<li>用间距、排列、运动描述任一种物态，并说出与它对应的宏观性质。</li>
+<li>在加热或冷却曲线上指出哪一段升温、哪个平台是熔化、沸腾、凝固或冷凝，并说明平台期温度不变的原因。</li>
+<li>用粒子运动和碰撞说明恒压升温、恒温加压时气体体积的变化。</li>
+<li>用随机运动解释扩散，并按相对分子质量比较两种气体的扩散速率。</li>
+<li>用考纲习惯的英文句式回答 Paper 2 与 Paper 4 的常见设问。</li>
+</ol>
+<p><strong>学习路线</strong></p>
+<ol>
+<li>§1.1 先把三态的定义性差异立住；§1.6 的五条假设可先扫一眼，回头再看更顺。</li>
+<li>§1.2 建立「能量往哪里去」的视角，这是读懂 §1.3 曲线的前提。</li>
+<li>§1.3 读曲线；§1.3.C 的实验为拓展选读，可跳过。</li>
+<li>§1.4 用同一套粒子语言解释气体体积与压强。</li>
+<li>§1.5 用同一套语言解释扩散；§1.5.C 无独立条款，是选读应用，可跳过。</li>
+<li>§1.6–§1.8 回到理论本身，并用理论解释宏观现象。</li>
+<li>§1.9–§1.10 讲蒸发：两节主体属 1.1.3（Core）与 1.1.5（Supplement），必读；节内「影响净蒸发的因素」清单与「干燥空气更凉」实例是选读。</li>
+<li>§1.11 与题型对照表放在最后，用来检查能否把答案说成考官要的那句话。</li>
+</ol>
+<hr />
+<blockquote>
+<p><strong>编号说明：</strong> 本章的小节号为内部编号，不是考纲条款号；每节对应的考纲条款见标题下的斜体考纲标注。</p>
+</blockquote>
+<hr />
+<h2 id="11-defining-differences-of-the-three-states">1.1 物质三态的定义性差异 (Defining Differences of the Three States)<a class="headerlink" href="#11-defining-differences-of-the-three-states" title="Permanent link">&para;</a></h2>
+<p><strong>引入。</strong> 一块冰放在盘子里会化成水，水倒进瓶子就随瓶子变形，敞口放几天还会自己少掉。同样是水，为什么它能保持形状、能倒着流、还能充满房间？</p>
+<p><strong>直觉。</strong> 把三态想成三群人：列队站好的人（挨得很近、各占一个位置、只在原地小幅晃动）、在人群里挪动的人（仍挨得很近、但能擦身而过）、散在操场上跑动的人（相距很远、爱往哪儿跑就往哪儿跑）。类比到这儿要停：人可以选择重新列队，粒子不能——能否换位只取决于它带多少能量、邻居的吸引有多强。</p>
+<p><strong>正式表述。</strong> 物质由极小的粒子组成，这里的<strong>粒子（particle）</strong>可以是<strong>原子（atom）</strong>、<strong>分子（molecule）</strong>或<strong>离子（ion）</strong>。判断一种物质处于哪种状态，依次看三件事：粒子的<strong>间距（separation）</strong>、<strong>排列（arrangement）</strong>和<strong>运动（motion）</strong>。同一物质改变状态时，组成它的粒子仍然存在，改变的只是这三件事。</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>       solid            liquid             gas
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    +---------+      +---------+      +---------+
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    |         |      |         |      | o       |
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    |         |      |         |      |       o |
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    |  o o o  |      |         |      |         |
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    |  o o o  |      | o o  o o|      |  o      |
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    |  o o o  |      |o oo o o |      |      o  |
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    +---------+      +---------+      +---------+
+</code></pre></div>
+<p>三个外框代表<strong>同样大小的容器视窗</strong>：固态和液态只占容器下部，气态充满整个容器且框内粒子数明显更少（说明气体单位体积内的粒子数远低于固态和液态）。仔细看液态：它和固态很像——粒子依然彼此靠近（几乎接触）、难以压缩；但液态受容器约束，<strong>贴近容器底部铺开而不是像固体那样立成固定方块</strong>，粒子之间只有略微松散、不均匀的小空隙，<strong>并不排列得整齐</strong>。固态粒子在固定位置附近振动，液态粒子可彼此滑过，气态粒子则相距很远并快速随机运动。</p>
+<p>Each box shows an <strong>equal-sized container view</strong>: the solid and liquid occupy only the lower part of their boxes, whereas the gas fills the whole box with far fewer particles (showing its much lower number density). Look closely at the liquid: it is almost like a solid in that its particles remain close together (nearly touching) and hard to compress, yet it is contained by the container—it settles close to the bottom rather than standing upright in a rigid block, with slightly looser, uneven gaps and no neat, regular rows. Solid particles vibrate about fixed positions, liquid particles slide past one another, and gas particles are far apart and move rapidly at random.</p>
+<p><strong>拆开讲。</strong> 物质之所以呈现出固态、液态、气态这三种截然不同的宏观形式，根源在于<strong>微观粒子的三大特征</strong>：<strong>间距</strong>、<strong>排列方式</strong>和<strong>运动模式</strong>。这三者之间并非独立，而是紧密交织、互为因果。</p>
+<p>The reason matter manifests in three distinct macroscopic forms—solid, liquid, and gas—lies in three fundamental characteristics of <strong>microscopic particles</strong>: <strong>separation</strong>, <strong>arrangement</strong>, and <strong>mode of motion</strong>. These three are not independent but are tightly interwoven and mutually causal.</p>
+<p>把这三条线索变成固定的检查顺序，比较三态时就不会漏项：</p>
+<ol>
+<li><strong>先看间距。</strong> 粒子几乎接触，还是相距很远？空隙大就压得下去，空隙小就压不动。</li>
+<li><strong>再看排列。</strong> 粒子是待在一个固定位置上，还是随时换位？有固定位置，物质就保住自己的形状。</li>
+<li><strong>最后看运动。</strong> 粒子是在原位附近振动，还是能从一个地方跑到另一个地方？能跑动，物质就能流动、能充满容器。</li>
+<li><strong>别把三态的差别说成「有没有吸引」。</strong> 三态里都存在着吸引，差别在于吸引能否把粒子按在原位。</li>
+</ol>
+<p>Number the checks in this order and nothing is left out: first separation (nearly touching or far apart—this decides whether the substance can be compressed); then arrangement (a fixed position or not—this decides whether the shape is kept); then motion (vibrating about a fixed position or able to travel—this decides flow and filling). All three states have attractions; what differs is whether the attractions can hold particles in place.</p>
+<p><strong>例 1.</strong> 一块冰熔成水后，质量、分子种类和粒子数都不变。请指出上文的三条线索中，哪几条在「冰→水」时发生了明显改变、哪一条没有根本改变，并说明理由。</p>
+<p><strong>思路。</strong> 题目比较的是同一种物质的固态与液态，所以只需把两条已知描述逐项对照：固态的间距很小、排列规则、固定位置附近振动；液态的间距仍小、没有固定规则排列、彼此滑过。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>间距没有根本改变：固态和液态的粒子都彼此靠近，液态只是排列得松一些。排列改变了：固态粒子在固定位置上，液态粒子没有固定位置。运动改变了：固态粒子只在固定位置附近振动，液态粒子能彼此滑过。粒子数和分子种类都不变。</p>
+</details>
+
+<p><strong>易错：</strong> 「三态的区别是粒子变大了」——错，粒子本身的大小在任何状态下都不变；改变的是间距、排列和运动。要检查自己是不是这么想的，只需回答一句：「如果把放大镜推到能看见粒子间距的程度，我看到了什么不同？」</p>
+<p><strong>一句话小结。</strong> 三态之所以不同，不是因为粒子不同，而是因为同一批粒子的间距、排列和运动不同。</p>
+<h3 id="11a-solid">1.1.A 固态（Solid）<a class="headerlink" href="#11a-solid" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.1.1 / 1.1.2（Core）</em></p>
+<p><strong>引入。</strong> 一块方糖放在桌上会一直保持那个方形，你几乎压不动它。形状和体积都这么「固执」，粒子是怎么站的？</p>
+<p><strong>直觉。</strong> 想象一张排满的座位表：每人都有固定座位，只能原地小幅晃动，谁也换不了座位，所以整块固体保住外形，也没有空隙可压。失效点：真实固体不是「有空位」，而是粒子被邻居的吸引拉住。</p>
+<p><strong>正式表述。</strong> 固态中，粒子之间的吸引把粒子拉在固定位置附近，粒子只在这些位置附近振动。</p>
+<p>In a solid, attractions hold particles near fixed positions, where the particles vibrate.</p>
+<p><strong>拆开讲。</strong></p>
+<p><strong>结构特征</strong>：</p>
+<ul>
+<li><strong>粒子间距</strong>很小，粒子在模型中紧密排列，几乎接触。</li>
+<li><strong>排列方式</strong>：通常呈<strong>有序的晶格结构</strong>（crystalline lattice），即粒子在三维空间中按一定规律周期性排列。</li>
+<li><strong>运动模式</strong>：粒子仅在固定位置附近做<strong>振动（vibration）</strong>，振动幅度随温度升高而增大。</li>
+</ul>
+<p><strong>Structural characteristics</strong>:</p>
+<ul>
+<li><strong>Particle separation</strong> is very small. The particles are closely packed and nearly touching in the model.</li>
+<li><strong>Arrangement</strong>: Typically forms an <strong>ordered crystalline lattice</strong>—particles are periodically arranged in three-dimensional space according to regular patterns.</li>
+<li><strong>Mode of motion</strong>: Particles only <strong>vibrate</strong> around fixed positions. Vibration amplitude increases with temperature.</li>
+</ul>
+<p><strong>宏观表现</strong>：</p>
+<ul>
+<li><strong>固定形状</strong>：粒子不能在固体内自由换位，因此固体保持自身形状。</li>
+<li><strong>体积一定</strong>：在给定的温度和压强下，固体有一定的体积。粒子紧密排列，难以压缩。</li>
+<li><strong>高密度</strong>（通常）：粒子紧密堆积。</li>
+<li><strong>通常扩散很慢</strong>：在本模型中，粒子主要在固定位置附近振动。</li>
+</ul>
+<p><strong>Macroscopic manifestations</strong>:</p>
+<ul>
+<li><strong>Fixed shape</strong>: Particles do not readily change positions in a solid, so it keeps its shape.</li>
+<li><strong>Definite volume</strong>: At a given temperature and pressure, a solid has a definite volume. Its closely packed particles leave little room for compression.</li>
+<li><strong>High density</strong> (typically): Particles are densely packed.</li>
+<li><strong>Usually very slow diffusion</strong>: In this model particles mainly vibrate about fixed positions.</li>
+</ul>
+<p>Each macroscopic property follows from one structural feature: a fixed shape follows from particles that cannot change position; a definite volume follows from the small gaps between them; slow diffusion follows from particles that cannot leave their places.</p>
+<p><strong>自测.</strong> 方糖为什么「敲不动也压不小」？请用间距与运动两个词作答。</p>
+<p><strong>思路。</strong> 「敲不动」问的是形状能否改变，「压不小」问的是体积能否改变。两者都要落回粒子：粒子能否换位，粒子之间有没有空隙。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>形状不改变，是因为固态粒子被吸引拉在固定位置附近，只能振动、不能彼此换位。体积压不小，是因为粒子已紧密排列、几乎接触，粒子之间几乎没有空隙。</p>
+</details>
+
+<p><strong>易错：</strong> 「固体粒子不运动」——错。固体粒子一直在振动，只是不能离开原位；温度升高时振动幅度还会增大。</p>
+<p><strong>一句话小结。</strong> 固态＝粒子被吸引按在固定位置附近振动，所以形状固定、体积难压。</p>
+<h3 id="11b-liquid">1.1.B 液态（Liquid）<a class="headerlink" href="#11b-liquid" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.1.1 / 1.1.2（Core）</em></p>
+<p><strong>引入。</strong> 水倒进圆底烧瓶、再倒进方盒，形状立刻跟着变；可你也别想用手把一杯水压成半杯。</p>
+<p><strong>直觉。</strong> 像挤在电梯里的一群人：彼此贴着，但谁都能慢慢挪过去，所以能塞进任何形状的房间；人人贴人人，所以压不动。失效点：真实液体还有吸引把粒子拉住，否则粒子会像气体一样飞开。</p>
+<p><strong>正式表述。</strong> 液态中，粒子彼此靠近，并且能够相互滑过。</p>
+<p>In a liquid, particles remain close together and can move past one another.</p>
+<p><strong>拆开讲。</strong></p>
+<p><strong>结构特征</strong>：</p>
+<ul>
+<li><strong>粒子间距</strong>：粒子仍彼此靠近（仅比固态略松散，存在不规则的微小空隙）。</li>
+<li><strong>排列方式</strong>：粒子靠得近，但没有固定的规则排列（no fixed regular arrangement），会贴近容器底部铺开，而不是自己立起来保持形状。</li>
+<li><strong>运动模式</strong>：粒子不断运动，可以彼此滑过。</li>
+</ul>
+<p><strong>Structural characteristics</strong>:</p>
+<ul>
+<li><strong>Particle separation</strong>: The particles remain close together (only slightly looser than in a solid, with small uneven gaps).</li>
+<li><strong>Arrangement</strong>: Particles are close together with no fixed regular arrangement; they settle along the bottom of the container instead of standing upright on their own.</li>
+<li><strong>Mode of motion</strong>: Particles move and can slide past one another.</li>
+</ul>
+<p><strong>宏观表现</strong>：</p>
+<ul>
+<li><strong>无固定形状，体积一定</strong>：液体能流动、能倒出，形状随它所占的那部分容器而变。粒子彼此靠近，因此液体在给定的温度和压强下有一定的体积。</li>
+<li><strong>几乎不可压缩</strong>：粒子彼此靠近，压缩空间很小。</li>
+</ul>
+<p><strong>Macroscopic manifestations</strong>:</p>
+<ul>
+<li><strong>No fixed shape, definite volume</strong>: A liquid takes the shape of the part of the container it occupies and can flow out when poured. Its particles remain close together, giving it a definite volume at a given temperature and pressure.</li>
+<li><strong>Nearly incompressible</strong>: The particles are close together, leaving very little space for compression.</li>
+</ul>
+<p><strong>自测.</strong> 十毫升水被倒进一个细长筒里，形状全变了，体积却仍是十毫升。请用「排列」和「间距」各解释一半。</p>
+<p><strong>思路。</strong> 形状由排列决定（能不能换位），体积由间距决定（空隙有大多）。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>形状改变，因为液态粒子没有固定位置，能相互滑过，于是整团液体随容器成形。体积不变，因为粒子仍彼此靠近，间距基本不变，空隙很小。</p>
+</details>
+
+<p><strong>易错：</strong> 「液体粒子间的距离比固体大很多，所以液体容易被压缩」——错。液态与固态的粒子间距同属「彼此靠近」这一档，液体只是略松，仍然几乎不可压缩。</p>
+<p><strong>一句话小结。</strong> 液态＝粒子仍然靠近、但能相互滑过，所以形状可变、体积不变。</p>
+<h3 id="11c-gas">1.1.C 气态（Gas）<a class="headerlink" href="#11c-gas" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.1.1 / 1.1.2（Core）；节末自测另涉 1.1.3（Core）与 6.1.1（Core）</em></p>
+<p><strong>引入。</strong> 手腕上滴一滴香水，几米外的人过一会儿就闻到了；你并没有把它泼出去。分子是怎么跑过去的？</p>
+<p><strong>直觉。</strong> 像散在操场上跑步的一大群人：都在跑，谁也不占固定位置，跑着还会撞到别人而改方向；彼此距离比列队时大得多，所以能把队伍挤成一小块。失效点：真实气体粒子之间也有吸引，只是在简单模型里影响很小。</p>
+<p><strong>正式表述。</strong> 气体粒子相距很远。在简单气体模型中，粒子间吸引对运动的影响很小。</p>
+<p>Gas particles are much farther apart than in a liquid. In the simple gas model, attractions between them have little effect on their motion.</p>
+<p><strong>拆开讲。</strong></p>
+<p><strong>结构特征</strong>：</p>
+<ul>
+<li><strong>粒子间距</strong>：远大于固体或液体中的粒子间距。</li>
+<li><strong>排列方式</strong>：在简单气体模型中无序——粒子随机分布在容器内可到达的空间，没有固定的规则排列。</li>
+<li><strong>运动模式</strong>：粒子在各方向上快速运动；两次碰撞之间近似直线运动，碰撞后方向可改变。</li>
+</ul>
+<p><strong>Structural characteristics</strong>:</p>
+<ul>
+<li><strong>Particle separation</strong>: The particles are much farther apart than in liquids or solids.</li>
+<li><strong>Arrangement</strong>: Disordered in the simple gas model—particles are randomly distributed throughout the space available to them, with no fixed regular arrangement.</li>
+<li><strong>Mode of motion</strong>: Particles move rapidly in random directions. Between collisions they travel approximately in straight lines and may change direction after a collision.</li>
+</ul>
+<p><strong>宏观表现</strong>：</p>
+<ul>
+<li><strong>无固定形状，无固定体积</strong>：气体会充满封闭容器内它能到达的空间。</li>
+<li><strong>可压缩性极强</strong>：因粒子间有大量空间，施加压强可以大幅减小气体体积。</li>
+<li><strong>低密度</strong>：在通常条件下，同一物质处于气态时，单位体积内粒子较少，质量密度通常也较低。<strong>粒子数密度</strong>数的是每单位体积的粒子，<strong>质量密度</strong>是质量除以体积；用粒子数不能直接比较不同物质的质量密度。</li>
+</ul>
+<p><strong>Macroscopic manifestations</strong>:</p>
+<ul>
+<li><strong>No fixed shape, no fixed volume</strong>: A gas fills the space available to it in a closed container.</li>
+<li><strong>Highly compressible</strong>: Because there is extensive empty space between particles, applying pressure can dramatically reduce gas volume.</li>
+<li><strong>Low density</strong>: Compared with the same substance as a solid or liquid under ordinary conditions, a gas has fewer particles per unit volume and generally less mass per unit volume. Particle number density counts particles; mass density is mass divided by volume. Particle counts alone cannot compare mass densities of different substances.</li>
+</ul>
+<p><strong>Core 自测（本节的例题）。</strong> 补齐表中关于粒子间距、排列和运动的六个空格。</p>
+<table>
+<thead>
+<tr>
+<th>物态</th>
+<th>粒子间距</th>
+<th>粒子排列</th>
+<th>粒子运动</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固态</td>
+<td>？</td>
+<td>规则排列</td>
+<td>？</td>
+</tr>
+<tr>
+<td>液态</td>
+<td>彼此靠近</td>
+<td>？</td>
+<td>？</td>
+</tr>
+<tr>
+<td>气态</td>
+<td>？</td>
+<td>？</td>
+<td>快速随机运动</td>
+</tr>
+</tbody>
+</table>
+<p><strong>思路。</strong> 三个空格列对应三条线索，先从最好记的「排列」列入手：只有固态有规则排列；再补「运动」列：振动、滑过、快速随机；最后补「间距」列：两种态靠近，气态很远。</p>
+<p>接着回答第二个问题：冰块变成液态水，以及食盐晶粒加入水中后消失、形成澄清溶液，这两种物理变化分别叫什么？</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>固态粒子靠得近，在简化模型中排列规则，并在固定位置附近振动。液态粒子也靠得近，排列无固定规则，能相互滑过。气态粒子相距远、随机排列，并沿随机方向快速运动。冰发生熔化，食盐发生溶解。</p>
+</details>
+
+<p><strong>易错：</strong> 「气体粒子之间没有空隙，只是粒子比较小」——错。气体能被压缩，靠的正是粒子之间有大量空隙，而不是粒子本身变小；同一物质变成气体时粒子大小不变。</p>
+<p><strong>一句话小结。</strong> 气态＝粒子相距很远、随机快速运动，所以能充满容器、能被压缩、密度低。</p>
+<h2 id="12-interconversion-between-the-three-states-an-energy-perspective">1.2 三态之间的相互转化：能量视角 (Interconversion Between the Three States: An Energy Perspective)<a class="headerlink" href="#12-interconversion-between-the-three-states-an-energy-perspective" title="Permanent link">&para;</a></h2>
+<p><strong>引入。</strong> 冰水罐外壁会结水珠，壶嘴喷出的水蒸气在不远处又变成白雾。同样是水，为什么会自己「变成」另一种样子？</p>
+<p><strong>直觉。</strong> 把粒子间的距离想成一根很紧的弹簧：拉开要用力，松手会弹回。所以变成液、气要花力气，反过来就还出力。失效点：粒子吸能、放能靠的是动能和间距改变，不是机械弹簧。</p>
+<p><strong>正式表述。</strong> 先认方向：固→液是<strong>熔化（melting）</strong>，液→固是<strong>凝固（freezing）</strong>，液→气可通过<strong>蒸发（evaporation）</strong>或<strong>沸腾（boiling）</strong>发生，气→液是<strong>冷凝（condensation）</strong>。</p>
+<p><strong>Core.</strong> Solid → liquid is melting, liquid → solid is freezing, liquid → gas can occur by evaporation or boiling, and gas → liquid is condensation.</p>
+<p><strong>相关物理变化（考纲 6.1.1）。</strong> 食盐晶粒在水中形成溶液，属于<strong>溶解（dissolving）</strong>。状态符号 (aq) 表示物质在水溶液中。其他状态符号见 Topic 3。物理变化与化学变化的区分见 Topic 6 §6.1。</p>
+<p><strong>Related physical change (syllabus 6.1.1).</strong> Salt crystals forming a solution in water is dissolving. The state symbol (aq) tells you the substance is in aqueous solution. See Topic 3 for state symbols. The distinction between physical and chemical changes is explained in Topic 6 §6.1.</p>
+<p><strong>拆开讲。</strong> 判断一个变化的名字，按两步走：</p>
+<ol>
+<li>看清<strong>起点</strong>是什么态、<strong>终点</strong>是什么态；</li>
+<li>再查上面的方向表：固→液熔化，液→固凝固，液→气蒸发或沸腾，气→液冷凝。</li>
+</ol>
+<p><strong>易错：</strong> 把「蒸发」和「沸腾」当成同一个名字随便写——在本章里它们是同一方向的两种不同过程（一个只在表面，一个在内部形成气泡），差别见 §1.2.B。</p>
+<p><strong>一句话小结。</strong> 状态变化的名字只由起点和终点决定：熔化、凝固、蒸发或沸腾、冷凝。</p>
+<h3 id="12a-energy-distribution-during-state-changes">1.2.A 状态变化中的能量分配 (Energy Distribution During State Changes)<a class="headerlink" href="#12a-energy-distribution-during-state-changes" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.1.3（Core）+ 1.1.5（Supplement）</em></p>
+<p><strong>引入。</strong> 用小火慢慢加热一块冰：温度计读数爬到 0 °C 就卡住，冰在变少，读数却不动。灯还在烧，读数为什么不动？</p>
+<p><strong>直觉。</strong> 把能量想成存进账户的钱：一部分随时能花（粒子跑更快，温度计看得见），一部分被锁住（把粒子彼此拉开）。熔化时锁住的那笔钱不够用，温度就停在原地。失效点：能量被用来克服吸引、改变排列或间距，不会记在读数上。</p>
+<p><strong>正式表述。</strong> 在固定压强下加热纯物质，不同阶段送进去的能量去处不同：同一物态内升温，能量变成粒子的动能；熔化或沸腾时，能量用来克服粒子间的吸引，改变排列或间距。</p>
+<p><strong>拆开讲。</strong></p>
+<ul>
+<li><strong>一个物态内升温</strong>。粒子平均动能增加，温度上升。</li>
+<li><strong>熔化（固→液）和沸腾（液→气）</strong>。在固定压强下，纯物质发生熔化或沸腾时会继续吸收能量。能量用来克服粒子间的吸引，使排列或间距改变，温度和粒子的平均动能保持不变。</li>
+<li><strong>冷凝（气→液）和凝固（液→固）</strong>。在同样的条件下，物质在平台期向环境放出能量，直到状态转变完成。</li>
+<li><strong>物态改变时粒子的身份保留</strong>。例如冰熔化后仍由 H₂O 分子组成。熔融氯化钠则仍含 Na⁺ 和 Cl⁻。关于不同结构中的作用力，见 Topic 2 的离子键和分子间作用力。</li>
+</ul>
+<p><strong>Heating within one state</strong> increases average particle kinetic energy and raises the temperature. <strong>Melting (solid to liquid) and boiling (liquid to gas)</strong> absorb energy: for a pure substance at constant pressure the temperature stays constant while the two phases coexist, and the supplied energy overcomes attractions, changing particle arrangement or separation while average kinetic energy stays constant. <strong>Condensation (gas to liquid) and freezing (liquid to solid)</strong> transfer energy to the surroundings at the corresponding plateau until the change of state is complete. <strong>The particles keep their identity</strong>: water remains H₂O and molten sodium chloride still contains Na⁺ and Cl⁻.</p>
+<p><strong>例.</strong> 冰在 0 °C 熔化，熔化过程中温度计读数不变。有人据此说「熔化时没有能量输入」。请指出这句话错在哪，并说出输入的能量去了哪里。</p>
+<p><strong>思路。</strong> 温度由粒子的平均动能决定。读数不变只说明平均动能不变，不说明没有能量进来；要检查「能量去哪儿了」，就问哪个环节需要克服吸引。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>错在把「温度不变」等同于「没有吸热」。熔化过程中仍然持续输入能量，这些能量用于克服粒子之间的吸引，使粒子排列改变（固态的规则排列变为液态的无固定排列），粒子的平均动能与温度保持不变。</p>
+</details>
+
+<p><strong>易错：</strong> 「熔化时能量用来让粒子跑得更快」——错。熔化时能量用来克服吸引、改变排列，平均动能不变，所以温度不变；只有全部熔化后继续加热，温度才会再升高。</p>
+<p><strong>一句话小结。</strong> 同一物态内加热，能量变成动能（温度升）；熔化与沸腾时，能量用来克服吸引（温度停）。</p>
+<h3 id="12b-evaporationvs-boiling-evaporation-vs-boiling-two-fundamentally-different-processes">1.2.B 蒸发（Evaporation）vs 沸腾（Boiling）——两个截然不同的过程 (Evaporation vs. Boiling — Two Fundamentally Different Processes)<a class="headerlink" href="#12b-evaporationvs-boiling-evaporation-vs-boiling-two-fundamentally-different-processes" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.1.3（Core）</em></p>
+<p><strong>引入。</strong> 一杯水放在桌上，不加热，几天后也会变少；锅里的水只有烧到 100 °C 才咕嘟冒泡。</p>
+<p><strong>直觉。</strong> 蒸发像「从队尾偷偷溜走的人」：只有液面那层粒子能直接跑掉；沸腾像「整队解散」：液体内部也能形成气泡，气泡里就是该物质的蒸气。失效点：粒子的逃逸取决于它的动能够不够克服吸引。</p>
+<p><strong>正式表述。</strong> 蒸发只发生在液体表面，低于沸点也能发生；沸腾在液体内部形成由该物质的蒸气组成的气泡，只在达到该压强下的沸点时才发生。</p>
+<p><strong>拆开讲。</strong></p>
+<table>
+<thead>
+<tr>
+<th>比较</th>
+<th>蒸发</th>
+<th>沸腾</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发生位置</td>
+<td>液体表面</td>
+<td>液体内部形成由该物质的蒸气组成的气泡</td>
+</tr>
+<tr>
+<td>温度</td>
+<td>低于沸点时也可发生</td>
+<td>达到该压强下的沸点</td>
+</tr>
+</tbody>
+</table>
+<p>蒸发的粒子解释和湿度、风速的影响见 §1.9–1.10。</p>
+<p><strong>例（Paper 2 自测，顺带练「由熔点沸点判物态」）。</strong> 某纯物质在给定压强下的熔点为 −8 °C，在 20 °C 时为液态。在同一压强下，12 °C 和 68 °C 哪一个可能是它的沸点？</p>
+<p>先记住判物态的三段式：<strong>低于熔点＝固态；高于熔点且低于沸点＝液态；高于沸点＝气态</strong>。使用纯物质在同一压强下的熔点和沸点。恰好达到相变温度时，还要看观察结果或过程的进度——例如，同一压强下氟的熔点为 −220 °C，沸点为 −188 °C，所以 −200 °C 时是液态。</p>
+<p>Use values for a pure substance at the same pressure. Below its melting point it is solid, between the two points it is liquid, and above its boiling point it is gas. At either transition temperature, also use the observations or the stage of the process. For example, at the same pressure fluorine melts at −220 °C and boils at −188 °C, so it is liquid at −200 °C.</p>
+<p><strong>思路。</strong> 已知 20 °C 时是液态，所以 20 °C 必须落在「高于熔点、低于沸点」这个区间里；候选沸点若低于 20 °C，20 °C 就在沸点之上，会是气态，与题设矛盾。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>68 °C。20 °C 已高于该物质的熔点。若沸点为 12 °C，在同一压强下它到 20 °C 时就应呈气态。68 °C 符合题中的液态条件。</p>
+</details>
+
+<p><strong>易错：</strong> 「蒸发只有在加热时才有」——错。只要液面上还有液体，它在任何温度都会蒸发；加热只是让它更快。</p>
+<p><strong>一句话小结。</strong> 蒸发在表面、可低于沸点；沸腾在内部、只在沸点。</p>
+<h2 id="13-deep-interpretation-of-heating-and-cooling-curves">1.3 加热与冷却曲线的深度解读 (Deep Interpretation of Heating and Cooling Curves)<a class="headerlink" href="#13-deep-interpretation-of-heating-and-cooling-curves" title="Permanent link">&para;</a></h2>
+<p><em>考纲 1.1.5（Supplement）：用动能粒子理论解释物态变化并判读加热与冷却曲线</em></p>
+<p><strong>引入。</strong> 把纯物质放在恒压装置里记录温度与时间，得到一条折线：几段斜线夹着两个平台。平台为什么出现，温度又为什么恰好对上熔点和沸点？</p>
+<p><strong>直觉。</strong> 把曲线想成能量账本：斜线是钱花在让粒子跑更快上（温度计看得见），平台是钱花在把粒子拉开上（看不见）。拉完了，账本才回到动能那一栏。失效点：真实平台会被散热和传热滞后磨斜。</p>
+<p><strong>正式表述。</strong> 加热曲线记录<strong>加热时温度随时间或输入能量的变化</strong>，所示温度范围可包含一次或多次相变。</p>
+<p>A heating curve shows how <strong>temperature changes with time or energy supplied during heating</strong>. The temperature range shown may include one or more changes of state.</p>
+<p><img alt="温度随时间变化的加热和冷却曲线。加热先经过平台 M，再经过平台 B。冷却先经过 B，再经过 M。" src="../assets/images/topic1-state-change-curves.png" /></p>
+<p>M 为熔点／凝固点，B 为沸点／冷凝点。相变进行时两相共存。例如只看到一段温度下降的液态曲线，随后出现平台，再降温时样品已全为固态，则图中的唯一平台是凝固。该图是纯物质、压强恒定的示意。时间轴上的平台长短和斜率还受质量、净传热速率等因素影响。</p>
+<p>M is the melting/freezing temperature and B is the boiling/condensation temperature. Two states coexist while the change is in progress. In a graph that starts with a cooling liquid and ends with a cooling solid, the single plateau shows freezing. These are schematic curves for a pure substance at fixed pressure. Slopes and plateau durations on a time axis also depend on sample mass and the rate of energy transfer.</p>
+<p><strong>拆开讲（读曲线的固定顺序）。</strong></p>
+<ol>
+<li><strong>先判方向</strong>：温度是在涨还是在掉？涨＝加热曲线，掉＝冷却曲线。</li>
+<li><strong>再判起点</strong>：第一段是哪一种物态？这决定了后面平台的名字。</li>
+<li><strong>数平台</strong>：每遇到一个平台，问「这是哪一种变化」。</li>
+<li><strong>最后算平台温度</strong>：加热时第一个平台是熔点、第二个是沸点；冷却时第一个平台是冷凝点、第二个是凝固点。</li>
+</ol>
+<p><strong>易错：</strong> 「平台上温度不变，说明过程停止了」——错。平台上两相共存，转变正在进行，只是温度计读数不变。</p>
+<p><strong>一句话小结。</strong> 读曲线先判方向与起点，再数平台、认变化、读温度。</p>
+<h3 id="13a-heating-curve">1.3.A 加热曲线 (Heating Curve)<a class="headerlink" href="#13a-heating-curve" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.1.5（Supplement）</em></p>
+<p><strong>引入。</strong> 把纯物质从固态一路加热到气态，你能在图上认出五段：两段斜线夹着一个平台，再一段斜线，再一个平台，最后一段斜线。五段分别发生了什么？</p>
+<p><strong>直觉。</strong> 斜线记的是动能账（温度爬升），平台记的是「拉开粒子」的账（温度不动）；而且平台有两个：先熔化（改排列），后沸腾（改间距）。</p>
+<p><strong>正式表述。</strong> 加热时，能量先在同一个物态内变成粒子的动能，再在相变时用来克服吸引；因此斜段对应升温，平台对应相变。</p>
+<p><strong>拆开讲（五阶段分析）。</strong></p>
+<p><strong>阶段一：固态升温（Stage 1: Solid heating）</strong>——输入的热量增加粒子的<strong>动能</strong>（振动加剧），温度上升。Input heat increases particle <strong>kinetic energy</strong> (vibration intensifies); the temperature rises.</p>
+<p><strong>阶段二：固→液转变，熔化（Stage 2: Solid → Liquid transition, melting）</strong>——温度<strong>保持不变</strong>（平台期）；输入能量用来克服吸引，使固态粒子的排列改变。The temperature <strong>remains constant</strong> (plateau); the energy supplied overcomes attractions so the particles can rearrange.</p>
+<p><strong>阶段三：液态升温（Stage 3: Liquid heating）</strong>——输入的热量再次增加粒子的<strong>动能</strong>，温度上升。Input heat again increases particle <strong>kinetic energy</strong>; the temperature rises.</p>
+<p><strong>阶段四：液→气转变，沸腾（Stage 4: Liquid → Gas transition, boiling）</strong>——温度<strong>保持不变</strong>（第二个平台期）；输入能量用来克服吸引，使气态粒子之间的距离显著增大。The temperature <strong>remains constant</strong> (second plateau); the energy supplied overcomes attractions so particles can separate into the gas.</p>
+<p><strong>阶段五：气态升温（Stage 5: Gas heating）</strong>——保持气态继续加热，粒子的平均动能增大，温度上升。Heating within the gas state increases the particles' average kinetic energy; the temperature rises.</p>
+<p>曲线上还可以互问一句「为什么加热但温度不变？」的标准答法：<em>Energy is used to overcome attractions between particles while their average kinetic energy stays constant.</em></p>
+<p><strong>读图要点</strong>：若从固态升温直到全为气态，第一个平台对应的温度是<strong>熔点</strong>，第二个平台对应的温度是<strong>沸点</strong>。</p>
+<p><strong>例.</strong> 某同学说：「平台期没有热量输入，所以温度不变。」请改正这句话，并说明平台期能量去了哪里。</p>
+<p><strong>思路。</strong> 加热曲线横轴是时间，加热一直没停；温度不变只能说明平均动能不变。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>更正：平台期能量仍持续输入，只是全部用于克服粒子间的吸引、改变排列或间距，粒子的平均动能不变，因此温度保持不变。</p>
+</details>
+
+<p><strong>易错：</strong> 「第一个平台是沸点」——错。若从固态开始加热，第一个平台是熔化（熔点），第二个平台才是沸腾（沸点）。</p>
+<p><strong>一句话小结。</strong> 加热曲线的五段：升温—熔化—升温—沸腾—升温，斜线涨温度、平台改结构。</p>
+<h3 id="13b-cooling-curve">1.3.B 冷却曲线 (Cooling Curve)<a class="headerlink" href="#13b-cooling-curve" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.1.5（Supplement）</em></p>
+<p><strong>引入。</strong> 把刚熔好的硬脂酸从热水里拿出来放在空气中，它慢慢冷下去，温度计读数一路下降，降到某个数值时又停了一会儿，然后继续下降。停住的那一会儿，正在发生什么？</p>
+<p><strong>直觉。</strong> 冷却就是加热的倒放：斜线与平台的次序反过来，平台照样出现，只是这次是「还」能量。失效点：真实冷却可能出现「过冷」，液体暂时低于凝固点却还没凝固，理想曲线不画这一步。</p>
+<p><strong>正式表述。</strong> 冷却时，各物态变化的次序与加热时相反。斜段越陡，降温越快。<strong>拓展／选读（Extension, optional）：</strong> 在同一物态下，若散热速率相同，热容（thermal capacity）较大的样品降温较慢（热容不属于 Topic 1 考纲条款）。</p>
+<p>A cooling curve follows the phase changes in reverse order. A steeper downward slope shows a faster drop in temperature. <strong>Extension (optional):</strong> during cooling within one state, a sample with greater thermal capacity cools more slowly at the same rate of energy loss (thermal capacity is not a Topic 1 syllabus clause).</p>
+<p><strong>拆开讲（五阶段 / Five stages）。</strong></p>
+<ol>
+<li><strong>气态降温（Gas cooling）。</strong> 样品向环境传递能量，粒子平均动能减小，温度下降。Energy transfers to the surroundings. Average particle kinetic energy and temperature fall.</li>
+<li><strong>冷凝（Condensation）。</strong> 粒子靠得更近。样品向环境传递能量，温度和粒子平均动能保持不变。Particles come closer together as energy transfers to the surroundings. Temperature and average kinetic energy stay constant.</li>
+<li><strong>液态降温（Liquid cooling）。</strong> 粒子平均动能减小，温度下降。Average particle kinetic energy and temperature fall.</li>
+<li><strong>凝固（Freezing）。</strong> 粒子逐渐处于固定位置附近。样品向环境传递能量，温度和粒子平均动能保持不变。Particles settle into fixed positions as energy transfers to the surroundings. Temperature and average kinetic energy stay constant.</li>
+<li><strong>固态降温（Solid cooling）。</strong> 粒子振动减弱，平均动能减小，温度下降。Particles vibrate less vigorously as average kinetic energy and temperature fall.</li>
+</ol>
+<p><strong>读图要点</strong>（冷却）：若从气态冷却直到全为固态，第一个平台对应的温度是<strong>冷凝点</strong>，第二个平台对应的温度是<strong>凝固点</strong>，分别等于沸点与熔点。</p>
+<p><strong>Supplement 自测｜先加热，再冷却（本节的例题）。</strong> 在固定压强下，把某纯液体加热到全为气态后继续升温。随后把样品冷却到全为固态，再继续降温。指出图上三个平台依次发生什么变化，并解释为何前两个平台等高。</p>
+<p><img alt="温度随时间先升至高平台，再升到峰值。之后降到同样高度的平台，再降到较低的平台，最后继续下降。" src="../assets/images/topic1-heating-cooling.png" /></p>
+<p><strong>思路。</strong> 一条曲线里同时有加热段与冷却段，先按方向分段，再在加热段认沸腾、在冷却段认冷凝与凝固。两个平台等高，只能是因为它们对应「同一种物质的同一对相反过程」。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>依次为沸腾、冷凝、凝固。固定压强下，同一纯物质的沸点和冷凝点相同。沸腾时吸收能量，冷凝和凝固时向环境传递能量。</p>
+</details>
+
+<p><strong>Paper 2 练习。</strong> 做 2025 年 5/6 月 Paper 22 第 2 题时，检查曲线是否升到沸点以上、冷凝平台是否与沸腾平台等高，以及凝固平台是否更低。逐项用这些条件排除选项。</p>
+<p><strong>易错：</strong> 忘记先看方向就开始认平台。同一张图上，加热段与冷却段的「第一个平台」含义完全不同；不先判方向，名字一定会写反。</p>
+<p><strong>一句话小结。</strong> 冷却曲线是加热曲线的倒放：斜段降温，平台照样停，顺序是冷凝在前、凝固在后。</p>
+<h3 id="13c">1.3.C 加热/冷却曲线的实验测定——以硬脂酸为例<a class="headerlink" href="#13c" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.1.5（Supplement，相变的粒子解释与理论判读）；拓展／选读（实验应用，AO3；硬脂酸实验细节不在 Topic 1 条款内）</em></p>
+<p><strong>引入。</strong> 上两节讲的是「理想图」。可真做实验时，平台常常不清楚，甚至斜得歪歪扭扭。要让测出来的曲线可信，装置和记录方式要怎么安排？这一节以硬脂酸（stearic acid）为例跑一遍。</p>
+<p><strong>直觉。</strong> 只加热试管底部，酸是底部先化、上部没化，你测到的就不是一个温度。水浴的作用是把整根管子拉平，球泡插在中间才报得出酸本体的温度。失效点：水浴也不能让整根管子绝对同温，所以真实平台总有点斜。</p>
+<p><strong>正式表述。</strong> 实测记录用「时间 / s｜温度 / °C｜观察到的状态」三列。此实验观测固液转变；过冷（液体暂低于凝固点却尚未凝固）、传热滞后或样品成分可能使实测平台与理想图不同。</p>
+<p>Record time / s, temperature / °C and observed state for the solid–liquid transition. Supercooling (liquid remaining below its freezing point before solidifying), delayed heat transfer and sample composition can alter a measured plateau.</p>
+<p><strong>实验目的</strong>：通过加热和冷却硬脂酸（stearic acid），测定其熔点和凝固点，绘制熔化与凝固附近的曲线，理解状态变化中的温度平台现象。</p>
+<p><strong>为何选硬脂酸（stearic acid）？</strong> 它在室温下是固体，水浴可使它熔化。物质选择是实验情境，不要求记硬脂酸的化学式或精确熔点。</p>
+<p>Stearic acid is solid at room temperature and can be melted in a water bath. Its formula and exact melting point are not required for this skill.</p>
+<p><strong>拆开讲（装置与操作原理）。</strong></p>
+<p><strong>实验装置</strong>：</p>
+<p>加热阶段：试管（装硬脂酸）→ 烧杯（水浴）→ 温度计（插入硬脂酸中）→ 酒精灯/电炉（加热水浴）</p>
+<p>冷却阶段：将试管从热水中取出 → 置于空气中自然冷却（<strong>切勿放入冷水骤冷</strong>——试管骤冷收缩不均可能炸裂；亦不可直接用手扶持热试管）→ 每 30 秒记录一次温度</p>
+<p><strong>关键操作原理</strong>：</p>
+<p>为什么使用水浴（water bath）而非直接加热试管？水浴使硬脂酸受热<strong>均匀</strong>，防止局部过热导致温度梯度。直接明火加热会使试管底部硬脂酸温度远高于上部，测得的熔点不准确。</p>
+<p>温度计应插入硬脂酸<strong>中央</strong>而非靠壁，因为靠壁处温度易受水浴温度影响，不能真实反映硬脂酸本体的温度。</p>
+<p><strong>拆开讲（步骤）</strong>：</p>
+<ol>
+<li>将硬脂酸装入试管中（约 1/3 高度），将温度计插入硬脂酸中</li>
+<li>将试管放入水浴，记下 0 s 时的初始温度，再开始加热。</li>
+<li>每 30 秒记录一次温度，观察硬脂酸的状态（固态→部分熔化→完全熔化）</li>
+<li>当硬脂酸完全熔化后，继续加热约 2 分钟（观察液态升温阶段）</li>
+<li>按实验要求取出并固定热试管，在空气中自然冷却。将试管离开水浴时的温度记为冷却记录的 0 s，继续每 30 秒记录。</li>
+<li>标记开始和完成凝固的观察时刻。完全凝固后按同一间隔继续记录若干点，供判读固态降温段。</li>
+</ol>
+<p><strong>Method and recording.</strong> Use a teacher-supervised water bath. Keep the thermometer bulb in the middle of the sample and clear of the tube wall. Record the initial temperature at 0 s before heating. Start a new timing record at 0 s as the sample leaves the bath for cooling. Use the same recording interval through each run and continue for a short time after each transition. Follow laboratory instructions for handling hot glass.</p>
+<p><strong>数据记录与曲线绘制</strong>：以<strong>时间为横轴、温度为纵轴</strong>作图，按数据走势画线。分别判读下面两条曲线，不补画没有取点的区间。</p>
+<p><strong>加热段（Heating）</strong>：</p>
+<ul>
+<li>上升段：固态升温</li>
+<li>平台：熔化过程（温度恒定在熔点附近）</li>
+<li>上升段：液态升温</li>
+</ul>
+<p><strong>冷却段（Cooling）</strong>：</p>
+<ul>
+<li>下降段：液态降温（冷却曲线）</li>
+<li>平台：凝固过程（温度恒定在凝固点附近，理想值与熔点相同）</li>
+<li>下降段：固态降温</li>
+</ul>
+<p><strong>误差分析</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>误差来源</th>
+<th>影响</th>
+<th>解决方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>温度计未校准</td>
+<td>所有读数系统性偏移</td>
+<td>使用前用冰水（0°C）和已知气压下沸点的水校准</td>
+</tr>
+<tr>
+<td>水浴局部过热</td>
+<td>硬脂酸受热不均</td>
+<td>使用无石棉耐热网或电热水浴均匀加热，搅拌水浴</td>
+</tr>
+<tr>
+<td>读数间隔过长</td>
+<td>平台起止可能落在两次读数之间</td>
+<td>若需更细图线，在复测前统一选较短的取点间隔</td>
+</tr>
+<tr>
+<td>温度计接触试管壁</td>
+<td>读数可能偏近水浴温度</td>
+<td>确保温度计球泡位于硬脂酸中央且不触壁</td>
+</tr>
+</tbody>
+</table>
+<p><strong>问：熔化和凝固的平台上，能量各往哪里传递？</strong></p>
+<ul>
+<li>熔化时样品吸收能量，克服粒子间吸引，粒子可以重新排列。</li>
+<li>凝固时粒子重新排列，样品向环境传递能量。</li>
+<li>纯物质在固定压强下，两种平台的温度和粒子平均动能均保持不变。</li>
+</ul>
+<p><strong>问：硬脂酸熔化时温度不变，如何判断熔化完成？</strong> 答：<em>When all solid has melted, the temperature starts to rise again because the energy supplied now increases kinetic energy.</em></p>
+<p><strong>自测｜从冷却数据找出平台（本节的例题）。</strong></p>
+<table>
+<thead>
+<tr>
+<th>时间 / s</th>
+<th style="text-align: right;">0</th>
+<th style="text-align: right;">30</th>
+<th style="text-align: right;">60</th>
+<th style="text-align: right;">90</th>
+<th style="text-align: right;">120</th>
+<th style="text-align: right;">150</th>
+<th style="text-align: right;">180</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>温度 / °C</td>
+<td style="text-align: right;">76</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">66</td>
+<td style="text-align: right;">63</td>
+</tr>
+<tr>
+<td>观察到的物态</td>
+<td style="text-align: right;">液态</td>
+<td style="text-align: right;">液态</td>
+<td style="text-align: right;">固液共存</td>
+<td style="text-align: right;">固液共存</td>
+<td style="text-align: right;">固液共存</td>
+<td style="text-align: right;">固态</td>
+<td style="text-align: right;">固态</td>
+</tr>
+</tbody>
+</table>
+<p><strong>思路。</strong> 平台就是「温度两次读数相同」的那几格；要判断转变何时完成，就把「观察到的物态」一起看，不能只看数字。</p>
+<p>根据模拟冷却记录，估计凝固温度，指出样品在哪个时间区间内完成凝固，并解释样品为何在平台期仍向环境传递能量。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>约 69 °C。120 s 时样品仍有液态部分，150 s 时已完全凝固，所以凝固在 120 s 之后、150 s 或之前完成。平台期内，粒子重新排列，样品向环境传递能量。温度和粒子平均动能近似不变。</p>
+<p>About 69 °C. The sample is still partly liquid at 120 s and solid at 150 s, so freezing finishes after 120 s and by 150 s. On the plateau, energy transfers to the surroundings as the particles rearrange. Temperature and average particle kinetic energy stay approximately constant.</p>
+</details>
+
+<p><strong>P4 式简答练习｜沸腾平台。</strong> 某纯物质在恒定压强下加热至沸腾后，继续沸腾 4 分钟。请用动能粒子理论解释：(a) 在液体完全变为气体前，为什么温度保持不变；(b) 液体完全变为气体后继续加热，温度为什么再次上升。</p>
+<details class="note">
+<summary>参考答案与评分点</summary>
+<p>(a) 输入的能量用于克服粒子间的吸引，使粒子分离变成气体，并不增加粒子的平均动能（1 分）；因此温度保持不变（1 分）。(b) 全部变为气态后，输入的能量用于增加粒子的平均动能，所以温度再次上升（1 分）。</p>
+<p>(a) The energy supplied overcomes attractions between particles so that they separate into the gas; it does not increase their average kinetic energy (1 mark). The temperature therefore stays constant (1 mark). (b) Once all the substance is gaseous, the energy supplied increases the average kinetic energy of the particles, so the temperature rises again (1 mark).</p>
+</details>
+
+<p><strong>Paper 6 练习。</strong> 冷却曲线实验与读图练习见 <code>IG_CAIE_CHEMISTRY_P6_MOCK_cn.md</code> 的附加练习（不计入 40 分）。</p>
+<p><strong>易错：</strong> 「测得平台不平就是做错了」——不一定。过冷、传热滞后、读数间隔过长都会让平台变形；要判「做错没有」，先检查装置与记录方式，再下结论。</p>
+<p><strong>一句话小结。</strong> 水浴均匀加热、球泡在中央、每 30 秒同间隔记录，才能测出可信的熔化和凝固平台。</p>
+<hr />
+<h2 id="14-deep-principles-of-gas-volume-temperature-and-pressure">1.4 气体体积与温度、压强的深度原理 (Deep Principles of Gas Volume, Temperature, and Pressure)<a class="headerlink" href="#14-deep-principles-of-gas-volume-temperature-and-pressure" title="Permanent link">&para;</a></h2>
+<p><strong>引入。</strong> 气球在冬天室外会瘪一点，拿回屋里又鼓起来；把注射器出口堵住再往里推活塞，你能感到一股顶回来的力。温度、压强、体积这三者是怎么互相牵连的？</p>
+<p><strong>直觉。</strong> 气体粒子一直在撞壁：撞得越频繁、越狠，压强越大。升温＝变快（更狠），加压＝把活塞推进去（更频繁）。失效点：真实气体有吸引，压力很高、温度很低时会偏离这个图像。</p>
+<p><strong>正式表述。</strong> <strong>Core｜先判断趋势。</strong> 气体量一定时，恒压升温使体积增大，恒压降温使体积减小。恒温加压使体积减小，恒温降压使体积增大。</p>
+<p><strong>Core trends.</strong> For a fixed amount of gas, at constant pressure its volume increases on heating and decreases on cooling. At constant temperature its volume decreases as pressure increases and increases as pressure decreases.</p>
+<p><strong>拆开讲。</strong> 见到这类题，先圈出「哪个量不变」：</p>
+<ol>
+<li>恒压（活塞可动）→ 温度变 → 体积变。</li>
+<li>恒温（不加热不冷却）→ 压强变 → 体积朝反方向变。</li>
+<li>恒容（刚性容器）→ 温度变 → 讨论压强变化。</li>
+</ol>
+<p><strong>易错：</strong> 把「气体量一定」当废话漏掉。这四条趋势都建立在气体量一定的前提上；多加了气体，趋势不适用。</p>
+<p><strong>一句话小结。</strong> 恒压看温度、恒温看压强、恒容看压强增。</p>
+<h3 id="14a-microscopic-mechanism">1.4.A 微观机制 (Microscopic Mechanism)<a class="headerlink" href="#14a-microscopic-mechanism" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.1.4（Core）+ 1.1.6（Supplement）</em></p>
+<p><strong>引入。</strong> 同一个现象可以有两种说法：「加热，气体膨胀」是宏观描述；「粒子跑得更快，把活塞往外顶」是微观描述。考试要你把后一句说出来。</p>
+<p><strong>直觉。</strong> 像用手指去顶一扇滑门：顶得越快，门被推得越外；门被卡死（刚性容器）时，顶得越狠，推力越大。失效点：气体粒子自己之间也会碰撞，活塞又移得很慢，内压几乎等于外压。</p>
+<p><strong>正式表述。</strong> 以下三种情况都固定气体的粒子总数。<strong>压强（pressure）</strong>是单位面积所受的力。气体粒子不断撞壁；比较同一片壁时，撞击更频繁或每次撞击通常更强，都可使压强升高。</p>
+<p>All three comparisons keep the particle count fixed. <strong>Pressure</strong> is force per unit area. Gas particles strike the walls. On the same area of wall, more frequent or typically stronger impacts can raise the pressure.</p>
+<p><strong>拆开讲（三种情形）。</strong></p>
+<table>
+<thead>
+<tr>
+<th>保持不变</th>
+<th>改变</th>
+<th>粒子解释与结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>外压（活塞可自由移动）</td>
+<td>升温</td>
+<td>粒子运动变快。对极慢的准静态升温，内压几乎始终与恒定外压相等：活塞外移、体积增大来维持内外压平衡（实际快速加热时，内压可能瞬时略高于外压，推动活塞外移）。粒子总数一定，体积增大，因此粒子平均间距增大。</td>
+</tr>
+<tr>
+<td>温度</td>
+<td>外压增大</td>
+<td>活塞向内移动，粒子平均间距缩小，单位面积的容器壁被撞击的频率增大，内压上升到与新的外压平衡。温度相同，粒子平均动能不变。</td>
+</tr>
+<tr>
+<td>体积（刚性容器，模型应用）</td>
+<td>升温</td>
+<td>粒子变快，撞同一片壁更频繁，每次撞击通常也更强，压强增大；体积不变。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>自测｜同种气体升温，容器不同（本节的例题）。</strong> A 装在密封刚性容器中，B 装在密封且带有可移动活塞的容器中，活塞受到的外压恒定。两者从同一温度开始加热。分别判断升温后体积和压强。</p>
+<p><strong>思路。</strong> 先问「体积能不能变」：A 不能、B 能。再问「压强怎么变」：A 变大；B 最终回到与外压相等。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>A 的体积固定，撞壁更频繁且通常更强，压强增大。B 的体积和粒子平均间距增大，最终内压重新与恒定的外压平衡。</p>
+<p>In A, pressure rises at fixed volume. In B, volume and average separation increase, and final pressure matches the same external pressure again.</p>
+</details>
+
+<p><strong>Supplement 自测｜恒温降压。</strong> 降低活塞外侧压强并保持温度不变。平衡后，体积、粒子平均速率和单位面积容器壁的受撞击频率怎样变化？哪一种碰撞产生气体对容器的压强？</p>
+<p><strong>思路。</strong> 温度不变 → 平均速率不变；外压变小 → 活塞外移 → 体积变大 → 撞同一片壁变少。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>体积和粒子平均间距增大，平均速率不变，单位面积容器壁的受撞击频率降低。气体粒子撞击容器壁产生压强。</p>
+<p>Volume and average separation increase. Mean particle speed stays the same, and collisions with a given area of wall become less frequent. Collisions with the container walls exert gas pressure.</p>
+</details>
+
+<p><strong>P4 式简答练习｜气体体积与压强。</strong></p>
+<ol>
+<li>一定量的气体装在带有可移动活塞的容器中，活塞受到的外压恒定。缓慢加热气体并待其重新平衡。说明体积如何变化，并用粒子运动与平均间距解释。</li>
+<li>保持温度不变，增大容器中气体受到的外压并待其重新平衡。说明单位面积容器壁被撞击的频率如何变化，并解释原因。</li>
+</ol>
+<details class="note">
+<summary>参考答案与评分点</summary>
+<p>1. 体积增大（1 分）：升温使粒子平均动能增大、运动变快；活塞外移、体积增大，使粒子平均间距增大，内压维持与恒定外压相等（1 分）。<br>2. 单位面积容器壁被撞击的频率增大（1 分）：恒温下粒子平均速率不变，但体积减小、粒子靠得更近，单位时间内撞到同一片壁的粒子数增多，直到内压等于新的外压（1 分）。</p>
+<p>1. Volume increases (1 mark): heating raises the average kinetic energy and speed of the particles; the piston moves out and the volume increases, so the average separation increases while the internal pressure stays equal to the constant external pressure (1 mark).<br>2. The collision frequency on a given area of wall increases (1 mark): average particle speed is unchanged at constant temperature, but the volume decreases and the particles become closer together, so more particles strike the same area of wall in a given time until the internal pressure equals the new external pressure (1 mark).</p>
+</details>
+
+<p><strong>易错：</strong> 答题只写「粒子运动更快」就停手。恒压升温的完整答法必须带上「活塞外移→体积增大→平均间距增大」这一步，只说变快拿不到分。</p>
+<p><strong>一句话小结。</strong> 压强来自撞壁的频率与力度；温度管力度、体积管频率。</p>
+<h2 id="15-diffusion-deep-principles-of-diffusion">1.5 扩散（Diffusion）的深度原理 (Deep Principles of Diffusion)<a class="headerlink" href="#15-diffusion-deep-principles-of-diffusion" title="Permanent link">&para;</a></h2>
+<p><strong>引入。</strong> 在一杯静水里放一颗硫酸铜晶体，蓝色会从底部慢慢往上爬，几天后整杯水都带上颜色；可你没有搅拌过。是什么在推它？</p>
+<p><strong>直觉。</strong> 粒子本来就在乱跑，颜色散开不需要外力「推」，只需要时间；有浓度差时从浓的一侧跨过来的多，净效果就是「从浓到淡」。失效点：浓度均匀后粒子仍在跨来跨去，只是两边数量相当。</p>
+<p><strong>正式表述。</strong> 扩散是粒子因<strong>随机运动</strong>而从较高浓度处向较低浓度处的净移动。</p>
+<p><strong>一句话小结。</strong> 扩散的方向不是被推出来的，而是随机运动在浓度差下「数出来」的。</p>
+<h3 id="15a-the-nature-of-diffusion">1.5.A 扩散的本质 (The Nature of Diffusion)<a class="headerlink" href="#15a-the-nature-of-diffusion" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.2.1（Core）</em></p>
+<p><strong>引入。</strong> 想象一个盒子中间有一条分界线，左边 8 个粒子、右边 2 个，粒子都能跨过分界线。接下来会发生什么？</p>
+<p><strong>直觉。</strong> 起初左边能跨过去的粒子多，所以平均来看从左到右的多。但注意：粒子并没有「目标」，是随机运动加上初始数量差，才产生了净迁移。失效点：把扩散说成「粒子知道该往哪儿走」是不对的。</p>
+<p><strong>正式表述。</strong> 想象等大的相邻区域中，左侧有 8 个粒子，右侧有 2 个。粒子可向两边跨过分界线。起初左边可跨过分界线的粒子较多，因此平均来看，从左到右的粒子比从右到左的多。浓度均匀后，粒子仍会向两边运动，平均净迁移量为零。</p>
+<p>扩散是粒子因<strong>随机运动</strong>而从较高浓度处向较低浓度处的净移动。这里的浓度指单位体积内所讨论物质的粒子数。</p>
+<p>Diffusion is the net movement of particles from higher to lower concentration due to their <strong>random motion</strong>. Here, concentration means the number of particles of the substance being considered per unit volume.</p>
+<p><strong>拆开讲。</strong> 用这个盒子想三件事：</p>
+<ol>
+<li><strong>净迁移靠数量差</strong>：单向跨界的次数由「这一侧有多少粒子可跨」决定，不靠任何推力。</li>
+<li><strong>浓度均匀 ≠ 停止运动</strong>：均匀之后两方向的数量相当，净迁移为零，但运动照旧。</li>
+<li><strong>扩散快慢看介质</strong>：气体粒子间距大、碰撞较少，扩散通常比液体明显更快；固体中的扩散极慢。</li>
+</ol>
+<p><strong>例子。</strong> 少量红棕色溴蒸气进入充满空气的集气瓶后，颜色逐渐扩散到整个瓶内；在静置的水中投入硫酸铜（或高锰酸钾）晶体，颜色也慢慢从底部的高浓度区域向周围扩散。</p>
+<p><strong>Examples.</strong> A little red-brown bromine vapour admitted to a gas jar of air spreads until the colour is uniform. A copper(II) sulfate (or potassium manganate(VII)) crystal left at the bottom of still water produces colour that slowly spreads outward from the region of higher concentration. Gas particles are farther apart and collide less often, so gases usually diffuse much faster than liquids; diffusion in solids is very slow.</p>
+<p><strong>自测（本节的例题）.</strong> 溴的颜色已经均匀之后，瓶里的溴分子还在运动吗？还在跨过瓶子的中间吗？</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>还在运动，也还在跨过中间；只是两个方向平均跨过的数量相当，净迁移为零，所以颜色不再变化。</p>
+</details>
+
+<p><strong>易错：</strong> 「颜色均匀了，扩散就停止了」——错。扩散（作为粒子运动）从未停止，停止的只是净迁移。</p>
+<p><strong>一句话小结。</strong> 扩散＝随机运动在浓度差下造成的净移动，均匀后净迁移为零。</p>
+<h3 id="15b-effect-of-relative-molecular-mass-on-diffusion-rate">1.5.B 相对分子质量对扩散速率的影响（定性）(Effect of Relative Molecular Mass on Diffusion Rate)<a class="headerlink" href="#15b-effect-of-relative-molecular-mass-on-diffusion-rate" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.2.2（Supplement）</em></p>
+<p><strong>引入。</strong> 两根橡皮塞的玻璃管，一头是浓氨水、一头是浓盐酸，管里会出现一个白环。白环不偏不倚，总是靠近盐酸那一端。谁跑得更快？</p>
+<p><strong>直觉。</strong> 同温下轻的分子平均跑得更快，前沿走得远，「相遇点」就被推得离它更远。失效点：这个比较只适用于同温、压强与装置相近，且「跑得快」不等于「能生成白环」。</p>
+<p><strong>正式表述。</strong> 相对分子质量 <span class="arithmatex">\(M_r\)</span> 是分子中各原子的相对原子质量之和（详见 Topic 3 §3.2）。在同温、相近实验条件下用它比较气体扩散。</p>
+<p>Relative molecular mass Mᵣ is the sum of the relative atomic masses in a molecule (see Topic 3 §3.2). Compare gases at the same temperature under otherwise similar conditions.</p>
+<p>在相同温度、压强与装置条件下，各气体分子的平均平动动能相同，因此质量越小的气体分子平均速率越大，扩散得越快。</p>
+<p>At the same temperature and pressure in the same apparatus, gas particles have the same average translational kinetic energy, so the gas with the smaller <span class="arithmatex">\(M_r\)</span> moves at a higher average speed and therefore diffuses faster.</p>
+<p><strong>拆开讲（白环实验）。</strong></p>
+<ol>
+<li><strong>看谁轻</strong>：NH₃（<span class="arithmatex">\(M_r\)</span> = 17）比 HCl（<span class="arithmatex">\(M_r\)</span> = 36.5）轻。</li>
+<li><strong>看谁走得远</strong>：同温下 NH₃ 扩散较快，相同时间内扩散前沿走得更远。</li>
+<li><strong>定白环位置</strong>：反应区出现在两种气体前沿相遇之处，因此偏向 HCl 端。</li>
+<li><strong>看生成物</strong>：白环是 NH₄Cl 固体微粒，不是水蒸气。</li>
+</ol>
+<p><strong>白环实验。</strong> 玻璃管两端释放 HCl(g) 与 NH₃(g)。</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>HCl end | ---&gt; white ring &lt;------------------ | NH3 end
+</code></pre></div>
+<div class="arithmatex">\[\mathrm{NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)}\]</div>
+<p><strong>变式。</strong> 同温、相近条件下，CH₄（<span class="arithmatex">\(M_r\)</span>＝16）可比 HCl（<span class="arithmatex">\(M_r\)</span>＝36.5）扩散得快；这个比较并不形成 NH₄Cl 白环。白环不仅需要两种气体到达同一处，还需要它们能生成固体产物。</p>
+<p><strong>Transfer check.</strong> Under comparable conditions at the same temperature, CH₄ (Mᵣ = 16) diffuses faster than HCl (Mᵣ = 36.5), but it does not form an NH₄Cl ring. Such a ring requires two gases that react to make a solid when they meet.</p>
+<p><strong>自测｜扩散（本节的例题）。</strong> 一种气体均匀充满盒子后，粒子是否还跨过盒子中央？同温、相同装置中，<span class="arithmatex">\(M_r\)</span> 为 28 和 44 的两种气体哪一种通常更快在远端检测器上产生相同的信号？</p>
+<p><strong>思路。</strong> 前一问考「净迁移为零≠运动停止」；后一问在同温同装置下比较，只用 <span class="arithmatex">\(M_r\)</span> 小的跑得快这一条。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>粒子仍随机运动并向两边跨过中央，平均净迁移为零。其他条件相同，$M_r$ 为 28 的气体扩散较快。</p>
+</details>
+
+<p><strong>易错：</strong> 把「白环偏向 HCl 端」记成「HCl 跑得快」。恰好相反：白环偏向 HCl 端，是因为 NH₃ 跑得快、走得更远。</p>
+<p><strong>一句话小结。</strong> 同温、相近条件下，<span class="arithmatex">\(M_r\)</span> 越小扩散越快，白环因此靠近较重气体那一端。</p>
+<h3 id="15c-other-factors-affecting-diffusion-rate">1.5.C 扩散速率的其他影响因素 (Other Factors Affecting Diffusion Rate)<a class="headerlink" href="#15c-other-factors-affecting-diffusion-rate" title="Permanent link">&para;</a></h3>
+<p><em>考纲 无独立条款：选读应用（关联 1.2.1 / 1.2.2）</em></p>
+<p><strong>引入。</strong> 除了「谁轻谁重」，还有哪些事会让扩散变快或变慢？比如把水加热、把浓度差拉大。</p>
+<p><strong>直觉。</strong> 升温让粒子跑得更快；梯度更大意味着每跨一步数量差更大，净迁移更大。失效点：梯度大不表示单个粒子跑得更快。</p>
+<p><strong>正式表述。</strong> 其他条件相近时，升温使粒子的平均<strong>速率</strong>增加。同一体系中，<strong>浓度梯度</strong>（每单位距离的浓度变化）更大，单位时间的净迁移可更大，并不表示粒子因梯度本身跑得更快。<strong>平均自由程</strong>指相邻两次碰撞之间走过的平均距离；不能只用介质的质量密度比较不同体系的扩散快慢。</p>
+<p>Other conditions being comparable, heating raises average particle <strong>speed</strong>. In the same system a greater <strong>concentration gradient</strong> (change in concentration per unit distance) can increase net transfer per unit time without making an individual particle faster. <strong>Mean free path</strong> is the average distance travelled between collisions; the mass density of the medium alone does not rank different diffusion systems.</p>
+<p><strong>考纲边界。</strong> 考纲 1.2 只有两条学习目标：1.2.1（Core）要求用动能粒子理论描述并解释扩散，1.2.2（Supplement）只要求<strong>相对分子质量</strong>对气体扩散速率的影响。对「浓度梯度」「平均自由程」和「扩散速率的其他影响因素」做全文检索，整份考纲（第 3 章共 252 条编号学习目标）里一条也没有。所以本节标为「无独立条款·选读应用」：理解扩散时可以用它，不背，也不单独出题。</p>
+<p><strong>Syllabus boundary.</strong> Syllabus 1.2 has only two learning outcomes: 1.2.1 (Core) asks you to describe and explain diffusion in terms of kinetic particle theory, and 1.2.2 (Supplement) asks only about the effect of <strong>relative molecular mass</strong> on the rate of diffusion of gases. A full-text search for "concentration gradient", "mean free path" and "other factors affecting the rate of diffusion" finds nothing in the whole syllabus (252 numbered learning outcomes in Section 3). That is why this section is marked "no separate clause, optional application": use it to understand diffusion, do not memorise it, and it is not examined on its own.</p>
+<p><strong>P2 式选择题｜净扩散方向（本节的例题）。</strong> 长玻璃管的两端分别放置浸有浓氨水和浓盐酸的棉花。关于管内气体粒子的运动，下列叙述哪一项正确？</p>
+<ul>
+<li>A. 两种气体的粒子都只从较高浓度处向较低浓度处移动，浓度均匀后停止运动。</li>
+<li>B. 两种气体的粒子始终在做随机运动；在靠近任一端的区域，平均净移动方向从较高浓度处指向较低浓度处。</li>
+<li>C. 管内气体浓度均匀后，净扩散仍在继续，白环会不断向管中央移动。</li>
+<li>D. 常温下气体粒子只在固定位置附近振动，加热后才开始运动。</li>
+</ul>
+<p><strong>思路。</strong> 排除法：A、C 都在「均匀后运动停止/净扩散继续」上出错；D 把气体的运动状态说成固体。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>B。气体粒子始终做随机运动，浓度均匀后仍跨过分界线，只是平均净迁移为零（A、C 错）；D 错，气体粒子在常温下就快速运动。</p>
+<p>B. Gas particles are always in random motion and still cross any boundary after the concentration is uniform, but the net transfer of particles is zero on average (so A and C are wrong). D is wrong: gas particles move rapidly at room temperature.</p>
+</details>
+
+<p><strong>易错：</strong> 「浓度梯度越大，单个粒子跑得越快」——错。梯度大只让单位时间的净迁移变大，粒子的平均速率由温度决定。</p>
+<p><strong>一句话小结。</strong> 温度决定粒子跑多快，梯度决定净迁移有多大，平均自由程描述两次碰撞之间走多远。</p>
+<hr />
+<h2 id="16-fundamental-assumptions-of-the-theory">1.6 理论的基本假设 (Fundamental Assumptions of the Theory)<a class="headerlink" href="#16-fundamental-assumptions-of-the-theory" title="Permanent link">&para;</a></h2>
+<p><em>考纲 无独立条款：动能粒子理论的基本假设，作为 1.1.1 / 1.1.2（Core）与 1.1.5 / 1.1.6（Supplement）、1.2.1（Core）的解释基础</em></p>
+<p><strong>引入。</strong> 前面几节你一再用到「粒子在动」「粒子之间有吸引」这些话。这些说法本身就是一套模型的前提：模型立得住，解释才站得住。它们一共有五条。</p>
+<p><strong>直觉。</strong> 一套模型不必说完世界的一切，只要「够用」：能解释三态、相变和扩散。失效点：粒子被压得非常近时排斥会占优，但这不在描述三态所需范围内。</p>
+<p><strong>正式表述。</strong> 动能粒子理论（kinetic particle theory）使用以下五条假设描述物质。</p>
+<p><strong>拆开讲（五条假设）。</strong></p>
+<ol>
+<li><strong>物质由大量微小粒子组成。</strong> 粒子可以是原子、分子或离子。Matter is made of tiny particles, which can be atoms, molecules or ions.</li>
+<li><strong>粒子始终在运动。</strong> 固态粒子在固定位置附近振动，液态和气态粒子能从一处移到另一处。Particles in a solid vibrate about fixed positions. Particles in liquids and gases can move from place to place.</li>
+<li><strong>粒子之间可有吸引。</strong> 简化模型中，吸引通常随间距增大而减弱，有助于解释物态和相变。Particles can attract each other. The attraction generally weakens with separation in the course model.</li>
+<li><strong>升温时平均动能增大。</strong> 在同一物态内升温时，粒子的运动变得更剧烈。Heating within one state increases the particles' average kinetic energy.</li>
+<li><strong>粒子之间有空隙。</strong> 气态粒子的间距比固态和液态粒子大得多。Particles in gases are much farther apart than those in solids and liquids.</li>
+</ol>
+<p><strong>选读／Optional model detail.</strong> 若把粒子推得非常近，排斥可占优；这不是三态作答必背的力程结论。At sufficiently small separation repulsion can dominate; the range and balance of forces are not required for a description of the three states.</p>
+<p><strong>自测（本节的例题）.</strong> 「气体能被压缩」「液体几乎不可压缩」这两件事分别用到上面哪一条假设？</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>都用到第 5 条：粒子之间有空隙。气体粒子间距远大于液体，所以气体压缩时体积大幅减小，而液体粒子已经靠得很近，几乎无法再压。</p>
+</details>
+
+<p><strong>易错：</strong> 把第 4 条说成「温度就是动能」——错。第 4 条只建立一条对应关系：同一物态内升温，粒子的平均动能增大。</p>
+<p><strong>一句话小结。</strong> 五条假设给出一套「够用的模型」：粒子小、在动、会吸引、随温度更剧烈、彼此有空隙。</p>
+<h2 id="17-comparison-of-particle-behavior-in-each-state">1.7 各状态下的粒子行为对比 (Comparison of Particle Behavior in Each State)<a class="headerlink" href="#17-comparison-of-particle-behavior-in-each-state" title="Permanent link">&para;</a></h2>
+<p><em>考纲 1.1.1 / 1.1.2（Core）</em></p>
+<p><strong>引入。</strong> 考试不会问你背了哪句话，而是给你一张只填了一半的表，要你把六个空格补齐。要把这张表一次写对，就得知道每个空格的「考纲用词」。</p>
+<p><strong>直觉。</strong> 三列就是三种物态的「身份证」；答题宁可用最简单的词 <code>touching</code>、<code>apart</code>、<code>uniform</code>、<code>vibrate</code>、<code>random</code>，也不要用优美的长句。</p>
+<p><strong>拆开讲（表）。</strong></p>
+<table>
+<thead>
+<tr>
+<th>特征 Feature</th>
+<th>固态 Solid</th>
+<th>液态 Liquid</th>
+<th>气态 Gas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>粒子间距 separation</td>
+<td>彼此靠近 Close together</td>
+<td>彼此靠近（MS：<code>touching</code>）</td>
+<td>相距很远（MS：<code>apart</code>）</td>
+</tr>
+<tr>
+<td>粒子排列 arrangement</td>
+<td>简化模型中规则排列（MS：<code>uniform</code>）</td>
+<td>不保持固定规则排列（MS：<code>random</code>）</td>
+<td>随机分布 Randomly distributed</td>
+</tr>
+<tr>
+<td>粒子运动 motion</td>
+<td>在固定位置附近振动（MS：<code>vibrate</code>）</td>
+<td>随机运动，可相互滑过（MS：<code>random</code>）</td>
+<td>快速随机运动 Fast random motion</td>
+</tr>
+<tr>
+<td>吸引力的作用 Role of attractions</td>
+<td>使粒子保持在固定位置附近</td>
+<td>使粒子保持靠近，同时仍能相互移动</td>
+<td>简单气体模型中影响很小</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>2025 年 10/11 月 Paper 42（<code>0620_w25_qp_42</code>）第 1(a) 题给出部分已填的表格，要求补齐粒子间距、排列和运动三列中的六个空格，共 3 分；第 1(b) 题要求命名物理变化（melting、condensing／condensation、dissolving）。评分标准（<code>0620_w25_ms_42</code>）对六个空格使用的原词是：固态排列 <code>uniform</code>、固态运动 <code>vibrate</code>；液态间距 <code>touching</code>、液态排列 <code>random</code>、液态运动 <code>random</code>；气态间距 <code>apart</code>。表中 <code>Regular in the model</code>、<code>Close together</code>、<code>Far apart</code> 等为描述性同义词，答题时优先使用上述 MS 原词。</p>
+</blockquote>
+<p><strong>自测（本节的例题）.</strong> 只用表格里的词填空：气态粒子的间距是＿＿；固态粒子的排列是＿＿；液态粒子的运动是＿＿。三格共 3 分，你会怎样写？</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>apart；uniform；random。三格各 1 分，均使用评分标准原词。</p>
+</details>
+
+<p><strong>易错：</strong> 写了 <code>far apart</code>、<code>very close</code> 这类描述性说法后就不再补充 MS 原词。评分标准对这类描述性同义词只是「可接受」，答题时优先写 <code>apart</code>、<code>touching</code>。</p>
+<p><strong>一句话小结。</strong> 三态对比表是三列填三格：间距、排列、运动，答题用短词。</p>
+<h2 id="18-application-of-the-theoryexplaining-macroscopic-phenomena">1.8 理论的应用——解释宏观现象 (Application of the Theory—Explaining Macroscopic Phenomena)<a class="headerlink" href="#18-application-of-the-theoryexplaining-macroscopic-phenomena" title="Permanent link">&para;</a></h2>
+<p><em>考纲 1.1.1 / 1.1.2（Core）</em></p>
+<p><strong>引入。</strong> 现在把模型拿回来用：你能看到的每一条宏观性质，都能翻回粒子层面的一句话。</p>
+<p><strong>直觉。</strong> 答题时把「为什么」翻译成「粒子能不能换位」「粒子能不能离开原位」「粒子有没有空隙」，答案就出来了。</p>
+<h3 id="_2">为什么固体有固定形状？<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.1.1 / 1.1.2（Core）</em></p>
+<p>固体粒子被周围粒子束缚在固定位置附近，因而保持形状。Attractions hold particles near fixed positions, so the solid maintains a fixed shape.</p>
+<p><strong>自测.</strong> 金属块砸下去会变形，为什么不砸的时候它不自己变形？</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>不施加外力时，粒子间的吸引把它们拉在固定位置附近（只能振动、不能换位），所以形状不变；外力足够大时粒子会被迫换位（见 Topic 9 的金属结构）。</p>
+</details>
+
+<h3 id="_3">为什么液体能流动？<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.1.1 / 1.1.2（Core）</em></p>
+<p>液体粒子的动能足以部分克服粒子间的吸引，使粒子能够彼此滑动并在相邻粒子之间移动；但吸引仍然足够强，使粒子不会飞散（因此体积保持不变）。The kinetic energy of liquid particles is sufficient to partially overcome attractive forces, allowing particles to slide and move among neighboring particles. However, attractive forces are still strong enough to prevent particles from flying apart (maintaining constant volume).</p>
+<p><strong>自测.</strong> 这句话里有两个「足够」：一个说「足以滑动」，一个说「足以不飞散」。两者说的是同一个力吗？</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>说的是同一件事的两面：粒子的动能大到足以让粒子彼此滑动，但还不够大到让粒子彻底脱离吸引而飞散，所以能流动、体积却不变。</p>
+</details>
+
+<h3 id="_4">为什么气体能充满容器？<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<p><em>考纲 1.1.1 / 1.1.2（Core）</em></p>
+<p>气体粒子在可到达的空间中自由运动，并不断碰撞容器壁产生压强。Gas particles move freely through the available space. Their continuous collisions with the container walls produce gas pressure.</p>
+<p><strong>自测.</strong> 如果气体粒子不再撞容器壁，气体会怎样？</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>气体对容器壁的压强将消失；而实际上粒子一直在随机运动并撞壁，所以气体总能充满容器并对壁施压。</p>
+</details>
+
+<p><strong>易错：</strong> 用「粒子想跑出去」解释充满容器——错。气体充满容器不是有方向的选择，而是粒子在可到达空间里随机运动、不断撞壁的结果。</p>
+<p><strong>一句话小结。</strong> 宏观三问都能回到一句话：吸引按住了谁，动能放走了谁。</p>
+<h2 id="19-microscopic-mechanism-of-evaporation">1.9 蒸发的微观机制 (Microscopic Mechanism of Evaporation)<a class="headerlink" href="#19-microscopic-mechanism-of-evaporation" title="Permanent link">&para;</a></h2>
+<p><em>考纲 1.1.3（Core，蒸发）+ 1.1.5（Supplement，蒸发的粒子解释）</em></p>
+<p><strong>引入。</strong> 液面上的粒子都在动，为什么只有一部分能离开？离开的又是哪些？</p>
+<p><strong>直觉。</strong> 液体里每个粒子动能不同，最靠外、动能最高的最容易挣脱吸引跑到气相；跑掉的是跑得快的，剩下的平均就慢了。失效点：蒸发不需要达到沸点。</p>
+<p><strong>正式表述。</strong> 液面上动能较高的粒子较容易克服吸引进入气相。若周围供热来不及补回，剩余液体平均动能减小，液体就会降温。</p>
+<p>Particles with more kinetic energy at the surface are more likely to escape into the gas. Without enough replacement energy, the liquid left behind can cool.</p>
+<p><strong>拆开讲。</strong> 影响净蒸发的因素（选读应用，不背因素清单）：其他条件相同时，升温或增大液面面积可加快净蒸发。气流带走表面附近的蒸气，会减少粒子返回；对水而言，较潮湿的空气有利于水分子返回，净蒸发往往较慢。</p>
+<p><strong>Optional application.</strong> With other conditions fixed, warming or a larger exposed surface can increase net evaporation. Moving air removes nearby vapour; for water, more humid air allows more particles to return and can slow net evaporation.</p>
+<p><strong>考纲边界。</strong> 蒸发本身有条款：1.1.3（Core）把 evaporating 列为物态变化之一，1.1.5（Supplement）要求用动能粒子理论解释物态变化——「蒸发是什么、为什么」要考。「哪些因素让蒸发变快」没有条款，考纲里找不到任何一条学习目标对应它；而「表面积」在整份考纲里只出现在 6.2 反应速率（6.2.1(c) Core / 6.2.6(c) Supplement，改变固体的表面积），不在 Topic 1。所以因素清单一律选读。</p>
+<p><strong>Syllabus boundary.</strong> Evaporation itself is examined: 1.1.3 (Core) lists evaporating among the changes of state, and 1.1.5 (Supplement) asks you to explain changes of state in terms of kinetic particle theory—so "what evaporation is and why it happens" must be known. "What makes evaporation faster" has no clause, and no learning outcome corresponds to it; "surface area" appears in the syllabus only in 6.2 rate of reaction (6.2.1(c) Core / 6.2.6(c) Supplement, changing the surface area of solids), not in Topic 1. The factor list is therefore optional throughout.</p>
+<p><strong>自测（本节的例题）.</strong> 为什么把湿衣服晾在有风的地方干得更快？</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>有风时，表面附近的蒸气被带走，返回液面的水分子减少，净蒸发加快；同时较干燥的空气也不利于水分子返回。</p>
+</details>
+
+<p><strong>易错：</strong> 说「蒸发需要达到沸点」——错。蒸发在低于沸点时也在液体表面进行，沸腾才需要达到沸点。</p>
+<p><strong>一句话小结。</strong> 蒸发的粒子解释：动能高的表面粒子跑掉，剩下的液体变冷。</p>
+<h2 id="110-evaporative-cooling-effect">1.10 蒸发冷却效应 (Evaporative Cooling Effect)<a class="headerlink" href="#110-evaporative-cooling-effect" title="Permanent link">&para;</a></h2>
+<p><em>考纲 1.1.3（Core）+ 1.1.5（Supplement）；选读应用</em></p>
+<p><strong>引入。</strong> 出汗后被风一吹会觉得更凉；往皮肤上擦一点酒精，凉感更明显。冷却从哪儿来？</p>
+<p><strong>直觉。</strong> 蒸发要带走动能高的粒子，剩下的液体能量少了、温度降了，而这份能量取自皮肤。失效点：凉感不是风在吹冷你，风只是加快了蒸发。</p>
+<p><strong>正式表述。</strong> <strong>选读实例。</strong> 汗液蒸发从皮肤吸收能量。同温、同风速下，较干燥的空气有利于净蒸发，从而增强冷却。<strong>Optional example.</strong> Evaporating sweat takes energy from skin. At the same air temperature and wind speed, drier air can favour net evaporation and allow more cooling.</p>
+<p><strong>考纲边界。</strong> 本节同 §1.9：条款只有 1.1.3（Core）与 1.1.5（Supplement），讲的是「蒸发」这一状态变化及其粒子解释；「干燥空气更凉」这一实例不在条款内，属选读。</p>
+<p><strong>Syllabus boundary.</strong> As in §1.9, the only clauses are 1.1.3 (Core) and 1.1.5 (Supplement), which cover the change of state "evaporation" and its particle explanation; the "drier air cools more" example is not in any clause and is optional.</p>
+<p><strong>自测（本节的例题）.</strong> 同样 30 °C 的两天，一天很干燥、一天很潮湿。哪一天出汗后更凉？为什么？</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>干燥的那天更凉。空气较干燥时，汗液表面附近的蒸气少，水分子返回的少，净蒸发更快，从皮肤带走的能量更多。</p>
+</details>
+
+<p><strong>易错：</strong> 把「蒸发吸热」和「蒸发一定使物体降温」混为一谈（若周围不断供热补回，温度可以不变）。</p>
+<p><strong>一句话小结。</strong> 蒸发冷却＝带走高动能粒子、从周围吸走能量。</p>
+<h2 id="111">1.11 答题模板（状态变化与扩散）<a class="headerlink" href="#111" title="Permanent link">&para;</a></h2>
+<p><em>考纲 1.1.1–1.1.4（Core）+ 1.1.5 / 1.1.6（Supplement）+ 1.2.1（Core）/ 1.2.2（Supplement）</em></p>
+<p>英文对照见独立英文版 §1.11。</p>
+<p><strong>引入。</strong> 这一节的句子都是已经判过分的答案：先把句子结构背下来，再用具体物质往里填。</p>
+<p><strong>直觉。</strong> 考官要听两层：能量去了哪里、什么保持不变。失效点：只背句子却不写物质的名字和状态，答不成本卷的题。</p>
+<p><strong>三个“状态核心结论”</strong></p>
+<ul>
+<li><strong>固态</strong>：在简化模型中粒子靠得近、排列规则，在固定位置附近振动；形状和体积固定。</li>
+<li><strong>液态</strong>：粒子靠得近、无固定规则排列，能相互滑过；体积固定，形状可变。</li>
+<li><strong>气态</strong>：粒子相距远、快速随机运动；气体能充满容器，没有固定体积或形状。</li>
+</ul>
+<p><strong>状态变化最重要的一句话</strong>
+纯物质在固定压强下熔化或沸腾时，吸收的能量用于<strong>克服粒子间作用力</strong>（增加势能），所以在熔化和沸腾时温度保持不变。</p>
+<p><strong>考题答法模板</strong></p>
+<ol>
+<li><strong>为什么纯物质在固定压强下熔化时温度不变？</strong>——输入的能量用于克服粒子间的吸引力、增加粒子势能，粒子的平均动能和温度保持不变。</li>
+<li><strong>为什么熔化/沸腾需要吸热？</strong>——能量用来克服粒子间吸引，使粒子重新排列或分离。</li>
+<li><strong>为什么液体能流动？</strong>——液体粒子的动能足以部分克服粒子间吸引，使粒子彼此滑动；但吸引仍足以防止粒子飞散，因此体积不变。</li>
+<li><strong>为什么气体能被压缩？</strong>——气体粒子之间有很大空隙。</li>
+<li><strong>为什么固定体积的气体压强随温度升高而增大？</strong>——粒子运动更快，碰撞容器壁更频繁、更猛烈。</li>
+<li><strong>为什么相对分子质量较小的气体扩散更快？</strong>——相同温度、压强与装置条件下，各气体粒子的平均平动动能相同，<span class="arithmatex">\(M_r\)</span> 较小的气体分子的平均速率较大，因此扩散得更快。</li>
+<li><strong>为什么 NH₃ 与 HCl 的白烟偏向 HCl 一侧？</strong>——NH₃（<span class="arithmatex">\(M_r=17\)</span>）比 HCl（<span class="arithmatex">\(M_r=36.5\)</span>）轻、跑得快，反应区更靠近较重的一侧。</li>
+<li><strong>Explain diffusion.</strong> <em>Particles move randomly, with net movement from higher to lower concentration.</em> 2025 年 10/11 月 Paper 42 第 1(c)(i) 题问气体为什么会扩散，答出粒子在运动即可得该题的 1 分。第 1(c)(ii) 题问同温下决定气体相对扩散速率的因素，答 <em>relative molecular mass</em>（相对分子质量）。</li>
+<li><strong>Deduce the state at the given temperature and pressure.</strong> 先写物态，再比较给定温度与熔点、沸点。如果纯物质恰处于相变温度，要看过程或观察信息；不能只凭等温值断定是全固态、全液态或全气态。</li>
+</ol>
+<p><strong>最容易混淆的两点</strong></p>
+<ul>
+<li><strong>蒸发 vs 沸腾</strong>：只要存在液态部分，其表面就可能发生蒸发；沸腾在液体内部、只在沸点发生。</li>
+<li><strong>白烟不是水蒸气</strong>：白烟是反应生成的 NH₄Cl 固体微粒。</li>
+</ul>
+<p><strong>一页背诵版</strong>
+固体粒子靠得近，简化模型中排列规则，在固定位置附近振动。液体粒子靠得近，能相互滑过。气体粒子相距远，在可到达的空间里随机运动。纯物质在固定压强下熔化或沸腾时，吸收的能量用于克服粒子间吸引，温度不变。气体量一定时，恒压升温使体积增大，恒温加压使体积减小。粒子随机运动使物质由高浓度处向低浓度处净扩散。同温、其他条件相近时，相对分子质量较小的气体扩散较快。</p>
+<p><strong>自测｜用模板把三句话说完（本节的例题）。</strong> 请说出并写出英文句：(a) 为什么纯物质熔化时温度不变？(b) 为什么气体能被压缩？(c) 为什么 <span class="arithmatex">\(M_r\)</span> 较小的气体扩散更快？</p>
+<p><strong>思路。</strong> 三道题分别对应模板 1、4、6：先认出它问的是「能量去了哪里」还是「粒子之间有没有空隙」，再套句子。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>(a) 输入的能量用于克服粒子间的吸引力、增加粒子势能，粒子的平均动能和温度保持不变。(b) 气体粒子之间有很大空隙。(c) 相同温度、压强与装置条件下，各气体粒子的平均平动动能相同，$M_r$ 较小的气体分子的平均速率较大，因此扩散得更快。</p>
+</details>
+
+<p><strong>易错：</strong> 模板里的句子只写一半。「Why is the temperature constant during melting?」的标准答法必须同时出现「能量用于克服吸引」和「平均动能（温度）不变」两层，缺一层就拿不全分。</p>
+<p><strong>一句话小结。</strong> 模板是「已经验证过的句子」，背下来的是句子结构，答题时再代入具体物质。</p>
+<h2 id="paper-2-paper-4-question-types">Paper 2 / Paper 4 题型对照 (Question Types)<a class="headerlink" href="#paper-2-paper-4-question-types" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>Paper 2 和 Paper 4 均为 Extended。Core 和 Supplement 标记对应 0620（2026–2028）考纲内容。下表按本笔记所收真题库核验（Paper 2 六套、Paper 4 十七套；另见文末 P3 说明）；“本库未见”只表示本库范围内未检索到，不代表从未考过。用下表练习识别题目要求及组织答案。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Paper 2（选择题）</th>
+<th>Paper 4（结构题）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>比较给定温度与熔点、沸点判断物态（Core 1.1.1–3；本库 P2 见 <code>0620_w24_qp_22</code> Q1）。由已知物态反推熔点/沸点范围：本库 P2 未见</td>
+<td>描述三态中粒子的间隔、排列与运动（Core 1.1.2；本库 P4 见 <code>0620_w25_qp_42</code> Q1(a)，MS 用词如固态排列 <code>uniform</code>、固态运动 <code>vibrate</code>）。同题 Q1(b) 命名物理变化（melting、condensing／condensation 属 Core 1.1.3；dissolving 属 Core 6.1.1）</td>
+</tr>
+<tr>
+<td>从粒子排列、运动或相变中的间距与能量变化判断物态或相变（Core 1.1.2–3；本库 P2 见 <code>0620_s26_qp_22</code> Q1、<code>0620_s24_qp_21</code> Q2、<code>0620_s26_qp_21</code> Q2）。“等体积内粒子数变化”本库 P2 未见</td>
+<td>用粒子间的吸引、间隔和能量变化解释相变；纯物质在定压沸腾的平台上吸收能量、平均动能保持不变（Supplement 1.1.5）。本库 P4 未见直接对应题（<code>0620_w25_qp_42</code> Q1(a)(b) 只补表和命名变化）</td>
+</tr>
+<tr>
+<td>先标在加热还是冷却、开始的物态与温度，再认平台（Supplement 1.1.5；本库 P2 见 <code>0620_s25_qp_22</code> Q2）。“单平台”冷却本库 P2 未见（§1.3.C 的冷却自测为自拟数据）</td>
+<td>解释斜段和平台各是什么物态、能量如何转移；平台上可两相共存，不能仅凭读数判断转变已完成（Supplement 1.1.5）。本库 P4 未见对应题</td>
+</tr>
+<tr>
+<td>先找题设中的恒定条件，再判断温度改变时气体体积如何变化（Core 1.1.4；本库 P2 见 <code>0620_m26_qp_22</code> Q1、<code>0620_s24_qp_21</code> Q1）；用粒子运动、碰撞与平均动能解释气体压强或体积的变化（Supplement 1.1.6；本库 P2 见 <code>0620_w24_qp_22</code> Q2、<code>0620_s26_qp_21</code> Q3、<code>0620_s26_qp_22</code> Q2）。“压强→体积”的直接题本库 P2 未见</td>
+<td>用粒子运动和间隔解释体积变化，例如定压升温时气体膨胀、粒子平均间距增大（Supplement 1.1.6；涉及 Core 1.1.4 的趋势）。本库 P4 未见对应题</td>
+</tr>
+<tr>
+<td>按相同条件下的 <span class="arithmatex">\(M_r\)</span> 比较气体扩散速率（Supplement 1.2.2；本库 P2 见 <code>0620_m26_qp_22</code> Q2、<code>0620_s24_qp_21</code> Q3）。“净扩散方向”本库 P2 未见</td>
+<td>用粒子运动说明气体为什么会扩散（Core 1.2.1；<code>0620_w25_qp_42</code> Q1(c)(i) MS：<code>motion / movement of particles</code>，1 分）；说出同温下决定气体相对扩散速率的因素（Supplement 1.2.2；Q1(c)(ii) MS：<code>relative molecular mass</code>，1 分）。MS 未要求这两个设问写“随机运动”或“高→低浓度”；该解释性给分点见 P3 说明</td>
+</tr>
+<tr>
+<td>判断物理变化还是化学变化（Core 6.1.1；完整讲解见 Topic 6 §6.1；本库 P2 未见直接题）</td>
+<td>描述物理变化与化学变化的区别（Core 6.1.1；正文见 Topic 6 §6.1）；本库 P4 未见直接题</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>P3 说明（Core 1.2.1）。</strong> 本表只列 Paper 2 / Paper 4；本库 Paper 3 仅有一套 <code>0620_s24_qp_31</code>，其中 Q6(f) 为 3 分扩散题，评分标准 <code>0620_s24_ms_31</code> 的给分点包括 diffusion、粒子运动／碰撞／迁移、随机运动／各方向、粒子扩散混合、到达滤纸、从较高浓度向较低浓度。本库无 Paper 1 / Paper 5 套题，所收 Paper 6 真题中未见 Topic 1 题；Paper 6 相关实验技能练习见 <code>IG_CAIE_CHEMISTRY_P6_MOCK_cn.md</code> 的附加练习（冷却曲线与扩散）。</p>
+</blockquote>
+<hr />
+<h2 id="_5">总结性思考<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<p>States of Matter 这一主题虽然看似基础，但其所涵盖的<strong>动能粒子理论</strong>是理解化学乃至整个物理科学中<strong>热力学、统计力学和动力学</strong>的基础。从微观粒子的运动到宏观性质的涌现，从简单的相变到复杂的临界现象，物质状态这一主题为后续所有化学原理的学习奠定了<strong>直觉基础</strong>和<strong>概念框架</strong>。</p>
+<p>理解这些原理时，最重要的是建立<strong>微观—宏观联系</strong>的思维方式：任何一个宏观现象背后，都有确定的微观粒子行为作为支撑。掌握了这种思维方式，化学就不再是一堆需要死记硬背的孤立事实，而是一个逻辑自洽、层层递进的<strong>知识体系</strong>。</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href=".." class="md-footer__link md-footer__link--prev" aria-label="上一页: 首页">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                首页
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../topic2/" class="md-footer__link md-footer__link--next" aria-label="下一页: Topic 2 · 原子、元素与化合物">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                Topic 2 · 原子、元素与化合物
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Leo Yang · Licensed under CC BY-NC-SA 4.0
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "navigation.tracking", "search.suggest", "search.highlight", "content.code.copy", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/js/mathjax-config.js" defer></script>
+      
+        <script src="../assets/vendor/mathjax/tex-svg.js" defer></script>
+      
+    
+  </body>
+</html>

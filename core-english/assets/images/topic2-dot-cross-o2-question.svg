@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 152" width="360" height="228" role="img" aria-labelledby="title">
+  <title id="title">Two empty, overlapping outer shells for an O₂ molecule</title>
+  <rect width="240" height="152" rx="8" fill="#fff"/>
+  <g fill="none" stroke="#354b56" stroke-width="1.5">
+    <circle cx="80" cy="76" r="56"/>
+    <circle cx="160" cy="76" r="56"/>
+  </g>
+  <g fill="#172c35" font-family="sans-serif" font-size="20" text-anchor="middle">
+    <text x="79" y="83">O</text>
+    <text x="161" y="83">O</text>
+  </g>
+</svg>

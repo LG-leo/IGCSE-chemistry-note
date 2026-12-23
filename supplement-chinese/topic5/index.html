@@ -1,0 +1,3226 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="上面「本章导读」中的学习路线就是阅读顺序：先 Core（5.1.1–5.1.3），再 Supplement 的焓变与活化能（5.1.4–5.1.6），最后键能计算（5.1.7–5.1.8）。">
+      
+      
+        <meta name="author" content="Leo Yang (LG-leo)">
+      
+      
+        <link rel="canonical" href="https://lg-leo.github.io/IGCSE-chemistry-note/supplement-chinese/topic5/">
+      
+      
+        <link rel="prev" href="../topic4/">
+      
+      
+        <link rel="next" href="../topic6/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>TOPIC 5: Chemical Energetics — 化学能量学（从零讲起 · 完整版） - IGCSE Chemistry 0620 · Supplement 完整版（中文）</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="keywords" content="IGCSE Chemistry, 0620, IGCSE 0620 notes, chemistry notes, CAIE chemistry, states of matter, stoichiometry, electrolysis, organic chemistry, periodic table, Paper 4, Paper 6, free IGCSE notes, 化学笔记, 0620 笔记, 中英双语">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IGCSE Chemistry 0620 · Supplement 完整版（中文）">
+  <meta property="og:title" content="Topic 5 · 化学能量学 · IGCSE Chemistry 0620 · Supplement 完整版（中文）">
+  <meta property="og:description" content="上面「本章导读」中的学习路线就是阅读顺序：先 Core（5.1.1–5.1.3），再 Supplement 的焓变与活化能（5.1.4–5.1.6），最后键能计算（5.1.7–5.1.8）。">
+  <meta property="og:url" content="https://lg-leo.github.io/IGCSE-chemistry-note/supplement-chinese/topic5/">
+  <meta name="twitter:card" content="summary">
+  <style>
+    /* 顶部版本切换条：Core / Supplement × 中文 / English
+       始终位于页头之上，窄屏自动换行，不会像横向 tab 那样被截断。 */
+    .md-banner .edition-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: .35rem .5rem;
+      font-size: .7rem;
+      line-height: 1.25;
+      text-align: center;
+    }
+    .md-banner .edition-bar__label {
+      opacity: .72;
+      letter-spacing: .02em;
+      white-space: nowrap;
+    }
+    .md-banner .edition-bar__group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .3rem;
+    }
+    .md-banner .edition-bar__item {
+      display: inline-flex;
+      align-items: center;
+      padding: .18rem .62rem;
+      border: 1px solid currentColor;
+      border-radius: 999px;
+      color: inherit;
+      text-decoration: none;
+      white-space: nowrap;
+      opacity: .92;
+      transition: background-color .15s, color .15s, border-color .15s, opacity .15s;
+    }
+    .md-banner .edition-bar__item:hover,
+    .md-banner .edition-bar__item:focus-visible {
+      background: rgba(255, 255, 255, .16);
+      opacity: 1;
+    }
+    .md-banner .edition-bar__item--current {
+      background: var(--md-footer-fg-color);
+      border-color: transparent;
+      color: var(--md-footer-bg-color);
+      font-weight: 600;
+      opacity: 1;
+    }
+    @media screen and (max-width: 480px) {
+      .md-banner .edition-bar__label { display: none; }
+      .md-banner .edition-bar { font-size: .66rem; gap: .25rem; }
+      .md-banner .edition-bar__item { padding: .16rem .5rem; }
+    }
+
+    /* 版本首页：12 个主题的紧凑入口网格（替代又高又长的大卡片） */
+    .md-typeset .topic-grid ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+      gap: .55rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .md-typeset .topic-grid li { margin: 0; }
+    .md-typeset .topic-grid a {
+      display: flex;
+      align-items: center;
+      height: 100%;
+      padding: .7rem .85rem;
+      border: 1px solid var(--md-default-fg-color--lightest);
+      border-radius: .55rem;
+      background: var(--md-default-bg-color);
+      color: var(--md-default-fg-color);
+      font-weight: 600;
+      line-height: 1.4;
+      text-decoration: none;
+      transition: border-color .15s, color .15s, box-shadow .15s, transform .15s;
+    }
+    .md-typeset .topic-grid a:hover,
+    .md-typeset .topic-grid a:focus-visible {
+      border-color: var(--md-primary-fg-color);
+      color: var(--md-primary-fg-color);
+      box-shadow: 0 .15rem .5rem rgba(0, 0, 0, .08);
+      transform: translateY(-1px);
+    }
+  </style>
+
+  <link rel="alternate" hreflang="zh-Hans" href="https://lg-leo.github.io/IGCSE-chemistry-note/supplement-chinese/topic5/">
+<link rel="alternate" hreflang="en" href="https://lg-leo.github.io/IGCSE-chemistry-note/supplement-english/topic5/">
+<link rel="alternate" hreflang="x-default" href="https://lg-leo.github.io/IGCSE-chemistry-note/supplement-english/topic5/">
+</head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#cambridge-igcse-chemistry-0620" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+        <aside class="md-banner">
+          <div class="md-banner__inner md-grid md-typeset">
+            
+            
+  
+  <nav class="edition-bar" aria-label="版本切换 / Switch edition">
+    <span class="edition-bar__label">版本 / Edition</span>
+    <span class="edition-bar__group">
+      
+        
+          <a class="edition-bar__item" href="../../core-chinese/topic5/">Core 中文</a>
+        
+      
+        
+          <span class="edition-bar__item edition-bar__item--current" aria-current="true">Supplement 中文</span>
+        
+      
+        
+          <a class="edition-bar__item" href="../../core-english/topic5/">Core English</a>
+        
+      
+        
+          <a class="edition-bar__item" href="../../supplement-english/topic5/">Supplement English</a>
+        
+      
+    </span>
+  </nav>
+
+          </div>
+          
+        </aside>
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href=".." title="IGCSE Chemistry 0620 · Supplement 完整版（中文）" class="md-header__button md-logo" aria-label="IGCSE Chemistry 0620 · Supplement 完整版（中文）" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IGCSE Chemistry 0620 · Supplement 完整版（中文）
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              TOPIC 5: Chemical Energetics — 化学能量学（从零讲起 · 完整版）
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/LG-leo/IGCSE-chemistry-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/IGCSE-chemistry-note
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../topic1/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Supplement 主题笔记
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../ao2/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  框架与速查
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../extras/overview-cn/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  备考专项
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="IGCSE Chemistry 0620 · Supplement 完整版（中文）" class="md-nav__button md-logo" aria-label="IGCSE Chemistry 0620 · Supplement 完整版（中文）" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    IGCSE Chemistry 0620 · Supplement 完整版（中文）
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/LG-leo/IGCSE-chemistry-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/IGCSE-chemistry-note
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Supplement 主题笔记
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Supplement 主题笔记
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 1 · 物质状态
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 2 · 原子、元素与化合物
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 3 · 化学计量学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 4 · 电化学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 5 · 化学能量学
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 5 · 化学能量学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#cambridge-igcse-chemistry-0620" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cambridge IGCSE Chemistry 0620 — 从零讲起的化学教材（完整版）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        本章导读
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        学习顺序
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#51-the-nature-of-energy-in-chemical-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 能量的本质与化学反应中的能量转化 (The Nature of Energy in Chemical Reactions)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.1 能量的本质与化学反应中的能量转化 (The Nature of Energy in Chemical Reactions)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#511-chemical-energy-potential-energy-hidden-in-chemical-bonds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1.1 化学能：隐藏于化学键中的势能 (Chemical Energy: Potential Energy Hidden in Chemical Bonds)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#52-enthalpy-and-enthalpy-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 焓与焓变（Enthalpy and Enthalpy Change）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.2 焓与焓变（Enthalpy and Enthalpy Change）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#521-mathematical-expression-and-sign-convention-for-enthalpy-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2.1 焓变的数学表达与符号约定 (Mathematical Expression and Sign Convention for Enthalpy Change)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#53-reaction-pathway-diagrams" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 反应途径图（Reaction Pathway Diagrams）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.3 反应途径图（Reaction Pathway Diagrams）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#531-physical-meaning-of-the-reaction-coordinate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3.1 反应坐标的物理意义 (Physical Meaning of the Reaction Coordinate)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#532-energy-diagram-for-exothermic-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3.2 放热反应的能量图 (Energy Diagram for Exothermic Reactions)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#533-energy-diagram-for-endothermic-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3.3 吸热反应的能量图 (Energy Diagram for Endothermic Reactions)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#54-activation-energy-activation-energy-the-energy-threshold-for-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 活化能（Activation Energy）—— 反应发生的能量门槛 (Activation Energy — The Energy Threshold for Reactions)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.4 活化能（Activation Energy）—— 反应发生的能量门槛 (Activation Energy — The Energy Threshold for Reactions)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#541-the-essential-definition-of-activation-energy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4.1 活化能的本质定义 (The Essential Definition of Activation Energy)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#542-why-is-activation-energy-necessary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4.2 为什么需要活化能？ (Why is Activation Energy Necessary?)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#543-the-relationship-between-catalysts-and-activation-energy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4.3 催化剂与活化能的关系 (The Relationship Between Catalysts and Activation Energy)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#55-bond-energies-and-enthalpy-change-bond-energies-and-the-microscopic-explanation-of-enthalpy-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5 键能与焓变的微观解释（Bond Energies and Enthalpy Change） (Bond Energies and the Microscopic Explanation of Enthalpy Change)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.5 键能与焓变的微观解释（Bond Energies and Enthalpy Change） (Bond Energies and the Microscopic Explanation of Enthalpy Change)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#551-the-concept-of-bond-energy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5.1 键能的概念 (The Concept of Bond Energy)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#552-mean-bond-enthalpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5.2 平均键能（Mean Bond Enthalpy）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#553-the-energy-balance-of-bond-breaking-and-bond-formation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5.3 断键与成键的能量平衡 (The Energy Balance of Bond Breaking and Bond Formation)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#554-the-net-enthalpy-change-formula-for-chemical-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5.4 化学反应的净焓变公式 (The Net Enthalpy Change Formula for Chemical Reactions)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#555-understanding-the-formula-through-physical-intuition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5.5 通过具体示例理解公式的物理直觉 (Understanding the Formula Through Physical Intuition)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#56-the-macroscopic-impact-and-applications-of-energy-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.6 选读 · 能量变化的应用 (The Macroscopic Impact and Applications of Energy Change)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.6 选读 · 能量变化的应用 (The Macroscopic Impact and Applications of Energy Change)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#561-practical-significance-of-exothermic-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.6.1 放热反应的实际意义 (Practical Significance of Exothermic Reactions)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#562-practical-significance-of-endothermic-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.6.2 吸热反应的实际意义 (Practical Significance of Endothermic Reactions)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paper-2-paper-4-question-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paper 2 / Paper 4 题型对照 (Question Types)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#57-summary-the-core-conceptual-framework-of-chemical-energetics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.7 总结：化学能量学的核心思想框架 (Summary: The Core Conceptual Framework of Chemical Energetics)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.7 总结：化学能量学的核心思想框架 (Summary: The Core Conceptual Framework of Chemical Energetics)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第一层：现象层（观察与描述）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第二层：微观层（解释与机制）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第三层：动力学层（速率与障碍）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 6 · 化学反应
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 7 · 酸、碱与盐
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 8 · 元素周期表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic9/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 9 · 金属
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 10 · 环境化学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 11 · 有机化学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic 12 · 实验技术与化学分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    框架与速查
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    框架与速查
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ao2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AO2 跨主题框架
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../handbook/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    考试速查手册
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    备考专项
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    备考专项
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    考纲与总览
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    考纲与总览
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/overview-cn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    考纲总览 · 全书框架（中文）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/condensed-cn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    考纲浓缩版（中文）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/key-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    考点总清单（双语）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/periodic-table/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    元素周期表（考点版） / Periodic table (exam)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    专项训练
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    专项训练
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/mcq-traps-cn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    选择题陷阱 56 题（中文）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/organic-deduction-cn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    有机推断专项（中文）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/p6-mock-cn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Paper 6 模拟卷（中文）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/p2-p4-question-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Paper 2 / Paper 4 题型地图（按主题）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/ao2-exam-cn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AO2 综合题框架（中文）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    答题语言
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    答题语言
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extras/exam-language/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    答题语言 · 命令词与模板（双语）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#cambridge-igcse-chemistry-0620" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cambridge IGCSE Chemistry 0620 — 从零讲起的化学教材（完整版）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        本章导读
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        学习顺序
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#51-the-nature-of-energy-in-chemical-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 能量的本质与化学反应中的能量转化 (The Nature of Energy in Chemical Reactions)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.1 能量的本质与化学反应中的能量转化 (The Nature of Energy in Chemical Reactions)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#511-chemical-energy-potential-energy-hidden-in-chemical-bonds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1.1 化学能：隐藏于化学键中的势能 (Chemical Energy: Potential Energy Hidden in Chemical Bonds)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#52-enthalpy-and-enthalpy-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 焓与焓变（Enthalpy and Enthalpy Change）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.2 焓与焓变（Enthalpy and Enthalpy Change）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#521-mathematical-expression-and-sign-convention-for-enthalpy-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2.1 焓变的数学表达与符号约定 (Mathematical Expression and Sign Convention for Enthalpy Change)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#53-reaction-pathway-diagrams" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 反应途径图（Reaction Pathway Diagrams）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.3 反应途径图（Reaction Pathway Diagrams）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#531-physical-meaning-of-the-reaction-coordinate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3.1 反应坐标的物理意义 (Physical Meaning of the Reaction Coordinate)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#532-energy-diagram-for-exothermic-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3.2 放热反应的能量图 (Energy Diagram for Exothermic Reactions)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#533-energy-diagram-for-endothermic-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3.3 吸热反应的能量图 (Energy Diagram for Endothermic Reactions)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#54-activation-energy-activation-energy-the-energy-threshold-for-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 活化能（Activation Energy）—— 反应发生的能量门槛 (Activation Energy — The Energy Threshold for Reactions)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.4 活化能（Activation Energy）—— 反应发生的能量门槛 (Activation Energy — The Energy Threshold for Reactions)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#541-the-essential-definition-of-activation-energy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4.1 活化能的本质定义 (The Essential Definition of Activation Energy)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#542-why-is-activation-energy-necessary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4.2 为什么需要活化能？ (Why is Activation Energy Necessary?)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#543-the-relationship-between-catalysts-and-activation-energy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4.3 催化剂与活化能的关系 (The Relationship Between Catalysts and Activation Energy)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#55-bond-energies-and-enthalpy-change-bond-energies-and-the-microscopic-explanation-of-enthalpy-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5 键能与焓变的微观解释（Bond Energies and Enthalpy Change） (Bond Energies and the Microscopic Explanation of Enthalpy Change)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.5 键能与焓变的微观解释（Bond Energies and Enthalpy Change） (Bond Energies and the Microscopic Explanation of Enthalpy Change)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#551-the-concept-of-bond-energy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5.1 键能的概念 (The Concept of Bond Energy)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#552-mean-bond-enthalpy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5.2 平均键能（Mean Bond Enthalpy）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#553-the-energy-balance-of-bond-breaking-and-bond-formation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5.3 断键与成键的能量平衡 (The Energy Balance of Bond Breaking and Bond Formation)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#554-the-net-enthalpy-change-formula-for-chemical-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5.4 化学反应的净焓变公式 (The Net Enthalpy Change Formula for Chemical Reactions)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#555-understanding-the-formula-through-physical-intuition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5.5 通过具体示例理解公式的物理直觉 (Understanding the Formula Through Physical Intuition)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#56-the-macroscopic-impact-and-applications-of-energy-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.6 选读 · 能量变化的应用 (The Macroscopic Impact and Applications of Energy Change)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.6 选读 · 能量变化的应用 (The Macroscopic Impact and Applications of Energy Change)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#561-practical-significance-of-exothermic-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.6.1 放热反应的实际意义 (Practical Significance of Exothermic Reactions)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#562-practical-significance-of-endothermic-reactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.6.2 吸热反应的实际意义 (Practical Significance of Endothermic Reactions)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paper-2-paper-4-question-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paper 2 / Paper 4 题型对照 (Question Types)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#57-summary-the-core-conceptual-framework-of-chemical-energetics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.7 总结：化学能量学的核心思想框架 (Summary: The Core Conceptual Framework of Chemical Energetics)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.7 总结：化学能量学的核心思想框架 (Summary: The Core Conceptual Framework of Chemical Energetics)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第一层：现象层（观察与描述）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第二层：微观层（解释与机制）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第三层：动力学层（速率与障碍）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>Topic 5 · 化学能量学</h1>
+
+<h2 id="cambridge-igcse-chemistry-0620">Cambridge IGCSE Chemistry 0620 — 从零讲起的化学教材（完整版）<a class="headerlink" href="#cambridge-igcse-chemistry-0620" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p><strong>小节号与考纲条款对照：</strong> 本书的小节号是内部编号，按内容顺序编排，不一定等于考纲条款号；每节标题下的斜体标注也给出对应条款。Core 与 Supplement 的划分以 0620（2026–2028）考纲为准（Core 5.1.1–5.1.3；Supplement 5.1.4–5.1.8）。</p>
+<p>各小节对应的考纲条款见其标题下的斜体标注（Core 5.1.1–5.1.3，Supplement 5.1.4–5.1.8）。</p>
+</blockquote>
+<hr />
+<h2 id="_1">本章导读<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p><strong>这一章要回答的问题</strong></p>
+<ol>
+<li>温度计升高两格，是反应把热能给了环境，还是环境把热能给了反应？</li>
+<li>为什么放热反应的 <span class="arithmatex">\(\Delta H\)</span> 是负号？那个负号在数什么？</li>
+<li>途径图的曲线为什么先上后下？最高的那一点代表什么？</li>
+<li>放热反应明明放出能量，为什么不会立刻自己发生？</li>
+</ol>
+<p><strong>你需要的先修知识</strong></p>
+<ul>
+<li>会读温度计读数，会做加减乘除与比例运算。</li>
+<li>知道原子、离子、共价键与离子键（Topic 2）：化学键靠静电吸引把粒子连起来。</li>
+<li>知道反应物、生成物与配平方程（Topic 3）：系数是粒子数目之比。</li>
+</ul>
+<p><strong>学完这一章，你能做到</strong></p>
+<ul>
+<li>由温度升降判断放热或吸热，并说出热能的传递方向。</li>
+<li>给 <span class="arithmatex">\(\Delta H\)</span> 写对正负号与单位，并说明符号从哪儿来。</li>
+<li>画出并标注一张符合考纲要求的反应途径图。</li>
+<li>说出活化能的定义，并解释催化剂为什么能降低 <span class="arithmatex">\(E_a\)</span>。</li>
+</ul>
+<p><strong>学习路线</strong></p>
+<ol>
+<li><strong>5.1 → 5.1.1（Core）</strong>：用温度计判断吸放热，再打开「键里的能量」这个黑箱。</li>
+<li><strong>5.2.1（Supplement）</strong>：给能量记账——<span class="arithmatex">\(\Delta H\)</span> 的定义、正负号与单位。</li>
+<li><strong>5.3.1 → 5.3.3</strong>：读图、画图、标注。</li>
+<li><strong>5.4.1 → 5.4.3</strong>：能量门槛 <span class="arithmatex">\(E_a\)</span> 与催化剂。</li>
+<li><strong>5.5.1 → 5.5.5</strong>：拆到键的层次，用键能表做计算。</li>
+<li><strong>5.6 → 5.7</strong>：应用与全章收拢。</li>
+</ol>
+<h2 id="_2">学习顺序<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>上面「本章导读」中的学习路线就是阅读顺序：先 Core（5.1.1–5.1.3），再 Supplement 的焓变与活化能（5.1.4–5.1.6），最后键能计算（5.1.7–5.1.8）。</p>
+<blockquote>
+<p><strong>说明</strong>：本书的小节号（如 5.1.1）是内部编号，不是考纲条款号；路线中的（5.1.1–5.1.3）等指考纲 5.1 的条款。</p>
+</blockquote>
+<h2 id="51-the-nature-of-energy-in-chemical-reactions">5.1 能量的本质与化学反应中的能量转化 (The Nature of Energy in Chemical Reactions)<a class="headerlink" href="#51-the-nature-of-energy-in-chemical-reactions" title="Permanent link">&para;</a></h2>
+<p><strong>引入。</strong> 镁条放进稀盐酸，烧杯变热；硝酸铵溶进水里，烧杯变凉。都没插电、没点火——谁让温度变了？</p>
+<p><strong>Opening.</strong> Magnesium ribbon warms the beaker; ammonium nitrate dissolving cools it. No electricity, no flame — what changes the temperature?</p>
+<p><strong>直觉。</strong> 像一笔能量转账：交给周围，周围变热；取走，周围变冷。比喻失效处：只有能量在流，物质一直留在烧杯里。</p>
+<p><strong>Intuition.</strong> Like a transfer: energy handed to the surroundings warms them, energy taken away cools them. Where it fails: only energy moves — the substances stay in the beaker.</p>
+<p><strong>拆开讲。</strong> 1. 看温度计：只看环境。2. 定方向：升高＝热能从反应流向环境，降低＝反向。3. 下结论并写清方向。</p>
+<p><strong>Step by step.</strong> 1. Read the thermometer: the surroundings only. 2. Fix the direction from the rise or fall. 3. Name it and state the direction.</p>
+<p><strong>考纲陈述（Core 5.1.1–5.1.2）。</strong> <strong>放热反应</strong>向周围环境传递热能，使环境温度<strong>升高</strong>；<strong>吸热反应</strong>从周围环境吸收热能，使环境温度<strong>降低</strong>。作答时写清热能传递方向和温度变化。
+<strong>Syllabus statements (Core 5.1.1–5.1.2).</strong> An <strong>exothermic reaction</strong> transfers thermal energy to the surroundings, leading to an <strong>increase</strong> in the temperature of the surroundings. An <strong>endothermic reaction</strong> takes in thermal energy from the surroundings, leading to a <strong>decrease</strong> in the temperature of the surroundings.</p>
+<p><strong>先从温度判断。</strong> 反应杯中的混合液由 21°C 升至 28°C，说明反应向周围传递热能，是放热反应。若由 21°C 降至 16°C，说明反应从周围吸收热能，是吸热反应。</p>
+<p><strong>Core 自测 / Practice.</strong> 把镁条加入稀盐酸，烧杯外壁发热，溶液温度由 20°C 升至 35°C。(a) 判断该反应放热还是吸热；(b) 用热能传递方向解释温度变化；(c) 若另一反应使溶液温度由 20°C 降至 12°C，判断反应类型并说明环境温度变化。</p>
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 放热反应。(b) 反应向周围环境传递热能，使环境温度（溶液温度）升高。(c) 吸热反应；反应从周围环境吸收热能，使环境温度降低。</p>
+<p>(a) Exothermic. (b) The reaction transfers thermal energy to the surroundings, so the temperature of the surroundings (the solution) increases. (c) Endothermic; the reaction takes in thermal energy from the surroundings, so the temperature of the surroundings decreases.</p>
+</details>
+
+<p><strong>易错：</strong> 「杯子变热，所以反应吸热」说反了：升温只说明能量给了<strong>环境</strong>，即放热；作答还要写出传递方向。</p>
+<p><strong>Common slip:</strong> A warm cup means energy went to the <strong>surroundings</strong>: exothermic, not endothermic — and the answer must state the direction of transfer.</p>
+<h3 id="511-chemical-energy-potential-energy-hidden-in-chemical-bonds">5.1.1 化学能：隐藏于化学键中的势能 (Chemical Energy: Potential Energy Hidden in Chemical Bonds)<a class="headerlink" href="#511-chemical-energy-potential-energy-hidden-in-chemical-bonds" title="Permanent link">&para;</a></h3>
+<p><em>考纲 无独立条款：理解性内容</em></p>
+<p><strong>引入。</strong> 原子在反应中只是重新组合（Topic 2），能量不会凭空出现。它原来待在哪儿？</p>
+<p><strong>Opening.</strong> Atoms are only rearranged in a reaction (Topic 2) and energy cannot come from nowhere. Where was it kept?</p>
+<p><strong>直觉。</strong> 像两块吸住的磁铁：拉开要用力，松手就吸回去并放出能量。<strong>断键要输入能量，成键放出能量</strong>。失效处：键是电子与原子核的静电吸引，不是弹簧，「储存的能量」是电势能。</p>
+<p><strong>Intuition.</strong> Like magnets: pulling them apart takes effort, letting go releases energy. <strong>Breaking bonds needs energy input; forming bonds releases energy.</strong> Where it fails: a bond is electrostatic attraction, not a spring; the stored energy is electrical potential energy.</p>
+<p>化学反应中，原子的组合发生变化。可以比较反应物与生成物的能量，并用断键吸能和成键放能来解释差值。
+In a chemical reaction, atoms are rearranged. Compare the energies of the reactants and products, then use the energy absorbed in breaking bonds and the energy released in forming bonds to explain the difference.
+当我们说"化学键储存能量"时，需要建立正确的物理图景：
+To build the correct physical picture, we must understand:</p>
+<blockquote>
+<p><strong>断键需要输入能量</strong>（因为克服了原子间的静电吸引力）；
+<strong>成键释放能量</strong>（因为原子间引力做功，势能降低）。
+<strong>Breaking bonds requires energy input</strong> (overcoming electrostatic attraction between atoms);
+<strong>Forming bonds releases energy</strong> (electrostatic attraction does work, lowering potential energy).
+这个看似反直觉的事实是理解一切化学能量变化的基石。
+This seemingly counterintuitive fact is the foundation for understanding all chemical energy changes.</p>
+</blockquote>
+<p><strong>自测。</strong> 有人说：「键里存着能量，所以断键会放出能量。」错在哪里？</p>
+<p><strong>Practice.</strong> Someone says: "Bonds store energy, so breaking a bond releases energy." What is wrong?</p>
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>错在方向。断键要把互相吸引的粒子拉开，要**输入**能量（吸热）；放出能量的是**成键**。</p>
+<p>The direction: breaking pulls apart particles that attract, so energy must be **supplied**; it is **bond formation** that releases energy.</p>
+</details>
+<p><strong>易错：</strong> 「断键放热、成键吸热」反了。记法：<strong>你出力才能拆开，它自己去合拢</strong>。</p>
+<p><strong>Common slip:</strong> Backwards. Remember: <strong>you put effort in to pull apart, and it comes together on its own.</strong></p>
+<h2 id="52-enthalpy-and-enthalpy-change">5.2 焓与焓变（Enthalpy and Enthalpy Change）<a class="headerlink" href="#52-enthalpy-and-enthalpy-change" title="Permanent link">&para;</a></h2>
+<p><strong>引入。</strong> 温度计只说「有多热」，不说「一共转移了多少能量」，而计算要的恰恰是后者。</p>
+<p><strong>Opening.</strong> A thermometer tells you how hot something is, not how much energy has been transferred — yet that is what calculations need.</p>
+<p><strong>直觉。</strong> 像看账户流水：不管余额，只看「期末 − 期初」，涨记正、跌记负。失效处：谁也读不出体系焓的绝对余额，所以只谈变化量。</p>
+<p><strong>Intuition.</strong> Like a bank statement: ignore the balance, read only "end − start". Where it fails: nobody can read off the absolute enthalpy of a mixture, so we deal in changes only.</p>
+<p><strong>拆开讲。</strong> 定义焓变（5.2.1）→ 把符号翻译成能量流向 → 画到图上（5.3）。</p>
+<p><strong>Step by step.</strong> Define enthalpy change (5.2.1) → translate its sign into a direction of transfer → put <span class="arithmatex">\(\Delta H\)</span> on a diagram (5.3).</p>
+<p><strong>易错：</strong> 把「温度高」当成「能量多」——温度只是冷热程度，<span class="arithmatex">\(\Delta H\)</span> 记的是转移量。</p>
+<p><strong>Common slip:</strong> Equating "high temperature" with "a lot of energy": temperature measures hotness, <span class="arithmatex">\(\Delta H\)</span> records a transfer.</p>
+<h3 id="521-mathematical-expression-and-sign-convention-for-enthalpy-change">5.2.1 焓变的数学表达与符号约定 (Mathematical Expression and Sign Convention for Enthalpy Change)<a class="headerlink" href="#521-mathematical-expression-and-sign-convention-for-enthalpy-change" title="Permanent link">&para;</a></h3>
+<p><em>考纲 5.1.4（Supplement）</em></p>
+<p><strong>引入。</strong> 一杯变热的溶液，可能是放热反应自己放了热，也可能是环境偷偷加热了它。得给「热能的传递」一个名字。</p>
+<p><strong>Opening.</strong> A solution that warms may have been heated by the reaction or by the surroundings. The transfer of thermal energy itself needs a name.</p>
+<p><strong>直觉。</strong> 约定方向为正：<strong>能量进入体系记正，离开记负</strong>，正如收入为正、支出为负。失效处：减法顺序固定是「生成物 − 反应物」。</p>
+<p><strong>Intuition.</strong> Fix a sign: energy <strong>entering</strong> the system is positive, <strong>leaving</strong> it negative, as income is positive and spending negative. Where it fails: the order of subtraction is fixed — products minus reactants.</p>
+<p><strong>Reasoning.</strong> Fix the direction from the warmer surroundings, then the sign from the direction.</p>
+<p><strong>考纲定义（5.1.4）</strong>：反应过程中热能的传递称为该反应的<strong>焓变（enthalpy change，<span class="arithmatex">\(\Delta H\)</span>）</strong>；放热反应的 <span class="arithmatex">\(\Delta H\)</span> 为负，吸热反应的 <span class="arithmatex">\(\Delta H\)</span> 为正。
+<strong>Syllabus definition (5.1.4)</strong>: the transfer of thermal energy during a reaction is called the <strong>enthalpy change, <span class="arithmatex">\(\Delta H\)</span>, of the reaction</strong>. <span class="arithmatex">\(\Delta H\)</span> is negative for exothermic reactions and positive for endothermic reactions.
+对于一个一般化学反应：
+For a general chemical reaction:</p>
+<div class="arithmatex">\[\text{Reactants} \rightarrow \text{Products}\]</div>
+<p><strong>拓展／推导（选读）</strong>：若用 <span class="arithmatex">\(H\)</span> 表示焓（enthalpy，即恒压条件下的热含量），则反应的焓变可写成
+<strong>Extension / derivation (optional)</strong>: if <span class="arithmatex">\(H\)</span> represents enthalpy (the heat content at constant pressure), the enthalpy change of the reaction can be written as</p>
+<div class="arithmatex">\[\Delta H = H_{\text{products}} - H_{\text{reactants}}\]</div>
+<p>符号的物理含义：
+The physical meaning of the sign:</p>
+<div class="arithmatex">\[\Delta H &lt; 0 \quad (\text{焓减小}) \implies \text{系统向环境释放热量} \implies \text{放热反应 (exothermic)}\]</div>
+<div class="arithmatex">\[\Delta H &gt; 0 \quad (\text{焓增大}) \implies \text{系统从环境吸收热量} \implies \text{吸热反应 (endothermic)}\]</div>
+<p>这里需要特别强调符号约定的<strong>物理直觉</strong>：
+The sign convention requires emphasis on <strong>physical intuition</strong>:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>放热反应 Exothermic</th>
+<th>吸热反应 Endothermic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(\Delta H\)</span> 符号 sign</td>
+<td>负值 Negative (<span class="arithmatex">\(-\)</span>)</td>
+<td>正值 Positive (<span class="arithmatex">\(+\)</span>)</td>
+</tr>
+<tr>
+<td>能量流向 flow</td>
+<td>系统 → 环境 System → Surroundings</td>
+<td>环境 → 系统 Surroundings → System</td>
+</tr>
+<tr>
+<td>环境温度 surroundings T</td>
+<td>升高 Increases</td>
+<td>降低 Decreases</td>
+</tr>
+<tr>
+<td>焓的关系 enthalpy</td>
+<td><span class="arithmatex">\(H_{\text{products}} &lt; H_{\text{reactants}}\)</span></td>
+<td><span class="arithmatex">\(H_{\text{products}} &gt; H_{\text{reactants}}\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Supplement 自测 / Practice.</strong> 某反应使环境温度升高。写出：(a) 该反应的 <span class="arithmatex">\(\Delta H\)</span> 符号；(b) 热能传递方向；(c) 用一句话说明符号与能量流向为何一致。</p>
+<p><strong>思路。</strong> 由「环境变热」定方向，由方向定符号。</p>
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 负值（$\Delta H < 0$）。(b) 系统（反应）→ 环境。(c) 放热反应向环境传递热能，系统的焓减小，所以 $\Delta H$ 为负。</p>
+<p>(a) Negative ($\Delta H < 0$). (b) System (reaction) → surroundings. (c) An exothermic reaction transfers thermal energy to the surroundings, so the enthalpy of the system decreases and $\Delta H$ is negative.</p>
+</details>
+
+<p><strong>易错：</strong> ① 给吸热反应写负号（「吸」是能量进体系，应为正）；② 漏写单位；③ 算成「反应物 − 生成物」。</p>
+<p><strong>Common slip:</strong> ① A negative sign for an endothermic reaction (energy going in means <span class="arithmatex">\(\Delta H &gt; 0\)</span>); ② no unit; ③ subtracting the other way round.</p>
+<h2 id="53-reaction-pathway-diagrams">5.3 反应途径图（Reaction Pathway Diagrams）<a class="headerlink" href="#53-reaction-pathway-diagrams" title="Permanent link">&para;</a></h2>
+<p><strong>引入。</strong> 上一节的账本只有「开始」「结束」两行，可反应进行到一半时能量在做什么？</p>
+<p><strong>Opening.</strong> The ledger above has only two rows, start and end. What is the energy doing halfway through?</p>
+<p><strong>直觉。</strong> 像翻山徒步：起点和终点是两个平台，中间得跨过一道山梁。失效处：这条「路」不是时间也不是路程，而是反应进行的程度。</p>
+<p><strong>Intuition.</strong> Like a hill walk: two plateaux with a ridge in between. Where it fails: this "path" is neither time nor distance but how far the reaction has gone.</p>
+<p><strong>拆开讲。</strong> 读图四问：横轴是什么、纵轴是什么、两端平台谁高、峰顶在哪儿。</p>
+<p><strong>Step by step.</strong> Four questions: what the axes are, which plateau is higher, where the peak is.</p>
+<p><strong>易错：</strong> 把图当成「能量随时间变化」来判断快慢——图上读数不含速率信息。</p>
+<p><strong>Common slip:</strong> Reading the diagram as "energy against time" to judge rate; no reading from it carries rate information.</p>
+<h3 id="531-physical-meaning-of-the-reaction-coordinate">5.3.1 反应坐标的物理意义 (Physical Meaning of the Reaction Coordinate)<a class="headerlink" href="#531-physical-meaning-of-the-reaction-coordinate" title="Permanent link">&para;</a></h3>
+<p><em>考纲 5.1.3（Core）</em></p>
+<p><strong>引入。</strong> 我们没法在试管里看出反应「进行到六成了」。要画图，先得有个能把进程放到横轴上的量。</p>
+<p><strong>Opening.</strong> Nobody can see a reaction 60% done in a test tube. We first need a quantity that carries "how far it has gone" on the horizontal axis.</p>
+<p><strong>直觉。</strong> <strong>反应坐标（reaction coordinate）</strong>像进度条：左端纯反应物，右端纯生成物，中间是「旧键拆了一半、新键搭了一半」。失效处：进度条能往回拖，这条曲线按固定路线描出。</p>
+<p><strong>Intuition.</strong> The <strong>reaction coordinate</strong> is like a progress bar: reactants at the left, products at the right, old bonds half broken in between. Where it fails: a bar can be dragged back; the curve follows one fixed route.</p>
+<p><strong>反应途径图</strong>（也称<strong>能量剖面图</strong>）是理解反应能量学的核心可视化工具。其横轴为<strong>反应坐标（reaction coordinate）</strong>，表示反应从反应物到生成物的进程；纵轴为<strong>焓（或势能）</strong>。
+<strong>Reaction pathway diagrams</strong> (also called <strong>energy profile diagrams</strong>) are the core visualisation tools for understanding reaction energetics. The horizontal axis represents the <strong>reaction coordinate</strong>, showing the progress of the reaction from reactants to products; the vertical axis represents <strong>enthalpy (or potential energy)</strong>.</p>
+<p><strong>易错：</strong> 把纵轴当温度、横轴当时间——两个误读都会让整张图失去意义。</p>
+<p><strong>Common slip:</strong> Taking the vertical axis for temperature or the horizontal for time; either misreading destroys the diagram.</p>
+<h3 id="532-energy-diagram-for-exothermic-reactions">5.3.2 放热反应的能量图 (Energy Diagram for Exothermic Reactions)<a class="headerlink" href="#532-energy-diagram-for-exothermic-reactions" title="Permanent link">&para;</a></h3>
+<p><em>考纲 5.1.3（Core）+ 5.1.6（Supplement）</em></p>
+<p><strong>引入。</strong> 放热反应把能量交给了环境，结束时的能量必比开始前低。这句话画在图上是什么样子？</p>
+<p><strong>Opening.</strong> An exothermic reaction hands energy to the surroundings, so the energy at the end must be lower. What does that look like?</p>
+<p><strong>直觉。</strong> 曲线先爬后滑：爬坡是借能量，滑下来是还回来。失效处：能量不是借来的钱，而是体系势能本身的升降。</p>
+<p><strong>Intuition.</strong> The curve climbs then slides: the climb borrows energy, the slide gives it back. Where it fails: nothing is borrowed — what rises and falls is the potential energy of the system.</p>
+<p><strong>正式表述。</strong> 放热反应的途径图中，<strong>生成物</strong>能级<strong>低于</strong>反应物，<strong><span class="arithmatex">\(\Delta H\)</span> 为负值</strong>，能垒最高点仍是能量最高处。</p>
+<p><strong>Formal statement.</strong> In an exothermic pathway diagram the <strong>products</strong> lie <strong>lower</strong> than the reactants, <strong><span class="arithmatex">\(\Delta H\)</span> is negative</strong>, and the top of the barrier is still the highest point.</p>
+<p><strong>Reasoning.</strong> Fix a zero, place the plateaux and the peak; every arrow starts at the reactant level.</p>
+<p>在放热反应的能量图中：
+In the energy diagram for an exothermic reaction:
+<img alt="放热反应途径：生成物低于反应物" src="../assets/images/topic5-exothermic-profile.png" /></p>
+<p>图中 R、P 仅作示意（R 表示反应物，P 表示生成物）：Eₐ 用（近）垂直的单向箭头从反应物能级向上量到峰顶；ΔH 用单向（只有一个箭头）的（近）垂直箭头从反应物能级向下画到生成物能级，不得斜画。<strong>考试画图时，必须在反应物能级和生成物能级上写出题目给定的化学式（按配平方程，如 3H₂(g) + CO₂(g) 与 CH₃OH(g) + H₂O(g)），不能只写 “reactants / products” 字样</strong>——本库 MS 明确拒收仅写 “reactants” 和 “products” 的标签。
+R and P are schematic shorthand here (R = reactants, P = products). Draw Eₐ as a (near) vertical single upward arrow from the reactant level to the peak; draw ΔH as a single (near) vertical arrow (only one arrowhead) from the reactant level down to the product level — never diagonally. <strong>In an exam you must write the given chemical formulae (from the balanced equation, e.g. 3H₂(g) + CO₂(g) and CH₃OH(g) + H₂O(g)) on the reactant and product lines — not the words "reactants" and "products"</strong>; mark schemes reject those words as labels when formulae are asked for.
+关键特征标记：</p>
+<ul>
+<li><strong>反应物（Reactants）</strong>：反应起始的能量水平</li>
+<li><strong>生成物（Products）</strong>：反应结束的能量水平（低于反应物）</li>
+<li><strong>活化能（Activation Energy, <span class="arithmatex">\(E_a\)</span>）</strong>：从反应物到能垒最高点所需的能量</li>
+<li><strong>焓变（<span class="arithmatex">\(\Delta H\)</span>）</strong>：生成物与反应物之间的能量差（负值）</li>
+<li>
+<p><strong>能垒最高点（过渡态）</strong>：反应路径中的能量最高点
+Key features:</p>
+</li>
+<li>
+<p><strong>Reactants</strong>: The energy level at the start of the reaction</p>
+</li>
+<li><strong>Products</strong>: The energy level at the end of the reaction (lower than reactants)</li>
+<li><strong>Activation Energy (<span class="arithmatex">\(E_a\)</span>)</strong> : The energy difference from the reactants to the top of the barrier</li>
+<li><strong>Enthalpy Change (<span class="arithmatex">\(\Delta H\)</span>)</strong> : The energy difference between products and reactants (negative)</li>
+<li><strong>Top of the barrier</strong>: the highest point of the curve, where old bonds are partially broken and new bonds are partially formed</li>
+</ul>
+<p><strong>思路。</strong> 先定零点，再按数值放平台与峰顶；箭头都从反应物能级出发。</p>
+<p><strong>易错：</strong> ① 把 <span class="arithmatex">\(\Delta H\)</span> 从峰顶画到生成物（必须量「反应物能级 → 生成物能级」）；② 给 <span class="arithmatex">\(\Delta H\)</span> 两个箭头或斜画；③ 只写 "reactants / products"。</p>
+<p><strong>Common slip:</strong> ① Drawing <span class="arithmatex">\(\Delta H\)</span> from the peak to the products; ② two arrowheads or a diagonal arrow; ③ writing "reactants / products".</p>
+<h3 id="533-energy-diagram-for-endothermic-reactions">5.3.3 吸热反应的能量图 (Energy Diagram for Endothermic Reactions)<a class="headerlink" href="#533-energy-diagram-for-endothermic-reactions" title="Permanent link">&para;</a></h3>
+<p><em>考纲 5.1.3（Core）+ 5.1.6（Supplement）</em></p>
+<p><strong>引入。</strong> 硝酸铵溶进水里溶液变凉，说明反应从环境取走了能量。它的图该长什么样？</p>
+<p><strong>Opening.</strong> Dissolving ammonium nitrate cools the solution, so the reaction took energy from the surroundings. What does its diagram look like?</p>
+<p><strong>直觉。</strong> 这次是「净上坡」：越过山梁后，终点比起点还高。失效处：终点更高不代表反应会自己爬上去，能不能出发由 <span class="arithmatex">\(E_a\)</span> 决定。</p>
+<p><strong>Intuition.</strong> Here the walk is a net climb: after the ridge the finish is higher. Where it fails: a higher finish does not mean the reaction climbs there by itself — that is decided by <span class="arithmatex">\(E_a\)</span>.</p>
+<p><strong>正式表述。</strong> 吸热反应的途径图中：生成物能级<strong>高于</strong>反应物，<strong><span class="arithmatex">\(\Delta H\)</span> 为正值</strong>，能垒最高点仍是能量最高处。</p>
+<p><strong>Formal statement.</strong> In an endothermic pathway diagram the products lie <strong>higher</strong> than the reactants, <strong><span class="arithmatex">\(\Delta H\)</span> is positive</strong>, and the top of the barrier is still the highest point.</p>
+<p><strong>Reasoning.</strong> The reverse reaction starts at the old product level and climbs to the same peak: work out the three heights first.</p>
+<p>在吸热反应的能量图中：
+In the energy diagram for an endothermic reaction:
+<img alt="吸热反应途径：生成物高于反应物" src="../assets/images/topic5-endothermic-profile.png" /></p>
+<p>R、P 仅作示意（R 表示反应物，P 表示生成物）：Eₐ 用（近）垂直的单向箭头从反应物能级向上量到峰顶；ΔH 用单向（只有一个箭头）的（近）垂直箭头从反应物能级向上画到生成物能级。<strong>考试画图时必须写出题目给定的化学式（按配平方程），不能只写 “reactants / products” 字样</strong>。
+R and P are schematic shorthand (R = reactants, P = products). Draw Eₐ as a (near) vertical single upward arrow from the reactant level to the peak; draw ΔH as a single (near) vertical arrow (only one arrowhead) from the reactant level up to the product level. <strong>In an exam, write the given chemical formulae (from the balanced equation) on the reactant and product lines — the words "reactants / products" are not accepted.</strong>
+关键区别：</p>
+<ul>
+<li>生成物能量水平<strong>高于</strong>反应物</li>
+<li><span class="arithmatex">\(\Delta H\)</span> 为<strong>正值</strong></li>
+<li>
+<p>能垒最高点仍是能量最高处
+Key differences:</p>
+</li>
+<li>
+<p>The energy level of products is <strong>higher</strong> than that of reactants</p>
+</li>
+<li><span class="arithmatex">\(\Delta H\)</span> is <strong>positive</strong></li>
+<li>The top of the barrier is still the highest energy point</li>
+</ul>
+<blockquote>
+<p><strong>考试提示（Paper 4 画图）</strong>：必须写题目给定的<strong>化学式</strong>（按配平方程，不能只写 "reactants / products"），并标出 <span class="arithmatex">\(\Delta H\)</span> 与 <span class="arithmatex">\(E_a\)</span>。<strong><span class="arithmatex">\(E_a\)</span> 从反应物能级向上到峰顶；<span class="arithmatex">\(\Delta H\)</span> 只有一个箭头，从反应物能级到生成物能级（放热向下、吸热向上）；两条线都须（近）竖直，斜箭头被 MS 拒收。</strong>
+<strong>Exam note (Paper 4 diagram)</strong>: write the given <strong>chemical formulae</strong> (from the balanced equation, not "reactants / products") and label <span class="arithmatex">\(\Delta H\)</span> and <span class="arithmatex">\(E_a\)</span>. <strong><span class="arithmatex">\(E_a\)</span> runs up from the reactant level to the peak; <span class="arithmatex">\(\Delta H\)</span> has one arrowhead and runs from the reactant level to the product level (down for exothermic, up for endothermic); both lines must be (near) vertical — a diagonal arrow is rejected.</strong></p>
+</blockquote>
+<p><strong>补图自测。</strong> 正反应 A → B 的 ΔH = −35 kJ/mol，Eₐ = 90 kJ/mol。在图上补 A、B、Eₐ 和 ΔH。</p>
+<p><img alt="未标注的反应能量图" src="../assets/images/topic5-blank-profile.png" /></p>
+<p><strong>思路。</strong> 逆反应从原生成物能级出发，爬到同一峰顶；先把三条能级的高度算清。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>A 在较高的左平台，B 在右平台。以 A 为 0，峰在 +90，B 在 −35。Eₐ 向上从 A 指到峰，ΔH 向下从 A 指到 B。</p>
+</details>
+
+<p><strong>补图自测（吸热 / 逆反应）。</strong> ① 对上述正反应 A → B（ΔH = −35 kJ/mol，Eₐ(正) = 90 kJ/mol），在同一图上画出逆反应 B → A 的 Eₐ 与 ΔH。② 吸热反应 C → D 的 ΔH = +40 kJ/mol、Eₐ(正) = 120 kJ/mol，画出并标注反应途径图（反应物、生成物、Eₐ、ΔH）。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>① 逆反应从 B 能级出发：ΔH(逆) = +35 kJ/mol（从 B 向上画到 A），Eₐ(逆) = 90 − (−35) = +125 kJ/mol（从 B 向上画到同一峰顶）。② 以 C 为 0，峰在 +120，D 在 +40（高于 C，吸热）；Eₐ 从 C 向上画到峰（+120），ΔH 从 C 向上画到 D（+40）。所有箭头（近）竖直、单向（ΔH 只一个箭头）。</p>
+</details>
+
+<p><strong>陷阱自测（总放能 vs ΔH）。</strong> 反应 N₂ + 3H₂ → 2NH₃ 的途径图给出：活化能 = +250 kJ/mol，从峰顶到生成物能级的“总释放能量” = −342 kJ/mol。求该反应的 ΔH。</p>
+<details class="note">
+<summary>参考答案</summary>
+<p>以反应物能级为 0，峰顶为 +250 kJ/mol；生成物能级 = 250 − 342 = −92 kJ/mol，故 ΔH = −92 kJ/mol（放热）。“总释放能量”342 kJ 是从峰顶量到生成物的能量，不是 ΔH；ΔH 必须从反应物能级量到生成物能级。</p>
+</details>
+
+<p><strong>易错：</strong> ① 把吸热反应的 <span class="arithmatex">\(\Delta H\)</span> 也画成向下；② 逆反应 <span class="arithmatex">\(E_a\)</span> 照抄正反应的 90（应大出 <span class="arithmatex">\(|\Delta H|\)</span>，是 125）；③ 用「峰顶到生成物」当 <span class="arithmatex">\(\Delta H\)</span>。</p>
+<p><strong>Common slip:</strong> ① Drawing <span class="arithmatex">\(\Delta H\)</span> downwards for an endothermic reaction; ② copying the forward <span class="arithmatex">\(E_a\)</span> of 90 (the reverse one is 125); ③ taking the peak-to-product distance as <span class="arithmatex">\(\Delta H\)</span>.</p>
+<h2 id="54-activation-energy-activation-energy-the-energy-threshold-for-reactions">5.4 活化能（Activation Energy）—— 反应发生的能量门槛 (Activation Energy — The Energy Threshold for Reactions)<a class="headerlink" href="#54-activation-energy-activation-energy-the-energy-threshold-for-reactions" title="Permanent link">&para;</a></h2>
+<p><strong>引入。</strong> 放热反应结束时的能量更低，它就该「愿意」发生——可常温下的煤和氧气放在一起，谁也没烧起来。</p>
+<p><strong>Opening.</strong> An exothermic reaction ends at lower energy, so it should "want" to happen — yet coal and oxygen sit together without burning.</p>
+<p><strong>直觉。</strong> 门槛在山脊上：想滑到更低的山谷，得先爬过去。失效处：分子不作决定，海量碰撞里只有能量够大的少数能越过。</p>
+<p><strong>Intuition.</strong> The threshold is a ridge: to reach the lower valley you must first get over it. Where it fails: molecules decide nothing; of a vast number of collisions only a few have enough energy.</p>
+<p><strong>拆开讲。</strong> 活化能的定义（5.4.1）→ 为什么必须有这道门槛（5.4.2）→ 催化剂怎样降低门槛（5.4.3）。</p>
+<p><strong>Step by step.</strong> The definition (5.4.1) → why the threshold exists (5.4.2) → how a catalyst lowers it (5.4.3).</p>
+<p><strong>易错：</strong> 认为「放热反应一定自己发生」——放热说能量高低，能不能发生说能垒高低。</p>
+<p><strong>Common slip:</strong> Assuming an exothermic reaction must happen by itself; energy levels say which way, the barrier says whether it starts.</p>
+<h3 id="541-the-essential-definition-of-activation-energy">5.4.1 活化能的本质定义 (The Essential Definition of Activation Energy)<a class="headerlink" href="#541-the-essential-definition-of-activation-energy" title="Permanent link">&para;</a></h3>
+<p><em>考纲 5.1.5（Supplement）</em></p>
+<p><strong>引入。</strong> 上一节说「能量够大的碰撞才能越过山脊」。这个「够大」是多大？考纲给的答案是一个定义。</p>
+<p><strong>Opening.</strong> The last section said only collisions with enough energy get over the ridge. How big is "enough"? The syllabus answers with a definition.</p>
+<p><strong>直觉。</strong> 门槛按「从反应物那一层量起」报数，像站在起点看要抬多高。失效处：这份能量不白付，成键时又会还回来。</p>
+<p><strong>Intuition.</strong> The threshold is quoted from the reactant level, like how far up you must go from the start. Where it fails: that energy is not lost — it comes back out when new bonds form.</p>
+<p><strong>Reasoning.</strong> Give the syllabus sentence, then answer the diagram part as "from which level to which level".</p>
+<p><strong>活化能（Activation Energy, <span class="arithmatex">\(E_a\)</span>）</strong> 是<strong>碰撞粒子发生反应所需的最低能量</strong>（the minimum energy that colliding particles must have to react）。
+<strong>Activation Energy (<span class="arithmatex">\(E_a\)</span>)</strong> is the <strong>minimum energy that colliding particles must have to react</strong>.</p>
+<div class="arithmatex">\[E_a = E_{\text{top of the barrier}} - E_{\text{reactants}}\]</div>
+<p><strong>进一步解释（拓展理解）</strong>：从动能的角度看，也可以说它是反应物分子为发生有效碰撞所必须具备的最低动能，即反应途径图中从反应物能级到峰顶的能量差。作答定义时应使用上面的考纲原句。
+<strong>Further explanation (extension)</strong>: in terms of kinetic energy, it is the minimum kinetic energy that reactant molecules must possess for an effective collision — the energy difference from the reactant level to the top of the barrier in a pathway diagram. Use the syllabus wording above when asked to define the term.</p>
+<p><strong>同一反应路径的逆向计算。</strong> 逆反应从原生成物水平出发，峰顶仍在同一高度。因此 ΔH(逆) = −ΔH(正)，Eₐ(逆) = Eₐ(正) − ΔH(正)。上例的逆反应 ΔH 为 +35 kJ/mol，Eₐ 为 90 − (−35) = +125 kJ/mol。若题目要求带符号，两个值都写出正号。真题参照 0620/42 Feb–Mar 2026 Q4(c)(ii)。</p>
+<p><strong>Supplement 自测 / Practice.</strong> 用考纲原句写出活化能 <span class="arithmatex">\(E_a\)</span> 的定义，并说明在反应途径图上它是哪两个能级之间的能量差。</p>
+<p><strong>思路。</strong> 定义句照考纲写；位置部分答成「从哪一层量到哪一层」。</p>
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>活化能是碰撞粒子发生反应所需的最低能量；在反应途径图上，它是从反应物能级到能垒最高点（峰顶）的能量差。</p>
+<p>Activation energy is the minimum energy that colliding particles must have to react. On a pathway diagram it is the energy difference from the reactant level to the top of the energy barrier (peak).</p>
+</details>
+
+<p><strong>易错：</strong> 把 <span class="arithmatex">\(E_a\)</span> 说成「反应放出的能量」或「从峰顶量到生成物」——<span class="arithmatex">\(E_a\)</span> 只从反应物能级量到峰顶。</p>
+<p><strong>Common slip:</strong> Calling <span class="arithmatex">\(E_a\)</span> the energy given out, or measuring it from the peak to the products; it runs only from the reactant level to the peak.</p>
+<h3 id="542-why-is-activation-energy-necessary">5.4.2 为什么需要活化能？ (Why is Activation Energy Necessary?)<a class="headerlink" href="#542-why-is-activation-energy-necessary" title="Permanent link">&para;</a></h3>
+<p><em>考纲 5.1.5 / 5.1.7（Supplement）</em></p>
+<p><strong>引入。</strong> 放热反应在能量上有利（生成物能量更低），为什么不会自动发生？</p>
+<p><strong>Opening.</strong> If an exothermic reaction is energetically favourable, why does it not happen on its own?</p>
+<p><strong>直觉。</strong> 像把球推过小山：另一侧山谷更低，球也要先到山顶才能滚下去。<strong>活化能就是这座山的高度。</strong> 失效处：海量碰撞里只有少数能量够大，取向还要合适（属 Topic 6）。</p>
+<p><strong>Intuition.</strong> Like pushing a ball over a hill: the valley beyond is lower, but the ball must reach the top first. <strong>Activation energy is the height of that hill.</strong> Where it fails: only a few of many collisions have enough energy, and the orientation must be right (Topic 6).</p>
+<p>这是化学中一个深刻的问题：如果放热反应在能量上是有利的（生成物能量更低），为什么反应不会自动发生？答案在于<strong>动力学障碍（kinetic barrier）</strong>。
+This is one of the profound questions in chemistry: if an exothermic reaction is energetically favourable (products have lower energy), why doesn't the reaction happen spontaneously? The answer lies in the <strong>kinetic barrier</strong>.
+考虑一个放热反应：
+Consider an exothermic reaction:</p>
+<div class="arithmatex">\[\text{A} + \text{B} \rightarrow \text{C} + \text{D} \quad (\Delta H &lt; 0)\]</div>
+<p>断键吸能，成键放能。放热反应中，成键释放的能量大于断键吸收的能量。比较两项总量可求 ΔH，无法据此推断各键变化的先后。</p>
+<p>Breaking bonds absorbs energy. Forming bonds releases energy. For an exothermic reaction, more energy is released than absorbed. These energy totals give ΔH without specifying the order of bond changes.</p>
+<p>这就像把球推过一座小山：即使山另一侧的山谷更低（能量更低），球也必须先被推到山顶才能滚下来。<strong>活化能就是这座“山”的高度。</strong>
+This is analogous to pushing a ball over a hill: even if the valley on the other side is lower (lower energy), the ball must first be pushed to the top of the hill before it can roll down. <strong>Activation energy is the height of this "hill."</strong></p>
+<p><strong>易错：</strong> 以为「放热」就等于「容易发生」，或拿「反应放热」解释「为什么开始得快」。</p>
+<p><strong>Common slip:</strong> Assuming "exothermic" means "happens easily", or using "it releases heat" to explain why a reaction starts fast.</p>
+<h3 id="543-the-relationship-between-catalysts-and-activation-energy">5.4.3 催化剂与活化能的关系 (The Relationship Between Catalysts and Activation Energy)<a class="headerlink" href="#543-the-relationship-between-catalysts-and-activation-energy" title="Permanent link">&para;</a></h3>
+<p><em>考纲 无独立条款：拓展／选读（关联 6.2 催化剂）</em></p>
+<p><strong>引入。</strong> 门槛太高反应就不发生，那能不能降低门槛而不换一个反应？</p>
+<p><strong>Opening.</strong> If the barrier is too high the reaction does not happen — can the barrier be lowered without changing the reaction?</p>
+<p><strong>直觉。</strong> 修一条盘山小径绕过去：山还在，要抬的高度变小了。失效处：催化剂不是「给能量」，它提供的是一条活化能更低的<strong>不同途径</strong>。</p>
+<p><strong>Intuition.</strong> Build a winding path round the hill: the hill remains but less height is needed. Where it fails: a catalyst does not supply energy — it provides a <strong>different pathway</strong> with a lower activation energy.</p>
+<p><strong>催化剂（Catalyst）</strong> 的核心作用并非"提供能量"，而是<strong>提供了一条不同的、具有更低活化能的反应路径</strong>。</p>
+<div class="arithmatex">\[\text{Without catalyst:} \quad \text{Reactants} \xrightarrow{\text{high } E_a} \text{Products}\]</div>
+<div class="arithmatex">\[\text{With catalyst:} \quad \text{Reactants} \xrightarrow{\text{low } E_a'} \text{Products}\]</div>
+<p><strong>拓展／选读（Extension / optional）</strong>　催化剂提供活化能较低的途径，具体机制举例如下（属 Topic 6.2 内容，非 Topic 5 考纲要求）。</p>
+<ul>
+<li>提供反应物分子吸附的表面，使分子在催化剂表面<strong>定向排列</strong>，增加有效碰撞概率</li>
+<li>与反应物形成<strong>中间体（intermediate）</strong>，这些中间体后续分解所需的能量更低</li>
+</ul>
+<p><strong>拓展／选读（Extension / optional）：催化剂的重要特性</strong>（以下性质超出 Topic 5 考纲，属 Topic 6 内容）：</p>
+<ul>
+<li>反应前后<strong>化学性质和质量保持不变</strong></li>
+<li>不改变反应的 <span class="arithmatex">\(\Delta H\)</span>；<strong>缩短达到平衡所需的时间，但不改变平衡位置和平衡常数</strong></li>
+<li>对正反应和逆反应的催化作用<strong>相同</strong>（同时降低正逆反应的 <span class="arithmatex">\(E_a\)</span>，加快正逆反应速率）</li>
+<li>具有<strong>选择性</strong>——不同反应需要不同的催化剂</li>
+</ul>
+<hr />
+<p><strong>易错：</strong> 以为催化剂「给了能量」「让反应放更多热」，或以为它把峰顶抬高（只会压低）；也别忘了它同样加速逆反应。</p>
+<p><strong>Common slip:</strong> Thinking a catalyst supplies energy or makes more heat come out, or expecting the peak to rise; and forgetting that the reverse reaction is sped up too.</p>
+<h2 id="55-bond-energies-and-enthalpy-change-bond-energies-and-the-microscopic-explanation-of-enthalpy-change">5.5 键能与焓变的微观解释（Bond Energies and Enthalpy Change） (Bond Energies and the Microscopic Explanation of Enthalpy Change)<a class="headerlink" href="#55-bond-energies-and-enthalpy-change-bond-energies-and-the-microscopic-explanation-of-enthalpy-change" title="Permanent link">&para;</a></h2>
+<p><strong>引入。</strong> 前面 <span class="arithmatex">\(\Delta H\)</span> 是一个总账，谁也没算过每一根键值多少钱。知道每根键的能量，就能从结构直接算出 <span class="arithmatex">\(\Delta H\)</span>。</p>
+<p><strong>Opening.</strong> So far <span class="arithmatex">\(\Delta H\)</span> has been a single total. If the energy of each bond were known, <span class="arithmatex">\(\Delta H\)</span> could be worked out from the structures.</p>
+<p><strong>直觉。</strong> 把反应想成「先全部拆散，再重新组装」：拆散要付钱，组装会回钱。失效处：真实反应里旧键断裂与新键形成同时进行，这个账本只用来算净差。</p>
+<p><strong>Intuition.</strong> Think of "take everything apart, then put it back together": taking apart costs, putting together pays. Where it fails: both happen at once in a real reaction — the ledger only adds up the net difference.</p>
+<p><strong>易错：</strong> 把「键能」当成「可以从键里取出来用的能量」——它是<strong>断开</strong>这根键需要<strong>输入</strong>的能量。</p>
+<p><strong>Common slip:</strong> Treating bond energy as energy you can take out of a bond; it is the energy <strong>put in</strong> to <strong>break</strong> it.</p>
+<h3 id="551-the-concept-of-bond-energy">5.5.1 键能的概念 (The Concept of Bond Energy)<a class="headerlink" href="#551-the-concept-of-bond-energy" title="Permanent link">&para;</a></h3>
+<p><em>考纲 5.1.7 / 5.1.8（Supplement）</em></p>
+<p><strong>引入。</strong> 要给「键有多结实」报一个数，就得规定：在什么状态下、断多少。</p>
+<p><strong>Opening.</strong> To put a number on how tough a bond is, we must fix the state and the amount.</p>
+<p><strong>直觉。</strong> 键能是<strong>拉断</strong>一根键要付的代价，像把两块吸住的磁铁分开。失效处：它只在<strong>气态</strong>定义，那里分子彼此分开，量到的能量才只对应断这根键。</p>
+<p><strong>Intuition.</strong> Bond energy is the price of pulling a bond <strong>apart</strong>, like separating two magnets. Where it fails: it is defined for the <strong>gaseous</strong> state, where the molecules are separated and the energy belongs to that bond alone.</p>
+<p><strong>键能（Bond Energy）</strong>，也称<strong>键焓（Bond Enthalpy）</strong>，定义为<strong>在气态下，断裂 1 mol 某种化学键所需的能量</strong>。单位为 kJ/mol。
+<strong>Bond Energy</strong>, also called <strong>Bond Enthalpy</strong>, is defined as the <strong>energy required to break 1 mole of a specific type of chemical bond in the gaseous state</strong>. The unit is kJ/mol.
+例如：</p>
+<ul>
+<li><span class="arithmatex">\(\text{H}—\text{H}\)</span> 键能 = 436 kJ/mol</li>
+<li><span class="arithmatex">\(\text{Cl}—\text{Cl}\)</span> 键能 = 243 kJ/mol</li>
+<li>
+<p><span class="arithmatex">\(\text{H}—\text{Cl}\)</span> 键能 = 431 kJ/mol
+For example:</p>
+</li>
+<li>
+<p>H—H bond energy = 436 kJ/mol</p>
+</li>
+<li>Cl—Cl bond energy = 243 kJ/mol</li>
+<li>H—Cl bond energy = 431 kJ/mol
+这意味着：要使 1 mol 氢气分子中的 H—H 键完全断裂，需要<strong>输入</strong> 436 kJ 的能量。
+This means: to completely break all H—H bonds in 1 mole of hydrogen gas, <strong>436 kJ of energy must be input</strong>.</li>
+</ul>
+<p><strong>易错：</strong> ① 忘记「1 mol」与「气态」两个条件；② 把键能说成「成键放出的能量」（它是<strong>断键</strong>所需的能量）。</p>
+<p><strong>Common slip:</strong> ① Dropping the "1 mol, gaseous" conditions; ② calling bond energy the energy released on forming — it is what <strong>breaking</strong> needs.</p>
+<h3 id="552-mean-bond-enthalpy">5.5.2 平均键能（Mean Bond Enthalpy）<a class="headerlink" href="#552-mean-bond-enthalpy" title="Permanent link">&para;</a></h3>
+<p><em>考纲 无独立条款：理解性内容</em></p>
+<p><strong>引入。</strong> 同一根 C—H 键，在甲烷里和在苯里一样结实吗？数据说不一样。</p>
+<p><strong>Opening.</strong> Is a C—H bond equally strong in methane and in benzene? The data say no.</p>
+<p><strong>直觉。</strong> 用平均值像用「人均」描述一群人的身高：方便估算，具体到某人不准。失效处：平均键能算的 <span class="arithmatex">\(\Delta H\)</span> 与实验值有微小偏差，题面给的就是平均值。</p>
+<p><strong>Intuition.</strong> An average is like a per-person figure for a group's height: handy for estimates, wrong for one person. Where it fails: a <span class="arithmatex">\(\Delta H\)</span> from mean values differs slightly from experiment, and questions give the mean values.</p>
+<p>值得注意的是，同一种化学键在不同分子中的强度略有不同。例如：
+It is worth noting that the same type of chemical bond has slightly different strengths in different molecules. For example:</p>
+<table>
+<thead>
+<tr>
+<th>分子 Molecule</th>
+<th>C—H 键能 Bond energy (kJ/mol)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(\text{CH}_4\)</span></td>
+<td>416</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\text{C}_2\text{H}_6\)</span></td>
+<td>412</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\text{C}_6\text{H}_6\)</span></td>
+<td>410</td>
+</tr>
+<tr>
+<td>因此化学中常使用<strong>平均键能（Mean Bond Enthalpy）</strong>，它是同类型键在不同分子中键能的<strong>平均值</strong>。平均键能提供了近似计算的便利，但也意味着计算结果与精确实验值可能存在微小偏差。</td>
+<td></td>
+</tr>
+<tr>
+<td>Therefore, chemistry commonly uses <strong>Mean Bond Enthalpy</strong>, which is the <strong>average</strong> of bond energies of the same bond type across different molecules. Mean bond enthalpies provide convenience for approximate calculations, but this also means there may be minor discrepancies between calculated results and precise experimental values.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>考试提示</strong>：考试题面会<strong>直接给出</strong>平均键能，不会要求你自己求平均。</p>
+</blockquote>
+<p><strong>易错：</strong> 以为平均键能就是某根键的真实强度——它是平均值，算出的 <span class="arithmatex">\(\Delta H\)</span> 是近似值。</p>
+<p><strong>Common slip:</strong> Taking a mean bond enthalpy as the exact strength of one bond; it is an average, so its <span class="arithmatex">\(\Delta H\)</span> is approximate.</p>
+<h3 id="553-the-energy-balance-of-bond-breaking-and-bond-formation">5.5.3 断键与成键的能量平衡 (The Energy Balance of Bond Breaking and Bond Formation)<a class="headerlink" href="#553-the-energy-balance-of-bond-breaking-and-bond-formation" title="Permanent link">&para;</a></h3>
+<p><em>考纲 5.1.7（Supplement）</em></p>
+<p><strong>引入。</strong> 前面说过「断键吸热、成键放热」。能不能用具体数字把这两句话写成方程式？</p>
+<p><strong>Opening.</strong> We have said "breaking absorbs, forming releases". Can those be written as equations with numbers?</p>
+<p><strong>直觉。</strong> 同一根 H—H 键，断开与形成正好相反：一个输入 436 kJ，一个放出 436 kJ。失效处：这只是单个键的收支，反应方向由所有键的总账决定。</p>
+<p><strong>Intuition.</strong> For one H—H bond, breaking and forming are opposites: 436 kJ in, 436 kJ out. Where it fails: that is one bond's account; the direction is set by the total over all bonds.</p>
+<p>这是化学能量的<strong>最核心原理</strong>，需要深刻理解：
+This is the <strong>most central principle</strong> of chemical energy, and it requires deep understanding:
+<strong>断键（Bond Breaking）—— 吸热过程（Endothermic）</strong>
+<strong>Bond Breaking — Endothermic Process</strong></p>
+<div class="arithmatex">\[ \text{H}—\text{H}(g) \rightarrow 2\text{H} \cdot (g) \quad \Delta H = +436 \text{ kJ/mol} \]</div>
+<p>断键时，必须克服两个原子之间的静电吸引力，将电子对"拉开"。这一过程<strong>需要输入能量</strong>，因此焓变为<strong>正值</strong>。
+When breaking a bond, the electrostatic attraction between two atoms must be overcome and the electron pair "pulled apart." This process <strong>requires energy input</strong>, so the enthalpy change is <strong>positive</strong>.
+<strong>成键（Bond Making）—— 放热过程（Exothermic）</strong>
+<strong>Bond Formation — Exothermic Process</strong></p>
+<div class="arithmatex">\[ 2\text{H} \cdot (g) \rightarrow \text{H}—\text{H}(g) \quad \Delta H = -436 \text{ kJ/mol} \]</div>
+<p>当两个原子靠近形成共价键时，原子核与共享电子对之间的静电吸引力做功，系统的势能<strong>降低</strong>，<strong>释放能量</strong>，因此焓变为<strong>负值</strong>。
+When two atoms approach to form a covalent bond, the electrostatic attraction between the nuclei and the shared electron pair does work, lowering the system's potential energy and <strong>releasing energy</strong>. Therefore, the enthalpy change is <strong>negative</strong>.</p>
+<p><strong>易错：</strong> 把两个方向的符号写成相同——断键恒为正（吸热），成键恒为负（放热）。</p>
+<p><strong>Common slip:</strong> Giving both directions the same sign; breaking is always positive, forming always negative.</p>
+<h3 id="554-the-net-enthalpy-change-formula-for-chemical-reactions">5.5.4 化学反应的净焓变公式 (The Net Enthalpy Change Formula for Chemical Reactions)<a class="headerlink" href="#554-the-net-enthalpy-change-formula-for-chemical-reactions" title="Permanent link">&para;</a></h3>
+<p><em>考纲 5.1.7 / 5.1.8（Supplement）</em></p>
+<p><strong>引入。</strong> 一个反应同时断键和成键。把两笔账相减，就得到整个反应的 <span class="arithmatex">\(\Delta H\)</span>。</p>
+<p><strong>Opening.</strong> A reaction breaks bonds and forms bonds at once. Subtract the two accounts and the <span class="arithmatex">\(\Delta H\)</span> of the reaction appears.</p>
+<p><strong>直觉。</strong> 先全部拆散、再重新组装：先付出断键总能量，再收回成键总能量，差额就是净焓变。失效处：这只是记账方法，并不表示断键先于成键。</p>
+<p><strong>Intuition.</strong> Take everything apart, then rebuild: pay the breaking total, receive the forming total, and the difference is the net change. Where it fails: this is bookkeeping — breaking does not happen first.</p>
+<p>对于一个化学反应，反应物中的化学键<strong>断裂</strong>，生成物中的化学键<strong>形成</strong>。反应的净焓变取决于这两个相反过程的总能量差：
+For a chemical reaction, bonds in the reactants are <strong>broken</strong>, and bonds in the products are <strong>formed</strong>. The net enthalpy change of the reaction depends on the energy difference between these two opposing processes:</p>
+<div class="arithmatex">\[\Delta H = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})\]</div>
+<p>其中：</p>
+<ul>
+<li><span class="arithmatex">\(\sum E(\text{bonds broken})\)</span> = 断裂所有反应物化学键所需的总能量（正值，吸热）</li>
+<li>
+<p><span class="arithmatex">\(\sum E(\text{bonds formed})\)</span> = 生成物成键时释放的总能量。以正数代入，并从断键吸收量中减去
+Where:</p>
+</li>
+<li>
+<p><span class="arithmatex">\(\sum E(\text{bonds broken})\)</span> = total energy required to break all bonds in the reactants (positive, endothermic)</p>
+</li>
+<li>The total energy released on bond formation is entered as a positive magnitude and subtracted in the equation for ΔH.
+另一种常见的写法是：
+Another common way of writing it:</li>
+</ul>
+<div class="arithmatex">\[\Delta H = \sum (\text{reactant bond energies}) - \sum (\text{product bond energies})\]</div>
+<p><strong>逻辑推导</strong>：
+<strong>Logical Derivation</strong>:
+我们可以将此过程视为一个两步骤的热力学循环：
+We can view this process as a two-step thermodynamic cycle:</p>
+<div class="arithmatex">\[\text{Reactants} \xrightarrow{\text{Step 1: 断裂所有键}} \text{Individual Atoms} \xrightarrow{\text{Step 2: 形成新键}} \text{Products}\]</div>
+<ul>
+<li>Step 1 的焓变 <span class="arithmatex">\(\Delta H_1 = +\sum E(\text{bonds broken})\)</span>（吸热）</li>
+<li>Step 2 的焓变 <span class="arithmatex">\(\Delta H_2 = -\sum E(\text{bonds formed})\)</span>（放热）</li>
+<li>Step 1 enthalpy change <span class="arithmatex">\(\Delta H_1 = +\sum E(\text{bonds broken})\)</span> (endothermic)</li>
+<li>Step 2 enthalpy change <span class="arithmatex">\(\Delta H_2 = -\sum E(\text{bonds formed})\)</span> (exothermic)
+两步相加即得总焓变（与路径无关）：
+Adding the two steps gives the same overall change (the route taken does not matter),</li>
+</ul>
+<div class="arithmatex">\[\Delta H = \Delta H_1 + \Delta H_2 = \sum E(\text{bonds broken}) - \sum E(\text{bonds formed})\]</div>
+<blockquote>
+<p><strong>考试提示（Paper 4 键能计算）</strong>：最终 <span class="arithmatex">\(\Delta H\)</span> 必须<strong>同时带正负号与单位 kJ/mol</strong>（负号表示放热，正号表示吸热）；题目写明 "include a sign" 时尤其不能漏。中间步骤（断键总能量、成键总能量）可只写正值、单位 kJ——MS 对中间步骤的正负号通常不计（ignore signs on M1/M2）——但最终答案缺符号或单位会丢分。</p>
+</blockquote>
+<p><strong>反求一个键能（Supplement，真题参照）。</strong>（0620/42 Oct–Nov 2023 Q5(c)）CCl₄(g) + 2H₂O(g) → CO₂(g) + 4HCl(g)，ΔH = −130 kJ/mol。已知键能：C–Cl 340、H–O 460、C=O 805 kJ/mol，求 H–Cl 键能。
+断键总能量 = 4 × 340（CCl₄ 中 4 个 C–Cl）+ 4 × 460（2H₂O 中 4 个 H–O）= 1360 + 1840 = 3200 kJ/mol；成键总能量 = 2 × 805（CO₂ 中 2 个 C=O）+ 4x（4 个 H–Cl）= 1610 + 4x。由 ΔH = 断键 − 成键：−130 = 3200 − (1610 + 4x)，解得 4x = 1720，x = 430 kJ/mol。注意按配平系数数键：2 mol H₂O 含 4 mol H–O 键。</p>
+<p><strong>易错：</strong> ① 数键时忘记乘系数（2 mol H₂O 有 4 mol H—O）；② 把成键释放的能量算成正贡献；③ 答案漏写符号或单位。</p>
+<p><strong>Common slip:</strong> ① Forgetting the coefficients when counting bonds (2 mol H₂O has 4 mol H—O); ② counting the energy from forming as positive; ③ leaving the sign or unit off.</p>
+<h3 id="555-understanding-the-formula-through-physical-intuition">5.5.5 通过具体示例理解公式的物理直觉 (Understanding the Formula Through Physical Intuition)<a class="headerlink" href="#555-understanding-the-formula-through-physical-intuition" title="Permanent link">&para;</a></h3>
+<p><em>考纲 5.1.8（Supplement）</em></p>
+<p><strong>引入。</strong> 公式有了，怎么用到一道具体题上？这一节把每一步摊开算给你看。</p>
+<p><strong>Opening.</strong> The formula is there; how do you apply it to a question? This section lays every step out.</p>
+<p><strong>直觉。</strong> 像做收付账：左边记付出去的（断键），右边记收回来的（成键）。失效处：两种过程发生在同一瞬间，账本只为看清差额。</p>
+<p><strong>Intuition.</strong> A receipts-and-payments account: paid out (breaking) on the left, coming in (forming) on the right. Where it fails: both happen in the same instant; the ledger only makes the difference visible.</p>
+<p><strong>Reasoning.</strong> Balance, count each bond type from the structures (with coefficients), subtract forming from breaking, then add the sign and the unit.</p>
+<p><strong>例题</strong>：考虑氢气与氯气反应生成氯化氢：
+<strong>Worked example</strong>: consider the reaction between hydrogen and chlorine to form hydrogen chloride:</p>
+<div class="arithmatex">\[\text{H}—\text{H}(g) + \text{Cl}—\text{Cl}(g) \rightarrow 2\text{H}—\text{Cl}(g)\]</div>
+<p><strong>反应中断裂的键</strong>：</p>
+<ul>
+<li>1 mol H—H 键：<span class="arithmatex">\(+436\)</span> kJ</li>
+<li>1 mol Cl—Cl 键：<span class="arithmatex">\(+243\)</span> kJ</li>
+<li>
+<p>断裂总能量：<span class="arithmatex">\(436 + 243 = 679\)</span> kJ
+<strong>Bonds broken in the reaction</strong>:</p>
+</li>
+<li>
+<p>1 mol H—H bond: <span class="arithmatex">\(+436\)</span> kJ</p>
+</li>
+<li>1 mol Cl—Cl bond: <span class="arithmatex">\(+243\)</span> kJ</li>
+<li>
+<p>Total energy for bonds broken: <span class="arithmatex">\(436 + 243 = 679\)</span> kJ
+<strong>反应中形成的键</strong>：</p>
+</li>
+<li>
+<p>2 mol H—Cl 键：<span class="arithmatex">\(2 \times 431 = 862\)</span> kJ（释放的能量）</p>
+</li>
+<li>
+<p>注意：成键释放能量，因此在公式中此项为负贡献
+<strong>Bonds formed in the reaction</strong>:</p>
+</li>
+<li>
+<p>2 mol H—Cl bonds: <span class="arithmatex">\(2 \times 431 = 862\)</span> kJ (energy released)</p>
+</li>
+<li>Note: bond formation releases energy, so this term contributes negatively in the formula</li>
+</ul>
+<div class="arithmatex">\[\Delta H = 679 - 862 = -183 \text{ kJ/mol}\]</div>
+<p><span class="arithmatex">\(\Delta H &lt; 0\)</span>，因此该反应为<strong>放热反应</strong>。
+<span class="arithmatex">\(\Delta H &lt; 0\)</span>, so this reaction is <strong>exothermic</strong>.
+<strong>物理直觉</strong>：</p>
+<ul>
+<li>输入 679 kJ 来破坏反应物中的旧键</li>
+<li>形成新键时释放 862 kJ</li>
+<li>
+<p>净释放 <span class="arithmatex">\(862 - 679 = 183\)</span> kJ 的能量到环境中
+<strong>Physical intuition</strong>:</p>
+</li>
+<li>
+<p>Input 679 kJ to break the old bonds in the reactants</p>
+</li>
+<li>Forming new bonds releases 862 kJ</li>
+<li>Net release of <span class="arithmatex">\(862 - 679 = 183\)</span> kJ of energy to the surroundings</li>
+</ul>
+<p><strong>多原子分子与配平系数算例（真题参照）。</strong>（0620/43 Oct–Nov 2025 Q4(b)）C₂H₄(g) + Cl₂(g) → CH₂ClCH₂Cl(g)，已知键能：C=C 610、C–H 410、C–C 350、C–Cl 340、Cl–Cl 240 kJ/mol。</p>
+<ul>
+<li>断键：1 个 C=C（610）+ 4 个 C–H（4 × 410 = 1640）+ 1 个 Cl–Cl（240）= 2490 kJ</li>
+<li>成键：1 个 C–C（350）+ 2 个 C–Cl（2 × 340 = 680）+ 4 个 C–H（4 × 410 = 1640）= 2670 kJ</li>
+<li><span class="arithmatex">\(\Delta H = 2490 - 2670 = -180\)</span> kJ/mol（放热）
+必须先按结构式数清每种键的数目，再乘以（或计入）配平系数，不能只看分子式表面。</li>
+</ul>
+<p><strong>Multi-atomic molecules and balancing coefficients (past-paper reference).</strong> (0620/43 Oct–Nov 2025 Q4(b)) For C₂H₄(g) + Cl₂(g) → CH₂ClCH₂Cl(g), the given bond energies are C=C 610, C–H 410, C–C 350, C–Cl 340 and Cl–Cl 240 kJ/mol.</p>
+<ul>
+<li>Bonds broken: 1 C=C (610) + 4 C–H (4 × 410 = 1640) + 1 Cl–Cl (240) = 2490 kJ</li>
+<li>Bonds formed: 1 C–C (350) + 2 C–Cl (2 × 340 = 680) + 4 C–H (4 × 410 = 1640) = 2670 kJ</li>
+<li><span class="arithmatex">\(\Delta H = 2490 - 2670 = -180\)</span> kJ/mol (exothermic)
+Count every bond shown in the displayed structure before multiplying by (or applying) the balancing coefficients — do not just look at the molecular formula.</li>
+</ul>
+<p><strong>反求一种键能。</strong> H₂(g) + Br₂(g) → 2HBr(g)，取 ΔH = −103 kJ/mol、E(H–H) = 436 kJ/mol、E(Br–Br) = 193 kJ/mol。按配平方程，断一份 H–H 和一份 Br–Br，吸收 629 kJ；成键释放量为 629 − (−103) = 732 kJ。生成两份 H–Br 键，因此该键能是 732 ÷ 2 = <strong>366 kJ/mol</strong>。这里的 732 kJ 是按方程所写比例完全反应时的能量释放量。</p>
+<p><strong>Supplement 自测 / Practice.</strong> (a) 用断键吸热、成键放热解释为什么 <span class="arithmatex">\(\text{H}_2 + \text{Cl}_2 \rightarrow 2\text{HCl}\)</span> 是放热反应（<span class="arithmatex">\(E(\text{H–H}) = 436\)</span>、<span class="arithmatex">\(E(\text{Cl–Cl}) = 243\)</span>、<span class="arithmatex">\(E(\text{H–Cl}) = 431\)</span> kJ/mol）。(b) 已知 <span class="arithmatex">\(E(\text{N}\equiv\text{N}) = 946\)</span>、<span class="arithmatex">\(E(\text{H–H}) = 436\)</span>、<span class="arithmatex">\(E(\text{N–H}) = 391\)</span> kJ/mol，用键能计算 <span class="arithmatex">\(\text{N}_2 + 3\text{H}_2 \rightarrow 2\text{NH}_3\)</span> 的 <span class="arithmatex">\(\Delta H\)</span>。</p>
+<p><strong>思路。</strong> 第一步配平；第二步按结构数清每种键的数目（含系数）；第三步断键减成键；最后写符号与单位。</p>
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 断键吸收 $436 + 243 = 679$ kJ；成键释放 $2 \times 431 = 862$ kJ。成键释放的能量大于断键吸收的能量，净释放 $183$ kJ，故为放热反应，$\Delta H = -183$ kJ/mol。</p>
+<p>(b) 断键吸收 $946 + 3 \times 436 = 2254$ kJ；成键释放 $2 \times 3 \times 391 = 2346$ kJ；$\Delta H = 2254 - 2346 = -92$ kJ/mol（放热）。</p>
+<p>(a) Bond breaking absorbs 436 + 243 = 679 kJ; bond forming releases 2 × 431 = 862 kJ. More energy is released than absorbed, so the reaction is exothermic with ΔH = −183 kJ/mol. (b) Bonds broken: 946 + 3 × 436 = 2254 kJ; bonds formed: 2 × 3 × 391 = 2346 kJ; ΔH = 2254 − 2346 = −92 kJ/mol (exothermic).</p>
+</details>
+
+<p><strong>易错：</strong> ① 只看分子式表面数键（漏掉 C=C 是双键、CH₂ClCH₂Cl 里的 4 个 C—H）；② 忘记乘系数；③ 用「成键 − 断键」算成反号。</p>
+<p><strong>Common slip:</strong> ① Counting bonds from the formula alone (missing that C=C is a double bond, or the four C—H bonds); ② forgetting the coefficients; ③ subtracting the wrong way round.</p>
+<h2 id="56-the-macroscopic-impact-and-applications-of-energy-change">5.6 选读 · 能量变化的应用 (The Macroscopic Impact and Applications of Energy Change)<a class="headerlink" href="#56-the-macroscopic-impact-and-applications-of-energy-change" title="Permanent link">&para;</a></h2>
+<p><strong>引入。</strong> 这一节是选读：前面那套原理，在工业和日常生活里用在哪里？</p>
+<p><strong>Opening.</strong> This section is optional reading: where do these principles get used in industry and daily life?</p>
+<p><strong>直觉。</strong> 两条线：放热反应提供能量，吸热反应吸收能量。判断属哪一类，仍用同一条标准——环境温度升高还是降低。</p>
+<p><strong>Intuition.</strong> Two threads: exothermic reactions supply energy, endothermic ones absorb it. The test is the same — does the temperature of the surroundings rise or fall?</p>
+<p><strong>易错：</strong> 以为「吸热反应没用」——它同样重要（光合作用就是吸热反应）。</p>
+<p><strong>Common slip:</strong> Supposing endothermic reactions are useless; photosynthesis is endothermic.</p>
+<h3 id="561-practical-significance-of-exothermic-reactions">5.6.1 放热反应的实际意义 (Practical Significance of Exothermic Reactions)<a class="headerlink" href="#561-practical-significance-of-exothermic-reactions" title="Permanent link">&para;</a></h3>
+<p><em>考纲 无独立条款：拓展／选读（5.1.1 的应用）</em></p>
+<p><strong>引入。</strong> 燃烧、暖手袋、电池……共同点是反应时把能量交给环境。</p>
+<p><strong>Opening.</strong> Burning fuel, hand warmers, batteries — they all hand energy to the surroundings.</p>
+<p><strong>直觉。</strong> 判断某用途属放热，仍用老办法：环境温度升高、能量从反应流向环境。</p>
+<p><strong>Intuition.</strong> To tell that a use is exothermic, use the old test: the surroundings warm up and energy flows from the reaction to them.</p>
+<p>放热反应在工业和生活中有极其广泛的应用：
+Exothermic reactions have extremely wide-ranging applications in industry and daily life:</p>
+<ul>
+<li><strong>燃烧反应</strong>：提供热能、电能、机械能</li>
+<li>煤、石油、天然气的燃烧提供全球大部分能源</li>
+<li>火箭发射中氢氧燃烧产生巨大的推进力</li>
+<li>Combustion of coal, oil, and natural gas supplies most of the world's energy</li>
+<li>Hydrogen-oxygen combustion in rockets produces enormous thrust</li>
+<li><strong>中和反应</strong>：工业废水处理中的中和放热</li>
+<li><strong>氧化还原反应</strong>：电池中化学能转化为电能</li>
+</ul>
+<p><strong>易错：</strong> 把「用了燃料」等同于「放热」——判据始终是热能传递方向与 <span class="arithmatex">\(\Delta H\)</span> 的符号。</p>
+<p><strong>Common slip:</strong> Equating "uses fuel" with "exothermic"; the test is the direction of energy transfer and the sign of <span class="arithmatex">\(\Delta H\)</span>.</p>
+<h3 id="562-practical-significance-of-endothermic-reactions">5.6.2 吸热反应的实际意义 (Practical Significance of Endothermic Reactions)<a class="headerlink" href="#562-practical-significance-of-endothermic-reactions" title="Permanent link">&para;</a></h3>
+<p><em>考纲 无独立条款：拓展／选读（5.1.2 的应用）</em></p>
+<p><strong>引入。</strong> 有些过程要不断「喂」能量才继续，例如把碳酸钙烧成氧化钙。</p>
+<p><strong>Opening.</strong> Some processes must be fed energy continuously, for example heating calcium carbonate to make calcium oxide.</p>
+<p><strong>直觉。</strong> 这类反应从环境吸热：<span class="arithmatex">\(\Delta H &gt; 0\)</span>，环境温度降低。光合作用、热分解、某些化学制冷都属此类。</p>
+<p><strong>Intuition.</strong> Such reactions take in heat: <span class="arithmatex">\(\Delta H &gt; 0\)</span> and the surroundings cool. Photosynthesis, thermal decomposition and some chemical refrigeration belong here.</p>
+<p>吸热反应虽然自身需要持续输入能量，但同样至关重要：
+Although endothermic reactions themselves require continuous energy input, they are equally crucial:</p>
+<ul>
+<li>
+<p><strong>光合作用</strong>：自然界最重要的吸热反应</p>
+<div class="arithmatex">\[\text{6CO}_2 + \text{6H}_2\text{O} \xrightarrow{\text{光能}} \text{C}_6\text{H}_{12}\text{O}_6 + \text{6O}_2 \quad \Delta H &gt; 0\]</div>
+<div class="arithmatex">\[\text{6CO}_2 + \text{6H}_2\text{O} \xrightarrow{\text{light energy}} \text{C}_6\text{H}_{12}\text{O}_6 + \text{6O}_2 \quad \Delta H &gt; 0\]</div>
+</li>
+<li>
+<p><strong>热分解反应</strong>：如碳酸钙分解</p>
+<div class="arithmatex">\[\text{CaCO}_3 \xrightarrow{\Delta} \text{CaO} + \text{CO}_2 \quad \Delta H &gt; 0\]</div>
+<div class="arithmatex">\[\text{CaCO}_3 \xrightarrow{\Delta} \text{CaO} + \text{CO}_2 \quad \Delta H &gt; 0\]</div>
+</li>
+<li>
+<p><strong>工业制冷</strong>：某些吸热反应可用于化学制冷剂</p>
+</li>
+</ul>
+<p><strong>易错：</strong> 把吸热写成负号，或认为吸热反应不消耗能量——它恰恰需要持续输入能量。</p>
+<p><strong>Common slip:</strong> Giving a negative sign for endothermic, or thinking an endothermic reaction needs no energy.</p>
+<h2 id="paper-2-paper-4-question-types">Paper 2 / Paper 4 题型对照 (Question Types)<a class="headerlink" href="#paper-2-paper-4-question-types" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>依据 0620（2026–2028）学习目标归纳，是题型地图，不是真题；真题编号为本库（25 套 QP/MS）中可核实的示例。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Paper 2（选择题）</th>
+<th>Paper 4（结构题）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>由温度变化或热传递方向判断吸热/放热（0620/21 May–Jun 2026 Q1；0620/22 May–Jun 2025 Q13）</td>
+<td>由 ΔH 的符号判断放热（0620/42 Feb–Mar 2026 4(a)；0620/42 May–Jun 2026 5(c)(i)）；本库 P4 未见直接考“向环境传递热能”表述的题</td>
+</tr>
+<tr>
+<td>读反应历程图（0620/21 May–Jun 2024 Q16；0620/22 Oct–Nov 2024 Q14）</td>
+<td>画出并标注反应历程图：写反应物/生成物化学式并标 ΔH、<span class="arithmatex">\(E_a\)</span>（0620/42 Oct–Nov 2023 5(b)(iii)；0620/42 May–Jun 2026 5(c)(ii)）</td>
+</tr>
+<tr>
+<td>什么是活化能（0620/22 Feb–Mar 2026 Q12）；本库 P2 未见问 ΔH 符号的题</td>
+<td>定义活化能（0620/42 Oct–Nov 2023 5(b)(iv)）；说出 ΔH 符号——本库 MS 仅见放热 “ΔH is negative” 的支撑</td>
+</tr>
+<tr>
+<td>由键能计算（0620/21 May–Jun 2024 Q15；0620/22 May–Jun 2026 Q14）</td>
+<td>由键能计算 ΔH，含多原子/配平系数（0620/42 Oct–Nov 2023 Q5(c)；0620/43 Oct–Nov 2025 4(b)）</td>
+</tr>
+<tr>
+<td>—（本库 P2 仅见判断哪个方程式吸热：0620/21 May–Jun 2026 Q15）</td>
+<td>—（本库 P4 MS 未见“用断键吸热、成键放热解释 ΔH”的独立解释题）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="57-summary-the-core-conceptual-framework-of-chemical-energetics">5.7 总结：化学能量学的核心思想框架 (Summary: The Core Conceptual Framework of Chemical Energetics)<a class="headerlink" href="#57-summary-the-core-conceptual-framework-of-chemical-energetics" title="Permanent link">&para;</a></h2>
+<p><strong>引入。</strong> 把这一章收拢：同一个反应的「温度」「<span class="arithmatex">\(\Delta H\)</span>」「能垒」其实是三个层次的同一件事。</p>
+<p><strong>Opening.</strong> Pulling the chapter together: the temperature change, <span class="arithmatex">\(\Delta H\)</span> and the barrier of one reaction are the same story at three levels.</p>
+<p><strong>直觉。</strong> 现象层看环境与符号，微观层看键的得失，动力学层看 <span class="arithmatex">\(E_a\)</span> 这道门槛。失效处：三层各有各的证据（温度计、键能表、途径图），不能拿一层的证据回答另一层的问题。</p>
+<p><strong>Intuition.</strong> The phenomenological level reads the surroundings and the sign, the microscopic level reads bonds lost and gained, the kinetic level reads the barrier. Where it fails: each level has its own evidence, and one cannot answer for another.</p>
+<p>理解化学能量学需要把握以下三个层次：
+Understanding chemical energetics requires grasping the following three levels:</p>
+<p><strong>综合自测。</strong> A + B → 2C 的 <span class="arithmatex">\(\Delta H = -92\)</span> kJ/mol，正反应活化能为 250 kJ/mol。(a) 生成物能级比反应物高还是低？(b) 画出途径图并标 <span class="arithmatex">\(E_a\)</span> 与 <span class="arithmatex">\(\Delta H\)</span>。(c) 逆反应的 <span class="arithmatex">\(E_a\)</span> 是多少？</p>
+<p><strong>Check your understanding.</strong> For A + B → 2C, <span class="arithmatex">\(\Delta H = -92\)</span> kJ/mol and the forward activation energy is 250 kJ/mol. (a) Are the products above or below the reactants? (b) Sketch the diagram with <span class="arithmatex">\(E_a\)</span> and <span class="arithmatex">\(\Delta H\)</span>. (c) What is the reverse <span class="arithmatex">\(E_a\)</span>?</p>
+<details class="note">
+<summary>参考答案 / Answer</summary>
+<p>(a) 低。(b) 反应物平台较高，生成物低 92 kJ/mol；$E_a$ 由反应物能级向上到峰顶（+250），$\Delta H$ 由反应物能级向下到生成物能级（−92）。(c) $E_a$(逆) = 250 − (−92) = +342 kJ/mol。</p>
+<p>(a) Below. (b) Reactant plateau higher, product plateau 92 kJ/mol lower; $E_a$ up to the peak (+250), $\Delta H$ down to the products (−92). (c) $E_a$(reverse) = 250 − (−92) = +342 kJ/mol.</p>
+</details>
+
+<p><strong>章末小结。</strong> 现象层看温度与 <span class="arithmatex">\(\Delta H\)</span> 的符号，微观层看断键吸热与成键放热，动力学层看 <span class="arithmatex">\(E_a\)</span> 这道门槛。</p>
+<p><strong>Chapter summary.</strong> The phenomenological level reads temperature and the sign of <span class="arithmatex">\(\Delta H\)</span>; the microscopic level reads bond breaking and forming; the kinetic level reads the barrier <span class="arithmatex">\(E_a\)</span>.
+<strong>易错：</strong> 把 <span class="arithmatex">\(\Delta H\)</span> 与 <span class="arithmatex">\(E_a\)</span> 混为一谈——<span class="arithmatex">\(\Delta H\)</span> 量两端能级之差，<span class="arithmatex">\(E_a\)</span> 量反应物能级到峰顶。</p>
+<p><strong>Common slip:</strong> Confusing <span class="arithmatex">\(\Delta H\)</span> with <span class="arithmatex">\(E_a\)</span>: <span class="arithmatex">\(\Delta H\)</span> measures the gap between the two levels, <span class="arithmatex">\(E_a\)</span> the climb to the peak.</p>
+<h3 id="_3">第一层：现象层（观察与描述）<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<p><em>考纲 章末总结，无条款</em></p>
+<ul>
+<li>放热反应：环境温度升高，<span class="arithmatex">\(\Delta H &lt; 0\)</span></li>
+<li>吸热反应：环境温度降低，<span class="arithmatex">\(\Delta H &gt; 0\)</span></li>
+</ul>
+<h3 id="_4">第二层：微观层（解释与机制）<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<p><em>考纲 章末总结，无条款</em></p>
+<ul>
+<li>断键吸热（克服静电引力，提升势能）</li>
+<li>成键放热（静电引力做功，降低势能）</li>
+<li>反应的净焓变 = 断裂键能之和 - 形成键能之和</li>
+</ul>
+<h3 id="_5">第三层：动力学层（速率与障碍）<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<p><em>考纲 章末总结，无条款</em></p>
+<ul>
+<li>活化能 <span class="arithmatex">\(E_a\)</span> 是反应发生的能量门槛</li>
+<li>只有能量 <span class="arithmatex">\(\geq E_a\)</span> 的分子碰撞才能引发反应</li>
+<li>催化剂通过提供更低 <span class="arithmatex">\(E_a\)</span> 的路径来加速反应</li>
+<li>温度升高改变粒子的能量分布，具有足够能量发生反应的碰撞所占比例增加</li>
+</ul>
+<p>这三个层次相互联系、层层递进，共同构成了化学能量学的完整理论体系。掌握它们的内在逻辑关系，是真正理解化学动力学的关键所在。</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../topic4/" class="md-footer__link md-footer__link--prev" aria-label="上一页: Topic 4 · 电化学">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                Topic 4 · 电化学
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../topic6/" class="md-footer__link md-footer__link--next" aria-label="下一页: Topic 6 · 化学反应">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                Topic 6 · 化学反应
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Leo Yang · Licensed under CC BY-NC-SA 4.0
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "navigation.tracking", "search.suggest", "search.highlight", "content.code.copy", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/js/mathjax-config.js" defer></script>
+      
+        <script src="../assets/vendor/mathjax/tex-svg.js" defer></script>
+      
+    
+  </body>
+</html>
